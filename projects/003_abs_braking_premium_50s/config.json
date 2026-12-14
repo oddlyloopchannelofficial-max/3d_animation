@@ -1,0 +1,10 @@
+{
+  "project": "003_abs_braking_premium_50s",
+  "output": {"file": "abs-braking-premium-50s.mp4", "width": 1080, "height": 1920,
+             "fps": 60, "frames": 3000, "duration_s": 50.0, "codec": "h264",
+             "pix_fmt": "yuv420p", "preset": "medium", "crf": 10,
+             "maxrate": "29M", "target_bitrate_mbps": [20, 30], "audio": null},
+  "renderer": "Custom OpenGL pipeline (ModernGL + Mesa llvmpipe, Xvfb headless); Blender unavailable in VM",
+  "supersampling": 1.25,
+  "highlight_color": "#FFD400"
+}
