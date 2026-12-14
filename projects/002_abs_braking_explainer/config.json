@@ -1,0 +1,39 @@
+{
+  "output": {
+    "audio": "none",
+    "bufsize": "48M",
+    "codec": "libx264",
+    "crf": 13,
+    "duration_seconds": 30.0,
+    "file": "abs-braking-explainer-30s.mp4",
+    "fps": 60,
+    "frames": 1800,
+    "height": 1920,
+    "maxrate": "24M",
+    "pixel_format": "yuv420p",
+    "preset": "medium",
+    "width": 1080
+  },
+  "physics": "Deterministic slip-ratio braking model integrated at 600 Hz: deceleration profiles per scene, wheel angular speed = v/r * (1 - slip), ABS pressure cycling at 6.5 Hz modulating deceleration and slip. Rapier was available but procedural control was mechanically clearer for this storyboard, so it was not forced into the project.",
+  "project": "002_abs_braking_explainer",
+  "renderer": {
+    "blender": "not installed in the production VM; Blender MCP therefore unavailable and not claimed",
+    "bloom": "bright-pass threshold bloom for the yellow highlight and signal pulses",
+    "engine": "Custom OpenGL pipeline (ModernGL + Mesa llvmpipe, OpenGL 4.5) under Xvfb",
+    "highlight_color": "#FFD400",
+    "shadow_map": 1536,
+    "supersample": 1.25,
+    "tonemap": "ACES + vignette + gentle saturation lift"
+  },
+  "tools_not_forced": [
+    "Manim (no equations/charts in this storyboard)",
+    "Librosa (no audio track)",
+    "Pixel FX (clean 3D style lock, no pixel-art accents)"
+  ],
+  "tools_used": {
+    "ffmpeg": "H.264 encoding and metadata validation",
+    "moderngl": "3D rendering (genuine geometry, PBR-style GGX + environment reflections, PCF shadows, clip-plane cross-section)",
+    "numpy": "procedural geometry, textures and motion integration",
+    "pillow": "animated caption overlay (Noto Sans ExtraBold)"
+  }
+}

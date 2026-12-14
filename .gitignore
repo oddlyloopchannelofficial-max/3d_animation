@@ -1,0 +1,13 @@
+# Rendered media and frame sequences are never committed (source-only repo)
+*.mp4
+*.mov
+*.mkv
+*.webm
+frames/
+__pycache__/
+*.pyc
+.venv/
+# QA images stay local; only qa/report.md is committed
+projects/*/qa/*.png
+projects/*/qa/*.jpg
+projects/*/preview/
