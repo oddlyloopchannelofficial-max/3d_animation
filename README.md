@@ -31,7 +31,8 @@ Rendered MP4 files, frame sequences and caches are never committed
     │   ├── src/             # models, environment, animation, camera, render
     │   └── qa/report.md     # quality-assurance report
     └── 002_abs_braking_explainer
-- `projects/003_abs_braking_premium_50s/` — 50 s premium regeneration with slow-motion mechanics, object-tracked arrows/labels (annotations.py) and rebuilt environment/
+- `projects/003_abs_braking_premium_50s/` — 50 s premium regeneration with slow-motion mechanics, object-tracked arrows/labels (annotations.py) and rebuilt environment
+- `projects/004_abs_braking_realistic_cinematic_50s/` — V4.0 sleeker car, larger labels, V4 timing, procedural SFX/
         ├── storyboard.json  # six scenes, exact frames, camera, captions
         ├── config.json      # output + renderer configuration
         ├── requirements.txt
@@ -57,4 +58,5 @@ cross-sections, with FFmpeg for H.264 encoding.
 | — | `underground_bunker` | How Do Underground Bunkers Work? | 60 s, 1080×1920, 30 fps, silent |
 | 001 | `001_hydraulic_car_jack` | How a Hydraulic Car Jack Lifts a Heavy Car | 25 s, 1920×1080, 30 fps, silent |
 | 002 | `002_abs_braking_explainer
-- `projects/003_abs_braking_premium_50s/` — 50 s premium regeneration with slow-motion mechanics, object-tracked arrows/labels (annotations.py) and rebuilt environment` | How a Car's ABS Prevents Wheel Locking | 30 s, 1080×1920, 60 fps, captions |
+- `projects/003_abs_braking_premium_50s/` — 50 s premium regeneration with slow-motion mechanics, object-tracked arrows/labels (annotations.py) and rebuilt environment
+- `projects/004_abs_braking_realistic_cinematic_50s/` — V4.0 sleeker car, larger labels, V4 timing, procedural SFX` | How a Car's ABS Prevents Wheel Locking | 30 s, 1080×1920, 60 fps, captions |
