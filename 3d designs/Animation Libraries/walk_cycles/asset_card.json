@@ -1,0 +1,20 @@
+{
+ "id": "ANI-walk_cycles",
+ "name": "Human + dog walk cycles (verified)",
+ "category": "Animation Libraries",
+ "source": "MPFB rig action + afk.ai dog clips (CC0 animations)",
+ "creator": "MakeHuman / afk.ai",
+ "license": "CC0",
+ "attribution": "Dog model CC BY credit when dog used",
+ "limitations": "Human walk procedural FK, no IK foot planting; Mixamo mocap = manual upload",
+ "renderer_compatibility": "Blender + rasterizer CPU skinning verified",
+ "files": [
+  "animate_walk.py"
+ ],
+ "preview": null,
+ "animations": [
+  "human walk",
+  "dog Walk/Trot/Run"
+ ],
+ "acquisition": null
+}

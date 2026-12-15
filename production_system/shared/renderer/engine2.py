@@ -64,6 +64,7 @@ uniform float u_highlight;      // 0..1 golden-yellow highlight amount
 uniform vec3 u_highlight_color;
 uniform sampler2D u_tex;
 uniform float u_use_tex;
+uniform float u_alpha_test;
 uniform vec4 u_clip;            // xyz normal, w constant; discard if dot<0 when u_clip_on
 uniform float u_clip_on;
 uniform vec3 u_sun_dir;
@@ -75,11 +76,18 @@ uniform vec3 u_ground_color;
 uniform vec3 u_fog_color;
 uniform float u_fog_density;
 uniform sampler2D u_shadow_map;
+uniform sampler2D u_env_tex;
+uniform float u_use_env;
 uniform mat4 u_shadow_vp;
 uniform float u_shadow_strength;
 uniform float u_time;
 
 vec3 env_gradient(vec3 dir) {
+    if (u_use_env > 0.5) {
+        vec2 euv = vec2(atan(dir.z, dir.x) / 6.28318 + 0.5,
+                        acos(clamp(dir.y, -1.0, 1.0)) / 3.14159);
+        return pow(texture(u_env_tex, euv).rgb, vec3(2.2)) * 0.5;
+    }
     float t = clamp(dir.y * 0.5 + 0.5, 0.0, 1.0);
     vec3 col = mix(u_ground_color, u_sky_color, pow(t, 1.4));
     float sun = pow(max(dot(dir, u_sun_dir), 0.0), 90.0);
@@ -110,8 +118,9 @@ void main() {
     if (u_clip_on > 0.5 && dot(u_clip.xyz, v_world) + u_clip.w < 0.0) discard;
     vec3 base = u_color;
     if (u_use_tex > 0.5) {
-        vec3 tex = texture(u_tex, v_uv).rgb;
-        base *= pow(tex, vec3(2.2));
+        vec4 tex = texture(u_tex, v_uv);
+        if (u_alpha_test > 0.0 && tex.a < u_alpha_test) discard;
+        base *= pow(tex.rgb, vec3(2.2));
     }
     vec3 n = normalize(v_norm);
     vec3 v = normalize(u_cam - v_world);
@@ -314,7 +323,7 @@ void main() {
 class Material:
     def __init__(self, color="#ffffff", roughness=0.55, metalness=0.0,
                  emissive="#000000", emissive_strength=0.0, alpha=1.0,
-                 clearcoat=0.0, texture=None, tex_repeat=(1.0, 1.0)):
+                 clearcoat=0.0, texture=None, tex_repeat=(1.0, 1.0), alpha_test=0.0):
         self.color = hex_color(color) if isinstance(color, str) else color
         self.roughness = roughness
         self.metalness = metalness
@@ -324,6 +333,7 @@ class Material:
         self.clearcoat = clearcoat
         self.texture = texture
         self.tex_repeat = tex_repeat
+        self.alpha_test = alpha_test
 
     def copy(self, **kw):
         m = Material.__new__(Material)
@@ -421,6 +431,9 @@ class Renderer:
 
         self._vao_cache = {}
         self._tex_cache = {}
+        self._env_tex = None
+        self.shadow_every = 1
+        self._frame_no = 0
         self._part_buffers = None
 
     # ------------------------------------------------------------ resources
@@ -443,7 +456,7 @@ class Renderer:
     def texture_for(self, name, array):
         if name in self._tex_cache:
             return self._tex_cache[name]
-        tex = self.ctx.texture((array.shape[1], array.shape[0]), 3,
+        tex = self.ctx.texture((array.shape[1], array.shape[0]), array.shape[2],
                                np.flipud(array).astype("u1").tobytes())
         tex.filter = (moderngl.LINEAR_MIPMAP_LINEAR, moderngl.LINEAR)
         tex.repeat_x = True; tex.repeat_y = True
@@ -451,6 +464,9 @@ class Renderer:
         tex.anisotropy = 8.0
         self._tex_cache[name] = tex
         return tex
+
+    def set_env_texture(self, name, array):
+        self._env_tex = self.texture_for(name, array)
 
     @staticmethod
     def _write_mat(uniform, m):
@@ -473,13 +489,21 @@ class Renderer:
         light_eye = center + env.sun_dir * 60
         light_view = mat_look_at(light_eye, center)
         light_proj = mat_ortho(-r, r, -r, r, 20, 110)
-        shadow_vp = light_proj @ light_view
-        self.shadow_fbo.use()
-        ctx.viewport = (0, 0, self.shadow_size, self.shadow_size)
-        ctx.clear(depth=1.0)
-        ctx.enable(moderngl.DEPTH_TEST)
-        ctx.disable(moderngl.BLEND)
-        for it in items:
+        self._frame_no += 1
+        do_shadow = self.shadow_every <= 1 or (self._frame_no % self.shadow_every == 1) \
+            or getattr(self, "_shadow_vp_cache", None) is None
+        if do_shadow:
+            shadow_vp = light_proj @ light_view
+            self._shadow_vp_cache = shadow_vp
+        else:
+            shadow_vp = self._shadow_vp_cache
+        if do_shadow:
+            self.shadow_fbo.use()
+            ctx.viewport = (0, 0, self.shadow_size, self.shadow_size)
+            ctx.clear(depth=1.0)
+            ctx.enable(moderngl.DEPTH_TEST)
+            ctx.disable(moderngl.BLEND)
+        for it in items if do_shadow else []:
             if not it.cast_shadow or it.transparent:
                 continue
             self._write_mat(self.shadow_prog["u_mvp"], shadow_vp @ it.matrix)
@@ -522,6 +546,12 @@ class Renderer:
         self.shadow_tex.use(location=1)
         p["u_shadow_map"].value = 1
         p["u_tex"].value = 0
+        if self._env_tex is not None:
+            self._env_tex.use(location=2)
+            p["u_env_tex"].value = 2
+            p["u_use_env"].value = 1.0
+        else:
+            p["u_use_env"].value = 0.0
 
         opaque = [it for it in items if not it.transparent]
         transparent = [it for it in items if it.transparent]
@@ -591,6 +621,7 @@ class Renderer:
         p["u_roughness"].value = float(m.roughness)
         p["u_metalness"].value = float(m.metalness)
         p["u_alpha"].value = float(m.alpha)
+        p["u_alpha_test"].value = float(getattr(m, "alpha_test", 0.0))
         p["u_emissive"].value = tuple(float(c) for c in m.emissive)
         p["u_emissive_strength"].value = float(m.emissive_strength)
         p["u_clearcoat"].value = float(m.clearcoat)

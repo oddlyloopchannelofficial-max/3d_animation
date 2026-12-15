@@ -1,0 +1,18 @@
+{
+ "id": "MEC-brake_assembly_procedural",
+ "name": "Vented cross-drilled brake assembly (procedural)",
+ "category": "Mechanical Components",
+ "source": "Original procedural (this project)",
+ "creator": "Muse production system",
+ "license": "Original - project use",
+ "attribution": "None",
+ "limitations": "Caliper slightly slab-like; mechanically plausible",
+ "renderer_compatibility": "Blender Cycles verified; GLB for rasterizer",
+ "files": [
+  "brake_assembly_procedural.glb",
+  "brake.py"
+ ],
+ "preview": "preview.jpg",
+ "animations": [],
+ "acquisition": null
+}

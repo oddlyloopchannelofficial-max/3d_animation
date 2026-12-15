@@ -1,0 +1,322 @@
+[
+ {
+  "id": "HUM-human_male_young",
+  "name": "Young adult male, walk rig (MPFB2)",
+  "category": "Humans",
+  "source": "MPFB2 + MakeHuman system assets (CC0)",
+  "creator": "MakeHuman community",
+  "license": "CC0 1.0",
+  "attribution": "None required",
+  "limitations": "Hair mesh-cap close-up; baked GLB 12MB kept local, regenerate with pipeline script",
+  "renderer_compatibility": "ModernGL rasterizer (baked GLB), Blender Cycles",
+  "files": [
+   "bake_export_human.py",
+   "build_character.py"
+  ],
+  "preview": "preview.jpg",
+  "animations": [
+   "walk (Human.rigAction)"
+  ],
+  "acquisition": "Build character in Blender/MPFB2, then bake_export_human.py <in.blend> <out.glb>"
+ },
+ {
+  "id": "HUM-human_female_middleage",
+  "name": "Middle-age female, walk rig (MPFB2)",
+  "category": "Humans",
+  "source": "MPFB2 + MakeHuman system assets (CC0)",
+  "creator": "MakeHuman community",
+  "license": "CC0 1.0",
+  "attribution": "None required",
+  "limitations": "Bob hair cards; baked GLB 12MB kept local, regenerate with pipeline",
+  "renderer_compatibility": "ModernGL rasterizer (baked GLB), Blender Cycles",
+  "files": [
+   "bake_export_human.py",
+   "variant_identity.json"
+  ],
+  "preview": "preview.jpg",
+  "animations": [
+   "walk (borrowed Human.rigAction)"
+  ],
+  "acquisition": "Regenerate from identity.json macro via MPFB2, borrow walk action, bake_export_human.py"
+ },
+ {
+  "id": "HUM-z_anatomy",
+  "name": "Z-Anatomy atlas (heart/lungs/ribcage verified)",
+  "category": "Human Anatomy",
+  "source": "https://github.com/Z-Anatomy/Models-of-human-anatomy",
+  "creator": "Z-Anatomy / BodyParts3D",
+  "license": "CC BY-SA 4.0 (inner ear CC BY-NC-SA - EXCLUDE from monetized video)",
+  "attribution": "'Z-Anatomy - The libre 3D atlas of anatomy - CC BY-SA 4.0' + BodyParts3D credit",
+  "limitations": "ShareAlike; meshes not committed to this repo; no skin shell; static atlas",
+  "renderer_compatibility": "Blender Cycles verified; rasterizer untested",
+  "files": [
+   "README.md"
+  ],
+  "preview": "preview.jpg",
+  "animations": [],
+  "acquisition": "Download Z-Anatomy.zip (86.7MB) from GitHub releases, keep local only"
+ },
+ {
+  "id": "HUM-bodyparts3d",
+  "name": "BodyParts3D 4.0 (recommended anatomy source)",
+  "category": "Human Anatomy",
+  "source": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
+  "creator": "Database Center for Life Science",
+  "license": "CC BY 4.0",
+  "attribution": "Attribution required",
+  "limitations": "Raw unorganized OBJ; not yet downloaded/validated",
+  "renderer_compatibility": "Blender (expected)",
+  "files": [],
+  "preview": null,
+  "animations": [],
+  "acquisition": "Download isa OBJ zip 136MB from source URL"
+ },
+ {
+  "id": "ANI-labrador_dog",
+  "name": "Labrador dog, rigged, 28 animations",
+  "category": "Animals",
+  "source": "https://afk.ai/auto-rig/quadruped",
+  "creator": "kenchoo (via afk.ai)",
+  "license": "CC BY 4.0",
+  "attribution": "'Labrador Dog by kenchoo' credit required",
+  "limitations": "No fur (smooth coat); semi-realistic, below hero benchmark",
+  "renderer_compatibility": "ModernGL rasterizer + Blender, skinning verified",
+  "files": [
+   "afk_dog.glb"
+  ],
+  "preview": "preview.jpg",
+  "animations": [
+   "Walk",
+   "Trot",
+   "Run",
+   "Idle",
+   "Sit",
+   "Howl",
+   "+22 more"
+  ],
+  "acquisition": null
+ },
+ {
+  "id": "BIR-bird_afk",
+  "name": "Rigged bird, flap/glide/takeoff clips",
+  "category": "Birds",
+  "source": "https://afk.ai/auto-rig/quadruped (sample downloads)",
+  "creator": "afk.ai sample",
+  "license": "CC0",
+  "attribution": "None required",
+  "limitations": "Untextured white, 1797 verts - pipeline proof, not hero quality",
+  "renderer_compatibility": "Blender verified; rasterizer skinning expected",
+  "files": [
+   "afk_bird.glb"
+  ],
+  "preview": "preview.jpg",
+  "animations": [
+   "Flap",
+   "Glide",
+   "Take Off",
+   "Land",
+   "Hover",
+   "+13 more"
+  ],
+  "acquisition": null
+ },
+ {
+  "id": "INS-leafcutter_ant",
+  "name": "Leafcutter ant, crawl clip",
+  "category": "Insects",
+  "source": "https://gobkit.com/api/free",
+  "creator": "Gobkit",
+  "license": "CC0 1.0",
+  "attribution": "None required",
+  "limitations": "653 verts cartoon style, not macro-usable; 60 CC0 insects at source",
+  "renderer_compatibility": "Blender verified",
+  "files": [
+   "gobkit_ant.glb"
+  ],
+  "preview": "preview.jpg",
+  "animations": [
+   "crawl"
+  ],
+  "acquisition": null
+ },
+ {
+  "id": "REP-snake_procedural",
+  "name": "Procedural snake, travelling-wave slither",
+  "category": "Reptiles",
+  "source": "Original procedural (this project)",
+  "creator": "Muse production system",
+  "license": "Original - project use",
+  "attribution": "None",
+  "limitations": "Smooth tube body, no head sculpt; motion technique production-usable",
+  "renderer_compatibility": "Blender verified",
+  "files": [
+   "test_h_snake.py"
+  ],
+  "preview": "preview.jpg",
+  "animations": [
+   "slither (shape-key travelling wave)"
+  ],
+  "acquisition": null
+ },
+ {
+  "id": "DIN-trex_gobkit",
+  "name": "T-Rex, walk clip",
+  "category": "Dinosaurs",
+  "source": "https://gobkit.com/api/free",
+  "creator": "Gobkit",
+  "license": "CC0 1.0",
+  "attribution": "None required",
+  "limitations": "416 verts chibi proportions - hero dinosaur requires manual download",
+  "renderer_compatibility": "Blender verified",
+  "files": [
+   "gobkit_trex.glb"
+  ],
+  "preview": "preview.jpg",
+  "animations": [
+   "walk"
+  ],
+  "acquisition": null
+ },
+ {
+  "id": "MAR-fish_procedural",
+  "name": "Procedural fish, undulation swim",
+  "category": "Marine Animals",
+  "source": "Original procedural (this project)",
+  "creator": "Muse production system",
+  "license": "Original - project use",
+  "attribution": "None",
+  "limitations": "Stylized model, motion proof only",
+  "renderer_compatibility": "Blender verified",
+  "files": [
+   "test_f_fish_swim.py"
+  ],
+  "preview": null,
+  "animations": [
+   "swim (4-bone travelling wave)"
+  ],
+  "acquisition": null
+ },
+ {
+  "id": "VEH-executive_sedan",
+  "name": "Executive sedan, interior, separate wheels",
+  "category": "Vehicles",
+  "source": "https://vinish.dev/free-3d-models/realistic-cars",
+  "creator": "vinish.dev",
+  "license": "CC BY 4.0",
+  "attribution": "Credit vinish.dev required",
+  "limitations": "Generic plate visible; paint needs env reflection care",
+  "renderer_compatibility": "ModernGL rasterizer + Blender Cycles verified",
+  "files": [
+   "executive-sedan.glb"
+  ],
+  "preview": "preview.jpg",
+  "animations": [],
+  "acquisition": null
+ },
+ {
+  "id": "MEC-brake_assembly_procedural",
+  "name": "Vented cross-drilled brake assembly (procedural)",
+  "category": "Mechanical Components",
+  "source": "Original procedural (this project)",
+  "creator": "Muse production system",
+  "license": "Original - project use",
+  "attribution": "None",
+  "limitations": "Caliper slightly slab-like; mechanically plausible",
+  "renderer_compatibility": "Blender Cycles verified; GLB for rasterizer",
+  "files": [
+   "brake_assembly_procedural.glb",
+   "brake.py"
+  ],
+  "preview": "preview.jpg",
+  "animations": [],
+  "acquisition": null
+ },
+ {
+  "id": "MEC-abs_hcu_procedural",
+  "name": "ABS hydraulic control unit (procedural, cutaway-capable)",
+  "category": "Mechanical Components",
+  "source": "Original procedural (this project)",
+  "creator": "Muse production system",
+  "license": "Original - project use",
+  "attribution": "None",
+  "limitations": "Gallery routing schematic; dimensions representative, no brand",
+  "renderer_compatibility": "Blender Cycles verified; GLB for rasterizer",
+  "files": [
+   "abs_hcu_procedural.glb",
+   "hcu.py"
+  ],
+  "preview": "preview.jpg",
+  "animations": [],
+  "acquisition": null
+ },
+ {
+  "id": "MEC-brake_disc_grab3d",
+  "name": "Brake disc + caliper (merged mesh)",
+  "category": "Mechanical Components",
+  "source": "https://grab3d.com/models/vehicles/brake-disc/",
+  "creator": "Grab3D",
+  "license": "CC0",
+  "attribution": "None required",
+  "limitations": "Single merged mesh, caliper/pads not separable - reference only",
+  "renderer_compatibility": "Blender/rasterizer import verified",
+  "files": [
+   "brake-disc-grab3d.glb"
+  ],
+  "preview": null,
+  "animations": [],
+  "acquisition": null
+ },
+ {
+  "id": "COM-road_environment_v2",
+  "name": "Road environment: verges, vegetation, guardrail, hedge, trees",
+  "category": "Complete Environments",
+  "source": "Original procedural + Poly Haven CC0 HDRI/asphalt",
+  "creator": "Muse production system / Poly Haven",
+  "license": "Original + CC0",
+  "attribution": "Poly Haven CC0, no attribution required",
+  "limitations": "Leaf-card trees pixelated at hero distance",
+  "renderer_compatibility": "Blender Cycles verified",
+  "files": [
+   "environment.py",
+   "build_01_vehicle_v2.py"
+  ],
+  "preview": "preview.jpg",
+  "animations": [],
+  "acquisition": null
+ },
+ {
+  "id": "MAT-polyhaven_road_set",
+  "name": "sunny_country_road HDRI + asphalt_03 PBR set",
+  "category": "Materials and Textures",
+  "source": "https://polyhaven.com (api.polyhaven.com)",
+  "creator": "Poly Haven",
+  "license": "CC0",
+  "attribution": "None required",
+  "limitations": "2k resolution; EXR kept local (size), equirect PNG in hybrid renderer",
+  "renderer_compatibility": "Blender + ModernGL env texture",
+  "files": [],
+  "preview": null,
+  "animations": [],
+  "acquisition": "Keyless API: api.polyhaven.com, named User-Agent required"
+ },
+ {
+  "id": "ANI-walk_cycles",
+  "name": "Human + dog walk cycles (verified)",
+  "category": "Animation Libraries",
+  "source": "MPFB rig action + afk.ai dog clips (CC0 animations)",
+  "creator": "MakeHuman / afk.ai",
+  "license": "CC0",
+  "attribution": "Dog model CC BY credit when dog used",
+  "limitations": "Human walk procedural FK, no IK foot planting; Mixamo mocap = manual upload",
+  "renderer_compatibility": "Blender + rasterizer CPU skinning verified",
+  "files": [
+   "animate_walk.py"
+  ],
+  "preview": null,
+  "animations": [
+   "human walk",
+   "dog Walk/Trot/Run"
+  ],
+  "acquisition": null
+ }
+]

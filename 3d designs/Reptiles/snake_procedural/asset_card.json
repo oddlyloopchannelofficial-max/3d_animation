@@ -1,0 +1,19 @@
+{
+ "id": "REP-snake_procedural",
+ "name": "Procedural snake, travelling-wave slither",
+ "category": "Reptiles",
+ "source": "Original procedural (this project)",
+ "creator": "Muse production system",
+ "license": "Original - project use",
+ "attribution": "None",
+ "limitations": "Smooth tube body, no head sculpt; motion technique production-usable",
+ "renderer_compatibility": "Blender verified",
+ "files": [
+  "test_h_snake.py"
+ ],
+ "preview": "preview.jpg",
+ "animations": [
+  "slither (shape-key travelling wave)"
+ ],
+ "acquisition": null
+}

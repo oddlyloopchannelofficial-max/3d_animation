@@ -1,0 +1,18 @@
+{
+ "id": "COM-road_environment_v2",
+ "name": "Road environment: verges, vegetation, guardrail, hedge, trees",
+ "category": "Complete Environments",
+ "source": "Original procedural + Poly Haven CC0 HDRI/asphalt",
+ "creator": "Muse production system / Poly Haven",
+ "license": "Original + CC0",
+ "attribution": "Poly Haven CC0, no attribution required",
+ "limitations": "Leaf-card trees pixelated at hero distance",
+ "renderer_compatibility": "Blender Cycles verified",
+ "files": [
+  "environment.py",
+  "build_01_vehicle_v2.py"
+ ],
+ "preview": "preview.jpg",
+ "animations": [],
+ "acquisition": null
+}

@@ -61,7 +61,7 @@ def load_glb(path):
         img = g.images[g.textures[tex_idx].source]
         bv = g.bufferViews[img.bufferView]
         data = buf[(bv.byteOffset or 0):(bv.byteOffset or 0) + bv.byteLength]
-        arr = np.asarray(Image.open(io.BytesIO(data)).convert("RGB"))
+        arr = np.asarray(Image.open(io.BytesIO(data)).convert("RGBA"))
         tex_cache[tex_idx] = (f"glb_{os.path.basename(path)}_{tex_idx}", arr)
         return tex_cache[tex_idx]
 
@@ -96,6 +96,9 @@ def load_glb(path):
                         mat.emissive_strength = 1.0
                     if gm.alphaMode == "BLEND":
                         mat.alpha = min(mat.alpha, 0.45)
+                    elif gm.alphaMode == "MASK":
+                        mat.alpha_test = gm.alphaCutoff if gm.alphaCutoff is not None else 0.5
+                        mat.alpha = 1.0
                     # car paint clearcoat heuristic
                     if gm.name and "Paint" in gm.name:
                         mat.clearcoat = 1.0
@@ -172,9 +175,12 @@ def materials_from_glb(path):
                 img = g.images[g.textures[p.baseColorTexture.index].source]
                 bv = g.bufferViews[img.bufferView]
                 data = buf[(bv.byteOffset or 0):(bv.byteOffset or 0) + bv.byteLength]
-                arr = np.asarray(Image.open(io.BytesIO(data)).convert("RGB"))
+                arr = np.asarray(Image.open(io.BytesIO(data)).convert("RGBA"))
                 mat.texture = (f"{os.path.basename(path)}_mat{len(out)}", arr)
         if gm.alphaMode == "BLEND":
             mat.alpha = min(mat.alpha, 0.6)
+        elif gm.alphaMode == "MASK":
+            mat.alpha_test = gm.alphaCutoff if gm.alphaCutoff is not None else 0.5
+            mat.alpha = 1.0
         out.append(mat)
     return out

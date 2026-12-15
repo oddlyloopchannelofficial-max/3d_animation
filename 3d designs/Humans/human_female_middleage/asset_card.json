@@ -1,0 +1,20 @@
+{
+ "id": "HUM-human_female_middleage",
+ "name": "Middle-age female, walk rig (MPFB2)",
+ "category": "Humans",
+ "source": "MPFB2 + MakeHuman system assets (CC0)",
+ "creator": "MakeHuman community",
+ "license": "CC0 1.0",
+ "attribution": "None required",
+ "limitations": "Bob hair cards; baked GLB 12MB kept local, regenerate with pipeline",
+ "renderer_compatibility": "ModernGL rasterizer (baked GLB), Blender Cycles",
+ "files": [
+  "bake_export_human.py",
+  "variant_identity.json"
+ ],
+ "preview": "preview.jpg",
+ "animations": [
+  "walk (borrowed Human.rigAction)"
+ ],
+ "acquisition": "Regenerate from identity.json macro via MPFB2, borrow walk action, bake_export_human.py"
+}

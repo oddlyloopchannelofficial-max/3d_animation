@@ -1,0 +1,17 @@
+{
+ "id": "HUM-z_anatomy",
+ "name": "Z-Anatomy atlas (heart/lungs/ribcage verified)",
+ "category": "Human Anatomy",
+ "source": "https://github.com/Z-Anatomy/Models-of-human-anatomy",
+ "creator": "Z-Anatomy / BodyParts3D",
+ "license": "CC BY-SA 4.0 (inner ear CC BY-NC-SA - EXCLUDE from monetized video)",
+ "attribution": "'Z-Anatomy - The libre 3D atlas of anatomy - CC BY-SA 4.0' + BodyParts3D credit",
+ "limitations": "ShareAlike; meshes not committed to this repo; no skin shell; static atlas",
+ "renderer_compatibility": "Blender Cycles verified; rasterizer untested",
+ "files": [
+  "README.md"
+ ],
+ "preview": "preview.jpg",
+ "animations": [],
+ "acquisition": "Download Z-Anatomy.zip (86.7MB) from GitHub releases, keep local only"
+}

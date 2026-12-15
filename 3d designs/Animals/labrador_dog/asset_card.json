@@ -1,0 +1,25 @@
+{
+ "id": "ANI-labrador_dog",
+ "name": "Labrador dog, rigged, 28 animations",
+ "category": "Animals",
+ "source": "https://afk.ai/auto-rig/quadruped",
+ "creator": "kenchoo (via afk.ai)",
+ "license": "CC BY 4.0",
+ "attribution": "'Labrador Dog by kenchoo' credit required",
+ "limitations": "No fur (smooth coat); semi-realistic, below hero benchmark",
+ "renderer_compatibility": "ModernGL rasterizer + Blender, skinning verified",
+ "files": [
+  "afk_dog.glb"
+ ],
+ "preview": "preview.jpg",
+ "animations": [
+  "Walk",
+  "Trot",
+  "Run",
+  "Idle",
+  "Sit",
+  "Howl",
+  "+22 more"
+ ],
+ "acquisition": null
+}

@@ -1,0 +1,24 @@
+{
+ "id": "BIR-bird_afk",
+ "name": "Rigged bird, flap/glide/takeoff clips",
+ "category": "Birds",
+ "source": "https://afk.ai/auto-rig/quadruped (sample downloads)",
+ "creator": "afk.ai sample",
+ "license": "CC0",
+ "attribution": "None required",
+ "limitations": "Untextured white, 1797 verts - pipeline proof, not hero quality",
+ "renderer_compatibility": "Blender verified; rasterizer skinning expected",
+ "files": [
+  "afk_bird.glb"
+ ],
+ "preview": "preview.jpg",
+ "animations": [
+  "Flap",
+  "Glide",
+  "Take Off",
+  "Land",
+  "Hover",
+  "+13 more"
+ ],
+ "acquisition": null
+}

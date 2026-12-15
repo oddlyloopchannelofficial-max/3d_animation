@@ -1,0 +1,20 @@
+{
+ "id": "HUM-human_male_young",
+ "name": "Young adult male, walk rig (MPFB2)",
+ "category": "Humans",
+ "source": "MPFB2 + MakeHuman system assets (CC0)",
+ "creator": "MakeHuman community",
+ "license": "CC0 1.0",
+ "attribution": "None required",
+ "limitations": "Hair mesh-cap close-up; baked GLB 12MB kept local, regenerate with pipeline script",
+ "renderer_compatibility": "ModernGL rasterizer (baked GLB), Blender Cycles",
+ "files": [
+  "bake_export_human.py",
+  "build_character.py"
+ ],
+ "preview": "preview.jpg",
+ "animations": [
+  "walk (Human.rigAction)"
+ ],
+ "acquisition": "Build character in Blender/MPFB2, then bake_export_human.py <in.blend> <out.glb>"
+}
