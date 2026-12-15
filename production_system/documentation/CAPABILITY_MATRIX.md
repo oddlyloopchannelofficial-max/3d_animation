@@ -43,3 +43,10 @@ and production_system_v6/{human,anatomy,animals,rendering}.
    run validation test before any script depends on them.
 5. Commercial-use permission for Muse-generated video generally remains
    NOT VERIFIED (separate from asset licenses above).
+
+## Round-2 update (2026-12-15 evening)
+- VERIFIED WORKING: facial expressions, blink/gaze, viseme control, hand grip (caveats), character identity JSON, bird flap pipeline (low-poly), snake undulation, ant crawl + trex walk pipelines (low-poly), checkpoint/resume rendering, rasterizer skinning (dog/human pose).
+- PARTIALLY VERIFIED: rasterizer production quality (semi-realistic geometry, flat lighting; human materials broken pending baking), 120-min target (contended 1.3-2.0s/f vs 1.1 target; uncontended benchmark pending).
+- AVAILABLE BUT UNTESTED: audio-driven lip sync (Rhubarb route), anatomy in rasterizer.
+- REJECTED: fur shell texturing as implemented, baked Cycles ground lighting (no gain), free external compute routes.
+- REQUIRES MANUAL UPLOAD: hero wild animals/birds, Mixamo clips.

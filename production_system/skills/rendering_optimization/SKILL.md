@@ -48,20 +48,6 @@ are prohibitively slow — avoid.
 - Never duplicate/interpolate frames and call it native fps. Never
   silently downgrade spec; present measured alternatives for approval.
 
-## Cloud GPU fallback (approval required before any purchase)
-
-Modelled, not measured — small paid test (10–60 frames) required first;
-confirm Blender 5.2.5 support per provider.
-- DIY RTX 4090 rental: RunPod Community ~$0.34/h, vast.ai ~$0.47/h;
-  est. 3.3–5.8 GPU-h and ~$1–5 compute per 50 s/60 fps video at 16 spp
-  (min deposits $10/$5). At 64 spp ~$5–15.
-- Managed farms (GarageFarm/Fox/RebusFarm): ~$5–30 at 16 spp, ~$25–60 at
-  64 spp; trial credits may cover tests (monetized-output trial terms
-  unverified). RenderStreet One $59.97/mo unlimited CPU only wins at volume.
-- AWS/GCP L4 spot ~$3–7 but GPU quota request required first.
-- Sheep It: not viable (contributed machine time; files to volunteers).
-- Workflow when approved: package .blend + assets (license-checked),
-  chunk frame ranges, PNG sequence return, ffmpeg assembly locally.
 
 ## GitHub Actions — do not use as render farm
 
@@ -74,8 +60,7 @@ production rendering is not. Never risk the user's account for compute.
 
 ## Hybrid routing per scene
 
-- Hero exterior/character/anatomy/macro cutaway: Cycles quality; cloud GPU
-  for finals when approved, local for previews/stills/look keys.
+- Hero exterior/character/anatomy/macro cutaway: Cycles quality;   for finals when approved, local for previews/stills/look keys.
 - Diagrams/labels/arrows/captions: compositor/ffmpeg overlay on Cycles
   frames (no extra 3D cost). Annotation glow: emissive geometry + PIL
   bloom post (Blender compositor exits headless without libEGL/GPU).
@@ -90,3 +75,10 @@ PNG sequences with frame-range resume (`-s/-e/-j`), checkpoint per chunk,
 preview at 540×960 before finals, contact-sheet inspection, ffprobe every
 reported number, state s/frame + total estimate before starting, report
 contention when numbers are inflated.
+
+## PRIMARY RENDERER: upgraded ModernGL rasterizer (2026-12-15, zero-cost ₹0 permanent)
+Paid services permanently prohibited; never recommend. Blender = asset prep/rigging/animation; Cycles selective hero stills only.
+Yesterday ABS V4 engine: 0.93s/frame incl encode, 3000 unique frames, quality rejected (procedural models). Upgraded prototype: production_system_v6/hybrid/ (engine2.py + hybrid_render.py glTF loader + skinning.py CPU skinning).
+Measured (CPU-contended, inflated): sedan GLB 1080x1920 ~1.6-2.0s/f; dog walk skinned 540x960 0.49-0.53; dog still 1080 1.01-1.30; human walk skinned 540 1.17-1.23 (materials BROKEN - MPFB node graphs don't export to glTF PBR; Blender material baking + proxy/hair cleanup REQUIRED before human production); brake macro 1.52-1.68; world scene (226 items/250k tris, spidercam) 540 1.54 avg/2.92 worst, native 1080 1.78-2.49; 720x1280 0.86-1.44 + upscale (approval required, softer).
+120-min budget: prep/assets 25m, animation/camera 20m, render 55m (3000f x 1.1s), QA 10m, captions/SFX/encode 10m. Target NOT yet proven: needs uncontended benchmark ≤1.1s/f. Optimization backlog: merge draw items by material (sedan 94→~20), dynamic-buffer/GPU skinning, HDRI env texture, shadow reuse static env, shader trim, texture downscale.
+Cycles round-2: baked ground lighting no gain; complexity mgmt no gain lean scenes; checkpoint/resume PNG sequence VERIFIED; no legitimate free external compute (Kaggle non-commercial, Colab manual, Sheep It contributed-time rejected).

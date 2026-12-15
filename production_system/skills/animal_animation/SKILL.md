@@ -66,3 +66,11 @@ Specialized skill under the universal master skill
 - Extinct animals: scientific references, state reconstruction uncertainty.
 - Render economics apply (see rendering_optimization): preview 540×960
   low-spp, inspect frames, finals via optimized Cycles or approved cloud.
+
+## Round 2 validation (2026-12-15)
+- Bird flight: afk.ai CC0 bird (55 bones, 18 clips) flap VERIFIED pipeline; low-poly stylized, below benchmark hero quality.
+- Snake: procedural travelling-wave undulation + scale bump VERIFIED technique; smooth tube body, no head sculpt.
+- Insect: Gobkit CC0 LeafcutterAnt crawl VERIFIED pipeline, low-poly. Gobkit (gobkit.com) = CC0 source for ant/eagle/trex.
+- Dinosaur: Gobkit CC0 Trex walk VERIFIED pipeline, low-poly stylized.
+- Fur shell texturing REJECTED as implemented: flat clay, covers texture/eyes, 1.6-2.4x cost, worse than smooth coat. Production: texture/sheen coat; hair cards from manual downloads for benchmark fur.
+- Hero bird/reptile/insect/dinosaur/wild animals: REQUIRES MANUAL UPLOAD (Blendkit/Sketchfab free CC-BY) or detailed procedural modelling.

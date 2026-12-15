@@ -1,0 +1,22 @@
+{
+  "name": "variant_female_middleage",
+  "macro": {
+    "gender": 1.0,
+    "age": 0.62,
+    "muscle": 0.32,
+    "weight": 0.58,
+    "height": 0.42,
+    "proportions": 0.5,
+    "race": {
+      "asian": 0.0,
+      "caucasian": 0.55,
+      "african": 0.45
+    }
+  },
+  "skin": "skins/middleage_african_female/middleage_african_female.mhmat",
+  "hair": "hair/bob02/bob02.mhclo",
+  "clothes": [
+    "clothes/female_casualsuit02/female_casualsuit02.mhclo",
+    "clothes/shoes02/shoes02.mhclo"
+  ]
+}

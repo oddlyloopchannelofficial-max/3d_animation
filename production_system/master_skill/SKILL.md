@@ -229,10 +229,7 @@ Categories and primary routes:
 - Local full-length math: 50 s/60 fps = 3000 frames ≈ 33–116 h local.
   Same-day local production at benchmark quality is NOT feasible; do not
   pretend otherwise.
-- Cloud GPU fallback (requires user approval before any purchase):
-  DIY RTX 4090 rental est. ~$1–5 compute per 50 s/60 fps video at 16 spp
-  (modelled, not measured; min deposits apply; small paid test first).
-  Managed farms ~$5–30. See rendering_optimization for provider table.
+
 - REJECTED with measurements: Eevee software rasterizer 595.6 s/frame;
   three.js SwiftShader ~38–42 s/frame at below-benchmark quality;
   Filament INCOMPATIBLE (no GPU/Vulkan ICD); LuxCore parity-class,
@@ -274,3 +271,17 @@ lemo-opuscar, Rapier, pixelfx, Blender MCP workflow principles (GPL-3.0,
 principles only) reviewed 2026-12-14; tahseen-javed/zack-d-films-blender
 (no license — principles only, personal directives and DAZ parts excluded)
 and measured benchmark style research, 2026-12-15.
+
+## Multi-character world + continuous Spidercam (permanent, 2026-12-15)
+- Every script = complete 3D world: multiple humans/animals/birds/vehicles/buildings/environments as script requires. Never single-object restriction.
+- Continuous world-traversing Spidercam: spline path, subject-to-subject travel, wide→macro→internal reveal→return, speed ramping (fast transitions, slow at educational moments with slow-motion + yellow outline/arrow/label), seamless location transitions. No orbit-one-object, no teleport, no clipping.
+- Background characters/animals/vehicles/water/vegetation independently animated where story-relevant; no frozen backgrounds.
+- Priority: storytelling > continuous camera > multiple subjects > natural animation > slow-motion moments > colour/materials > educational accuracy > efficient rendering. Clean semi-realistic, not extreme photorealism.
+- Large-scene optimization: instancing, frustum culling, LOD, scene streaming, cached materials, baked lighting, selective visible rendering.
+- Production target: 50s, 1080x1920, native 60fps, ≤120min total, ₹0, upgraded ModernGL rasterizer primary (≤1.1s/frame target), Blender asset prep/rigging, Cycles selective only.
+
+## Zero-cost + two-hour routing (permanent, 2026-12-15)
+- Budget ₹0 permanent: no paid cloud/render farms/subscriptions/models/plugins/APIs/deposits; no personal hardware; never recommend paid alternatives.
+- Primary final renderer: upgraded ModernGL rasterizer (target ≤1.1s/frame, 3000f=55min render); Blender asset prep/rigging/animation; Cycles selective hero stills/thumbnails only.
+- 120-min workflow: script/storyboard 5m, assets/prep 15-25m, materials/env 10m, animation/camera 15-20m, preview QA 10m (540x960 mandatory before final), render 55m, SFX/captions/QA/delivery 10m. Re-render round breaks budget.
+- Human rasterizer production blocked on Blender material baking. Uncontended rasterizer benchmark still required to prove target.

@@ -97,3 +97,11 @@ but adaptations must be shared under CC BY-SA 4.0 with attribution:
   vena-cava meshes need deeper extraction or BodyParts3D.
 - Accuracy rule: label simplified educational representation as such;
   verify organ relationships against medical references before production.
+
+## Round 2 validation (2026-12-15)
+- Face packs CC0 (files.makehumancommunity.org/functional/): faceunits01 (52 ARKit), visemes01/02 (15 Meta visemes); install to MPFB user data. FaceService.load_targets adds 67 shape keys; expressions smile/surprise VERIFIED at 1080x1920. Child meshes (teeth/tongue) don't follow jaw.
+- Blink+gaze VERIFIED preview (eyeBlink keys + eye bone Z rotation). Reset face keys at script start (saved-blend contamination bug).
+- Lip sync: viseme control VERIFIED; audio-driven UNTESTED. Route: Rhubarb Lip Sync (MIT) WAV→cues A-H/X mapped to visemes; English recognizer, Tamil accuracy unknown. Blender Lip Sync addon not Blender 5.x compatible.
+- Hand grip VERIFIED with caveats: finger curl local X+, cup bone-parented to wrist, FK only, wrist tilt spills liquids, per-object curl tuning needed.
+- Identity: save macro dict + asset paths JSON per character; regenerates identical character. Variant (middle-age female) VERIFIED.
+- Rasterizer human: skinning pose correct but materials broken on glTF export — Blender material baking required (see rendering_optimization).
