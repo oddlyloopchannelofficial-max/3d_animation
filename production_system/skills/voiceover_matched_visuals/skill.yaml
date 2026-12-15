@@ -1,0 +1,22 @@
+name: voiceover_matched_visuals
+title: Voiceover Matched Visuals
+description: Produce style-locked visuals that match a voiceover word for word and join into one continuous file.
+category: Creation
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - runtime-child:1a37cac4-3879-5bde-831f-7821f25316d8
+  - runtime-child:30aa6409-90de-575b-8d5e-0140e83d65b0
+  - runtime-child:469c6f79-436d-5e14-a361-0afc292a81e2
+  - runtime-child:e764c6ef-5e9b-50ec-8ec5-555ade369aa3
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: Fewer user correction redos per ten second clip and no repeated clip ending or style drift across joins in the next video production window
+    window_days: 14
+  needs_review: false
+  rationale: Evidence from the 2026-12-05 NVIDIA production shows repeated correction cycles that a reusable method would prevent. The user corrected presenter style to relevant visuals only, corrected a calendar that swiped three times without changing date, corrected clip 2 for repeating the previous clip ending, corrected removal of all text to allowing meaningful text, corrected clip 20 for an unrelated foggy scene, and rejected clip 27 abstract metaphors twice before approving a literal version. The locked Style 6 look, three beats per ten seconds, color meaning and single combined file preference were only learned after several redos. Four terminal media.generate_video failures in the window also show generation needs a resume and check habit. No existing skill covers this method per skill_search for video generation voiceover visuals, media generate video clips and style locked video production. This skill codifies locking the look first, fixing three literal beats per clip, checking each clip, preserving continuity and delivering one combined file without storing user specific facts.
+  review_after: 2026-12-19T10:28:46.117411+00:00
+  reviewed_at: 2026-12-05T10:28:46.117411+00:00
+  run_id: sirun_5798c62480f648778660d3194183f52b

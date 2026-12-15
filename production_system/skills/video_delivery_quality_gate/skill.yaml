@@ -1,0 +1,20 @@
+name: video_delivery_quality_gate
+title: Video Delivery Quality Gate
+description: Gate a generated or code-rendered video on artistic quality and chat playability before delivery, alongside the production skill that made it.
+category: Creation
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:21d3dbd3-9a7c-4397-b18b-e27589746815
+  - message:0ebe68d3-d510-4051-b532-b299153b5a24
+  - message:e4304acf-653c-4dfd-be4f-1a5dd1623a00
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: No delivered video is rejected for primitive or insufficient artistic quality after passing internal QA, and no first delivery is a file the user cannot play in chat
+    window_days: 14
+  needs_review: false
+  rationale: In the 2026-12-13 to 2026-12-14 window two videos passed their technical specs and internal checks yet were rejected on artistic quality, first as primitive and software-demo-like and then as technically successful but insufficient in model detail, environment, mechanical visualization and pacing. A third delivery at the requested high bitrate produced a 143 MB file the user could not play, forcing a re-encode to about 48 MB after delivery. The existing production skills cover making the video and probing specs but carry no separate artistic pass or fail gate and no file size budget for chat delivery, so this skill adds only that gate and leaves production method to them.
+  review_after: 2026-12-28T22:39:00+05:30
+  reviewed_at: 2026-12-14T22:39:00+05:30
