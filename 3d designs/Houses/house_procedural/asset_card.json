@@ -1,0 +1,17 @@
+{
+ "id": "HOU-house_procedural",
+ "name": "House: pitched shingle roof, emissive windows, porch, chimney (3 colours)",
+ "category": "Houses",
+ "source": "Original procedural code (env_assets.py), PIL/numpy generated textures, no external assets",
+ "creator": "Muse production system",
+ "license": "Original - project use",
+ "attribution": "None required",
+ "limitations": "Single-storey cottage only; flat emissive window glass (no interior); ~306 tris",
+ "renderer_compatibility": "ModernGL rasterizer (production_system_v6/hybrid engine2+geometry); benchmark_world_v2 0.805s/frame avg 1080x1920",
+ "files": [
+  "env_assets.py"
+ ],
+ "preview": "preview.png",
+ "animations": [],
+ "acquisition": "from env_assets import make_house; make_house(variant 0/1/2), front faces +Z"
+}

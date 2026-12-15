@@ -318,5 +318,73 @@
    "dog Walk/Trot/Run"
   ],
   "acquisition": null
+ },
+ {
+  "id": "TRE-leaf_card_trees_procedural",
+  "name": "Leaf-card trees: broadleaf / tall / pine + bush (procedural)",
+  "category": "Trees and Plants",
+  "source": "Original procedural code (env_assets.py), PIL/numpy generated textures, no external assets",
+  "creator": "Muse production system",
+  "license": "Original - project use",
+  "attribution": "None required",
+  "limitations": "Stylized saturated foliage; pine tiers read as stacked discs at hero close-up; leaf cards alpha-tested, core casts shadow",
+  "renderer_compatibility": "ModernGL rasterizer (production_system_v6/hybrid engine2+geometry); benchmark_world_v2 0.805s/frame avg 1080x1920",
+  "files": [
+   "env_assets.py"
+  ],
+  "preview": "preview.png",
+  "animations": [],
+  "acquisition": "from env_assets import make_tree, make_bush; make_tree(variant 0/1/2, seed) -> list[(Mesh,Material)]"
+ },
+ {
+  "id": "HOU-house_procedural",
+  "name": "House: pitched shingle roof, emissive windows, porch, chimney (3 colours)",
+  "category": "Houses",
+  "source": "Original procedural code (env_assets.py), PIL/numpy generated textures, no external assets",
+  "creator": "Muse production system",
+  "license": "Original - project use",
+  "attribution": "None required",
+  "limitations": "Single-storey cottage only; flat emissive window glass (no interior); ~306 tris",
+  "renderer_compatibility": "ModernGL rasterizer (production_system_v6/hybrid engine2+geometry); benchmark_world_v2 0.805s/frame avg 1080x1920",
+  "files": [
+   "env_assets.py"
+  ],
+  "preview": "preview.png",
+  "animations": [],
+  "acquisition": "from env_assets import make_house; make_house(variant 0/1/2), front faces +Z"
+ },
+ {
+  "id": "MTN-mountain_procedural",
+  "name": "Displaced-ridge mountain, rock strata + snow cap (procedural)",
+  "category": "Mountains and Terrain",
+  "source": "Original procedural code (env_assets.py), PIL/numpy generated textures, no external assets",
+  "creator": "Muse production system",
+  "license": "Original - project use",
+  "attribution": "None required",
+  "limitations": "Faceted low-poly rock; backdrop distance only; ~384 tris",
+  "renderer_compatibility": "ModernGL rasterizer (production_system_v6/hybrid engine2+geometry); benchmark_world_v2 0.805s/frame avg 1080x1920",
+  "files": [
+   "env_assets.py"
+  ],
+  "preview": "preview.png",
+  "animations": [],
+  "acquisition": "from env_assets import make_mountain; make_mountain(seed, radius, height)"
+ },
+ {
+  "id": "ROD-road_grass_procedural",
+  "name": "Marked asphalt road + pavements + grass ground + street lamp (procedural)",
+  "category": "Roads and Infrastructure",
+  "source": "Original procedural code (env_assets.py), PIL/numpy generated textures, no external assets",
+  "creator": "Muse production system",
+  "license": "Original - project use",
+  "attribution": "None required",
+  "limitations": "Straight road along Z only; texture dashes/edge lines; lamp emissive head, no light cast",
+  "renderer_compatibility": "ModernGL rasterizer (production_system_v6/hybrid engine2+geometry); benchmark_world_v2 0.805s/frame avg 1080x1920",
+  "files": [
+   "env_assets.py"
+  ],
+  "preview": "preview.png",
+  "animations": [],
+  "acquisition": "from env_assets import ground_and_road, make_lamp, environment_items (full street scene)"
  }
 ]

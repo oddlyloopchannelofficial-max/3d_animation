@@ -21,5 +21,9 @@ Search here before modelling anything new. Reuse/customize first; save genuinely
 | COM-road_environment_v2 | Road environment: verges, vegetation, guardrail, hedge, trees | Complete Environments | Original + CC0 | environment.py, build_01_vehicle_v2.py |
 | MAT-polyhaven_road_set | sunny_country_road HDRI + asphalt_03 PBR set | Materials and Textures | CC0 | manifest only |
 | ANI-walk_cycles | Human + dog walk cycles (verified) | Animation Libraries | CC0 | animate_walk.py |
+| TRE-leaf_card_trees_procedural | Leaf-card trees: broadleaf / tall / pine + bush (procedural) | Trees and Plants | Original - project use | env_assets.py, preview.png |
+| HOU-house_procedural | House: pitched shingle roof, emissive windows, porch, chimney (3 colours) | Houses | Original - project use | env_assets.py, preview.png |
+| MTN-mountain_procedural | Displaced-ridge mountain, rock strata + snow cap (procedural) | Mountains and Terrain | Original - project use | env_assets.py, preview.png |
+| ROD-road_grass_procedural | Marked asphalt road + pavements + grass ground + street lamp (procedural) | Roads and Infrastructure | Original - project use | env_assets.py, preview.png |
 
 Rules: redistributable licenses only in-repo; CC BY-SA/non-commercial meshes stay local with manifest cards; attribution per asset_card.json.

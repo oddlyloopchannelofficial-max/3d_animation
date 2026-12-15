@@ -1,0 +1,17 @@
+{
+ "id": "MTN-mountain_procedural",
+ "name": "Displaced-ridge mountain, rock strata + snow cap (procedural)",
+ "category": "Mountains and Terrain",
+ "source": "Original procedural code (env_assets.py), PIL/numpy generated textures, no external assets",
+ "creator": "Muse production system",
+ "license": "Original - project use",
+ "attribution": "None required",
+ "limitations": "Faceted low-poly rock; backdrop distance only; ~384 tris",
+ "renderer_compatibility": "ModernGL rasterizer (production_system_v6/hybrid engine2+geometry); benchmark_world_v2 0.805s/frame avg 1080x1920",
+ "files": [
+  "env_assets.py"
+ ],
+ "preview": "preview.png",
+ "animations": [],
+ "acquisition": "from env_assets import make_mountain; make_mountain(seed, radius, height)"
+}

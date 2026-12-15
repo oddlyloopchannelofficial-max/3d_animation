@@ -285,3 +285,12 @@ and measured benchmark style research, 2026-12-15.
 - Primary final renderer: upgraded ModernGL rasterizer (target ≤1.1s/frame, 3000f=55min render); Blender asset prep/rigging/animation; Cycles selective hero stills/thumbnails only.
 - 120-min workflow: script/storyboard 5m, assets/prep 15-25m, materials/env 10m, animation/camera 15-20m, preview QA 10m (540x960 mandatory before final), render 55m, SFX/captions/QA/delivery 10m. Re-render round breaks budget.
 - Human rasterizer production blocked on Blender material baking. Uncontended rasterizer benchmark still required to prove target.
+
+## Production mode final (permanent, 2026-12-15)
+- Default spec: 45s, 1080x1920, native 60fps (2700 frames), ≤120min total, ₹0, no personal hardware, continuous Spidercam, multiple humans/animals/objects/environments, intelligent slow motion, semi-realistic.
+- Library-first: before every video search `3d designs/` library (INDEX.md/index.json), reuse/customize existing assets, preserve masters, save genuinely new reusable models with asset cards, update index.
+- Environment assets: procedural leaf-card trees, modular houses, displaced mountains, textured road/grass in hybrid/env_assets.py (benchmark world v2 0.805s/frame avg, 1.038 worst, uncontended — within 1.1 budget; v1 primitive env 0.615). No cone trees/box houses.
+- Yellow highlight = selective inverted-hull outline #FFD400 (outline.py, pixel mode), original material preserved, never tint. Sedan whole-vehicle: outline merged/large items only.
+- Sequential queue only: never render multiple heavy projects simultaneously on this VM (contention inflates frame times 2-4x).
+- Project metrics: record start/completion time, render duration, model reuse count, new models, quality corrections, token usage if accessible, in project QA report.
+- GitHub binary GLB upload NOT AVAILABLE via authorized routes (connector text-only, no gh auth, egress blocked); preserve manifests/source/restoration; binaries local in library.

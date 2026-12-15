@@ -561,6 +561,11 @@ class Renderer:
         ctx.disable(moderngl.BLEND)
         for it in opaque:
             self._draw_item(it, vp)
+        # additive hook (outline.py OutlinePass): after opaque depth is
+        # populated, before transparent blending.  Highlight tint untouched.
+        hook = getattr(self, "outline_hook", None)
+        if hook is not None:
+            hook(self, vp, cam_pos, fov)
         ctx.enable(moderngl.BLEND)
         for it in transparent:
             ctx.blend_func = (moderngl.SRC_ALPHA, moderngl.ONE) if it.additive else \

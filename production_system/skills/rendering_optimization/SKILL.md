@@ -82,3 +82,9 @@ Yesterday ABS V4 engine: 0.93s/frame incl encode, 3000 unique frames, quality re
 Measured (CPU-contended, inflated): sedan GLB 1080x1920 ~1.6-2.0s/f; dog walk skinned 540x960 0.49-0.53; dog still 1080 1.01-1.30; human walk skinned 540 1.17-1.23 (materials BROKEN - MPFB node graphs don't export to glTF PBR; Blender material baking + proxy/hair cleanup REQUIRED before human production); brake macro 1.52-1.68; world scene (226 items/250k tris, spidercam) 540 1.54 avg/2.92 worst, native 1080 1.78-2.49; 720x1280 0.86-1.44 + upscale (approval required, softer).
 120-min budget: prep/assets 25m, animation/camera 20m, render 55m (3000f x 1.1s), QA 10m, captions/SFX/encode 10m. Target NOT yet proven: needs uncontended benchmark ≤1.1s/f. Optimization backlog: merge draw items by material (sedan 94→~20), dynamic-buffer/GPU skinning, HDRI env texture, shadow reuse static env, shader trim, texture downscale.
 Cycles round-2: baked ground lighting no gain; complexity mgmt no gain lean scenes; checkpoint/resume PNG sequence VERIFIED; no legitimate free external compute (Kaggle non-commercial, Colab manual, Sheep It contributed-time rejected).
+
+## Final production config (2026-12-15)
+- World benchmark v2 (semi-realistic env): 0.805s/frame avg, 1.038 worst, 120f 1080x1920 uncontended, 171,728 tris. Preserve this config; fragment/texture overdraw is main cost — leaf cards 8/tree, 256px textures.
+- Outline pass cost: selective single component +7-51ms/frame; all outlined +74-104ms. Pixel mode width 6.
+- Sequential rendering only; parallel heavy renders invalidate benchmarks and slow production.
+- Record per-project metrics (times, reuse, new models, corrections, tokens if accessible).

@@ -1,0 +1,17 @@
+{
+ "id": "TRE-leaf_card_trees_procedural",
+ "name": "Leaf-card trees: broadleaf / tall / pine + bush (procedural)",
+ "category": "Trees and Plants",
+ "source": "Original procedural code (env_assets.py), PIL/numpy generated textures, no external assets",
+ "creator": "Muse production system",
+ "license": "Original - project use",
+ "attribution": "None required",
+ "limitations": "Stylized saturated foliage; pine tiers read as stacked discs at hero close-up; leaf cards alpha-tested, core casts shadow",
+ "renderer_compatibility": "ModernGL rasterizer (production_system_v6/hybrid engine2+geometry); benchmark_world_v2 0.805s/frame avg 1080x1920",
+ "files": [
+  "env_assets.py"
+ ],
+ "preview": "preview.png",
+ "animations": [],
+ "acquisition": "from env_assets import make_tree, make_bush; make_tree(variant 0/1/2, seed) -> list[(Mesh,Material)]"
+}

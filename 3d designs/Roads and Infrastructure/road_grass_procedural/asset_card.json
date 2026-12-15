@@ -1,0 +1,17 @@
+{
+ "id": "ROD-road_grass_procedural",
+ "name": "Marked asphalt road + pavements + grass ground + street lamp (procedural)",
+ "category": "Roads and Infrastructure",
+ "source": "Original procedural code (env_assets.py), PIL/numpy generated textures, no external assets",
+ "creator": "Muse production system",
+ "license": "Original - project use",
+ "attribution": "None required",
+ "limitations": "Straight road along Z only; texture dashes/edge lines; lamp emissive head, no light cast",
+ "renderer_compatibility": "ModernGL rasterizer (production_system_v6/hybrid engine2+geometry); benchmark_world_v2 0.805s/frame avg 1080x1920",
+ "files": [
+  "env_assets.py"
+ ],
+ "preview": "preview.png",
+ "animations": [],
+ "acquisition": "from env_assets import ground_and_road, make_lamp, environment_items (full street scene)"
+}
