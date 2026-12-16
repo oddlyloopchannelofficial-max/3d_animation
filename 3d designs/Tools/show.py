@@ -11,7 +11,12 @@ import engine2
 engine2.FRAG=engine2.FRAG.replace("max(dot(n, v), 0.0)", "clamp(dot(n, v), 0.0, 1.0)").replace("max(dot(h, v), 0.0)", "clamp(dot(h, v), 0.0, 1.0)")
 engine2.COMPOSITE_FRAG=engine2.COMPOSITE_FRAG.replace("pow(col, vec3", "pow(max(col, vec3(0.0)), vec3")
 def pose(s,materials,clip,t):
- return [Item(Mesh(p,n,u,i,'part'),materials[m],np.eye(4)) for p,n,u,i,m in s.pose(clip,t)]
+ result=[]
+ for p,n,u,i,m in s.pose(clip,t):
+  if s.g.materials[m].name=='Fitted textile':
+   u=u.copy();u[:,1]=1-u[:,1]
+  result.append(Item(Mesh(p,n,u,i,'part'),materials[m],np.eye(4)))
+ return result
 def ground_item():
  p=np.array([[-15,0,-15],[15,0,-15],[15,0,15],[-15,0,15]])
  return Item(Mesh(p,np.tile([0,1,0],(4,1)),p[:,::2],[0,2,1,0,3,2],"floor"),Material("#939898"),np.eye(4),cast_shadow=False)

@@ -1,0 +1,21 @@
+{
+  "inventory": 750,
+  "quality": {
+    "APPROVED_WITH_LIMITATIONS": 112,
+    "APPROVED_BACKGROUND": 350,
+    "REQUIRES_VISUAL_REVIEW": 280,
+    "REJECTED": 8
+  },
+  "blocked": {
+    "ANM_034": "Rebuild primate torso and joint hierarchy for climbing.",
+    "ANM_035": "Quadruped template does not capture gorilla shoulders, arms or knuckle contact.",
+    "ANM_036": "Primate anatomy and hand support are inadequate.",
+    "ANM_037": "Requires bipedal hopping, long hind feet and tail support.",
+    "ANM_045": "Shell and limb intersections require rebuilding.",
+    "CLO_015": "Drape reads as a towel rather than a broad shoulder wrap.",
+    "CLO_023": "Bib and straps need a continuous sewn structure.",
+    "BRD_013": "Train needs continuous feather vanes and a natural folded pose."
+  },
+  "technical": "700 Blender imports. 50 ZIP integrity checks. No hero sign-off.",
+  "scope": "Rest poses, sampled movement and staged Blender frames. No complete Muse playback or collision certification."
+}

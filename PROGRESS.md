@@ -24,3 +24,11 @@ Branch codex-v8-studio-01. The first 626 assets comprise 519 previously indexed 
 ## Resume
 
 Use the current branch tip and 3d designs/asset_index.json. Preserve existing files. Check the pending IDs in Tools/catalogue.json if present. Run Tools/ledger.py from 3d designs after Blender checks. Verify the branch after each ten new files and the final partial batch. The earlier interrupted MP4 is not a deliverable.
+
+## Verified recovery and expansion
+
+- 6e71d4e6 secured all 107 recovered files and reconciled 626 entries. Every recovered GLB was read back through GitHub and matched its Git blob SHA.
+- 9860ff49 reached 750 after twelve groups of ten and one group of four. Tools/catalogue.json lists the 124 added IDs and names.
+- 4405d634, 7af96289 and 23f87de3 updated 30 study meshes. All 124 expansion files matched their remote Git blob hashes after refinement.
+- 57d66e9b published proof sheets covering all 700 GLBs. Quality Reports/Review.json records the visual triage. Existing background and limited-use classifications are inherited, not new hero approvals.
+- SCENE.md documents the 45-second scene, its tested offline checks and the missing Muse runtime. The nine Cycles previews are composition checks only. The MP4 is pending.
