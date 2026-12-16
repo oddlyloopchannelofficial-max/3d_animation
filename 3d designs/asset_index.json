@@ -2084,6 +2084,1856 @@
   "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
  },
  {
+  "id": "FUR_001_Bistro",
+  "name": "FUR 001 Bistro",
+  "category": "Furniture",
+  "path": "Furniture/FUR_001_Bistro.glb",
+  "format": "GLB",
+  "size": 125428,
+  "sha256": "27f2f4c90a98f45501b0b9d19c239074714f0da56fe23a68217a5aa1eaf870de",
+  "vertices": 984,
+  "triangles": 1600,
+  "materials": 6,
+  "textures": 6,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -0.35499998927116394,
+    0.0,
+    -0.35499998927116394
+   ],
+   [
+    0.35499998927116394,
+    0.7400000095367432,
+    0.35499998927116394
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/joinery.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Furniture.jpg",
+  "limitations": "Static furniture. Joined by material. Doors and drawers are fixed.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "FUR_002_Tea_table",
+  "name": "FUR 002 Tea table",
+  "category": "Furniture",
+  "path": "Furniture/FUR_002_Tea_table.glb",
+  "format": "GLB",
+  "size": 138144,
+  "sha256": "d1e75ee319ad0c26eb4de196483fa61fa39e520be381d37632a7fd7e7da49ddb",
+  "vertices": 1271,
+  "triangles": 2160,
+  "materials": 6,
+  "textures": 6,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -0.33000001311302185,
+    0.0,
+    -0.33000001311302185
+   ],
+   [
+    0.33000001311302185,
+    0.46000000834465027,
+    0.33000001311302185
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/joinery.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Furniture.jpg",
+  "limitations": "Static furniture. Joined by material. Doors and drawers are fixed.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "FUR_003_Banquet",
+  "name": "FUR 003 Banquet",
+  "category": "Furniture",
+  "path": "Furniture/FUR_003_Banquet.glb",
+  "format": "GLB",
+  "size": 194072,
+  "sha256": "2419e6d05f9aefece7ebbd92c203423ca72829f296a98473b35e053cc3df5230",
+  "vertices": 2612,
+  "triangles": 4380,
+  "materials": 6,
+  "textures": 6,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -1.3477979898452759,
+    0.0,
+    -0.5227979421615601
+   ],
+   [
+    1.3477979898452759,
+    0.7677979469299316,
+    0.5227979421615601
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/joinery.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Furniture.jpg",
+  "limitations": "Static furniture. Joined by material. Doors and drawers are fixed.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "FUR_004_Hall_console",
+  "name": "FUR 004 Hall console",
+  "category": "Furniture",
+  "path": "Furniture/FUR_004_Hall_console.glb",
+  "format": "GLB",
+  "size": 121752,
+  "sha256": "75b81f1a90bb54993932690d718bc4b8b13fb52e2be3429da30fca5b945144cf",
+  "vertices": 960,
+  "triangles": 1080,
+  "materials": 6,
+  "textures": 6,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -0.6927979588508606,
+    0.0007340136799030006,
+    -0.18779796361923218
+   ],
+   [
+    0.6927979588508606,
+    0.8077979683876038,
+    0.18779796361923218
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/joinery.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Furniture.jpg",
+  "limitations": "Static furniture. Joined by material. Doors and drawers are fixed.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "FUR_005_Worktable",
+  "name": "FUR 005 Worktable",
+  "category": "Furniture",
+  "path": "Furniture/FUR_005_Worktable.glb",
+  "format": "GLB",
+  "size": 126396,
+  "sha256": "d03677bdd493be1f43f3d5f890b1f0f6ca880f0924a7dd1184718f4e1baec762",
+  "vertices": 1056,
+  "triangles": 1188,
+  "materials": 6,
+  "textures": 6,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -0.8977979421615601,
+    0.0007340136799030006,
+    -0.40279796719551086
+   ],
+   [
+    0.8977979421615601,
+    0.8577979803085327,
+    0.40279796719551086
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/joinery.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Furniture.jpg",
+  "limitations": "Static furniture. Joined by material. Doors and drawers are fixed.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "FUR_006_Coffee_table",
+  "name": "FUR 006 Coffee table",
+  "category": "Furniture",
+  "path": "Furniture/FUR_006_Coffee_table.glb",
+  "format": "GLB",
+  "size": 121072,
+  "sha256": "34e6787a28898ec37e1f09fafec0df2d8e18be9705a4a76f95ce14fb3b4523b8",
+  "vertices": 960,
+  "triangles": 1080,
+  "materials": 6,
+  "textures": 6,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -0.5677979588508606,
+    0.0007340136799030006,
+    -0.30779796838760376
+   ],
+   [
+    0.5677979588508606,
+    0.3877979516983032,
+    0.30779796838760376
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/joinery.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Furniture.jpg",
+  "limitations": "Static furniture. Joined by material. Doors and drawers are fixed.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "FUR_007_Lamp_stand",
+  "name": "FUR 007 Lamp stand",
+  "category": "Furniture",
+  "path": "Furniture/FUR_007_Lamp_stand.glb",
+  "format": "GLB",
+  "size": 155604,
+  "sha256": "0cb7e4bd9ab048f5fa82e6a55033519b337e273e423b9428a5fd2b539d00c140",
+  "vertices": 1722,
+  "triangles": 2800,
+  "materials": 6,
+  "textures": 6,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -0.23499999940395355,
+    0.0,
+    -0.23499999940395355
+   ],
+   [
+    0.23499999940395355,
+    0.6299999952316284,
+    0.23499999940395355
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/joinery.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Furniture.jpg",
+  "limitations": "Static furniture. Joined by material. Doors and drawers are fixed.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "FUR_008_Writers_desk",
+  "name": "FUR 008 Writers desk",
+  "category": "Furniture",
+  "path": "Furniture/FUR_008_Writers_desk.glb",
+  "format": "GLB",
+  "size": 143244,
+  "sha256": "45624725ae95605d44eaf4662a42dd8e69b445ae760957536a7d875b84f4522d",
+  "vertices": 1464,
+  "triangles": 2140,
+  "materials": 6,
+  "textures": 6,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -0.6127979755401611,
+    0.0,
+    -0.30779796838760376
+   ],
+   [
+    0.6127979755401611,
+    0.747797966003418,
+    0.30779796838760376
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/joinery.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Furniture.jpg",
+  "limitations": "Static furniture. Joined by material. Doors and drawers are fixed.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "FUR_009_Farm_table",
+  "name": "FUR 009 Farm table",
+  "category": "Furniture",
+  "path": "Furniture/FUR_009_Farm_table.glb",
+  "format": "GLB",
+  "size": 128768,
+  "sha256": "4303aa3d5fa52eacfe632ddbafdb8c41c367b33bf39a381f8cc5474cb083a636",
+  "vertices": 1152,
+  "triangles": 1296,
+  "materials": 6,
+  "textures": 6,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -1.087797999382019,
+    0.0007340136799030006,
+    -0.4677979648113251
+   ],
+   [
+    1.087797999382019,
+    0.7577979564666748,
+    0.4677979648113251
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/joinery.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Furniture.jpg",
+  "limitations": "Static furniture. Joined by material. Doors and drawers are fixed.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "FUR_010_Dining_round",
+  "name": "FUR 010 Dining round",
+  "category": "Furniture",
+  "path": "Furniture/FUR_010_Dining_round.glb",
+  "format": "GLB",
+  "size": 138084,
+  "sha256": "167fd409b76c43c2d35cd7ac7ec11641cfbd4027fb3098d125329e10a52a1e78",
+  "vertices": 1271,
+  "triangles": 2160,
+  "materials": 6,
+  "textures": 6,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -0.6150000095367432,
+    0.0,
+    -0.6150000095367432
+   ],
+   [
+    0.6150000095367432,
+    0.75,
+    0.6150000095367432
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/joinery.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Furniture.jpg",
+  "limitations": "Static furniture. Joined by material. Doors and drawers are fixed.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "FUR_011_Piano_bench",
+  "name": "FUR 011 Piano bench",
+  "category": "Furniture",
+  "path": "Furniture/FUR_011_Piano_bench.glb",
+  "format": "GLB",
+  "size": 194764,
+  "sha256": "8d40baced861081c31af513c9f31c816a156456ed886f1e028277e4a31d0ac1e",
+  "vertices": 2612,
+  "triangles": 4380,
+  "materials": 6,
+  "textures": 6,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -0.42779797315597534,
+    0.0,
+    -0.17779795825481415
+   ],
+   [
+    0.42779797315597534,
+    0.48779794573783875,
+    0.17779795825481415
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/joinery.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Furniture.jpg",
+  "limitations": "Static furniture. Joined by material. Doors and drawers are fixed.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "FUR_012_Low_stool",
+  "name": "FUR 012 Low stool",
+  "category": "Furniture",
+  "path": "Furniture/FUR_012_Low_stool.glb",
+  "format": "GLB",
+  "size": 143028,
+  "sha256": "e0be559fd009b251672bbf863b376643a153e3dd783834e7ca58f509b374495d",
+  "vertices": 1464,
+  "triangles": 2140,
+  "materials": 6,
+  "textures": 6,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -0.15779796242713928,
+    0.0,
+    -0.15779796242713928
+   ],
+   [
+    0.15779796242713928,
+    0.3177979588508606,
+    0.15779796242713928
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/joinery.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Furniture.jpg",
+  "limitations": "Static furniture. Joined by material. Doors and drawers are fixed.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "FUR_013_Bar_stool",
+  "name": "FUR 013 Bar stool",
+  "category": "Furniture",
+  "path": "Furniture/FUR_013_Bar_stool.glb",
+  "format": "GLB",
+  "size": 125916,
+  "sha256": "50e66dc9415ff274fd6374d2982a4a78e5b632912056bda6a6a2ea6124d056cd",
+  "vertices": 984,
+  "triangles": 1600,
+  "materials": 6,
+  "textures": 6,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -0.20999999344348907,
+    0.0,
+    -0.20999999344348907
+   ],
+   [
+    0.20999999344348907,
+    0.7799999713897705,
+    0.20999999344348907
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/joinery.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Furniture.jpg",
+  "limitations": "Static furniture. Joined by material. Doors and drawers are fixed.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "FUR_014_Long_bench",
+  "name": "FUR 014 Long bench",
+  "category": "Furniture",
+  "path": "Furniture/FUR_014_Long_bench.glb",
+  "format": "GLB",
+  "size": 128696,
+  "sha256": "5b0c42f4303654cf888db01b0549511a777da8f84a8ec541db079889fa11184c",
+  "vertices": 1152,
+  "triangles": 1296,
+  "materials": 6,
+  "textures": 6,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -0.9427979588508606,
+    0.0007340136799030006,
+    -0.21279795467853546
+   ],
+   [
+    0.9427979588508606,
+    0.4677979648113251,
+    0.21279795467853546
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/joinery.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Furniture.jpg",
+  "limitations": "Static furniture. Joined by material. Doors and drawers are fixed.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "FUR_015_Spindle_chair",
+  "name": "FUR 015 Spindle chair",
+  "category": "Furniture",
+  "path": "Furniture/FUR_015_Spindle_chair.glb",
+  "format": "GLB",
+  "size": 266708,
+  "sha256": "02fb84589bc59f4ebe50d05e1f9e0fd6a0122819f0f7df9f064c0ecf58930cd3",
+  "vertices": 4376,
+  "triangles": 7104,
+  "materials": 6,
+  "textures": 6,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -0.2527979612350464,
+    0.0,
+    -0.2527979612350464
+   ],
+   [
+    0.2527979612350464,
+    0.9800000190734863,
+    0.2527979612350464
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/joinery.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Furniture.jpg",
+  "limitations": "Static furniture. Joined by material. Doors and drawers are fixed.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "FUR_016_Reading_chair",
+  "name": "FUR 016 Reading chair",
+  "category": "Furniture",
+  "path": "Furniture/FUR_016_Reading_chair.glb",
+  "format": "GLB",
+  "size": 175156,
+  "sha256": "599c6b999a22064d3e1f2454cb37d4ac222b284fa782156d575d2bfa9c538f88",
+  "vertices": 2232,
+  "triangles": 3004,
+  "materials": 6,
+  "textures": 6,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -0.3427979648113251,
+    0.0,
+    -0.33779796957969666
+   ],
+   [
+    0.3427979648113251,
+    1.0438953638076782,
+    0.3405296802520752
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/joinery.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Furniture.jpg",
+  "limitations": "Static furniture. Joined by material. Doors and drawers are fixed.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "FUR_017_Dining_chair",
+  "name": "FUR 017 Dining chair",
+  "category": "Furniture",
+  "path": "Furniture/FUR_017_Dining_chair.glb",
+  "format": "GLB",
+  "size": 162476,
+  "sha256": "8bded86c839ccbb1157d760582ff74c0c1798e84ff13fda327b73a402f72b35c",
+  "vertices": 1944,
+  "triangles": 2680,
+  "materials": 6,
+  "textures": 6,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -0.24279795587062836,
+    0.0,
+    -0.2577979564666748
+   ],
+   [
+    0.24279795587062836,
+    0.9492659568786621,
+    0.2577979564666748
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/joinery.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Furniture.jpg",
+  "limitations": "Static furniture. Joined by material. Doors and drawers are fixed.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "FUR_018_Side_chair",
+  "name": "FUR 018 Side chair",
+  "category": "Furniture",
+  "path": "Furniture/FUR_018_Side_chair.glb",
+  "format": "GLB",
+  "size": 154880,
+  "sha256": "a79f8a7560f30756f946e0d7794fd645ed4f980cc5c05c6fcca4f61ae51e619e",
+  "vertices": 1752,
+  "triangles": 2464,
+  "materials": 6,
+  "textures": 6,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -0.21779796481132507,
+    0.0,
+    -0.24279795587062836
+   ],
+   [
+    0.21779796481132507,
+    0.849265992641449,
+    0.24279795587062836
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/joinery.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Furniture.jpg",
+  "limitations": "Static furniture. Joined by material. Doors and drawers are fixed.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "FUR_019_Carver",
+  "name": "FUR 019 Carver",
+  "category": "Furniture",
+  "path": "Furniture/FUR_019_Carver.glb",
+  "format": "GLB",
+  "size": 295824,
+  "sha256": "e5c452ea6a04896f3a06766f56698e340c55c7ac5939daa51ff1a3b751238479",
+  "vertices": 5102,
+  "triangles": 8044,
+  "materials": 6,
+  "textures": 6,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -0.30779796838760376,
+    0.0,
+    -0.2827979624271393
+   ],
+   [
+    0.30779796838760376,
+    0.9399999976158142,
+    0.2855296730995178
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/joinery.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Furniture.jpg",
+  "limitations": "Static furniture. Joined by material. Doors and drawers are fixed.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "FUR_020_Desk_chair",
+  "name": "FUR 020 Desk chair",
+  "category": "Furniture",
+  "path": "Furniture/FUR_020_Desk_chair.glb",
+  "format": "GLB",
+  "size": 159868,
+  "sha256": "079c964229afc606abea83d48b7064b4fe483da875d6681939a412055a984905",
+  "vertices": 1848,
+  "triangles": 2572,
+  "materials": 6,
+  "textures": 6,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -0.27279797196388245,
+    0.0,
+    -0.26779794692993164
+   ],
+   [
+    0.27279797196388245,
+    0.8838953375816345,
+    0.2705296576023102
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/joinery.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Furniture.jpg",
+  "limitations": "Static furniture. Joined by material. Doors and drawers are fixed.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "FUR_021_Settee",
+  "name": "FUR 021 Settee",
+  "category": "Furniture",
+  "path": "Furniture/FUR_021_Settee.glb",
+  "format": "GLB",
+  "size": 378272,
+  "sha256": "39b2058f2e20b8f4abb63a37084cd38d945c04360e959368129af578ae290c3f",
+  "vertices": 7070,
+  "triangles": 11244,
+  "materials": 6,
+  "textures": 6,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -0.7277979850769043,
+    0.0,
+    -0.30279797315597534
+   ],
+   [
+    0.7277979850769043,
+    0.9700000286102295,
+    0.3055296838283539
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/joinery.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Furniture.jpg",
+  "limitations": "Static furniture. Joined by material. Doors and drawers are fixed.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "FUR_022_Hall_bench",
+  "name": "FUR 022 Hall bench",
+  "category": "Furniture",
+  "path": "Furniture/FUR_022_Hall_bench.glb",
+  "format": "GLB",
+  "size": 163056,
+  "sha256": "57fa905703e05e3622b1e8fcb31b4bb58fa6d9b1d5d59c479a6bb8a35317d622",
+  "vertices": 1944,
+  "triangles": 2680,
+  "materials": 6,
+  "textures": 6,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -0.8777979612350464,
+    0.0,
+    -0.26779794692993164
+   ],
+   [
+    0.8777979612350464,
+    0.9392659664154053,
+    0.26779794692993164
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/joinery.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Furniture.jpg",
+  "limitations": "Static furniture. Joined by material. Doors and drawers are fixed.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "FUR_023_Choir_bench",
+  "name": "FUR 023 Choir bench",
+  "category": "Furniture",
+  "path": "Furniture/FUR_023_Choir_bench.glb",
+  "format": "GLB",
+  "size": 154928,
+  "sha256": "7e8da19b7cefa2864a571b7326acd08ad2daf833c09a811d5cc2e291a84fdc75",
+  "vertices": 1752,
+  "triangles": 2464,
+  "materials": 6,
+  "textures": 6,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -1.1177979707717896,
+    0.0,
+    -0.24279795587062836
+   ],
+   [
+    1.1177979707717896,
+    0.9092659950256348,
+    0.24279795587062836
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/joinery.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Furniture.jpg",
+  "limitations": "Static furniture. Joined by material. Doors and drawers are fixed.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "FUR_024_Bookcase",
+  "name": "FUR 024 Bookcase",
+  "category": "Furniture",
+  "path": "Furniture/FUR_024_Bookcase.glb",
+  "format": "GLB",
+  "size": 159648,
+  "sha256": "4ecf0c9be01296c38cdc9af5795288854309aa5e3dd7974a408fca166b01ad21",
+  "vertices": 1848,
+  "triangles": 2572,
+  "materials": 6,
+  "textures": 6,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -0.473348468542099,
+    0.0,
+    -0.17934846878051758
+   ],
+   [
+    0.473348468542099,
+    1.9092659950256348,
+    0.17934846878051758
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/joinery.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Furniture.jpg",
+  "limitations": "Static furniture. Joined by material. Doors and drawers are fixed.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "FUR_025_Display_cubes",
+  "name": "FUR 025 Display cubes",
+  "category": "Furniture",
+  "path": "Furniture/FUR_025_Display_cubes.glb",
+  "format": "GLB",
+  "size": 211868,
+  "sha256": "29e72c4f920fa9dc388470beefd7d02af10806008dc2d7a8d459e98bd68ab463",
+  "vertices": 3192,
+  "triangles": 4084,
+  "materials": 6,
+  "textures": 6,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -0.6833484768867493,
+    0.0,
+    -0.19934846460819244
+   ],
+   [
+    0.6833484768867493,
+    1.3792660236358643,
+    0.19934846460819244
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/joinery.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Furniture.jpg",
+  "limitations": "Static furniture. Joined by material. Doors and drawers are fixed.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "FUR_026_Library_wall",
+  "name": "FUR 026 Library wall",
+  "category": "Furniture",
+  "path": "Furniture/FUR_026_Library_wall.glb",
+  "format": "GLB",
+  "size": 214996,
+  "sha256": "89573c09bfc72f1580c5bf25f569ffc1b015b11fede97488b0fc2de232826b96",
+  "vertices": 3288,
+  "triangles": 4192,
+  "materials": 6,
+  "textures": 6,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -1.2233484983444214,
+    0.0,
+    -0.1893484741449356
+   ],
+   [
+    1.2233484983444214,
+    2.149266004562378,
+    0.1893484741449356
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/joinery.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Furniture.jpg",
+  "limitations": "Static furniture. Joined by material. Doors and drawers are fixed.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "FUR_027_Shoe_rack",
+  "name": "FUR 027 Shoe rack",
+  "category": "Furniture",
+  "path": "Furniture/FUR_027_Shoe_rack.glb",
+  "format": "GLB",
+  "size": 152328,
+  "sha256": "bef40cfb028babf6929a4f86097b14c481d21ed248c63315c34473fcc17833d7",
+  "vertices": 1656,
+  "triangles": 2356,
+  "materials": 6,
+  "textures": 6,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -0.4383484721183777,
+    0.0,
+    -0.2143484652042389
+   ],
+   [
+    0.4383484721183777,
+    0.5892660021781921,
+    0.2143484652042389
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/joinery.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Furniture.jpg",
+  "limitations": "Static furniture. Joined by material. Doors and drawers are fixed.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "FUR_028_Vinyl_shelf",
+  "name": "FUR 028 Vinyl shelf",
+  "category": "Furniture",
+  "path": "Furniture/FUR_028_Vinyl_shelf.glb",
+  "format": "GLB",
+  "size": 182036,
+  "sha256": "80eed8cc7225f1e94d9db2f92cfa9167994861b6453682897ed521c81f5c7efe",
+  "vertices": 2424,
+  "triangles": 3220,
+  "materials": 6,
+  "textures": 6,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -0.7333484888076782,
+    0.0,
+    -0.2143484652042389
+   ],
+   [
+    0.7333484888076782,
+    0.8292660117149353,
+    0.2143484652042389
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/joinery.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Furniture.jpg",
+  "limitations": "Static furniture. Joined by material. Doors and drawers are fixed.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "FUR_029_Wardrobe",
+  "name": "FUR 029 Wardrobe",
+  "category": "Furniture",
+  "path": "Furniture/FUR_029_Wardrobe.glb",
+  "format": "GLB",
+  "size": 174160,
+  "sha256": "669b7eb4103334c6060e63521094dca1a1c48abd2a785567ca5748d9b9bcead6",
+  "vertices": 2232,
+  "triangles": 3004,
+  "materials": 6,
+  "textures": 6,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -0.6283484697341919,
+    0.0,
+    -0.3143484592437744
+   ],
+   [
+    0.6283484697341919,
+    2.009265899658203,
+    0.385265976190567
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/joinery.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Furniture.jpg",
+  "limitations": "Static furniture. Joined by material. Doors and drawers are fixed.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "FUR_030_Linen_press",
+  "name": "FUR 030 Linen press",
+  "category": "Furniture",
+  "path": "Furniture/FUR_030_Linen_press.glb",
+  "format": "GLB",
+  "size": 185532,
+  "sha256": "e806da636b47d731c4a818b45adc738b3cc7c506d3bba9d7d805f89eb3036da5",
+  "vertices": 2520,
+  "triangles": 3328,
+  "materials": 6,
+  "textures": 6,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -0.4083484709262848,
+    0.0,
+    -0.25934848189353943
+   ],
+   [
+    0.4083484709262848,
+    1.709265947341919,
+    0.33026599884033203
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/joinery.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Furniture.jpg",
+  "limitations": "Static furniture. Joined by material. Doors and drawers are fixed.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "FUR_031_Bedside",
+  "name": "FUR 031 Bedside",
+  "category": "Furniture",
+  "path": "Furniture/FUR_031_Bedside.glb",
+  "format": "GLB",
+  "size": 170564,
+  "sha256": "a576d5c9b93fffd860c66a25ec9fc4143b141ab3b64fa9d0861eb254721d61a9",
+  "vertices": 2136,
+  "triangles": 2896,
+  "materials": 6,
+  "textures": 6,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -0.27834847569465637,
+    0.0,
+    -0.23434847593307495
+   ],
+   [
+    0.27834847569465637,
+    0.5592659711837769,
+    0.30526599287986755
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/joinery.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Furniture.jpg",
+  "limitations": "Static furniture. Joined by material. Doors and drawers are fixed.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "FUR_032_Dresser",
+  "name": "FUR 032 Dresser",
+  "category": "Furniture",
+  "path": "Furniture/FUR_032_Dresser.glb",
+  "format": "GLB",
+  "size": 234068,
+  "sha256": "a75e561b6e4ee844ab61a9562c5b53a873e44f913a1aadcb302f2a52e9b1a365",
+  "vertices": 3768,
+  "triangles": 4732,
+  "materials": 6,
+  "textures": 6,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -0.7283484935760498,
+    0.0,
+    -0.2743484675884247
+   ],
+   [
+    0.7283484935760498,
+    0.9192659854888916,
+    0.3452659845352173
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/joinery.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Furniture.jpg",
+  "limitations": "Static furniture. Joined by material. Doors and drawers are fixed.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "FUR_033_Sideboard",
+  "name": "FUR 033 Sideboard",
+  "category": "Furniture",
+  "path": "Furniture/FUR_033_Sideboard.glb",
+  "format": "GLB",
+  "size": 211816,
+  "sha256": "014a388adaafed2aab91c07e6703fa480291cd8984e984c06665d1de3c4e99f8",
+  "vertices": 3192,
+  "triangles": 4084,
+  "materials": 6,
+  "textures": 6,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -0.9133484959602356,
+    0.0,
+    -0.25934848189353943
+   ],
+   [
+    0.9133484959602356,
+    0.8392660021781921,
+    0.33026599884033203
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/joinery.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Furniture.jpg",
+  "limitations": "Static furniture. Joined by material. Doors and drawers are fixed.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "FUR_034_Apothecary_chest",
+  "name": "FUR 034 Apothecary chest",
+  "category": "Furniture",
+  "path": "Furniture/FUR_034_Apothecary_chest.glb",
+  "format": "GLB",
+  "size": 527160,
+  "sha256": "f04eeaf9bc1299a8becdd3e59ea044c78032d60d19f676b3e84fd0303bc96d7e",
+  "vertices": 11352,
+  "triangles": 13264,
+  "materials": 6,
+  "textures": 6,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -0.6833484768867493,
+    0.0,
+    -0.2143484652042389
+   ],
+   [
+    0.6833484768867493,
+    1.1192660331726074,
+    0.2852659821510315
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/joinery.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Furniture.jpg",
+  "limitations": "Static furniture. Joined by material. Doors and drawers are fixed.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "FUR_035_Kitchen_hutch",
+  "name": "FUR 035 Kitchen hutch",
+  "category": "Furniture",
+  "path": "Furniture/FUR_035_Kitchen_hutch.glb",
+  "format": "GLB",
+  "size": 256932,
+  "sha256": "57c9234b7f041b01031fcf7c218e410ea6e7d161ed7dec3c70bc8ebd1ef0f618",
+  "vertices": 4344,
+  "triangles": 5380,
+  "materials": 6,
+  "textures": 6,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -0.7433484792709351,
+    0.0,
+    -0.25934848189353943
+   ],
+   [
+    0.7433484792709351,
+    2.139266014099121,
+    0.33026599884033203
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/joinery.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Furniture.jpg",
+  "limitations": "Static furniture. Joined by material. Doors and drawers are fixed.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "FUR_036_Media_console",
+  "name": "FUR 036 Media console",
+  "category": "Furniture",
+  "path": "Furniture/FUR_036_Media_console.glb",
+  "format": "GLB",
+  "size": 192692,
+  "sha256": "702cc42840f929b8559836f18bf2d38d0d35c7480711a6f7cbffef2e0c1a0502",
+  "vertices": 2712,
+  "triangles": 3544,
+  "materials": 6,
+  "textures": 6,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -0.8583484888076782,
+    0.0,
+    -0.2493484765291214
+   ],
+   [
+    0.8583484888076782,
+    0.5292659997940063,
+    0.3202659785747528
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/joinery.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Furniture.jpg",
+  "limitations": "Static furniture. Joined by material. Doors and drawers are fixed.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "FUR_037_Pantry",
+  "name": "FUR 037 Pantry",
+  "category": "Furniture",
+  "path": "Furniture/FUR_037_Pantry.glb",
+  "format": "GLB",
+  "size": 181728,
+  "sha256": "774e3a0ef400b928b6faf4f10225d6375c87d792f683f235d4d5d46610f9b9e3",
+  "vertices": 2424,
+  "triangles": 3220,
+  "materials": 6,
+  "textures": 6,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -0.3833484649658203,
+    0.0,
+    -0.25934848189353943
+   ],
+   [
+    0.3833484649658203,
+    2.089266061782837,
+    0.33026599884033203
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/joinery.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Furniture.jpg",
+  "limitations": "Static furniture. Joined by material. Doors and drawers are fixed.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "FUR_038_Club_chair",
+  "name": "FUR 038 Club chair",
+  "category": "Furniture",
+  "path": "Furniture/FUR_038_Club_chair.glb",
+  "format": "GLB",
+  "size": 147812,
+  "sha256": "9aee887c5f8831a4ad821c910aa14cb51286c3c6378089cd5bf704471f6cf0fa",
+  "vertices": 1560,
+  "triangles": 2248,
+  "materials": 6,
+  "textures": 6,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -0.44933825731277466,
+    0.0,
+    -0.5139319896697998
+   ],
+   [
+    0.44933825731277466,
+    0.9129838943481445,
+    0.5173382759094238
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/joinery.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Furniture.jpg",
+  "limitations": "Static furniture. Joined by material. Doors and drawers are fixed.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "FUR_039_Loveseat",
+  "name": "FUR 039 Loveseat",
+  "category": "Furniture",
+  "path": "Furniture/FUR_039_Loveseat.glb",
+  "format": "GLB",
+  "size": 156440,
+  "sha256": "e83d29181e8080ed99bef74dd1b997d6cf6ccdb0cebe7396fb311c1654331a78",
+  "vertices": 1752,
+  "triangles": 2464,
+  "materials": 6,
+  "textures": 6,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -0.8143382668495178,
+    0.0,
+    -0.453931987285614
+   ],
+   [
+    0.8143382668495178,
+    0.9129838943481445,
+    0.45733827352523804
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/joinery.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Furniture.jpg",
+  "limitations": "Static furniture. Joined by material. Doors and drawers are fixed.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "FUR_040_Three_seater",
+  "name": "FUR 040 Three seater",
+  "category": "Furniture",
+  "path": "Furniture/FUR_040_Three_seater.glb",
+  "format": "GLB",
+  "size": 163188,
+  "sha256": "ffbb02fa22885cf69a9ebe8aa4f551b884a2097a7ed0f6fd3bbd36a01e242895",
+  "vertices": 1944,
+  "triangles": 2680,
+  "materials": 6,
+  "textures": 6,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -1.10433828830719,
+    0.0,
+    -0.4789319932460785
+   ],
+   [
+    1.10433828830719,
+    0.9129838943481445,
+    0.4823382496833801
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/joinery.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Furniture.jpg",
+  "limitations": "Static furniture. Joined by material. Doors and drawers are fixed.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "FUR_041_Sectional",
+  "name": "FUR 041 Sectional",
+  "category": "Furniture",
+  "path": "Furniture/FUR_041_Sectional.glb",
+  "format": "GLB",
+  "size": 187688,
+  "sha256": "a94e66c63a39a27a4dec1f6c7b20016030cdb29333e79dc3f8291bbe446b12e7",
+  "vertices": 2532,
+  "triangles": 3588,
+  "materials": 6,
+  "textures": 6,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -1.2593382596969604,
+    0.0,
+    -0.49393197894096375
+   ],
+   [
+    1.2593382596969604,
+    0.9129838943481445,
+    1.1164281368255615
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/joinery.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Furniture.jpg",
+  "limitations": "Static furniture. Joined by material. Doors and drawers are fixed.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "FUR_042_Armless_sofa",
+  "name": "FUR 042 Armless sofa",
+  "category": "Furniture",
+  "path": "Furniture/FUR_042_Armless_sofa.glb",
+  "format": "GLB",
+  "size": 148420,
+  "sha256": "f25d101391fdeddc03967c4f20b03cc1e78dc8c262798486561ba1e7abaabfa5",
+  "vertices": 1560,
+  "triangles": 2248,
+  "materials": 6,
+  "textures": 6,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -0.6905032396316528,
+    0.0,
+    -0.40893200039863586
+   ],
+   [
+    0.6905032396316528,
+    0.9129838943481445,
+    0.4114280939102173
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/joinery.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Furniture.jpg",
+  "limitations": "Static furniture. Joined by material. Doors and drawers are fixed.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "FUR_043_Daybed",
+  "name": "FUR 043 Daybed",
+  "category": "Furniture",
+  "path": "Furniture/FUR_043_Daybed.glb",
+  "format": "GLB",
+  "size": 140660,
+  "sha256": "6c30cde99a5608c588729977f17701e6dcc7b1e6689b5baa7e6857a40f6cd5ac",
+  "vertices": 1368,
+  "triangles": 2032,
+  "materials": 6,
+  "textures": 6,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -0.9405032396316528,
+    0.0,
+    -0.49893200397491455
+   ],
+   [
+    0.9405032396316528,
+    0.9129838943481445,
+    0.5014280676841736
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/joinery.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Furniture.jpg",
+  "limitations": "Static furniture. Joined by material. Doors and drawers are fixed.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "FUR_044_Corner_chaise",
+  "name": "FUR 044 Corner chaise",
+  "category": "Furniture",
+  "path": "Furniture/FUR_044_Corner_chaise.glb",
+  "format": "GLB",
+  "size": 172544,
+  "sha256": "8ed9cb3f088de095b69bf4eaafa06967ec9992128a369e2e51b677996ca67569",
+  "vertices": 2148,
+  "triangles": 3156,
+  "materials": 6,
+  "textures": 6,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -0.8104578256607056,
+    0.0,
+    -0.4889319837093353
+   ],
+   [
+    0.805503249168396,
+    0.9129838943481445,
+    1.111428141593933
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/joinery.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Furniture.jpg",
+  "limitations": "Static furniture. Joined by material. Doors and drawers are fixed.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "FUR_045_Single",
+  "name": "FUR 045 Single",
+  "category": "Furniture",
+  "path": "Furniture/FUR_045_Single.glb",
+  "format": "GLB",
+  "size": 302372,
+  "sha256": "72b0dfd5b03ab81bb5a4404c01fb001afc542e61b8049f7a3d06ba10e54f2aae",
+  "vertices": 5128,
+  "triangles": 8652,
+  "materials": 6,
+  "textures": 6,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -0.4819999933242798,
+    0.0,
+    -1.0429999828338623
+   ],
+   [
+    0.4819999933242798,
+    1.0499999523162842,
+    1.0429999828338623
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/joinery.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Furniture.jpg",
+  "limitations": "Static furniture. Joined by material. Doors and drawers are fixed.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "FUR_046_Double",
+  "name": "FUR 046 Double",
+  "category": "Furniture",
+  "path": "Furniture/FUR_046_Double.glb",
+  "format": "GLB",
+  "size": 305216,
+  "sha256": "ceeed0828291d19f0d1445da63faf05619fdff3304c1f5b7b59892b83603c0d4",
+  "vertices": 5224,
+  "triangles": 8760,
+  "materials": 6,
+  "textures": 6,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -0.722000002861023,
+    0.0,
+    -1.0379999876022339
+   ],
+   [
+    0.722000002861023,
+    1.1399999856948853,
+    1.0379999876022339
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/joinery.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Furniture.jpg",
+  "limitations": "Static furniture. Joined by material. Doors and drawers are fixed.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "FUR_047_Canopy",
+  "name": "FUR 047 Canopy",
+  "category": "Furniture",
+  "path": "Furniture/FUR_047_Canopy.glb",
+  "format": "GLB",
+  "size": 320116,
+  "sha256": "a82efa3c07cc929985123b98a0efee84b7bc418ca0d037f29f43f1946a1e7cc7",
+  "vertices": 5608,
+  "triangles": 9192,
+  "materials": 6,
+  "textures": 6,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -0.9369999766349792,
+    0.0,
+    -1.1230000257492065
+   ],
+   [
+    0.9369999766349792,
+    2.1700000762939453,
+    1.1230000257492065
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/joinery.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Furniture.jpg",
+  "limitations": "Static furniture. Joined by material. Doors and drawers are fixed.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "FUR_048_Drawer_desk",
+  "name": "FUR 048 Drawer desk",
+  "category": "Furniture",
+  "path": "Furniture/FUR_048_Drawer_desk.glb",
+  "format": "GLB",
+  "size": 144988,
+  "sha256": "d7c87c258bc60aadb7bb53dd06fd83774f71b3ddb8017e4bb4219acdb5195d50",
+  "vertices": 1536,
+  "triangles": 1728,
+  "materials": 6,
+  "textures": 6,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -0.7227979302406311,
+    0.0007340136799030006,
+    -0.3577979505062103
+   ],
+   [
+    0.7227979302406311,
+    0.7527979612350464,
+    0.3577979505062103
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/joinery.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Furniture.jpg",
+  "limitations": "Static furniture. Joined by material. Doors and drawers are fixed.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "FUR_049_Kitchen_island",
+  "name": "FUR 049 Kitchen island",
+  "category": "Furniture",
+  "path": "Furniture/FUR_049_Kitchen_island.glb",
+  "format": "GLB",
+  "size": 242228,
+  "sha256": "156c206d67aca6ab5e6bfd1d7c1956152ae9e04f6c40bee258d5e3c29a3d9730",
+  "vertices": 3960,
+  "triangles": 4948,
+  "materials": 6,
+  "textures": 6,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -0.8542659878730774,
+    0.0,
+    -0.6502659916877747
+   ],
+   [
+    0.8542659878730774,
+    0.955265998840332,
+    0.4452659785747528
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/joinery.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Furniture.jpg",
+  "limitations": "Static furniture. Joined by material. Doors and drawers are fixed.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "FUR_050_Shelf_desk",
+  "name": "FUR 050 Shelf desk",
+  "category": "Furniture",
+  "path": "Furniture/FUR_050_Shelf_desk.glb",
+  "format": "GLB",
+  "size": 208512,
+  "sha256": "d333e39879f3abf08507d5fe5479c72bbfb02079606250d90c3c415f79899cb4",
+  "vertices": 2996,
+  "triangles": 4812,
+  "materials": 6,
+  "textures": 6,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -0.6127979755401611,
+    0.0,
+    -0.28476598858833313
+   ],
+   [
+    0.6127979755401611,
+    1.2292659282684326,
+    0.2827979624271393
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/joinery.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Furniture.jpg",
+  "limitations": "Static furniture. Joined by material. Doors and drawers are fixed.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
   "id": "HUM_AME_001",
   "name": "HUM AME 001",
   "category": "American",

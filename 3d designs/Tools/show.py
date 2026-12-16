@@ -6,6 +6,10 @@ standalone=moderngl.create_standalone_context
 moderngl.create_standalone_context=lambda:standalone(backend='egl')
 from hybrid_render import *
 from skinning import SkinnedGLB
+# Avoid undefined fractional powers from floating point overshoot on Mesa.
+import engine2
+engine2.FRAG=engine2.FRAG.replace("max(dot(n, v), 0.0)", "clamp(dot(n, v), 0.0, 1.0)").replace("max(dot(h, v), 0.0)", "clamp(dot(h, v), 0.0, 1.0)")
+engine2.COMPOSITE_FRAG=engine2.COMPOSITE_FRAG.replace("pow(col, vec3", "pow(max(col, vec3(0.0)), vec3")
 def pose(s,materials,clip,t):
  return [Item(Mesh(p,n,u,i,'part'),materials[m],np.eye(4)) for p,n,u,i,m in s.pose(clip,t)]
 def ground_item():
