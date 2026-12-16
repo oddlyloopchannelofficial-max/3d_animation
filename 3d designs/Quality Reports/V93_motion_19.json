@@ -1,0 +1,47 @@
+{
+  "ANM_046_Shark": {
+    "Swim_Armature": {
+      "samples": 17,
+      "min_z": -0.6995999813079834,
+      "max_floor": -0.6995999813079834,
+      "loop_error": 7.121865324825769e-19,
+      "max_travel": 0.46180225787034673
+    }
+  },
+  "ANM_047_Dolphin": {
+    "Swim_Armature": {
+      "samples": 17,
+      "min_z": -0.3347809910774231,
+      "max_floor": -0.27992865443229675,
+      "loop_error": 0.0,
+      "max_travel": 0.43464875036965084
+    }
+  },
+  "ANM_048_Whale": {
+    "Swim_Armature": {
+      "samples": 17,
+      "min_z": -1.5710207223892212,
+      "max_floor": -1.3249307870864868,
+      "loop_error": 0.0,
+      "max_travel": 1.8590802220201965
+    }
+  },
+  "ANM_049_Octopus": {
+    "Pulse_Armature": {
+      "samples": 17,
+      "min_z": 0.0035202614963054657,
+      "max_floor": 0.0035202614963054657,
+      "loop_error": 0.0,
+      "max_travel": 0.06334342632544156
+    }
+  },
+  "ANM_050_Crab": {
+    "Scuttle_Armature": {
+      "samples": 17,
+      "min_z": 0.004223840311169624,
+      "max_floor": 0.004223840311169624,
+      "loop_error": 0.0,
+      "max_travel": 0.013840589044444044
+    }
+  }
+}

@@ -171,37 +171,56 @@ def animal(key):
   def weights(v):
    u=np.clip((.43-v[:,2]/L)*count,0,count-1);a=np.floor(u);w=u-a
    return np.c_[a,np.minimum(a+1,count-1),a,a],np.c_[1-w,w,w*0,w*0]
-  shape=[.018,.29,.64,.87,.92,1,1,1,.88,1.23,.19] if snake else [.08,.14,.37,.76,.93,1,1,.94,.83,.61 if i!=48 else .79,.025]
-  sweep(m,[[0,1.05*R if snake else 0,(t-.5)*L,R*w,R*w*(.85 if snake else .93)] for t,w in zip(np.linspace(0,1,len(shape)),shape)],0,weights,2,99)
-  eyes(1.42*R if snake else R*.16,.418*L,R*.135 if snake else R*.062,R*(1 if snake else .58),0)
+  shape=[.018,.29,.64,.87,.92,1,1,1,.88,1.23,.19] if snake else [.045,.14,.37,.76,.93,1,1,.94,.83,.61 if i!=48 else .79,.025]
+  sweep(m,[[0,1.05*R if snake else 0,(t-.5)*L+(.07*L*max(0,1-t*10) if not snake else 0),R*w,R*w*(.85 if snake else .93)] for t,w in zip(np.linspace(0,1,len(shape)),shape)],0,weights,2,99)
+  eyes(1.42*R if snake else R*.16,.418*L,R*.135 if snake else R*.084,R*(1 if snake else (.78 if i==48 else .58)),0)
   if snake:
    for side in (-1,1):
     cord(m,[[0,.91*R,.479*L],[0,.823*R,.516*L],[side*.29*R,.74*R,.536*L]],[.067*R,.052*R,.008*R],5,0)
   if not snake:
+   for side in [-1,1]:
+    if i==46:
+     for k in range(5):
+      zz=L*(.156+.022*k)
+      cord(m,[[side*.89*R,.34*R,zz],[side*.966*R,0,zz-.016*L],[side*.932*R,-.31*R,zz-.02*L]],[.014*R,.023*R,.009*R],2,0)
+    if i in (46,47,48):
+     cord(m,[[side*.015*R,-.11*R,.488*L],[side*.45*R,-.28*R,.431*L],[side*(.77 if i==48 else .64)*R,-.29*R,.37*L]],[.009*R,.019*R,.012*R],2,0)
+   if i==48:
+    for k in range(-3,4):
+     cord(m,[[k*.046*R,-.19*R,.48*L],[k*.104*R,-.68*R,.389*L],[k*.127*R,-.84*R,.27*L]],[.009*R,.021*R,.014*R],1,0)
+
    for s in [-1,1]:
     sweep(m,[[s*.53*R,0,.194*L,.12*L,.13*R],[s*1.62*R,-.32*R,.042*L,.087*L,.087*R],[s*2.51*R,-.53*R,-.123*L,.002*L,.004*R]],0,weights,0)
-    tail=[[.04*R,0,-.412*L,.11*L,.13*R],[1.13*R,0,-.516*L,.073*L,.083*R],[2.12*R,0,-.64*L,.002*L,.003*R]]
+    tail=[[-.06*R,0,-.407*L,.074*L,.123*R],[1.13*R,0,-.488*L,.061*L,.083*R],[2.12*R,0,-.584*L,.002*L,.003*R]]
     for t in tail:t[0]*=s
     if lat:tail=[[y,x,z,b,a] for x,y,z,a,b in tail]
     sweep(m,tail,0,weights,1 if lat else 0)
-   sweep(m,[[0,.78*R,.02*L,.133*L,.17*R],[0,1.41*R,-.04*L,.051*L,.069*R],[0,1.88*R,-.118*L,.002*L,.003*R]],0,weights,1)
+   sweep(m,[[0,.78*R,.02*L,.133*L,.17*R],[0,(1.13 if i==48 else 1.41)*R,-.04*L,.051*L,.069*R],[0,(1.26 if i==48 else 1.88)*R,-.118*L,.002*L,.003*R]],0,weights,1)
    if i==47:oval(m,[0,-R*.28,.48*L],[.264*R,.184*R,.085*L],0,0)
-  t=np.linspace(0,1,61);m.clip('Slither' if snake else 'Swim',t*(3.12 if snake else 1.2 if i!=48 else 4.3),{k:wave(t,(13 if snake else 1+14*(k/count)**2)*sin(2*pi*t-k*(.8 if snake else .56)),int(lat)) for k in range(count)})
+  t=np.linspace(0,1,61);m.clip('Slither' if snake else 'Swim',t*(3.12 if snake else 1.68 if i!=48 else 5.2),{k:wave(t,(13 if snake else 1+16*(k/count)**2.6)*sin(2*pi*t-k*(.8 if snake else .56)),int(lat)) for k in range(count)})
  elif i>=49:
   crab=i==50;limbs=10 if crab else 8
   m.rig([('Core',-1,np.zeros(3))]+[('Arm'+str(k),0,np.array([0,A*.58,0])) for k in range(limbs)])
-  oval(m,[0,A*.84,0],[R,A*(.49 if crab else 1.22),L*.48],0,0)
-  eyes(A*1.14,L*.404,H*.26,R*.53,0)
+  oval(m,[0,A*.84,0],[R,A*(.49 if crab else .818),L*.48],0,0)
+  for side in [-1,1]:
+   oval(m,[side*.42*R,A*1.16,L*.399],[H*.46]*3,8,0)
+  eyes(A*1.16,L*.399+H*.34,H*.249,R*.42,0)
   for k in range(limbs):
    ang=2*pi*k/limbs if not crab else ((k%5-2)*.42+pi*(k//5))
    if crab and k>=5:ang=pi-(k%5-2)*.42
-   p=np.array([[R*d*cos(ang+.19*sin(d*2)),A*y,R*d*sin(ang+.19*sin(d*2))] for d,y in ([(.48,.77),(1.5,1.24),(2,.34),(2.4,.07)] if crab else [(.4,.72),(1,.33),(1.64,.18),(2.4,.14),(3,.27),(3.4,.67),(3.17,.88)])])
+   p=np.array([[R*d*cos(ang+.19*sin(d*2)),A*y,R*d*sin(ang+.19*sin(d*2))] for d,y in ([(.48,.77),(1.5,1.24),(2,.34),(2.4,.07)] if crab else [(.4,.72),(1,.4),(1.64,.28),(2.4,.24),(3,.27),(3.4,.67),(3.17,.88)])])
    cord(m,p,[.22*R,.18*R,.11*R,.013*R],0,k+1)
+   if not crab:
+    for j in range(1,5):
+     for t1 in [0,.48]:
+      loc=(1-t1)*p[j]+t1*p[j+1]
+      oval(m,loc+[0,-R*(.18-.026*j),0],[.05*R,.039*R,.051*R],1,k+1)
    if crab and k%5==4:
+    oval(m,p[1],[.32*R,.23*R,.274*R],8,k+1)
     for s in [-1,1]:cord(m,[p[1],p[1]+[R*s*.26,.026,.04],p[1]+[R*s*.073,.06,.084]],[.019,.014,.001],0,k+1)
    elif not crab:
     for x in p[1:-1]:oval(m,x-[0,.11*R,0],[R*.093]*3,1,k+1)
-  t=np.linspace(0,1,37);m.clip('Scuttle' if crab else 'Pulse',t*(1 if crab else 3),{k+1:wave(t,8*sin(2*pi*t+2.3*k),1) for k in range(limbs)})
+  t=np.linspace(0,1,37);m.clip('Scuttle' if crab else 'Pulse',t*(1.35 if crab else 3.64),{k+1:wave(t,(3 if crab else 4)*sin(2*pi*t+(pi*k if crab else .79*k)),1) for k in range(limbs)})
  else:
   rept=i in [41,42,44,45];hoof=i in [9,10,11,12,13,14,15,16,18,28,29,30,31,32,33]
   y=A-.77*R if not rept else max(A*.74,1.15*R)

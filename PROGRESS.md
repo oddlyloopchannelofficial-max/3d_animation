@@ -67,3 +67,4 @@ Initial revisions do not confer approval. After revisions, review all 750 includ
 - Batch 16 · ANM_031_Zebra through ANM_035_Gorilla · 145/700 upgraded, 555 pending. No hero approvals added. See 3d designs/Quality Reports/V93_16.md. Next ANM_036_Chimpanzee.
 - Batch 17 · ANM_036_Chimpanzee through ANM_040_Mouse · 150/700 upgraded, 550 pending. No hero approvals added. See 3d designs/Quality Reports/V93_17.md. Next ANM_041_Crocodile.
 - Batch 18 · ANM_041_Crocodile through ANM_045_Turtle · 155/700 upgraded, 545 pending. No hero approvals added. See 3d designs/Quality Reports/V93_18.md. Next ANM_046_Shark.
+- Batch 19 · ANM_046_Shark through ANM_050_Crab · 160/700 upgraded, 540 pending. No hero approvals added. See 3d designs/Quality Reports/V93_19.md. Next BRD_001_Gull.
