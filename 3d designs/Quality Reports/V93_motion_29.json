@@ -1,0 +1,47 @@
+{
+  "VEH_001_Sedan": {
+    "Roll_Armature": {
+      "samples": 17,
+      "min_z": -5.960464477539062e-07,
+      "max_floor": 1.1920928955078125e-07,
+      "loop_error": 0.0,
+      "max_travel": 0.6800008850574344
+    }
+  },
+  "VEH_002_Hatch": {
+    "Roll_Armature": {
+      "samples": 17,
+      "min_z": -2.384185791015625e-07,
+      "max_floor": 1.1920928955078125e-07,
+      "loop_error": 0.0,
+      "max_travel": 0.6140003271249284
+    }
+  },
+  "VEH_003_Sport": {
+    "Roll_Armature": {
+      "samples": 17,
+      "min_z": -3.5762786865234375e-07,
+      "max_floor": 5.960464477539063e-08,
+      "loop_error": 0.0,
+      "max_travel": 0.702000640572929
+    }
+  },
+  "VEH_004_Estate": {
+    "Roll_Armature": {
+      "samples": 17,
+      "min_z": -7.152557373046875e-07,
+      "max_floor": 5.960464477539063e-08,
+      "loop_error": 0.0,
+      "max_travel": 0.7080008396392967
+    }
+  },
+  "VEH_005_City": {
+    "Roll_Armature": {
+      "samples": 17,
+      "min_z": -2.384185791015625e-07,
+      "max_floor": 0.0,
+      "loop_error": 0.0,
+      "max_travel": 0.5800004406735839
+    }
+  }
+}

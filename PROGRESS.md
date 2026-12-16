@@ -77,3 +77,4 @@ Initial revisions do not confer approval. After revisions, review all 750 includ
 - Batch 26 · BRD_035_Ibis through BRD_039_Kestrel · 195/700 upgraded, 505 pending. No hero approvals added. See 3d designs/Quality Reports/V93_26.md. Next BRD_040_Starling.
 - Batch 27 · BRD_040_Starling through BRD_047_Dove · 200/700 upgraded, 500 pending. No hero approvals added. See 3d designs/Quality Reports/V93_27.md. Next BRD_048_Cardinal.
 - Batch 28 · BRD_048_Cardinal through BRD_050_Hoopoe · 203/700 upgraded, 497 pending. No hero approvals added. See 3d designs/Quality Reports/V93_28.md. Next VEH_001_Sedan.
+- Batch 29 · VEH_001_Sedan through VEH_005_City · 208/700 upgraded, 492 pending. No hero approvals added. See 3d designs/Quality Reports/V93_29.md. Next VEH_006_Crossover.
