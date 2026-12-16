@@ -148,14 +148,19 @@ def animal(key):
      ell((s*.157,.04,-.088),(.071,.039,.153),dark,0)
    if not kang:
     for side in [-1,1]:ell(((w+.009)*side,.062,.37),(.032,.036,.056),dark,5 if side<0 else 8)
+   if kang:
+    ell((0,.483,.042),(.115,.152,.049),1,0)
+    for side in (-1,1):
+     for digit in (-1,0,1):ell((.16*side+.023*digit,.028,.281),(.013,.02,.051-.012*abs(digit)),2,0)
+     ell((side*.078,neck+.121,zh-.025),(.017,.049,.008),5,2)
    if kang or i==34:rope([[0,.394,-.192],[0,.212,-.374],[0,.067,-.637],[.071,.052,-.893]],[.113 if kang else .032,.07 if kang else .029,.035,.008],0,0)
    t=np.linspace(0,3.7,75);a=2*pi*t/3.7;o=t*0
    m.clip('Scan',t,{2:np.c_[3*sin(a),14*sin(a)**3,1.8*sin(2*a)]})
    if kang:
     t=np.linspace(0,.84,51);a=t/.84;phase=np.clip((a-.19)/.59,0,1)
-    m.clip('Hop',t,{2:np.c_[6*sin(2*pi*a),a*0,a*0]})
-    clip=g['animations'][-1];clip['channels'].append(dict(sampler=1,target=dict(node=1,path='translation')))
-    clip['samplers'].append(dict(input=clip['samplers'][0]['input'],output=m.acc(np.c_[a*0,.26*4*phase*(1-phase),a*0]),interpolation='LINEAR'))
+    m.clip('Hop',t,{2:np.c_[6*sin(2*pi*a),a*0,a*0],3:np.c_[13*sin(2*pi*a),a*0,a*0],6:np.c_[13*sin(2*pi*a),a*0,a*0]})
+    clip=g['animations'][-1];clip['channels'].append(dict(sampler=3,target=dict(node=1,path='translation')))
+    clip['samplers'].append(dict(input=clip['samplers'][0]['input'],output=m.acc(np.c_[a*0,.23*sin(pi*phase)**2,a*0]),interpolation='LINEAR'))
  elif i in [43,46,47,48]:
   snake=i==43;lat=i in (43,46)
   count=15 if snake else 7
@@ -209,7 +214,7 @@ def animal(key):
   W=H*(.85 if i in [16,33,41,42] else .621)
   sweep(m,[[0,Y-.14*H,Z+.32*H,.85*H,.74*H],[0,Y-.25*H,Z+.83*H,W,.5*H],[0,Y-.37*H,Z+.77*H+M,W*.78,.36*H],[0,Y-.43*H,Z+.81*H+M,.05*H,.04*H]],1 if i in [26,27,28,29,30] else 8,2)
   if i==31:oval(m,[0,Y-.31*H,Z+.66*H+M],[.54*H,.34*H,.34*H],2,2)
-  if i not in (19,33):oval(m,[0,Y-.274*H,Z+.77*H+M],[W*.58,.18*H,.14*H],5 if i==16 else 2,2)
+  if i not in (19,33):oval(m,[0,Y-.274*H,Z+.77*H+M],[W*(.34 if i in (38,39,40) else .58),.18*H,.14*H],5 if i in (16,39,40) else 2,2)
   eyes(Y+H*(.5 if i==33 else .166),Z+H*(.715 if i==33 else .652),H*(.167 if i in [8,17,38,39,40] else .109),.738*H,2)
   for s in [-1,1]:
    if i in (26,27,39,40):
@@ -233,7 +238,7 @@ def animal(key):
      for a in [1.43,1.81,2.12]:cord(m,[[s*H,Y+a*H,Z-(a-1)*.69*H],[s*1.43*H,Y+(a+.49)*H,Z-(a-1)*.41*H]],[H*.068,H*.008],7,2)
    if i==19:cord(m,[[s*.41*H,Y-.31*H,Z+.8*H],[s*.48*H,Y-H,Z+H*1.53],[s*.62*H,Y-.75*H,Z+H*2.37]],[H*.14,H*.11,H*.003],4,2)
    if i in [8,20,21,22,23,38,39,40]:
-    for u in [-1,0,1]:cord(m,[[s*.39*H,Y-.37*H,Z+.68*H+M],[s*1.37*H,Y+H*(.22*u-.34),Z+H+M]],[.012*H,.001*H],4,2)
+    for u in [-1,0,1]:cord(m,[[s*.28*H,Y-.37*H,Z+.812*H+M],[s*1.37*H,Y+H*(.22*u-.34),Z+H+M]],[.015*H,.003*H],4,2)
   if i==19:cord(m,[[0,Y,Z+H*.8],[0,Y-1.1*H,Z+H*1.35],[0,.29*A,Z+H*1.67],[0,.22*A,Z+H*2.13],[0,.31*A,Z+H*2.57]],[H*.46,H*.33,H*.26,H*.13],0,2)
   if i==32:
    cord(m,[[0,Y+.33*H,Z+.84*H],[0,Y+.74*H,Z+1.02*H],[0,Y+.92*H,Z+1.04*H]],[.19*H,.096*H,.006*H],9,2)
@@ -254,7 +259,11 @@ def animal(key):
     for q in range(4):
      cord(m,[[s*.19*H,Y+(.92-.08*q)*H,Z+(.28+.18*q)*H],[s*.61*H,Y+(.68-.11*q)*H,Z+(.37+.13*q)*H],[s*.91*H,Y+.14*H,Z+(.18+.1*q)*H]],[.036*H,.052*H,.021*H],2,2)
   if i in [14,15,31]:cord(m,[[0,y+R,L*.26],[0,Y+.47*H,Z-.74*H],[0,Y+H,Z-.21*H]],[.243*H,.39*H,.12*H],2,1)
-  if T:
+  if i==38:
+   cord(m,[[0,y,-.38*L],[0,y+.1*T,-.58*L],[.04*R,y+.43*T,-.69*L],[.14*R,y+.72*T,-.6*L],[.24*R,y+.84*T,-.33*L],[.27*R,y+.71*T,-.18*L]],[R*x for x in [.24,.51,.91,.85,.55,.047]],8,3)
+  elif i in (39,40):
+   cord(m,[[0,y,-.39*L],[0,y*.72,-.55*L],[.55*R,.14*A,-.52*L-.31*T],[R,.055*A,-.51*L-.69*T],[.38*R,.061*A,-.5*L-.83*T]],[.147*R,.127*R,.09*R,.057*R,.011*R],5,3)
+  elif T:
    tailend=max(.09*A,y-.76*T)
    if i in [8,17,38]:tailend=y+.84*T
    thick=R*(.77 if rept or i==37 else .57 if i in [24,25,38] else .105 if hoof else .18)

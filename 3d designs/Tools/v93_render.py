@@ -19,6 +19,7 @@ for f in sorted(glob.glob(sys.argv[-1]+'/*.glb')):
   if n==1:center=V((0,min(p[1] for p in o.bound_box)+.29*h,.78*h));scale=.77*h
   idx=int(os.path.basename(f)[4:7])
   if idx in [28,29,30] and n==1:center.z=(.905 if idx==30 else .785)*h;scale=h*(.29 if idx==30 else .54)
+  if idx==38 and n==1:center.z=.405*h;scale=.48*h
   if idx in (31,32,33) and n==1:center.z=.66*h;scale=1.04*h
   if idx in (34,35,36,37) and n==1:center=V((0,-.23*h,.83*h));scale=.63*h
   if n==3:
@@ -26,7 +27,7 @@ for f in sorted(glob.glob(sys.argv[-1]+'/*.glb')):
    rig=next(r for r in S.objects if r.type=='ARMATURE')
    rig.animation_data_create();rig.animation_data.use_nla=False
    rig.animation_data.action=next((a for a in b.data.actions if 'Walk' in a.name or 'Hop' in a.name),b.data.actions[0])
-   S.frame_set(5)
+   S.frame_set(10 if idx==37 else 5)
    b.context.view_layer.update()
    mesh=o.evaluated_get(b.context.evaluated_depsgraph_get())
    print('WALK',f,min((mesh.matrix_world@v.co).z for v in mesh.data.vertices),flush=True)

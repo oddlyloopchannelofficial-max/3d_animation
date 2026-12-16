@@ -1,0 +1,75 @@
+{
+  "ANM_036_Chimpanzee": {
+    "Scan_Armature": {
+      "samples": 17,
+      "min_z": 0.0008200548472814262,
+      "max_floor": 0.0008200548472814262,
+      "loop_error": 0.0,
+      "max_travel": 0.05145726269063588
+    }
+  },
+  "ANM_037_Kangaroo": {
+    "Hop_Armature": {
+      "samples": 17,
+      "min_z": 1.0219996937621545e-07,
+      "max_floor": 0.2285359501838684,
+      "loop_error": 0.0,
+      "max_travel": 0.2285359501838684
+    },
+    "Scan_Armature": {
+      "samples": 17,
+      "min_z": 1.0219996937621545e-07,
+      "max_floor": 1.0219996937621545e-07,
+      "loop_error": 0.0,
+      "max_travel": 0.08053299986936309
+    }
+  },
+  "ANM_038_Squirrel": {
+    "Look_Armature": {
+      "samples": 17,
+      "min_z": 9.912737297668173e-09,
+      "max_floor": 9.912737297668173e-09,
+      "loop_error": 0.0,
+      "max_travel": 0.018969090494441638
+    },
+    "Walk_Armature": {
+      "samples": 17,
+      "min_z": -7.675852771171776e-07,
+      "max_floor": 5.987212503555384e-09,
+      "loop_error": 0.0,
+      "max_travel": 0.029590253197156465
+    }
+  },
+  "ANM_039_Rat": {
+    "Look_Armature": {
+      "samples": 17,
+      "min_z": 5.2433994923717364e-09,
+      "max_floor": 5.2433994923717364e-09,
+      "loop_error": 0.0,
+      "max_travel": 0.027590465185347773
+    },
+    "Walk_Armature": {
+      "samples": 17,
+      "min_z": -4.995857807443826e-07,
+      "max_floor": 4.584727264500543e-09,
+      "loop_error": 0.0,
+      "max_travel": 0.03209076560502537
+    }
+  },
+  "ANM_040_Mouse": {
+    "Look_Armature": {
+      "samples": 17,
+      "min_z": 3.1351996554462858e-09,
+      "max_floor": 3.1351996554462858e-09,
+      "loop_error": 0.0,
+      "max_travel": 0.01301028931664765
+    },
+    "Walk_Armature": {
+      "samples": 17,
+      "min_z": -2.8373267468850827e-07,
+      "max_floor": 2.02174543773026e-09,
+      "loop_error": 0.0,
+      "max_travel": 0.015132405151439782
+    }
+  }
+}
