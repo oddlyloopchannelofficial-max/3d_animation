@@ -1,0 +1,2008 @@
+[
+ {
+  "id": "HUM_AME_001",
+  "name": "HUM AME 001",
+  "category": "American",
+  "path": "Humans/American/HUM_AME_001.glb",
+  "format": "GLB",
+  "size": 1354048,
+  "sha256": "2796b54efc19ceafd76c2bb6dd573f86f016beed9ce427d86e3019fac8387e46",
+  "vertices": 19272,
+  "triangles": 38058,
+  "materials": 7,
+  "textures": 2,
+  "bones": 20,
+  "clips": [
+   "Observe"
+  ],
+  "bounds": [
+   [
+    -0.507672905921936,
+    0.0,
+    -0.10856851935386658
+   ],
+   [
+    0.507672905921936,
+    1.6760512590408325,
+    0.31354767084121704
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "HM08 + Tools/people.py",
+  "license": "CC0 inputs, original additions",
+  "status": "REQUIRES_VISUAL_REVIEW",
+  "preview": "Previews/People.jpg",
+  "limitations": "Observe only. Inspect hair, neck, cuffs and joint weighting before use.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load weights and 17 poses"
+ },
+ {
+  "id": "HUM_AME_002",
+  "name": "HUM AME 002",
+  "category": "American",
+  "path": "Humans/American/HUM_AME_002.glb",
+  "format": "GLB",
+  "size": 1311368,
+  "sha256": "f61638e7572e75adc30a2b5cee87e3cafe46877b9aa4fe3cb6786663baca909b",
+  "vertices": 18658,
+  "triangles": 36834,
+  "materials": 7,
+  "textures": 2,
+  "bones": 20,
+  "clips": [
+   "Observe"
+  ],
+  "bounds": [
+   [
+    -0.5616706609725952,
+    0.0,
+    -0.12434957921504974
+   ],
+   [
+    0.5616706609725952,
+    1.8271989822387695,
+    0.3600504696369171
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "HM08 + Tools/people.py",
+  "license": "CC0 inputs, original additions",
+  "status": "REQUIRES_VISUAL_REVIEW",
+  "preview": "Previews/People.jpg",
+  "limitations": "Observe only. Inspect hair, neck, cuffs and joint weighting before use.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load weights and 17 poses"
+ },
+ {
+  "id": "HUM_IND_001",
+  "name": "HUM IND 001",
+  "category": "Indian",
+  "path": "Humans/Indian/HUM_IND_001.glb",
+  "format": "GLB",
+  "size": 1851912,
+  "sha256": "994511ed245f4701c834b94320b3eab14f8d158b39b144b655298eff8845c9ab",
+  "vertices": 26626,
+  "triangles": 50444,
+  "materials": 9,
+  "textures": 3,
+  "bones": 20,
+  "clips": [
+   "Observe"
+  ],
+  "bounds": [
+   [
+    -0.5494978427886963,
+    0.0,
+    -0.13818104565143585
+   ],
+   [
+    0.5494978427886963,
+    1.7365264892578125,
+    0.35751456022262573
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "HM08 + Tools/people.py",
+  "license": "CC0 inputs, original additions",
+  "status": "REQUIRES_VISUAL_REVIEW",
+  "preview": "Previews/People.jpg",
+  "limitations": "Observe only. Inspect hair, neck, cuffs and joint weighting before use.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load weights and 17 poses"
+ },
+ {
+  "id": "HUM_IND_002",
+  "name": "HUM IND 002",
+  "category": "Indian",
+  "path": "Humans/Indian/HUM_IND_002.glb",
+  "format": "GLB",
+  "size": 1353892,
+  "sha256": "046b09273d16bd38a761177cfaab5da2e4e741eda3b28927beb79c287c1c663b",
+  "vertices": 19268,
+  "triangles": 38064,
+  "materials": 7,
+  "textures": 2,
+  "bones": 20,
+  "clips": [
+   "Observe"
+  ],
+  "bounds": [
+   [
+    -0.4871598482131958,
+    0.0,
+    -0.097050741314888
+   ],
+   [
+    0.4871598482131958,
+    1.605854868888855,
+    0.334753155708313
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "HM08 + Tools/people.py",
+  "license": "CC0 inputs, original additions",
+  "status": "REQUIRES_VISUAL_REVIEW",
+  "preview": "Previews/People.jpg",
+  "limitations": "Observe only. Inspect hair, neck, cuffs and joint weighting before use.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load weights and 17 poses"
+ },
+ {
+  "id": "TER_001_Alpine",
+  "name": "TER 001 Alpine",
+  "category": "Mountains and Terrain",
+  "path": "Mountains and Terrain/TER_001_Alpine.glb",
+  "format": "GLB",
+  "size": 461184,
+  "sha256": "a2f2ab6c1ba93a9aaf64895e050d9dc9485b452a83e49a348671ce0fc2522297",
+  "vertices": 6561,
+  "triangles": 12800,
+  "materials": 1,
+  "textures": 1,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -75.0,
+    0.0,
+    -75.0
+   ],
+   [
+    75.0,
+    63.92677307128906,
+    75.0
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/land.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Relief.jpg",
+  "limitations": "Open heightfield. Water and foliage are surface cues only. Use at landscape scale.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "TER_002_Alpine",
+  "name": "TER 002 Alpine",
+  "category": "Mountains and Terrain",
+  "path": "Mountains and Terrain/TER_002_Alpine.glb",
+  "format": "GLB",
+  "size": 458616,
+  "sha256": "c5fc9c9be472309e9bd3ea9ba0377d7b67d35e921bd194c67c04e66bc190ec63",
+  "vertices": 6561,
+  "triangles": 12800,
+  "materials": 1,
+  "textures": 1,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -75.0,
+    0.0,
+    -75.0
+   ],
+   [
+    75.0,
+    63.386348724365234,
+    75.0
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/land.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Relief.jpg",
+  "limitations": "Open heightfield. Water and foliage are surface cues only. Use at landscape scale.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "TER_003_Alpine",
+  "name": "TER 003 Alpine",
+  "category": "Mountains and Terrain",
+  "path": "Mountains and Terrain/TER_003_Alpine.glb",
+  "format": "GLB",
+  "size": 458012,
+  "sha256": "59acbf26e8ffdfadcbb7973b389457ee35e40aca80408b467a204151078bc580",
+  "vertices": 6561,
+  "triangles": 12800,
+  "materials": 1,
+  "textures": 1,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -75.0,
+    0.0,
+    -75.0
+   ],
+   [
+    75.0,
+    69.41822052001953,
+    75.0
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/land.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Relief.jpg",
+  "limitations": "Open heightfield. Water and foliage are surface cues only. Use at landscape scale.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "TER_004_Alpine",
+  "name": "TER 004 Alpine",
+  "category": "Mountains and Terrain",
+  "path": "Mountains and Terrain/TER_004_Alpine.glb",
+  "format": "GLB",
+  "size": 459316,
+  "sha256": "e8e14bb36ec820b085f1ea77773aac6e9350fdd8ee589090539cffbbbe8d5deb",
+  "vertices": 6561,
+  "triangles": 12800,
+  "materials": 1,
+  "textures": 1,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -75.0,
+    0.0,
+    -75.0
+   ],
+   [
+    75.0,
+    62.711788177490234,
+    75.0
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/land.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Relief.jpg",
+  "limitations": "Open heightfield. Water and foliage are surface cues only. Use at landscape scale.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "TER_005_Alpine",
+  "name": "TER 005 Alpine",
+  "category": "Mountains and Terrain",
+  "path": "Mountains and Terrain/TER_005_Alpine.glb",
+  "format": "GLB",
+  "size": 458764,
+  "sha256": "98acd47ff64c68050b039f5d6f2d87346ad0e600c159fac064cc512386c451f2",
+  "vertices": 6561,
+  "triangles": 12800,
+  "materials": 1,
+  "textures": 1,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -75.0,
+    0.0,
+    -75.0
+   ],
+   [
+    75.0,
+    59.822689056396484,
+    75.0
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/land.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Relief.jpg",
+  "limitations": "Open heightfield. Water and foliage are surface cues only. Use at landscape scale.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "TER_006_Gorge",
+  "name": "TER 006 Gorge",
+  "category": "Mountains and Terrain",
+  "path": "Mountains and Terrain/TER_006_Gorge.glb",
+  "format": "GLB",
+  "size": 474196,
+  "sha256": "b4ced32d62a9b1fc42f0553fb2f85f0cf4480994791fc9852d5e01a4cc081ee2",
+  "vertices": 6561,
+  "triangles": 12800,
+  "materials": 1,
+  "textures": 1,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -75.0,
+    0.0,
+    -75.0
+   ],
+   [
+    75.0,
+    34.67704391479492,
+    75.0
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/land.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Relief.jpg",
+  "limitations": "Open heightfield. Water and foliage are surface cues only. Use at landscape scale.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "TER_007_Gorge",
+  "name": "TER 007 Gorge",
+  "category": "Mountains and Terrain",
+  "path": "Mountains and Terrain/TER_007_Gorge.glb",
+  "format": "GLB",
+  "size": 473820,
+  "sha256": "a72e152df24ff5f47274cc4ede2edf76f4d2e0c31e4b98e7db54054370d4137e",
+  "vertices": 6561,
+  "triangles": 12800,
+  "materials": 1,
+  "textures": 1,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -75.0,
+    0.0,
+    -75.0
+   ],
+   [
+    75.0,
+    36.7000732421875,
+    75.0
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/land.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Relief.jpg",
+  "limitations": "Open heightfield. Water and foliage are surface cues only. Use at landscape scale.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "TER_008_Gorge",
+  "name": "TER 008 Gorge",
+  "category": "Mountains and Terrain",
+  "path": "Mountains and Terrain/TER_008_Gorge.glb",
+  "format": "GLB",
+  "size": 474296,
+  "sha256": "ee85fe806fd8f216d200a0c110eb8ddd1ab90f453102544d51cb560666644056",
+  "vertices": 6561,
+  "triangles": 12800,
+  "materials": 1,
+  "textures": 1,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -75.0,
+    0.0,
+    -75.0
+   ],
+   [
+    75.0,
+    34.62681579589844,
+    75.0
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/land.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Relief.jpg",
+  "limitations": "Open heightfield. Water and foliage are surface cues only. Use at landscape scale.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "TER_009_Gorge",
+  "name": "TER 009 Gorge",
+  "category": "Mountains and Terrain",
+  "path": "Mountains and Terrain/TER_009_Gorge.glb",
+  "format": "GLB",
+  "size": 475248,
+  "sha256": "3eea144494cd3ec8183af3cd9927ac4f54152d4b8dbbd10cfed0ee4d58eeee35",
+  "vertices": 6561,
+  "triangles": 12800,
+  "materials": 1,
+  "textures": 1,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -75.0,
+    0.0,
+    -75.0
+   ],
+   [
+    75.0,
+    39.70967483520508,
+    75.0
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/land.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Relief.jpg",
+  "limitations": "Open heightfield. Water and foliage are surface cues only. Use at landscape scale.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "TER_010_Gorge",
+  "name": "TER 010 Gorge",
+  "category": "Mountains and Terrain",
+  "path": "Mountains and Terrain/TER_010_Gorge.glb",
+  "format": "GLB",
+  "size": 473296,
+  "sha256": "279155b3c6e1741c3161106ee1173d91db454e468622ec7c45350e448f35d53a",
+  "vertices": 6561,
+  "triangles": 12800,
+  "materials": 1,
+  "textures": 1,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -75.0,
+    0.0,
+    -75.0
+   ],
+   [
+    75.0,
+    35.65174865722656,
+    75.0
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/land.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Relief.jpg",
+  "limitations": "Open heightfield. Water and foliage are surface cues only. Use at landscape scale.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "TER_011_Caldera",
+  "name": "TER 011 Caldera",
+  "category": "Mountains and Terrain",
+  "path": "Mountains and Terrain/TER_011_Caldera.glb",
+  "format": "GLB",
+  "size": 430908,
+  "sha256": "3c32ef4aea2b85b28134f7b5d0577b2741327ab86b3aa154ee88163deebc4ea1",
+  "vertices": 6561,
+  "triangles": 12800,
+  "materials": 1,
+  "textures": 1,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -75.0,
+    0.0,
+    -75.0
+   ],
+   [
+    75.0,
+    60.37196731567383,
+    75.0
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/land.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Relief.jpg",
+  "limitations": "Open heightfield. Water and foliage are surface cues only. Use at landscape scale.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "TER_012_Caldera",
+  "name": "TER 012 Caldera",
+  "category": "Mountains and Terrain",
+  "path": "Mountains and Terrain/TER_012_Caldera.glb",
+  "format": "GLB",
+  "size": 433468,
+  "sha256": "05d0e0c5dde66de5d31e7b3e0579cd4dcbe6c93a77e1f29da95c090590a7d563",
+  "vertices": 6561,
+  "triangles": 12800,
+  "materials": 1,
+  "textures": 1,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -75.0,
+    0.0,
+    -75.0
+   ],
+   [
+    75.0,
+    55.95069122314453,
+    75.0
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/land.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Relief.jpg",
+  "limitations": "Open heightfield. Water and foliage are surface cues only. Use at landscape scale.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "TER_013_Caldera",
+  "name": "TER 013 Caldera",
+  "category": "Mountains and Terrain",
+  "path": "Mountains and Terrain/TER_013_Caldera.glb",
+  "format": "GLB",
+  "size": 438340,
+  "sha256": "b5357102daddf6a15f26075dbcf666a8857a21e60eda434d70c4d2701eeec373",
+  "vertices": 6561,
+  "triangles": 12800,
+  "materials": 1,
+  "textures": 1,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -75.0,
+    0.0,
+    -75.0
+   ],
+   [
+    75.0,
+    54.12649154663086,
+    75.0
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/land.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Relief.jpg",
+  "limitations": "Open heightfield. Water and foliage are surface cues only. Use at landscape scale.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "TER_014_Caldera",
+  "name": "TER 014 Caldera",
+  "category": "Mountains and Terrain",
+  "path": "Mountains and Terrain/TER_014_Caldera.glb",
+  "format": "GLB",
+  "size": 439012,
+  "sha256": "946e692c6a9cfbb078d8b230522756a92ec0736fdf75782fc0cfebe85bb53923",
+  "vertices": 6561,
+  "triangles": 12800,
+  "materials": 1,
+  "textures": 1,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -75.0,
+    0.0,
+    -75.0
+   ],
+   [
+    75.0,
+    57.1090202331543,
+    75.0
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/land.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Relief.jpg",
+  "limitations": "Open heightfield. Water and foliage are surface cues only. Use at landscape scale.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "TER_015_Caldera",
+  "name": "TER 015 Caldera",
+  "category": "Mountains and Terrain",
+  "path": "Mountains and Terrain/TER_015_Caldera.glb",
+  "format": "GLB",
+  "size": 442232,
+  "sha256": "c4abe3806e12f8495c5efdf8c5ba024da84f6d0d55aa97c791e8113a404e8bfb",
+  "vertices": 6561,
+  "triangles": 12800,
+  "materials": 1,
+  "textures": 1,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -75.0,
+    0.0,
+    -75.0
+   ],
+   [
+    75.0,
+    54.231964111328125,
+    75.0
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/land.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Relief.jpg",
+  "limitations": "Open heightfield. Water and foliage are surface cues only. Use at landscape scale.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "TER_016_Dunes",
+  "name": "TER 016 Dunes",
+  "category": "Mountains and Terrain",
+  "path": "Mountains and Terrain/TER_016_Dunes.glb",
+  "format": "GLB",
+  "size": 481220,
+  "sha256": "f85140532a2b96f2c3bca6972aec31f10a33afc3a4edcc1e8e744e9b076ad231",
+  "vertices": 6561,
+  "triangles": 12800,
+  "materials": 1,
+  "textures": 1,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -75.0,
+    0.0,
+    -75.0
+   ],
+   [
+    75.0,
+    9.643918991088867,
+    75.0
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/land.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Relief.jpg",
+  "limitations": "Open heightfield. Water and foliage are surface cues only. Use at landscape scale.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "TER_017_Dunes",
+  "name": "TER 017 Dunes",
+  "category": "Mountains and Terrain",
+  "path": "Mountains and Terrain/TER_017_Dunes.glb",
+  "format": "GLB",
+  "size": 482524,
+  "sha256": "644f128214dd5ccef17fd5f454e6e4d4687d5105bf1d68d946858cc439347a68",
+  "vertices": 6561,
+  "triangles": 12800,
+  "materials": 1,
+  "textures": 1,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -75.0,
+    0.0,
+    -75.0
+   ],
+   [
+    75.0,
+    9.592432975769043,
+    75.0
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/land.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Relief.jpg",
+  "limitations": "Open heightfield. Water and foliage are surface cues only. Use at landscape scale.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "TER_018_Dunes",
+  "name": "TER 018 Dunes",
+  "category": "Mountains and Terrain",
+  "path": "Mountains and Terrain/TER_018_Dunes.glb",
+  "format": "GLB",
+  "size": 482124,
+  "sha256": "0734c6ae465d586f61283827e29aaea94a4eb0e42605703b01f5bcc27e3c8448",
+  "vertices": 6561,
+  "triangles": 12800,
+  "materials": 1,
+  "textures": 1,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -75.0,
+    0.0,
+    -75.0
+   ],
+   [
+    75.0,
+    9.68726921081543,
+    75.0
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/land.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Relief.jpg",
+  "limitations": "Open heightfield. Water and foliage are surface cues only. Use at landscape scale.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "TER_019_Dunes",
+  "name": "TER 019 Dunes",
+  "category": "Mountains and Terrain",
+  "path": "Mountains and Terrain/TER_019_Dunes.glb",
+  "format": "GLB",
+  "size": 482480,
+  "sha256": "e1d01814777e82557dfe8047616fb41cde30c8f9c679921aa665a8d3828a35f4",
+  "vertices": 6561,
+  "triangles": 12800,
+  "materials": 1,
+  "textures": 1,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -75.0,
+    0.0,
+    -75.0
+   ],
+   [
+    75.0,
+    9.871006965637207,
+    75.0
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/land.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Relief.jpg",
+  "limitations": "Open heightfield. Water and foliage are surface cues only. Use at landscape scale.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "TER_020_Dunes",
+  "name": "TER 020 Dunes",
+  "category": "Mountains and Terrain",
+  "path": "Mountains and Terrain/TER_020_Dunes.glb",
+  "format": "GLB",
+  "size": 483620,
+  "sha256": "b7cf09007fbadbfa9d2a766b3ba3bb378f16544e607c24d8e469143056888960",
+  "vertices": 6561,
+  "triangles": 12800,
+  "materials": 1,
+  "textures": 1,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -75.0,
+    0.0,
+    -75.0
+   ],
+   [
+    75.0,
+    9.793378829956055,
+    75.0
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/land.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Relief.jpg",
+  "limitations": "Open heightfield. Water and foliage are surface cues only. Use at landscape scale.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "TER_021_Coast",
+  "name": "TER 021 Coast",
+  "category": "Mountains and Terrain",
+  "path": "Mountains and Terrain/TER_021_Coast.glb",
+  "format": "GLB",
+  "size": 478500,
+  "sha256": "37fa6a41c8bbefe413ec0e781bd7506b1f56225202173dc5ac79fecda783c500",
+  "vertices": 6561,
+  "triangles": 12800,
+  "materials": 1,
+  "textures": 1,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -75.0,
+    0.0,
+    -75.0
+   ],
+   [
+    75.0,
+    14.190459251403809,
+    75.0
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/land.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Relief.jpg",
+  "limitations": "Open heightfield. Water and foliage are surface cues only. Use at landscape scale.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "TER_022_Coast",
+  "name": "TER 022 Coast",
+  "category": "Mountains and Terrain",
+  "path": "Mountains and Terrain/TER_022_Coast.glb",
+  "format": "GLB",
+  "size": 476912,
+  "sha256": "39b9d908a2ea29f241494bd36ac59e64e85dc10f08a1ff4d3fd4fd67918a1a05",
+  "vertices": 6561,
+  "triangles": 12800,
+  "materials": 1,
+  "textures": 1,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -75.0,
+    0.0,
+    -75.0
+   ],
+   [
+    75.0,
+    13.805418014526367,
+    75.0
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/land.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Relief.jpg",
+  "limitations": "Open heightfield. Water and foliage are surface cues only. Use at landscape scale.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "TER_023_Coast",
+  "name": "TER 023 Coast",
+  "category": "Mountains and Terrain",
+  "path": "Mountains and Terrain/TER_023_Coast.glb",
+  "format": "GLB",
+  "size": 479404,
+  "sha256": "027d6134c6f972fc55f0a94a24997c1740c26806076d1eff44c32a6ba47e7e2e",
+  "vertices": 6561,
+  "triangles": 12800,
+  "materials": 1,
+  "textures": 1,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -75.0,
+    0.0,
+    -75.0
+   ],
+   [
+    75.0,
+    14.420244216918945,
+    75.0
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/land.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Relief.jpg",
+  "limitations": "Open heightfield. Water and foliage are surface cues only. Use at landscape scale.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "TER_024_Coast",
+  "name": "TER 024 Coast",
+  "category": "Mountains and Terrain",
+  "path": "Mountains and Terrain/TER_024_Coast.glb",
+  "format": "GLB",
+  "size": 475820,
+  "sha256": "3082928ac996094754312baf8f483c7880e28ddd689bdc19d172dee4dffb2636",
+  "vertices": 6561,
+  "triangles": 12800,
+  "materials": 1,
+  "textures": 1,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -75.0,
+    0.0,
+    -75.0
+   ],
+   [
+    75.0,
+    12.465435981750488,
+    75.0
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/land.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Relief.jpg",
+  "limitations": "Open heightfield. Water and foliage are surface cues only. Use at landscape scale.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "TER_025_Coast",
+  "name": "TER 025 Coast",
+  "category": "Mountains and Terrain",
+  "path": "Mountains and Terrain/TER_025_Coast.glb",
+  "format": "GLB",
+  "size": 477936,
+  "sha256": "5b8102758ed583f0459139195c63a98ede7debe7bd2f5c16837dd84fbf203054",
+  "vertices": 6561,
+  "triangles": 12800,
+  "materials": 1,
+  "textures": 1,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -75.0,
+    0.0,
+    -75.0
+   ],
+   [
+    75.0,
+    14.383373260498047,
+    75.0
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/land.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Relief.jpg",
+  "limitations": "Open heightfield. Water and foliage are surface cues only. Use at landscape scale.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "TER_026_Highlands",
+  "name": "TER 026 Highlands",
+  "category": "Mountains and Terrain",
+  "path": "Mountains and Terrain/TER_026_Highlands.glb",
+  "format": "GLB",
+  "size": 452192,
+  "sha256": "752029b2e0b6e9954824391e022d21b1afa60ea8113cdfada057a7cc91cb64eb",
+  "vertices": 6561,
+  "triangles": 12800,
+  "materials": 1,
+  "textures": 1,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -75.0,
+    0.0,
+    -75.0
+   ],
+   [
+    75.0,
+    23.818946838378906,
+    75.0
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/land.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Relief.jpg",
+  "limitations": "Open heightfield. Water and foliage are surface cues only. Use at landscape scale.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "TER_027_Highlands",
+  "name": "TER 027 Highlands",
+  "category": "Mountains and Terrain",
+  "path": "Mountains and Terrain/TER_027_Highlands.glb",
+  "format": "GLB",
+  "size": 450880,
+  "sha256": "58a3249448b51b20a60b0eb7c1cb28d55ff89f9ed3df8353757282316a5f9f2c",
+  "vertices": 6561,
+  "triangles": 12800,
+  "materials": 1,
+  "textures": 1,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -75.0,
+    0.0,
+    -75.0
+   ],
+   [
+    75.0,
+    29.814083099365234,
+    75.0
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/land.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Relief.jpg",
+  "limitations": "Open heightfield. Water and foliage are surface cues only. Use at landscape scale.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "TER_028_Highlands",
+  "name": "TER 028 Highlands",
+  "category": "Mountains and Terrain",
+  "path": "Mountains and Terrain/TER_028_Highlands.glb",
+  "format": "GLB",
+  "size": 453784,
+  "sha256": "9918e539a4f4fa5ca72215343b18273218b1afaabb3e055e71c781cb31f640a4",
+  "vertices": 6561,
+  "triangles": 12800,
+  "materials": 1,
+  "textures": 1,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -75.0,
+    0.0,
+    -75.0
+   ],
+   [
+    75.0,
+    28.897457122802734,
+    75.0
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/land.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Relief.jpg",
+  "limitations": "Open heightfield. Water and foliage are surface cues only. Use at landscape scale.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "TER_029_Highlands",
+  "name": "TER 029 Highlands",
+  "category": "Mountains and Terrain",
+  "path": "Mountains and Terrain/TER_029_Highlands.glb",
+  "format": "GLB",
+  "size": 455600,
+  "sha256": "57e90e889fff2237b867f89802c294c64f927e9243389d9938bb3c54f36f4f9e",
+  "vertices": 6561,
+  "triangles": 12800,
+  "materials": 1,
+  "textures": 1,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -75.0,
+    0.0,
+    -75.0
+   ],
+   [
+    75.0,
+    27.33555793762207,
+    75.0
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/land.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Relief.jpg",
+  "limitations": "Open heightfield. Water and foliage are surface cues only. Use at landscape scale.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "TER_030_Highlands",
+  "name": "TER 030 Highlands",
+  "category": "Mountains and Terrain",
+  "path": "Mountains and Terrain/TER_030_Highlands.glb",
+  "format": "GLB",
+  "size": 457480,
+  "sha256": "6427d1959c1dd0d5d638d75a83027a7912c604201a022cb5218c738d2f315c08",
+  "vertices": 6561,
+  "triangles": 12800,
+  "materials": 1,
+  "textures": 1,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -75.0,
+    0.0,
+    -75.0
+   ],
+   [
+    75.0,
+    28.253253936767578,
+    75.0
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/land.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Relief.jpg",
+  "limitations": "Open heightfield. Water and foliage are surface cues only. Use at landscape scale.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "TER_031_River",
+  "name": "TER 031 River",
+  "category": "Mountains and Terrain",
+  "path": "Mountains and Terrain/TER_031_River.glb",
+  "format": "GLB",
+  "size": 458964,
+  "sha256": "520df6b8135020c9502d42c3b710ea28b316b71a12e4c20fa5abd6512bf09c5a",
+  "vertices": 6561,
+  "triangles": 12800,
+  "materials": 1,
+  "textures": 1,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -75.0,
+    0.0,
+    -75.0
+   ],
+   [
+    75.0,
+    8.34561824798584,
+    75.0
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/land.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Relief.jpg",
+  "limitations": "Open heightfield. Water and foliage are surface cues only. Use at landscape scale.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "TER_032_River",
+  "name": "TER 032 River",
+  "category": "Mountains and Terrain",
+  "path": "Mountains and Terrain/TER_032_River.glb",
+  "format": "GLB",
+  "size": 459120,
+  "sha256": "31baca76122e588237fdb8d28210e97b30ce5f010e0efe700190b7a11b9f86b3",
+  "vertices": 6561,
+  "triangles": 12800,
+  "materials": 1,
+  "textures": 1,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -75.0,
+    0.0,
+    -75.0
+   ],
+   [
+    75.0,
+    8.59273624420166,
+    75.0
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/land.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Relief.jpg",
+  "limitations": "Open heightfield. Water and foliage are surface cues only. Use at landscape scale.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "TER_033_River",
+  "name": "TER 033 River",
+  "category": "Mountains and Terrain",
+  "path": "Mountains and Terrain/TER_033_River.glb",
+  "format": "GLB",
+  "size": 461028,
+  "sha256": "01270335a30fb9855123914388b902f224acf844e7e86f886cd362c4ed77a21b",
+  "vertices": 6561,
+  "triangles": 12800,
+  "materials": 1,
+  "textures": 1,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -75.0,
+    0.0,
+    -75.0
+   ],
+   [
+    75.0,
+    9.510024070739746,
+    75.0
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/land.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Relief.jpg",
+  "limitations": "Open heightfield. Water and foliage are surface cues only. Use at landscape scale.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "TER_034_River",
+  "name": "TER 034 River",
+  "category": "Mountains and Terrain",
+  "path": "Mountains and Terrain/TER_034_River.glb",
+  "format": "GLB",
+  "size": 462164,
+  "sha256": "a4cebaf11d88efd5fa027be8e51210e7f9c7363b6d980687143438641947a465",
+  "vertices": 6561,
+  "triangles": 12800,
+  "materials": 1,
+  "textures": 1,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -75.0,
+    0.0,
+    -75.0
+   ],
+   [
+    75.0,
+    8.893105506896973,
+    75.0
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/land.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Relief.jpg",
+  "limitations": "Open heightfield. Water and foliage are surface cues only. Use at landscape scale.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "TER_035_River",
+  "name": "TER 035 River",
+  "category": "Mountains and Terrain",
+  "path": "Mountains and Terrain/TER_035_River.glb",
+  "format": "GLB",
+  "size": 461208,
+  "sha256": "7c0bf2b91b40b5918259a35a41fee88819a1d0f1d1ee63a4ea72ccfd074edd55",
+  "vertices": 6561,
+  "triangles": 12800,
+  "materials": 1,
+  "textures": 1,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -75.0,
+    0.0,
+    -75.0
+   ],
+   [
+    75.0,
+    9.096806526184082,
+    75.0
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/land.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Relief.jpg",
+  "limitations": "Open heightfield. Water and foliage are surface cues only. Use at landscape scale.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "TER_036_Farmland",
+  "name": "TER 036 Farmland",
+  "category": "Mountains and Terrain",
+  "path": "Mountains and Terrain/TER_036_Farmland.glb",
+  "format": "GLB",
+  "size": 454260,
+  "sha256": "37d919334fd991e0997d3de55e0a849541bba8a6a0f9da9e7fdca1cf05ab9011",
+  "vertices": 6561,
+  "triangles": 12800,
+  "materials": 1,
+  "textures": 1,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -75.0,
+    0.0,
+    -75.0
+   ],
+   [
+    75.0,
+    8.871737480163574,
+    75.0
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/land.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Relief.jpg",
+  "limitations": "Open heightfield. Water and foliage are surface cues only. Use at landscape scale.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "TER_037_Farmland",
+  "name": "TER 037 Farmland",
+  "category": "Mountains and Terrain",
+  "path": "Mountains and Terrain/TER_037_Farmland.glb",
+  "format": "GLB",
+  "size": 453496,
+  "sha256": "10e33b2a2ac90c09f9d4e0738f3ccfb2f10d96387e3cdd9fff99c04b19cfb919",
+  "vertices": 6561,
+  "triangles": 12800,
+  "materials": 1,
+  "textures": 1,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -75.0,
+    0.0,
+    -75.0
+   ],
+   [
+    75.0,
+    11.332165718078613,
+    75.0
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/land.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Relief.jpg",
+  "limitations": "Open heightfield. Water and foliage are surface cues only. Use at landscape scale.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "TER_038_Farmland",
+  "name": "TER 038 Farmland",
+  "category": "Mountains and Terrain",
+  "path": "Mountains and Terrain/TER_038_Farmland.glb",
+  "format": "GLB",
+  "size": 455092,
+  "sha256": "87b548d363de8a53ee7da1c276b3e685f4a6f245523735026da6873539510f26",
+  "vertices": 6561,
+  "triangles": 12800,
+  "materials": 1,
+  "textures": 1,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -75.0,
+    0.0,
+    -75.0
+   ],
+   [
+    75.0,
+    12.581618309020996,
+    75.0
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/land.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Relief.jpg",
+  "limitations": "Open heightfield. Water and foliage are surface cues only. Use at landscape scale.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "TER_039_Farmland",
+  "name": "TER 039 Farmland",
+  "category": "Mountains and Terrain",
+  "path": "Mountains and Terrain/TER_039_Farmland.glb",
+  "format": "GLB",
+  "size": 455060,
+  "sha256": "ee344478756cb1b486320925535c5658e09b71dbdca75136f2253ae623fefff6",
+  "vertices": 6561,
+  "triangles": 12800,
+  "materials": 1,
+  "textures": 1,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -75.0,
+    0.0,
+    -75.0
+   ],
+   [
+    75.0,
+    14.257200241088867,
+    75.0
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/land.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Relief.jpg",
+  "limitations": "Open heightfield. Water and foliage are surface cues only. Use at landscape scale.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "TER_040_Farmland",
+  "name": "TER 040 Farmland",
+  "category": "Mountains and Terrain",
+  "path": "Mountains and Terrain/TER_040_Farmland.glb",
+  "format": "GLB",
+  "size": 453536,
+  "sha256": "55212fea06d4aecf0c0af05aa2f7a147ad4e571e9c1932d3f781610af0a2dc97",
+  "vertices": 6561,
+  "triangles": 12800,
+  "materials": 1,
+  "textures": 1,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -75.0,
+    0.0,
+    -75.0
+   ],
+   [
+    75.0,
+    14.670917510986328,
+    75.0
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/land.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Relief.jpg",
+  "limitations": "Open heightfield. Water and foliage are surface cues only. Use at landscape scale.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "TER_041_Mesa",
+  "name": "TER 041 Mesa",
+  "category": "Mountains and Terrain",
+  "path": "Mountains and Terrain/TER_041_Mesa.glb",
+  "format": "GLB",
+  "size": 463664,
+  "sha256": "f521c675139dc3e171ae0298b34a9df3f2b50f97644422eab22b44cd626ebc27",
+  "vertices": 6561,
+  "triangles": 12800,
+  "materials": 1,
+  "textures": 1,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -75.0,
+    0.0,
+    -75.0
+   ],
+   [
+    75.0,
+    49.70408248901367,
+    75.0
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/land.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Relief.jpg",
+  "limitations": "Open heightfield. Water and foliage are surface cues only. Use at landscape scale.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "TER_042_Mesa",
+  "name": "TER 042 Mesa",
+  "category": "Mountains and Terrain",
+  "path": "Mountains and Terrain/TER_042_Mesa.glb",
+  "format": "GLB",
+  "size": 464168,
+  "sha256": "34f145af32cb6e10f94dec21619595473cd322ba24021aa43de4e0feec6e92c0",
+  "vertices": 6561,
+  "triangles": 12800,
+  "materials": 1,
+  "textures": 1,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -75.0,
+    0.0,
+    -75.0
+   ],
+   [
+    75.0,
+    48.67055892944336,
+    75.0
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/land.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Relief.jpg",
+  "limitations": "Open heightfield. Water and foliage are surface cues only. Use at landscape scale.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "TER_043_Mesa",
+  "name": "TER 043 Mesa",
+  "category": "Mountains and Terrain",
+  "path": "Mountains and Terrain/TER_043_Mesa.glb",
+  "format": "GLB",
+  "size": 464068,
+  "sha256": "111a79c0f3d978cbf4120e270420f8ae5f48d0e16ffa180e351f44a1c7d61284",
+  "vertices": 6561,
+  "triangles": 12800,
+  "materials": 1,
+  "textures": 1,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -75.0,
+    0.0,
+    -75.0
+   ],
+   [
+    75.0,
+    48.37187194824219,
+    75.0
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/land.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Relief.jpg",
+  "limitations": "Open heightfield. Water and foliage are surface cues only. Use at landscape scale.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "TER_044_Mesa",
+  "name": "TER 044 Mesa",
+  "category": "Mountains and Terrain",
+  "path": "Mountains and Terrain/TER_044_Mesa.glb",
+  "format": "GLB",
+  "size": 462120,
+  "sha256": "84da207aaf769217fd1ece600a478feb29d7976118de78285ed44d324154342a",
+  "vertices": 6561,
+  "triangles": 12800,
+  "materials": 1,
+  "textures": 1,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -75.0,
+    0.0,
+    -75.0
+   ],
+   [
+    75.0,
+    49.295509338378906,
+    75.0
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/land.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Relief.jpg",
+  "limitations": "Open heightfield. Water and foliage are surface cues only. Use at landscape scale.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "TER_045_Mesa",
+  "name": "TER 045 Mesa",
+  "category": "Mountains and Terrain",
+  "path": "Mountains and Terrain/TER_045_Mesa.glb",
+  "format": "GLB",
+  "size": 461200,
+  "sha256": "6746723f867ade74cb4f9ff83808cf26ff6fae050f6228f7f665d257b802482b",
+  "vertices": 6561,
+  "triangles": 12800,
+  "materials": 1,
+  "textures": 1,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -75.0,
+    0.0,
+    -75.0
+   ],
+   [
+    75.0,
+    51.46101379394531,
+    75.0
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/land.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Relief.jpg",
+  "limitations": "Open heightfield. Water and foliage are surface cues only. Use at landscape scale.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "TER_046_Seabed",
+  "name": "TER 046 Seabed",
+  "category": "Mountains and Terrain",
+  "path": "Mountains and Terrain/TER_046_Seabed.glb",
+  "format": "GLB",
+  "size": 442584,
+  "sha256": "cd764625c40145cd68f6c191784032887d7d4e01293f0c64f331ff32e80a7bb9",
+  "vertices": 6561,
+  "triangles": 12800,
+  "materials": 1,
+  "textures": 1,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -75.0,
+    0.0,
+    -75.0
+   ],
+   [
+    75.0,
+    11.559151649475098,
+    75.0
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/land.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Relief.jpg",
+  "limitations": "Open heightfield. Water and foliage are surface cues only. Use at landscape scale.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "TER_047_Seabed",
+  "name": "TER 047 Seabed",
+  "category": "Mountains and Terrain",
+  "path": "Mountains and Terrain/TER_047_Seabed.glb",
+  "format": "GLB",
+  "size": 444284,
+  "sha256": "eed01ff2a9fdb5031c8ddc3bf1f9e9e6513368158104fff2cb330156eb3b670e",
+  "vertices": 6561,
+  "triangles": 12800,
+  "materials": 1,
+  "textures": 1,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -75.0,
+    0.0,
+    -75.0
+   ],
+   [
+    75.0,
+    11.587777137756348,
+    75.0
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/land.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Relief.jpg",
+  "limitations": "Open heightfield. Water and foliage are surface cues only. Use at landscape scale.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "TER_048_Seabed",
+  "name": "TER 048 Seabed",
+  "category": "Mountains and Terrain",
+  "path": "Mountains and Terrain/TER_048_Seabed.glb",
+  "format": "GLB",
+  "size": 441872,
+  "sha256": "952067e3b99e4776e40ee5a7189d98148216c721e2e66df91a3bdc8ca20835c8",
+  "vertices": 6561,
+  "triangles": 12800,
+  "materials": 1,
+  "textures": 1,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -75.0,
+    0.0,
+    -75.0
+   ],
+   [
+    75.0,
+    11.916666984558105,
+    75.0
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/land.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Relief.jpg",
+  "limitations": "Open heightfield. Water and foliage are surface cues only. Use at landscape scale.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "TER_049_Seabed",
+  "name": "TER 049 Seabed",
+  "category": "Mountains and Terrain",
+  "path": "Mountains and Terrain/TER_049_Seabed.glb",
+  "format": "GLB",
+  "size": 442740,
+  "sha256": "02c7e0e84034f899471ffa149be3d9833bef3e73e7ed9dd73bb6ae881e5303d6",
+  "vertices": 6561,
+  "triangles": 12800,
+  "materials": 1,
+  "textures": 1,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -75.0,
+    0.0,
+    -75.0
+   ],
+   [
+    75.0,
+    12.348108291625977,
+    75.0
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/land.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Relief.jpg",
+  "limitations": "Open heightfield. Water and foliage are surface cues only. Use at landscape scale.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "TER_050_Seabed",
+  "name": "TER 050 Seabed",
+  "category": "Mountains and Terrain",
+  "path": "Mountains and Terrain/TER_050_Seabed.glb",
+  "format": "GLB",
+  "size": 444040,
+  "sha256": "49b7fa185f9df8d7b2e5712da0edca7a3f141893b33649b7a2824646fa5ea40c",
+  "vertices": 6561,
+  "triangles": 12800,
+  "materials": 1,
+  "textures": 1,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -75.0,
+    0.0,
+    -75.0
+   ],
+   [
+    75.0,
+    13.579901695251465,
+    75.0
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/land.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Relief.jpg",
+  "limitations": "Open heightfield. Water and foliage are surface cues only. Use at landscape scale.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ }
+]
