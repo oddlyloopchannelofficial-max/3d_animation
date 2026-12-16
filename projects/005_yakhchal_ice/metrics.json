@@ -1,0 +1,71 @@
+{
+ "project": "005_yakhchal_ice",
+ "start_epoch": 1797422623,
+ "wall_s": 442.9,
+ "render": {
+  "avg_frame_s": 0.948,
+  "worst_frame_s": 1.362,
+  "frames_rendered": 450
+ },
+ "probe": {
+  "programs": [],
+  "stream_groups": [],
+  "streams": [
+   {
+    "width": 1080,
+    "height": 1920,
+    "r_frame_rate": "60/1",
+    "nb_read_frames": "2700"
+   }
+  ],
+  "format": {
+   "duration": "45.000000",
+   "size": "35572479"
+  }
+ },
+ "scene": {
+  "items": 215,
+  "triangles": 322646,
+  "vertices": 230950,
+  "materials": 76,
+  "characters_typical": 7,
+  "static_merged_items": 51
+ },
+ "reused_assets": [
+  "human_male_young_walk GLB",
+  "human_female_middleage_walk GLB",
+  "env_assets.make_mountain (displaced)",
+  "env_assets.mountain_texture",
+  "shared_prod prod.py pipeline",
+  "persian house/palm procedural patterns"
+ ],
+ "new_assets": [
+  "yakhchal_dome_sectors",
+  "underground_chamber_section",
+  "shade_wall",
+  "freezing_basin",
+  "water_channel",
+  "ice_block_layered",
+  "ice_sheet_freezing",
+  "radiative_arrows",
+  "heat_arrows",
+  "historical_robe_turban_scarf",
+  "pick_tool",
+  "mudbrick_texture",
+  "frost_texture",
+  "strata_texture"
+ ],
+ "final_encode": {
+  "size_bytes": 25673528,
+  "duration_s": 45.0,
+  "width": 1080,
+  "height": 1920,
+  "fps": 60,
+  "frames": 2700,
+  "crf": 22,
+  "loudness_lufs": -16
+ },
+ "render_full_avg_frame_s": 0.814,
+ "production_start_epoch": 1797422623,
+ "production_end_epoch": 1797428540
+}
