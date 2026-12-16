@@ -103,3 +103,4 @@ Initial revisions do not confer approval. After revisions, review all 750 includ
 - Batch 52 · FUR_016_Reading_chair through FUR_020_Desk_chair · 323/700 upgraded, 377 pending. No hero approvals added. See 3d designs/Quality Reports/V93_52.md. Next FUR_021_Settee.
 - Batch 53 · FUR_021_Settee through FUR_025_Display_cubes · 328/700 upgraded, 372 pending. No hero approvals added. See 3d designs/Quality Reports/V93_53.md. Next FUR_026_Library_wall.
 - Batch 54 · FUR_026_Library_wall through FUR_030_Linen_press · 333/700 upgraded, 367 pending. No hero approvals added. See 3d designs/Quality Reports/V93_54.md. Next FUR_031_Bedside.
+- Batch 55 · FUR_031_Bedside through FUR_035_Kitchen_hutch · 338/700 upgraded, 362 pending. No hero approvals added. See 3d designs/Quality Reports/V93_55.md. Next FUR_036_Media_console.
