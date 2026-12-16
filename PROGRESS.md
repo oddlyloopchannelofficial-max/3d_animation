@@ -89,3 +89,4 @@ Initial revisions do not confer approval. After revisions, review all 750 includ
 - Batch 38 · VEH_046_Hopper through VEH_050_Observation · 253/700 upgraded, 447 pending. No hero approvals added. See 3d designs/Quality Reports/V93_38.md. Next BLD_001_Market.
 - Batch 39 · BLD_001_Market through BLD_005_Market · 258/700 upgraded, 442 pending. No hero approvals added. See 3d designs/Quality Reports/V93_39.md. Next BLD_006_Clinic.
 - Batch 40 · BLD_006_Clinic through BLD_010_Clinic · 263/700 upgraded, 437 pending. No hero approvals added. See 3d designs/Quality Reports/V93_40.md. Next BLD_011_Station.
+- Batch 41 · BLD_011_Station through BLD_015_Station · 268/700 upgraded, 432 pending. No hero approvals added. See 3d designs/Quality Reports/V93_41.md. Next BLD_016_Academy.
