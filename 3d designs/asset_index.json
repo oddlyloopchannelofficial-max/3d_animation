@@ -26533,8 +26533,8 @@
   "category": "Land and Water",
   "path": "Animals/Land and Water/ANM_007_Dog.glb",
   "format": "GLB",
-  "size": 1110020,
-  "sha256": "cc2e2fc20a0394d2c9bea83c3abb78d0d4947f97c5699848a3cf13779f560051",
+  "size": 1110036,
+  "sha256": "b31988574ef2b69c44633c414d260aeeca2917264a39006a5899dbaea4b9c004",
   "vertices": 12270,
   "triangles": 22120,
   "materials": 8,
@@ -26546,26 +26546,27 @@
   ],
   "bounds": [
    [
-    -0.14401200413703918,
+    -0.15458205342292786,
     5.751197917902573e-08,
     -0.5095270276069641
    ],
    [
-    0.14401200413703918,
+    0.15458205342292786,
     0.6984800100326538,
     0.6169660687446594
    ]
   ],
   "units": "m",
   "up": "Y",
-  "version": 1,
+  "version": 2,
   "dependencies": [],
   "source": "Tools/fauna.py",
   "license": "original",
   "status": "REQUIRES_VISUAL_REVIEW",
   "limitations": "Study only. Check silhouettes, deformation, species details, ground contact and performance before scene use.",
   "checks": "geometry, indices, weights, animation tracks and Blender import",
-  "geometry_sha256": "def659c2a8fb2036199ed3492bca7196f3c78940b6113457fe53e8a4e674769b"
+  "geometry_sha256": "66fb131a6b114cc5450f052c2ed8641224fd65f0d0eb0949c5803960cd5c0af7",
+  "refinement": "Tools/refine.py"
  },
  {
   "id": "ANM_008_Cat",
@@ -26573,8 +26574,8 @@
   "category": "Land and Water",
   "path": "Animals/Land and Water/ANM_008_Cat.glb",
   "format": "GLB",
-  "size": 1168440,
-  "sha256": "09646171916c98eeb047407c469b6ea1ad0f28fa8169a1eb7ca972fa0bfe0f13",
+  "size": 1168456,
+  "sha256": "8a125d52f53b3ac364ca22f5958a81032f0b61d7aaa00babf1a96f761d563b8c",
   "vertices": 12930,
   "triangles": 23200,
   "materials": 8,
@@ -26586,26 +26587,27 @@
   ],
   "bounds": [
    [
-    -0.09592679888010025,
+    -0.09851190447807312,
     2.772899065917045e-08,
     -0.34347471594810486
    ],
    [
-    0.09592679888010025,
+    0.09851190447807312,
     0.45984870195388794,
     0.35236653685569763
    ]
   ],
   "units": "m",
   "up": "Y",
-  "version": 1,
+  "version": 2,
   "dependencies": [],
   "source": "Tools/fauna.py",
   "license": "original",
   "status": "REQUIRES_VISUAL_REVIEW",
   "limitations": "Study only. Check silhouettes, deformation, species details, ground contact and performance before scene use.",
   "checks": "geometry, indices, weights, animation tracks and Blender import",
-  "geometry_sha256": "96bc9be7f7ed38950a9d60db70238021dc85414394d695783045fcbd8365c17c"
+  "geometry_sha256": "f46a2d9b59244697b606774f90add4504f430d5fb0eb16a60879e63029472786",
+  "refinement": "Tools/refine.py"
  },
  {
   "id": "ANM_009_Cow",
@@ -26613,8 +26615,8 @@
   "category": "Land and Water",
   "path": "Animals/Land and Water/ANM_009_Cow.glb",
   "format": "GLB",
-  "size": 944564,
-  "sha256": "4c9361a17030d9564c164163fa0a1598237a71abaa9acb4178ca70b4cab2aa53",
+  "size": 944580,
+  "sha256": "8173928a7dbd9eb6fa25357008f4f4a7e05fab01e63a55defb85eb1541390c91",
   "vertices": 9570,
   "triangles": 17376,
   "materials": 8,
@@ -26626,26 +26628,27 @@
   ],
   "bounds": [
    [
-    -0.4141225814819336,
+    -0.3828558325767517,
     1.4583395113731967e-07,
     -1.2124148607254028
    ],
    [
-    0.4141225814819336,
+    0.3828558325767517,
     1.5997076034545898,
     1.4383533000946045
    ]
   ],
   "units": "m",
   "up": "Y",
-  "version": 1,
+  "version": 2,
   "dependencies": [],
   "source": "Tools/fauna.py",
   "license": "original",
   "status": "REQUIRES_VISUAL_REVIEW",
   "limitations": "Study only. Check silhouettes, deformation, species details, ground contact and performance before scene use.",
   "checks": "geometry, indices, weights, animation tracks and Blender import",
-  "geometry_sha256": "527f6802ab2afda89dae5ee39b9b82ce1bc208801c2d0e675bb3847d87f3ee83"
+  "geometry_sha256": "83a1e67a574eab9a7229120761598b3cbcf772e04ba82864d2fe42360428e189",
+  "refinement": "Tools/refine.py"
  },
  {
   "id": "ANM_010_Bull",
@@ -26693,8 +26696,8 @@
   "category": "Land and Water",
   "path": "Animals/Land and Water/ANM_011_Buffalo.glb",
   "format": "GLB",
-  "size": 895984,
-  "sha256": "357b8d3db6d24410c08c4218164fc11738dae44a59840875719ad4ee334aa84c",
+  "size": 896004,
+  "sha256": "d8829c1ad614aebb6722c1528b976b92046a4f9e22d86dd0cca79ba1ce2c4f33",
   "vertices": 9570,
   "triangles": 17376,
   "materials": 8,
@@ -26706,26 +26709,27 @@
   ],
   "bounds": [
    [
-    -0.5596251487731934,
+    -0.49679431319236755,
     1.684279453684212e-07,
     -1.4096660614013672
    ],
    [
-    0.5596251487731934,
+    0.49679431319236755,
     1.817474126815796,
     1.6850470304489136
    ]
   ],
   "units": "m",
   "up": "Y",
-  "version": 1,
+  "version": 2,
   "dependencies": [],
   "source": "Tools/fauna.py",
   "license": "original",
   "status": "REQUIRES_VISUAL_REVIEW",
   "limitations": "Study only. Check silhouettes, deformation, species details, ground contact and performance before scene use.",
   "checks": "geometry, indices, weights, animation tracks and Blender import",
-  "geometry_sha256": "36ad7d789746eb034b408ea107c38dcb77988d2aa96675ac8a8fb3e680a1b5db"
+  "geometry_sha256": "82d48bf8f792d065a0c209818d9f8e3fc352c32fad847673f857b3b9c535e91a",
+  "refinement": "Tools/refine.py"
  },
  {
   "id": "ANM_012_Goat",
@@ -26813,8 +26817,8 @@
   "category": "Land and Water",
   "path": "Animals/Land and Water/ANM_014_Horse.glb",
   "format": "GLB",
-  "size": 898456,
-  "sha256": "1725f8042cc0f55f662483ceba7d9ed8576f8b5935bdbac44c786137386ae3c9",
+  "size": 898460,
+  "sha256": "80460acff9fea82907be0ab53b397b5ef814ed134669014674a71ce701b46a27",
   "vertices": 9438,
   "triangles": 17156,
   "materials": 8,
@@ -26826,26 +26830,27 @@
   ],
   "bounds": [
    [
-    -0.39173758029937744,
+    -0.3828558325767517,
     1.6740094110900827e-07,
     -1.2195444107055664
    ],
    [
-    0.39173758029937744,
+    0.3828558325767517,
     2.124340057373047,
     1.5219533443450928
    ]
   ],
   "units": "m",
   "up": "Y",
-  "version": 1,
+  "version": 2,
   "dependencies": [],
   "source": "Tools/fauna.py",
   "license": "original",
   "status": "REQUIRES_VISUAL_REVIEW",
   "limitations": "Study only. Check silhouettes, deformation, species details, ground contact and performance before scene use.",
   "checks": "geometry, indices, weights, animation tracks and Blender import",
-  "geometry_sha256": "ad40aa4557cb44b191e1059efc55284c4596d9634848d80a14bb2252f69cf674"
+  "geometry_sha256": "cc7aa8d24756fa809fc60ac0a7242158d2843fdb90d6b095e6ea49f5b1b58875",
+  "refinement": "Tools/refine.py"
  },
  {
   "id": "ANM_015_Donkey",
@@ -26853,8 +26858,8 @@
   "category": "Land and Water",
   "path": "Animals/Land and Water/ANM_015_Donkey.glb",
   "format": "GLB",
-  "size": 909936,
-  "sha256": "1812e6a71e105c05de3666bb5871a17c841bf365d8b0a5ce1cb1eb7a7b6fbf29",
+  "size": 909952,
+  "sha256": "6810a27e8bb65286d0dd7e34931a88fb54e6cb871df5fedf0b87fdfed38735a5",
   "vertices": 9438,
   "triangles": 17156,
   "materials": 8,
@@ -26866,26 +26871,27 @@
   ],
   "bounds": [
    [
-    -0.29100507497787476,
+    -0.3127295672893524,
     1.2632095547360223e-07,
     -0.9549253582954407
    ],
    [
-    0.29100507497787476,
+    0.3127295672893524,
     1.7817000150680542,
     1.1980171203613281
    ]
   ],
   "units": "m",
   "up": "Y",
-  "version": 1,
+  "version": 2,
   "dependencies": [],
   "source": "Tools/fauna.py",
   "license": "original",
   "status": "REQUIRES_VISUAL_REVIEW",
   "limitations": "Study only. Check silhouettes, deformation, species details, ground contact and performance before scene use.",
   "checks": "geometry, indices, weights, animation tracks and Blender import",
-  "geometry_sha256": "a26496dbb527565aef33e9577f6fb6f7767feb57661ca571d3de1459bf953ffb"
+  "geometry_sha256": "9628ffb020aaeda4cfa06f2617d2e672a54404baa6745cbe46187ed2cc0cec7d",
+  "refinement": "Tools/refine.py"
  },
  {
   "id": "ANM_016_Pig",
@@ -26973,8 +26979,8 @@
   "category": "Land and Water",
   "path": "Animals/Land and Water/ANM_018_Camel.glb",
   "format": "GLB",
-  "size": 922184,
-  "sha256": "4f78b68dd105ac42dfe3c06cdf013d13d5685e5af0e24fa0cc11802e0c2c152d",
+  "size": 922200,
+  "sha256": "a969095bab61badcce2b292e4efc4b7e6bae0b11ba6ed4df7e03c3bc21399719",
   "vertices": 9553,
   "triangles": 17368,
   "materials": 8,
@@ -26986,26 +26992,27 @@
   ],
   "bounds": [
    [
-    -0.4588926136493683,
+    -0.4073713421821594,
     1.971839367342909e-07,
     -1.3195894956588745
    ],
    [
-    0.4588926136493683,
+    0.4073713421821594,
     2.649980068206787,
     1.5771958827972412
    ]
   ],
   "units": "m",
   "up": "Y",
-  "version": 1,
+  "version": 2,
   "dependencies": [],
   "source": "Tools/fauna.py",
   "license": "original",
   "status": "REQUIRES_VISUAL_REVIEW",
   "limitations": "Study only. Check silhouettes, deformation, species details, ground contact and performance before scene use.",
   "checks": "geometry, indices, weights, animation tracks and Blender import",
-  "geometry_sha256": "8925c88dbafdaaf77bb06d2e3c6e20a92bb5287f4bd9494a1851160325aaea70"
+  "geometry_sha256": "65b09cfddd1e8f8381c00a14cf50a74b7a0953ab3ae53b1b15003bc5915e9fa0",
+  "refinement": "Tools/refine.py"
  },
  {
   "id": "ANM_019_Elephant",
@@ -27213,8 +27220,8 @@
   "category": "Land and Water",
   "path": "Animals/Land and Water/ANM_024_Wolf.glb",
   "format": "GLB",
-  "size": 1106804,
-  "sha256": "4343b9084961d2329220b510dd45e9d224522f16b8dfc00800c7050b7216c0d2",
+  "size": 1106816,
+  "sha256": "4bde5e4e52ee953dc39c373608fadec9a8973c88049bdaed11204a89a440a242",
   "vertices": 12270,
   "triangles": 22120,
   "materials": 8,
@@ -27226,26 +27233,27 @@
   ],
   "bounds": [
    [
-    -0.21037933230400085,
+    -0.19702380895614624,
     8.42139726842106e-08,
     -0.7731985449790955
    ],
    [
-    0.21037933230400085,
+    0.19702380895614624,
     0.9795600175857544,
     0.854502260684967
    ]
   ],
   "units": "m",
   "up": "Y",
-  "version": 1,
+  "version": 2,
   "dependencies": [],
   "source": "Tools/fauna.py",
   "license": "original",
   "status": "REQUIRES_VISUAL_REVIEW",
   "limitations": "Study only. Check silhouettes, deformation, species details, ground contact and performance before scene use.",
   "checks": "geometry, indices, weights, animation tracks and Blender import",
-  "geometry_sha256": "7f24f919c6e1f7e07d866e584cec2d335fe634026487218c7ab060180e140aeb"
+  "geometry_sha256": "cae8bb15939576ca156191deaca3ac7cf450599bf923adc4b94af1aa371d66d1",
+  "refinement": "Tools/refine.py"
  },
  {
   "id": "ANM_025_Fox",
@@ -27253,8 +27261,8 @@
   "category": "Land and Water",
   "path": "Animals/Land and Water/ANM_025_Fox.glb",
   "format": "GLB",
-  "size": 1108308,
-  "sha256": "a1525664b99881ae49c010dc63cd5d89fbd7ae8f3f7a894e712579452e876987",
+  "size": 1108324,
+  "sha256": "e23e9c48c20c87b67d196831ad1c6f387c141f0684497a30a940a35d52c24a0f",
   "vertices": 12270,
   "triangles": 22120,
   "materials": 8,
@@ -27266,26 +27274,27 @@
   ],
   "bounds": [
    [
-    -0.11687741428613663,
+    -0.11162668466567993,
     4.21069863421053e-08,
     -0.5371953845024109
    ],
    [
-    0.11687741428613663,
+    0.11162668466567993,
     0.5284799933433533,
     0.5130298733711243
    ]
   ],
   "units": "m",
   "up": "Y",
-  "version": 1,
+  "version": 2,
   "dependencies": [],
   "source": "Tools/fauna.py",
   "license": "original",
   "status": "REQUIRES_VISUAL_REVIEW",
   "limitations": "Study only. Check silhouettes, deformation, species details, ground contact and performance before scene use.",
   "checks": "geometry, indices, weights, animation tracks and Blender import",
-  "geometry_sha256": "83066f53326c87fe5ca71884055cb85e0f9ce9a3bf0bfd000ed0fe599da4a782"
+  "geometry_sha256": "cc93d7db13fcb1ecff3eb4e4cba69e333dcc6a8d69b107bb8dc5c0bb539ddd66",
+  "refinement": "Tools/refine.py"
  },
  {
   "id": "ANM_026_Bear",
@@ -27453,8 +27462,8 @@
   "category": "Land and Water",
   "path": "Animals/Land and Water/ANM_030_Giraffe.glb",
   "format": "GLB",
-  "size": 932212,
-  "sha256": "1547746b84640e7da89ae6990d008aef541bb6ac3a910338abecc04a8b4b3fea",
+  "size": 932236,
+  "sha256": "49b377cf88dee46c5fcf7cc1a4e9076bad074eed29a0001c6e8db52f0d7db1c9",
   "vertices": 9570,
   "triangles": 17376,
   "materials": 8,
@@ -27466,26 +27475,27 @@
   ],
   "bounds": [
    [
-    -0.503662645816803,
+    -0.44711488485336304,
     3.1426188229488616e-07,
     -1.3863292932510376
    ],
    [
-    0.503662645816803,
+    0.44711488485336304,
     5.409756660461426,
     1.599910855293274
    ]
   ],
   "units": "m",
   "up": "Y",
-  "version": 1,
+  "version": 2,
   "dependencies": [],
   "source": "Tools/fauna.py",
   "license": "original",
   "status": "REQUIRES_VISUAL_REVIEW",
   "limitations": "Study only. Check silhouettes, deformation, species details, ground contact and performance before scene use.",
   "checks": "geometry, indices, weights, animation tracks and Blender import",
-  "geometry_sha256": "0c03f7666b920082ccba251639cf6ac854857987315a04e76ae1ede8b1ccab77"
+  "geometry_sha256": "6953f0cf3e8080e605dbddd7af7d67c80fdca8c941e7a55bc1ef0fd4952ce049",
+  "refinement": "Tools/refine.py"
  },
  {
   "id": "ANM_031_Zebra",
