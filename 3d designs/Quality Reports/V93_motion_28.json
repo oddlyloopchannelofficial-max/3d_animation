@@ -1,0 +1,71 @@
+{
+  "BRD_048_Cardinal": {
+    "Flight_Armature": {
+      "samples": 17,
+      "min_z": -0.08260108530521393,
+      "max_floor": -0.034999996423721313,
+      "loop_error": 0.0,
+      "max_travel": 0.11487815234876703
+    },
+    "Glide_Armature": {
+      "samples": 17,
+      "min_z": -0.034999996423721313,
+      "max_floor": -0.034999996423721313,
+      "loop_error": 0.0,
+      "max_travel": 0.011100143592910935
+    },
+    "Look_Armature": {
+      "samples": 17,
+      "min_z": -0.034999996423721313,
+      "max_floor": -0.034999996423721313,
+      "loop_error": 0.0,
+      "max_travel": 0.016427975715305063
+    }
+  },
+  "BRD_049_Swallow": {
+    "Flight_Armature": {
+      "samples": 17,
+      "min_z": -0.09510158002376556,
+      "max_floor": -0.027000000700354576,
+      "loop_error": 0.0,
+      "max_travel": 0.13186214942821173
+    },
+    "Glide_Armature": {
+      "samples": 17,
+      "min_z": -0.027000000700354576,
+      "max_floor": -0.027000000700354576,
+      "loop_error": 0.0,
+      "max_travel": 0.01293258863989549
+    },
+    "Look_Armature": {
+      "samples": 17,
+      "min_z": -0.027000000700354576,
+      "max_floor": -0.027000000700354576,
+      "loop_error": 0.0,
+      "max_travel": 0.013615261307619083
+    }
+  },
+  "BRD_050_Hoopoe": {
+    "Flight_Armature": {
+      "samples": 17,
+      "min_z": -0.13115602731704712,
+      "max_floor": -0.03500000014901161,
+      "loop_error": 0.0,
+      "max_travel": 0.18238777361523192
+    },
+    "Glide_Armature": {
+      "samples": 17,
+      "min_z": -0.03500000014901161,
+      "max_floor": -0.03500000014901161,
+      "loop_error": 0.0,
+      "max_travel": 0.017643003989976914
+    },
+    "Look_Armature": {
+      "samples": 17,
+      "min_z": -0.03500000014901161,
+      "max_floor": -0.03500000014901161,
+      "loop_error": 0.0,
+      "max_travel": 0.0358654876790208
+    }
+  }
+}
