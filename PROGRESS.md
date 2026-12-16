@@ -80,3 +80,4 @@ Initial revisions do not confer approval. After revisions, review all 750 includ
 - Batch 29 · VEH_001_Sedan through VEH_005_City · 208/700 upgraded, 492 pending. No hero approvals added. See 3d designs/Quality Reports/V93_29.md. Next VEH_006_Crossover.
 - Batch 30 · VEH_006_Crossover through VEH_010_Single_cab · 213/700 upgraded, 487 pending. No hero approvals added. See 3d designs/Quality Reports/V93_30.md. Next VEH_011_People_carrier.
 - Batch 31 · VEH_011_People_carrier through VEH_015_Bus_03 · 218/700 upgraded, 482 pending. No hero approvals added. See 3d designs/Quality Reports/V93_31.md. Next VEH_016_Bus_04.
+- Batch 32 · VEH_016_Bus_04 through VEH_020_Bus_08 · 223/700 upgraded, 477 pending. No hero approvals added. See 3d designs/Quality Reports/V93_32.md. Next VEH_021_Cargo_1.
