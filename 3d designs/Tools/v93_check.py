@@ -25,5 +25,5 @@ for p in sorted(Path(__import__('sys').argv[1]).glob('*.glb')):
  v=np.vstack(pts);assert np.ptp(v,axis=0).min()>0
  assert all(np.isfinite(acc(k)).all() for k in range(len(d['accessors'])))
  records[p.stem]=dict(bones=len(d['skins'][0]['joints']),clips=[c['name'] for c in d['animations']],size=len(b),vertices=len(v),triangles=nt,geometry_sha256=sha(v.tobytes()),sha256=sha(b),bounds=[v.min(0).tolist(),v.max(0).tolist()],materials=len(d['materials']),textures=len(d['textures']))
-assert len(set(r['geometry_sha256'] for r in records.values()))==5
+assert len(set(r['geometry_sha256'] for r in records.values()))==len(records)>0
 print(json.dumps(records))

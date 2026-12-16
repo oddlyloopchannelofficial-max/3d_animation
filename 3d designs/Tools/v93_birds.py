@@ -131,7 +131,16 @@ def fly(key):
  m=make(key);colors=row[8:];big=name in 'Crane Heron Flamingo Stork Ibis Ostrich Swan Goose Peacock Turkey Pelican'.split()
  ground=name in ['Chicken','Ostrich','Penguin','Peacock','Turkey','Quail','Pheasant']
  peng=name=='Penguin';hook=name in 'Eagle Hawk Owl Parrot Macaw Cockatoo Flamingo Falcon Kite Kestrel Vulture'.split()
- for a,c in enumerate(colors):fabric(m,['Breast','Coverts','Crown','Bill'][a],c,i+a,'spots' if name in ('Quail','Owl','Starling') and a==0 else 'weave')
+ for a,c in enumerate(colors):
+  if i<25 or a!=1:
+   fabric(m,['Breast','Coverts','Crown','Bill'][a],c,i+a,'spots' if name in ('Quail','Owl','Starling') and a==0 else 'weave')
+   continue
+  y,x=np.mgrid[:192,:192]/192
+  f=1+.053*sin(420*y+72*abs(x-.5))+.035*np.random.default_rng(i).normal(size=y.shape)
+  if name in ('Macaw','BlueJay','Puffin','Hoopoe','Waxwing','Magpie','Cardinal','Kestrel','Hawk','Kingfisher','Swallow'):f*=1-.42*np.exp(-((y-.77)/.045)**2)
+  f*=1-.24*y**5
+  m.mat('Coverts','ffffff',.79,tex=255*f[:,:,None]*rgb(c))
+
  for c in ['11131b','ffda7f','fff6da','c33832','1d9a86','255795']:m.mat('Accent '+c,c,.39)
  h=r*(2.9 if big else 1.33) if ground else 0
  if peng:h=L*.55
@@ -155,8 +164,13 @@ def fly(key):
  if name in ['Macaw','Cockatoo','Puffin','Toucan','Pelican']:
   for side in (-1,1):
    oval(m,[side*.812*H,Y+.06*H,Z+.25*H],[.217*H,.389*H,.47*H],6,2)
+ if name in ('Puffin','Toucan'):
+  for j in [.34,.72]:
+   w=H*.41*(1-j**1.7+.05);z0=Z+.77*H+B*j*(1.32 if name=='Puffin' else 1)
+   oval(m,[0,Y-.091*H,z0],[w,.62*H*(1-j*j+.046),.028*B],7 if j<.5 else 5,2)
  if name=='Pelican':
   oval(m,[0,Y-.328*H,Z+.72*H+.434*B],[.491*H,.472*H,.479*B],5,2)
+ if name in ('Ibis','Crane','Heron','Stork','Albatross','Hoopoe'):B*=1.23
  if name=='Robin':
   oval(m,[0,Y-.57*H,Z+.26*H],[.89*H,.797*H,.69*H],0,2)
  if name=='Owl':
@@ -172,7 +186,7 @@ def fly(key):
   oval(m,[0,Y-.32*H,Z+H],[.23*H,.155*H,.28*H],3,2)
 
  thick=.37 if name in ("Goose","Swan") else .65 if name in ['Toucan','Puffin','Pelican'] else .4 if hook else .22
- sweep(m,[[0,Y-H*(.08+(.59 if hook else .23 if name in ['Ibis','Hoopoe'] else .04)*q**3),Z+H*.77+B*q,H*thick*(1-(.51 if name in ("Goose","Swan") else 1)*q**1.7+.03),H*thick*(1-q**2+.03)] for q in np.linspace(0,1,9)],3,2)
+ sweep(m,[[0,Y-H*(.08+(.59 if hook else .23 if name in ['Ibis','Hoopoe'] else .04)*q**3),Z+H*.77+B*q*(1.32 if name=='Puffin' else 1),H*(.409 if name in ('Puffin','Toucan') else thick)*(1-(.51 if name in ("Goose","Swan") else 1)*q**1.7+.03),H*thick*(1-q**2+.03)] for q in np.linspace(0,1,9)],3,2)
  for s in [-1,1]:
   for rad,dx,dy,col in [] if name=="Owl" else [(.211,.918,.14,5),(.177,1.012,.15,4),(.044,1.171,.20,6)]:oval(m,[s*H*dx,Y+H*dy,Z+.283*H],[rad*H]*3,col,2)
   if not ground and not big:
