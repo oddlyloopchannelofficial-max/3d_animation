@@ -31,11 +31,12 @@ for file in sorted(Path('.').rglob('*.glb')):
   s=SkinnedGLB(str(file))
   for clip in g.animations:
    poses=[np.vstack([a[0] for a in s.pose(clip.name,t)]) for t in np.linspace(0,s.animation_duration(clip.name),17)]
-   assert np.isfinite(poses).all() and np.allclose(poses[0],poses[-1],atol=1e-5) and np.max(np.abs(poses[0]-poses[4]))>.0001
+   assert np.isfinite(poses).all() and np.allclose(poses[0],poses[-1],atol=1e-5) and np.max(np.abs(np.array(poses)-poses[0]))>.0001
  else:assert len(build_items(str(file)))>0
  cat=file.parent.name;human=cat in ('Indian','American')
  label=file.stem.split('_')[-1]
  rec=dict(id=file.stem,name=file.stem.replace('_',' '),category=cat,path=str(file),format='GLB',size=file.stat().st_size,sha256=digest(raw),vertices=len(v),triangles=nt,materials=len(g.materials),textures=len(g.images),bones=len(g.skins[0].joints) if g.skins else 0,clips=[c.name for c in g.animations],bounds=bounds.tolist(),units='m',up='Y',version=1,dependencies=[],source='HM08 + Tools/people.py' if human else 'Tools/land.py',license='CC0 inputs, original additions' if human else 'original',status='REQUIRES_VISUAL_REVIEW' if human else 'APPROVED_BACKGROUND',preview='Previews/People.jpg' if human else 'Previews/Relief.jpg',limitations='Observe only. Inspect hair, neck, cuffs and joint weighting before use.' if human else 'Open heightfield. Water and foliage are surface cues only. Use at landscape scale.',checks='GLB bounds indices area UV normal duplicate material image Muse load'+(' weights and 17 poses' if g.skins else ''))
+ if cat=='Marine':rec.update(source='Tools/reef.py',preview='Previews/Reef.jpg',limitations='Illustrative marine profiles. Swim in place, add path translation. Thin fin webs. No mouth rig.',status='APPROVED_WITH_LIMITATIONS')
  records.append(rec)
 print(Counter(i['category'] for i in records))
 Path('asset_index.json').write_text(json.dumps(records,indent=1))

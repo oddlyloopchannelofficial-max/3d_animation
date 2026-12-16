@@ -1,5 +1,239 @@
 [
  {
+  "id": "ANM_001_Anemonefish",
+  "name": "ANM 001 Anemonefish",
+  "category": "Marine",
+  "path": "Animals/Marine/ANM_001_Anemonefish.glb",
+  "format": "GLB",
+  "size": 882360,
+  "sha256": "c6da2b895f8447e2d0b8c8759535491475ae7d6c8e085b8e89a596435df819cb",
+  "vertices": 11483,
+  "triangles": 20160,
+  "materials": 5,
+  "textures": 1,
+  "bones": 6,
+  "clips": [
+   "Swim"
+  ],
+  "bounds": [
+   [
+    -0.00018600000475998968,
+    -0.02231741137802601,
+    -0.015514371916651726
+   ],
+   [
+    0.10908198356628418,
+    0.026375221088528633,
+    0.015421371906995773
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/reef.py",
+  "license": "original",
+  "status": "APPROVED_WITH_LIMITATIONS",
+  "preview": "Previews/Reef.jpg",
+  "limitations": "Illustrative marine profiles. Swim in place, add path translation. Thin fin webs. No mouth rig.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load weights and 17 poses"
+ },
+ {
+  "id": "ANM_002_BlueTang",
+  "name": "ANM 002 BlueTang",
+  "category": "Marine",
+  "path": "Animals/Marine/ANM_002_BlueTang.glb",
+  "format": "GLB",
+  "size": 842932,
+  "sha256": "ac058e26896eec35d0ddcdb241a9f4f97ede54ea62b357515cd0bc17c4862310",
+  "vertices": 11483,
+  "triangles": 20160,
+  "materials": 5,
+  "textures": 1,
+  "bones": 6,
+  "clips": [
+   "Swim"
+  ],
+  "bounds": [
+   [
+    -0.00042799999937415123,
+    -0.06294853240251541,
+    -0.03099173866212368
+   ],
+   [
+    0.2612449824810028,
+    0.06934116780757904,
+    0.030777737498283386
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/reef.py",
+  "license": "original",
+  "status": "APPROVED_WITH_LIMITATIONS",
+  "preview": "Previews/Reef.jpg",
+  "limitations": "Illustrative marine profiles. Swim in place, add path translation. Thin fin webs. No mouth rig.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load weights and 17 poses"
+ },
+ {
+  "id": "ANM_003_Butterflyfish",
+  "name": "ANM 003 Butterflyfish",
+  "category": "Marine",
+  "path": "Animals/Marine/ANM_003_Butterflyfish.glb",
+  "format": "GLB",
+  "size": 848408,
+  "sha256": "e5ac4eb3c1d1db42affa7a66e299bec4750c2c4f3ca78ccbda7ebad056ce87d4",
+  "vertices": 11483,
+  "triangles": 20160,
+  "materials": 5,
+  "textures": 1,
+  "bones": 6,
+  "clips": [
+   "Swim"
+  ],
+  "bounds": [
+   [
+    -0.0002640000020619482,
+    -0.04740409180521965,
+    -0.01766439899802208
+   ],
+   [
+    0.15689432621002197,
+    0.057610929012298584,
+    0.01753239892423153
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/reef.py",
+  "license": "original",
+  "status": "APPROVED_WITH_LIMITATIONS",
+  "preview": "Previews/Reef.jpg",
+  "limitations": "Illustrative marine profiles. Swim in place, add path translation. Thin fin webs. No mouth rig.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load weights and 17 poses"
+ },
+ {
+  "id": "ANM_004_Tuna",
+  "name": "ANM 004 Tuna",
+  "category": "Marine",
+  "path": "Animals/Marine/ANM_004_Tuna.glb",
+  "format": "GLB",
+  "size": 847508,
+  "sha256": "28c846a4b20c6e4c90668b9b744cfa395170d61d736b0a22c5fe06a7a8127fd9",
+  "vertices": 11483,
+  "triangles": 20160,
+  "materials": 5,
+  "textures": 1,
+  "bones": 6,
+  "clips": [
+   "Swim"
+  ],
+  "bounds": [
+   [
+    -0.00171999994199723,
+    -0.21885280311107635,
+    -0.1400262415409088
+   ],
+   [
+    1.121440052986145,
+    0.2369961440563202,
+    0.1391662359237671
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/reef.py",
+  "license": "original",
+  "status": "APPROVED_WITH_LIMITATIONS",
+  "preview": "Previews/Reef.jpg",
+  "limitations": "Illustrative marine profiles. Swim in place, add path translation. Thin fin webs. No mouth rig.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load weights and 17 poses"
+ },
+ {
+  "id": "ANM_005_Angelfish",
+  "name": "ANM 005 Angelfish",
+  "category": "Marine",
+  "path": "Animals/Marine/ANM_005_Angelfish.glb",
+  "format": "GLB",
+  "size": 869448,
+  "sha256": "eae5f71968d1753857f8a67f352841f3d1433ba58dba17ae477e5b107bf695df",
+  "vertices": 11483,
+  "triangles": 20160,
+  "materials": 5,
+  "textures": 1,
+  "bones": 6,
+  "clips": [
+   "Swim"
+  ],
+  "bounds": [
+   [
+    -0.0003239999932702631,
+    -0.07491033524274826,
+    -0.02378503605723381
+   ],
+   [
+    0.19403418898582458,
+    0.08772170543670654,
+    0.023623034358024597
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/reef.py",
+  "license": "original",
+  "status": "APPROVED_WITH_LIMITATIONS",
+  "preview": "Previews/Reef.jpg",
+  "limitations": "Illustrative marine profiles. Swim in place, add path translation. Thin fin webs. No mouth rig.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load weights and 17 poses"
+ },
+ {
+  "id": "ANM_006_Mackerel",
+  "name": "ANM 006 Mackerel",
+  "category": "Marine",
+  "path": "Animals/Marine/ANM_006_Mackerel.glb",
+  "format": "GLB",
+  "size": 863932,
+  "sha256": "fb03f0ae1942547cd11940301f158844ed14a8da6a6c8177078afc26a46f75ae",
+  "vertices": 11483,
+  "triangles": 20160,
+  "materials": 5,
+  "textures": 1,
+  "bones": 6,
+  "clips": [
+   "Swim"
+  ],
+  "bounds": [
+   [
+    -0.0006399999838322401,
+    -0.0732927992939949,
+    -0.04570278525352478
+   ],
+   [
+    0.4009973108768463,
+    0.0732927992939949,
+    0.0453827865421772
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/reef.py",
+  "license": "original",
+  "status": "APPROVED_WITH_LIMITATIONS",
+  "preview": "Previews/Reef.jpg",
+  "limitations": "Illustrative marine profiles. Swim in place, add path translation. Thin fin webs. No mouth rig.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load weights and 17 poses"
+ },
+ {
   "id": "HUM_AME_001",
   "name": "HUM AME 001",
   "category": "American",
