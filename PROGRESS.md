@@ -84,3 +84,4 @@ Initial revisions do not confer approval. After revisions, review all 750 includ
 - Batch 33 · VEH_021_Cargo_1 through VEH_025_Cargo_5 · 228/700 upgraded, 472 pending. No hero approvals added. See 3d designs/Quality Reports/V93_33.md. Next VEH_026_Flat_6.
 - Batch 34 · VEH_026_Flat_6 through VEH_030_Flat_10 · 233/700 upgraded, 467 pending. No hero approvals added. See 3d designs/Quality Reports/V93_34.md. Next VEH_031_Dugout.
 - Batch 35 · VEH_031_Dugout through VEH_035_Fishing_launch · 238/700 upgraded, 462 pending. No hero approvals added. See 3d designs/Quality Reports/V93_35.md. Next VEH_036_Pilot_boat.
+- Batch 36 · VEH_036_Pilot_boat through VEH_040_Schooner · 243/700 upgraded, 457 pending. No hero approvals added. See 3d designs/Quality Reports/V93_36.md. Next VEH_041_Tram.
