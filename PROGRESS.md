@@ -45,3 +45,4 @@ Recovery base c636c25d. All 750 digests and GLB or ZIP structures checked. See Q
 - V9 surface pass MAT 31 through 40. ZIP decode, seam checks and CPU sphere previews passed. Renderer approval pending.
 - V9 surface pass MAT 41 through 50. ZIP decode, seam checks and CPU sphere previews passed. Renderer approval pending.
 - Mesh batch 01 • BRD_013_Peacock through CLO_045_Running_set. 10/700 upgraded. Blender import and bounds passed. Hero approval pending.
+- Mesh batch 02 • HUM_AME_001 through HUM_AME_010. 20/700 upgraded. Blender import and bounds passed. Hero approval pending.
