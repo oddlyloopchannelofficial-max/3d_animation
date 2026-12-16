@@ -234,6 +234,2090 @@
   "checks": "GLB bounds indices area UV normal duplicate material image Muse load weights and 17 poses"
  },
  {
+  "id": "BRD_001_Gull",
+  "name": "BRD 001 Gull",
+  "category": "Birds",
+  "path": "Birds/BRD_001_Gull.glb",
+  "format": "GLB",
+  "size": 710540,
+  "sha256": "76afe5812113d1c6437c81d10efe3eca3e98e3a43ce62eefb49e5d472ae1e101",
+  "vertices": 8217,
+  "triangles": 13376,
+  "materials": 7,
+  "textures": 7,
+  "bones": 7,
+  "clips": [
+   "Flight"
+  ],
+  "bounds": [
+   [
+    -0.6052584052085876,
+    -0.08555324375629425,
+    -0.3403399884700775
+   ],
+   [
+    0.6052584052085876,
+    0.10424000024795532,
+    0.2976680099964142
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/flight.py",
+  "license": "original",
+  "status": "APPROVED_WITH_LIMITATIONS",
+  "preview": "Previews/Flight.jpg",
+  "limitations": "Flight only. Tucked feet omitted. Add world travel, use at distance.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load weights and 17 poses"
+ },
+ {
+  "id": "BRD_002_Swift",
+  "name": "BRD 002 Swift",
+  "category": "Birds",
+  "path": "Birds/BRD_002_Swift.glb",
+  "format": "GLB",
+  "size": 702476,
+  "sha256": "43b02835ef002e9ec855b8cf1e2b189be63c94e6eb606d6cbc9d9806240eebc3",
+  "vertices": 8217,
+  "triangles": 13376,
+  "materials": 7,
+  "textures": 7,
+  "bones": 7,
+  "clips": [
+   "Flight"
+  ],
+  "bounds": [
+   [
+    -0.21806636452674866,
+    -0.022360507398843765,
+    -0.11702677607536316
+   ],
+   [
+    0.21806636452674866,
+    0.03195999935269356,
+    0.08488000184297562
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/flight.py",
+  "license": "original",
+  "status": "APPROVED_WITH_LIMITATIONS",
+  "preview": "Previews/Flight.jpg",
+  "limitations": "Flight only. Tucked feet omitted. Add world travel, use at distance.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load weights and 17 poses"
+ },
+ {
+  "id": "BRD_003_Raven",
+  "name": "BRD 003 Raven",
+  "category": "Birds",
+  "path": "Birds/BRD_003_Raven.glb",
+  "format": "GLB",
+  "size": 700708,
+  "sha256": "6fdd99f3921c96ceaf1281977eb281223de9b7dbe64b8a0082ace9aa2de4ab46",
+  "vertices": 8217,
+  "triangles": 13376,
+  "materials": 7,
+  "textures": 7,
+  "bones": 7,
+  "clips": [
+   "Flight"
+  ],
+  "bounds": [
+   [
+    -0.6152560114860535,
+    -0.1011083796620369,
+    -0.41822999715805054
+   ],
+   [
+    0.6152560114860535,
+    0.12999999523162842,
+    0.37344399094581604
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/flight.py",
+  "license": "original",
+  "status": "APPROVED_WITH_LIMITATIONS",
+  "preview": "Previews/Flight.jpg",
+  "limitations": "Flight only. Tucked feet omitted. Add world travel, use at distance.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load weights and 17 poses"
+ },
+ {
+  "id": "BRD_004_Tern",
+  "name": "BRD 004 Tern",
+  "category": "Birds",
+  "path": "Birds/BRD_004_Tern.glb",
+  "format": "GLB",
+  "size": 711864,
+  "sha256": "e491ed03e98055e3f4e54804bf4e2d6009082eb890b635dbb641c50461328fad",
+  "vertices": 8217,
+  "triangles": 13376,
+  "materials": 7,
+  "textures": 7,
+  "bones": 7,
+  "clips": [
+   "Flight"
+  ],
+  "bounds": [
+   [
+    -0.38214239478111267,
+    -0.042776621878147125,
+    -0.27963659167289734
+   ],
+   [
+    0.38214239478111267,
+    0.06199999898672104,
+    0.21515999734401703
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/flight.py",
+  "license": "original",
+  "status": "APPROVED_WITH_LIMITATIONS",
+  "preview": "Previews/Flight.jpg",
+  "limitations": "Flight only. Tucked feet omitted. Add world travel, use at distance.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load weights and 17 poses"
+ },
+ {
+  "id": "BRD_005_Mallard",
+  "name": "BRD 005 Mallard",
+  "category": "Birds",
+  "path": "Birds/BRD_005_Mallard.glb",
+  "format": "GLB",
+  "size": 709832,
+  "sha256": "cc4d28d4f940e753b0a16bdba28a9bd1885c829a73d01a468a2c981be32f5194",
+  "vertices": 8217,
+  "triangles": 13376,
+  "materials": 7,
+  "textures": 7,
+  "bones": 7,
+  "clips": [
+   "Flight"
+  ],
+  "bounds": [
+   [
+    -0.45670610666275024,
+    -0.08846983313560486,
+    -0.2682499885559082
+   ],
+   [
+    0.45670610666275024,
+    0.10347999632358551,
+    0.3311760127544403
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/flight.py",
+  "license": "original",
+  "status": "APPROVED_WITH_LIMITATIONS",
+  "preview": "Previews/Flight.jpg",
+  "limitations": "Flight only. Tucked feet omitted. Add world travel, use at distance.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load weights and 17 poses"
+ },
+ {
+  "id": "BRD_006_Pigeon",
+  "name": "BRD 006 Pigeon",
+  "category": "Birds",
+  "path": "Birds/BRD_006_Pigeon.glb",
+  "format": "GLB",
+  "size": 708524,
+  "sha256": "60bf9d261b53051804bd465f9598020d5ac91e30be5e57a59fb5c575988cf26d",
+  "vertices": 8217,
+  "triangles": 13376,
+  "materials": 7,
+  "textures": 7,
+  "bones": 7,
+  "clips": [
+   "Flight"
+  ],
+  "bounds": [
+   [
+    -0.3311499357223511,
+    -0.06124834716320038,
+    -0.22332000732421875
+   ],
+   [
+    0.3311499357223511,
+    0.07348000258207321,
+    0.17573200166225433
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/flight.py",
+  "license": "original",
+  "status": "APPROVED_WITH_LIMITATIONS",
+  "preview": "Previews/Flight.jpg",
+  "limitations": "Flight only. Tucked feet omitted. Add world travel, use at distance.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load weights and 17 poses"
+ },
+ {
+  "id": "BLD_001_Market",
+  "name": "BLD 001 Market",
+  "category": "Buildings",
+  "path": "Buildings/BLD_001_Market.glb",
+  "format": "GLB",
+  "size": 238088,
+  "sha256": "2652b438eba56fa8160a742dc9656d0bfefb5db4852bbe960fce86c99275bc45",
+  "vertices": 3820,
+  "triangles": 1910,
+  "materials": 9,
+  "textures": 9,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -4.175000190734863,
+    0.0,
+    -2.86899995803833
+   ],
+   [
+    4.175000190734863,
+    4.315000057220459,
+    4.079999923706055
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/civic.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Civic.jpg",
+  "limitations": "Street exteriors, fixed doors and opaque glass. No working interiors.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "BLD_002_Market",
+  "name": "BLD 002 Market",
+  "category": "Buildings",
+  "path": "Buildings/BLD_002_Market.glb",
+  "format": "GLB",
+  "size": 287328,
+  "sha256": "8bdb89c62bc9c9fcc9824564ca07a0000326367bedf2fae8ebf59abb7cccc6f1",
+  "vertices": 5164,
+  "triangles": 2582,
+  "materials": 9,
+  "textures": 9,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -5.474999904632568,
+    0.0,
+    -4.169000148773193
+   ],
+   [
+    5.474999904632568,
+    4.315000057220459,
+    5.380000114440918
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/civic.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Civic.jpg",
+  "limitations": "Street exteriors, fixed doors and opaque glass. No working interiors.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "BLD_003_Market",
+  "name": "BLD 003 Market",
+  "category": "Buildings",
+  "path": "Buildings/BLD_003_Market.glb",
+  "format": "GLB",
+  "size": 296192,
+  "sha256": "0d5b3fe9776fe571800d320ad7623312a25195da1ac51ef820081f8a9e545b70",
+  "vertices": 5452,
+  "triangles": 2726,
+  "materials": 9,
+  "textures": 9,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -6.775000095367432,
+    0.0,
+    -2.86899995803833
+   ],
+   [
+    6.775000095367432,
+    4.315000057220459,
+    4.079999923706055
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/civic.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Civic.jpg",
+  "limitations": "Street exteriors, fixed doors and opaque glass. No working interiors.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "BLD_004_Market",
+  "name": "BLD 004 Market",
+  "category": "Buildings",
+  "path": "Buildings/BLD_004_Market.glb",
+  "format": "GLB",
+  "size": 276576,
+  "sha256": "e1ff8f7b704300cc3b689b3c85a1ffa023eedf4e6d067b1be9ed761638c9d448",
+  "vertices": 4876,
+  "triangles": 2438,
+  "materials": 9,
+  "textures": 9,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -4.175000190734863,
+    0.0,
+    -5.468999862670898
+   ],
+   [
+    4.175000190734863,
+    4.315000057220459,
+    6.679999828338623
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/civic.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Civic.jpg",
+  "limitations": "Street exteriors, fixed doors and opaque glass. No working interiors.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "BLD_005_Market",
+  "name": "BLD 005 Market",
+  "category": "Buildings",
+  "path": "Buildings/BLD_005_Market.glb",
+  "format": "GLB",
+  "size": 313888,
+  "sha256": "aa3b2edc0092f28be25bf7f8a2b855b37ede52b54a38bf3d58cb20cabe122f82",
+  "vertices": 5980,
+  "triangles": 2990,
+  "materials": 9,
+  "textures": 9,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -6.775000095367432,
+    0.0,
+    -4.169000148773193
+   ],
+   [
+    6.775000095367432,
+    4.315000057220459,
+    5.380000114440918
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/civic.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Civic.jpg",
+  "limitations": "Street exteriors, fixed doors and opaque glass. No working interiors.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "BLD_006_Clinic",
+  "name": "BLD 006 Clinic",
+  "category": "Buildings",
+  "path": "Buildings/BLD_006_Clinic.glb",
+  "format": "GLB",
+  "size": 307524,
+  "sha256": "266bf69953dd5bc3a848ca151ea95c7db841496b603ad613de0899b8ca8afcb8",
+  "vertices": 5812,
+  "triangles": 2906,
+  "materials": 9,
+  "textures": 9,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -4.175000190734863,
+    0.0,
+    -2.86899995803833
+   ],
+   [
+    4.175000190734863,
+    7.804999828338623,
+    4.96999979019165
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/civic.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Civic.jpg",
+  "limitations": "Street exteriors, fixed doors and opaque glass. No working interiors.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "BLD_007_Clinic",
+  "name": "BLD 007 Clinic",
+  "category": "Buildings",
+  "path": "Buildings/BLD_007_Clinic.glb",
+  "format": "GLB",
+  "size": 383128,
+  "sha256": "fd0cbfef55a4b31457e2c972319d8a643e12585e58668de0db6153bfb237eed0",
+  "vertices": 7924,
+  "triangles": 3962,
+  "materials": 9,
+  "textures": 9,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -5.474999904632568,
+    0.0,
+    -4.169000148773193
+   ],
+   [
+    5.474999904632568,
+    7.804999828338623,
+    6.269999980926514
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/civic.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Civic.jpg",
+  "limitations": "Street exteriors, fixed doors and opaque glass. No working interiors.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "BLD_008_Clinic",
+  "name": "BLD 008 Clinic",
+  "category": "Buildings",
+  "path": "Buildings/BLD_008_Clinic.glb",
+  "format": "GLB",
+  "size": 381876,
+  "sha256": "9a357192f38a19fb9ac0b1381ea960ad548b42734993999ce26f0d5b06364706",
+  "vertices": 7924,
+  "triangles": 3962,
+  "materials": 9,
+  "textures": 9,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -6.775000095367432,
+    0.0,
+    -2.86899995803833
+   ],
+   [
+    6.775000095367432,
+    7.804999828338623,
+    4.96999979019165
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/civic.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Civic.jpg",
+  "limitations": "Street exteriors, fixed doors and opaque glass. No working interiors.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "BLD_009_Clinic",
+  "name": "BLD 009 Clinic",
+  "category": "Buildings",
+  "path": "Buildings/BLD_009_Clinic.glb",
+  "format": "GLB",
+  "size": 382684,
+  "sha256": "cf187be0b04d1718d5a010c492c74e04f054026fd7373a5a49903b6cfb9a6a21",
+  "vertices": 7924,
+  "triangles": 3962,
+  "materials": 9,
+  "textures": 9,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -4.175000190734863,
+    0.0,
+    -5.468999862670898
+   ],
+   [
+    4.175000190734863,
+    7.804999828338623,
+    7.570000171661377
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/civic.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Civic.jpg",
+  "limitations": "Street exteriors, fixed doors and opaque glass. No working interiors.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "BLD_010_Clinic",
+  "name": "BLD 010 Clinic",
+  "category": "Buildings",
+  "path": "Buildings/BLD_010_Clinic.glb",
+  "format": "GLB",
+  "size": 567808,
+  "sha256": "2d50f88580e9211d4668ab14bce982dbf427311c4f967d39ea3a9b9c87e1f91a",
+  "vertices": 13228,
+  "triangles": 6614,
+  "materials": 9,
+  "textures": 9,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -6.775000095367432,
+    0.0,
+    -4.169000148773193
+   ],
+   [
+    6.775000095367432,
+    10.805000305175781,
+    6.269999980926514
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/civic.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Civic.jpg",
+  "limitations": "Street exteriors, fixed doors and opaque glass. No working interiors.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "BLD_011_Station",
+  "name": "BLD 011 Station",
+  "category": "Buildings",
+  "path": "Buildings/BLD_011_Station.glb",
+  "format": "GLB",
+  "size": 240168,
+  "sha256": "40fae8865e5d84a932b8a55107dc55185931a127921dbe8c42e1aa045567a727",
+  "vertices": 3850,
+  "triangles": 1924,
+  "materials": 9,
+  "textures": 9,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -5.400000095367432,
+    0.0,
+    -3.045724391937256
+   ],
+   [
+    5.400000095367432,
+    4.987483024597168,
+    9.579999923706055
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/civic.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Civic.jpg",
+  "limitations": "Street exteriors, fixed doors and opaque glass. No working interiors.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "BLD_012_Station",
+  "name": "BLD 012 Station",
+  "category": "Buildings",
+  "path": "Buildings/BLD_012_Station.glb",
+  "format": "GLB",
+  "size": 285464,
+  "sha256": "a69856ed597dfad1c547b1252750534dd026be02acf0bd243dc5986a7ef76c2e",
+  "vertices": 5074,
+  "triangles": 2536,
+  "materials": 9,
+  "textures": 9,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -6.699999809265137,
+    0.0,
+    -4.345724582672119
+   ],
+   [
+    6.699999809265137,
+    5.572483062744141,
+    10.880000114440918
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/civic.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Civic.jpg",
+  "limitations": "Street exteriors, fixed doors and opaque glass. No working interiors.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "BLD_013_Station",
+  "name": "BLD 013 Station",
+  "category": "Buildings",
+  "path": "Buildings/BLD_013_Station.glb",
+  "format": "GLB",
+  "size": 289768,
+  "sha256": "67e64ed2974963da9c349f01f0a46f6de70fd8ba2f3eacae8f50f968dac07eec",
+  "vertices": 5242,
+  "triangles": 2620,
+  "materials": 9,
+  "textures": 9,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -8.0,
+    0.0,
+    -3.045724391937256
+   ],
+   [
+    8.0,
+    4.987483024597168,
+    9.579999923706055
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/civic.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Civic.jpg",
+  "limitations": "Street exteriors, fixed doors and opaque glass. No working interiors.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "BLD_014_Station",
+  "name": "BLD 014 Station",
+  "category": "Buildings",
+  "path": "Buildings/BLD_014_Station.glb",
+  "format": "GLB",
+  "size": 279244,
+  "sha256": "5f1a758bc393fce98145b463cb3d9a2a1e1893914d86009baeeca1d96eb4ccc7",
+  "vertices": 4906,
+  "triangles": 2452,
+  "materials": 9,
+  "textures": 9,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -5.400000095367432,
+    0.0,
+    -5.645724296569824
+   ],
+   [
+    5.400000095367432,
+    6.157483100891113,
+    12.180000305175781
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/civic.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Civic.jpg",
+  "limitations": "Street exteriors, fixed doors and opaque glass. No working interiors.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "BLD_015_Station",
+  "name": "BLD 015 Station",
+  "category": "Buildings",
+  "path": "Buildings/BLD_015_Station.glb",
+  "format": "GLB",
+  "size": 307344,
+  "sha256": "6c348c1ab04be1025f6eb378785bd08f8662b0f09cdf5865aa9114a1521fe8e6",
+  "vertices": 5770,
+  "triangles": 2884,
+  "materials": 9,
+  "textures": 9,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -8.0,
+    0.0,
+    -4.345724582672119
+   ],
+   [
+    8.0,
+    5.572483062744141,
+    10.880000114440918
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/civic.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Civic.jpg",
+  "limitations": "Street exteriors, fixed doors and opaque glass. No working interiors.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "BLD_016_Academy",
+  "name": "BLD 016 Academy",
+  "category": "Buildings",
+  "path": "Buildings/BLD_016_Academy.glb",
+  "format": "GLB",
+  "size": 318588,
+  "sha256": "a821f83b9e8b149e2a4168fde96c0df5dee1c4aa0eb614ef73234d613db99e23",
+  "vertices": 6082,
+  "triangles": 3040,
+  "materials": 9,
+  "textures": 9,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -4.369999885559082,
+    0.0,
+    -3.0497629642486572
+   ],
+   [
+    4.369999885559082,
+    8.675000190734863,
+    5.541086673736572
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/civic.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Civic.jpg",
+  "limitations": "Street exteriors, fixed doors and opaque glass. No working interiors.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "BLD_017_Academy",
+  "name": "BLD 017 Academy",
+  "category": "Buildings",
+  "path": "Buildings/BLD_017_Academy.glb",
+  "format": "GLB",
+  "size": 396980,
+  "sha256": "a6f65a8864b6b0ac663047b2d3a50c3a2abd099370128a97c4fc2be0e7f116b9",
+  "vertices": 8266,
+  "triangles": 4132,
+  "materials": 9,
+  "textures": 9,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -5.670000076293945,
+    0.0,
+    -4.349762916564941
+   ],
+   [
+    5.670000076293945,
+    8.675000190734863,
+    6.8410868644714355
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/civic.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Civic.jpg",
+  "limitations": "Street exteriors, fixed doors and opaque glass. No working interiors.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "BLD_018_Academy",
+  "name": "BLD 018 Academy",
+  "category": "Buildings",
+  "path": "Buildings/BLD_018_Academy.glb",
+  "format": "GLB",
+  "size": 399460,
+  "sha256": "867864cd092a2c7f07d3a5c2ac5be0d2981ee588fc656c67d73f8df370b2ddb0",
+  "vertices": 8338,
+  "triangles": 4168,
+  "materials": 9,
+  "textures": 9,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -6.96999979019165,
+    0.0,
+    -3.0497629642486572
+   ],
+   [
+    6.96999979019165,
+    8.675000190734863,
+    5.541086673736572
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/civic.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Civic.jpg",
+  "limitations": "Street exteriors, fixed doors and opaque glass. No working interiors.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "BLD_019_Academy",
+  "name": "BLD 019 Academy",
+  "category": "Buildings",
+  "path": "Buildings/BLD_019_Academy.glb",
+  "format": "GLB",
+  "size": 395360,
+  "sha256": "8f798a519fd12b62873734d9c010eb3ce8a6ccbefab6824fd0bcb5bd547c12f3",
+  "vertices": 8194,
+  "triangles": 4096,
+  "materials": 9,
+  "textures": 9,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -4.369999885559082,
+    0.0,
+    -5.649763107299805
+   ],
+   [
+    4.369999885559082,
+    8.675000190734863,
+    8.14108657836914
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/civic.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Civic.jpg",
+  "limitations": "Street exteriors, fixed doors and opaque glass. No working interiors.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "BLD_020_Academy",
+  "name": "BLD 020 Academy",
+  "category": "Buildings",
+  "path": "Buildings/BLD_020_Academy.glb",
+  "format": "GLB",
+  "size": 583756,
+  "sha256": "165114fb850d6304ef71d4f51a2acb1193cad060e53cab1794d3bf21e17b76fa",
+  "vertices": 13642,
+  "triangles": 6820,
+  "materials": 9,
+  "textures": 9,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -6.96999979019165,
+    0.0,
+    -4.349762916564941
+   ],
+   [
+    6.96999979019165,
+    11.675000190734863,
+    6.8410868644714355
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/civic.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Civic.jpg",
+  "limitations": "Street exteriors, fixed doors and opaque glass. No working interiors.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "BLD_021_Workshop",
+  "name": "BLD 021 Workshop",
+  "category": "Buildings",
+  "path": "Buildings/BLD_021_Workshop.glb",
+  "format": "GLB",
+  "size": 236368,
+  "sha256": "1934bf6bf0f0af4056ca848a4c7fa48951216076d373509f2d245afd1910fffd",
+  "vertices": 3658,
+  "triangles": 1828,
+  "materials": 9,
+  "textures": 9,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -4.364999771118164,
+    0.0,
+    -3.050516366958618
+   ],
+   [
+    4.364999771118164,
+    4.315000057220459,
+    4.769999980926514
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/civic.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Civic.jpg",
+  "limitations": "Street exteriors, fixed doors and opaque glass. No working interiors.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "BLD_022_Workshop",
+  "name": "BLD 022 Workshop",
+  "category": "Buildings",
+  "path": "Buildings/BLD_022_Workshop.glb",
+  "format": "GLB",
+  "size": 284744,
+  "sha256": "192d0a3b1c1bc059f2e023eab477c6749c17a2ee55c109a9024dc1f4cb58adc3",
+  "vertices": 5002,
+  "triangles": 2500,
+  "materials": 9,
+  "textures": 9,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -5.664999961853027,
+    0.0,
+    -4.350516319274902
+   ],
+   [
+    5.664999961853027,
+    4.598174095153809,
+    6.070000171661377
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/civic.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Civic.jpg",
+  "limitations": "Street exteriors, fixed doors and opaque glass. No working interiors.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "BLD_023_Workshop",
+  "name": "BLD 023 Workshop",
+  "category": "Buildings",
+  "path": "Buildings/BLD_023_Workshop.glb",
+  "format": "GLB",
+  "size": 293164,
+  "sha256": "9d2692dd6488cee4154c57260116a9ec52e4ccbeffd514444417b9b67c2cc74a",
+  "vertices": 5290,
+  "triangles": 2644,
+  "materials": 9,
+  "textures": 9,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -6.965000152587891,
+    0.0,
+    -3.050516366958618
+   ],
+   [
+    6.965000152587891,
+    4.315000057220459,
+    4.769999980926514
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/civic.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Civic.jpg",
+  "limitations": "Street exteriors, fixed doors and opaque glass. No working interiors.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "BLD_024_Workshop",
+  "name": "BLD 024 Workshop",
+  "category": "Buildings",
+  "path": "Buildings/BLD_024_Workshop.glb",
+  "format": "GLB",
+  "size": 274636,
+  "sha256": "ff57f1ffcbef3f2be8ff8522a8a6088d5d4d652036a70a2b7f93d6c24eadf5f2",
+  "vertices": 4714,
+  "triangles": 2356,
+  "materials": 9,
+  "textures": 9,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -4.364999771118164,
+    0.0,
+    -5.650516510009766
+   ],
+   [
+    4.364999771118164,
+    4.88417387008667,
+    7.369999885559082
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/civic.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Civic.jpg",
+  "limitations": "Street exteriors, fixed doors and opaque glass. No working interiors.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "BLD_025_Workshop",
+  "name": "BLD 025 Workshop",
+  "category": "Buildings",
+  "path": "Buildings/BLD_025_Workshop.glb",
+  "format": "GLB",
+  "size": 310884,
+  "sha256": "e12551c550c8af3a240b075a4b8e22073a876ee126ff793161624ede0fc16caa",
+  "vertices": 5818,
+  "triangles": 2908,
+  "materials": 9,
+  "textures": 9,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -6.965000152587891,
+    0.0,
+    -4.350516319274902
+   ],
+   [
+    6.965000152587891,
+    4.598174095153809,
+    6.070000171661377
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/civic.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Civic.jpg",
+  "limitations": "Street exteriors, fixed doors and opaque glass. No working interiors.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "BLD_026_Offices",
+  "name": "BLD 026 Offices",
+  "category": "Buildings",
+  "path": "Buildings/BLD_026_Offices.glb",
+  "format": "GLB",
+  "size": 401600,
+  "sha256": "e059dde3fe962c26a2c2965392c727f1422a97807171694bfdd2ab152ebcd835",
+  "vertices": 8500,
+  "triangles": 4250,
+  "materials": 9,
+  "textures": 9,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -4.175000190734863,
+    0.0,
+    -2.86899995803833
+   ],
+   [
+    4.175000190734863,
+    10.039999961853027,
+    4.96999979019165
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/civic.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Civic.jpg",
+  "limitations": "Street exteriors, fixed doors and opaque glass. No working interiors.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "BLD_027_Offices",
+  "name": "BLD 027 Offices",
+  "category": "Buildings",
+  "path": "Buildings/BLD_027_Offices.glb",
+  "format": "GLB",
+  "size": 515048,
+  "sha256": "af0271a7df0e4800bcfcde5e381f14d2cc14a1ffbf154842e82022d503f7da01",
+  "vertices": 11692,
+  "triangles": 5846,
+  "materials": 9,
+  "textures": 9,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -5.474999904632568,
+    0.0,
+    -4.169000148773193
+   ],
+   [
+    5.474999904632568,
+    10.091474533081055,
+    6.269999980926514
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/civic.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Civic.jpg",
+  "limitations": "Street exteriors, fixed doors and opaque glass. No working interiors.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "BLD_028_Offices",
+  "name": "BLD 028 Offices",
+  "category": "Buildings",
+  "path": "Buildings/BLD_028_Offices.glb",
+  "format": "GLB",
+  "size": 516444,
+  "sha256": "1d70b7341133424fedbeb3e90d21cec631d193363470a8d44dde59546e8277ff",
+  "vertices": 11716,
+  "triangles": 5858,
+  "materials": 9,
+  "textures": 9,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -6.775000095367432,
+    0.0,
+    -2.86899995803833
+   ],
+   [
+    6.775000095367432,
+    10.039999961853027,
+    4.96999979019165
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/civic.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Civic.jpg",
+  "limitations": "Street exteriors, fixed doors and opaque glass. No working interiors.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "BLD_029_Offices",
+  "name": "BLD 029 Offices",
+  "category": "Buildings",
+  "path": "Buildings/BLD_029_Offices.glb",
+  "format": "GLB",
+  "size": 515212,
+  "sha256": "f205dc3bfe1c2eaad6fc46a0112e6b1b36fc6df8fed5b478ac21527ed8197962",
+  "vertices": 11668,
+  "triangles": 5834,
+  "materials": 9,
+  "textures": 9,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -4.175000190734863,
+    0.0,
+    -5.468999862670898
+   ],
+   [
+    4.175000190734863,
+    10.180533409118652,
+    7.570000171661377
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/civic.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Civic.jpg",
+  "limitations": "Street exteriors, fixed doors and opaque glass. No working interiors.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "BLD_030_Offices",
+  "name": "BLD 030 Offices",
+  "category": "Buildings",
+  "path": "Buildings/BLD_030_Offices.glb",
+  "format": "GLB",
+  "size": 719692,
+  "sha256": "16651f4496fc6e7b066cfc0e99b3f0e508ff9bf1d3645cdc359b5d7c889bef62",
+  "vertices": 17548,
+  "triangles": 8774,
+  "materials": 9,
+  "textures": 9,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -6.775000095367432,
+    0.0,
+    -4.169000148773193
+   ],
+   [
+    6.775000095367432,
+    13.091474533081055,
+    6.269999980926514
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/civic.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Civic.jpg",
+  "limitations": "Street exteriors, fixed doors and opaque glass. No working interiors.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "BLD_031_Depot",
+  "name": "BLD 031 Depot",
+  "category": "Buildings",
+  "path": "Buildings/BLD_031_Depot.glb",
+  "format": "GLB",
+  "size": 238940,
+  "sha256": "b68bcd246af6dee06f3989fa25f7f8357e7b325bc4f5c6100c5869f742525932",
+  "vertices": 3850,
+  "triangles": 1924,
+  "materials": 9,
+  "textures": 9,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -4.364999771118164,
+    0.0,
+    -3.0500552654266357
+   ],
+   [
+    4.364999771118164,
+    4.696493625640869,
+    6.017970561981201
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/civic.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Civic.jpg",
+  "limitations": "Street exteriors, fixed doors and opaque glass. No working interiors.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "BLD_032_Depot",
+  "name": "BLD 032 Depot",
+  "category": "Buildings",
+  "path": "Buildings/BLD_032_Depot.glb",
+  "format": "GLB",
+  "size": 290860,
+  "sha256": "1020f70d133a5c3dce11173c4832f10d9352e72828176aebb1f8130cba46d461",
+  "vertices": 5266,
+  "triangles": 2632,
+  "materials": 9,
+  "textures": 9,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -5.664999961853027,
+    0.0,
+    -4.35005521774292
+   ],
+   [
+    5.664999961853027,
+    5.151493549346924,
+    7.3179707527160645
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/civic.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Civic.jpg",
+  "limitations": "Street exteriors, fixed doors and opaque glass. No working interiors.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "BLD_033_Depot",
+  "name": "BLD 033 Depot",
+  "category": "Buildings",
+  "path": "Buildings/BLD_033_Depot.glb",
+  "format": "GLB",
+  "size": 302408,
+  "sha256": "ef195568810d05e562ff6b358264eded22a39ded97a366a9cbeb8efaaa8d29d8",
+  "vertices": 5626,
+  "triangles": 2812,
+  "materials": 9,
+  "textures": 9,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -6.965000152587891,
+    0.0,
+    -3.0500552654266357
+   ],
+   [
+    6.965000152587891,
+    4.696493625640869,
+    6.017970561981201
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/civic.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Civic.jpg",
+  "limitations": "Street exteriors, fixed doors and opaque glass. No working interiors.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "BLD_034_Depot",
+  "name": "BLD 034 Depot",
+  "category": "Buildings",
+  "path": "Buildings/BLD_034_Depot.glb",
+  "format": "GLB",
+  "size": 284780,
+  "sha256": "b1e47fb296577c1d4fe76ff2eb25354f56f026fa5dbbb9fcd7673534b3de40c4",
+  "vertices": 5122,
+  "triangles": 2560,
+  "materials": 9,
+  "textures": 9,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -4.364999771118164,
+    0.0,
+    -5.650055408477783
+   ],
+   [
+    4.364999771118164,
+    5.6064934730529785,
+    8.61797046661377
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/civic.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Civic.jpg",
+  "limitations": "Street exteriors, fixed doors and opaque glass. No working interiors.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "BLD_035_Depot",
+  "name": "BLD 035 Depot",
+  "category": "Buildings",
+  "path": "Buildings/BLD_035_Depot.glb",
+  "format": "GLB",
+  "size": 326668,
+  "sha256": "04d1810eb23891374198086f382b516ff0438d1d1fa7cdc17fa6b47e53c928e0",
+  "vertices": 6298,
+  "triangles": 3148,
+  "materials": 9,
+  "textures": 9,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -6.965000152587891,
+    0.0,
+    -4.35005521774292
+   ],
+   [
+    6.965000152587891,
+    5.151493549346924,
+    7.3179707527160645
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/civic.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Civic.jpg",
+  "limitations": "Street exteriors, fixed doors and opaque glass. No working interiors.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "BLD_036_Mill",
+  "name": "BLD 036 Mill",
+  "category": "Buildings",
+  "path": "Buildings/BLD_036_Mill.glb",
+  "format": "GLB",
+  "size": 325716,
+  "sha256": "8f526d138a7c3bd96dddd5a72240b9c55685aee556e5496276ae34887b678aa9",
+  "vertices": 6394,
+  "triangles": 3196,
+  "materials": 9,
+  "textures": 9,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -4.364999771118164,
+    0.0,
+    -3.0438737869262695
+   ],
+   [
+    4.364999771118164,
+    10.286199569702148,
+    4.769999980926514
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/civic.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Civic.jpg",
+  "limitations": "Street exteriors, fixed doors and opaque glass. No working interiors.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "BLD_037_Mill",
+  "name": "BLD 037 Mill",
+  "category": "Buildings",
+  "path": "Buildings/BLD_037_Mill.glb",
+  "format": "GLB",
+  "size": 412008,
+  "sha256": "efae72993aa6d39c2a65b0913a2a76e332d78367337af52162a322fd13327440",
+  "vertices": 8794,
+  "triangles": 4396,
+  "materials": 9,
+  "textures": 9,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -5.664999961853027,
+    0.0,
+    -4.343873977661133
+   ],
+   [
+    5.664999961853027,
+    10.286199569702148,
+    6.070000171661377
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/civic.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Civic.jpg",
+  "limitations": "Street exteriors, fixed doors and opaque glass. No working interiors.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "BLD_038_Mill",
+  "name": "BLD 038 Mill",
+  "category": "Buildings",
+  "path": "Buildings/BLD_038_Mill.glb",
+  "format": "GLB",
+  "size": 421492,
+  "sha256": "5feb133c3bd7ccefbf0aa80715fbb6978c8f59d9ae809dfc6b7529daefeebad9",
+  "vertices": 9082,
+  "triangles": 4540,
+  "materials": 9,
+  "textures": 9,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -6.965000152587891,
+    0.0,
+    -3.0438737869262695
+   ],
+   [
+    6.965000152587891,
+    10.286199569702148,
+    4.769999980926514
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/civic.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Civic.jpg",
+  "limitations": "Street exteriors, fixed doors and opaque glass. No working interiors.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "BLD_039_Mill",
+  "name": "BLD 039 Mill",
+  "category": "Buildings",
+  "path": "Buildings/BLD_039_Mill.glb",
+  "format": "GLB",
+  "size": 401632,
+  "sha256": "5a5f722238d11840428747f16a5638e796736662d6286e81f050a95631358a50",
+  "vertices": 8506,
+  "triangles": 4252,
+  "materials": 9,
+  "textures": 9,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -4.364999771118164,
+    0.0,
+    -5.643873691558838
+   ],
+   [
+    4.364999771118164,
+    10.286199569702148,
+    7.369999885559082
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/civic.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Civic.jpg",
+  "limitations": "Street exteriors, fixed doors and opaque glass. No working interiors.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "BLD_040_Mill",
+  "name": "BLD 040 Mill",
+  "category": "Buildings",
+  "path": "Buildings/BLD_040_Mill.glb",
+  "format": "GLB",
+  "size": 607200,
+  "sha256": "44794c13f2186164d2b93a7fbd4959ff3fb25ca812e291a16424d9726738c9ff",
+  "vertices": 14386,
+  "triangles": 7192,
+  "materials": 9,
+  "textures": 9,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -6.965000152587891,
+    0.0,
+    -4.343873977661133
+   ],
+   [
+    6.965000152587891,
+    15.026200294494629,
+    6.070000171661377
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/civic.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Civic.jpg",
+  "limitations": "Street exteriors, fixed doors and opaque glass. No working interiors.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "BLD_041_Cafe",
+  "name": "BLD 041 Cafe",
+  "category": "Buildings",
+  "path": "Buildings/BLD_041_Cafe.glb",
+  "format": "GLB",
+  "size": 256164,
+  "sha256": "e6a2c32633f69647b8573b417298401bfd64f22c4f900ff52718edc13552aefd",
+  "vertices": 4354,
+  "triangles": 2176,
+  "materials": 9,
+  "textures": 9,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -4.364999771118164,
+    0.0,
+    -3.050877332687378
+   ],
+   [
+    4.364999771118164,
+    4.578944206237793,
+    5.215000152587891
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/civic.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Civic.jpg",
+  "limitations": "Street exteriors, fixed doors and opaque glass. No working interiors.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "BLD_042_Cafe",
+  "name": "BLD 042 Cafe",
+  "category": "Buildings",
+  "path": "Buildings/BLD_042_Cafe.glb",
+  "format": "GLB",
+  "size": 305324,
+  "sha256": "715e54d8962476749a4df09b7bf439493e3f58d74149fb53dfded34ea5603f96",
+  "vertices": 5698,
+  "triangles": 2848,
+  "materials": 9,
+  "textures": 9,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -5.664999961853027,
+    0.0,
+    -4.350877285003662
+   ],
+   [
+    5.664999961853027,
+    4.9819440841674805,
+    6.514999866485596
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/civic.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Civic.jpg",
+  "limitations": "Street exteriors, fixed doors and opaque glass. No working interiors.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "BLD_043_Cafe",
+  "name": "BLD 043 Cafe",
+  "category": "Buildings",
+  "path": "Buildings/BLD_043_Cafe.glb",
+  "format": "GLB",
+  "size": 314620,
+  "sha256": "98b7ca14ae4b790f1f8b1dd1c46867b0e8ab65caa1dc1a647ce7d5d3770b7826",
+  "vertices": 5986,
+  "triangles": 2992,
+  "materials": 9,
+  "textures": 9,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -6.965000152587891,
+    0.0,
+    -3.050877332687378
+   ],
+   [
+    6.965000152587891,
+    4.578944206237793,
+    5.215000152587891
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/civic.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Civic.jpg",
+  "limitations": "Street exteriors, fixed doors and opaque glass. No working interiors.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "BLD_044_Cafe",
+  "name": "BLD 044 Cafe",
+  "category": "Buildings",
+  "path": "Buildings/BLD_044_Cafe.glb",
+  "format": "GLB",
+  "size": 295716,
+  "sha256": "8c7f23b6026d196875b62aab4577d3cbcd4a4b39fdd1a7feb99cb055c85adedd",
+  "vertices": 5410,
+  "triangles": 2704,
+  "materials": 9,
+  "textures": 9,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -4.364999771118164,
+    0.0,
+    -5.650877475738525
+   ],
+   [
+    4.364999771118164,
+    5.384944438934326,
+    7.815000057220459
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/civic.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Civic.jpg",
+  "limitations": "Street exteriors, fixed doors and opaque glass. No working interiors.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "BLD_045_Cafe",
+  "name": "BLD 045 Cafe",
+  "category": "Buildings",
+  "path": "Buildings/BLD_045_Cafe.glb",
+  "format": "GLB",
+  "size": 332992,
+  "sha256": "040fb82bfef153779e41827dbca1e92c5b9523e9fd16c084de893f0d6707a649",
+  "vertices": 6514,
+  "triangles": 3256,
+  "materials": 9,
+  "textures": 9,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -6.965000152587891,
+    0.0,
+    -4.350877285003662
+   ],
+   [
+    6.965000152587891,
+    4.9819440841674805,
+    6.514999866485596
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/civic.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Civic.jpg",
+  "limitations": "Street exteriors, fixed doors and opaque glass. No working interiors.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "BLD_046_Laboratory",
+  "name": "BLD 046 Laboratory",
+  "category": "Buildings",
+  "path": "Buildings/BLD_046_Laboratory.glb",
+  "format": "GLB",
+  "size": 309116,
+  "sha256": "1cc1f21d0da88ce1e8bdd30f9e7aaa302bb6c11da72325bc824aee3a59bcf372",
+  "vertices": 5836,
+  "triangles": 2918,
+  "materials": 9,
+  "textures": 9,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -4.175000190734863,
+    0.0,
+    -2.86899995803833
+   ],
+   [
+    4.175000190734863,
+    8.539999961853027,
+    4.96999979019165
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/civic.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Civic.jpg",
+  "limitations": "Street exteriors, fixed doors and opaque glass. No working interiors.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "BLD_047_Laboratory",
+  "name": "BLD 047 Laboratory",
+  "category": "Buildings",
+  "path": "Buildings/BLD_047_Laboratory.glb",
+  "format": "GLB",
+  "size": 386732,
+  "sha256": "4eb89e60a9657c56fde19b3a1772143219679b13e1abe569cb2ddfde47c72439",
+  "vertices": 7996,
+  "triangles": 3998,
+  "materials": 9,
+  "textures": 9,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -5.474999904632568,
+    0.0,
+    -4.169000148773193
+   ],
+   [
+    5.474999904632568,
+    8.539999961853027,
+    6.269999980926514
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/civic.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Civic.jpg",
+  "limitations": "Street exteriors, fixed doors and opaque glass. No working interiors.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "BLD_048_Laboratory",
+  "name": "BLD 048 Laboratory",
+  "category": "Buildings",
+  "path": "Buildings/BLD_048_Laboratory.glb",
+  "format": "GLB",
+  "size": 389396,
+  "sha256": "34322178e96b585c8d3040609c7b3bedcfe4f8f50c5abf6b29ccf65bb19d653c",
+  "vertices": 8044,
+  "triangles": 4022,
+  "materials": 9,
+  "textures": 9,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -6.775000095367432,
+    0.0,
+    -2.86899995803833
+   ],
+   [
+    6.775000095367432,
+    8.539999961853027,
+    4.96999979019165
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/civic.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Civic.jpg",
+  "limitations": "Street exteriors, fixed doors and opaque glass. No working interiors.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "BLD_049_Laboratory",
+  "name": "BLD 049 Laboratory",
+  "category": "Buildings",
+  "path": "Buildings/BLD_049_Laboratory.glb",
+  "format": "GLB",
+  "size": 390000,
+  "sha256": "f28ad3c3d312302b3ec11ba41dcb6583a45050a07f301054eb6bf4f4e300065a",
+  "vertices": 8092,
+  "triangles": 4046,
+  "materials": 9,
+  "textures": 9,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -4.175000190734863,
+    0.0,
+    -5.468999862670898
+   ],
+   [
+    4.175000190734863,
+    8.539999961853027,
+    7.570000171661377
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/civic.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Civic.jpg",
+  "limitations": "Street exteriors, fixed doors and opaque glass. No working interiors.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "BLD_050_Laboratory",
+  "name": "BLD 050 Laboratory",
+  "category": "Buildings",
+  "path": "Buildings/BLD_050_Laboratory.glb",
+  "format": "GLB",
+  "size": 577488,
+  "sha256": "30e2739c7e36a5f4b4e88d751a16ea4693b114297a333033208e50cd20c6e95c",
+  "vertices": 13444,
+  "triangles": 6722,
+  "materials": 9,
+  "textures": 9,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -6.775000095367432,
+    0.0,
+    -4.169000148773193
+   ],
+   [
+    6.775000095367432,
+    11.539999961853027,
+    6.269999980926514
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/civic.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Civic.jpg",
+  "limitations": "Street exteriors, fixed doors and opaque glass. No working interiors.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
   "id": "CLO_016_Tee",
   "name": "CLO 016 Tee",
   "category": "Modern",
