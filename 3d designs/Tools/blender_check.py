@@ -13,7 +13,7 @@ for row in json.loads(Path('asset_index.json').read_text()):
   assert len(meshes)>0
   assert sum(len(o.data.polygons) for o in meshes)==row['triangles']
   if row['bones']:
-   assert len(bpy.data.armatures)==1 and len(bpy.data.actions)>0
+   assert len(bpy.data.armatures)==1 and len(bpy.data.actions)>=len(row['clips'])
    for f in [1,8,16,24,32,48]:
     bpy.context.scene.frame_set(f)
     for o in meshes:

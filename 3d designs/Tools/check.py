@@ -4,8 +4,8 @@ from hybrid_render import accessor_data
 from collections import Counter
 seen=set();records=[]
 def digest(b):return hashlib.sha256(b).hexdigest()
-for file in sorted(Path('.').rglob('*.glb')):
- if not file.stem.startswith(('HUM_','TER_','OBJ_','ANM_','MEC_','CLO_','FUR_','PLT_','BRD_','HSE_','BLD_')):continue
+for file in sorted(Path(".").rglob("*.glb"),key=lambda x: (not x.stem.startswith("VEH_"),str(x))):
+ if not file.stem.startswith(('HUM_','TER_','OBJ_','ANM_','MEC_','CLO_','FUR_','PLT_','BRD_','HSE_','BLD_','VEH_')):continue
  raw=file.read_bytes()
  assert struct.unpack('<4sII',raw[:12])==(b'glTF',2,len(raw))
  g=GLTF2().load(str(file));assert len(g.buffers)==1 and not g.buffers[0].uri
@@ -45,6 +45,8 @@ for file in sorted(Path('.').rglob('*.glb')):
  if cat=='Mechanical Components':rec.update(source='Tools/machines.py',preview='Previews/Mechanics.jpg',limitations='Illustrative only. No engineering tolerances or contact simulation. Spin tracks rotate the whole assembly.',status='APPROVED_WITH_LIMITATIONS')
  if cat=="Buildings":rec.update(source="Tools/civic.py",preview="Previews/Civic.jpg",limitations="Street exteriors, fixed doors and opaque glass. No working interiors.",status="APPROVED_BACKGROUND")
  if cat=="Birds":rec.update(source="Tools/flight.py",preview="Previews/Flight.jpg",limitations="Flight only. Tucked feet omitted. Add world travel, use at distance.",status="APPROVED_WITH_LIMITATIONS")
+ if cat=="Historical Houses":rec.update(source="Tools/heritage.py and Licenses/References.md",preview="Previews/Historic.jpg",limitations="Representative reconstruction only. Cosmetic fenestration, exterior shell.",status="APPROVED_BACKGROUND")
+ if cat=='Vehicles':rec.update(source='Tools/transit.py',preview='Previews/Fleet.jpg',limitations='Background exteriors. Opaque cabins. Roll is in place. No steering, suspension or door animation.',status='APPROVED_WITH_LIMITATIONS')
  records.append(rec)
 print(Counter(i['category'] for i in records))
 Path('asset_index.json').write_text(json.dumps(records,indent=1))
