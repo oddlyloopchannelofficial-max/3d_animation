@@ -99,3 +99,4 @@ Initial revisions do not confer approval. After revisions, review all 750 includ
 - Batch 48 · BLD_046_Laboratory through BLD_050_Laboratory · 303/700 upgraded, 397 pending. No hero approvals added. See 3d designs/Quality Reports/V93_48.md. Next FUR_001_Bistro.
 - Batch 49 · FUR_001_Bistro through FUR_005_Worktable · 308/700 upgraded, 392 pending. No hero approvals added. See 3d designs/Quality Reports/V93_49.md. Next FUR_006_Coffee_table.
 - Batch 50 · FUR_006_Coffee_table through FUR_010_Dining_round · 313/700 upgraded, 387 pending. No hero approvals added. See 3d designs/Quality Reports/V93_50.md. Next FUR_011_Piano_bench.
+- Batch 51 · FUR_011_Piano_bench through FUR_015_Spindle_chair · 318/700 upgraded, 382 pending. No hero approvals added. See 3d designs/Quality Reports/V93_51.md. Next FUR_016_Reading_chair.
