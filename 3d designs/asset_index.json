@@ -24480,5 +24480,415 @@
   "checks": "geometry, indices, weights, animation tracks and Blender import",
   "geometry_sha256": "ad5a79ddf337f6f3913d6987b42c48e398626d897bb345304a1647540b65f5c6",
   "host": "HUM_IND_013"
+ },
+ {
+  "id": "BRD_007_Crow",
+  "name": "Crow",
+  "category": "Birds",
+  "path": "Birds/BRD_007_Crow.glb",
+  "format": "GLB",
+  "size": 997188,
+  "sha256": "a73beac00d06c9d7d38a5ae6a0de7995e685deaa199b0c615a63e2a9deaf8005",
+  "vertices": 9731,
+  "triangles": 16356,
+  "materials": 10,
+  "textures": 4,
+  "bones": 9,
+  "clips": [
+   "Look",
+   "Flight",
+   "Glide"
+  ],
+  "bounds": [
+   [
+    -0.4650000035762787,
+    -0.07000000029802322,
+    -0.27320000529289246
+   ],
+   [
+    0.4650000035762787,
+    0.0961998999118805,
+    0.22169999778270721
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/aviary.py",
+  "license": "original",
+  "status": "REQUIRES_VISUAL_REVIEW",
+  "limitations": "Study only. Check silhouettes, deformation, species details, ground contact and performance before scene use.",
+  "checks": "geometry, indices, weights, animation tracks and Blender import",
+  "geometry_sha256": "ba3e32655522f1e4816c5a7a892119c30a9eb100c700b40be61e7c802d7e2902"
+ },
+ {
+  "id": "BRD_008_Sparrow",
+  "name": "Sparrow",
+  "category": "Birds",
+  "path": "Birds/BRD_008_Sparrow.glb",
+  "format": "GLB",
+  "size": 1109940,
+  "sha256": "c10cc6946ddda3d92960934a9fc8e404ac24921ea4b335c2ba81ef66114460a1",
+  "vertices": 9731,
+  "triangles": 16356,
+  "materials": 10,
+  "textures": 4,
+  "bones": 9,
+  "clips": [
+   "Look",
+   "Flight",
+   "Glide"
+  ],
+  "bounds": [
+   [
+    -0.10999999940395355,
+    -0.026000000536441803,
+    -0.08619999885559082
+   ],
+   [
+    0.10999999940395355,
+    0.037159960716962814,
+    0.06599999964237213
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/aviary.py",
+  "license": "original",
+  "status": "REQUIRES_VISUAL_REVIEW",
+  "limitations": "Study only. Check silhouettes, deformation, species details, ground contact and performance before scene use.",
+  "checks": "geometry, indices, weights, animation tracks and Blender import",
+  "geometry_sha256": "729c1b6a3adc4def8da0738df0a03054ec6e6f78abc722099e0d2afdc549c5ef"
+ },
+ {
+  "id": "BRD_009_Eagle",
+  "name": "Eagle",
+  "category": "Birds",
+  "path": "Birds/BRD_009_Eagle.glb",
+  "format": "GLB",
+  "size": 1141328,
+  "sha256": "7ef8bcbb6427db5d4fb70afcb6171ca1b0f081b0d221fab164788024e86fdb1f",
+  "vertices": 9731,
+  "triangles": 16356,
+  "materials": 10,
+  "textures": 4,
+  "bones": 9,
+  "clips": [
+   "Look",
+   "Flight",
+   "Glide"
+  ],
+  "bounds": [
+   [
+    -1.0399999618530273,
+    -0.14000000059604645,
+    -0.51910001039505
+   ],
+   [
+    1.0399999618530273,
+    0.192399799823761,
+    0.43220001459121704
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/aviary.py",
+  "license": "original",
+  "status": "REQUIRES_VISUAL_REVIEW",
+  "limitations": "Study only. Check silhouettes, deformation, species details, ground contact and performance before scene use.",
+  "checks": "geometry, indices, weights, animation tracks and Blender import",
+  "geometry_sha256": "0961bda020660d56ed034263d1143ef92b667f91d41c353f70ac8a82c8d2a841"
+ },
+ {
+  "id": "BRD_010_Hawk",
+  "name": "Hawk",
+  "category": "Birds",
+  "path": "Birds/BRD_010_Hawk.glb",
+  "format": "GLB",
+  "size": 1123408,
+  "sha256": "e11c86fbcf4a9df0af41612cfd4b8aa6a4d50c4bbef3c6e6e31308b211cec32c",
+  "vertices": 9731,
+  "triangles": 16356,
+  "materials": 10,
+  "textures": 4,
+  "bones": 9,
+  "clips": [
+   "Look",
+   "Flight",
+   "Glide"
+  ],
+  "bounds": [
+   [
+    -0.5649999976158142,
+    -0.07999999821186066,
+    -0.30570000410079956
+   ],
+   [
+    0.5649999976158142,
+    0.11279988288879395,
+    0.22259999811649323
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/aviary.py",
+  "license": "original",
+  "status": "REQUIRES_VISUAL_REVIEW",
+  "limitations": "Study only. Check silhouettes, deformation, species details, ground contact and performance before scene use.",
+  "checks": "geometry, indices, weights, animation tracks and Blender import",
+  "geometry_sha256": "72972a15995459d47cadf67d61ca5b0f59bc91984656b61a3e9ca04f35abf303"
+ },
+ {
+  "id": "CLO_042_Historical_merchant_clothing",
+  "name": "Historical merchant clothing",
+  "category": "Fitted",
+  "path": "Clothing/Fitted/CLO_042_Historical_merchant_clothing.glb",
+  "format": "GLB",
+  "size": 1139548,
+  "sha256": "5204ce23dfcea3cf4c79ccbbb57ea63eeccfd437e846047be3b52605529fd1e4",
+  "vertices": 13075,
+  "triangles": 24636,
+  "materials": 4,
+  "textures": 2,
+  "bones": 20,
+  "clips": [
+   "Observe",
+   "Walk"
+  ],
+  "bounds": [
+   [
+    -0.5337797999382019,
+    0.11331845819950104,
+    -0.17609965801239014
+   ],
+   [
+    0.5337797999382019,
+    1.422326922416687,
+    0.2823382616043091
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/tailor.py",
+  "license": "CC0 inputs, original tailoring",
+  "status": "REQUIRES_VISUAL_REVIEW",
+  "limitations": "Host specific. Hide covered body and default clothes. Cloth simulation and intersections require review.",
+  "checks": "geometry, indices, weights, animation tracks and Blender import",
+  "geometry_sha256": "572afd118d79ac47bd4ef8382ef8222c0f8ff111fc599d8c39d97412101cc8b6",
+  "host": "HUM_IND_013"
+ },
+ {
+  "id": "CLO_043_Winter_coat",
+  "name": "Winter coat",
+  "category": "Fitted",
+  "path": "Clothing/Fitted/CLO_043_Winter_coat.glb",
+  "format": "GLB",
+  "size": 745692,
+  "sha256": "a1976e599198704ae4df17aa855021e1fd1107638ad3067578ecc0363e9a892c",
+  "vertices": 7665,
+  "triangles": 14376,
+  "materials": 4,
+  "textures": 2,
+  "bones": 20,
+  "clips": [
+   "Observe",
+   "Walk"
+  ],
+  "bounds": [
+   [
+    -0.5342029333114624,
+    0.4399999976158142,
+    -0.17603106796741486
+   ],
+   [
+    0.5342029333114624,
+    1.422326922416687,
+    0.2829667925834656
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/tailor.py",
+  "license": "CC0 inputs, original tailoring",
+  "status": "REQUIRES_VISUAL_REVIEW",
+  "limitations": "Host specific. Hide covered body and default clothes. Cloth simulation and intersections require review.",
+  "checks": "geometry, indices, weights, animation tracks and Blender import",
+  "geometry_sha256": "d96c5c00f446bef06ab808d52f2276ac50546fdb92d9034cfce38cac59163347",
+  "host": "HUM_IND_013"
+ },
+ {
+  "id": "CLO_044_Outdoor_jacket",
+  "name": "Outdoor jacket",
+  "category": "Fitted",
+  "path": "Clothing/Fitted/CLO_044_Outdoor_jacket.glb",
+  "format": "GLB",
+  "size": 781712,
+  "sha256": "381738c1d6b7fbd5e914a9cd4cbe97fd6062d831fb650511aabbecfac0bf0f7e",
+  "vertices": 7929,
+  "triangles": 14816,
+  "materials": 4,
+  "textures": 2,
+  "bones": 20,
+  "clips": [
+   "Observe",
+   "Walk"
+  ],
+  "bounds": [
+   [
+    -0.5346261262893677,
+    0.8309999704360962,
+    -0.17494052648544312
+   ],
+   [
+    0.5346261262893677,
+    1.422326922416687,
+    0.28359532356262207
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/tailor.py",
+  "license": "CC0 inputs, original tailoring",
+  "status": "REQUIRES_VISUAL_REVIEW",
+  "limitations": "Host specific. Hide covered body and default clothes. Cloth simulation and intersections require review.",
+  "checks": "geometry, indices, weights, animation tracks and Blender import",
+  "geometry_sha256": "29f4dad609a892c05aea62ee606c5d8ef4dc6d179b71122229ed98ae12d73265",
+  "host": "HUM_IND_013"
+ },
+ {
+  "id": "CLO_046_Raincoat",
+  "name": "Raincoat",
+  "category": "Fitted",
+  "path": "Clothing/Fitted/CLO_046_Raincoat.glb",
+  "format": "GLB",
+  "size": 794248,
+  "sha256": "762b969cd0c628a38b102a9aa646788cc4af417b7b4fa04f544fddc305a70391",
+  "vertices": 7929,
+  "triangles": 14816,
+  "materials": 4,
+  "textures": 2,
+  "bones": 20,
+  "clips": [
+   "Observe",
+   "Walk"
+  ],
+  "bounds": [
+   [
+    -0.5354725122451782,
+    0.40700000524520874,
+    -0.1760614663362503
+   ],
+   [
+    0.5354725122451782,
+    1.422326922416687,
+    0.28485241532325745
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/tailor.py",
+  "license": "CC0 inputs, original tailoring",
+  "status": "REQUIRES_VISUAL_REVIEW",
+  "limitations": "Host specific. Hide covered body and default clothes. Cloth simulation and intersections require review.",
+  "checks": "geometry, indices, weights, animation tracks and Blender import",
+  "geometry_sha256": "1dbd08261963f3c4cdcb1fd7df6df83a39c80f7509db4d74890535f228851563",
+  "host": "HUM_IND_013"
+ },
+ {
+  "id": "CLO_047_Traditional_sandals",
+  "name": "Traditional sandals",
+  "category": "Fitted",
+  "path": "Clothing/Fitted/CLO_047_Traditional_sandals.glb",
+  "format": "GLB",
+  "size": 331076,
+  "sha256": "49b7a2374228954b08dd060b64f1351456905cc080b6fd0fff4f57cc6d33a3ad",
+  "vertices": 1572,
+  "triangles": 2960,
+  "materials": 4,
+  "textures": 2,
+  "bones": 20,
+  "clips": [
+   "Observe",
+   "Walk"
+  ],
+  "bounds": [
+   [
+    -0.23785874247550964,
+    0.0,
+    -0.0627879798412323
+   ],
+   [
+    0.23785874247550964,
+    0.08657646924257278,
+    0.20718955993652344
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/tailor.py",
+  "license": "CC0 inputs, original tailoring",
+  "status": "REQUIRES_VISUAL_REVIEW",
+  "limitations": "Host specific. Hide covered body and default clothes. Cloth simulation and intersections require review.",
+  "checks": "geometry, indices, weights, animation tracks and Blender import",
+  "geometry_sha256": "29f7c86d9aeece7c598a6df8feb0e2f45442bfc70e63f29b180a484f24ba29a8",
+  "host": "HUM_IND_003"
+ },
+ {
+  "id": "CLO_049_Casual_shoes",
+  "name": "Casual shoes",
+  "category": "Fitted",
+  "path": "Clothing/Fitted/CLO_049_Casual_shoes.glb",
+  "format": "GLB",
+  "size": 388168,
+  "sha256": "88e431e55517bb0338bc01d5493c5998c6aa30fc6ea2b5703470c1921077d15a",
+  "vertices": 2080,
+  "triangles": 3800,
+  "materials": 4,
+  "textures": 2,
+  "bones": 20,
+  "clips": [
+   "Observe",
+   "Walk"
+  ],
+  "bounds": [
+   [
+    -0.24163880944252014,
+    0.0,
+    -0.06195705756545067
+   ],
+   [
+    0.24163880944252014,
+    0.10141726583242416,
+    0.2274540215730667
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/tailor.py",
+  "license": "CC0 inputs, original tailoring",
+  "status": "REQUIRES_VISUAL_REVIEW",
+  "limitations": "Host specific. Hide covered body and default clothes. Cloth simulation and intersections require review.",
+  "checks": "geometry, indices, weights, animation tracks and Blender import",
+  "geometry_sha256": "083146eb4b49ba0fd4d2e2d2a7893f432a46fff2e10edc91bc60344c0d971c8a",
+  "host": "HUM_IND_013"
  }
 ]
