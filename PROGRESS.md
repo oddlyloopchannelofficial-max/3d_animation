@@ -34,3 +34,9 @@ Use the current branch tip and 3d designs/asset_index.json. Preserve existing fi
 - SCENE.md documents the 45-second scene, its tested offline checks and the missing Muse runtime. The nine Cycles previews are composition checks only. The MP4 is pending.
 - 6cd7e883 added the scene and first rejection list. The eight excluded studies were subsequently revised, compacted, reimported and marked for review. All eight remain excluded from automatic selection. The three primates have head scanning only. The kangaroo has a preliminary vertical hop and the turtle has a neck motion. More species-specific locomotion and fit checks are needed.
 - Current status covers 350 inherited background approvals, 112 inherited limited-use approvals and 288 review entries. Zero hero approvals. Next priority is motion and interaction review, improved surfaces and faces, then a full Muse proof run before production.
+
+## V9  •  16 December 2026
+
+Recovery base c636c25d. All 750 digests and GLB or ZIP structures checked. See Quality Reports/V9_baseline.json. No hero promotions.
+
+- V9 surface pass MAT 1 through 10. ZIP decode, seam checks and CPU sphere previews passed. Renderer approval pending.
