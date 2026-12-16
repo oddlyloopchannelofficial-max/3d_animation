@@ -58,3 +58,9 @@ Recovery base c636c25d. All 750 digests and GLB or ZIP structures checked. See Q
 - Mesh batch 12 • ANM_001_Anemonefish through ANM_010_Bull. 120/700 upgraded. Blender import and bounds passed. Hero approval pending.
 - Mesh batch 13 • ANM_011_Buffalo through ANM_020_Lion. 130/700 upgraded. Blender import and bounds passed. Hero approval pending.
 - Mesh batch 14 • ANM_021_Tiger through ANM_025_Fox. 135/700 upgraded (19.29%). 565 remaining. Hero approval pending. See 3d designs/Quality Reports/V92_14.md. Resume at ANM_026_Bear after checking the live replacement log.
+
+## V9.3 completion criteria
+
+Initial revisions do not confer approval. After revisions, review all 750 including the first 135. Require evidence for 700 APPROVED_HERO models and 50 production-ready packs. Inspect anatomy, continuous natural motion, fit and deformation, surfaces, lighting and close-ups as applicable, test Muse playback and preserve sources and proof. Rework and re-render failures. No additional spend.
+
+- Batch 15 · ANM_026_Bear through ANM_030_Giraffe · 140/700 upgraded, 560 pending. No hero approvals added. See 3d designs/Quality Reports/V93_15.md. Next ANM_031_Zebra.
