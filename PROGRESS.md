@@ -64,3 +64,4 @@ Recovery base c636c25d. All 750 digests and GLB or ZIP structures checked. See Q
 Initial revisions do not confer approval. After revisions, review all 750 including the first 135. Require evidence for 700 APPROVED_HERO models and 50 production-ready packs. Inspect anatomy, continuous natural motion, fit and deformation, surfaces, lighting and close-ups as applicable, test Muse playback and preserve sources and proof. Rework and re-render failures. No additional spend.
 
 - Batch 15 · ANM_026_Bear through ANM_030_Giraffe · 140/700 upgraded, 560 pending. No hero approvals added. See 3d designs/Quality Reports/V93_15.md. Next ANM_031_Zebra.
+- Batch 16 · ANM_031_Zebra through ANM_035_Gorilla · 145/700 upgraded, 555 pending. No hero approvals added. See 3d designs/Quality Reports/V93_16.md. Next ANM_036_Chimpanzee.

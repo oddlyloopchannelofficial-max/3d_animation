@@ -1,0 +1,68 @@
+{
+  "ANM_031_Zebra": {
+    "Look_Armature": {
+      "samples": 17,
+      "min_z": 7.801331491918972e-08,
+      "max_floor": 7.801331491918972e-08,
+      "loop_error": 0.0,
+      "max_travel": 0.10694080189268362
+    },
+    "Walk_Armature": {
+      "samples": 17,
+      "min_z": -6.9853895183769055e-06,
+      "max_floor": 1.1243213293710141e-07,
+      "loop_error": 0.0,
+      "max_travel": 0.2663373567354743
+    }
+  },
+  "ANM_032_Rhinoceros": {
+    "Look_Armature": {
+      "samples": 17,
+      "min_z": 1.7124736473306257e-07,
+      "max_floor": 1.7124736473306257e-07,
+      "loop_error": 2.3506185854363337e-17,
+      "max_travel": 0.18318073606962218
+    },
+    "Walk_Armature": {
+      "samples": 17,
+      "min_z": -7.461053883162094e-06,
+      "max_floor": 1.9348087221260357e-07,
+      "loop_error": 0.0,
+      "max_travel": 0.29454536563123823
+    }
+  },
+  "ANM_033_Hippopotamus": {
+    "Look_Armature": {
+      "samples": 17,
+      "min_z": 1.5533852604221465e-07,
+      "max_floor": 1.5533852604221465e-07,
+      "loop_error": 2.309439218437729e-17,
+      "max_travel": 0.22257232350301676
+    },
+    "Walk_Armature": {
+      "samples": 17,
+      "min_z": -5.763307854067534e-06,
+      "max_floor": 1.2439014085430244e-07,
+      "loop_error": 0.0,
+      "max_travel": 0.2261916383410651
+    }
+  },
+  "ANM_034_Monkey": {
+    "Scan_Armature": {
+      "samples": 17,
+      "min_z": 0.000490033533424139,
+      "max_floor": 0.000490033533424139,
+      "loop_error": 0.0,
+      "max_travel": 0.03074885529918485
+    }
+  },
+  "ANM_035_Gorilla": {
+    "Scan_Armature": {
+      "samples": 17,
+      "min_z": 0.0011800919892266393,
+      "max_floor": 0.0011800919892266393,
+      "loop_error": 0.0,
+      "max_travel": 0.08296283603926398
+    }
+  }
+}
