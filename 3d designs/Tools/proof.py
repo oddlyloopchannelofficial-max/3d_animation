@@ -4,7 +4,7 @@ from PIL import Image,ImageDraw
 from pathlib import Path
 draw=ct.CDLL('/tmp/proof.so').draw
 def ptr(a):return ct.c_void_p(a.ctypes.data)
-def render(p,S=256):
+def render(p,S=256,yaw=None,clay=False,zoom=1):
  b=p.read_bytes();n=struct.unpack_from('<I',b,12)[0];g=json.loads(b[20:20+n]);data=b[28+n:]
  def view(i):
   v=g['bufferViews'][i];return data[v['byteOffset']:v['byteOffset']+v['byteLength']]
@@ -13,9 +13,13 @@ def render(p,S=256):
  angle=.99 if p.stem[:3] in ['ANM','VEH'] else .19 if p.stem[:3] in ['CLO','HUM'] else .58
  tilt=.62 if p.stem[:3] in ['BRD','TER'] else .24
  from scipy.spatial.transform import Rotation
+ if yaw is not None:angle=yaw
  R=Rotation.from_euler('yx',[angle,tilt]).as_matrix().T
  parts=g['meshes'][0]['primitives'];vs=[read(q['attributes']['POSITION'])@R for q in parts]
  P=np.vstack(vs);mid=(P.max(0)+P.min(0))/2;scale=S*.88/np.ptp(P[:,:2],0).max()
+ if zoom!=1:
+  if p.stem.startswith("HUM"):mid[1]=P[:,1].max()-.094*np.ptp(P[:,1])
+  scale*=zoom
  image=np.full((S,S,3),[221,228,231],dtype=np.uint8);z=np.full((S,S),-1e8,np.float32);cache={}
  for q,v in zip(parts,vs):
   a=q['attributes'];P=(v-mid)*[scale,-scale,scale]+[S/2,S/2,0];N=read(a['NORMAL'])@R
@@ -27,7 +31,7 @@ def render(p,S=256):
    if 'baseColorTexture' in mat:
     j=g['textures'][mat['baseColorTexture']['index']]['source'];tex=np.asarray(Image.open(io.BytesIO(view(g['images'][j]['bufferView']))).convert('RGB'))
    cache[k]=np.ascontiguousarray(tex*np.power(mat.get('baseColorFactor',[1,1,1,1])[:3],1/2.2),dtype=np.uint8)
-  tex=cache[k];draw(S,S,ptr(image),ptr(z),ptr(V),ptr(idx),idx.size//3,ptr(tex),tex.shape[1],tex.shape[0])
+  tex=np.full((1,1,3),[193,184,170],np.uint8) if clay else cache[k];draw(S,S,ptr(image),ptr(z),ptr(V),ptr(idx),idx.size//3,ptr(tex),tex.shape[1],tex.shape[0])
  return Image.fromarray(image)
 if __name__=='__main__':
  for group in sys.argv[1:]:
