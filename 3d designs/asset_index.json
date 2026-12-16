@@ -4090,6 +4090,1856 @@
   "checks": "GLB bounds indices area UV normal duplicate material image Muse load weights and 17 poses"
  },
  {
+  "id": "HSE_MOD_001_Veranda",
+  "name": "HSE MOD 001 Veranda",
+  "category": "Modern Houses",
+  "path": "Modern Houses/HSE_MOD_001_Veranda.glb",
+  "format": "GLB",
+  "size": 258596,
+  "sha256": "32edeea778dd667773a0cb374f0cc90edf16faee58972951021511a3349849aa",
+  "vertices": 4446,
+  "triangles": 2222,
+  "materials": 8,
+  "textures": 8,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -3.065000057220459,
+    0.0,
+    -4.347817420959473
+   ],
+   [
+    3.065000057220459,
+    5.824999809265137,
+    6.497499942779541
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/homes.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Homes.jpg",
+  "limitations": "Exterior only. Static doors and reflective opaque windows. Upper floors are shells.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "HSE_MOD_002_Veranda",
+  "name": "HSE MOD 002 Veranda",
+  "category": "Modern Houses",
+  "path": "Modern Houses/HSE_MOD_002_Veranda.glb",
+  "format": "GLB",
+  "size": 260264,
+  "sha256": "843065ce1456585892f907e152bf5e45754737297df9d854af6ba5ffdf42c9d4",
+  "vertices": 4542,
+  "triangles": 2270,
+  "materials": 8,
+  "textures": 8,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -4.364999771118164,
+    0.0,
+    -3.0478172302246094
+   ],
+   [
+    4.364999771118164,
+    5.619999885559082,
+    5.197500228881836
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/homes.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Homes.jpg",
+  "limitations": "Exterior only. Static doors and reflective opaque windows. Upper floors are shells.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "HSE_MOD_003_Veranda",
+  "name": "HSE MOD 003 Veranda",
+  "category": "Modern Houses",
+  "path": "Modern Houses/HSE_MOD_003_Veranda.glb",
+  "format": "GLB",
+  "size": 314568,
+  "sha256": "498b3a2fb4a0f87c2da0af2279eeb30a4363932701e0d433cbbf482950617642",
+  "vertices": 6078,
+  "triangles": 3038,
+  "materials": 8,
+  "textures": 8,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -5.664999961853027,
+    0.0,
+    -4.347817420959473
+   ],
+   [
+    5.664999961853027,
+    5.824999809265137,
+    6.497499942779541
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/homes.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Homes.jpg",
+  "limitations": "Exterior only. Static doors and reflective opaque windows. Upper floors are shells.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "HSE_MOD_004_Veranda",
+  "name": "HSE MOD 004 Veranda",
+  "category": "Modern Houses",
+  "path": "Modern Houses/HSE_MOD_004_Veranda.glb",
+  "format": "GLB",
+  "size": 315952,
+  "sha256": "b1923f660a8b68defc4af2d557236397999cb1c80c51339458873c81750d2f5e",
+  "vertices": 6078,
+  "triangles": 3038,
+  "materials": 8,
+  "textures": 8,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -4.364999771118164,
+    0.0,
+    -5.647817134857178
+   ],
+   [
+    4.364999771118164,
+    6.03000020980835,
+    7.797500133514404
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/homes.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Homes.jpg",
+  "limitations": "Exterior only. Static doors and reflective opaque windows. Upper floors are shells.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "HSE_MOD_005_Veranda",
+  "name": "HSE MOD 005 Veranda",
+  "category": "Modern Houses",
+  "path": "Modern Houses/HSE_MOD_005_Veranda.glb",
+  "format": "GLB",
+  "size": 287076,
+  "sha256": "1655ec0333855c60be3da82cf5f4bb1bae44b98e65014fb8203155cedf35d55c",
+  "vertices": 5262,
+  "triangles": 2630,
+  "materials": 8,
+  "textures": 8,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -5.664999961853027,
+    0.0,
+    -3.0478172302246094
+   ],
+   [
+    5.664999961853027,
+    5.619999885559082,
+    5.197500228881836
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/homes.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Homes.jpg",
+  "limitations": "Exterior only. Static doors and reflective opaque windows. Upper floors are shells.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "HSE_MOD_006_Terrace",
+  "name": "HSE MOD 006 Terrace",
+  "category": "Modern Houses",
+  "path": "Modern Houses/HSE_MOD_006_Terrace.glb",
+  "format": "GLB",
+  "size": 208448,
+  "sha256": "ea2bb378c31ddc083702d7887c4fbfb55b7595f77c6b7fc14162fa9928ede605",
+  "vertices": 3024,
+  "triangles": 1512,
+  "materials": 8,
+  "textures": 8,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -2.875,
+    0.0,
+    -4.169000148773193
+   ],
+   [
+    2.875,
+    4.0914740562438965,
+    6.497499942779541
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/homes.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Homes.jpg",
+  "limitations": "Exterior only. Static doors and reflective opaque windows. Upper floors are shells.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "HSE_MOD_007_Terrace",
+  "name": "HSE MOD 007 Terrace",
+  "category": "Modern Houses",
+  "path": "Modern Houses/HSE_MOD_007_Terrace.glb",
+  "format": "GLB",
+  "size": 210120,
+  "sha256": "b606e8479f039867b27b90e8731542ede7bdb17f7b30b48174903e799fb6cf3e",
+  "vertices": 3120,
+  "triangles": 1560,
+  "materials": 8,
+  "textures": 8,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -4.175000190734863,
+    0.0,
+    -2.86899995803833
+   ],
+   [
+    4.175000190734863,
+    4.010000228881836,
+    5.197500228881836
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/homes.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Homes.jpg",
+  "limitations": "Exterior only. Static doors and reflective opaque windows. Upper floors are shells.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "HSE_MOD_008_Terrace",
+  "name": "HSE MOD 008 Terrace",
+  "category": "Modern Houses",
+  "path": "Modern Houses/HSE_MOD_008_Terrace.glb",
+  "format": "GLB",
+  "size": 242776,
+  "sha256": "4f61d1b8b72f95f70a89ebfbdd399ad2f53a73151f246277f7be0e565fd14936",
+  "vertices": 4080,
+  "triangles": 2040,
+  "materials": 8,
+  "textures": 8,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -5.474999904632568,
+    0.0,
+    -4.169000148773193
+   ],
+   [
+    5.474999904632568,
+    4.0914740562438965,
+    6.497499942779541
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/homes.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Homes.jpg",
+  "limitations": "Exterior only. Static doors and reflective opaque windows. Upper floors are shells.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "HSE_MOD_009_Terrace",
+  "name": "HSE MOD 009 Terrace",
+  "category": "Modern Houses",
+  "path": "Modern Houses/HSE_MOD_009_Terrace.glb",
+  "format": "GLB",
+  "size": 244508,
+  "sha256": "3026ce4c5e57f70db404e9bec8aff9f46c1e8c7efbc415cb2ebd79cb6b988555",
+  "vertices": 4080,
+  "triangles": 2040,
+  "materials": 8,
+  "textures": 8,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -4.175000190734863,
+    0.0,
+    -5.468999862670898
+   ],
+   [
+    4.175000190734863,
+    4.180532932281494,
+    7.797500133514404
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/homes.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Homes.jpg",
+  "limitations": "Exterior only. Static doors and reflective opaque windows. Upper floors are shells.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "HSE_MOD_010_Terrace",
+  "name": "HSE MOD 010 Terrace",
+  "category": "Modern Houses",
+  "path": "Modern Houses/HSE_MOD_010_Terrace.glb",
+  "format": "GLB",
+  "size": 225800,
+  "sha256": "d840e836ec1c630765bf8ca53df854e25d5c17555a78348b0a4ba8fbff07c83b",
+  "vertices": 3552,
+  "triangles": 1776,
+  "materials": 8,
+  "textures": 8,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -5.474999904632568,
+    0.0,
+    -2.86899995803833
+   ],
+   [
+    5.474999904632568,
+    4.010000228881836,
+    5.197500228881836
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/homes.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Homes.jpg",
+  "limitations": "Exterior only. Static doors and reflective opaque windows. Upper floors are shells.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "HSE_MOD_011_Gabled",
+  "name": "HSE MOD 011 Gabled",
+  "category": "Modern Houses",
+  "path": "Modern Houses/HSE_MOD_011_Gabled.glb",
+  "format": "GLB",
+  "size": 406972,
+  "sha256": "c51ecb9ffeb712cacc03c4879b57db41afbc47986aeefcf2373d520ff791a358",
+  "vertices": 8694,
+  "triangles": 4346,
+  "materials": 8,
+  "textures": 8,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -3.065000057220459,
+    0.0,
+    -4.337928295135498
+   ],
+   [
+    3.065000057220459,
+    9.050000190734863,
+    6.497499942779541
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/homes.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Homes.jpg",
+  "limitations": "Exterior only. Static doors and reflective opaque windows. Upper floors are shells.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "HSE_MOD_012_Gabled",
+  "name": "HSE MOD 012 Gabled",
+  "category": "Modern Houses",
+  "path": "Modern Houses/HSE_MOD_012_Gabled.glb",
+  "format": "GLB",
+  "size": 423156,
+  "sha256": "f065f538ed94214e1dc8123c283944d93912e29fa90bbd1ed9759110b1c5da01",
+  "vertices": 9198,
+  "triangles": 4598,
+  "materials": 8,
+  "textures": 8,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -4.364999771118164,
+    0.0,
+    -3.0379281044006348
+   ],
+   [
+    4.364999771118164,
+    8.770000457763672,
+    5.197500228881836
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/homes.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Homes.jpg",
+  "limitations": "Exterior only. Static doors and reflective opaque windows. Upper floors are shells.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "HSE_MOD_013_Gabled",
+  "name": "HSE MOD 013 Gabled",
+  "category": "Modern Houses",
+  "path": "Modern Houses/HSE_MOD_013_Gabled.glb",
+  "format": "GLB",
+  "size": 518532,
+  "sha256": "22a8debdc64e5cbad7668339f6b3a24ea02770523532418eb2518add3c6a9108",
+  "vertices": 11958,
+  "triangles": 5978,
+  "materials": 8,
+  "textures": 8,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -5.664999961853027,
+    0.0,
+    -4.337928295135498
+   ],
+   [
+    5.664999961853027,
+    9.050000190734863,
+    6.497499942779541
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/homes.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Homes.jpg",
+  "limitations": "Exterior only. Static doors and reflective opaque windows. Upper floors are shells.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "HSE_MOD_014_Gabled",
+  "name": "HSE MOD 014 Gabled",
+  "category": "Modern Houses",
+  "path": "Modern Houses/HSE_MOD_014_Gabled.glb",
+  "format": "GLB",
+  "size": 520700,
+  "sha256": "a05823656cba26584779a4596f5295ef98e7e0687e0cd4fce47a0d15f2091112",
+  "vertices": 11958,
+  "triangles": 5978,
+  "materials": 8,
+  "textures": 8,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -4.364999771118164,
+    0.0,
+    -5.637928009033203
+   ],
+   [
+    4.364999771118164,
+    9.758807182312012,
+    7.797500133514404
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/homes.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Homes.jpg",
+  "limitations": "Exterior only. Static doors and reflective opaque windows. Upper floors are shells.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "HSE_MOD_015_Gabled",
+  "name": "HSE MOD 015 Gabled",
+  "category": "Modern Houses",
+  "path": "Modern Houses/HSE_MOD_015_Gabled.glb",
+  "format": "GLB",
+  "size": 463264,
+  "sha256": "4ff1c5a31a29454f8eb19acb07b013f911df3d3470fab6b90acf51a10ec31f70",
+  "vertices": 10326,
+  "triangles": 5162,
+  "materials": 8,
+  "textures": 8,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -5.664999961853027,
+    0.0,
+    -3.0379281044006348
+   ],
+   [
+    5.664999961853027,
+    8.770000457763672,
+    5.197500228881836
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/homes.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Homes.jpg",
+  "limitations": "Exterior only. Static doors and reflective opaque windows. Upper floors are shells.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "HSE_MOD_016_Townhouse",
+  "name": "HSE MOD 016 Townhouse",
+  "category": "Modern Houses",
+  "path": "Modern Houses/HSE_MOD_016_Townhouse.glb",
+  "format": "GLB",
+  "size": 310112,
+  "sha256": "9cfca08a6dbffe797c251a92302e5a68b512198839112502b47af108bf42379f",
+  "vertices": 5976,
+  "triangles": 2988,
+  "materials": 8,
+  "textures": 8,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -2.875,
+    0.0,
+    -4.169000148773193
+   ],
+   [
+    2.875,
+    7.0914740562438965,
+    6.497499942779541
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/homes.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Homes.jpg",
+  "limitations": "Exterior only. Static doors and reflective opaque windows. Upper floors are shells.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "HSE_MOD_017_Townhouse",
+  "name": "HSE MOD 017 Townhouse",
+  "category": "Modern Houses",
+  "path": "Modern Houses/HSE_MOD_017_Townhouse.glb",
+  "format": "GLB",
+  "size": 326728,
+  "sha256": "07512533f3b5b553200796a8baf7569b9490bac7c7fb14904c48c57919eb135c",
+  "vertices": 6480,
+  "triangles": 3240,
+  "materials": 8,
+  "textures": 8,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -4.175000190734863,
+    0.0,
+    -2.86899995803833
+   ],
+   [
+    4.175000190734863,
+    7.010000228881836,
+    5.197500228881836
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/homes.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Homes.jpg",
+  "limitations": "Exterior only. Static doors and reflective opaque windows. Upper floors are shells.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "HSE_MOD_018_Townhouse",
+  "name": "HSE MOD 018 Townhouse",
+  "category": "Modern Houses",
+  "path": "Modern Houses/HSE_MOD_018_Townhouse.glb",
+  "format": "GLB",
+  "size": 382908,
+  "sha256": "0bb23b0836629df45f9c3533b6d428a34af1dec6ec16c190f2b9d375d7f34f14",
+  "vertices": 8088,
+  "triangles": 4044,
+  "materials": 8,
+  "textures": 8,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -5.474999904632568,
+    0.0,
+    -4.169000148773193
+   ],
+   [
+    5.474999904632568,
+    7.0914740562438965,
+    6.497499942779541
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/homes.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Homes.jpg",
+  "limitations": "Exterior only. Static doors and reflective opaque windows. Upper floors are shells.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "HSE_MOD_019_Townhouse",
+  "name": "HSE MOD 019 Townhouse",
+  "category": "Modern Houses",
+  "path": "Modern Houses/HSE_MOD_019_Townhouse.glb",
+  "format": "GLB",
+  "size": 384552,
+  "sha256": "93c27eaed04b9103972c9827e6cac0cfe185d1dfcaa25d19c63eb8aefea05857",
+  "vertices": 8088,
+  "triangles": 4044,
+  "materials": 8,
+  "textures": 8,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -4.175000190734863,
+    0.0,
+    -5.468999862670898
+   ],
+   [
+    4.175000190734863,
+    7.180532932281494,
+    7.797500133514404
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/homes.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Homes.jpg",
+  "limitations": "Exterior only. Static doors and reflective opaque windows. Upper floors are shells.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "HSE_MOD_020_Townhouse",
+  "name": "HSE MOD 020 Townhouse",
+  "category": "Modern Houses",
+  "path": "Modern Houses/HSE_MOD_020_Townhouse.glb",
+  "format": "GLB",
+  "size": 346212,
+  "sha256": "524b71c453d29b72365e75ac9222139fff9e1984f9e4d03aba8be18624a76eac",
+  "vertices": 7032,
+  "triangles": 3516,
+  "materials": 8,
+  "textures": 8,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -5.474999904632568,
+    0.0,
+    -2.86899995803833
+   ],
+   [
+    5.474999904632568,
+    7.010000228881836,
+    5.197500228881836
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/homes.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Homes.jpg",
+  "limitations": "Exterior only. Static doors and reflective opaque windows. Upper floors are shells.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "HSE_MOD_021_Ranch",
+  "name": "HSE MOD 021 Ranch",
+  "category": "Modern Houses",
+  "path": "Modern Houses/HSE_MOD_021_Ranch.glb",
+  "format": "GLB",
+  "size": 279540,
+  "sha256": "dcc70c67d4fdd68b56d92fb037012f470951653f8f003e22684c4122777880ce",
+  "vertices": 5052,
+  "triangles": 2524,
+  "materials": 8,
+  "textures": 8,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -3.065000057220459,
+    0.0,
+    -4.351073265075684
+   ],
+   [
+    7.184999942779541,
+    4.987483024597168,
+    6.497499942779541
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/homes.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Homes.jpg",
+  "limitations": "Exterior only. Static doors and reflective opaque windows. Upper floors are shells.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "HSE_MOD_022_Ranch",
+  "name": "HSE MOD 022 Ranch",
+  "category": "Modern Houses",
+  "path": "Modern Houses/HSE_MOD_022_Ranch.glb",
+  "format": "GLB",
+  "size": 281336,
+  "sha256": "ca716d5235265d53cb1aef7c2290e8fc16d78276fdf9b47bee22453c60945341",
+  "vertices": 5148,
+  "triangles": 2572,
+  "materials": 8,
+  "textures": 8,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -4.364999771118164,
+    0.0,
+    -4.365724563598633
+   ],
+   [
+    8.484999656677246,
+    4.987483024597168,
+    5.197500228881836
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/homes.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Homes.jpg",
+  "limitations": "Exterior only. Static doors and reflective opaque windows. Upper floors are shells.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "HSE_MOD_023_Ranch",
+  "name": "HSE MOD 023 Ranch",
+  "category": "Modern Houses",
+  "path": "Modern Houses/HSE_MOD_023_Ranch.glb",
+  "format": "GLB",
+  "size": 316004,
+  "sha256": "b8b1f11fa478f3b11089a3b99536e65a8ab5c9ed324c9d8b1fa160717654999e",
+  "vertices": 6108,
+  "triangles": 3052,
+  "materials": 8,
+  "textures": 8,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -9.78499984741211,
+    0.0,
+    -4.351073265075684
+   ],
+   [
+    5.664999961853027,
+    4.987483024597168,
+    6.497499942779541
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/homes.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Homes.jpg",
+  "limitations": "Exterior only. Static doors and reflective opaque windows. Upper floors are shells.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "HSE_MOD_024_Ranch",
+  "name": "HSE MOD 024 Ranch",
+  "category": "Modern Houses",
+  "path": "Modern Houses/HSE_MOD_024_Ranch.glb",
+  "format": "GLB",
+  "size": 316324,
+  "sha256": "576f6f69f7058247c295ae750f251c04613fc573193b60380e58339c85a16af1",
+  "vertices": 6108,
+  "triangles": 3052,
+  "materials": 8,
+  "textures": 8,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -4.364999771118164,
+    0.0,
+    -5.651072978973389
+   ],
+   [
+    8.484999656677246,
+    5.107115745544434,
+    7.797500133514404
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/homes.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Homes.jpg",
+  "limitations": "Exterior only. Static doors and reflective opaque windows. Upper floors are shells.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "HSE_MOD_025_Ranch",
+  "name": "HSE MOD 025 Ranch",
+  "category": "Modern Houses",
+  "path": "Modern Houses/HSE_MOD_025_Ranch.glb",
+  "format": "GLB",
+  "size": 297420,
+  "sha256": "0c96322af46fa2b5a3b4bd69415ab97b2861e86b4387227015574d42b5ef92a7",
+  "vertices": 5580,
+  "triangles": 2788,
+  "materials": 8,
+  "textures": 8,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -9.78499984741211,
+    0.0,
+    -4.365724563598633
+   ],
+   [
+    5.664999961853027,
+    4.987483024597168,
+    5.197500228881836
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/homes.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Homes.jpg",
+  "limitations": "Exterior only. Static doors and reflective opaque windows. Upper floors are shells.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "HSE_MOD_026_Split",
+  "name": "HSE MOD 026 Split",
+  "category": "Modern Houses",
+  "path": "Modern Houses/HSE_MOD_026_Split.glb",
+  "format": "GLB",
+  "size": 396592,
+  "sha256": "37badfe71861b3fecba5fe9d544637f3dc1624124654489c050ab98068249a62",
+  "vertices": 8430,
+  "triangles": 4214,
+  "materials": 8,
+  "textures": 8,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -3.065000057220459,
+    0.0,
+    -4.349079608917236
+   ],
+   [
+    9.595000267028809,
+    8.278225898742676,
+    6.497499942779541
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/homes.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Homes.jpg",
+  "limitations": "Exterior only. Static doors and reflective opaque windows. Upper floors are shells.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "HSE_MOD_027_Split",
+  "name": "HSE MOD 027 Split",
+  "category": "Modern Houses",
+  "path": "Modern Houses/HSE_MOD_027_Split.glb",
+  "format": "GLB",
+  "size": 413032,
+  "sha256": "30e52d1623e39b5767e4a0694e0befa80a02af14ec96c00a7948fa32ce1a3210",
+  "vertices": 8934,
+  "triangles": 4466,
+  "materials": 8,
+  "textures": 8,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -4.364999771118164,
+    0.0,
+    -5.508999824523926
+   ],
+   [
+    10.895000457763672,
+    7.784226417541504,
+    5.197500228881836
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/homes.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Homes.jpg",
+  "limitations": "Exterior only. Static doors and reflective opaque windows. Upper floors are shells.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "HSE_MOD_028_Split",
+  "name": "HSE MOD 028 Split",
+  "category": "Modern Houses",
+  "path": "Modern Houses/HSE_MOD_028_Split.glb",
+  "format": "GLB",
+  "size": 469968,
+  "sha256": "dd08c50b5f2a7d9bd4a56a27f02a7d39cff030cf22451e8b1484e13226a14452",
+  "vertices": 10542,
+  "triangles": 5270,
+  "materials": 8,
+  "textures": 8,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -12.194999694824219,
+    0.0,
+    -4.349079608917236
+   ],
+   [
+    5.664999961853027,
+    8.278225898742676,
+    6.497499942779541
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/homes.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Homes.jpg",
+  "limitations": "Exterior only. Static doors and reflective opaque windows. Upper floors are shells.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "HSE_MOD_029_Split",
+  "name": "HSE MOD 029 Split",
+  "category": "Modern Houses",
+  "path": "Modern Houses/HSE_MOD_029_Split.glb",
+  "format": "GLB",
+  "size": 471840,
+  "sha256": "a4755938577c5ac4372bf0c6f40e71769d00476c5472b7c663207a8a4526b152",
+  "vertices": 10542,
+  "triangles": 5270,
+  "materials": 8,
+  "textures": 8,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -4.364999771118164,
+    0.0,
+    -5.649079322814941
+   ],
+   [
+    10.895000457763672,
+    8.772226333618164,
+    7.797500133514404
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/homes.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Homes.jpg",
+  "limitations": "Exterior only. Static doors and reflective opaque windows. Upper floors are shells.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "HSE_MOD_030_Split",
+  "name": "HSE MOD 030 Split",
+  "category": "Modern Houses",
+  "path": "Modern Houses/HSE_MOD_030_Split.glb",
+  "format": "GLB",
+  "size": 433868,
+  "sha256": "4fc95f4e594e8fa997b9641ea03b97c650e291cd288a9e62b749054fec4144b1",
+  "vertices": 9486,
+  "triangles": 4742,
+  "materials": 8,
+  "textures": 8,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -12.194999694824219,
+    0.0,
+    -5.508999824523926
+   ],
+   [
+    5.664999961853027,
+    7.784226417541504,
+    5.197500228881836
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/homes.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Homes.jpg",
+  "limitations": "Exterior only. Static doors and reflective opaque windows. Upper floors are shells.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "HSE_MOD_031_Cottage",
+  "name": "HSE MOD 031 Cottage",
+  "category": "Modern Houses",
+  "path": "Modern Houses/HSE_MOD_031_Cottage.glb",
+  "format": "GLB",
+  "size": 363116,
+  "sha256": "7517c5f31f41b89956990d8a6fafb0805d9a015a877ae725c63fd8e907816b91",
+  "vertices": 7428,
+  "triangles": 3712,
+  "materials": 8,
+  "textures": 8,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -3.065000057220459,
+    0.0,
+    -4.345724582672119
+   ],
+   [
+    9.78499984741211,
+    6.36113977432251,
+    6.497499942779541
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/homes.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Homes.jpg",
+  "limitations": "Exterior only. Static doors and reflective opaque windows. Upper floors are shells.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "HSE_MOD_032_Cottage",
+  "name": "HSE MOD 032 Cottage",
+  "category": "Modern Houses",
+  "path": "Modern Houses/HSE_MOD_032_Cottage.glb",
+  "format": "GLB",
+  "size": 364660,
+  "sha256": "a6fbfbfff0feac2f41ae6b98f7d3c4d0c0d0730e903e7f69e4db003b475a3642",
+  "vertices": 7524,
+  "triangles": 3760,
+  "materials": 8,
+  "textures": 8,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -4.364999771118164,
+    0.0,
+    -5.645724296569824
+   ],
+   [
+    11.085000038146973,
+    5.849999904632568,
+    5.197500228881836
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/homes.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Homes.jpg",
+  "limitations": "Exterior only. Static doors and reflective opaque windows. Upper floors are shells.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "HSE_MOD_033_Cottage",
+  "name": "HSE MOD 033 Cottage",
+  "category": "Modern Houses",
+  "path": "Modern Houses/HSE_MOD_033_Cottage.glb",
+  "format": "GLB",
+  "size": 417812,
+  "sha256": "cc471a0f0109ce8338d2f46e434c394952264c17bd0f3484948ab9960bcfa1de",
+  "vertices": 9060,
+  "triangles": 4528,
+  "materials": 8,
+  "textures": 8,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -12.385000228881836,
+    0.0,
+    -4.345724582672119
+   ],
+   [
+    5.664999961853027,
+    6.36113977432251,
+    6.497499942779541
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/homes.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Homes.jpg",
+  "limitations": "Exterior only. Static doors and reflective opaque windows. Upper floors are shells.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "HSE_MOD_034_Cottage",
+  "name": "HSE MOD 034 Cottage",
+  "category": "Modern Houses",
+  "path": "Modern Houses/HSE_MOD_034_Cottage.glb",
+  "format": "GLB",
+  "size": 419308,
+  "sha256": "982df38959154c8676468d76ba128c30801ac51dfa44ef089df1eaabfb8f73d6",
+  "vertices": 9060,
+  "triangles": 4528,
+  "materials": 8,
+  "textures": 8,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -4.364999771118164,
+    0.0,
+    -5.630805015563965
+   ],
+   [
+    11.085000038146973,
+    7.193139553070068,
+    7.797500133514404
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/homes.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Homes.jpg",
+  "limitations": "Exterior only. Static doors and reflective opaque windows. Upper floors are shells.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "HSE_MOD_035_Cottage",
+  "name": "HSE MOD 035 Cottage",
+  "category": "Modern Houses",
+  "path": "Modern Houses/HSE_MOD_035_Cottage.glb",
+  "format": "GLB",
+  "size": 390508,
+  "sha256": "ba61996c3f43440f403e83bb4fb17edff99248963ee34037660b1bf7a9d25eb0",
+  "vertices": 8244,
+  "triangles": 4120,
+  "materials": 8,
+  "textures": 8,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -12.385000228881836,
+    0.0,
+    -5.645724296569824
+   ],
+   [
+    5.664999961853027,
+    5.849999904632568,
+    5.197500228881836
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/homes.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Homes.jpg",
+  "limitations": "Exterior only. Static doors and reflective opaque windows. Upper floors are shells.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "HSE_MOD_036_Apartment",
+  "name": "HSE MOD 036 Apartment",
+  "category": "Modern Houses",
+  "path": "Modern Houses/HSE_MOD_036_Apartment.glb",
+  "format": "GLB",
+  "size": 598408,
+  "sha256": "0b2eed74217f1950275b1285efb0342a91f335ffbb4a75c75403296120711243",
+  "vertices": 14184,
+  "triangles": 7092,
+  "materials": 8,
+  "textures": 8,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -2.875,
+    0.0,
+    -4.169000148773193
+   ],
+   [
+    12.194999694824219,
+    10.091474533081055,
+    6.497499942779541
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/homes.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Homes.jpg",
+  "limitations": "Exterior only. Static doors and reflective opaque windows. Upper floors are shells.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "HSE_MOD_037_Apartment",
+  "name": "HSE MOD 037 Apartment",
+  "category": "Modern Houses",
+  "path": "Modern Houses/HSE_MOD_037_Apartment.glb",
+  "format": "GLB",
+  "size": 613596,
+  "sha256": "87d8a8addbbd0f3e98fce2403c7f89fa4d354246513d222594d1d70cedf0e81b",
+  "vertices": 14688,
+  "triangles": 7344,
+  "materials": 8,
+  "textures": 8,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -4.175000190734863,
+    0.0,
+    -4.189000129699707
+   ],
+   [
+    13.494999885559082,
+    10.010000228881836,
+    5.197500228881836
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/homes.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Homes.jpg",
+  "limitations": "Exterior only. Static doors and reflective opaque windows. Upper floors are shells.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "HSE_MOD_038_Apartment",
+  "name": "HSE MOD 038 Apartment",
+  "category": "Modern Houses",
+  "path": "Modern Houses/HSE_MOD_038_Apartment.glb",
+  "format": "GLB",
+  "size": 706700,
+  "sha256": "e4df318bff05bca3548993a162de0dddd75016ea2765c44581298a5c56069003",
+  "vertices": 17352,
+  "triangles": 8676,
+  "materials": 8,
+  "textures": 8,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -14.795000076293945,
+    0.0,
+    -4.169000148773193
+   ],
+   [
+    5.474999904632568,
+    10.091474533081055,
+    6.497499942779541
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/homes.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Homes.jpg",
+  "limitations": "Exterior only. Static doors and reflective opaque windows. Upper floors are shells.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "HSE_MOD_039_Apartment",
+  "name": "HSE MOD 039 Apartment",
+  "category": "Modern Houses",
+  "path": "Modern Houses/HSE_MOD_039_Apartment.glb",
+  "format": "GLB",
+  "size": 707564,
+  "sha256": "0e88b2a561fd3d8efe96a226b1da4bc9dbff5b3bc3f3727910de84a7815ff0bb",
+  "vertices": 17352,
+  "triangles": 8676,
+  "materials": 8,
+  "textures": 8,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -4.175000190734863,
+    0.0,
+    -5.468999862670898
+   ],
+   [
+    13.494999885559082,
+    10.180533409118652,
+    7.797500133514404
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/homes.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Homes.jpg",
+  "limitations": "Exterior only. Static doors and reflective opaque windows. Upper floors are shells.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "HSE_MOD_040_Apartment",
+  "name": "HSE MOD 040 Apartment",
+  "category": "Modern Houses",
+  "path": "Modern Houses/HSE_MOD_040_Apartment.glb",
+  "format": "GLB",
+  "size": 653112,
+  "sha256": "55abf08ddc29571259c15733a7fcfd168e729b38b0568cefd7edcb3771973946",
+  "vertices": 15768,
+  "triangles": 7884,
+  "materials": 8,
+  "textures": 8,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -14.795000076293945,
+    0.0,
+    -4.189000129699707
+   ],
+   [
+    5.474999904632568,
+    10.010000228881836,
+    5.197500228881836
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/homes.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Homes.jpg",
+  "limitations": "Exterior only. Static doors and reflective opaque windows. Upper floors are shells.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "HSE_MOD_041_Courtyard",
+  "name": "HSE MOD 041 Courtyard",
+  "category": "Modern Houses",
+  "path": "Modern Houses/HSE_MOD_041_Courtyard.glb",
+  "format": "GLB",
+  "size": 360644,
+  "sha256": "a896dc4d41e843e1400b5da60626ba123850d53dde85d6066ad2bc033543225a",
+  "vertices": 7374,
+  "triangles": 3686,
+  "materials": 8,
+  "textures": 8,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -3.065000057220459,
+    0.0,
+    -4.350725173950195
+   ],
+   [
+    6.994999885559082,
+    8.024392127990723,
+    6.497499942779541
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/homes.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Homes.jpg",
+  "limitations": "Exterior only. Static doors and reflective opaque windows. Upper floors are shells.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "HSE_MOD_042_Courtyard",
+  "name": "HSE MOD 042 Courtyard",
+  "category": "Modern Houses",
+  "path": "Modern Houses/HSE_MOD_042_Courtyard.glb",
+  "format": "GLB",
+  "size": 377644,
+  "sha256": "05263eacfcd8c48a4de46014657b89b36c9a3d4e7a00b3a7a7af41f1d9e5dde6",
+  "vertices": 7878,
+  "triangles": 3938,
+  "materials": 8,
+  "textures": 8,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -4.364999771118164,
+    0.0,
+    -3.050725221633911
+   ],
+   [
+    8.295000076293945,
+    7.608392238616943,
+    5.197500228881836
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/homes.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Homes.jpg",
+  "limitations": "Exterior only. Static doors and reflective opaque windows. Upper floors are shells.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "HSE_MOD_043_Courtyard",
+  "name": "HSE MOD 043 Courtyard",
+  "category": "Modern Houses",
+  "path": "Modern Houses/HSE_MOD_043_Courtyard.glb",
+  "format": "GLB",
+  "size": 433496,
+  "sha256": "0080ce24e422d88c3bd1a9df53ce5f3e2d207e6bb2ea553b1060ebc46e33a296",
+  "vertices": 9486,
+  "triangles": 4742,
+  "materials": 8,
+  "textures": 8,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -9.595000267028809,
+    0.0,
+    -4.350725173950195
+   ],
+   [
+    5.664999961853027,
+    8.024392127990723,
+    6.497499942779541
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/homes.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Homes.jpg",
+  "limitations": "Exterior only. Static doors and reflective opaque windows. Upper floors are shells.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "HSE_MOD_044_Courtyard",
+  "name": "HSE MOD 044 Courtyard",
+  "category": "Modern Houses",
+  "path": "Modern Houses/HSE_MOD_044_Courtyard.glb",
+  "format": "GLB",
+  "size": 434656,
+  "sha256": "055615e0512bea9a5d2bc31259a375e8229550cea9112f8ba093fa9991d77c3a",
+  "vertices": 9486,
+  "triangles": 4742,
+  "materials": 8,
+  "textures": 8,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -4.364999771118164,
+    0.0,
+    -5.650725364685059
+   ],
+   [
+    8.295000076293945,
+    8.44039249420166,
+    7.797500133514404
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/homes.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Homes.jpg",
+  "limitations": "Exterior only. Static doors and reflective opaque windows. Upper floors are shells.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "HSE_MOD_045_Courtyard",
+  "name": "HSE MOD 045 Courtyard",
+  "category": "Modern Houses",
+  "path": "Modern Houses/HSE_MOD_045_Courtyard.glb",
+  "format": "GLB",
+  "size": 397268,
+  "sha256": "2d6a24d732da0d9d3be17d7e9208361d4c75295c45c13f63191c7e8259d7a2b0",
+  "vertices": 8430,
+  "triangles": 4214,
+  "materials": 8,
+  "textures": 8,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -9.595000267028809,
+    0.0,
+    -3.050725221633911
+   ],
+   [
+    5.664999961853027,
+    7.608392238616943,
+    5.197500228881836
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/homes.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Homes.jpg",
+  "limitations": "Exterior only. Static doors and reflective opaque windows. Upper floors are shells.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "HSE_MOD_046_Homestead",
+  "name": "HSE MOD 046 Homestead",
+  "category": "Modern Houses",
+  "path": "Modern Houses/HSE_MOD_046_Homestead.glb",
+  "format": "GLB",
+  "size": 411304,
+  "sha256": "52b27f2569b9511fae4a1f0225caf88712e04bb291956beead4223828ed9d75a",
+  "vertices": 8796,
+  "triangles": 4396,
+  "materials": 8,
+  "textures": 8,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -3.065000057220459,
+    0.0,
+    -4.345724582672119
+   ],
+   [
+    9.78499984741211,
+    8.975000381469727,
+    6.497499942779541
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/homes.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Homes.jpg",
+  "limitations": "Exterior only. Static doors and reflective opaque windows. Upper floors are shells.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "HSE_MOD_047_Homestead",
+  "name": "HSE MOD 047 Homestead",
+  "category": "Modern Houses",
+  "path": "Modern Houses/HSE_MOD_047_Homestead.glb",
+  "format": "GLB",
+  "size": 412640,
+  "sha256": "81933f88ea38e5ad30f5b245cef9ce84e35bf3daae292dc2fdd0bd93e4a433bd",
+  "vertices": 8892,
+  "triangles": 4444,
+  "materials": 8,
+  "textures": 8,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -4.364999771118164,
+    0.0,
+    -5.645724296569824
+   ],
+   [
+    11.085000038146973,
+    8.720000267028809,
+    5.197500228881836
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/homes.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Homes.jpg",
+  "limitations": "Exterior only. Static doors and reflective opaque windows. Upper floors are shells.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "HSE_MOD_048_Homestead",
+  "name": "HSE MOD 048 Homestead",
+  "category": "Modern Houses",
+  "path": "Modern Houses/HSE_MOD_048_Homestead.glb",
+  "format": "GLB",
+  "size": 482460,
+  "sha256": "2e8417325067768825cbac3d1629812ca0e211c441ea03736ea0195392d8f072",
+  "vertices": 10908,
+  "triangles": 5452,
+  "materials": 8,
+  "textures": 8,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -12.385000228881836,
+    0.0,
+    -4.345724582672119
+   ],
+   [
+    5.664999961853027,
+    8.975000381469727,
+    6.497499942779541
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/homes.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Homes.jpg",
+  "limitations": "Exterior only. Static doors and reflective opaque windows. Upper floors are shells.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "HSE_MOD_049_Homestead",
+  "name": "HSE MOD 049 Homestead",
+  "category": "Modern Houses",
+  "path": "Modern Houses/HSE_MOD_049_Homestead.glb",
+  "format": "GLB",
+  "size": 484328,
+  "sha256": "ff2b641b9fceddbf7895ca3205e5d8410c9b7cfa2c0614eb04d7707d1fb06c90",
+  "vertices": 10908,
+  "triangles": 5452,
+  "materials": 8,
+  "textures": 8,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -4.364999771118164,
+    0.0,
+    -5.641805171966553
+   ],
+   [
+    11.085000038146973,
+    9.48608684539795,
+    7.797500133514404
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/homes.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Homes.jpg",
+  "limitations": "Exterior only. Static doors and reflective opaque windows. Upper floors are shells.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "HSE_MOD_050_Homestead",
+  "name": "HSE MOD 050 Homestead",
+  "category": "Modern Houses",
+  "path": "Modern Houses/HSE_MOD_050_Homestead.glb",
+  "format": "GLB",
+  "size": 447852,
+  "sha256": "71acca6e94218624c2f07f3efdb801bfe28c62219f7235e31553287ac79b287b",
+  "vertices": 9852,
+  "triangles": 4924,
+  "materials": 8,
+  "textures": 8,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -12.385000228881836,
+    0.0,
+    -5.645724296569824
+   ],
+   [
+    5.664999961853027,
+    8.720000267028809,
+    5.197500228881836
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/homes.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Homes.jpg",
+  "limitations": "Exterior only. Static doors and reflective opaque windows. Upper floors are shells.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
   "id": "TER_001_Alpine",
   "name": "TER 001 Alpine",
   "category": "Mountains and Terrain",

@@ -5,7 +5,7 @@ from collections import Counter
 seen=set();records=[]
 def digest(b):return hashlib.sha256(b).hexdigest()
 for file in sorted(Path('.').rglob('*.glb')):
- if not file.stem.startswith(('HUM_','TER_','OBJ_','ANM_','MEC_','CLO_','FUR_','PLT_','BRD_')):continue
+ if not file.stem.startswith(('HUM_','TER_','OBJ_','ANM_','MEC_','CLO_','FUR_','PLT_','BRD_','HSE_','BLD_')):continue
  raw=file.read_bytes()
  assert struct.unpack('<4sII',raw[:12])==(b'glTF',2,len(raw))
  g=GLTF2().load(str(file));assert len(g.buffers)==1 and not g.buffers[0].uri
@@ -39,6 +39,7 @@ for file in sorted(Path('.').rglob('*.glb')):
  if cat=='Marine':rec.update(source='Tools/reef.py',preview='Previews/Reef.jpg',limitations='Illustrative marine profiles. Swim in place, add path translation. Thin fin webs. No mouth rig.',status='APPROVED_WITH_LIMITATIONS')
  if cat=='Everyday Objects':rec.update(source='Tools/pottery.py',preview='Previews/Ceramics.jpg',limitations='Turned studio collection. Open seam and separate handle shells. Visual meshes only.',status='APPROVED_BACKGROUND')
  if cat=='Furniture':rec.update(source='Tools/joinery.py',preview='Previews/Furniture.jpg',limitations='Static furniture. Joined by material. Doors and drawers are fixed.',status='APPROVED_BACKGROUND')
+ if cat=='Modern Houses':rec.update(source='Tools/homes.py',preview='Previews/Homes.jpg',limitations='Exterior only. Static doors and reflective opaque windows. Upper floors are shells.',status='APPROVED_BACKGROUND')
  records.append(rec)
 print(Counter(i['category'] for i in records))
 Path('asset_index.json').write_text(json.dumps(records,indent=1))
