@@ -19244,19 +19244,30 @@
   "category": "Materials and Textures",
   "path": "Materials and Textures/MAT_041_Parquet.zip",
   "format": "ZIP / PNG",
-  "size": 146006,
-  "sha256": "1d239175034475af0201549524945bc548b5bd0ccaec13526e9417147754e16d",
+  "size": 405431,
+  "sha256": "2c6c15109796e827ec9080d6b706169bfe798b250349ca16c369bf5be9b6123a",
   "textures": 3,
-  "resolution": 256,
-  "source": "Tools/materials.py",
+  "resolution": 512,
+  "source": "Tools/v9packs.py",
   "seed": 1540,
-  "version": 1,
+  "version": 9,
   "license": "original",
   "dependencies": [],
-  "preview": "Previews/Swatches.jpg",
+  "preview": "Previews/V9_surfaces_41.jpg",
   "status": "REQUIRES_VISUAL_REVIEW",
-  "limitations": "Surface tile only, no transmission, subsurface or fiber shader. PNG round-trip checked.",
-  "default_selection": false
+  "limitations": "Tiling surface. Scalar fallback in Muse. No transmission or fibre shading. Scale is an authoring suggestion.",
+  "default_selection": false,
+  "material_approval": "PENDING_RUNTIME_REVIEW",
+  "surface": {
+   "tile_metres": 1.2,
+   "base_color": "sRGB",
+   "normal": "linear OpenGL +Y",
+   "orm": "linear R cavity proxy, G roughness, B metallic",
+   "muse_fallback": {
+    "roughness": 0.5114,
+    "metallic": 0
+   }
+  }
  },
  {
   "id": "MAT_042",
@@ -19264,19 +19275,30 @@
   "category": "Materials and Textures",
   "path": "Materials and Textures/MAT_042_Cobble.zip",
   "format": "ZIP / PNG",
-  "size": 166495,
-  "sha256": "162ae61af46990f4cd04fb8c5ef52aab78c16eb3bd12e13f3a3c0cffd370ea9d",
+  "size": 548376,
+  "sha256": "e849be1773d8c8f0f1ee906d8fa58651e97f933f2b64b0400d333ae8555527bd",
   "textures": 3,
-  "resolution": 256,
-  "source": "Tools/materials.py",
+  "resolution": 512,
+  "source": "Tools/v9packs.py",
   "seed": 1541,
-  "version": 1,
+  "version": 9,
   "license": "original",
   "dependencies": [],
-  "preview": "Previews/Swatches.jpg",
+  "preview": "Previews/V9_surfaces_41.jpg",
   "status": "REQUIRES_VISUAL_REVIEW",
-  "limitations": "Surface tile only, no transmission, subsurface or fiber shader. PNG round-trip checked.",
-  "default_selection": false
+  "limitations": "Tiling surface. Scalar fallback in Muse. No transmission or fibre shading. Scale is an authoring suggestion.",
+  "default_selection": false,
+  "material_approval": "PENDING_RUNTIME_REVIEW",
+  "surface": {
+   "tile_metres": 1.8,
+   "base_color": "sRGB",
+   "normal": "linear OpenGL +Y",
+   "orm": "linear R cavity proxy, G roughness, B metallic",
+   "muse_fallback": {
+    "roughness": 0.8531,
+    "metallic": 0
+   }
+  }
  },
  {
   "id": "MAT_043",
@@ -19284,19 +19306,30 @@
   "category": "Materials and Textures",
   "path": "Materials and Textures/MAT_043_Sandstone.zip",
   "format": "ZIP / PNG",
-  "size": 117686,
-  "sha256": "f9bda1d754c1982e71b7b5b1c67f5369086cb8eb82e454708d30efd284ebedf3",
+  "size": 370569,
+  "sha256": "24b8d70c7faa63dc002ef8141ef5c59a2828766cdbaccb93eb49c530287890e8",
   "textures": 3,
-  "resolution": 256,
-  "source": "Tools/materials.py",
+  "resolution": 512,
+  "source": "Tools/v9packs.py",
   "seed": 1542,
-  "version": 1,
+  "version": 9,
   "license": "original",
   "dependencies": [],
-  "preview": "Previews/Swatches.jpg",
+  "preview": "Previews/V9_surfaces_41.jpg",
   "status": "REQUIRES_VISUAL_REVIEW",
-  "limitations": "Surface tile only, no transmission, subsurface or fiber shader. PNG round-trip checked.",
-  "default_selection": false
+  "limitations": "Tiling surface. Scalar fallback in Muse. No transmission or fibre shading. Scale is an authoring suggestion.",
+  "default_selection": false,
+  "material_approval": "PENDING_RUNTIME_REVIEW",
+  "surface": {
+   "tile_metres": 1.0,
+   "base_color": "sRGB",
+   "normal": "linear OpenGL +Y",
+   "orm": "linear R cavity proxy, G roughness, B metallic",
+   "muse_fallback": {
+    "roughness": 0.7904,
+    "metallic": 0
+   }
+  }
  },
  {
   "id": "MAT_044",
@@ -19304,19 +19337,30 @@
   "category": "Materials and Textures",
   "path": "Materials and Textures/MAT_044_Rattan.zip",
   "format": "ZIP / PNG",
-  "size": 255241,
-  "sha256": "58ca2ea7634a96b66360ff197d3ae6f6a84051b1b57ead5fe7d35627820dc9de",
+  "size": 954373,
+  "sha256": "9fe59286c7987752b53c22bb2dcfd9c981a3f6d62a8ed5e6d67421c8916e3631",
   "textures": 3,
-  "resolution": 256,
-  "source": "Tools/materials.py",
+  "resolution": 512,
+  "source": "Tools/v9packs.py",
   "seed": 1543,
-  "version": 1,
+  "version": 9,
   "license": "original",
   "dependencies": [],
-  "preview": "Previews/Swatches.jpg",
+  "preview": "Previews/V9_surfaces_41.jpg",
   "status": "REQUIRES_VISUAL_REVIEW",
-  "limitations": "Surface tile only, no transmission, subsurface or fiber shader. PNG round-trip checked.",
-  "default_selection": false
+  "limitations": "Tiling surface. Scalar fallback in Muse. No transmission or fibre shading. Scale is an authoring suggestion.",
+  "default_selection": false,
+  "material_approval": "PENDING_RUNTIME_REVIEW",
+  "surface": {
+   "tile_metres": 0.23,
+   "base_color": "sRGB",
+   "normal": "linear OpenGL +Y",
+   "orm": "linear R cavity proxy, G roughness, B metallic",
+   "muse_fallback": {
+    "roughness": 0.71,
+    "metallic": 0
+   }
+  }
  },
  {
   "id": "MAT_045",
@@ -19324,19 +19368,30 @@
   "category": "Materials and Textures",
   "path": "Materials and Textures/MAT_045_Corduroy.zip",
   "format": "ZIP / PNG",
-  "size": 211123,
-  "sha256": "bdd715d3203a99e1fb3d4b5e7788e525af4d4526aa96e5010afead5c62f7f839",
+  "size": 675571,
+  "sha256": "3dcd97676d8b4917d31e328a7437fb9c8fdb6e7c49eaf989952fba478e00ad6c",
   "textures": 3,
-  "resolution": 256,
-  "source": "Tools/materials.py",
+  "resolution": 512,
+  "source": "Tools/v9packs.py",
   "seed": 1544,
-  "version": 1,
+  "version": 9,
   "license": "original",
   "dependencies": [],
-  "preview": "Previews/Swatches.jpg",
+  "preview": "Previews/V9_surfaces_41.jpg",
   "status": "REQUIRES_VISUAL_REVIEW",
-  "limitations": "Surface tile only, no transmission, subsurface or fiber shader. PNG round-trip checked.",
-  "default_selection": false
+  "limitations": "Tiling surface. Scalar fallback in Muse. No transmission or fibre shading. Scale is an authoring suggestion.",
+  "default_selection": false,
+  "material_approval": "PENDING_RUNTIME_REVIEW",
+  "surface": {
+   "tile_metres": 0.23,
+   "base_color": "sRGB",
+   "normal": "linear OpenGL +Y",
+   "orm": "linear R cavity proxy, G roughness, B metallic",
+   "muse_fallback": {
+    "roughness": 0.8201,
+    "metallic": 0
+   }
+  }
  },
  {
   "id": "MAT_046",
@@ -19344,19 +19399,30 @@
   "category": "Materials and Textures",
   "path": "Materials and Textures/MAT_046_Velvet.zip",
   "format": "ZIP / PNG",
-  "size": 192474,
-  "sha256": "8ace420d47b889a1f2f4a9ff0c718fc306c7c04528d1100b9e32f94df33ed13a",
+  "size": 768387,
+  "sha256": "f6eee7a69daec45680b9bfb7444cedcceb92537c0b0f409cc30c944b720b9041",
   "textures": 3,
-  "resolution": 256,
-  "source": "Tools/materials.py",
+  "resolution": 512,
+  "source": "Tools/v9packs.py",
   "seed": 1545,
-  "version": 1,
+  "version": 9,
   "license": "original",
   "dependencies": [],
-  "preview": "Previews/Swatches.jpg",
+  "preview": "Previews/V9_surfaces_41.jpg",
   "status": "REQUIRES_VISUAL_REVIEW",
-  "limitations": "Surface tile only, no transmission, subsurface or fiber shader. PNG round-trip checked.",
-  "default_selection": false
+  "limitations": "Tiling surface. Scalar fallback in Muse. No transmission or fibre shading. Scale is an authoring suggestion.",
+  "default_selection": false,
+  "material_approval": "PENDING_RUNTIME_REVIEW",
+  "surface": {
+   "tile_metres": 0.23,
+   "base_color": "sRGB",
+   "normal": "linear OpenGL +Y",
+   "orm": "linear R cavity proxy, G roughness, B metallic",
+   "muse_fallback": {
+    "roughness": 0.9297,
+    "metallic": 0
+   }
+  }
  },
  {
   "id": "MAT_047",
@@ -19364,19 +19430,30 @@
   "category": "Materials and Textures",
   "path": "Materials and Textures/MAT_047_Brass.zip",
   "format": "ZIP / PNG",
-  "size": 146962,
-  "sha256": "b0c26ed284d55d40f849c2bb343c7dcd19587dd266e696c676adac248bece853",
+  "size": 584103,
+  "sha256": "d9309bb47763a5eb00f4b82502098c18a1cd4e03bce8786f8c4b28fe817d7b93",
   "textures": 3,
-  "resolution": 256,
-  "source": "Tools/materials.py",
+  "resolution": 512,
+  "source": "Tools/v9packs.py",
   "seed": 1546,
-  "version": 1,
+  "version": 9,
   "license": "original",
   "dependencies": [],
-  "preview": "Previews/Swatches.jpg",
+  "preview": "Previews/V9_surfaces_41.jpg",
   "status": "REQUIRES_VISUAL_REVIEW",
-  "limitations": "Surface tile only, no transmission, subsurface or fiber shader. PNG round-trip checked.",
-  "default_selection": false
+  "limitations": "Tiling surface. Scalar fallback in Muse. No transmission or fibre shading. Scale is an authoring suggestion.",
+  "default_selection": false,
+  "material_approval": "PENDING_RUNTIME_REVIEW",
+  "surface": {
+   "tile_metres": 1.0,
+   "base_color": "sRGB",
+   "normal": "linear OpenGL +Y",
+   "orm": "linear R cavity proxy, G roughness, B metallic",
+   "muse_fallback": {
+    "roughness": 0.3498,
+    "metallic": 1
+   }
+  }
  },
  {
   "id": "MAT_048",
@@ -19384,19 +19461,30 @@
   "category": "Materials and Textures",
   "path": "Materials and Textures/MAT_048_Bronze.zip",
   "format": "ZIP / PNG",
-  "size": 176495,
-  "sha256": "0805879bcb5e70286b65c90c9384f540b6f29013df7ae18088ccf1de1f892be9",
+  "size": 559961,
+  "sha256": "65f5da9e0aeb61ccd4c376620890ee1daa0f4e4d4e243ea043b7877a96f49d16",
   "textures": 3,
-  "resolution": 256,
-  "source": "Tools/materials.py",
+  "resolution": 512,
+  "source": "Tools/v9packs.py",
   "seed": 1547,
-  "version": 1,
+  "version": 9,
   "license": "original",
   "dependencies": [],
-  "preview": "Previews/Swatches.jpg",
+  "preview": "Previews/V9_surfaces_41.jpg",
   "status": "REQUIRES_VISUAL_REVIEW",
-  "limitations": "Surface tile only, no transmission, subsurface or fiber shader. PNG round-trip checked.",
-  "default_selection": false
+  "limitations": "Tiling surface. Scalar fallback in Muse. No transmission or fibre shading. Scale is an authoring suggestion.",
+  "default_selection": false,
+  "material_approval": "PENDING_RUNTIME_REVIEW",
+  "surface": {
+   "tile_metres": 1.0,
+   "base_color": "sRGB",
+   "normal": "linear OpenGL +Y",
+   "orm": "linear R cavity proxy, G roughness, B metallic",
+   "muse_fallback": {
+    "roughness": 0.4128,
+    "metallic": 1
+   }
+  }
  },
  {
   "id": "MAT_049",
@@ -19404,19 +19492,30 @@
   "category": "Materials and Textures",
   "path": "Materials and Textures/MAT_049_Porcelain.zip",
   "format": "ZIP / PNG",
-  "size": 125832,
-  "sha256": "99c91a65d0a32fedbbc9f8924aa85e3279ef9c17aff8d78f2a6e5f006b12deaf",
+  "size": 383168,
+  "sha256": "cf7ded4f74fa30a1b2940a75fd10110de1f926ba9d049406ed70888facd8ef8a",
   "textures": 3,
-  "resolution": 256,
-  "source": "Tools/materials.py",
+  "resolution": 512,
+  "source": "Tools/v9packs.py",
   "seed": 1548,
-  "version": 1,
+  "version": 9,
   "license": "original",
   "dependencies": [],
-  "preview": "Previews/Swatches.jpg",
+  "preview": "Previews/V9_surfaces_41.jpg",
   "status": "REQUIRES_VISUAL_REVIEW",
-  "limitations": "Surface tile only, no transmission, subsurface or fiber shader. PNG round-trip checked.",
-  "default_selection": false
+  "limitations": "Tiling surface. Scalar fallback in Muse. No transmission or fibre shading. Scale is an authoring suggestion.",
+  "default_selection": false,
+  "material_approval": "PENDING_RUNTIME_REVIEW",
+  "surface": {
+   "tile_metres": 1.0,
+   "base_color": "sRGB",
+   "normal": "linear OpenGL +Y",
+   "orm": "linear R cavity proxy, G roughness, B metallic",
+   "muse_fallback": {
+    "roughness": 0.1798,
+    "metallic": 0
+   }
+  }
  },
  {
   "id": "MAT_050",
@@ -19424,19 +19523,30 @@
   "category": "Materials and Textures",
   "path": "Materials and Textures/MAT_050_Mosaic.zip",
   "format": "ZIP / PNG",
-  "size": 159931,
-  "sha256": "f074b46dec8797fe202cc4332a3023725070a13b1634e25ee2aeca35609ea5d1",
+  "size": 572116,
+  "sha256": "52bdc9d0f59f37becaf8e01dc58932cb6cdc273aaccdab0da9df43b1ed18d9b6",
   "textures": 3,
-  "resolution": 256,
-  "source": "Tools/materials.py",
+  "resolution": 512,
+  "source": "Tools/v9packs.py",
   "seed": 1549,
-  "version": 1,
+  "version": 9,
   "license": "original",
   "dependencies": [],
-  "preview": "Previews/Swatches.jpg",
+  "preview": "Previews/V9_surfaces_41.jpg",
   "status": "REQUIRES_VISUAL_REVIEW",
-  "limitations": "Surface tile only, no transmission, subsurface or fiber shader. PNG round-trip checked.",
-  "default_selection": false
+  "limitations": "Tiling surface. Scalar fallback in Muse. No transmission or fibre shading. Scale is an authoring suggestion.",
+  "default_selection": false,
+  "material_approval": "PENDING_RUNTIME_REVIEW",
+  "surface": {
+   "tile_metres": 0.6,
+   "base_color": "sRGB",
+   "normal": "linear OpenGL +Y",
+   "orm": "linear R cavity proxy, G roughness, B metallic",
+   "muse_fallback": {
+    "roughness": 0.3421,
+    "metallic": 0
+   }
+  }
  },
  {
   "id": "CLO_048_Work_boots",
