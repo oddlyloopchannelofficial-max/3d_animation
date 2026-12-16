@@ -41,3 +41,4 @@ Recovery base c636c25d. All 750 digests and GLB or ZIP structures checked. See Q
 
 - V9 surface pass MAT 1 through 10. ZIP decode, seam checks and CPU sphere previews passed. Renderer approval pending.
 - V9 surface pass MAT 11 through 20. ZIP decode, seam checks and CPU sphere previews passed. Renderer approval pending.
+- V9 surface pass MAT 21 through 30. ZIP decode, seam checks and CPU sphere previews passed. Renderer approval pending.
