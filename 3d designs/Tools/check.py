@@ -42,6 +42,8 @@ for file in sorted(Path('.').rglob('*.glb')):
  if cat=='Modern Houses':rec.update(source='Tools/homes.py',preview='Previews/Homes.jpg',limitations='Exterior only. Static doors and reflective opaque windows. Upper floors are shells.',status='APPROVED_BACKGROUND')
  if cat=='Trees and Plants':rec.update(source='Tools/grove.py',preview='Previews/Garden.jpg',limitations='Static landscape silhouettes. No wind rig. Leaf webs use reverse faces for Muse.',status='APPROVED_BACKGROUND')
  if file.stem.startswith('CLO_'):rec.update(source='Tools/wardrobe.py',preview='Previews/Clothing.jpg',limitations='Body-specific fit. Match IND_001 for veshti and AME_001 for tee and trousers. Use body masking.',status='REQUIRES_VISUAL_REVIEW',license='CC0 inputs, original additions')
+ if cat=='Mechanical Components':rec.update(source='Tools/machines.py',preview='Previews/Mechanics.jpg',limitations='Illustrative only. No engineering tolerances or contact simulation. Spin tracks rotate the whole assembly.',status='APPROVED_WITH_LIMITATIONS')
+ if cat=="Buildings":rec.update(source="Tools/civic.py",preview="Previews/Civic.jpg",limitations="Street exteriors, fixed doors and opaque glass. No working interiors.",status="APPROVED_BACKGROUND")
  records.append(rec)
 print(Counter(i['category'] for i in records))
 Path('asset_index.json').write_text(json.dumps(records,indent=1))

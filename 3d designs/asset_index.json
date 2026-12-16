@@ -4209,6 +4209,1906 @@
   "checks": "GLB bounds indices area UV normal duplicate material image Muse load weights and 17 poses"
  },
  {
+  "id": "MEC_001_Gear",
+  "name": "MEC 001 Gear",
+  "category": "Mechanical Components",
+  "path": "Mechanical Components/MEC_001_Gear.glb",
+  "format": "GLB",
+  "size": 171844,
+  "sha256": "044623d28e6a3c8a555f03dc977582d62440458b871e13e3f3f69369873e55a1",
+  "vertices": 2185,
+  "triangles": 3776,
+  "materials": 6,
+  "textures": 6,
+  "bones": 1,
+  "clips": [
+   "Spin"
+  ],
+  "bounds": [
+   [
+    -0.0560000017285347,
+    0.0,
+    -0.0560000017285347
+   ],
+   [
+    0.0560000017285347,
+    0.032999999821186066,
+    0.0560000017285347
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/machines.py",
+  "license": "original",
+  "status": "APPROVED_WITH_LIMITATIONS",
+  "preview": "Previews/Mechanics.jpg",
+  "limitations": "Illustrative only. No engineering tolerances or contact simulation. Spin tracks rotate the whole assembly.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load weights and 17 poses"
+ },
+ {
+  "id": "MEC_002_Gear",
+  "name": "MEC 002 Gear",
+  "category": "Mechanical Components",
+  "path": "Mechanical Components/MEC_002_Gear.glb",
+  "format": "GLB",
+  "size": 203576,
+  "sha256": "ee6561860221fd1e7500bcf9f097264ac648e5f655e4f1fbf0d45e9898df99a6",
+  "vertices": 2689,
+  "triangles": 4640,
+  "materials": 6,
+  "textures": 6,
+  "bones": 1,
+  "clips": [
+   "Spin"
+  ],
+  "bounds": [
+   [
+    -0.07945907115936279,
+    0.0,
+    -0.07999999821186066
+   ],
+   [
+    0.07945907115936279,
+    0.03700000047683716,
+    0.07999999821186066
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/machines.py",
+  "license": "original",
+  "status": "APPROVED_WITH_LIMITATIONS",
+  "preview": "Previews/Mechanics.jpg",
+  "limitations": "Illustrative only. No engineering tolerances or contact simulation. Spin tracks rotate the whole assembly.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load weights and 17 poses"
+ },
+ {
+  "id": "MEC_003_Gear",
+  "name": "MEC 003 Gear",
+  "category": "Mechanical Components",
+  "path": "Mechanical Components/MEC_003_Gear.glb",
+  "format": "GLB",
+  "size": 238392,
+  "sha256": "bd1be23153a2b305c5d89ef6871dbe985a5a35fecddb5c94c0e3dd19ea0e7f9d",
+  "vertices": 3193,
+  "triangles": 5504,
+  "materials": 6,
+  "textures": 6,
+  "bones": 1,
+  "clips": [
+   "Spin"
+  ],
+  "bounds": [
+   [
+    -0.10400000214576721,
+    0.0,
+    -0.10400000214576721
+   ],
+   [
+    0.10400000214576721,
+    0.04100000113248825,
+    0.10400000214576721
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/machines.py",
+  "license": "original",
+  "status": "APPROVED_WITH_LIMITATIONS",
+  "preview": "Previews/Mechanics.jpg",
+  "limitations": "Illustrative only. No engineering tolerances or contact simulation. Spin tracks rotate the whole assembly.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load weights and 17 poses"
+ },
+ {
+  "id": "MEC_004_Gear",
+  "name": "MEC 004 Gear",
+  "category": "Mechanical Components",
+  "path": "Mechanical Components/MEC_004_Gear.glb",
+  "format": "GLB",
+  "size": 282976,
+  "sha256": "f79f198081b6e2c11cab110784a7e7f332a882d604d67c1204e2f9703060c9b0",
+  "vertices": 3865,
+  "triangles": 6656,
+  "materials": 6,
+  "textures": 6,
+  "bones": 1,
+  "clips": [
+   "Spin"
+  ],
+  "bounds": [
+   [
+    -0.13600000739097595,
+    0.0,
+    -0.13600000739097595
+   ],
+   [
+    0.13600000739097595,
+    0.04500000178813934,
+    0.13600000739097595
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/machines.py",
+  "license": "original",
+  "status": "APPROVED_WITH_LIMITATIONS",
+  "preview": "Previews/Mechanics.jpg",
+  "limitations": "Illustrative only. No engineering tolerances or contact simulation. Spin tracks rotate the whole assembly.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load weights and 17 poses"
+ },
+ {
+  "id": "MEC_005_Gear",
+  "name": "MEC 005 Gear",
+  "category": "Mechanical Components",
+  "path": "Mechanical Components/MEC_005_Gear.glb",
+  "format": "GLB",
+  "size": 326836,
+  "sha256": "48e1c3792a4c4d9ba182a11c7a6040c747b2f8813b2ead9c5606bf93de6d5d61",
+  "vertices": 4537,
+  "triangles": 7808,
+  "materials": 6,
+  "textures": 6,
+  "bones": 1,
+  "clips": [
+   "Spin"
+  ],
+  "bounds": [
+   [
+    -0.1679999977350235,
+    0.0,
+    -0.1679999977350235
+   ],
+   [
+    0.1679999977350235,
+    0.04899999871850014,
+    0.1679999977350235
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/machines.py",
+  "license": "original",
+  "status": "APPROVED_WITH_LIMITATIONS",
+  "preview": "Previews/Mechanics.jpg",
+  "limitations": "Illustrative only. No engineering tolerances or contact simulation. Spin tracks rotate the whole assembly.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load weights and 17 poses"
+ },
+ {
+  "id": "MEC_006_Bearing",
+  "name": "MEC 006 Bearing",
+  "category": "Mechanical Components",
+  "path": "Mechanical Components/MEC_006_Bearing.glb",
+  "format": "GLB",
+  "size": 207292,
+  "sha256": "3f1c2a2e69744cbbe6fb8a88f6acc251312c8c00711fb96b5868625a68abee6c",
+  "vertices": 4284,
+  "triangles": 7936,
+  "materials": 6,
+  "textures": 6,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -0.08500000089406967,
+    0.0,
+    -0.08500000089406967
+   ],
+   [
+    0.08500000089406967,
+    0.027000000700354576,
+    0.08500000089406967
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/machines.py",
+  "license": "original",
+  "status": "APPROVED_WITH_LIMITATIONS",
+  "preview": "Previews/Mechanics.jpg",
+  "limitations": "Illustrative only. No engineering tolerances or contact simulation. Spin tracks rotate the whole assembly.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "MEC_007_Bearing",
+  "name": "MEC 007 Bearing",
+  "category": "Mechanical Components",
+  "path": "Mechanical Components/MEC_007_Bearing.glb",
+  "format": "GLB",
+  "size": 228240,
+  "sha256": "d73d03f5d3643a69020b7172b5642761d5ee454a361cb19e6b9d5b4c010aaa05",
+  "vertices": 4770,
+  "triangles": 8896,
+  "materials": 6,
+  "textures": 6,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -0.09700000286102295,
+    0.0,
+    -0.09700000286102295
+   ],
+   [
+    0.09700000286102295,
+    0.027000000700354576,
+    0.09700000286102295
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/machines.py",
+  "license": "original",
+  "status": "APPROVED_WITH_LIMITATIONS",
+  "preview": "Previews/Mechanics.jpg",
+  "limitations": "Illustrative only. No engineering tolerances or contact simulation. Spin tracks rotate the whole assembly.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "MEC_008_Bearing",
+  "name": "MEC 008 Bearing",
+  "category": "Mechanical Components",
+  "path": "Mechanical Components/MEC_008_Bearing.glb",
+  "format": "GLB",
+  "size": 249968,
+  "sha256": "f53686bb00cd55fa77e0cf8232a5044a9924c159c96aa973c85d1026a995fcaf",
+  "vertices": 5256,
+  "triangles": 9856,
+  "materials": 6,
+  "textures": 6,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -0.10899999737739563,
+    0.0,
+    -0.10899999737739563
+   ],
+   [
+    0.10899999737739563,
+    0.027000000700354576,
+    0.10899999737739563
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/machines.py",
+  "license": "original",
+  "status": "APPROVED_WITH_LIMITATIONS",
+  "preview": "Previews/Mechanics.jpg",
+  "limitations": "Illustrative only. No engineering tolerances or contact simulation. Spin tracks rotate the whole assembly.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "MEC_009_Bearing",
+  "name": "MEC 009 Bearing",
+  "category": "Mechanical Components",
+  "path": "Mechanical Components/MEC_009_Bearing.glb",
+  "format": "GLB",
+  "size": 270788,
+  "sha256": "29244965d126092d0acd00bc4ac2448013c9405ef479e3fc1203cdffbed33dca",
+  "vertices": 5742,
+  "triangles": 10816,
+  "materials": 6,
+  "textures": 6,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -0.12099999934434891,
+    0.0,
+    -0.12099999934434891
+   ],
+   [
+    0.12099999934434891,
+    0.027000000700354576,
+    0.12099999934434891
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/machines.py",
+  "license": "original",
+  "status": "APPROVED_WITH_LIMITATIONS",
+  "preview": "Previews/Mechanics.jpg",
+  "limitations": "Illustrative only. No engineering tolerances or contact simulation. Spin tracks rotate the whole assembly.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "MEC_010_Bearing",
+  "name": "MEC 010 Bearing",
+  "category": "Mechanical Components",
+  "path": "Mechanical Components/MEC_010_Bearing.glb",
+  "format": "GLB",
+  "size": 292724,
+  "sha256": "dc2de8a795127aa7e9a61f3171aafdcfeb6b71cdc102cbd9e1d91bd41a437c25",
+  "vertices": 6228,
+  "triangles": 11776,
+  "materials": 6,
+  "textures": 6,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -0.13300000131130219,
+    0.0,
+    -0.13300000131130219
+   ],
+   [
+    0.13300000131130219,
+    0.027000000700354576,
+    0.13300000131130219
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/machines.py",
+  "license": "original",
+  "status": "APPROVED_WITH_LIMITATIONS",
+  "preview": "Previews/Mechanics.jpg",
+  "limitations": "Illustrative only. No engineering tolerances or contact simulation. Spin tracks rotate the whole assembly.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "MEC_011_Pulley",
+  "name": "MEC 011 Pulley",
+  "category": "Mechanical Components",
+  "path": "Mechanical Components/MEC_011_Pulley.glb",
+  "format": "GLB",
+  "size": 103240,
+  "sha256": "57774289c16481a1a14ed36bb85804138b2a5a2f7f48b6c2ac7fff00cc41c4f8",
+  "vertices": 1170,
+  "triangles": 2048,
+  "materials": 6,
+  "textures": 6,
+  "bones": 1,
+  "clips": [
+   "Spin"
+  ],
+  "bounds": [
+   [
+    -0.0860000029206276,
+    0.0,
+    -0.0860000029206276
+   ],
+   [
+    0.0860000029206276,
+    0.032999999821186066,
+    0.0860000029206276
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/machines.py",
+  "license": "original",
+  "status": "APPROVED_WITH_LIMITATIONS",
+  "preview": "Previews/Mechanics.jpg",
+  "limitations": "Illustrative only. No engineering tolerances or contact simulation. Spin tracks rotate the whole assembly.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load weights and 17 poses"
+ },
+ {
+  "id": "MEC_012_Pulley",
+  "name": "MEC 012 Pulley",
+  "category": "Mechanical Components",
+  "path": "Mechanical Components/MEC_012_Pulley.glb",
+  "format": "GLB",
+  "size": 125440,
+  "sha256": "4a688b9d8c0dbc85873dad726dc96176dcd34e72386de571b4cf3edeb0b20054",
+  "vertices": 1495,
+  "triangles": 2688,
+  "materials": 6,
+  "textures": 6,
+  "bones": 1,
+  "clips": [
+   "Spin"
+  ],
+  "bounds": [
+   [
+    -0.0860000029206276,
+    0.0,
+    -0.0860000029206276
+   ],
+   [
+    0.0860000029206276,
+    0.05299999937415123,
+    0.0860000029206276
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/machines.py",
+  "license": "original",
+  "status": "APPROVED_WITH_LIMITATIONS",
+  "preview": "Previews/Mechanics.jpg",
+  "limitations": "Illustrative only. No engineering tolerances or contact simulation. Spin tracks rotate the whole assembly.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load weights and 17 poses"
+ },
+ {
+  "id": "MEC_013_Pulley",
+  "name": "MEC 013 Pulley",
+  "category": "Mechanical Components",
+  "path": "Mechanical Components/MEC_013_Pulley.glb",
+  "format": "GLB",
+  "size": 146472,
+  "sha256": "81e2af17643ef04a626e8aaee53c6c1502ff4b35501c05a05064e2e8621f3389",
+  "vertices": 1820,
+  "triangles": 3328,
+  "materials": 6,
+  "textures": 6,
+  "bones": 1,
+  "clips": [
+   "Spin"
+  ],
+  "bounds": [
+   [
+    -0.0860000029206276,
+    0.0,
+    -0.0860000029206276
+   ],
+   [
+    0.0860000029206276,
+    0.0729999989271164,
+    0.0860000029206276
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/machines.py",
+  "license": "original",
+  "status": "APPROVED_WITH_LIMITATIONS",
+  "preview": "Previews/Mechanics.jpg",
+  "limitations": "Illustrative only. No engineering tolerances or contact simulation. Spin tracks rotate the whole assembly.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load weights and 17 poses"
+ },
+ {
+  "id": "MEC_014_Pulley",
+  "name": "MEC 014 Pulley",
+  "category": "Mechanical Components",
+  "path": "Mechanical Components/MEC_014_Pulley.glb",
+  "format": "GLB",
+  "size": 168300,
+  "sha256": "43aeb72c4324d046800cb5fd68caef5a7cd895523834b65f277787a65b755bac",
+  "vertices": 2145,
+  "triangles": 3968,
+  "materials": 6,
+  "textures": 6,
+  "bones": 1,
+  "clips": [
+   "Spin"
+  ],
+  "bounds": [
+   [
+    -0.0860000029206276,
+    0.0,
+    -0.0860000029206276
+   ],
+   [
+    0.0860000029206276,
+    0.09300000220537186,
+    0.0860000029206276
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/machines.py",
+  "license": "original",
+  "status": "APPROVED_WITH_LIMITATIONS",
+  "preview": "Previews/Mechanics.jpg",
+  "limitations": "Illustrative only. No engineering tolerances or contact simulation. Spin tracks rotate the whole assembly.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load weights and 17 poses"
+ },
+ {
+  "id": "MEC_015_Pulley",
+  "name": "MEC 015 Pulley",
+  "category": "Mechanical Components",
+  "path": "Mechanical Components/MEC_015_Pulley.glb",
+  "format": "GLB",
+  "size": 190916,
+  "sha256": "2fb6aeddd669973a3b2e9946c1a0ece8c8a911bdd46657632f3a30b785cb6756",
+  "vertices": 2470,
+  "triangles": 4608,
+  "materials": 6,
+  "textures": 6,
+  "bones": 1,
+  "clips": [
+   "Spin"
+  ],
+  "bounds": [
+   [
+    -0.0860000029206276,
+    0.0,
+    -0.0860000029206276
+   ],
+   [
+    0.0860000029206276,
+    0.11299999803304672,
+    0.0860000029206276
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/machines.py",
+  "license": "original",
+  "status": "APPROVED_WITH_LIMITATIONS",
+  "preview": "Previews/Mechanics.jpg",
+  "limitations": "Illustrative only. No engineering tolerances or contact simulation. Spin tracks rotate the whole assembly.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load weights and 17 poses"
+ },
+ {
+  "id": "MEC_016_Vented_disc",
+  "name": "MEC 016 Vented disc",
+  "category": "Mechanical Components",
+  "path": "Mechanical Components/MEC_016_Vented_disc.glb",
+  "format": "GLB",
+  "size": 281432,
+  "sha256": "e4e50e1af358638fece8c7a4826fc682834d1273c4cec5418320e79b1cc64784",
+  "vertices": 3932,
+  "triangles": 5920,
+  "materials": 6,
+  "textures": 6,
+  "bones": 1,
+  "clips": [
+   "Spin"
+  ],
+  "bounds": [
+   [
+    -0.11999999731779099,
+    0.0,
+    -0.11999999731779099
+   ],
+   [
+    0.11999999731779099,
+    0.03999999910593033,
+    0.11999999731779099
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/machines.py",
+  "license": "original",
+  "status": "APPROVED_WITH_LIMITATIONS",
+  "preview": "Previews/Mechanics.jpg",
+  "limitations": "Illustrative only. No engineering tolerances or contact simulation. Spin tracks rotate the whole assembly.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load weights and 17 poses"
+ },
+ {
+  "id": "MEC_017_Vented_disc",
+  "name": "MEC 017 Vented disc",
+  "category": "Mechanical Components",
+  "path": "Mechanical Components/MEC_017_Vented_disc.glb",
+  "format": "GLB",
+  "size": 305960,
+  "sha256": "deb78bc8ecb8825361db25f60719f369200d2784325acd9eedd2505617f4f219",
+  "vertices": 4330,
+  "triangles": 6376,
+  "materials": 6,
+  "textures": 6,
+  "bones": 1,
+  "clips": [
+   "Spin"
+  ],
+  "bounds": [
+   [
+    -0.11999999731779099,
+    0.0,
+    -0.11999999731779099
+   ],
+   [
+    0.11999999731779099,
+    0.03999999910593033,
+    0.11999999731779099
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/machines.py",
+  "license": "original",
+  "status": "APPROVED_WITH_LIMITATIONS",
+  "preview": "Previews/Mechanics.jpg",
+  "limitations": "Illustrative only. No engineering tolerances or contact simulation. Spin tracks rotate the whole assembly.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load weights and 17 poses"
+ },
+ {
+  "id": "MEC_018_Vented_disc",
+  "name": "MEC 018 Vented disc",
+  "category": "Mechanical Components",
+  "path": "Mechanical Components/MEC_018_Vented_disc.glb",
+  "format": "GLB",
+  "size": 331268,
+  "sha256": "05ad2c4a4defc212238d55e95e5e510224c1df7a983e7b77185066f7f71ad306",
+  "vertices": 4728,
+  "triangles": 6832,
+  "materials": 6,
+  "textures": 6,
+  "bones": 1,
+  "clips": [
+   "Spin"
+  ],
+  "bounds": [
+   [
+    -0.11999999731779099,
+    0.0,
+    -0.11999999731779099
+   ],
+   [
+    0.11999999731779099,
+    0.03999999910593033,
+    0.11999999731779099
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/machines.py",
+  "license": "original",
+  "status": "APPROVED_WITH_LIMITATIONS",
+  "preview": "Previews/Mechanics.jpg",
+  "limitations": "Illustrative only. No engineering tolerances or contact simulation. Spin tracks rotate the whole assembly.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load weights and 17 poses"
+ },
+ {
+  "id": "MEC_019_Vented_disc",
+  "name": "MEC 019 Vented disc",
+  "category": "Mechanical Components",
+  "path": "Mechanical Components/MEC_019_Vented_disc.glb",
+  "format": "GLB",
+  "size": 357392,
+  "sha256": "52d73fabbfd05b11e9033413345b3a62fa464dccbf1c0951a54153a2e9049df5",
+  "vertices": 5126,
+  "triangles": 7288,
+  "materials": 6,
+  "textures": 6,
+  "bones": 1,
+  "clips": [
+   "Spin"
+  ],
+  "bounds": [
+   [
+    -0.11999999731779099,
+    0.0,
+    -0.11999999731779099
+   ],
+   [
+    0.11999999731779099,
+    0.03999999910593033,
+    0.11999999731779099
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/machines.py",
+  "license": "original",
+  "status": "APPROVED_WITH_LIMITATIONS",
+  "preview": "Previews/Mechanics.jpg",
+  "limitations": "Illustrative only. No engineering tolerances or contact simulation. Spin tracks rotate the whole assembly.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load weights and 17 poses"
+ },
+ {
+  "id": "MEC_020_Vented_disc",
+  "name": "MEC 020 Vented disc",
+  "category": "Mechanical Components",
+  "path": "Mechanical Components/MEC_020_Vented_disc.glb",
+  "format": "GLB",
+  "size": 381360,
+  "sha256": "2694c61db6dbeded0bfdf5afb1fa6a6a1b12ac2b1ab735f234f2382750026560",
+  "vertices": 5524,
+  "triangles": 7744,
+  "materials": 6,
+  "textures": 6,
+  "bones": 1,
+  "clips": [
+   "Spin"
+  ],
+  "bounds": [
+   [
+    -0.11999999731779099,
+    0.0,
+    -0.11999999731779099
+   ],
+   [
+    0.11999999731779099,
+    0.03999999910593033,
+    0.11999999731779099
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/machines.py",
+  "license": "original",
+  "status": "APPROVED_WITH_LIMITATIONS",
+  "preview": "Previews/Mechanics.jpg",
+  "limitations": "Illustrative only. No engineering tolerances or contact simulation. Spin tracks rotate the whole assembly.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load weights and 17 poses"
+ },
+ {
+  "id": "MEC_021_Spring",
+  "name": "MEC 021 Spring",
+  "category": "Mechanical Components",
+  "path": "Mechanical Components/MEC_021_Spring.glb",
+  "format": "GLB",
+  "size": 85056,
+  "sha256": "c003bab81be4f8cdc5325e2536766c786e64b52699859b919374ac9faffda050",
+  "vertices": 1469,
+  "triangles": 2688,
+  "materials": 6,
+  "textures": 6,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -0.04899999871850014,
+    0.0,
+    -0.04899999871850014
+   ],
+   [
+    0.04899999871850014,
+    0.10000000149011612,
+    0.04899999871850014
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/machines.py",
+  "license": "original",
+  "status": "APPROVED_WITH_LIMITATIONS",
+  "preview": "Previews/Mechanics.jpg",
+  "limitations": "Illustrative only. No engineering tolerances or contact simulation. Spin tracks rotate the whole assembly.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "MEC_022_Spring",
+  "name": "MEC 022 Spring",
+  "category": "Mechanical Components",
+  "path": "Mechanical Components/MEC_022_Spring.glb",
+  "format": "GLB",
+  "size": 116564,
+  "sha256": "6dca8be282b55496fd9e365b179402b886dc41b9a6c72b16465bc8342ced5e73",
+  "vertices": 2197,
+  "triangles": 4032,
+  "materials": 6,
+  "textures": 6,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -0.06916666775941849,
+    0.0,
+    -0.07008333504199982
+   ],
+   [
+    0.07100000232458115,
+    0.14399999380111694,
+    0.06825000047683716
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/machines.py",
+  "license": "original",
+  "status": "APPROVED_WITH_LIMITATIONS",
+  "preview": "Previews/Mechanics.jpg",
+  "limitations": "Illustrative only. No engineering tolerances or contact simulation. Spin tracks rotate the whole assembly.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "MEC_023_Spring",
+  "name": "MEC 023 Spring",
+  "category": "Mechanical Components",
+  "path": "Mechanical Components/MEC_023_Spring.glb",
+  "format": "GLB",
+  "size": 148140,
+  "sha256": "a566e9653847d33bc366179b1038399cb83e81541d615b268cb9f0b8a4328469",
+  "vertices": 2925,
+  "triangles": 5376,
+  "materials": 6,
+  "textures": 6,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -0.04800000041723251,
+    0.0,
+    -0.04749999940395355
+   ],
+   [
+    0.04899999871850014,
+    0.18799999356269836,
+    0.048500001430511475
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/machines.py",
+  "license": "original",
+  "status": "APPROVED_WITH_LIMITATIONS",
+  "preview": "Previews/Mechanics.jpg",
+  "limitations": "Illustrative only. No engineering tolerances or contact simulation. Spin tracks rotate the whole assembly.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "MEC_024_Spring",
+  "name": "MEC 024 Spring",
+  "category": "Mechanical Components",
+  "path": "Mechanical Components/MEC_024_Spring.glb",
+  "format": "GLB",
+  "size": 178800,
+  "sha256": "630ea78b27e2879a52037c9026c9f74d3982c7d7655bc726f2f42c7d12667c6b",
+  "vertices": 3653,
+  "triangles": 6720,
+  "materials": 6,
+  "textures": 6,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -0.06677839159965515,
+    0.0,
+    -0.06694450974464417
+   ],
+   [
+    0.06700000166893005,
+    0.23199999332427979,
+    0.06694450974464417
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/machines.py",
+  "license": "original",
+  "status": "APPROVED_WITH_LIMITATIONS",
+  "preview": "Previews/Mechanics.jpg",
+  "limitations": "Illustrative only. No engineering tolerances or contact simulation. Spin tracks rotate the whole assembly.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "MEC_025_Spring",
+  "name": "MEC 025 Spring",
+  "category": "Mechanical Components",
+  "path": "Mechanical Components/MEC_025_Spring.glb",
+  "format": "GLB",
+  "size": 210220,
+  "sha256": "227d5a5380c5f08c7acf2eed3216f87a89f7f410db1d6475dfab90468c46e90f",
+  "vertices": 4381,
+  "triangles": 8064,
+  "materials": 6,
+  "textures": 6,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -0.04665052890777588,
+    0.0,
+    -0.0478227436542511
+   ],
+   [
+    0.04899999871850014,
+    0.2759999930858612,
+    0.0478227436542511
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/machines.py",
+  "license": "original",
+  "status": "APPROVED_WITH_LIMITATIONS",
+  "preview": "Previews/Mechanics.jpg",
+  "limitations": "Illustrative only. No engineering tolerances or contact simulation. Spin tracks rotate the whole assembly.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "MEC_026_Flange",
+  "name": "MEC 026 Flange",
+  "category": "Mechanical Components",
+  "path": "Mechanical Components/MEC_026_Flange.glb",
+  "format": "GLB",
+  "size": 126104,
+  "sha256": "35ed8f63e293a6d3cae0fadf182ef384d4a8128f179c63eeae87f62828e325d4",
+  "vertices": 2396,
+  "triangles": 4192,
+  "materials": 6,
+  "textures": 6,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -0.08399999886751175,
+    0.0,
+    -0.08399999886751175
+   ],
+   [
+    0.08399999886751175,
+    0.07800000160932541,
+    0.08399999886751175
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/machines.py",
+  "license": "original",
+  "status": "APPROVED_WITH_LIMITATIONS",
+  "preview": "Previews/Mechanics.jpg",
+  "limitations": "Illustrative only. No engineering tolerances or contact simulation. Spin tracks rotate the whole assembly.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "MEC_027_Flange",
+  "name": "MEC 027 Flange",
+  "category": "Mechanical Components",
+  "path": "Mechanical Components/MEC_027_Flange.glb",
+  "format": "GLB",
+  "size": 126000,
+  "sha256": "8b146fa0ce98cfbd711ced2343e29433e0bf192aea673124a6a45275e80158a7",
+  "vertices": 2410,
+  "triangles": 4216,
+  "materials": 6,
+  "textures": 6,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -0.08399999886751175,
+    0.0,
+    -0.08399999886751175
+   ],
+   [
+    0.08399999886751175,
+    0.09300000220537186,
+    0.08399999886751175
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/machines.py",
+  "license": "original",
+  "status": "APPROVED_WITH_LIMITATIONS",
+  "preview": "Previews/Mechanics.jpg",
+  "limitations": "Illustrative only. No engineering tolerances or contact simulation. Spin tracks rotate the whole assembly.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "MEC_028_Flange",
+  "name": "MEC 028 Flange",
+  "category": "Mechanical Components",
+  "path": "Mechanical Components/MEC_028_Flange.glb",
+  "format": "GLB",
+  "size": 127680,
+  "sha256": "b235b801ac5ed3d25a44ae3e41a83b7308befb65b0b88b90b0fa33b5aff4e0d9",
+  "vertices": 2424,
+  "triangles": 4240,
+  "materials": 6,
+  "textures": 6,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -0.08399999886751175,
+    0.0,
+    -0.08399999886751175
+   ],
+   [
+    0.08399999886751175,
+    0.1080000028014183,
+    0.08399999886751175
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/machines.py",
+  "license": "original",
+  "status": "APPROVED_WITH_LIMITATIONS",
+  "preview": "Previews/Mechanics.jpg",
+  "limitations": "Illustrative only. No engineering tolerances or contact simulation. Spin tracks rotate the whole assembly.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "MEC_029_Flange",
+  "name": "MEC 029 Flange",
+  "category": "Mechanical Components",
+  "path": "Mechanical Components/MEC_029_Flange.glb",
+  "format": "GLB",
+  "size": 128308,
+  "sha256": "5c038315b9e82b83e90049122e1abd4039f443985146ac4415472264c84cd640",
+  "vertices": 2438,
+  "triangles": 4264,
+  "materials": 6,
+  "textures": 6,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -0.08399999886751175,
+    0.0,
+    -0.08399999886751175
+   ],
+   [
+    0.08399999886751175,
+    0.12300000339746475,
+    0.08399999886751175
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/machines.py",
+  "license": "original",
+  "status": "APPROVED_WITH_LIMITATIONS",
+  "preview": "Previews/Mechanics.jpg",
+  "limitations": "Illustrative only. No engineering tolerances or contact simulation. Spin tracks rotate the whole assembly.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "MEC_030_Flange",
+  "name": "MEC 030 Flange",
+  "category": "Mechanical Components",
+  "path": "Mechanical Components/MEC_030_Flange.glb",
+  "format": "GLB",
+  "size": 128424,
+  "sha256": "2989eb30e29bff2c6a377d7fe37f84d4fd473d60afbb413f390882e93e7ccec6",
+  "vertices": 2452,
+  "triangles": 4288,
+  "materials": 6,
+  "textures": 6,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -0.08399999886751175,
+    0.0,
+    -0.08399999886751175
+   ],
+   [
+    0.08399999886751175,
+    0.1379999965429306,
+    0.08399999886751175
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/machines.py",
+  "license": "original",
+  "status": "APPROVED_WITH_LIMITATIONS",
+  "preview": "Previews/Mechanics.jpg",
+  "limitations": "Illustrative only. No engineering tolerances or contact simulation. Spin tracks rotate the whole assembly.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "MEC_031_Shaft",
+  "name": "MEC 031 Shaft",
+  "category": "Mechanical Components",
+  "path": "Mechanical Components/MEC_031_Shaft.glb",
+  "format": "GLB",
+  "size": 181580,
+  "sha256": "5260df8033e934c488e28557415b0c38688dab444ce13cba037dfaaca402d003",
+  "vertices": 2340,
+  "triangles": 4096,
+  "materials": 6,
+  "textures": 6,
+  "bones": 1,
+  "clips": [
+   "Spin"
+  ],
+  "bounds": [
+   [
+    -0.057999998331069946,
+    0.0,
+    -0.057999998331069946
+   ],
+   [
+    0.057999998331069946,
+    0.2240000069141388,
+    0.057999998331069946
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/machines.py",
+  "license": "original",
+  "status": "APPROVED_WITH_LIMITATIONS",
+  "preview": "Previews/Mechanics.jpg",
+  "limitations": "Illustrative only. No engineering tolerances or contact simulation. Spin tracks rotate the whole assembly.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load weights and 17 poses"
+ },
+ {
+  "id": "MEC_032_Shaft",
+  "name": "MEC 032 Shaft",
+  "category": "Mechanical Components",
+  "path": "Mechanical Components/MEC_032_Shaft.glb",
+  "format": "GLB",
+  "size": 220568,
+  "sha256": "59f883a894b000b03a3e4687f0bba075d857814a31070f29b4c59770a02f3a1d",
+  "vertices": 2925,
+  "triangles": 5120,
+  "materials": 6,
+  "textures": 6,
+  "bones": 1,
+  "clips": [
+   "Spin"
+  ],
+  "bounds": [
+   [
+    -0.057999998331069946,
+    0.0,
+    -0.057999998331069946
+   ],
+   [
+    0.057999998331069946,
+    0.24799999594688416,
+    0.057999998331069946
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/machines.py",
+  "license": "original",
+  "status": "APPROVED_WITH_LIMITATIONS",
+  "preview": "Previews/Mechanics.jpg",
+  "limitations": "Illustrative only. No engineering tolerances or contact simulation. Spin tracks rotate the whole assembly.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load weights and 17 poses"
+ },
+ {
+  "id": "MEC_033_Shaft",
+  "name": "MEC 033 Shaft",
+  "category": "Mechanical Components",
+  "path": "Mechanical Components/MEC_033_Shaft.glb",
+  "format": "GLB",
+  "size": 259228,
+  "sha256": "b1dfd77e5c9365fa235c6deddf31ca8b3369d5a05169db6c69a14ca7d3ee5cdb",
+  "vertices": 3510,
+  "triangles": 6144,
+  "materials": 6,
+  "textures": 6,
+  "bones": 1,
+  "clips": [
+   "Spin"
+  ],
+  "bounds": [
+   [
+    -0.057999998331069946,
+    0.0,
+    -0.057999998331069946
+   ],
+   [
+    0.057999998331069946,
+    0.2720000147819519,
+    0.057999998331069946
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/machines.py",
+  "license": "original",
+  "status": "APPROVED_WITH_LIMITATIONS",
+  "preview": "Previews/Mechanics.jpg",
+  "limitations": "Illustrative only. No engineering tolerances or contact simulation. Spin tracks rotate the whole assembly.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load weights and 17 poses"
+ },
+ {
+  "id": "MEC_034_Shaft",
+  "name": "MEC 034 Shaft",
+  "category": "Mechanical Components",
+  "path": "Mechanical Components/MEC_034_Shaft.glb",
+  "format": "GLB",
+  "size": 298052,
+  "sha256": "a4c339f30811be0a5e5137ff66327aeb2f80302619ff492ba8d8bbc85ee2b2a5",
+  "vertices": 4095,
+  "triangles": 7168,
+  "materials": 6,
+  "textures": 6,
+  "bones": 1,
+  "clips": [
+   "Spin"
+  ],
+  "bounds": [
+   [
+    -0.057999998331069946,
+    0.0,
+    -0.057999998331069946
+   ],
+   [
+    0.057999998331069946,
+    0.29600000381469727,
+    0.057999998331069946
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/machines.py",
+  "license": "original",
+  "status": "APPROVED_WITH_LIMITATIONS",
+  "preview": "Previews/Mechanics.jpg",
+  "limitations": "Illustrative only. No engineering tolerances or contact simulation. Spin tracks rotate the whole assembly.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load weights and 17 poses"
+ },
+ {
+  "id": "MEC_035_Shaft",
+  "name": "MEC 035 Shaft",
+  "category": "Mechanical Components",
+  "path": "Mechanical Components/MEC_035_Shaft.glb",
+  "format": "GLB",
+  "size": 336624,
+  "sha256": "d6763624236839c6d32d69cac8eb2674d82161b1f3b2b6e6ffc55f6c51382e29",
+  "vertices": 4680,
+  "triangles": 8192,
+  "materials": 6,
+  "textures": 6,
+  "bones": 1,
+  "clips": [
+   "Spin"
+  ],
+  "bounds": [
+   [
+    -0.057999998331069946,
+    0.0,
+    -0.057999998331069946
+   ],
+   [
+    0.057999998331069946,
+    0.3199999928474426,
+    0.057999998331069946
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/machines.py",
+  "license": "original",
+  "status": "APPROVED_WITH_LIMITATIONS",
+  "preview": "Previews/Mechanics.jpg",
+  "limitations": "Illustrative only. No engineering tolerances or contact simulation. Spin tracks rotate the whole assembly.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load weights and 17 poses"
+ },
+ {
+  "id": "MEC_036_Impeller",
+  "name": "MEC 036 Impeller",
+  "category": "Mechanical Components",
+  "path": "Mechanical Components/MEC_036_Impeller.glb",
+  "format": "GLB",
+  "size": 174864,
+  "sha256": "a24d6520b0fbe1e9f95f3dfa0b551c134bd685abef0292c829e9b9860d22518f",
+  "vertices": 2234,
+  "triangles": 3776,
+  "materials": 6,
+  "textures": 6,
+  "bones": 1,
+  "clips": [
+   "Spin"
+  ],
+  "bounds": [
+   [
+    -0.10599999874830246,
+    0.0,
+    -0.10599999874830246
+   ],
+   [
+    0.10599999874830246,
+    0.05700000002980232,
+    0.10599999874830246
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/machines.py",
+  "license": "original",
+  "status": "APPROVED_WITH_LIMITATIONS",
+  "preview": "Previews/Mechanics.jpg",
+  "limitations": "Illustrative only. No engineering tolerances or contact simulation. Spin tracks rotate the whole assembly.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load weights and 17 poses"
+ },
+ {
+  "id": "MEC_037_Impeller",
+  "name": "MEC 037 Impeller",
+  "category": "Mechanical Components",
+  "path": "Mechanical Components/MEC_037_Impeller.glb",
+  "format": "GLB",
+  "size": 191256,
+  "sha256": "59b96c989be1b6d39143114514741a1b3b84ee5a4096a1c1d8d38b1910e99476",
+  "vertices": 2500,
+  "triangles": 4208,
+  "materials": 6,
+  "textures": 6,
+  "bones": 1,
+  "clips": [
+   "Spin"
+  ],
+  "bounds": [
+   [
+    -0.10599999874830246,
+    0.0,
+    -0.10599999874830246
+   ],
+   [
+    0.10599999874830246,
+    0.05700000002980232,
+    0.10599999874830246
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/machines.py",
+  "license": "original",
+  "status": "APPROVED_WITH_LIMITATIONS",
+  "preview": "Previews/Mechanics.jpg",
+  "limitations": "Illustrative only. No engineering tolerances or contact simulation. Spin tracks rotate the whole assembly.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load weights and 17 poses"
+ },
+ {
+  "id": "MEC_038_Impeller",
+  "name": "MEC 038 Impeller",
+  "category": "Mechanical Components",
+  "path": "Mechanical Components/MEC_038_Impeller.glb",
+  "format": "GLB",
+  "size": 208500,
+  "sha256": "9bb9642c32e23424b5e07ef28e8b326d173150fe0b9d3acc0b02350364edecc9",
+  "vertices": 2766,
+  "triangles": 4640,
+  "materials": 6,
+  "textures": 6,
+  "bones": 1,
+  "clips": [
+   "Spin"
+  ],
+  "bounds": [
+   [
+    -0.10599999874830246,
+    0.0,
+    -0.10599999874830246
+   ],
+   [
+    0.10599999874830246,
+    0.05700000002980232,
+    0.10599999874830246
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/machines.py",
+  "license": "original",
+  "status": "APPROVED_WITH_LIMITATIONS",
+  "preview": "Previews/Mechanics.jpg",
+  "limitations": "Illustrative only. No engineering tolerances or contact simulation. Spin tracks rotate the whole assembly.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load weights and 17 poses"
+ },
+ {
+  "id": "MEC_039_Impeller",
+  "name": "MEC 039 Impeller",
+  "category": "Mechanical Components",
+  "path": "Mechanical Components/MEC_039_Impeller.glb",
+  "format": "GLB",
+  "size": 225192,
+  "sha256": "85ad9a68d7efa714d5e9944763032f2d145d0ba261ea0cf02c140e8eda55eae3",
+  "vertices": 3032,
+  "triangles": 5072,
+  "materials": 6,
+  "textures": 6,
+  "bones": 1,
+  "clips": [
+   "Spin"
+  ],
+  "bounds": [
+   [
+    -0.10599999874830246,
+    0.0,
+    -0.10599999874830246
+   ],
+   [
+    0.10599999874830246,
+    0.05700000002980232,
+    0.10599999874830246
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/machines.py",
+  "license": "original",
+  "status": "APPROVED_WITH_LIMITATIONS",
+  "preview": "Previews/Mechanics.jpg",
+  "limitations": "Illustrative only. No engineering tolerances or contact simulation. Spin tracks rotate the whole assembly.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load weights and 17 poses"
+ },
+ {
+  "id": "MEC_040_Impeller",
+  "name": "MEC 040 Impeller",
+  "category": "Mechanical Components",
+  "path": "Mechanical Components/MEC_040_Impeller.glb",
+  "format": "GLB",
+  "size": 244552,
+  "sha256": "5b752980f6642c75c5e811b4ee24432bee67537fb0dbc360a750550c6f2e84e4",
+  "vertices": 3298,
+  "triangles": 5504,
+  "materials": 6,
+  "textures": 6,
+  "bones": 1,
+  "clips": [
+   "Spin"
+  ],
+  "bounds": [
+   [
+    -0.10599999874830246,
+    0.0,
+    -0.10599999874830246
+   ],
+   [
+    0.10599999874830246,
+    0.05700000002980232,
+    0.10599999874830246
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/machines.py",
+  "license": "original",
+  "status": "APPROVED_WITH_LIMITATIONS",
+  "preview": "Previews/Mechanics.jpg",
+  "limitations": "Illustrative only. No engineering tolerances or contact simulation. Spin tracks rotate the whole assembly.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load weights and 17 poses"
+ },
+ {
+  "id": "MEC_041_Cooling_sleeve",
+  "name": "MEC 041 Cooling sleeve",
+  "category": "Mechanical Components",
+  "path": "Mechanical Components/MEC_041_Cooling_sleeve.glb",
+  "format": "GLB",
+  "size": 274612,
+  "sha256": "f480d406aac5254e7a180b3960e41526e4e3c1fcf57242f8c11d469e711b6589",
+  "vertices": 5906,
+  "triangles": 10336,
+  "materials": 6,
+  "textures": 6,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -0.08299999684095383,
+    0.0,
+    -0.08299999684095383
+   ],
+   [
+    0.08299999684095383,
+    0.1899999976158142,
+    0.08299999684095383
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/machines.py",
+  "license": "original",
+  "status": "APPROVED_WITH_LIMITATIONS",
+  "preview": "Previews/Mechanics.jpg",
+  "limitations": "Illustrative only. No engineering tolerances or contact simulation. Spin tracks rotate the whole assembly.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "MEC_042_Cooling_sleeve",
+  "name": "MEC 042 Cooling sleeve",
+  "category": "Mechanical Components",
+  "path": "Mechanical Components/MEC_042_Cooling_sleeve.glb",
+  "format": "GLB",
+  "size": 300164,
+  "sha256": "afbdd038677ec42128d40d41542322a5911a362d117af90289e7807d5c79e400",
+  "vertices": 6505,
+  "triangles": 11384,
+  "materials": 6,
+  "textures": 6,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -0.08299999684095383,
+    0.0,
+    -0.08299999684095383
+   ],
+   [
+    0.08299999684095383,
+    0.1899999976158142,
+    0.08299999684095383
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/machines.py",
+  "license": "original",
+  "status": "APPROVED_WITH_LIMITATIONS",
+  "preview": "Previews/Mechanics.jpg",
+  "limitations": "Illustrative only. No engineering tolerances or contact simulation. Spin tracks rotate the whole assembly.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "MEC_043_Cooling_sleeve",
+  "name": "MEC 043 Cooling sleeve",
+  "category": "Mechanical Components",
+  "path": "Mechanical Components/MEC_043_Cooling_sleeve.glb",
+  "format": "GLB",
+  "size": 324988,
+  "sha256": "14ff9872af0b328f05fe20bc31939b76df4b76edfe559339d5e79d1a30c61dde",
+  "vertices": 7104,
+  "triangles": 12432,
+  "materials": 6,
+  "textures": 6,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -0.08299999684095383,
+    0.0,
+    -0.08299999684095383
+   ],
+   [
+    0.08299999684095383,
+    0.1899999976158142,
+    0.08299999684095383
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/machines.py",
+  "license": "original",
+  "status": "APPROVED_WITH_LIMITATIONS",
+  "preview": "Previews/Mechanics.jpg",
+  "limitations": "Illustrative only. No engineering tolerances or contact simulation. Spin tracks rotate the whole assembly.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "MEC_044_Cooling_sleeve",
+  "name": "MEC 044 Cooling sleeve",
+  "category": "Mechanical Components",
+  "path": "Mechanical Components/MEC_044_Cooling_sleeve.glb",
+  "format": "GLB",
+  "size": 350844,
+  "sha256": "9671a7a2bc7875c4c39da64391e649f0cff61b4bc69f1458601932b80d176253",
+  "vertices": 7703,
+  "triangles": 13480,
+  "materials": 6,
+  "textures": 6,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -0.08299999684095383,
+    0.0,
+    -0.08299999684095383
+   ],
+   [
+    0.08299999684095383,
+    0.1899999976158142,
+    0.08299999684095383
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/machines.py",
+  "license": "original",
+  "status": "APPROVED_WITH_LIMITATIONS",
+  "preview": "Previews/Mechanics.jpg",
+  "limitations": "Illustrative only. No engineering tolerances or contact simulation. Spin tracks rotate the whole assembly.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "MEC_045_Cooling_sleeve",
+  "name": "MEC 045 Cooling sleeve",
+  "category": "Mechanical Components",
+  "path": "Mechanical Components/MEC_045_Cooling_sleeve.glb",
+  "format": "GLB",
+  "size": 376364,
+  "sha256": "c06e4660df3a1fc9a6252b03167e91443438ea24022949d88a5a4614e22d6378",
+  "vertices": 8302,
+  "triangles": 14528,
+  "materials": 6,
+  "textures": 6,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -0.08299999684095383,
+    0.0,
+    -0.08299999684095383
+   ],
+   [
+    0.08299999684095383,
+    0.1899999976158142,
+    0.08299999684095383
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/machines.py",
+  "license": "original",
+  "status": "APPROVED_WITH_LIMITATIONS",
+  "preview": "Previews/Mechanics.jpg",
+  "limitations": "Illustrative only. No engineering tolerances or contact simulation. Spin tracks rotate the whole assembly.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "MEC_046_Coupling",
+  "name": "MEC 046 Coupling",
+  "category": "Mechanical Components",
+  "path": "Mechanical Components/MEC_046_Coupling.glb",
+  "format": "GLB",
+  "size": 125792,
+  "sha256": "bf4146bdafeda1be745a13d6dffadb14484a2a6b9b75853e9708d1b3b580583b",
+  "vertices": 2396,
+  "triangles": 4192,
+  "materials": 6,
+  "textures": 6,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -0.0860000029206276,
+    0.0,
+    -0.0860000029206276
+   ],
+   [
+    0.0860000029206276,
+    0.18299999833106995,
+    0.0860000029206276
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/machines.py",
+  "license": "original",
+  "status": "APPROVED_WITH_LIMITATIONS",
+  "preview": "Previews/Mechanics.jpg",
+  "limitations": "Illustrative only. No engineering tolerances or contact simulation. Spin tracks rotate the whole assembly.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "MEC_047_Coupling",
+  "name": "MEC 047 Coupling",
+  "category": "Mechanical Components",
+  "path": "Mechanical Components/MEC_047_Coupling.glb",
+  "format": "GLB",
+  "size": 150568,
+  "sha256": "5693553b43ed2be57c4cbcf355fb88a966677d91f13e6353956fefe0e312e66e",
+  "vertices": 2995,
+  "triangles": 5240,
+  "materials": 6,
+  "textures": 6,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -0.0860000029206276,
+    0.0,
+    -0.0860000029206276
+   ],
+   [
+    0.0860000029206276,
+    0.19499999284744263,
+    0.0860000029206276
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/machines.py",
+  "license": "original",
+  "status": "APPROVED_WITH_LIMITATIONS",
+  "preview": "Previews/Mechanics.jpg",
+  "limitations": "Illustrative only. No engineering tolerances or contact simulation. Spin tracks rotate the whole assembly.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "MEC_048_Coupling",
+  "name": "MEC 048 Coupling",
+  "category": "Mechanical Components",
+  "path": "Mechanical Components/MEC_048_Coupling.glb",
+  "format": "GLB",
+  "size": 176144,
+  "sha256": "16a3c7e2c7e06826e4961242bad229292513934c32764ffbeeb402141108d608",
+  "vertices": 3594,
+  "triangles": 6288,
+  "materials": 6,
+  "textures": 6,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -0.0860000029206276,
+    0.0,
+    -0.0860000029206276
+   ],
+   [
+    0.0860000029206276,
+    0.2070000022649765,
+    0.0860000029206276
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/machines.py",
+  "license": "original",
+  "status": "APPROVED_WITH_LIMITATIONS",
+  "preview": "Previews/Mechanics.jpg",
+  "limitations": "Illustrative only. No engineering tolerances or contact simulation. Spin tracks rotate the whole assembly.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "MEC_049_Coupling",
+  "name": "MEC 049 Coupling",
+  "category": "Mechanical Components",
+  "path": "Mechanical Components/MEC_049_Coupling.glb",
+  "format": "GLB",
+  "size": 201780,
+  "sha256": "15c87d3c4a3b1a1c9c5a52b2867d8bbdf7d04c846200153e3b4739fb707a368b",
+  "vertices": 4193,
+  "triangles": 7336,
+  "materials": 6,
+  "textures": 6,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -0.0860000029206276,
+    0.0,
+    -0.0860000029206276
+   ],
+   [
+    0.0860000029206276,
+    0.21899999678134918,
+    0.0860000029206276
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/machines.py",
+  "license": "original",
+  "status": "APPROVED_WITH_LIMITATIONS",
+  "preview": "Previews/Mechanics.jpg",
+  "limitations": "Illustrative only. No engineering tolerances or contact simulation. Spin tracks rotate the whole assembly.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "MEC_050_Coupling",
+  "name": "MEC 050 Coupling",
+  "category": "Mechanical Components",
+  "path": "Mechanical Components/MEC_050_Coupling.glb",
+  "format": "GLB",
+  "size": 227036,
+  "sha256": "5d36b53f75bac6fd391b85f1fb013116fffff00c8020ddf8cdd30c39b102f271",
+  "vertices": 4792,
+  "triangles": 8384,
+  "materials": 6,
+  "textures": 6,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -0.0860000029206276,
+    0.0,
+    -0.0860000029206276
+   ],
+   [
+    0.0860000029206276,
+    0.23100000619888306,
+    0.0860000029206276
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/machines.py",
+  "license": "original",
+  "status": "APPROVED_WITH_LIMITATIONS",
+  "preview": "Previews/Mechanics.jpg",
+  "limitations": "Illustrative only. No engineering tolerances or contact simulation. Spin tracks rotate the whole assembly.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
   "id": "HSE_MOD_001_Veranda",
   "name": "HSE MOD 001 Veranda",
   "category": "Modern Houses",
