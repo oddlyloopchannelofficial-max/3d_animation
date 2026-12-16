@@ -7,18 +7,19 @@ for f in sorted(glob.glob(sys.argv[-1]+'/*.glb')):
  S.render.resolution_percentage=100
  o=next(o for o in S.objects if o.type=='MESH'); print('CHECK',f,len(o.data.vertices),len(o.data.polygons),len(b.data.actions),o.dimensions[:],flush=True)
  h=o.dimensions.z;l=o.dimensions.y
- if int(os.path.basename(f)[4:7])>=46:S.cursor.location.z=-h
+ if int(os.path.basename(f)[4:7]) in (46,47,48):S.cursor.location.z=-h
  S.world=b.data.worlds.new('Sky');S.world.color=(.26,.34,.46)
  b.ops.object.light_add(type='SUN',rotation=(.52,.45,.25));b.context.object.data.energy=3;b.context.object.data.angle=.18
- b.ops.object.camera_add();c=S.camera=b.context.object;c.data.type='ORTHO'
- b.ops.mesh.primitive_plane_add(size=400);floor=b.context.object;floor.location.z=S.cursor.location.z
- for n,v in enumerate([(1,-.62,.2),(.22,-1,.08),(1,.08,.15),(.95,-.42,.13)]):
+ b.ops.object.camera_add();c=S.camera=b.context.object;c.data.type="ORTHO";c.data.clip_end=3000
+ b.ops.mesh.primitive_plane_add(size=2000);floor=b.context.object;floor.location.z=S.cursor.location.z
+ for n,v in enumerate([(1,-.62,.2),(.22,-1,.08),(1,.08,.26),(.95,-.42,.13)]):
   if sys.argv[-1]=='.' and n==2:continue
   S.render.resolution_x,S.render.resolution_y=(400,300) if n!=1 else (300,300)
   center=V((0,0,h*.48));scale=max(l*1.28,h*1.65,o.dimensions.x*1.4);center.y=sum(p[1] for p in o.bound_box)/8
   if n==1:center=V((0,min(p[1] for p in o.bound_box)+.29*h,.78*h));scale=.77*h
   idx=int(os.path.basename(f)[4:7])
   if idx in [28,29,30] and n==1:center.z=(.905 if idx==30 else .785)*h;scale=h*(.29 if idx==30 else .54)
+  if idx in (41,42,43,44,45) and n==1:center.z=.49*h;scale=max(.27*l,1.45*h);center.y+=.041*l
   if idx==38 and n==1:center.z=.405*h;scale=.48*h
   if idx in (31,32,33) and n==1:center.z=.66*h;scale=1.04*h
   if idx in (34,35,36,37) and n==1:center=V((0,-.23*h,.83*h));scale=.63*h

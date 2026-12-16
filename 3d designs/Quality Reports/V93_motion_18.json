@@ -1,0 +1,68 @@
+{
+  "ANM_041_Crocodile": {
+    "Look_Armature": {
+      "samples": 17,
+      "min_z": 2.7700899352112174e-08,
+      "max_floor": 2.7700899352112174e-08,
+      "loop_error": 0.0,
+      "max_travel": 0.29446367128501094
+    },
+    "Walk_Armature": {
+      "samples": 17,
+      "min_z": -1.250779178008088e-06,
+      "max_floor": 2.5719874230389905e-08,
+      "loop_error": 0.0,
+      "max_travel": 0.34249384591097726
+    }
+  },
+  "ANM_042_Alligator": {
+    "Look_Armature": {
+      "samples": 17,
+      "min_z": 3.4596720155377625e-08,
+      "max_floor": 3.4596720155377625e-08,
+      "loop_error": 0.0,
+      "max_travel": 0.2402861438756541
+    },
+    "Walk_Armature": {
+      "samples": 17,
+      "min_z": -1.1326256981192273e-06,
+      "max_floor": 1.2740741794914356e-09,
+      "loop_error": 0.0,
+      "max_travel": 0.27947935194048806
+    }
+  },
+  "ANM_043_Snake": {
+    "Slither_Armature": {
+      "samples": 17,
+      "min_z": 0.0001703331945464015,
+      "max_floor": 0.0001703331945464015,
+      "loop_error": 4.979313475924339e-18,
+      "max_travel": 0.7120188896823832
+    }
+  },
+  "ANM_044_Lizard": {
+    "Look_Armature": {
+      "samples": 17,
+      "min_z": 4.261829111840143e-09,
+      "max_floor": 4.261829111840143e-09,
+      "loop_error": 0.0,
+      "max_travel": 0.04150823348522129
+    },
+    "Walk_Armature": {
+      "samples": 17,
+      "min_z": -1.3775809293292696e-07,
+      "max_floor": 2.8499105297896676e-09,
+      "loop_error": 0.0,
+      "max_travel": 0.04827867066157005
+    }
+  },
+  "ANM_045_Turtle": {
+    "Explore_Armature": {
+      "samples": 17,
+      "min_z": 0.002474225126206875,
+      "max_floor": 0.002474225126206875,
+      "loop_error": 0.0,
+      "max_travel": 0.03785088196611242
+    }
+  }
+}

@@ -64,9 +64,10 @@ def animal(key):
  if i in (46,47,48,41,42,44):
   fade=np.clip((-sin(2*pi*u)-.16)*3,0,1)[:,:,None]
   c=c*(1-fade)+rgb('dfdfce')*fade
+ if i==43:c[cos(v*67+2*sin(u*12))>.68]*=.39
  if i in (41,42,43,44):
   c*=1-.24*((cos(112*u*2+2*cos(150*v))+cos(190*v))<-.55)[:,:,None]
- m.mat('Mantle','ffffff',.79 if i<41 else .41,tex=255*c)
+ m.mat('Mantle','ffffff',.79 if i<41 else .63 if i<=45 else .41,tex=255*c)
 
  fabric(m,'Chest','dbcaad' if i<41 else 'b8c7b0',i+9)
  m.mat('Charcoal','221e22',.6);m.mat('Cornea','100e0e',.17);m.mat('Ivory','fff4d9');m.mat('Inner ear','b97e70');m.mat('Honey','ae7238');m.mat('Mane','633b29')
@@ -83,7 +84,9 @@ def animal(key):
   g=m.j
   if i==45:
    m.rig([('Back',-1,np.zeros(3)),('Neck',0,np.array([0,.074,.13]))]+[('Flipper%d'%j,0,np.array([.09*(-1)**j,.062,.116 if j<2 else -.116])) for j in range(4)])
-   sweep(m,[[0,.032,0,.183,.129],[0,.068,0,.229,.169],[0,.092,0,.218,.157],[0,.148,0,.159,.118],[0,.172,0,.006,.004]],7,0,1)
+   sweep(m,[[0,.032,0,.183,.129],[0,.068,0,.229,.169],[0,.092,0,.218,.157],[0,.148,0,.159,.118],[0,.172,0,.006,.004]],8,0,1)
+   for z in [-.081,0,.081]:
+    oval(m,[0,.166-.94*z*z,z],[.058,.013,.048],8,0)
    for h in [.067,.077]:
     t=np.linspace(0,2*pi,53);cord(m,np.c_[.168*cos(t),h+t*0,.226*sin(t)],.004,1,0)
    for j in range(5):
@@ -99,7 +102,7 @@ def animal(key):
     s=(-1)**j;z=.121 if j<2 else -.121
     cord(m,[[.067*s,.067,z],[.145*s,.041,z],[.19*s,.022,z*.62]],[.04,.034,.021],0,j+2)
     for t in [-1,0,1]:cord(m,[[.18*s,.022,z*.64+t*.012],[.214*s,.008,z*.5+t*.018]],[.01,.002],1,j+2)
-   t=np.linspace(0,3.5,61);o=t*0;m.clip('Explore',t,{1:np.c_[5*sin(t*2*pi/3.5),12*sin(t*2*pi/3.5),o]})
+   t=np.linspace(0,3.5,61);o=t*0;m.clip('Explore',t,{1:np.c_[3*sin(t*2*pi/3.5),10*sin(t*2*pi/3.5)**3,o]})
   else:
    kang=i==37;size={34:.49,35:1.18,36:.82,37:1.46}[i];w={34:.163,35:.284,36:.212,37:.142}[i];dark=2 if i!=34 else 7
    def P(*x):return np.array(x)*size
@@ -168,9 +171,12 @@ def animal(key):
   def weights(v):
    u=np.clip((.43-v[:,2]/L)*count,0,count-1);a=np.floor(u);w=u-a
    return np.c_[a,np.minimum(a+1,count-1),a,a],np.c_[1-w,w,w*0,w*0]
-  shape=[.018,.29,.64,.87,.92,1,1,1,.88,1.15,.08] if snake else [.08,.14,.37,.76,.93,1,1,.94,.83,.61 if i!=48 else .79,.025]
-  sweep(m,[[0,R if snake else 0,(t-.5)*L,R*w,R*w*(.85 if snake else .93)] for t,w in zip(np.linspace(0,1,len(shape)),shape)],0,weights,2,99)
-  eyes(1.37*R if snake else R*.16,.418*L,R*.135 if snake else R*.062,R*(1 if snake else .58),0)
+  shape=[.018,.29,.64,.87,.92,1,1,1,.88,1.23,.19] if snake else [.08,.14,.37,.76,.93,1,1,.94,.83,.61 if i!=48 else .79,.025]
+  sweep(m,[[0,1.05*R if snake else 0,(t-.5)*L,R*w,R*w*(.85 if snake else .93)] for t,w in zip(np.linspace(0,1,len(shape)),shape)],0,weights,2,99)
+  eyes(1.42*R if snake else R*.16,.418*L,R*.135 if snake else R*.062,R*(1 if snake else .58),0)
+  if snake:
+   for side in (-1,1):
+    cord(m,[[0,.91*R,.479*L],[0,.823*R,.516*L],[side*.29*R,.74*R,.536*L]],[.067*R,.052*R,.008*R],5,0)
   if not snake:
    for s in [-1,1]:
     sweep(m,[[s*.53*R,0,.194*L,.12*L,.13*R],[s*1.62*R,-.32*R,.042*L,.087*L,.087*R],[s*2.51*R,-.53*R,-.123*L,.002*L,.004*R]],0,weights,0)
@@ -180,7 +186,7 @@ def animal(key):
     sweep(m,tail,0,weights,1 if lat else 0)
    sweep(m,[[0,.78*R,.02*L,.133*L,.17*R],[0,1.41*R,-.04*L,.051*L,.069*R],[0,1.88*R,-.118*L,.002*L,.003*R]],0,weights,1)
    if i==47:oval(m,[0,-R*.28,.48*L],[.264*R,.184*R,.085*L],0,0)
-  t=np.linspace(0,1,61);m.clip('Slither' if snake else 'Swim',t*(2.6 if snake else 1.2 if i!=48 else 4.3),{k:wave(t,(19 if snake else 1+14*(k/count)**2)*sin(2*pi*t-k*(.8 if snake else .56)),int(lat)) for k in range(count)})
+  t=np.linspace(0,1,61);m.clip('Slither' if snake else 'Swim',t*(3.12 if snake else 1.2 if i!=48 else 4.3),{k:wave(t,(13 if snake else 1+14*(k/count)**2)*sin(2*pi*t-k*(.8 if snake else .56)),int(lat)) for k in range(count)})
  elif i>=49:
   crab=i==50;limbs=10 if crab else 8
   m.rig([('Core',-1,np.zeros(3))]+[('Arm'+str(k),0,np.array([0,A*.58,0])) for k in range(limbs)])
@@ -198,9 +204,9 @@ def animal(key):
   t=np.linspace(0,1,37);m.clip('Scuttle' if crab else 'Pulse',t*(1 if crab else 3),{k+1:wave(t,8*sin(2*pi*t+2.3*k),1) for k in range(limbs)})
  else:
   rept=i in [41,42,44,45];hoof=i in [9,10,11,12,13,14,15,16,18,28,29,30,31,32,33]
-  y=A-.77*R if not rept else A*.74
+  y=A-.77*R if not rept else max(A*.74,1.15*R)
   neck={30:.695,18:.424,14:.288,15:.29,31:.28,28:.334,29:.3,37:.28,34:.18,35:.12,36:.11}.get(i,.04 if rept else .108)
-  Y=y+neck*A;Z=L*.52+H*.49;d=.065*A if not rept else .025*A
+  Y=y+neck*A;Z=L*.52+H*.49;d=.065*A if not rept else .051*A
   legs=[];bones=[('Chest',-1,np.zeros(3)),('Neck',0,np.array([0,y,L*.29])),('Head',1,np.array([0,Y,Z])),('Tail',0,np.array([0,y,-.41*L]))]
   for j in range(4):
    s=(-1)**j;front=j<2;x=R*(.53 if not rept else .91)*s;z=L*(.308 if front else -.31)
@@ -209,12 +215,12 @@ def animal(key):
    legs.append((p,q,e));k=len(bones);bones.extend([('Limb%d'%j,0,p),('Shank%d'%j,k,q),('Foot%d'%j,k+1,e)])
   m.rig(bones)
   sweep(m,[[0,y+a*R,L*z,R*w,R*h] for z,a,w,h in [(-.51,0,.035,.027),(-.45,0,.66,.7),(-.32,0,.94,1),(-.12,.01,.92,.92),(.09,-.06,1,1.058),(.29,.01,.94,1.09),(.43,.05,.66,.79),(.49,.08,.03,.04)]],0,0,2,49,41,.034 if i==13 else .007)
-  cord(m,[[0,y,L*.24],[0,y+(Y-y)*.52,L*.42],[0,Y,Z]],[.85*R,.67*R,.85*H],0 if i in (30,31) else 8,1)
-  oval(m,[0,Y,Z],[H,H*.99 if not rept else .56*H,H*1.09],8,2)
+  cord(m,[[0,y,L*.24],[0,y+(Y-y)*.52,L*.42],[0,Y,Z]],[.85*R,.67*R,(.43 if rept else .85)*H],0 if i in (30,31) else 8,1)
+  oval(m,[0,Y,Z],[H,H*.99 if not rept else .48*H,H*1.09],8,2)
   W=H*(.85 if i in [16,33,41,42] else .621)
   sweep(m,[[0,Y-.14*H,Z+.32*H,.85*H,.74*H],[0,Y-.25*H,Z+.83*H,W,.5*H],[0,Y-.37*H,Z+.77*H+M,W*.78,.36*H],[0,Y-.43*H,Z+.81*H+M,.05*H,.04*H]],1 if i in [26,27,28,29,30] else 8,2)
   if i==31:oval(m,[0,Y-.31*H,Z+.66*H+M],[.54*H,.34*H,.34*H],2,2)
-  if i not in (19,33):oval(m,[0,Y-.274*H,Z+.77*H+M],[W*(.34 if i in (38,39,40) else .58),.18*H,.14*H],5 if i in (16,39,40) else 2,2)
+  if i not in (19,33,41,42,44):oval(m,[0,Y-.274*H,Z+.77*H+M],[W*(.34 if i in (38,39,40) else .58),.18*H,.14*H],5 if i in (16,39,40) else 2,2)
   eyes(Y+H*(.5 if i==33 else .166),Z+H*(.715 if i==33 else .652),H*(.167 if i in [8,17,38,39,40] else .109),.738*H,2)
   for s in [-1,1]:
    if i in (26,27,39,40):
@@ -259,10 +265,24 @@ def animal(key):
     for q in range(4):
      cord(m,[[s*.19*H,Y+(.92-.08*q)*H,Z+(.28+.18*q)*H],[s*.61*H,Y+(.68-.11*q)*H,Z+(.37+.13*q)*H],[s*.91*H,Y+.14*H,Z+(.18+.1*q)*H]],[.036*H,.052*H,.021*H],2,2)
   if i in [14,15,31]:cord(m,[[0,y+R,L*.26],[0,Y+.47*H,Z-.74*H],[0,Y+H,Z-.21*H]],[.243*H,.39*H,.12*H],2,1)
+  if rept:
+   for k in range(13):
+    z=(k-6)*.056*L
+    for side in (-1,1):
+     r=R*(.95-.18*abs(k-6)/6)
+     oval(m,[side*r*.27,y+r*.94,z],[.17*r,.154*r,.032*L],8,0)
+   for side in (-1,1):
+    if i!=44:
+     for k in range(8):
+      t=k/8;w=H*(.694-.165*t)
+      cord(m,[[side*w,Y-H*(.28+.07*t),Z+.8*H+t*M],[side*w*.98,Y-H*(.54+.08*t),Z+.8*H+t*M]],[.052*H,.005*H],4,2)
+     oval(m,[side*.36*H,Y-.088*H,Z+.61*H+M],[.096*H,.087*H,.163*H],2,2)
   if i==38:
    cord(m,[[0,y,-.38*L],[0,y+.1*T,-.58*L],[.04*R,y+.43*T,-.69*L],[.14*R,y+.72*T,-.6*L],[.24*R,y+.84*T,-.33*L],[.27*R,y+.71*T,-.18*L]],[R*x for x in [.24,.51,.91,.85,.55,.047]],8,3)
   elif i in (39,40):
    cord(m,[[0,y,-.39*L],[0,y*.72,-.55*L],[.55*R,.14*A,-.52*L-.31*T],[R,.055*A,-.51*L-.69*T],[.38*R,.061*A,-.5*L-.83*T]],[.147*R,.127*R,.09*R,.057*R,.011*R],5,3)
+  elif rept:
+   cord(m,[[0,y,-.33*L],[0,y,-.5*L],[.25*R,y*.77,-.5*L-.32*T],[.65*R,y*.51,-.5*L-.66*T],[.18*R,y*.27,-.5*L-.96*T]],[.71*R,.61*R,.38*R,.21*R,.012*R],8,3)
   elif T:
    tailend=max(.09*A,y-.76*T)
    if i in [8,17,38]:tailend=y+.84*T
@@ -285,10 +305,10 @@ def animal(key):
   m.clip('Look',3.6*t,{1:wave(t,3.2*sin(a)),2:wave(t,10*sin(a+.6)**3,1),3:wave(t,(22 if i==7 else 9)*sin(2*a),1)})
   # Two-link sagittal IK, linear stance segment and smooth toe clearance.
   tracks={1:wave(t,2*sin(2*a)),2:wave(t,-1.4*sin(2*a)),3:wave(t,7*sin(a-.52),1)}
-  dur=np.clip(.94*np.sqrt(A),.36,2.1);stride=.425*(y-d)
+  dur=np.clip(.94*np.sqrt(A),.36,2.1);stride=(.33 if rept else .425)*(y-d)
   for j,(p,q,e) in enumerate(legs):
    f=(t+[0,.5,.73,.23][j])%1;u=np.clip((f-.61)/.39,0,1)
-   z=stride*(.305-f+u*u*(3-2*u));b=y-d-.069*y*sin(pi*u)**2
+   z=stride*(.305-f+u*u*(3-2*u));b=y-d-(.098 if rept else .069)*y*sin(pi*u)**2
    l1,l2=np.linalg.norm((q-p)[1:]),np.linalg.norm((e-q)[1:])
    length=np.hypot(z,b);alpha=np.arccos(np.clip((l1*l1+length**2-l2*l2)/(2*l1*length),-1,1))*(1 if j<2 else -1)
    upper=np.arctan2(z,b)+alpha;lower=np.arctan2(z-l1*sin(upper),b-l1*cos(upper))
