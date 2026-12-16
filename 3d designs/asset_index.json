@@ -28114,5 +28114,161 @@
   "limitations": "Study only. Check silhouettes, deformation, species details, ground contact and performance before scene use.",
   "checks": "geometry, indices, weights, animation tracks and Blender import",
   "geometry_sha256": "68899fb2f2eee97a0b35898f7b0351ec3a60994eb7190ccf298d3fcca43ed328"
+ },
+ {
+  "id": "ANM_047_Dolphin",
+  "name": "Dolphin",
+  "category": "Land and Water",
+  "path": "Animals/Land and Water/ANM_047_Dolphin.glb",
+  "format": "GLB",
+  "size": 722340,
+  "sha256": "3f72ce0a60dadddb14e7a4b4109381942047a49817a9249bfcc8f79b73fc30cf",
+  "vertices": 7079,
+  "triangles": 13008,
+  "materials": 8,
+  "textures": 2,
+  "bones": 7,
+  "clips": [
+   "Swim"
+  ],
+  "bounds": [
+   [
+    -0.8032000064849854,
+    -0.3013800382614136,
+    -1.434559941291809
+   ],
+   [
+    0.8032000064849854,
+    0.6015999913215637,
+    1.2627073526382446
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/fauna.py",
+  "license": "original",
+  "status": "REQUIRES_VISUAL_REVIEW",
+  "limitations": "Study only. Check silhouettes, deformation, species details, ground contact and performance before scene use.",
+  "checks": "geometry, indices, weights, animation tracks and Blender import",
+  "geometry_sha256": "e37cf34d9784ebf35cab9d89c746a75be47463fb28db5f2293049cba801a8f70"
+ },
+ {
+  "id": "ANM_048_Whale",
+  "name": "Whale",
+  "category": "Land and Water",
+  "path": "Animals/Land and Water/ANM_048_Whale.glb",
+  "format": "GLB",
+  "size": 692012,
+  "sha256": "9f4dd1572221bc608b514ac67023515049bf6d83ba138bd5ec8e8e9023976244",
+  "vertices": 6832,
+  "triangles": 12576,
+  "materials": 8,
+  "textures": 2,
+  "bones": 7,
+  "clips": [
+   "Swim"
+  ],
+  "bounds": [
+   [
+    -3.815200090408325,
+    -1.413599967956543,
+    -6.1357598304748535
+   ],
+   [
+    3.815200090408325,
+    2.857599973678589,
+    4.789999961853027
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/fauna.py",
+  "license": "original",
+  "status": "REQUIRES_VISUAL_REVIEW",
+  "limitations": "Study only. Check silhouettes, deformation, species details, ground contact and performance before scene use.",
+  "checks": "geometry, indices, weights, animation tracks and Blender import",
+  "geometry_sha256": "64221883f046a16968e9b03ac5ff4b59492e17c85acc480ae41130d039812644"
+ },
+ {
+  "id": "ANM_049_Octopus",
+  "name": "Octopus",
+  "category": "Land and Water",
+  "path": "Animals/Land and Water/ANM_049_Octopus.glb",
+  "format": "GLB",
+  "size": 1223224,
+  "sha256": "aca3defea78a5871062c66784c7628e9e37da61dbe899e42721680d9589c1d89",
+  "vertices": 14073,
+  "triangles": 24624,
+  "materials": 8,
+  "textures": 2,
+  "bones": 9,
+  "clips": [
+   "Pulse"
+  ],
+  "bounds": [
+   [
+    -0.4521435797214508,
+    -0.06079960986971855,
+    -0.45195990800857544
+   ],
+   [
+    0.4521435797214508,
+    0.32959961891174316,
+    0.45195990800857544
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/fauna.py",
+  "license": "original",
+  "status": "REQUIRES_VISUAL_REVIEW",
+  "limitations": "Study only. Check silhouettes, deformation, species details, ground contact and performance before scene use.",
+  "checks": "geometry, indices, weights, animation tracks and Blender import",
+  "geometry_sha256": "0e4dfc0521f03f2bb15e25f843b7d5f8efb5ab57d118c09a610e299a386e46bd"
+ },
+ {
+  "id": "ANM_050_Crab",
+  "name": "Crab",
+  "category": "Land and Water",
+  "path": "Animals/Land and Water/ANM_050_Crab.glb",
+  "format": "GLB",
+  "size": 524324,
+  "sha256": "7e17afee4287ece872ddfdc4bf225006f3efdfe5a02a8f6fedc865dc30d98ac6",
+  "vertices": 4017,
+  "triangles": 6904,
+  "materials": 8,
+  "textures": 2,
+  "bones": 11,
+  "clips": [
+   "Scuttle"
+  ],
+  "bounds": [
+   [
+    -0.25975301861763,
+    0.004223840311169624,
+    -0.22687216103076935
+   ],
+   [
+    0.25975301861763,
+    0.17241017520427704,
+    0.22687216103076935
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/fauna.py",
+  "license": "original",
+  "status": "REQUIRES_VISUAL_REVIEW",
+  "limitations": "Study only. Check silhouettes, deformation, species details, ground contact and performance before scene use.",
+  "checks": "geometry, indices, weights, animation tracks and Blender import",
+  "geometry_sha256": "6365517925fcb1d604c2834bb6d731a8956753c5e3506101a41a537b2b08b54b"
  }
 ]
