@@ -234,6 +234,122 @@
   "checks": "GLB bounds indices area UV normal duplicate material image Muse load weights and 17 poses"
  },
  {
+  "id": "CLO_016_Tee",
+  "name": "CLO 016 Tee",
+  "category": "Modern",
+  "path": "Clothing/Modern/CLO_016_Tee.glb",
+  "format": "GLB",
+  "size": 216356,
+  "sha256": "d1df5c395115b94df27717a92a47ffa8eab358820269fba855603c3bcd537c73",
+  "vertices": 2450,
+  "triangles": 4908,
+  "materials": 1,
+  "textures": 1,
+  "bones": 20,
+  "clips": [
+   "Observe",
+   "Walk"
+  ],
+  "bounds": [
+   [
+    -0.30999207496643066,
+    0.9182099103927612,
+    -0.10856851935386658
+   ],
+   [
+    0.3106524646282196,
+    1.4724987745285034,
+    0.19040223956108093
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/wardrobe.py",
+  "license": "CC0 inputs, original additions",
+  "status": "REQUIRES_VISUAL_REVIEW",
+  "preview": "Previews/Clothing.jpg",
+  "limitations": "Body-specific fit. Match IND_001 for veshti and AME_001 for tee and trousers. Use body masking.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load weights and 17 poses"
+ },
+ {
+  "id": "CLO_022_Trousers",
+  "name": "CLO 022 Trousers",
+  "category": "Modern",
+  "path": "Clothing/Modern/CLO_022_Trousers.glb",
+  "format": "GLB",
+  "size": 181696,
+  "sha256": "5e19a0c3de699401c5ee932292240cddcc3d13b250667b0d64c1cedc4f50611e",
+  "vertices": 2020,
+  "triangles": 4044,
+  "materials": 1,
+  "textures": 1,
+  "bones": 20,
+  "clips": [
+   "Walk"
+  ],
+  "bounds": [
+   [
+    -0.22977258265018463,
+    0.06937423348426819,
+    -0.10736273974180222
+   ],
+   [
+    0.22977258265018463,
+    0.9702154397964478,
+    0.1666775494813919
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/wardrobe.py",
+  "license": "CC0 inputs, original additions",
+  "status": "REQUIRES_VISUAL_REVIEW",
+  "preview": "Previews/Clothing.jpg",
+  "limitations": "Body-specific fit. Match IND_001 for veshti and AME_001 for tee and trousers. Use body masking.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load weights and 17 poses"
+ },
+ {
+  "id": "CLO_001_Veshti",
+  "name": "CLO 001 Veshti",
+  "category": "Traditional Indian",
+  "path": "Clothing/Traditional Indian/CLO_001_Veshti.glb",
+  "format": "GLB",
+  "size": 1227980,
+  "sha256": "bc598679c1ff4d7de94eed129e16402928e4aef19f9cb77e91b2e0e2cff88a59",
+  "vertices": 17802,
+  "triangles": 35568,
+  "materials": 2,
+  "textures": 1,
+  "bones": 20,
+  "clips": [],
+  "bounds": [
+   [
+    -0.2553997337818146,
+    0.1979999989271164,
+    -0.13975544273853302
+   ],
+   [
+    0.2553809881210327,
+    1.014042615890503,
+    0.1940629482269287
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/wardrobe.py",
+  "license": "CC0 inputs, original additions",
+  "status": "REQUIRES_VISUAL_REVIEW",
+  "preview": "Previews/Clothing.jpg",
+  "limitations": "Body-specific fit. Match IND_001 for veshti and AME_001 for tee and trousers. Use body masking.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load weights and 17 poses"
+ },
+ {
   "id": "OBJ_001_Espresso",
   "name": "OBJ 001 Espresso",
   "category": "Everyday Objects",
@@ -3939,15 +4055,16 @@
   "category": "American",
   "path": "Humans/American/HUM_AME_001.glb",
   "format": "GLB",
-  "size": 1354048,
-  "sha256": "2796b54efc19ceafd76c2bb6dd573f86f016beed9ce427d86e3019fac8387e46",
+  "size": 1382112,
+  "sha256": "267c0ff7510a02dffb211c997d560ffece02da06332186f88a4df233260eafd9",
   "vertices": 19272,
   "triangles": 38058,
   "materials": 7,
   "textures": 2,
   "bones": 20,
   "clips": [
-   "Observe"
+   "Observe",
+   "Walk"
   ],
   "bounds": [
    [
@@ -3969,7 +4086,7 @@
   "license": "CC0 inputs, original additions",
   "status": "REQUIRES_VISUAL_REVIEW",
   "preview": "Previews/People.jpg",
-  "limitations": "Observe only. Inspect hair, neck, cuffs and joint weighting before use.",
+  "limitations": "Inspect hair, neck, cuffs and joint weighting before use.",
   "checks": "GLB bounds indices area UV normal duplicate material image Muse load weights and 17 poses"
  },
  {
@@ -3978,15 +4095,16 @@
   "category": "American",
   "path": "Humans/American/HUM_AME_002.glb",
   "format": "GLB",
-  "size": 1311368,
-  "sha256": "f61638e7572e75adc30a2b5cee87e3cafe46877b9aa4fe3cb6786663baca909b",
+  "size": 1339420,
+  "sha256": "dbfebcb674d07d989e8e80b5c1b4e3871a7e694b60600568db2c68e000a351ca",
   "vertices": 18658,
   "triangles": 36834,
   "materials": 7,
   "textures": 2,
   "bones": 20,
   "clips": [
-   "Observe"
+   "Observe",
+   "Walk"
   ],
   "bounds": [
    [
@@ -4008,7 +4126,7 @@
   "license": "CC0 inputs, original additions",
   "status": "REQUIRES_VISUAL_REVIEW",
   "preview": "Previews/People.jpg",
-  "limitations": "Observe only. Inspect hair, neck, cuffs and joint weighting before use.",
+  "limitations": "Inspect hair, neck, cuffs and joint weighting before use.",
   "checks": "GLB bounds indices area UV normal duplicate material image Muse load weights and 17 poses"
  },
  {
@@ -4018,7 +4136,7 @@
   "path": "Humans/Indian/HUM_IND_001.glb",
   "format": "GLB",
   "size": 1851912,
-  "sha256": "994511ed245f4701c834b94320b3eab14f8d158b39b144b655298eff8845c9ab",
+  "sha256": "87ac20eccd6433e8866eb6e64d7583391fd1ac12295e60cce20651c0b2e48a85",
   "vertices": 26626,
   "triangles": 50444,
   "materials": 9,
@@ -4047,7 +4165,7 @@
   "license": "CC0 inputs, original additions",
   "status": "REQUIRES_VISUAL_REVIEW",
   "preview": "Previews/People.jpg",
-  "limitations": "Observe only. Inspect hair, neck, cuffs and joint weighting before use.",
+  "limitations": "Inspect hair, neck, cuffs and joint weighting before use.",
   "checks": "GLB bounds indices area UV normal duplicate material image Muse load weights and 17 poses"
  },
  {
@@ -4056,15 +4174,16 @@
   "category": "Indian",
   "path": "Humans/Indian/HUM_IND_002.glb",
   "format": "GLB",
-  "size": 1353892,
-  "sha256": "046b09273d16bd38a761177cfaab5da2e4e741eda3b28927beb79c287c1c663b",
+  "size": 1381956,
+  "sha256": "a028631bfb002b7ea063f3521d0022ff54ec086f55ee13147b1a3045f512c365",
   "vertices": 19268,
   "triangles": 38064,
   "materials": 7,
   "textures": 2,
   "bones": 20,
   "clips": [
-   "Observe"
+   "Observe",
+   "Walk"
   ],
   "bounds": [
    [
@@ -4086,7 +4205,7 @@
   "license": "CC0 inputs, original additions",
   "status": "REQUIRES_VISUAL_REVIEW",
   "preview": "Previews/People.jpg",
-  "limitations": "Observe only. Inspect hair, neck, cuffs and joint weighting before use.",
+  "limitations": "Inspect hair, neck, cuffs and joint weighting before use.",
   "checks": "GLB bounds indices area UV normal duplicate material image Muse load weights and 17 poses"
  },
  {

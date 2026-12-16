@@ -32,6 +32,8 @@ def character(region,num,gender,age,mix,height,tone,shirt,wrap):
    distances.append(np.linalg.norm(p-start-np.clip(((p-start)@t)/max(t@t,1e-8),0,1)[:,None]*t,axis=1))
   a=np.stack(distances,1);a[:,0]=10;a[p[:,1]>center('neck')[1]+.035,5]=0
   j=np.argsort(a)[:,:4];w=np.exp(-np.take_along_axis(a,j,1)*65)
+  for side,ankle in [(1,11),(-1,18)]:
+   select=(p[:,1]<.067)&(p[:,0]*side>0);j[select]=[ankle,0,0,0];w[select]=[1,0,0,0]
   return j,w/w.sum(1)[:,None]
  model=Model();model.rig(bones)
  def part(p,f,m):model.part(p,f,m,p[:,:2]*5,skin)
@@ -74,6 +76,8 @@ def character(region,num,gender,age,mix,height,tone,shirt,wrap):
  if gender=='female':ell(pivot+[0,.033,-.079],[.071,.071,.064],hair)
  t=np.linspace(0,4,49);q=np.sin(t*np.pi/2);o=q*0
  model.clip('Observe',t,{3:np.c_[q*1.7,o,o],4:np.c_[o,6*q,o],5:np.c_[q*3,14*q,o],6:np.c_[o,o,-18+q],13:np.c_[o,o,18-q]})
+ from gait import walk
+ if not wrap:walk(model,bones)
  model.save('Humans/'+region+'/HUM_'+region[:3].upper()+'_%03d.glb'%num)
 character('Indian',1,'male',.37,[.25,.4,.35],1.72,'965b40','498583',True)
 character('American',1,'female',.1,[.43,.15,.42],1.66,'aa6b4c','bd5945',False)

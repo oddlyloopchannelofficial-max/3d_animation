@@ -25,22 +25,23 @@ for file in sorted(Path('.').rglob('*.glb')):
    if g.skins:
     assert read('JOINTS_0').max()<len(g.skins[0].joints) and np.allclose(read('WEIGHTS_0').sum(1),1)
  v=np.vstack(pts);bounds=np.array([v.min(0),v.max(0)]);extent=np.ptp(v,axis=0)
- assert extent.max()<300 and extent.min()>.0001 and abs(bounds[0,1])<.3 and small==0,(file,small,bounds)
+ assert extent.max()<300 and extent.min()>.0001 and (abs(bounds[0,1])<.3 or file.stem.startswith('CLO_')) and small==0,(file,small,bounds)
  sig=digest(v.tobytes());assert sig not in seen;seen.add(sig)
  if g.skins:
   s=SkinnedGLB(str(file))
   for clip in g.animations:
    poses=[np.vstack([a[0] for a in s.pose(clip.name,t)]) for t in np.linspace(0,s.animation_duration(clip.name),17)]
-   assert np.isfinite(poses).all() and np.allclose(poses[0],poses[-1],atol=1e-5) and np.max(np.abs(np.array(poses)-poses[0]))>.0001
+   assert np.isfinite(poses).all() and np.allclose(poses[0],poses[-1],atol=1e-5) and np.max(np.abs(np.array(poses)-poses[0]))>.0001,(file,clip.name)
  else:assert len(build_items(str(file)))>0
  cat=file.parent.name;human=cat in ('Indian','American')
  label=file.stem.split('_')[-1]
- rec=dict(id=file.stem,name=file.stem.replace('_',' '),category=cat,path=str(file),format='GLB',size=file.stat().st_size,sha256=digest(raw),vertices=len(v),triangles=nt,materials=len(g.materials),textures=len(g.images),bones=len(g.skins[0].joints) if g.skins else 0,clips=[c.name for c in g.animations],bounds=bounds.tolist(),units='m',up='Y',version=1,dependencies=[],source='HM08 + Tools/people.py' if human else 'Tools/land.py',license='CC0 inputs, original additions' if human else 'original',status='REQUIRES_VISUAL_REVIEW' if human else 'APPROVED_BACKGROUND',preview='Previews/People.jpg' if human else 'Previews/Relief.jpg',limitations='Observe only. Inspect hair, neck, cuffs and joint weighting before use.' if human else 'Open heightfield. Water and foliage are surface cues only. Use at landscape scale.',checks='GLB bounds indices area UV normal duplicate material image Muse load'+(' weights and 17 poses' if g.skins else ''))
+ rec=dict(id=file.stem,name=file.stem.replace('_',' '),category=cat,path=str(file),format='GLB',size=file.stat().st_size,sha256=digest(raw),vertices=len(v),triangles=nt,materials=len(g.materials),textures=len(g.images),bones=len(g.skins[0].joints) if g.skins else 0,clips=[c.name for c in g.animations],bounds=bounds.tolist(),units='m',up='Y',version=1,dependencies=[],source='HM08 + Tools/people.py' if human else 'Tools/land.py',license='CC0 inputs, original additions' if human else 'original',status='REQUIRES_VISUAL_REVIEW' if human else 'APPROVED_BACKGROUND',preview='Previews/People.jpg' if human else 'Previews/Relief.jpg',limitations='Inspect hair, neck, cuffs and joint weighting before use.' if human else 'Open heightfield. Water and foliage are surface cues only. Use at landscape scale.',checks='GLB bounds indices area UV normal duplicate material image Muse load'+(' weights and 17 poses' if g.skins else ''))
  if cat=='Marine':rec.update(source='Tools/reef.py',preview='Previews/Reef.jpg',limitations='Illustrative marine profiles. Swim in place, add path translation. Thin fin webs. No mouth rig.',status='APPROVED_WITH_LIMITATIONS')
  if cat=='Everyday Objects':rec.update(source='Tools/pottery.py',preview='Previews/Ceramics.jpg',limitations='Turned studio collection. Open seam and separate handle shells. Visual meshes only.',status='APPROVED_BACKGROUND')
  if cat=='Furniture':rec.update(source='Tools/joinery.py',preview='Previews/Furniture.jpg',limitations='Static furniture. Joined by material. Doors and drawers are fixed.',status='APPROVED_BACKGROUND')
  if cat=='Modern Houses':rec.update(source='Tools/homes.py',preview='Previews/Homes.jpg',limitations='Exterior only. Static doors and reflective opaque windows. Upper floors are shells.',status='APPROVED_BACKGROUND')
  if cat=='Trees and Plants':rec.update(source='Tools/grove.py',preview='Previews/Garden.jpg',limitations='Static landscape silhouettes. No wind rig. Leaf webs use reverse faces for Muse.',status='APPROVED_BACKGROUND')
+ if file.stem.startswith('CLO_'):rec.update(source='Tools/wardrobe.py',preview='Previews/Clothing.jpg',limitations='Body-specific fit. Match IND_001 for veshti and AME_001 for tee and trousers. Use body masking.',status='REQUIRES_VISUAL_REVIEW',license='CC0 inputs, original additions')
  records.append(rec)
 print(Counter(i['category'] for i in records))
 Path('asset_index.json').write_text(json.dumps(records,indent=1))
