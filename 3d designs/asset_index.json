@@ -23298,8 +23298,8 @@
   "category": "Fitted",
   "path": "Clothing/Fitted/CLO_003_Traditional_dhoti.glb",
   "format": "GLB",
-  "size": 763400,
-  "sha256": "5fc363873655c7c93ca0220efaa07a218824422d5759dd2e8f454d571bc3bb2c",
+  "size": 763412,
+  "sha256": "82fe3a2f4d560e1304edf5953d6bed09146bad9d2bca3c8b508a97f855247009",
   "vertices": 6804,
   "triangles": 12480,
   "materials": 4,
@@ -23311,27 +23311,28 @@
   ],
   "bounds": [
    [
-    -0.2755751609802246,
+    -0.30864417552948,
     0.11400000005960464,
-    -0.18246178328990936
+    -0.20800642669200897
    ],
    [
-    0.2763056457042694,
+    0.3094623386859894,
     1.0399999618530273,
-    0.21617285907268524
+    0.24643705785274506
    ]
   ],
   "units": "m",
   "up": "Y",
-  "version": 1,
+  "version": 2,
   "dependencies": [],
   "source": "Tools/tailor.py",
   "license": "CC0 inputs, original tailoring",
   "status": "REQUIRES_VISUAL_REVIEW",
   "limitations": "Host specific. Hide covered body and default clothes. Cloth simulation and intersections require review.",
   "checks": "geometry, indices, weights, animation tracks and Blender import",
-  "geometry_sha256": "0478995b038e3adbf8828742e8ed7967c9b84703a9a853353f9fe5ae601c8203",
-  "host": "HUM_IND_013"
+  "geometry_sha256": "a799224c1fc81078d430db736bf0d232e8b9a194fe2c461eadc0362a2fbdc168",
+  "host": "HUM_IND_013",
+  "refinement": "Tools/refine.py"
  },
  {
   "id": "CLO_004_Lungi",
@@ -23380,8 +23381,8 @@
   "category": "Fitted",
   "path": "Clothing/Fitted/CLO_005_Shoulder_towel.glb",
   "format": "GLB",
-  "size": 504948,
-  "sha256": "713c88224ad73d2825b9b8318b70a3e09cb28bd3d9dba5ee22c43aeb1deadaec",
+  "size": 504964,
+  "sha256": "246316d4c408c7b7b8fd10074b05c662819bfd2a3c256f4ea216756d6c27a943",
   "vertices": 3645,
   "triangles": 6840,
   "materials": 4,
@@ -23395,25 +23396,26 @@
    [
     0.07134471833705902,
     0.7999987602233887,
-    -0.14348265528678894
+    -0.16542242467403412
    ],
    [
     0.19865527749061584,
     1.4341870546340942,
-    0.19896002113819122
+    0.22088851034641266
    ]
   ],
   "units": "m",
   "up": "Y",
-  "version": 1,
+  "version": 2,
   "dependencies": [],
   "source": "Tools/tailor.py",
   "license": "CC0 inputs, original tailoring",
   "status": "REQUIRES_VISUAL_REVIEW",
   "limitations": "Host specific. Hide covered body and default clothes. Cloth simulation and intersections require review.",
   "checks": "geometry, indices, weights, animation tracks and Blender import",
-  "geometry_sha256": "a976e126025eb754f073763b937e6ed7e1443ff7157c857375a5148594ae4d73",
-  "host": "HUM_IND_003"
+  "geometry_sha256": "1613d6f57f301ab42ffb1f18550ad2d4df7358305f91fe48760e9faf851eed84",
+  "host": "HUM_IND_003",
+  "refinement": "Tools/refine.py"
  },
  {
   "id": "CLO_006_Sleeveless_farmer_vest",
@@ -23421,8 +23423,8 @@
   "category": "Fitted",
   "path": "Clothing/Fitted/CLO_006_Sleeveless_farmer_vest.glb",
   "format": "GLB",
-  "size": 434452,
-  "sha256": "a03417ec088d065aba80a2d8b644f6544e864632d9ad5ee23021165554f91eda",
+  "size": 434468,
+  "sha256": "073d743a102a893c797af57332540a5a4c90f86533e6a48ffa1657850946aad5",
   "vertices": 1956,
   "triangles": 3920,
   "materials": 4,
@@ -23434,27 +23436,28 @@
   ],
   "bounds": [
    [
-    -0.20658333599567413,
+    -0.18908371031284332,
     0.9379022717475891,
     -0.11230164021253586
    ],
    [
-    0.20658333599567413,
+    0.18908371031284332,
     1.418816089630127,
     0.15630795061588287
    ]
   ],
   "units": "m",
   "up": "Y",
-  "version": 1,
+  "version": 2,
   "dependencies": [],
   "source": "Tools/tailor.py",
   "license": "CC0 inputs, original tailoring",
   "status": "REQUIRES_VISUAL_REVIEW",
   "limitations": "Host specific. Hide covered body and default clothes. Cloth simulation and intersections require review.",
   "checks": "geometry, indices, weights, animation tracks and Blender import",
-  "geometry_sha256": "3298735f8c70dafcefc28d70b98feba5157c6a087c7a98354df1cc47076c07c2",
-  "host": "HUM_IND_003"
+  "geometry_sha256": "51b3e837df498281687d442a92d064229e0f49e47fdd905d466c55ce92c06d6e",
+  "host": "HUM_IND_003",
+  "refinement": "Tools/refine.py"
  },
  {
   "id": "CLO_009_Cotton_kurta",
@@ -23462,8 +23465,8 @@
   "category": "Fitted",
   "path": "Clothing/Fitted/CLO_009_Cotton_kurta.glb",
   "format": "GLB",
-  "size": 783176,
-  "sha256": "9d9f0cbcfb1150ae05c8d64ae143ed928db3c58f5781dbc9dd7973c5adeb1393",
+  "size": 783188,
+  "sha256": "aa5ffbacf730d31f6b84c68936e14187658fb490f5fd6764210b325249fa8a3e",
   "vertices": 7665,
   "triangles": 14376,
   "materials": 4,
@@ -23477,7 +23480,7 @@
    [
     -0.5198144912719727,
     0.7200000286102295,
-    -0.17139136791229248
+    -0.17910397052764893
    ],
    [
     0.5198144912719727,
@@ -23487,15 +23490,16 @@
   ],
   "units": "m",
   "up": "Y",
-  "version": 1,
+  "version": 2,
   "dependencies": [],
   "source": "Tools/tailor.py",
   "license": "CC0 inputs, original tailoring",
   "status": "REQUIRES_VISUAL_REVIEW",
   "limitations": "Host specific. Hide covered body and default clothes. Cloth simulation and intersections require review.",
   "checks": "geometry, indices, weights, animation tracks and Blender import",
-  "geometry_sha256": "b3f78c41e71b3ebea0a6581c5e3e750e1aa3d4dd155c5155616149561bb795f6",
-  "host": "HUM_IND_013"
+  "geometry_sha256": "3186ee1ebea687926d03c4254fb48dbbc73cdb39357bf8ddb2bf625ebeb9404b",
+  "host": "HUM_IND_013",
+  "refinement": "Tools/refine.py"
  },
  {
   "id": "CLO_010_Traditional_kurta_set",
@@ -23503,8 +23507,8 @@
   "category": "Fitted",
   "path": "Clothing/Fitted/CLO_010_Traditional_kurta_set.glb",
   "format": "GLB",
-  "size": 933192,
-  "sha256": "393258079dbfca9eed19501405348f14c6b434a509d428d48acb03b7ee46aa4a",
+  "size": 933208,
+  "sha256": "97ee3e3e0d3f9f2cbcfe5d41f2e722868dc6a967dc08e23b76a6bff9297f2b46",
   "vertices": 9673,
   "triangles": 18396,
   "materials": 4,
@@ -23518,7 +23522,7 @@
    [
     -0.5202376246452332,
     0.11331845819950104,
-    -0.17151020467281342
+    -0.17922815680503845
    ],
    [
     0.5202376246452332,
@@ -23528,15 +23532,16 @@
   ],
   "units": "m",
   "up": "Y",
-  "version": 1,
+  "version": 2,
   "dependencies": [],
   "source": "Tools/tailor.py",
   "license": "CC0 inputs, original tailoring",
   "status": "REQUIRES_VISUAL_REVIEW",
   "limitations": "Host specific. Hide covered body and default clothes. Cloth simulation and intersections require review.",
   "checks": "geometry, indices, weights, animation tracks and Blender import",
-  "geometry_sha256": "a83750c01594f66c63a4cc4d7ead6cdca3e98e67d1c6e432fb83a6900ead7594",
-  "host": "HUM_IND_013"
+  "geometry_sha256": "b1234414f3b74575e398eb62e1869c8d52f53ef30db7697ecc9dc37187c0a5fb",
+  "host": "HUM_IND_013",
+  "refinement": "Tools/refine.py"
  },
  {
   "id": "CLO_011_Saree",
@@ -23585,8 +23590,8 @@
   "category": "Fitted",
   "path": "Clothing/Fitted/CLO_012_Saree_blouse.glb",
   "format": "GLB",
-  "size": 386016,
-  "sha256": "551f34c618a8049968c0f79146e57f0f692d45c40e71de54ff9f673f65ca8221",
+  "size": 386028,
+  "sha256": "5d5c180ae96fc73f45e090b151f27daddc1b4cd02a68557760d5da3e9e1b5696",
   "vertices": 1838,
   "triangles": 3684,
   "materials": 4,
@@ -23599,7 +23604,7 @@
   "bounds": [
    [
     -0.30807873606681824,
-    1.0937631130218506,
+    1.0959999561309814,
     -0.11393234878778458
    ],
    [
@@ -23610,15 +23615,16 @@
   ],
   "units": "m",
   "up": "Y",
-  "version": 1,
+  "version": 2,
   "dependencies": [],
   "source": "Tools/tailor.py",
   "license": "CC0 inputs, original tailoring",
   "status": "REQUIRES_VISUAL_REVIEW",
   "limitations": "Host specific. Hide covered body and default clothes. Cloth simulation and intersections require review.",
   "checks": "geometry, indices, weights, animation tracks and Blender import",
-  "geometry_sha256": "831da9e6ca2ff251556a4bb48377a4f9bd4158455914ff04cfefa4e7ff9f1728",
-  "host": "HUM_IND_003"
+  "geometry_sha256": "7b84d5e59b6eacfb0f254214b1d5a68f1ac954be2b9778ca9022bceb1109549b",
+  "host": "HUM_IND_003",
+  "refinement": "Tools/refine.py"
  },
  {
   "id": "CLO_013_Traditional_cotton_saree_set",
@@ -23708,8 +23714,8 @@
   "category": "Fitted",
   "path": "Clothing/Fitted/CLO_015_Traditional_shawl.glb",
   "format": "GLB",
-  "size": 525992,
-  "sha256": "54988a0776aebeb68e3ae87da9180da8f5c7170a0b519c2f819d54e4c969d74f",
+  "size": 526008,
+  "sha256": "3441bd3d167dfc391816ed36da3a25d8070ea9939fc49b5e20f0df21d21a622d",
   "vertices": 3645,
   "triangles": 6840,
   "materials": 4,
@@ -23721,27 +23727,28 @@
   ],
   "bounds": [
    [
-    -0.012000000104308128,
-    0.7999987602233887,
+    -0.017880000174045563,
+    0.7319987416267395,
     -0.14348265528678894
    ],
    [
-    0.28200000524520874,
+    0.4201800227165222,
     1.4341870546340942,
     0.19896002113819122
    ]
   ],
   "units": "m",
   "up": "Y",
-  "version": 1,
+  "version": 2,
   "dependencies": [],
   "source": "Tools/tailor.py",
   "license": "CC0 inputs, original tailoring",
   "status": "REQUIRES_VISUAL_REVIEW",
   "limitations": "Host specific. Hide covered body and default clothes. Cloth simulation and intersections require review.",
   "checks": "geometry, indices, weights, animation tracks and Blender import",
-  "geometry_sha256": "74e40cf9e690e0164d8bc8adf48bce9cccaf6dde2fea649a22703b55cb548ea1",
-  "host": "HUM_IND_003"
+  "geometry_sha256": "f786357a364b70b743ffeb8a9beebe6220db7440cc4ce72a87654eb3bb7e585e",
+  "host": "HUM_IND_003",
+  "refinement": "Tools/refine.py"
  },
  {
   "id": "CLO_017_Polo_T-shirt",
@@ -23872,8 +23879,8 @@
   "category": "Fitted",
   "path": "Clothing/Fitted/CLO_023_Denim_overalls.glb",
   "format": "GLB",
-  "size": 504752,
-  "sha256": "2f6472717774c8b039c0ccfba552c57d583ae7d605a54e933edbab78a44ae89a",
+  "size": 504768,
+  "sha256": "431b9c8f9566de71ad2e22a68b391b38883ca9458f7336c4bcc6fc3da08b9eae",
   "vertices": 4100,
   "triangles": 8124,
   "materials": 4,
@@ -23897,15 +23904,16 @@
   ],
   "units": "m",
   "up": "Y",
-  "version": 1,
+  "version": 2,
   "dependencies": [],
   "source": "Tools/tailor.py",
   "license": "CC0 inputs, original tailoring",
   "status": "REQUIRES_VISUAL_REVIEW",
   "limitations": "Host specific. Hide covered body and default clothes. Cloth simulation and intersections require review.",
   "checks": "geometry, indices, weights, animation tracks and Blender import",
-  "geometry_sha256": "557fa58f14c44791fd7df0ec3c4333940c4fbac64ebc51cbf2a1a84f789cb58d",
-  "host": "HUM_IND_003"
+  "geometry_sha256": "f347094397a5d8c8b713c88c2eedfdb32e302bf7889cd6944373b01833a14c90",
+  "host": "HUM_IND_003",
+  "refinement": "Tools/refine.py"
  },
  {
   "id": "CLO_027_Mechanic_coveralls",
@@ -24159,8 +24167,8 @@
   "category": "Fitted",
   "path": "Clothing/Fitted/CLO_034_Historical_Egyptian_linen_kilt.glb",
   "format": "GLB",
-  "size": 728956,
-  "sha256": "977c70d2862087338fecdf17e8cf69a2453024529d3c645adf4e879afa7cd9d0",
+  "size": 728972,
+  "sha256": "f9aed7d1a312dbd9ec49e62d8a2a438a8a11af5f844d08e9ff4fb3ab9d9d0f31",
   "vertices": 6804,
   "triangles": 12480,
   "materials": 4,
@@ -24172,27 +24180,28 @@
   ],
   "bounds": [
    [
-    -0.2786136865615845,
+    -0.30831286311149597,
     0.4259999990463257,
-    -0.18230536580085754
+    -0.2078281193971634
    ],
    [
-    0.2794245481491089,
+    0.30913013219833374,
     1.0399999618530273,
-    0.21601668000221252
+    0.24625901877880096
    ]
   ],
   "units": "m",
   "up": "Y",
-  "version": 1,
+  "version": 2,
   "dependencies": [],
   "source": "Tools/tailor.py",
   "license": "CC0 inputs, original tailoring",
   "status": "REQUIRES_VISUAL_REVIEW",
   "limitations": "Host specific. Hide covered body and default clothes. Cloth simulation and intersections require review.",
   "checks": "geometry, indices, weights, animation tracks and Blender import",
-  "geometry_sha256": "de767ef2f838331683f437201b40cd9c8ea8bb97bd54cf87a9b665fed43d0d56",
-  "host": "HUM_IND_003"
+  "geometry_sha256": "217b19ed86c987a6239bc1057a39431abfdab6d0310f8193609ed209d5b0fc90",
+  "host": "HUM_IND_003",
+  "refinement": "Tools/refine.py"
  },
  {
   "id": "CLO_035_Historical_Egyptian_tunic",
@@ -24282,8 +24291,8 @@
   "category": "Fitted",
   "path": "Clothing/Fitted/CLO_037_Historical_British_waistcoat.glb",
   "format": "GLB",
-  "size": 465612,
-  "sha256": "8ba1d57501967bc08968fe5607fc8a5960bb92438f092e97eab2c7360ab58c0e",
+  "size": 465632,
+  "sha256": "e08214f2ed73bce4e94a707577c88a24953f384e84c73a429b176aa7561b3347",
   "vertices": 3435,
   "triangles": 6480,
   "materials": 4,
@@ -24295,27 +24304,28 @@
   ],
   "bounds": [
    [
-    -0.2049468755722046,
+    -0.18453410267829895,
     0.9379022717475891,
     -0.12072698026895523
    ],
    [
-    0.2049468755722046,
+    0.18453410267829895,
     1.418816089630127,
     0.17039737105369568
    ]
   ],
   "units": "m",
   "up": "Y",
-  "version": 1,
+  "version": 2,
   "dependencies": [],
   "source": "Tools/tailor.py",
   "license": "CC0 inputs, original tailoring",
   "status": "REQUIRES_VISUAL_REVIEW",
   "limitations": "Host specific. Hide covered body and default clothes. Cloth simulation and intersections require review.",
   "checks": "geometry, indices, weights, animation tracks and Blender import",
-  "geometry_sha256": "03f0966b9f530045932529f2ea8a0a84894741fcadff7db0be131f57406f52a7",
-  "host": "HUM_IND_003"
+  "geometry_sha256": "1268fe6bc230e14e3ac68d4cf89b7f60a8aa6d480ae608f973a991d17090e4f6",
+  "host": "HUM_IND_003",
+  "refinement": "Tools/refine.py"
  },
  {
   "id": "CLO_038_Historical_British_worker_trousers",
