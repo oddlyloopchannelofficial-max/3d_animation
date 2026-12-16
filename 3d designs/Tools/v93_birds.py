@@ -151,24 +151,24 @@ def fly(key):
  oval(m,[0,Y,Z],[H,H,H*1.09],2,2)
  if name=='Owl':
   for side in (-1,1):
-   oval(m,[side*.47*H,Y,Z+.73*H],[.52*H,.65*H,.23*H],0,2)
-   for a,d,material in [(.31,.91,5),(.218,1.06,4),(.063,1.25,6)]:oval(m,[side*.46*H,Y+.12*H,Z+d*H],[a*H]*3,material,2)
+   oval(m,[side*.47*H,Y,Z+.73*H],[.49*H,.61*H,.209*H],0,2)
+   for a,d,material in [(.287,.91,5),(.194,1.06,4),(.037,1.24,6)]:oval(m,[side*.429*H,Y+.12*H,Z+d*H],[a*H]*3,material,2)
  if name in ('Eagle','Hawk','Falcon','Kestrel','Kite'):
   for side in (-1,1):
    cord(m,[[side*.64*H,Y+.41*H,Z+.71*H],[side*.92*H,Y+.42*H,Z+.29*H],[side*.82*H,Y+.43*H,Z-.3*H]],[.088*H,.128*H,.04*H],2,2)
  if name=='Sparrow':
   oval(m,[0,Y-.58*H,Z+.44*H],[.7*H,.66*H,.52*H],4,2)
  if name=='Parrot':
-  oval(m,[0,Y-.32*H,Z+H],[.37*H,.27*H,.4*H],3,2)
+  oval(m,[0,Y-.32*H,Z+H],[.23*H,.155*H,.28*H],3,2)
 
- thick=.65 if name in ['Toucan','Puffin','Pelican'] else .4 if hook else .22
- sweep(m,[[0,Y-H*(.08+(.59 if hook else .23 if name in ['Ibis','Hoopoe'] else .04)*q**3),Z+H*.77+B*q,H*thick*(1-q**1.7+.03),H*thick*(1-q**2+.03)] for q in np.linspace(0,1,9)],3,2)
+ thick=.37 if name in ("Goose","Swan") else .65 if name in ['Toucan','Puffin','Pelican'] else .4 if hook else .22
+ sweep(m,[[0,Y-H*(.08+(.59 if hook else .23 if name in ['Ibis','Hoopoe'] else .04)*q**3),Z+H*.77+B*q,H*thick*(1-(.51 if name in ("Goose","Swan") else 1)*q**1.7+.03),H*thick*(1-q**2+.03)] for q in np.linspace(0,1,9)],3,2)
  for s in [-1,1]:
   for rad,dx,dy,col in [] if name=="Owl" else [(.211,.918,.14,5),(.177,1.012,.15,4),(.044,1.171,.20,6)]:oval(m,[s*H*dx,Y+H*dy,Z+.283*H],[rad*H]*3,col,2)
   if not ground and not big:
    cord(m,[[s*r*.36,h-.61*r,-.12*L],[s*r*.46,h-.72*r,-.29*L],[s*r*.53,h-.59*r,-.45*L]],[r*.107,r*.068,r*.031],3,0)
   if name in ['Swan','Goose','Flamingo','Stork','Heron','Crane','Pelican','Ibis']:
-   oval(m,[s*.641*H,Y-.025*H,Z+.724*H],[.118*H,.127*H,.32*H],4 if name in ['Swan','Flamingo'] else 3,2)
+   oval(m,[s*.158*H,Y+.053*H,Z+.975*H],[.059*H,.071*H,.112*H],4,2)
   if ground:
    leg=.16*L if not peng else .05
    cord(m,[[s*r*.48,h,0],[s*r*.62,.62*h,leg*.38],[s*r*.72,.31*h,-leg*.36],[s*r*.75,.035*r,leg*.16]], [r*.29,r*.17,r*.059,r*.066],3,0)

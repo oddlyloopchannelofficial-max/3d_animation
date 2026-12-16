@@ -26,6 +26,9 @@ for f in sorted(glob.glob(sys.argv[-1]+'/*.glb')):
    center.y=min(p[1] for p in o.bound_box)+l*.185
    center.z=.77*h if ground else .046*l
    scale=.58*l
+   arm=next(rg for rg in S.objects if rg.type=="ARMATURE")
+   if "Skull" in arm.pose.bones:
+    center=arm.matrix_world@arm.pose.bones["Skull"].head;center.y-=.062*l;scale=max(.57*l,.205*span)
   if n==3:
    for slot,mat in zip(o.material_slots,original):slot.material=mat
    rig=next(r for r in S.objects if r.type=='ARMATURE')
