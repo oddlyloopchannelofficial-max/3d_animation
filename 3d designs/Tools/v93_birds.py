@@ -66,7 +66,7 @@ def bird(i,spec):
    plume(start,tip,C*(.161 if k<12 else .117),2 if k>=13 else 1,True)
   for k in range(12):
    u=.13+.059*k
-   plume([side*w*u,r*.29*sin(pi*u)-.24*r*u+.068*C,.37*C-S*u*u],[side*w*(u+.071),r*.29*sin(pi*u)-.24*r*u+.071*C,-.25*C-S*u*u],.085*C,2 if i==5 and k in (5,7) else 1,True)
+   plume([side*w*u,r*.29*sin(pi*u)-.24*r*u+.103*C,.37*C-S*u*u],[side*w*(u+.071),r*.29*sin(pi*u)-.24*r*u+.071*C,-.25*C-S*u*u],.085*C,2 if i==5 and k in (5,7) else 1,True)
   a,b=np.meshgrid(np.linspace(0,1,10),np.linspace(.025,1,25))
   v,f=grid(np.stack([side*w*b,r*.29*sin(pi*b)-.24*r*b+C*.13*sin(pi*a),C*.46-S*b*b-a*C*(.72-.68*b**3)],2))
   for sign in [1,-1]:m.part(v+[0,.00045*sign,0],f if sign==1 else f[:,::-1],1,v[:,::2]/C,weights)
@@ -147,11 +147,28 @@ def fly(key):
  if peng:oval(m,[0,h,0],[r,.53*L,r],0,0)
  if big or ground:
   sweep(m,[[0,h,.22*L,.61*r,.64*r],[0,h+.34*(Y-h),Z+.12*L,.86*H,.81*H],[0,h+.72*(Y-h),Z-.04*L,.62*H,.66*H],[0,Y,Z,.93*H,.91*H]],2,1,1)
+ if name in ('Owl','Sparrow','Parrot'):H*=1.1
  oval(m,[0,Y,Z],[H,H,H*1.09],2,2)
+ if name=='Owl':
+  for side in (-1,1):
+   oval(m,[side*.47*H,Y,Z+.73*H],[.52*H,.65*H,.23*H],0,2)
+   for a,d,material in [(.31,.91,5),(.218,1.06,4),(.063,1.25,6)]:oval(m,[side*.46*H,Y+.12*H,Z+d*H],[a*H]*3,material,2)
+ if name in ('Eagle','Hawk','Falcon','Kestrel','Kite'):
+  for side in (-1,1):
+   cord(m,[[side*.64*H,Y+.41*H,Z+.71*H],[side*.92*H,Y+.42*H,Z+.29*H],[side*.82*H,Y+.43*H,Z-.3*H]],[.088*H,.128*H,.04*H],2,2)
+ if name=='Sparrow':
+  oval(m,[0,Y-.58*H,Z+.44*H],[.7*H,.66*H,.52*H],4,2)
+ if name=='Parrot':
+  oval(m,[0,Y-.32*H,Z+H],[.37*H,.27*H,.4*H],3,2)
+
  thick=.65 if name in ['Toucan','Puffin','Pelican'] else .4 if hook else .22
  sweep(m,[[0,Y-H*(.08+(.59 if hook else .23 if name in ['Ibis','Hoopoe'] else .04)*q**3),Z+H*.77+B*q,H*thick*(1-q**1.7+.03),H*thick*(1-q**2+.03)] for q in np.linspace(0,1,9)],3,2)
  for s in [-1,1]:
-  for rad,dx,dy,col in [(.23,.915,.14,5),(.174,.971,.15,4),(.045,1.116,.20,6)]:oval(m,[s*H*dx,Y+H*dy,Z+.283*H],[rad*H]*3,col,2)
+  for rad,dx,dy,col in [] if name=="Owl" else [(.211,.918,.14,5),(.177,1.012,.15,4),(.044,1.171,.20,6)]:oval(m,[s*H*dx,Y+H*dy,Z+.283*H],[rad*H]*3,col,2)
+  if not ground and not big:
+   cord(m,[[s*r*.36,h-.61*r,-.12*L],[s*r*.46,h-.72*r,-.29*L],[s*r*.53,h-.59*r,-.45*L]],[r*.107,r*.068,r*.031],3,0)
+  if name in ['Swan','Goose','Flamingo','Stork','Heron','Crane','Pelican','Ibis']:
+   oval(m,[s*.641*H,Y-.025*H,Z+.724*H],[.118*H,.127*H,.32*H],4 if name in ['Swan','Flamingo'] else 3,2)
   if ground:
    leg=.16*L if not peng else .05
    cord(m,[[s*r*.48,h,0],[s*r*.62,.62*h,leg*.38],[s*r*.72,.31*h,-leg*.36],[s*r*.75,.035*r,leg*.16]], [r*.29,r*.17,r*.059,r*.066],3,0)
@@ -168,6 +185,11 @@ def fly(key):
    return np.stack([s*W*u,h+r*.47*sin(u*pi)+.065*C*(1-v*v),C*(.14-(.93 if name in ['Swift','Swallow','Kite','Falcon'] else .48)*u**2+v*.42*(1.01-u**3)**.48)],2)
   surface(m,wing(u,v),1,skin,reverse=s==1)
   a,b=np.meshgrid(np.linspace(-1,1,7),np.linspace(0,1,16))
+  for k in range(14):
+   t=(k+1)/15
+   q=np.clip(.12+.71*t+.058*a*(.045+sin(pi*b)**.54)+.063*b,.004,.995)
+   p=wing(q,.36-b*1.12);p[:,:,1]+=(.023+.012*(1-a*a)+.001*k)*C
+   surface(m,p,4 if k>10 else 1,skin,reverse=s==1)
   for k in range(18):
    t=(k+1)/19;q=(.06+t*.72+b*(.03+.196*t)+.043*a*(.01+sin(pi*b)**.46))
    q=np.clip(q,.002,.999)
@@ -187,13 +209,13 @@ def fly(key):
  if name in ['Hoopoe','Cockatoo','Chicken','BlueJay','Cardinal','Waxwing','Peacock']:
   for k in range(6):cord(m,[[0,Y+.68*H,Z],[0,Y+H*(1.23+.33*sin(k*.6)),Z-H*k*.27]],[H*.137,H*.064],7 if name=='Chicken' else 5 if name=='Cockatoo' else 2,2)
  t=np.linspace(0,3,61);q=2*pi*t/3;o=q*0
- m.clip('Look',t,{1:np.c_[3*sin(q),8*sin(q),o],2:np.c_[6*sin(2*q),19*sin(q+.2),4*cos(q)]})
+ m.clip('Look',t,{1:np.c_[3*sin(q),8*sin(q),o],2:np.c_[6*sin(2*q),13*sin(q+.2)**3,4*cos(q)]})
  if not ground:
-  t=np.linspace(0,1/rate,33);q=t*rate*2*pi
+  t=np.linspace(0,1/rate,57);q=t*rate*2*pi
   for label,amp in [('Flight',1.),('Glide',.09)]:
    tracks={}
    for base,s in [(3,1),(6,-1)]:
-    for k,A in enumerate([33,16,18]):tracks[base+k]=np.c_[3*sin(q)*amp,s*5*cos(q)*amp,s*(A*sin(q-.61*k)*amp+[6,-3,-6][k])]
+    for k,A in enumerate([31,15,17]):tracks[base+k]=np.c_[(2+2*k)*sin(q)*amp,s*5*cos(q)*amp,s*(A*(.93*sin(q-.53*k)+.07*sin(2*q-.79*k))*amp+[6,-3,-6][k])]
    m.clip(label,t if label=='Flight' else t*rate*2.4,tracks)
  save93(m,i,name)
 

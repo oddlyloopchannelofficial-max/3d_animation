@@ -1,0 +1,103 @@
+{
+  "BRD_006_Pigeon": {
+    "Flight_Armature": {
+      "samples": 17,
+      "min_z": -0.20703817903995514,
+      "max_floor": -0.06124834716320038,
+      "loop_error": 0.0,
+      "max_travel": 0.2853136577623842
+    }
+  },
+  "BRD_007_Crow": {
+    "Flight_Armature": {
+      "samples": 17,
+      "min_z": -0.2645495533943176,
+      "max_floor": -0.07000000029802322,
+      "loop_error": 0.0,
+      "max_travel": 0.3679733802444362
+    },
+    "Glide_Armature": {
+      "samples": 17,
+      "min_z": -0.07000000029802322,
+      "max_floor": -0.07000000029802322,
+      "loop_error": 0.0,
+      "max_travel": 0.03550503796526753
+    },
+    "Look_Armature": {
+      "samples": 17,
+      "min_z": -0.07000000029802322,
+      "max_floor": -0.07000000029802322,
+      "loop_error": 0.0,
+      "max_travel": 0.045032104105237405
+    }
+  },
+  "BRD_008_Sparrow": {
+    "Flight_Armature": {
+      "samples": 17,
+      "min_z": -0.06251020729541779,
+      "max_floor": -0.026000000536441803,
+      "loop_error": 0.0,
+      "max_travel": 0.08695839554040544
+    },
+    "Glide_Armature": {
+      "samples": 17,
+      "min_z": -0.026000000536441803,
+      "max_floor": -0.026000000536441803,
+      "loop_error": 0.0,
+      "max_travel": 0.008379982406629823
+    },
+    "Look_Armature": {
+      "samples": 17,
+      "min_z": -0.026000000536441803,
+      "max_floor": -0.026000000536441803,
+      "loop_error": 0.0,
+      "max_travel": 0.013204090032428421
+    }
+  },
+  "BRD_009_Eagle": {
+    "Flight_Armature": {
+      "samples": 17,
+      "min_z": -0.5929931402206421,
+      "max_floor": -0.14000000059604645,
+      "loop_error": 0.0,
+      "max_travel": 0.8246344797788523
+    },
+    "Glide_Armature": {
+      "samples": 17,
+      "min_z": -0.14000000059604645,
+      "max_floor": -0.14000000059604645,
+      "loop_error": 0.0,
+      "max_travel": 0.07976088376453162
+    },
+    "Look_Armature": {
+      "samples": 17,
+      "min_z": -0.14000000059604645,
+      "max_floor": -0.14000000059604645,
+      "loop_error": 0.0,
+      "max_travel": 0.08720924508771469
+    }
+  },
+  "BRD_010_Hawk": {
+    "Flight_Armature": {
+      "samples": 17,
+      "min_z": -0.3223079442977905,
+      "max_floor": -0.07999999821186066,
+      "loop_error": 0.0,
+      "max_travel": 0.4481901402706839
+    },
+    "Glide_Armature": {
+      "samples": 17,
+      "min_z": -0.07999999821186066,
+      "max_floor": -0.07999999821186066,
+      "loop_error": 0.0,
+      "max_travel": 0.04337277721602688
+    },
+    "Look_Armature": {
+      "samples": 17,
+      "min_z": -0.07999999821186066,
+      "max_floor": -0.07999999821186066,
+      "loop_error": 0.0,
+      "max_travel": 0.043915549377169294
+    }
+  }
+}
