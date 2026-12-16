@@ -26916,5 +26916,405 @@
   "limitations": "Study only. Check silhouettes, deformation, species details, ground contact and performance before scene use.",
   "checks": "geometry, indices, weights, animation tracks and Blender import",
   "geometry_sha256": "3a64ea5485f77708a2e06b333c93fade41686ac2084d9fc5e72e08b506f791e8"
+ },
+ {
+  "id": "ANM_017_Rabbit",
+  "name": "Rabbit",
+  "category": "Land and Water",
+  "path": "Animals/Land and Water/ANM_017_Rabbit.glb",
+  "format": "GLB",
+  "size": 1113684,
+  "sha256": "5c4814cf07e1f5141e3940e67e43817ad6bd55b7b1801dbb2132defef2569d66",
+  "vertices": 12270,
+  "triangles": 22120,
+  "materials": 8,
+  "textures": 2,
+  "bones": 16,
+  "clips": [
+   "Look",
+   "Walk"
+  ],
+  "bounds": [
+   [
+    -0.10518966615200043,
+    2.2593992454744694e-08,
+    -0.1919582188129425
+   ],
+   [
+    0.10518966615200043,
+    0.3692600131034851,
+    0.30905112624168396
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/fauna.py",
+  "license": "original",
+  "status": "REQUIRES_VISUAL_REVIEW",
+  "limitations": "Study only. Check silhouettes, deformation, species details, ground contact and performance before scene use.",
+  "checks": "geometry, indices, weights, animation tracks and Blender import",
+  "geometry_sha256": "886c530390d9dcff1f5f7c8815738098aaf82b689b1b1dca1d6b7ddc438aa81e"
+ },
+ {
+  "id": "ANM_018_Camel",
+  "name": "Camel",
+  "category": "Land and Water",
+  "path": "Animals/Land and Water/ANM_018_Camel.glb",
+  "format": "GLB",
+  "size": 922184,
+  "sha256": "4f78b68dd105ac42dfe3c06cdf013d13d5685e5af0e24fa0cc11802e0c2c152d",
+  "vertices": 9553,
+  "triangles": 17368,
+  "materials": 8,
+  "textures": 2,
+  "bones": 16,
+  "clips": [
+   "Look",
+   "Walk"
+  ],
+  "bounds": [
+   [
+    -0.4588926136493683,
+    1.971839367342909e-07,
+    -1.3195894956588745
+   ],
+   [
+    0.4588926136493683,
+    2.649980068206787,
+    1.5771958827972412
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/fauna.py",
+  "license": "original",
+  "status": "REQUIRES_VISUAL_REVIEW",
+  "limitations": "Study only. Check silhouettes, deformation, species details, ground contact and performance before scene use.",
+  "checks": "geometry, indices, weights, animation tracks and Blender import",
+  "geometry_sha256": "8925c88dbafdaaf77bb06d2e3c6e20a92bb5287f4bd9494a1851160325aaea70"
+ },
+ {
+  "id": "ANM_019_Elephant",
+  "name": "Elephant",
+  "category": "Land and Water",
+  "path": "Animals/Land and Water/ANM_019_Elephant.glb",
+  "format": "GLB",
+  "size": 1128280,
+  "sha256": "14927d3288be8ac1f438a22939129bcf139cbc6302db36ec7bca0c264945bdcc",
+  "vertices": 12507,
+  "triangles": 22508,
+  "materials": 8,
+  "textures": 2,
+  "bones": 16,
+  "clips": [
+   "Look",
+   "Walk"
+  ],
+  "bounds": [
+   [
+    -1.137831211090088,
+    2.9885688945796574e-07,
+    -2.1541836261749268
+   ],
+   [
+    1.137831211090088,
+    3.7927799224853516,
+    3.4900753498077393
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/fauna.py",
+  "license": "original",
+  "status": "REQUIRES_VISUAL_REVIEW",
+  "limitations": "Study only. Check silhouettes, deformation, species details, ground contact and performance before scene use.",
+  "checks": "geometry, indices, weights, animation tracks and Blender import",
+  "geometry_sha256": "2e5b3f3e108e341048b8f307168412a27741eedd429ca36325580a8a1697f5fb"
+ },
+ {
+  "id": "ANM_020_Lion",
+  "name": "Lion",
+  "category": "Land and Water",
+  "path": "Animals/Land and Water/ANM_020_Lion.glb",
+  "format": "GLB",
+  "size": 1551244,
+  "sha256": "c900e8d95d2ced47c02ceb2a5d8229eb6e67006390c682eb9ce43ee5b7a07b36",
+  "vertices": 18364,
+  "triangles": 32704,
+  "materials": 8,
+  "textures": 2,
+  "bones": 16,
+  "clips": [
+   "Look",
+   "Walk"
+  ],
+  "bounds": [
+   [
+    -0.3740077018737793,
+    1.21185962598247e-07,
+    -1.2488881349563599
+   ],
+   [
+    0.3740077018737793,
+    1.4534950256347656,
+    1.3283376693725586
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/fauna.py",
+  "license": "original",
+  "status": "REQUIRES_VISUAL_REVIEW",
+  "limitations": "Study only. Check silhouettes, deformation, species details, ground contact and performance before scene use.",
+  "checks": "geometry, indices, weights, animation tracks and Blender import",
+  "geometry_sha256": "9a49f12421494fc0db9de86eb82ad20e8ebc07c0fcaa29dcdd0e02eb50e817de"
+ },
+ {
+  "id": "ANM_021_Tiger",
+  "name": "Tiger",
+  "category": "Land and Water",
+  "path": "Animals/Land and Water/ANM_021_Tiger.glb",
+  "format": "GLB",
+  "size": 1163436,
+  "sha256": "609f80a40280d0ab07e2ae829666b4cb313479bcea6001a364375059841c655f",
+  "vertices": 12930,
+  "triangles": 23200,
+  "materials": 8,
+  "textures": 2,
+  "bones": 16,
+  "clips": [
+   "Look",
+   "Walk"
+  ],
+  "bounds": [
+   [
+    -0.4207586646080017,
+    1.1502395835805146e-07,
+    -1.4027634859085083
+   ],
+   [
+    0.4207586646080017,
+    1.242226243019104,
+    1.4528471231460571
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/fauna.py",
+  "license": "original",
+  "status": "REQUIRES_VISUAL_REVIEW",
+  "limitations": "Study only. Check silhouettes, deformation, species details, ground contact and performance before scene use.",
+  "checks": "geometry, indices, weights, animation tracks and Blender import",
+  "geometry_sha256": "2d2e5e3743d5e67708af38d355a3f744612951a81de47710103b5123f60dbdcf"
+ },
+ {
+  "id": "ANM_022_Leopard",
+  "name": "Leopard",
+  "category": "Land and Water",
+  "path": "Animals/Land and Water/ANM_022_Leopard.glb",
+  "format": "GLB",
+  "size": 1169504,
+  "sha256": "ae2a6761af0fc810bab37c2de200f2d7860ba420ffe09fc2fd92642a3753d994",
+  "vertices": 12930,
+  "triangles": 23200,
+  "materials": 8,
+  "textures": 2,
+  "bones": 16,
+  "clips": [
+   "Look",
+   "Walk"
+  ],
+  "bounds": [
+   [
+    -0.23375482857227325,
+    7.70249712900295e-08,
+    -1.0128687620162964
+   ],
+   [
+    0.23375482857227325,
+    0.8593999743461609,
+    0.9517521262168884
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/fauna.py",
+  "license": "original",
+  "status": "REQUIRES_VISUAL_REVIEW",
+  "limitations": "Study only. Check silhouettes, deformation, species details, ground contact and performance before scene use.",
+  "checks": "geometry, indices, weights, animation tracks and Blender import",
+  "geometry_sha256": "105c8b74c077fdc6eaefa2614b8cedeaeda87b159929c0cf885c7199ea0172d8"
+ },
+ {
+  "id": "ANM_023_Cheetah",
+  "name": "Cheetah",
+  "category": "Land and Water",
+  "path": "Animals/Land and Water/ANM_023_Cheetah.glb",
+  "format": "GLB",
+  "size": 1174964,
+  "sha256": "aac98c29711a7139a0f2f8fb829dc106af7f7b9fd819de02e0f69cb524564b86",
+  "vertices": 12930,
+  "triangles": 23200,
+  "materials": 8,
+  "textures": 2,
+  "bones": 16,
+  "clips": [
+   "Look",
+   "Walk"
+  ],
+  "bounds": [
+   [
+    -0.19869159162044525,
+    8.524096983819618e-08,
+    -1.030937910079956
+   ],
+   [
+    0.19869159162044525,
+    0.9419400095939636,
+    0.908223569393158
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/fauna.py",
+  "license": "original",
+  "status": "REQUIRES_VISUAL_REVIEW",
+  "limitations": "Study only. Check silhouettes, deformation, species details, ground contact and performance before scene use.",
+  "checks": "geometry, indices, weights, animation tracks and Blender import",
+  "geometry_sha256": "4df48caaf7b47190b016d35d619fe22d186f9bbc6f6543e24a36cba897b54563"
+ },
+ {
+  "id": "ANM_024_Wolf",
+  "name": "Wolf",
+  "category": "Land and Water",
+  "path": "Animals/Land and Water/ANM_024_Wolf.glb",
+  "format": "GLB",
+  "size": 1106804,
+  "sha256": "4343b9084961d2329220b510dd45e9d224522f16b8dfc00800c7050b7216c0d2",
+  "vertices": 12270,
+  "triangles": 22120,
+  "materials": 8,
+  "textures": 2,
+  "bones": 16,
+  "clips": [
+   "Look",
+   "Walk"
+  ],
+  "bounds": [
+   [
+    -0.21037933230400085,
+    8.42139726842106e-08,
+    -0.7731985449790955
+   ],
+   [
+    0.21037933230400085,
+    0.9795600175857544,
+    0.854502260684967
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/fauna.py",
+  "license": "original",
+  "status": "REQUIRES_VISUAL_REVIEW",
+  "limitations": "Study only. Check silhouettes, deformation, species details, ground contact and performance before scene use.",
+  "checks": "geometry, indices, weights, animation tracks and Blender import",
+  "geometry_sha256": "7f24f919c6e1f7e07d866e584cec2d335fe634026487218c7ab060180e140aeb"
+ },
+ {
+  "id": "ANM_025_Fox",
+  "name": "Fox",
+  "category": "Land and Water",
+  "path": "Animals/Land and Water/ANM_025_Fox.glb",
+  "format": "GLB",
+  "size": 1108308,
+  "sha256": "a1525664b99881ae49c010dc63cd5d89fbd7ae8f3f7a894e712579452e876987",
+  "vertices": 12270,
+  "triangles": 22120,
+  "materials": 8,
+  "textures": 2,
+  "bones": 16,
+  "clips": [
+   "Look",
+   "Walk"
+  ],
+  "bounds": [
+   [
+    -0.11687741428613663,
+    4.21069863421053e-08,
+    -0.5371953845024109
+   ],
+   [
+    0.11687741428613663,
+    0.5284799933433533,
+    0.5130298733711243
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/fauna.py",
+  "license": "original",
+  "status": "REQUIRES_VISUAL_REVIEW",
+  "limitations": "Study only. Check silhouettes, deformation, species details, ground contact and performance before scene use.",
+  "checks": "geometry, indices, weights, animation tracks and Blender import",
+  "geometry_sha256": "83066f53326c87fe5ca71884055cb85e0f9ce9a3bf0bfd000ed0fe599da4a782"
+ },
+ {
+  "id": "ANM_026_Bear",
+  "name": "Bear",
+  "category": "Land and Water",
+  "path": "Animals/Land and Water/ANM_026_Bear.glb",
+  "format": "GLB",
+  "size": 1092968,
+  "sha256": "a7b95d6ae68c2c0406b5b903397d76f52887851dcaeb55b0774bdbdf2865b37a",
+  "vertices": 12270,
+  "triangles": 22120,
+  "materials": 8,
+  "textures": 2,
+  "bones": 16,
+  "clips": [
+   "Look",
+   "Walk"
+  ],
+  "bounds": [
+   [
+    -0.5259483456611633,
+    1.3042895830039924e-07,
+    -0.9230462908744812
+   ],
+   [
+    0.5259483456611633,
+    1.4227827787399292,
+    1.4130045175552368
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/fauna.py",
+  "license": "original",
+  "status": "REQUIRES_VISUAL_REVIEW",
+  "limitations": "Study only. Check silhouettes, deformation, species details, ground contact and performance before scene use.",
+  "checks": "geometry, indices, weights, animation tracks and Blender import",
+  "geometry_sha256": "4bf67f3bb34e57bcb667b4fc58239f458acfd409973da8b5e6682b7816459d7b"
  }
 ]
