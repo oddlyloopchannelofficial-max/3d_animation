@@ -25292,5 +25292,415 @@
   "limitations": "Study only. Check silhouettes, deformation, species details, ground contact and performance before scene use.",
   "checks": "geometry, indices, weights, animation tracks and Blender import",
   "geometry_sha256": "6b8995e7bed76d7c59bf9feb8be7b0cd404589b75bf1bd230a0ee39585e719ec"
+ },
+ {
+  "id": "BRD_021_Kingfisher",
+  "name": "Kingfisher",
+  "category": "Birds",
+  "path": "Birds/BRD_021_Kingfisher.glb",
+  "format": "GLB",
+  "size": 1092968,
+  "sha256": "f3fa30bc9eeab51001005a66bc7a02cf68ce3cdba5480c1c8ea7725eded094fc",
+  "vertices": 9731,
+  "triangles": 16356,
+  "materials": 10,
+  "textures": 4,
+  "bones": 9,
+  "clips": [
+   "Look",
+   "Flight",
+   "Glide"
+  ],
+  "bounds": [
+   [
+    -0.14000000059604645,
+    -0.03099999949336052,
+    -0.0758500024676323
+   ],
+   [
+    0.14000000059604645,
+    0.048459943383932114,
+    0.1199600026011467
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/aviary.py",
+  "license": "original",
+  "status": "REQUIRES_VISUAL_REVIEW",
+  "limitations": "Study only. Check silhouettes, deformation, species details, ground contact and performance before scene use.",
+  "checks": "geometry, indices, weights, animation tracks and Blender import",
+  "geometry_sha256": "6ad439dcb7766c90fa097794ebdd3d718875236e15daaede40aeb3ce2e671d76"
+ },
+ {
+  "id": "BRD_022_Pelican",
+  "name": "Pelican",
+  "category": "Birds",
+  "path": "Birds/BRD_022_Pelican.glb",
+  "format": "GLB",
+  "size": 1284100,
+  "sha256": "cb598510ecfefe44f6184edf18dcc97726026fdaac64eb521015ed94aa85efa3",
+  "vertices": 10570,
+  "triangles": 17852,
+  "materials": 10,
+  "textures": 4,
+  "bones": 9,
+  "clips": [
+   "Look",
+   "Flight",
+   "Glide"
+  ],
+  "bounds": [
+   [
+    -1.3650000095367432,
+    -0.20999999344348907,
+    -0.9361268877983093
+   ],
+   [
+    1.3650000095367432,
+    0.7267997860908508,
+    0.8032000064849854
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/aviary.py",
+  "license": "original",
+  "status": "REQUIRES_VISUAL_REVIEW",
+  "limitations": "Study only. Check silhouettes, deformation, species details, ground contact and performance before scene use.",
+  "checks": "geometry, indices, weights, animation tracks and Blender import",
+  "geometry_sha256": "b60d497b234f9ce69e065249fc8ddb982a6be2a1690559fd6f8bfafd8ab29d3a"
+ },
+ {
+  "id": "BRD_023_Hummingbird",
+  "name": "Hummingbird",
+  "category": "Birds",
+  "path": "Birds/BRD_023_Hummingbird.glb",
+  "format": "GLB",
+  "size": 1084908,
+  "sha256": "b4d1b8fd4aaba7aae05d7e99d6a2a681ac7eeeda6ffb64effee574fbc618d696",
+  "vertices": 9731,
+  "triangles": 16356,
+  "materials": 10,
+  "textures": 4,
+  "bones": 9,
+  "clips": [
+   "Look",
+   "Flight",
+   "Glide"
+  ],
+  "bounds": [
+   [
+    -0.05999999865889549,
+    -0.012000000104308128,
+    -0.05040000006556511
+   ],
+   [
+    0.05999999865889549,
+    0.017919979989528656,
+    0.05770000070333481
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/aviary.py",
+  "license": "original",
+  "status": "REQUIRES_VISUAL_REVIEW",
+  "limitations": "Study only. Check silhouettes, deformation, species details, ground contact and performance before scene use.",
+  "checks": "geometry, indices, weights, animation tracks and Blender import",
+  "geometry_sha256": "541bd1f005caab990d2c5d59fd1e266737deb40ab867f71fbf1c66fac8f30b42"
+ },
+ {
+  "id": "BRD_024_Robin",
+  "name": "Robin",
+  "category": "Birds",
+  "path": "Birds/BRD_024_Robin.glb",
+  "format": "GLB",
+  "size": 1092324,
+  "sha256": "1b905a286f2438583d2a24d4518f110e0a91450ac490bdb538361674ab64fb90",
+  "vertices": 9731,
+  "triangles": 16356,
+  "materials": 10,
+  "textures": 4,
+  "bones": 9,
+  "clips": [
+   "Look",
+   "Flight",
+   "Glide"
+  ],
+  "bounds": [
+   [
+    -0.1599999964237213,
+    -0.035999998450279236,
+    -0.11069999635219574
+   ],
+   [
+    0.1599999964237213,
+    0.04975994676351547,
+    0.09421999752521515
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/aviary.py",
+  "license": "original",
+  "status": "REQUIRES_VISUAL_REVIEW",
+  "limitations": "Study only. Check silhouettes, deformation, species details, ground contact and performance before scene use.",
+  "checks": "geometry, indices, weights, animation tracks and Blender import",
+  "geometry_sha256": "80cb62c01eb6a835d30810bfc7628e9fbe18903bfa16d2913bbab8114af15017"
+ },
+ {
+  "id": "BRD_025_BlueJay",
+  "name": "BlueJay",
+  "category": "Birds",
+  "path": "Birds/BRD_025_BlueJay.glb",
+  "format": "GLB",
+  "size": 1174248,
+  "sha256": "a4a2426f1416915a08ae9bb58da3d1f4c6d8682954ab78fd76821234b271a35a",
+  "vertices": 10391,
+  "triangles": 17436,
+  "materials": 10,
+  "textures": 4,
+  "bones": 9,
+  "clips": [
+   "Look",
+   "Flight",
+   "Glide"
+  ],
+  "bounds": [
+   [
+    -0.20000000298023224,
+    -0.03999999910593033,
+    -0.188400000333786
+   ],
+   [
+    0.20000000298023224,
+    0.0742483139038086,
+    0.11649999767541885
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/aviary.py",
+  "license": "original",
+  "status": "REQUIRES_VISUAL_REVIEW",
+  "limitations": "Study only. Check silhouettes, deformation, species details, ground contact and performance before scene use.",
+  "checks": "geometry, indices, weights, animation tracks and Blender import",
+  "geometry_sha256": "ca6529a6c907d5974a103936eaf4022b85939cdb593ab9f974fbbaa99e7dc2d9"
+ },
+ {
+  "id": "BRD_026_Macaw",
+  "name": "Macaw",
+  "category": "Birds",
+  "path": "Birds/BRD_026_Macaw.glb",
+  "format": "GLB",
+  "size": 1156504,
+  "sha256": "880ae43ea34349add637e80b66c56e6e4858bf5353d5beba97ca320d4639c212",
+  "vertices": 9731,
+  "triangles": 16356,
+  "materials": 10,
+  "textures": 4,
+  "bones": 9,
+  "clips": [
+   "Look",
+   "Flight",
+   "Glide"
+  ],
+  "bounds": [
+   [
+    -0.5049999952316284,
+    -0.09000000357627869,
+    -0.6725000143051147
+   ],
+   [
+    0.5049999952316284,
+    0.1293998658657074,
+    0.2822999954223633
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/aviary.py",
+  "license": "original",
+  "status": "REQUIRES_VISUAL_REVIEW",
+  "limitations": "Study only. Check silhouettes, deformation, species details, ground contact and performance before scene use.",
+  "checks": "geometry, indices, weights, animation tracks and Blender import",
+  "geometry_sha256": "c57f86f408cc1e09c4f468f8163f3df46dd7e6cd8988d3818dc73418676fc847"
+ },
+ {
+  "id": "BRD_027_Cockatoo",
+  "name": "Cockatoo",
+  "category": "Birds",
+  "path": "Birds/BRD_027_Cockatoo.glb",
+  "format": "GLB",
+  "size": 1238288,
+  "sha256": "5c8af4f61bdb1b15ea7b7da0039830e3f02eaaf55bb7f97ecb8f6c0597af6ed7",
+  "vertices": 10391,
+  "triangles": 17436,
+  "materials": 10,
+  "textures": 4,
+  "bones": 9,
+  "clips": [
+   "Look",
+   "Flight",
+   "Glide"
+  ],
+  "bounds": [
+   [
+    -0.36500000953674316,
+    -0.07000000029802322,
+    -0.25999999046325684
+   ],
+   [
+    0.36500000953674316,
+    0.12594719231128693,
+    0.18410000205039978
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/aviary.py",
+  "license": "original",
+  "status": "REQUIRES_VISUAL_REVIEW",
+  "limitations": "Study only. Check silhouettes, deformation, species details, ground contact and performance before scene use.",
+  "checks": "geometry, indices, weights, animation tracks and Blender import",
+  "geometry_sha256": "eaa22f70cc9ffab4cfc56b88d823bab0f130ba9c742e80a3caa6f670f36e878d"
+ },
+ {
+  "id": "BRD_028_Puffin",
+  "name": "Puffin",
+  "category": "Birds",
+  "path": "Birds/BRD_028_Puffin.glb",
+  "format": "GLB",
+  "size": 1123396,
+  "sha256": "7810a55a6ad26b0f3a41a29fd436d58781ce5ee9acde2abb62dd01dabca4a55b",
+  "vertices": 9731,
+  "triangles": 16356,
+  "materials": 10,
+  "textures": 4,
+  "bones": 9,
+  "clips": [
+   "Look",
+   "Flight",
+   "Glide"
+  ],
+  "bounds": [
+   [
+    -0.28999999165534973,
+    -0.07000000029802322,
+    -0.1517000049352646
+   ],
+   [
+    0.28999999165534973,
+    0.0961998999118805,
+    0.18529999256134033
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/aviary.py",
+  "license": "original",
+  "status": "REQUIRES_VISUAL_REVIEW",
+  "limitations": "Study only. Check silhouettes, deformation, species details, ground contact and performance before scene use.",
+  "checks": "geometry, indices, weights, animation tracks and Blender import",
+  "geometry_sha256": "8e806b4ca0e20e117945427be8ef16d3294cc7383c7ff8c9393d3fd34e0a9e5c"
+ },
+ {
+  "id": "BRD_029_Albatross",
+  "name": "Albatross",
+  "category": "Birds",
+  "path": "Birds/BRD_029_Albatross.glb",
+  "format": "GLB",
+  "size": 1157780,
+  "sha256": "d1d2bb8ae3b036d65fb574d9ad8f0c4e423e4d2e8f7a78aa5c2b2d6cd48bf646",
+  "vertices": 9731,
+  "triangles": 16356,
+  "materials": 10,
+  "textures": 4,
+  "bones": 9,
+  "clips": [
+   "Look",
+   "Flight",
+   "Glide"
+  ],
+  "bounds": [
+   [
+    -1.5199999809265137,
+    -0.18000000715255737,
+    -0.5059999823570251
+   ],
+   [
+    1.5199999809265137,
+    0.21879979968070984,
+    0.5902000069618225
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/aviary.py",
+  "license": "original",
+  "status": "REQUIRES_VISUAL_REVIEW",
+  "limitations": "Study only. Check silhouettes, deformation, species details, ground contact and performance before scene use.",
+  "checks": "geometry, indices, weights, animation tracks and Blender import",
+  "geometry_sha256": "79ee749928ad22138702ff5b958c6c5d12e6c3bd6f21666c60ba7339b9522dda"
+ },
+ {
+  "id": "BRD_030_Toucan",
+  "name": "Toucan",
+  "category": "Birds",
+  "path": "Birds/BRD_030_Toucan.glb",
+  "format": "GLB",
+  "size": 1120416,
+  "sha256": "1b507f2a5e6e1fce55db90d303b67119daccc7d5b0df8db4d019051ede157529",
+  "vertices": 9731,
+  "triangles": 16356,
+  "materials": 10,
+  "textures": 4,
+  "bones": 9,
+  "clips": [
+   "Look",
+   "Flight",
+   "Glide"
+  ],
+  "bounds": [
+   [
+    -0.3199999928474426,
+    -0.05999999865889549,
+    -0.27129998803138733
+   ],
+   [
+    0.3199999928474426,
+    0.08959989994764328,
+    0.32409998774528503
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/aviary.py",
+  "license": "original",
+  "status": "REQUIRES_VISUAL_REVIEW",
+  "limitations": "Study only. Check silhouettes, deformation, species details, ground contact and performance before scene use.",
+  "checks": "geometry, indices, weights, animation tracks and Blender import",
+  "geometry_sha256": "21588175a1c0553bca9892fcf76fbd15c4e5654e31348fd993a1325e9082130c"
  }
 ]
