@@ -1,0 +1,35 @@
+[
+ {
+  "test": "A",
+  "frames": 240,
+  "avg_frame_s": 2.565,
+  "note": "incl 27.7s first-frame static build; steady ~2.3; contended by parallel render"
+ },
+ {
+  "test": "B",
+  "frames": 300,
+  "avg_frame_s": 1.913,
+  "rerender_avg_frame_s": 2.557,
+  "note": "re-render after palm obstruction fix, heavy CPU contention (parallel v11 render)"
+ },
+ {
+  "test": "C",
+  "frames": 240,
+  "avg_frame_s": 2.1,
+  "rerender_avg_frame_s": 2.717,
+  "note": "re-render after vessel obstruction fix, contended"
+ },
+ {
+  "bench_ss1_shadow1536": {
+   "A": 1.8,
+   "B": 1.7,
+   "C": 1.96
+  },
+  "bench_ss1.15_shadow2048": {
+   "A": 2.37,
+   "B": 2.75,
+   "C": 2.56
+  },
+  "extrapolate_2700_min_bench_basis": 81
+ }
+]
