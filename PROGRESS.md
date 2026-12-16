@@ -93,3 +93,4 @@ Initial revisions do not confer approval. After revisions, review all 750 includ
 - Batch 42 · BLD_016_Academy through BLD_020_Academy · 273/700 upgraded, 427 pending. No hero approvals added. See 3d designs/Quality Reports/V93_42.md. Next BLD_021_Workshop.
 - Batch 43 · BLD_021_Workshop through BLD_025_Workshop · 278/700 upgraded, 422 pending. No hero approvals added. See 3d designs/Quality Reports/V93_43.md. Next BLD_026_Offices.
 - Batch 44 · BLD_026_Offices through BLD_030_Offices · 283/700 upgraded, 417 pending. No hero approvals added. See 3d designs/Quality Reports/V93_44.md. Next BLD_031_Depot.
+- Batch 45 · BLD_031_Depot through BLD_035_Depot · 288/700 upgraded, 412 pending. No hero approvals added. See 3d designs/Quality Reports/V93_45.md. Next BLD_036_Mill.
