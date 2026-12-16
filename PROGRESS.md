@@ -53,3 +53,4 @@ Recovery base c636c25d. All 750 digests and GLB or ZIP structures checked. See Q
 - Mesh batch 07 • HUM_IND_001 through HUM_IND_010. 70/700 upgraded. Blender import and bounds passed. Hero approval pending.
 - Mesh batch 08 • HUM_IND_011 through HUM_IND_020. 80/700 upgraded. Blender import and bounds passed. Hero approval pending.
 - Mesh batch 09 • HUM_IND_021 through HUM_IND_030. 90/700 upgraded. Blender import and bounds passed. Hero approval pending.
+- Mesh batch 10 • HUM_IND_031 through HUM_IND_040. 100/700 upgraded. Blender import and bounds passed. Hero approval pending.
