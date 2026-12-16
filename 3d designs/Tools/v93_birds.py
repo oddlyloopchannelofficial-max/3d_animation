@@ -149,6 +149,16 @@ def fly(key):
   sweep(m,[[0,h,.22*L,.61*r,.64*r],[0,h+.34*(Y-h),Z+.12*L,.86*H,.81*H],[0,h+.72*(Y-h),Z-.04*L,.62*H,.66*H],[0,Y,Z,.93*H,.91*H]],2,1,1)
  if name in ('Owl','Sparrow','Parrot'):H*=1.1
  oval(m,[0,Y,Z],[H,H,H*1.09],2,2)
+ if name in ['Woodpecker','Kingfisher','Hummingbird','Robin','BlueJay','Magpie','Starling','Oriole','Dove','Swallow','Hoopoe','Waxwing','Cardinal','Myna']:
+  for side in (-1,1):
+   cord(m,[[side*.97*H,Y+.21*H,Z+.04*H],[side*.87*H,Y+.13*H,Z-.36*H],[side*.59*H,Y+.04*H,Z-.79*H]],[.094*H,.132*H,.033*H],6 if name in ('Kingfisher','Robin','Dove') else 4,2)
+ if name in ['Macaw','Cockatoo','Puffin','Toucan','Pelican']:
+  for side in (-1,1):
+   oval(m,[side*.812*H,Y+.06*H,Z+.25*H],[.217*H,.389*H,.47*H],6,2)
+ if name=='Pelican':
+  oval(m,[0,Y-.328*H,Z+.72*H+.434*B],[.491*H,.472*H,.479*B],5,2)
+ if name=='Robin':
+  oval(m,[0,Y-.57*H,Z+.26*H],[.89*H,.797*H,.69*H],0,2)
  if name=='Owl':
   for side in (-1,1):
    oval(m,[side*.47*H,Y,Z+.73*H],[.49*H,.61*H,.209*H],0,2)
@@ -169,6 +179,8 @@ def fly(key):
    cord(m,[[s*r*.36,h-.61*r,-.12*L],[s*r*.46,h-.72*r,-.29*L],[s*r*.53,h-.59*r,-.45*L]],[r*.107,r*.068,r*.031],3,0)
   if name in ['Swan','Goose','Flamingo','Stork','Heron','Crane','Pelican','Ibis']:
    oval(m,[s*.158*H,Y+.053*H,Z+.975*H],[.059*H,.071*H,.112*H],4,2)
+  if name in ['Heron','Crane','Stork','Ibis','Vulture']:
+   cord(m,[[s*.47*H,Y+.72*H,Z-.11*H],[s*.41*H,Y+.68*H,Z-.94*H],[s*.18*H,Y+.37*H,Z-1.57*H]],[.068*H,.107*H,.011*H],4,2)
   if ground:
    leg=.16*L if not peng else .05
    cord(m,[[s*r*.48,h,0],[s*r*.62,.62*h,leg*.38],[s*r*.72,.31*h,-leg*.36],[s*r*.75,.035*r,leg*.16]], [r*.29,r*.17,r*.059,r*.066],3,0)
@@ -206,6 +218,7 @@ def fly(key):
   surface(m,np.stack([x,y,z],2),8 if name=='Peacock' else 1,0)
   if name=='Peacock':
    for d,mat in [(.045,5),(.029,9),(.016,4)]:oval(m,[x[-2,3],y[-2,3],z[-2,3]+(.045-d)],[d,d,.012],mat,0)
+
  if name in ['Hoopoe','Cockatoo','Chicken','BlueJay','Cardinal','Waxwing','Peacock']:
   for k in range(6):cord(m,[[0,Y+.68*H,Z],[0,Y+H*(1.23+.33*sin(k*.6)),Z-H*k*.27]],[H*.137,H*.064],7 if name=='Chicken' else 5 if name=='Cockatoo' else 2,2)
  t=np.linspace(0,3,61);q=2*pi*t/3;o=q*0
