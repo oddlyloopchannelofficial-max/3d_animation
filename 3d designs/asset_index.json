@@ -24907,8 +24907,8 @@
   "category": "Birds",
   "path": "Birds/BRD_011_Owl.glb",
   "format": "GLB",
-  "size": 1148336,
-  "sha256": "08dd51c833617fe60a353339c559b178afa9e22168d18ba32cf26d0cab97f282",
+  "size": 1148348,
+  "sha256": "c0e0aeb7027661917529e0565ff1e86a0692a417261f506e7c2fcf70f473086c",
   "vertices": 9731,
   "triangles": 16356,
   "materials": 10,
@@ -24922,7 +24922,7 @@
   "bounds": [
    [
     -0.5249999761581421,
-    -0.10999999940395355,
+    -0.12047604471445084,
     -0.24120000004768372
    ],
    [
@@ -24933,14 +24933,15 @@
   ],
   "units": "m",
   "up": "Y",
-  "version": 1,
+  "version": 2,
   "dependencies": [],
   "source": "Tools/aviary.py",
   "license": "original",
   "status": "REQUIRES_VISUAL_REVIEW",
   "limitations": "Study only. Check silhouettes, deformation, species details, ground contact and performance before scene use.",
   "checks": "geometry, indices, weights, animation tracks and Blender import",
-  "geometry_sha256": "90f5eea45e4d822fc40268d44b92db526cc55804f270a4da8734fa4112523a31"
+  "geometry_sha256": "a82118f43f0b98d69a589c6697adc8b394726e19e28d6bc292ea700eb2fc6480",
+  "refinement": "Tools/refine.py"
  },
  {
   "id": "BRD_012_Parrot",
@@ -24948,8 +24949,8 @@
   "category": "Birds",
   "path": "Birds/BRD_012_Parrot.glb",
   "format": "GLB",
-  "size": 1134236,
-  "sha256": "7ba49bea55234ea03025a5a079968a5d90904ef87091f01c1eaa6989add6184d",
+  "size": 1134252,
+  "sha256": "0777f56cb0d92671377e348acd7848bb840aac8bb299f04d4255025e31018666",
   "vertices": 9731,
   "triangles": 16356,
   "materials": 10,
@@ -24963,7 +24964,7 @@
   "bounds": [
    [
     -0.24500000476837158,
-    -0.05000000074505806,
+    -0.05476183816790581,
     -0.31130000948905945
    ],
    [
@@ -24974,14 +24975,15 @@
   ],
   "units": "m",
   "up": "Y",
-  "version": 1,
+  "version": 2,
   "dependencies": [],
   "source": "Tools/aviary.py",
   "license": "original",
   "status": "REQUIRES_VISUAL_REVIEW",
   "limitations": "Study only. Check silhouettes, deformation, species details, ground contact and performance before scene use.",
   "checks": "geometry, indices, weights, animation tracks and Blender import",
-  "geometry_sha256": "44314b4c9e64b801c8cb340f643b4a0c77cded1735ed688aaa4e2a48873cf649"
+  "geometry_sha256": "b1d9b8819b18491b5c8c1398ec849b3c60aecebc663307cd9253ce9c5dca2c6b",
+  "refinement": "Tools/refine.py"
  },
  {
   "id": "BRD_013_Peacock",
@@ -24989,8 +24991,8 @@
   "category": "Birds",
   "path": "Birds/BRD_013_Peacock.glb",
   "format": "GLB",
-  "size": 2063748,
-  "sha256": "4283547b62ae178eb29785ab590201355553522ec4a25cdd3b33c94e256ad75f",
+  "size": 2063756,
+  "sha256": "8ad1b6cb3c41a5445666be9c1c20ab2e8ed27370eb5b3f429094966e426e644e",
   "vertices": 23093,
   "triangles": 39612,
   "materials": 10,
@@ -25001,26 +25003,27 @@
   ],
   "bounds": [
    [
-    -0.822052001953125,
+    -1.364606261253357,
     -0.000717033282853663,
     -0.6188979744911194
    ],
    [
-    0.822052001953125,
+    1.364606261253357,
     1.2758430242538452,
     0.23029999434947968
    ]
   ],
   "units": "m",
   "up": "Y",
-  "version": 1,
+  "version": 2,
   "dependencies": [],
   "source": "Tools/aviary.py",
   "license": "original",
   "status": "REQUIRES_VISUAL_REVIEW",
   "limitations": "Study only. Check silhouettes, deformation, species details, ground contact and performance before scene use.",
   "checks": "geometry, indices, weights, animation tracks and Blender import",
-  "geometry_sha256": "593622708e1fd675e4c3dcbb43ef4fafb3f350764eb47ce08ed42ce1528684bb"
+  "geometry_sha256": "eab592f8ed45e336330929475434898642ec714abe4aa4c60a218b13693ac1f7",
+  "refinement": "Tools/refine.py"
  },
  {
   "id": "BRD_014_Chicken",
@@ -25028,8 +25031,8 @@
   "category": "Birds",
   "path": "Birds/BRD_014_Chicken.glb",
   "format": "GLB",
-  "size": 1286836,
-  "sha256": "5df79be0ea7533f789347fe8e7317db77c3e3b7cf130475c3045b37801d69ef1",
+  "size": 1286868,
+  "sha256": "0d24a3effb587ec301178189105c5f1163a2eaef98dbf4799b1eb61b222658f3",
   "vertices": 11978,
   "triangles": 20172,
   "materials": 10,
@@ -25052,14 +25055,15 @@
   ],
   "units": "m",
   "up": "Y",
-  "version": 1,
+  "version": 2,
   "dependencies": [],
   "source": "Tools/aviary.py",
   "license": "original",
   "status": "REQUIRES_VISUAL_REVIEW",
   "limitations": "Study only. Check silhouettes, deformation, species details, ground contact and performance before scene use.",
   "checks": "geometry, indices, weights, animation tracks and Blender import",
-  "geometry_sha256": "0fa2d5eef9af30c198335423f59f172fba4aa97c87c11e0434fe419b7effc181"
+  "geometry_sha256": "ce43d429e5762411baef2c5f9be900a2c32bc15f8131db86c14b455f0302bce5",
+  "refinement": "Tools/refine.py"
  },
  {
   "id": "BRD_015_Goose",
@@ -25190,8 +25194,8 @@
   "category": "Birds",
   "path": "Birds/BRD_018_Ostrich.glb",
   "format": "GLB",
-  "size": 1262024,
-  "sha256": "39e254d05d3828df8c8b6973d7945ace7f84c075b8e8e2813336644c21e36f07",
+  "size": 1262036,
+  "sha256": "8d1337adb3510beaf9300dc7e1785daeebb50fd8d5e6b0fd9a81ace0ae2c4741",
   "vertices": 11318,
   "triangles": 19092,
   "materials": 10,
@@ -25214,14 +25218,15 @@
   ],
   "units": "m",
   "up": "Y",
-  "version": 1,
+  "version": 2,
   "dependencies": [],
   "source": "Tools/aviary.py",
   "license": "original",
   "status": "REQUIRES_VISUAL_REVIEW",
   "limitations": "Study only. Check silhouettes, deformation, species details, ground contact and performance before scene use.",
   "checks": "geometry, indices, weights, animation tracks and Blender import",
-  "geometry_sha256": "0a7ce307bf90a8b0edeeca4f6e11caa163a24455a0d1789d23fb02cc921e31fa"
+  "geometry_sha256": "dcf0b623229fd1de03735db8a053254bd3b32ed821c5f0fe41e6408922edcd1e",
+  "refinement": "Tools/refine.py"
  },
  {
   "id": "BRD_019_Penguin",
@@ -25229,8 +25234,8 @@
   "category": "Birds",
   "path": "Birds/BRD_019_Penguin.glb",
   "format": "GLB",
-  "size": 1218328,
-  "sha256": "d5c902f6afb69bc6ca30519ff2481535999342e76d5ad431cc48d69d68562b65",
+  "size": 1218336,
+  "sha256": "9b98f0991a4e3e4adf6e75252c7c15bfcefe8cd721568f0cc654d00c6391535d",
   "vertices": 11565,
   "triangles": 19524,
   "materials": 10,
@@ -25248,19 +25253,20 @@
    [
     0.22973594069480896,
     0.6511998176574707,
-    0.249099999666214
+    0.22030000388622284
    ]
   ],
   "units": "m",
   "up": "Y",
-  "version": 1,
+  "version": 2,
   "dependencies": [],
   "source": "Tools/aviary.py",
   "license": "original",
   "status": "REQUIRES_VISUAL_REVIEW",
   "limitations": "Study only. Check silhouettes, deformation, species details, ground contact and performance before scene use.",
   "checks": "geometry, indices, weights, animation tracks and Blender import",
-  "geometry_sha256": "b3a6f20aba95d23ab7f01ae55039c59b0dd886bbca8882cdf91c38d22ea37324"
+  "geometry_sha256": "30ca847cc080537420428e97fdb27d066a3f74f5fa76f9b8126a7a5a05be672d",
+  "refinement": "Tools/refine.py"
  },
  {
   "id": "BRD_020_Woodpecker",
@@ -25514,8 +25520,8 @@
   "category": "Birds",
   "path": "Birds/BRD_026_Macaw.glb",
   "format": "GLB",
-  "size": 1156504,
-  "sha256": "880ae43ea34349add637e80b66c56e6e4858bf5353d5beba97ca320d4639c212",
+  "size": 1156520,
+  "sha256": "cd888c307500675d7ba1b427b21af5caf0e50cccd30026741912f4df526262a8",
   "vertices": 9731,
   "triangles": 16356,
   "materials": 10,
@@ -25529,7 +25535,7 @@
   "bounds": [
    [
     -0.5049999952316284,
-    -0.09000000357627869,
+    -0.09857131540775299,
     -0.6725000143051147
    ],
    [
@@ -25540,14 +25546,15 @@
   ],
   "units": "m",
   "up": "Y",
-  "version": 1,
+  "version": 2,
   "dependencies": [],
   "source": "Tools/aviary.py",
   "license": "original",
   "status": "REQUIRES_VISUAL_REVIEW",
   "limitations": "Study only. Check silhouettes, deformation, species details, ground contact and performance before scene use.",
   "checks": "geometry, indices, weights, animation tracks and Blender import",
-  "geometry_sha256": "c57f86f408cc1e09c4f468f8163f3df46dd7e6cd8988d3818dc73418676fc847"
+  "geometry_sha256": "96771075fac6c65b3e8c13ba6b6d582e3421848bbe3383d5c56793c567e3c7f8",
+  "refinement": "Tools/refine.py"
  },
  {
   "id": "BRD_027_Cockatoo",
@@ -26252,8 +26259,8 @@
   "category": "Birds",
   "path": "Birds/BRD_044_Quail.glb",
   "format": "GLB",
-  "size": 1226468,
-  "sha256": "4feea50cb5fa136a450ffdc7fef4487c05ae1100340614cc5b60b8eaeef9a993",
+  "size": 1226492,
+  "sha256": "be62f754c9cbe2ee31af6813b9229159c4b9169053d26b84a54aeb1a9a417774",
   "vertices": 11318,
   "triangles": 19092,
   "materials": 10,
@@ -26276,14 +26283,15 @@
   ],
   "units": "m",
   "up": "Y",
-  "version": 1,
+  "version": 2,
   "dependencies": [],
   "source": "Tools/aviary.py",
   "license": "original",
   "status": "REQUIRES_VISUAL_REVIEW",
   "limitations": "Study only. Check silhouettes, deformation, species details, ground contact and performance before scene use.",
   "checks": "geometry, indices, weights, animation tracks and Blender import",
-  "geometry_sha256": "c3290e1c0e3f960e63989753022633429564d20d837d9de18e1dd8a6b19d5903"
+  "geometry_sha256": "64bbe49689cf123a0b8b8f1a3c8003949e98b4681e8d618454836f1b44fd4038",
+  "refinement": "Tools/refine.py"
  },
  {
   "id": "BRD_045_Pheasant",
@@ -26291,8 +26299,8 @@
   "category": "Birds",
   "path": "Birds/BRD_045_Pheasant.glb",
   "format": "GLB",
-  "size": 1209640,
-  "sha256": "258cf86484f03cf8789dd75fe44eba7d673d18871bc13b1789527d72bb9d9356",
+  "size": 1209652,
+  "sha256": "6f1ffd69b66d3f2b497c9d41dd316e7e0645bccacd429e32210ffa0c3d09d724",
   "vertices": 11318,
   "triangles": 19092,
   "materials": 10,
@@ -26315,14 +26323,15 @@
   ],
   "units": "m",
   "up": "Y",
-  "version": 1,
+  "version": 2,
   "dependencies": [],
   "source": "Tools/aviary.py",
   "license": "original",
   "status": "REQUIRES_VISUAL_REVIEW",
   "limitations": "Study only. Check silhouettes, deformation, species details, ground contact and performance before scene use.",
   "checks": "geometry, indices, weights, animation tracks and Blender import",
-  "geometry_sha256": "1b73ee7155a55f636a73f5067e99dfdbef822cf6e47dd873e33421c5c77cd4a9"
+  "geometry_sha256": "5aee4560df97282585e868e4d6dc4e1650183ccabd2fa2597e17e4d926e5804a",
+  "refinement": "Tools/refine.py"
  },
  {
   "id": "BRD_046_Turkey",
@@ -26330,8 +26339,8 @@
   "category": "Birds",
   "path": "Birds/BRD_046_Turkey.glb",
   "format": "GLB",
-  "size": 1196040,
-  "sha256": "3790a33e80b2709b9f78e6e848d1517136358761b001f8596a3855be2e61f3b5",
+  "size": 1196028,
+  "sha256": "69d99ac357b6a19b4efcf6516788ba2173a2009a9ff26f28c37d1cc47c71a208",
   "vertices": 11318,
   "triangles": 19092,
   "materials": 10,
@@ -26354,14 +26363,15 @@
   ],
   "units": "m",
   "up": "Y",
-  "version": 1,
+  "version": 2,
   "dependencies": [],
   "source": "Tools/aviary.py",
   "license": "original",
   "status": "REQUIRES_VISUAL_REVIEW",
   "limitations": "Study only. Check silhouettes, deformation, species details, ground contact and performance before scene use.",
   "checks": "geometry, indices, weights, animation tracks and Blender import",
-  "geometry_sha256": "b49bc2c026536b58f36dd4e68f73e5da69867ca9a6b6c04696abcd67208955ef"
+  "geometry_sha256": "a8814f1bde6b9cc978456ff98ec0aa4e7c1ea434a27018b3fba767862b0e4879",
+  "refinement": "Tools/refine.py"
  },
  {
   "id": "BRD_047_Dove",
