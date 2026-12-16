@@ -7788,5 +7788,1855 @@
   "preview": "Previews/Relief.jpg",
   "limitations": "Open heightfield. Water and foliage are surface cues only. Use at landscape scale.",
   "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "PLT_001_Palm",
+  "name": "PLT 001 Palm",
+  "category": "Trees and Plants",
+  "path": "Trees and Plants/PLT_001_Palm.glb",
+  "format": "GLB",
+  "size": 355340,
+  "sha256": "4be65a7de6dfd7f0514e7e803bfaf05dd12b065846ef4c35b0443a8fddda2bb1",
+  "vertices": 8140,
+  "triangles": 7808,
+  "materials": 7,
+  "textures": 7,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -1.705851674079895,
+    -0.0338827520608902,
+    -1.9373027086257935
+   ],
+   [
+    2.495751142501831,
+    5.869020462036133,
+    1.7297719717025757
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/grove.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Garden.jpg",
+  "limitations": "Static landscape silhouettes. No wind rig. Leaf webs use reverse faces for Muse.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "PLT_002_Palm",
+  "name": "PLT 002 Palm",
+  "category": "Trees and Plants",
+  "path": "Trees and Plants/PLT_002_Palm.glb",
+  "format": "GLB",
+  "size": 380680,
+  "sha256": "cc832208bb0aef833d6448a5bb6988b4a29351e51ee80aa53a81cc7dac6041e8",
+  "vertices": 8812,
+  "triangles": 8456,
+  "materials": 7,
+  "textures": 7,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -2.6358251571655273,
+    -0.04217929765582085,
+    -1.6264640092849731
+   ],
+   [
+    2.612592935562134,
+    7.9413886070251465,
+    2.6150572299957275
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/grove.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Garden.jpg",
+  "limitations": "Static landscape silhouettes. No wind rig. Leaf webs use reverse faces for Muse.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "PLT_003_Palm",
+  "name": "PLT 003 Palm",
+  "category": "Trees and Plants",
+  "path": "Trees and Plants/PLT_003_Palm.glb",
+  "format": "GLB",
+  "size": 406168,
+  "sha256": "98ef40a81d84bd0bacfabed8d4cda7771ebda7379644bd7f85161e5a4ff95033",
+  "vertices": 9484,
+  "triangles": 9104,
+  "materials": 7,
+  "textures": 7,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -3.3349764347076416,
+    -0.049351148307323456,
+    -2.4719645977020264
+   ],
+   [
+    2.3717103004455566,
+    10.575460433959961,
+    3.2090210914611816
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/grove.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Garden.jpg",
+  "limitations": "Static landscape silhouettes. No wind rig. Leaf webs use reverse faces for Muse.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "PLT_004_Palm",
+  "name": "PLT 004 Palm",
+  "category": "Trees and Plants",
+  "path": "Trees and Plants/PLT_004_Palm.glb",
+  "format": "GLB",
+  "size": 431668,
+  "sha256": "2f2a4dc0dd5937e5973cd4d9e68197c6cf32a9bee9e011c3a3b9829eb86ef0ec",
+  "vertices": 10156,
+  "triangles": 9752,
+  "materials": 7,
+  "textures": 7,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -3.000171422958374,
+    -0.04074576869606972,
+    -1.9597201347351074
+   ],
+   [
+    1.5997772216796875,
+    7.402318000793457,
+    2.4775378704071045
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/grove.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Garden.jpg",
+  "limitations": "Static landscape silhouettes. No wind rig. Leaf webs use reverse faces for Muse.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "PLT_005_Palm",
+  "name": "PLT 005 Palm",
+  "category": "Trees and Plants",
+  "path": "Trees and Plants/PLT_005_Palm.glb",
+  "format": "GLB",
+  "size": 457036,
+  "sha256": "060d85e04b11a3b635f26c90e9b4dd8b04c70ff02750e81f6d7044a943903717",
+  "vertices": 10828,
+  "triangles": 10400,
+  "materials": 7,
+  "textures": 7,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -3.4473586082458496,
+    -0.05519944429397583,
+    -3.9285919666290283
+   ],
+   [
+    2.7420294284820557,
+    11.597825050354004,
+    1.65005362033844
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/grove.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Garden.jpg",
+  "limitations": "Static landscape silhouettes. No wind rig. Leaf webs use reverse faces for Muse.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "PLT_006_Banana",
+  "name": "PLT 006 Banana",
+  "category": "Trees and Plants",
+  "path": "Trees and Plants/PLT_006_Banana.glb",
+  "format": "GLB",
+  "size": 119692,
+  "sha256": "55931a1082af0915420c4381908afc7d5633d8371eeff85a003ced6d95624be2",
+  "vertices": 1870,
+  "triangles": 2088,
+  "materials": 7,
+  "textures": 7,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -0.9510433077812195,
+    -0.0219342652708292,
+    -1.289962887763977
+   ],
+   [
+    1.6739450693130493,
+    3.116710662841797,
+    1.0568552017211914
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/grove.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Garden.jpg",
+  "limitations": "Static landscape silhouettes. No wind rig. Leaf webs use reverse faces for Muse.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "PLT_007_Banana",
+  "name": "PLT 007 Banana",
+  "category": "Trees and Plants",
+  "path": "Trees and Plants/PLT_007_Banana.glb",
+  "format": "GLB",
+  "size": 123392,
+  "sha256": "0f8f05ef9b5e26adfadf077568f6acb0bbfceec5280a78697753a5bbe99e4c58",
+  "vertices": 1972,
+  "triangles": 2216,
+  "materials": 7,
+  "textures": 7,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -1.3564629554748535,
+    -0.02730509825050831,
+    -1.3549141883850098
+   ],
+   [
+    1.5568498373031616,
+    4.115278720855713,
+    1.698115587234497
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/grove.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Garden.jpg",
+  "limitations": "Static landscape silhouettes. No wind rig. Leaf webs use reverse faces for Muse.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "PLT_008_Banana",
+  "name": "PLT 008 Banana",
+  "category": "Trees and Plants",
+  "path": "Trees and Plants/PLT_008_Banana.glb",
+  "format": "GLB",
+  "size": 127468,
+  "sha256": "7353dc905a01e2e873d47ce2c08d947d04e00282717222eef6aa175de565183f",
+  "vertices": 2074,
+  "triangles": 2344,
+  "materials": 7,
+  "textures": 7,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -2.090679407119751,
+    -0.03194785118103027,
+    -1.6802334785461426
+   ],
+   [
+    1.7266992330551147,
+    5.171888828277588,
+    2.1880462169647217
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/grove.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Garden.jpg",
+  "limitations": "Static landscape silhouettes. No wind rig. Leaf webs use reverse faces for Muse.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "PLT_009_Banana",
+  "name": "PLT 009 Banana",
+  "category": "Trees and Plants",
+  "path": "Trees and Plants/PLT_009_Banana.glb",
+  "format": "GLB",
+  "size": 131500,
+  "sha256": "7ddb94b5303668ad5acdf8c8a8e3f002436a057c3b9dcda03bdbb24693991e2f",
+  "vertices": 2176,
+  "triangles": 2472,
+  "materials": 7,
+  "textures": 7,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -2.003156900405884,
+    -0.02637709118425846,
+    -1.2057092189788818
+   ],
+   [
+    1.0527377128601074,
+    3.6810097694396973,
+    1.5536224842071533
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/grove.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Garden.jpg",
+  "limitations": "Static landscape silhouettes. No wind rig. Leaf webs use reverse faces for Muse.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "PLT_010_Banana",
+  "name": "PLT 010 Banana",
+  "category": "Trees and Plants",
+  "path": "Trees and Plants/PLT_010_Banana.glb",
+  "format": "GLB",
+  "size": 135856,
+  "sha256": "4f472006f92f15bf370c8006003c7bc921cc3d8b20598309bdeb64026aa4d955",
+  "vertices": 2278,
+  "triangles": 2600,
+  "materials": 7,
+  "textures": 7,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -2.2415244579315186,
+    -0.03573378920555115,
+    -2.2115087509155273
+   ],
+   [
+    1.8982306718826294,
+    6.031875133514404,
+    1.3254209756851196
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/grove.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Garden.jpg",
+  "limitations": "Static landscape silhouettes. No wind rig. Leaf webs use reverse faces for Muse.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "PLT_011_Broadleaf",
+  "name": "PLT 011 Broadleaf",
+  "category": "Trees and Plants",
+  "path": "Trees and Plants/PLT_011_Broadleaf.glb",
+  "format": "GLB",
+  "size": 576096,
+  "sha256": "74254ce415ed3f736a763fe5b624c96a950616319ade3a2eb31288598f7d96a1",
+  "vertices": 13908,
+  "triangles": 13814,
+  "materials": 7,
+  "textures": 7,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -1.6360323429107666,
+    -0.012439684011042118,
+    -1.4341877698898315
+   ],
+   [
+    1.6975173950195312,
+    3.8819546699523926,
+    1.4119280576705933
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/grove.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Garden.jpg",
+  "limitations": "Static landscape silhouettes. No wind rig. Leaf webs use reverse faces for Muse.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "PLT_012_Broadleaf",
+  "name": "PLT 012 Broadleaf",
+  "category": "Trees and Plants",
+  "path": "Trees and Plants/PLT_012_Broadleaf.glb",
+  "format": "GLB",
+  "size": 641476,
+  "sha256": "3799b8a02d2fb16f8ddf4bc95d5eab33399cfd700fa0bf8efcc07aec8eb95297",
+  "vertices": 15630,
+  "triangles": 15526,
+  "materials": 7,
+  "textures": 7,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -2.045645236968994,
+    -0.017154516652226448,
+    -2.084470510482788
+   ],
+   [
+    2.2458534240722656,
+    5.175114154815674,
+    2.0757131576538086
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/grove.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Garden.jpg",
+  "limitations": "Static landscape silhouettes. No wind rig. Leaf webs use reverse faces for Muse.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "PLT_013_Broadleaf",
+  "name": "PLT 013 Broadleaf",
+  "category": "Trees and Plants",
+  "path": "Trees and Plants/PLT_013_Broadleaf.glb",
+  "format": "GLB",
+  "size": 706304,
+  "sha256": "7b60e9b90c6ed6e3484a58c7654f7c740b935dcc029590b5fe3bc72398584f04",
+  "vertices": 17352,
+  "triangles": 17238,
+  "materials": 7,
+  "textures": 7,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -3.065627098083496,
+    -0.02314656227827072,
+    -2.3115429878234863
+   ],
+   [
+    2.7776684761047363,
+    7.320401191711426,
+    3.1701066493988037
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/grove.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Garden.jpg",
+  "limitations": "Static landscape silhouettes. No wind rig. Leaf webs use reverse faces for Muse.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "PLT_014_Broadleaf",
+  "name": "PLT 014 Broadleaf",
+  "category": "Trees and Plants",
+  "path": "Trees and Plants/PLT_014_Broadleaf.glb",
+  "format": "GLB",
+  "size": 772104,
+  "sha256": "71b3e54f53de7874e0f1c605911debc35cae44a22996d50e56d477ac8b547e1f",
+  "vertices": 19074,
+  "triangles": 18950,
+  "materials": 7,
+  "textures": 7,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -2.167387008666992,
+    -0.01588788814842701,
+    -1.9446252584457397
+   ],
+   [
+    1.8345738649368286,
+    4.687737464904785,
+    2.117575168609619
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/grove.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Garden.jpg",
+  "limitations": "Static landscape silhouettes. No wind rig. Leaf webs use reverse faces for Muse.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "PLT_015_Broadleaf",
+  "name": "PLT 015 Broadleaf",
+  "category": "Trees and Plants",
+  "path": "Trees and Plants/PLT_015_Broadleaf.glb",
+  "format": "GLB",
+  "size": 837500,
+  "sha256": "25844ccc4b0a35c0a86a9fb292ee936c5a7407095f9cd562475c539bca81e357",
+  "vertices": 20796,
+  "triangles": 20662,
+  "materials": 7,
+  "textures": 7,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -3.564784288406372,
+    -0.025287983939051628,
+    -3.636275053024292
+   ],
+   [
+    3.196162462234497,
+    7.864947319030762,
+    2.5334737300872803
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/grove.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Garden.jpg",
+  "limitations": "Static landscape silhouettes. No wind rig. Leaf webs use reverse faces for Muse.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "PLT_016_Willow",
+  "name": "PLT 016 Willow",
+  "category": "Trees and Plants",
+  "path": "Trees and Plants/PLT_016_Willow.glb",
+  "format": "GLB",
+  "size": 576036,
+  "sha256": "d8d14cdb9d53dac252b1e40b36b12e23c7ccbcddc7cb4e5de9636c4311ff31d6",
+  "vertices": 13908,
+  "triangles": 13814,
+  "materials": 7,
+  "textures": 7,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -1.2946006059646606,
+    -0.016911104321479797,
+    -1.6043659448623657
+   ],
+   [
+    1.636278510093689,
+    3.7205474376678467,
+    1.2346917390823364
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/grove.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Garden.jpg",
+  "limitations": "Static landscape silhouettes. No wind rig. Leaf webs use reverse faces for Muse.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "PLT_017_Willow",
+  "name": "PLT 017 Willow",
+  "category": "Trees and Plants",
+  "path": "Trees and Plants/PLT_017_Willow.glb",
+  "format": "GLB",
+  "size": 641212,
+  "sha256": "53943778e10349edec7405b1773c7f25a6980b5c9090c326ec7d9c0b89a919ee",
+  "vertices": 15630,
+  "triangles": 15526,
+  "materials": 7,
+  "textures": 7,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -1.78697669506073,
+    -0.023346848785877228,
+    -1.7376585006713867
+   ],
+   [
+    1.8564893007278442,
+    4.773641586303711,
+    1.977956771850586
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/grove.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Garden.jpg",
+  "limitations": "Static landscape silhouettes. No wind rig. Leaf webs use reverse faces for Muse.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "PLT_018_Willow",
+  "name": "PLT 018 Willow",
+  "category": "Trees and Plants",
+  "path": "Trees and Plants/PLT_018_Willow.glb",
+  "format": "GLB",
+  "size": 706512,
+  "sha256": "e655a6594a3c719cc46a42bd5e5dcca74950f1dfb0370328b5f6c88541d07688",
+  "vertices": 17352,
+  "triangles": 17238,
+  "materials": 7,
+  "textures": 7,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -2.4143292903900146,
+    -0.03149330988526344,
+    -1.890379786491394
+   ],
+   [
+    2.4697632789611816,
+    5.867183685302734,
+    2.404388427734375
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/grove.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Garden.jpg",
+  "limitations": "Static landscape silhouettes. No wind rig. Leaf webs use reverse faces for Muse.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "PLT_019_Willow",
+  "name": "PLT 019 Willow",
+  "category": "Trees and Plants",
+  "path": "Trees and Plants/PLT_019_Willow.glb",
+  "format": "GLB",
+  "size": 772108,
+  "sha256": "cbd724f9641f5cc38ba10a9cbdd2adcac17486c96a1148f79eb2962aac173892",
+  "vertices": 19074,
+  "triangles": 18950,
+  "materials": 7,
+  "textures": 7,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -1.9168312549591064,
+    -0.021624557673931122,
+    -1.516655445098877
+   ],
+   [
+    2.121717929840088,
+    4.160691261291504,
+    1.6802141666412354
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/grove.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Garden.jpg",
+  "limitations": "Static landscape silhouettes. No wind rig. Leaf webs use reverse faces for Muse.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "PLT_020_Willow",
+  "name": "PLT 020 Willow",
+  "category": "Trees and Plants",
+  "path": "Trees and Plants/PLT_020_Willow.glb",
+  "format": "GLB",
+  "size": 837232,
+  "sha256": "3a164640aaebb4f842704682ed54630ebd076ad283fdb677c8ed69461c11f16a",
+  "vertices": 20796,
+  "triangles": 20662,
+  "materials": 7,
+  "textures": 7,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -2.9401819705963135,
+    -0.034411970525979996,
+    -3.136834144592285
+   ],
+   [
+    2.7981715202331543,
+    6.6504435539245605,
+    3.163125991821289
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/grove.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Garden.jpg",
+  "limitations": "Static landscape silhouettes. No wind rig. Leaf webs use reverse faces for Muse.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "PLT_021_Agave",
+  "name": "PLT 021 Agave",
+  "category": "Trees and Plants",
+  "path": "Trees and Plants/PLT_021_Agave.glb",
+  "format": "GLB",
+  "size": 103544,
+  "sha256": "67bf01d2c3ac293aea5230df4f62de06cd709a96baccc8ed82fa3821ea8fb437",
+  "vertices": 1458,
+  "triangles": 1728,
+  "materials": 7,
+  "textures": 7,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -0.22436664998531342,
+    -0.0003163325600326061,
+    -0.24666181206703186
+   ],
+   [
+    0.2673681378364563,
+    0.4421943128108978,
+    0.2009546011686325
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/grove.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Garden.jpg",
+  "limitations": "Static landscape silhouettes. No wind rig. Leaf webs use reverse faces for Muse.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "PLT_022_Agave",
+  "name": "PLT 022 Agave",
+  "category": "Trees and Plants",
+  "path": "Trees and Plants/PLT_022_Agave.glb",
+  "format": "GLB",
+  "size": 217260,
+  "sha256": "f1deb76d500d5ffd88fa5908e6fe7455c7dced5acdef4fbb7d29633975b31a9c",
+  "vertices": 4374,
+  "triangles": 5184,
+  "materials": 7,
+  "textures": 7,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -0.3325478732585907,
+    -0.0003441187145654112,
+    -0.286841481924057
+   ],
+   [
+    0.2519976794719696,
+    0.5077164173126221,
+    0.3013073205947876
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/grove.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Garden.jpg",
+  "limitations": "Static landscape silhouettes. No wind rig. Leaf webs use reverse faces for Muse.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "PLT_023_Agave",
+  "name": "PLT 023 Agave",
+  "category": "Trees and Plants",
+  "path": "Trees and Plants/PLT_023_Agave.glb",
+  "format": "GLB",
+  "size": 274712,
+  "sha256": "af01b285df90fbdf62e8ca534a08c14afb266a68b37a5ce036af5e4ac9114ec0",
+  "vertices": 5832,
+  "triangles": 6912,
+  "materials": 7,
+  "textures": 7,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -0.4027613401412964,
+    -0.0004407881642691791,
+    -0.4475158452987671
+   ],
+   [
+    0.36760514974594116,
+    0.722162127494812,
+    0.41708046197891235
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/grove.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Garden.jpg",
+  "limitations": "Static landscape silhouettes. No wind rig. Leaf webs use reverse faces for Muse.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "PLT_024_Agave",
+  "name": "PLT 024 Agave",
+  "category": "Trees and Plants",
+  "path": "Trees and Plants/PLT_024_Agave.glb",
+  "format": "GLB",
+  "size": 388520,
+  "sha256": "df6bc291178646ae2bb47e0edc5a8e786941e14107867ec2e184b3c23157bf4d",
+  "vertices": 8748,
+  "triangles": 10368,
+  "materials": 7,
+  "textures": 7,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -0.6087994575500488,
+    -0.00042276186286471784,
+    -0.47787991166114807
+   ],
+   [
+    0.6025305986404419,
+    0.7044916749000549,
+    0.39645451307296753
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/grove.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Garden.jpg",
+  "limitations": "Static landscape silhouettes. No wind rig. Leaf webs use reverse faces for Muse.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "PLT_025_Agave",
+  "name": "PLT 025 Agave",
+  "category": "Trees and Plants",
+  "path": "Trees and Plants/PLT_025_Agave.glb",
+  "format": "GLB",
+  "size": 502396,
+  "sha256": "6d196b38e3b5c2903208995c2fa2bf203a01f2b5b4edb04641065c3120abeaef",
+  "vertices": 11664,
+  "triangles": 13824,
+  "materials": 7,
+  "textures": 7,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -0.563267707824707,
+    -0.000430100888479501,
+    -0.7470706701278687
+   ],
+   [
+    0.5213477611541748,
+    0.7391436696052551,
+    0.5639472603797913
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/grove.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Garden.jpg",
+  "limitations": "Static landscape silhouettes. No wind rig. Leaf webs use reverse faces for Muse.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "PLT_026_Meadow",
+  "name": "PLT 026 Meadow",
+  "category": "Trees and Plants",
+  "path": "Trees and Plants/PLT_026_Meadow.glb",
+  "format": "GLB",
+  "size": 103352,
+  "sha256": "543c9dd97bb9cf656bc2fcacf3cdeb6b69ee22e158cbd926d912fdc9fb2e141a",
+  "vertices": 1458,
+  "triangles": 1728,
+  "materials": 7,
+  "textures": 7,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -0.21600916981697083,
+    -0.00017780625785235316,
+    -0.23751682043075562
+   ],
+   [
+    0.25749459862709045,
+    0.6960279941558838,
+    0.19342643022537231
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/grove.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Garden.jpg",
+  "limitations": "Static landscape silhouettes. No wind rig. Leaf webs use reverse faces for Muse.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "PLT_027_Meadow",
+  "name": "PLT 027 Meadow",
+  "category": "Trees and Plants",
+  "path": "Trees and Plants/PLT_027_Meadow.glb",
+  "format": "GLB",
+  "size": 217412,
+  "sha256": "0f13563d4f6dd8351eb55a4e9f4703bfbb5793166a85d159e7109222bbd06a4d",
+  "vertices": 4374,
+  "triangles": 5184,
+  "materials": 7,
+  "textures": 7,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -0.3430602252483368,
+    -0.0001904840173665434,
+    -0.270343542098999
+   ],
+   [
+    0.2819976806640625,
+    1.1171578168869019,
+    0.3106571137905121
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/grove.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Garden.jpg",
+  "limitations": "Static landscape silhouettes. No wind rig. Leaf webs use reverse faces for Muse.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "PLT_028_Meadow",
+  "name": "PLT 028 Meadow",
+  "category": "Trees and Plants",
+  "path": "Trees and Plants/PLT_028_Meadow.glb",
+  "format": "GLB",
+  "size": 274768,
+  "sha256": "8112ccc85c2aab23b7885248a827854835e38a3dabbc63904fbea090863f0717",
+  "vertices": 5832,
+  "triangles": 6912,
+  "materials": 7,
+  "textures": 7,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -0.2961829900741577,
+    -0.00018268330313730985,
+    -0.3853679895401001
+   ],
+   [
+    0.3290252387523651,
+    0.8839927911758423,
+    0.3908068835735321
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/grove.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Garden.jpg",
+  "limitations": "Static landscape silhouettes. No wind rig. Leaf webs use reverse faces for Muse.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "PLT_029_Meadow",
+  "name": "PLT 029 Meadow",
+  "category": "Trees and Plants",
+  "path": "Trees and Plants/PLT_029_Meadow.glb",
+  "format": "GLB",
+  "size": 388580,
+  "sha256": "c1b1e6b347c1d71491b6129dd174516cbf104cc05b94906306f82f355dd44e3f",
+  "vertices": 8748,
+  "triangles": 10368,
+  "materials": 7,
+  "textures": 7,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -0.41305848956108093,
+    -0.00019500877533573657,
+    -0.40882301330566406
+   ],
+   [
+    0.4555671215057373,
+    1.001205325126648,
+    0.42619243264198303
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/grove.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Garden.jpg",
+  "limitations": "Static landscape silhouettes. No wind rig. Leaf webs use reverse faces for Muse.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "PLT_030_Meadow",
+  "name": "PLT 030 Meadow",
+  "category": "Trees and Plants",
+  "path": "Trees and Plants/PLT_030_Meadow.glb",
+  "format": "GLB",
+  "size": 502632,
+  "sha256": "a09d6b27f505708aabb833e05c61f2d9af71bcb64ad6e930f2eedff53307f7b9",
+  "vertices": 11664,
+  "triangles": 13824,
+  "materials": 7,
+  "textures": 7,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -0.4457038342952728,
+    -0.00019483486539684236,
+    -0.5842044353485107
+   ],
+   [
+    0.6103673577308655,
+    1.193540096282959,
+    0.4847950339317322
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/grove.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Garden.jpg",
+  "limitations": "Static landscape silhouettes. No wind rig. Leaf webs use reverse faces for Muse.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "PLT_031_Sunflower",
+  "name": "PLT 031 Sunflower",
+  "category": "Trees and Plants",
+  "path": "Trees and Plants/PLT_031_Sunflower.glb",
+  "format": "GLB",
+  "size": 86060,
+  "sha256": "2834673daafecccad93451e5a6acda846469400911e353940433e0b5b0043465",
+  "vertices": 972,
+  "triangles": 1216,
+  "materials": 7,
+  "textures": 7,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -0.2758191227912903,
+    0.0,
+    -0.2789795398712158
+   ],
+   [
+    0.2800000011920929,
+    0.8307724595069885,
+    0.2705429196357727
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/grove.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Garden.jpg",
+  "limitations": "Static landscape silhouettes. No wind rig. Leaf webs use reverse faces for Muse.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "PLT_032_Sunflower",
+  "name": "PLT 032 Sunflower",
+  "category": "Trees and Plants",
+  "path": "Trees and Plants/PLT_032_Sunflower.glb",
+  "format": "GLB",
+  "size": 163256,
+  "sha256": "23899adf241aa1bc9a7a461f2220c7ece65ccdbe9967972e29c9b75d8adc65aa",
+  "vertices": 2916,
+  "triangles": 3648,
+  "materials": 7,
+  "textures": 7,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -0.3569324314594269,
+    0.0,
+    -0.4981357753276825
+   ],
+   [
+    0.2992497682571411,
+    1.1208546161651611,
+    0.34484386444091797
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/grove.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Garden.jpg",
+  "limitations": "Static landscape silhouettes. No wind rig. Leaf webs use reverse faces for Muse.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "PLT_033_Sunflower",
+  "name": "PLT 033 Sunflower",
+  "category": "Trees and Plants",
+  "path": "Trees and Plants/PLT_033_Sunflower.glb",
+  "format": "GLB",
+  "size": 201496,
+  "sha256": "57475df7c4df55fa32ed56a96919499775d9128585e01d9eb712a23230efc85b",
+  "vertices": 3888,
+  "triangles": 4864,
+  "materials": 7,
+  "textures": 7,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -0.3569324314594269,
+    0.0,
+    -0.4981357753276825
+   ],
+   [
+    0.48075592517852783,
+    1.1038801670074463,
+    0.5324532985687256
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/grove.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Garden.jpg",
+  "limitations": "Static landscape silhouettes. No wind rig. Leaf webs use reverse faces for Muse.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "PLT_034_Sunflower",
+  "name": "PLT 034 Sunflower",
+  "category": "Trees and Plants",
+  "path": "Trees and Plants/PLT_034_Sunflower.glb",
+  "format": "GLB",
+  "size": 278384,
+  "sha256": "2776bd99d7322504cf4bed17d0ee894078cad226bf41facfd326896852f5f691",
+  "vertices": 5832,
+  "triangles": 7296,
+  "materials": 7,
+  "textures": 7,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -0.709081768989563,
+    0.0,
+    -0.5740946531295776
+   ],
+   [
+    0.7441197037696838,
+    1.122040033340454,
+    0.5324532985687256
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/grove.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Garden.jpg",
+  "limitations": "Static landscape silhouettes. No wind rig. Leaf webs use reverse faces for Muse.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "PLT_035_Sunflower",
+  "name": "PLT 035 Sunflower",
+  "category": "Trees and Plants",
+  "path": "Trees and Plants/PLT_035_Sunflower.glb",
+  "format": "GLB",
+  "size": 354852,
+  "sha256": "a14628e794836c7d6cce9e958127bd912997e9c812af01df79e94c5c83d0ba23",
+  "vertices": 7776,
+  "triangles": 9728,
+  "materials": 7,
+  "textures": 7,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -0.709081768989563,
+    0.0,
+    -0.9624061584472656
+   ],
+   [
+    0.7441197037696838,
+    0.9094977378845215,
+    0.9078770875930786
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/grove.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Garden.jpg",
+  "limitations": "Static landscape silhouettes. No wind rig. Leaf webs use reverse faces for Muse.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "PLT_036_Hosta",
+  "name": "PLT 036 Hosta",
+  "category": "Trees and Plants",
+  "path": "Trees and Plants/PLT_036_Hosta.glb",
+  "format": "GLB",
+  "size": 103336,
+  "sha256": "70642ef462560422427aa616e6b57388f4aced83047ff9a65b239c346d219e25",
+  "vertices": 1458,
+  "triangles": 1728,
+  "materials": 7,
+  "textures": 7,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -0.21630129218101501,
+    -0.000385446532163769,
+    -0.2377704381942749
+   ],
+   [
+    0.25770801305770874,
+    0.29023686051368713,
+    0.19375529885292053
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/grove.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Garden.jpg",
+  "limitations": "Static landscape silhouettes. No wind rig. Leaf webs use reverse faces for Muse.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "PLT_037_Hosta",
+  "name": "PLT 037 Hosta",
+  "category": "Trees and Plants",
+  "path": "Trees and Plants/PLT_037_Hosta.glb",
+  "format": "GLB",
+  "size": 217116,
+  "sha256": "5375c5edfddffc5231fa90a43bd7e8fcfdf5f4ef12dcfbd2abaf753752df95cc",
+  "vertices": 4374,
+  "triangles": 5184,
+  "materials": 7,
+  "textures": 7,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -0.262389212846756,
+    -0.000408209947636351,
+    -0.2941209375858307
+   ],
+   [
+    0.23128746449947357,
+    0.3442634642124176,
+    0.2374183088541031
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/grove.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Garden.jpg",
+  "limitations": "Static landscape silhouettes. No wind rig. Leaf webs use reverse faces for Muse.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "PLT_038_Hosta",
+  "name": "PLT 038 Hosta",
+  "category": "Trees and Plants",
+  "path": "Trees and Plants/PLT_038_Hosta.glb",
+  "format": "GLB",
+  "size": 274504,
+  "sha256": "01ad75ee2da74612754fa64be2888f9024550da3a21fbbfb2376f1cba8c7406d",
+  "vertices": 5832,
+  "triangles": 6912,
+  "materials": 7,
+  "textures": 7,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -0.3294081687927246,
+    -0.0005450814496725798,
+    -0.34843185544013977
+   ],
+   [
+    0.45250841975212097,
+    0.5450200438499451,
+    0.530127227306366
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/grove.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Garden.jpg",
+  "limitations": "Static landscape silhouettes. No wind rig. Leaf webs use reverse faces for Muse.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "PLT_039_Hosta",
+  "name": "PLT 039 Hosta",
+  "category": "Trees and Plants",
+  "path": "Trees and Plants/PLT_039_Hosta.glb",
+  "format": "GLB",
+  "size": 388296,
+  "sha256": "79f39cde8821f5f743389722da05b4d1df0e17c394aaf9223e7de60b231cf9d9",
+  "vertices": 8748,
+  "triangles": 10368,
+  "materials": 7,
+  "textures": 7,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -0.5323085188865662,
+    -0.0005348616396076977,
+    -0.3825383484363556
+   ],
+   [
+    0.4973953664302826,
+    0.5425418019294739,
+    0.43315526843070984
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/grove.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Garden.jpg",
+  "limitations": "Static landscape silhouettes. No wind rig. Leaf webs use reverse faces for Muse.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "PLT_040_Hosta",
+  "name": "PLT 040 Hosta",
+  "category": "Trees and Plants",
+  "path": "Trees and Plants/PLT_040_Hosta.glb",
+  "format": "GLB",
+  "size": 502572,
+  "sha256": "1675042c74bc4b9871336d26c57b98eb3f84d97ae4f7ddd16084dd6d12e6eac5",
+  "vertices": 11664,
+  "triangles": 13824,
+  "materials": 7,
+  "textures": 7,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -0.4012192487716675,
+    -0.0005339384661056101,
+    -0.5774633884429932
+   ],
+   [
+    0.6488839983940125,
+    0.48031699657440186,
+    0.5840955972671509
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/grove.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Garden.jpg",
+  "limitations": "Static landscape silhouettes. No wind rig. Leaf webs use reverse faces for Muse.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "PLT_041_Sedge",
+  "name": "PLT 041 Sedge",
+  "category": "Trees and Plants",
+  "path": "Trees and Plants/PLT_041_Sedge.glb",
+  "format": "GLB",
+  "size": 103612,
+  "sha256": "9160c9a97766f5ba742dbf4d07259b280476f43a821bc34ceff7b291cba794e0",
+  "vertices": 1458,
+  "triangles": 1728,
+  "materials": 7,
+  "textures": 7,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -0.4494404196739197,
+    -0.0002165095356758684,
+    -0.49419111013412476
+   ],
+   [
+    0.5357586741447449,
+    0.44751840829849243,
+    0.40245285630226135
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/grove.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Garden.jpg",
+  "limitations": "Static landscape silhouettes. No wind rig. Leaf webs use reverse faces for Muse.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "PLT_042_Sedge",
+  "name": "PLT 042 Sedge",
+  "category": "Trees and Plants",
+  "path": "Trees and Plants/PLT_042_Sedge.glb",
+  "format": "GLB",
+  "size": 217536,
+  "sha256": "537d692a0af383c6b69ec548990da05a18a0ea4582ce634d970c6fe5dd380750",
+  "vertices": 4374,
+  "triangles": 5184,
+  "materials": 7,
+  "textures": 7,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -0.4781520664691925,
+    -0.00021494581596925855,
+    -0.5321652889251709
+   ],
+   [
+    0.44091272354125977,
+    0.5056252479553223,
+    0.3966173231601715
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/grove.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Garden.jpg",
+  "limitations": "Static landscape silhouettes. No wind rig. Leaf webs use reverse faces for Muse.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "PLT_043_Sedge",
+  "name": "PLT 043 Sedge",
+  "category": "Trees and Plants",
+  "path": "Trees and Plants/PLT_043_Sedge.glb",
+  "format": "GLB",
+  "size": 274448,
+  "sha256": "469149d13a1b8e6498999b4e5d0552d60c116ebbac0f5ccc767a44cacb296144",
+  "vertices": 5832,
+  "triangles": 6912,
+  "materials": 7,
+  "textures": 7,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -0.6209797263145447,
+    -0.00024232729629147798,
+    -0.6567122340202332
+   ],
+   [
+    0.5769773125648499,
+    0.6939011812210083,
+    0.6516880989074707
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/grove.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Garden.jpg",
+  "limitations": "Static landscape silhouettes. No wind rig. Leaf webs use reverse faces for Muse.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "PLT_044_Sedge",
+  "name": "PLT 044 Sedge",
+  "category": "Trees and Plants",
+  "path": "Trees and Plants/PLT_044_Sedge.glb",
+  "format": "GLB",
+  "size": 388380,
+  "sha256": "9fe7b6913277c0647de39b36d6e13f348f67733c1f12f2555a87559d2fbc8ac6",
+  "vertices": 8748,
+  "triangles": 10368,
+  "materials": 7,
+  "textures": 7,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -0.920313835144043,
+    -0.0002462850243318826,
+    -0.694200873374939
+   ],
+   [
+    0.7143397331237793,
+    0.7376123070716858,
+    0.7997104525566101
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/grove.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Garden.jpg",
+  "limitations": "Static landscape silhouettes. No wind rig. Leaf webs use reverse faces for Muse.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "PLT_045_Sedge",
+  "name": "PLT 045 Sedge",
+  "category": "Trees and Plants",
+  "path": "Trees and Plants/PLT_045_Sedge.glb",
+  "format": "GLB",
+  "size": 502352,
+  "sha256": "532a9b93948dcc2d751b931a2025d8668139eb1eb5a2e8eb14d6c4eb649041a4",
+  "vertices": 11664,
+  "triangles": 13824,
+  "materials": 7,
+  "textures": 7,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -0.7407913208007812,
+    -0.00024098579888232052,
+    -0.9832183122634888
+   ],
+   [
+    0.7131770253181458,
+    0.7093496918678284,
+    0.8653490543365479
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/grove.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Garden.jpg",
+  "limitations": "Static landscape silhouettes. No wind rig. Leaf webs use reverse faces for Muse.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "PLT_046_Rush",
+  "name": "PLT 046 Rush",
+  "category": "Trees and Plants",
+  "path": "Trees and Plants/PLT_046_Rush.glb",
+  "format": "GLB",
+  "size": 103408,
+  "sha256": "b9c9243ac5a190219f99927eed1a71afe6f001053954fb9adeb2fd56ac8ce046",
+  "vertices": 1458,
+  "triangles": 1728,
+  "materials": 7,
+  "textures": 7,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -0.14293037354946136,
+    -0.00023811195569578558,
+    -0.1571379005908966
+   ],
+   [
+    0.17033325135707855,
+    0.8159328699111938,
+    0.12801137566566467
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/grove.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Garden.jpg",
+  "limitations": "Static landscape silhouettes. No wind rig. Leaf webs use reverse faces for Muse.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "PLT_047_Rush",
+  "name": "PLT 047 Rush",
+  "category": "Trees and Plants",
+  "path": "Trees and Plants/PLT_047_Rush.glb",
+  "format": "GLB",
+  "size": 217512,
+  "sha256": "068cef757965547e91ffc0e76d82ce0cfef38998c76f7b63ee279cfd96523786",
+  "vertices": 4374,
+  "triangles": 5184,
+  "materials": 7,
+  "textures": 7,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -0.30658477544784546,
+    -0.0003023972094524652,
+    -0.34135901927948
+   ],
+   [
+    0.24190513789653778,
+    1.545554757118225,
+    0.27780023217201233
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/grove.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Garden.jpg",
+  "limitations": "Static landscape silhouettes. No wind rig. Leaf webs use reverse faces for Muse.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "PLT_048_Rush",
+  "name": "PLT 048 Rush",
+  "category": "Trees and Plants",
+  "path": "Trees and Plants/PLT_048_Rush.glb",
+  "format": "GLB",
+  "size": 274368,
+  "sha256": "0f7b40dd235027cf31f7c3a550195c39f7d05536bba4d13883f134ac9ef71f4a",
+  "vertices": 5832,
+  "triangles": 6912,
+  "materials": 7,
+  "textures": 7,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -0.2090151011943817,
+    -0.00028763088630512357,
+    -0.34761303663253784
+   ],
+   [
+    0.3160549998283386,
+    1.354379653930664,
+    0.37610840797424316
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/grove.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Garden.jpg",
+  "limitations": "Static landscape silhouettes. No wind rig. Leaf webs use reverse faces for Muse.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "PLT_049_Rush",
+  "name": "PLT 049 Rush",
+  "category": "Trees and Plants",
+  "path": "Trees and Plants/PLT_049_Rush.glb",
+  "format": "GLB",
+  "size": 388216,
+  "sha256": "5219581f0fa0daa267c789118f61ac91468564c74a92010be6b1f60606ed5d57",
+  "vertices": 8748,
+  "triangles": 10368,
+  "materials": 7,
+  "textures": 7,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -0.4487307071685791,
+    -0.0003005452163051814,
+    -0.33479467034339905
+   ],
+   [
+    0.3761325776576996,
+    1.2568124532699585,
+    0.30922380089759827
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/grove.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Garden.jpg",
+  "limitations": "Static landscape silhouettes. No wind rig. Leaf webs use reverse faces for Muse.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "PLT_050_Rush",
+  "name": "PLT 050 Rush",
+  "category": "Trees and Plants",
+  "path": "Trees and Plants/PLT_050_Rush.glb",
+  "format": "GLB",
+  "size": 502548,
+  "sha256": "5eefbd06cbb14c8e852256a2a650fb3e39f8ffb565c0eb48263ea014473aaa78",
+  "vertices": 11664,
+  "triangles": 13824,
+  "materials": 7,
+  "textures": 7,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -0.412124365568161,
+    -0.0003026255581062287,
+    -0.5745634436607361
+   ],
+   [
+    0.4595031142234802,
+    1.3115758895874023,
+    0.554532527923584
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/grove.py",
+  "license": "original",
+  "status": "APPROVED_BACKGROUND",
+  "preview": "Previews/Garden.jpg",
+  "limitations": "Static landscape silhouettes. No wind rig. Leaf webs use reverse faces for Muse.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
  }
 ]

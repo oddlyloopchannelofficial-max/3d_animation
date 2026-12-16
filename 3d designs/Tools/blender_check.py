@@ -10,7 +10,6 @@ for row in json.loads(Path('asset_index.json').read_text()):
  try:
   assert 'FINISHED' in bpy.ops.import_scene.gltf(filepath=os.path.abspath(row['path']))
   meshes=[o for o in bpy.context.scene.objects if o.type=="MESH" and (not row["bones"] or o.find_armature())]
-  if row["bones"]:print("DEBUG",len(meshes),len(bpy.data.armatures),len(bpy.data.actions),sum(len(o.data.polygons) for o in meshes),row["triangles"])
   assert len(meshes)>0
   assert sum(len(o.data.polygons) for o in meshes)==row['triangles']
   if row['bones']:

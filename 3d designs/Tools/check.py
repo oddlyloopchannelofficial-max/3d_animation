@@ -40,6 +40,7 @@ for file in sorted(Path('.').rglob('*.glb')):
  if cat=='Everyday Objects':rec.update(source='Tools/pottery.py',preview='Previews/Ceramics.jpg',limitations='Turned studio collection. Open seam and separate handle shells. Visual meshes only.',status='APPROVED_BACKGROUND')
  if cat=='Furniture':rec.update(source='Tools/joinery.py',preview='Previews/Furniture.jpg',limitations='Static furniture. Joined by material. Doors and drawers are fixed.',status='APPROVED_BACKGROUND')
  if cat=='Modern Houses':rec.update(source='Tools/homes.py',preview='Previews/Homes.jpg',limitations='Exterior only. Static doors and reflective opaque windows. Upper floors are shells.',status='APPROVED_BACKGROUND')
+ if cat=='Trees and Plants':rec.update(source='Tools/grove.py',preview='Previews/Garden.jpg',limitations='Static landscape silhouettes. No wind rig. Leaf webs use reverse faces for Muse.',status='APPROVED_BACKGROUND')
  records.append(rec)
 print(Counter(i['category'] for i in records))
 Path('asset_index.json').write_text(json.dumps(records,indent=1))
