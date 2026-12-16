@@ -3,8 +3,7 @@
   "quality": {
     "APPROVED_WITH_LIMITATIONS": 112,
     "APPROVED_BACKGROUND": 350,
-    "REQUIRES_VISUAL_REVIEW": 280,
-    "REJECTED": 8
+    "REQUIRES_VISUAL_REVIEW": 288
   },
   "blocked": {
     "ANM_034": "Rebuild primate torso and joint hierarchy for climbing.",
@@ -16,6 +15,7 @@
     "CLO_023": "Bib and straps need a continuous sewn structure.",
     "BRD_013": "Train needs continuous feather vanes and a natural folded pose."
   },
+  "revision_note": "Eight failed first versions were revised. Keep the current studies out of automatic selection until detailed motion review. The blocked map records the original findings.",
   "technical": "700 Blender imports. 50 ZIP integrity checks. No hero sign-off.",
   "scope": "Rest poses, sampled movement and staged Blender frames. No complete Muse playback or collision certification."
 }

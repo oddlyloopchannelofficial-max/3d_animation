@@ -24482,51 +24482,6 @@
   "default_selection": false
  },
  {
-  "id": "CLO_015_Traditional_shawl",
-  "name": "Traditional shawl",
-  "category": "Fitted",
-  "path": "Clothing/Fitted/CLO_015_Traditional_shawl.glb",
-  "format": "GLB",
-  "size": 526008,
-  "sha256": "3441bd3d167dfc391816ed36da3a25d8070ea9939fc49b5e20f0df21d21a622d",
-  "vertices": 3645,
-  "triangles": 6840,
-  "materials": 4,
-  "textures": 2,
-  "bones": 20,
-  "clips": [
-   "Observe",
-   "Walk"
-  ],
-  "bounds": [
-   [
-    -0.017880000174045563,
-    0.7319987416267395,
-    -0.14348265528678894
-   ],
-   [
-    0.4201800227165222,
-    1.4341870546340942,
-    0.19896002113819122
-   ]
-  ],
-  "units": "m",
-  "up": "Y",
-  "version": 2,
-  "dependencies": [],
-  "source": "Tools/tailor.py",
-  "license": "CC0 inputs, original tailoring",
-  "status": "REJECTED",
-  "limitations": "Drape reads as a towel rather than a broad shoulder wrap.",
-  "checks": "geometry, indices, weights, animation tracks and Blender import",
-  "geometry_sha256": "f786357a364b70b743ffeb8a9beebe6220db7440cc4ce72a87654eb3bb7e585e",
-  "host": "HUM_IND_003",
-  "refinement": "Tools/refine.py",
-  "proof": "Previews/Proof_CLO.jpg",
-  "preview": "Previews/Proof_CLO.jpg",
-  "default_selection": false
- },
- {
   "id": "CLO_017_Polo_T-shirt",
   "name": "Polo T-shirt",
   "category": "Fitted",
@@ -24654,51 +24609,6 @@
   "checks": "geometry, indices, weights, animation tracks and Blender import",
   "geometry_sha256": "13e1e6ca88871da87bd881ccacb665d341a0ae96d50cf4cd8510ab4641097828",
   "host": "HUM_IND_013",
-  "proof": "Previews/Proof_CLO.jpg",
-  "preview": "Previews/Proof_CLO.jpg",
-  "default_selection": false
- },
- {
-  "id": "CLO_023_Denim_overalls",
-  "name": "Denim overalls",
-  "category": "Fitted",
-  "path": "Clothing/Fitted/CLO_023_Denim_overalls.glb",
-  "format": "GLB",
-  "size": 504768,
-  "sha256": "431b9c8f9566de71ad2e22a68b391b38883ca9458f7336c4bcc6fc3da08b9eae",
-  "vertices": 4100,
-  "triangles": 8124,
-  "materials": 4,
-  "textures": 2,
-  "bones": 20,
-  "clips": [
-   "Observe",
-   "Walk"
-  ],
-  "bounds": [
-   [
-    -0.22088709473609924,
-    0.11313264816999435,
-    -0.11692199110984802
-   ],
-   [
-    0.22088709473609924,
-    1.418816089630127,
-    0.1627388298511505
-   ]
-  ],
-  "units": "m",
-  "up": "Y",
-  "version": 2,
-  "dependencies": [],
-  "source": "Tools/tailor.py",
-  "license": "CC0 inputs, original tailoring",
-  "status": "REJECTED",
-  "limitations": "Bib and straps need a continuous sewn structure.",
-  "checks": "geometry, indices, weights, animation tracks and Blender import",
-  "geometry_sha256": "f347094397a5d8c8b713c88c2eedfdb32e302bf7889cd6944373b01833a14c90",
-  "host": "HUM_IND_003",
-  "refinement": "Tools/refine.py",
   "proof": "Previews/Proof_CLO.jpg",
   "preview": "Previews/Proof_CLO.jpg",
   "default_selection": false
@@ -25846,49 +25756,6 @@
   "limitations": "Study only. Check silhouettes, deformation, species details, ground contact and performance before scene use.",
   "checks": "geometry, indices, weights, animation tracks and Blender import",
   "geometry_sha256": "b1d9b8819b18491b5c8c1398ec849b3c60aecebc663307cd9253ce9c5dca2c6b",
-  "refinement": "Tools/refine.py",
-  "proof": "Previews/Proof_BRD.jpg",
-  "preview": "Previews/Proof_BRD.jpg",
-  "default_selection": false
- },
- {
-  "id": "BRD_013_Peacock",
-  "name": "Peacock",
-  "category": "Birds",
-  "path": "Birds/BRD_013_Peacock.glb",
-  "format": "GLB",
-  "size": 2063756,
-  "sha256": "8ad1b6cb3c41a5445666be9c1c20ab2e8ed27370eb5b3f429094966e426e644e",
-  "vertices": 23093,
-  "triangles": 39612,
-  "materials": 10,
-  "textures": 4,
-  "bones": 9,
-  "clips": [
-   "Look"
-  ],
-  "bounds": [
-   [
-    -1.364606261253357,
-    -0.000717033282853663,
-    -0.6188979744911194
-   ],
-   [
-    1.364606261253357,
-    1.2758430242538452,
-    0.23029999434947968
-   ]
-  ],
-  "units": "m",
-  "up": "Y",
-  "version": 2,
-  "dependencies": [],
-  "source": "Tools/aviary.py",
-  "license": "original",
-  "status": "REJECTED",
-  "limitations": "Train needs continuous feather vanes and a natural folded pose.",
-  "checks": "geometry, indices, weights, animation tracks and Blender import",
-  "geometry_sha256": "eab592f8ed45e336330929475434898642ec714abe4aa4c60a218b13693ac1f7",
   "refinement": "Tools/refine.py",
   "proof": "Previews/Proof_BRD.jpg",
   "preview": "Previews/Proof_BRD.jpg",
@@ -28689,178 +28556,6 @@
   "default_selection": false
  },
  {
-  "id": "ANM_034_Monkey",
-  "name": "Monkey",
-  "category": "Land and Water",
-  "path": "Animals/Land and Water/ANM_034_Monkey.glb",
-  "format": "GLB",
-  "size": 1105092,
-  "sha256": "e7f0103a16dff8700bb15d3e04c9ee95c61da0b9c16cf2c475cf269912e4a6ec",
-  "vertices": 12270,
-  "triangles": 22120,
-  "materials": 8,
-  "textures": 2,
-  "bones": 16,
-  "clips": [
-   "Look",
-   "Walk"
-  ],
-  "bounds": [
-   [
-    -0.12128400057554245,
-    4.21069863421053e-08,
-    -0.5322682857513428
-   ],
-   [
-    0.12128400057554245,
-    0.524399995803833,
-    0.40420857071876526
-   ]
-  ],
-  "units": "m",
-  "up": "Y",
-  "version": 1,
-  "dependencies": [],
-  "source": "Tools/fauna.py",
-  "license": "original",
-  "status": "REJECTED",
-  "limitations": "Rebuild primate torso and joint hierarchy for climbing.",
-  "checks": "geometry, indices, weights, animation tracks and Blender import",
-  "geometry_sha256": "c2e9fb83e78ad0e98d9f8868d16436f4c928519b83e2b84cde945cb5ff5dd27f",
-  "proof": "Previews/Proof_ANM.jpg",
-  "preview": "Previews/Proof_ANM.jpg",
-  "default_selection": false
- },
- {
-  "id": "ANM_035_Gorilla",
-  "name": "Gorilla",
-  "category": "Land and Water",
-  "path": "Animals/Land and Water/ANM_035_Gorilla.glb",
-  "format": "GLB",
-  "size": 1052300,
-  "sha256": "e8135c76f9cc0b5a431c74c5126e73883efc2a7a9b612e264845dcb9311f4d92",
-  "vertices": 12094,
-  "triangles": 21820,
-  "materials": 8,
-  "textures": 2,
-  "bones": 16,
-  "clips": [
-   "Look",
-   "Walk"
-  ],
-  "bounds": [
-   [
-    -0.4207586646080017,
-    1.1502395835805146e-07,
-    -0.5658215284347534
-   ],
-   [
-    0.4207586646080017,
-    1.242226243019104,
-    0.9603108167648315
-   ]
-  ],
-  "units": "m",
-  "up": "Y",
-  "version": 1,
-  "dependencies": [],
-  "source": "Tools/fauna.py",
-  "license": "original",
-  "status": "REJECTED",
-  "limitations": "Quadruped template does not capture gorilla shoulders, arms or knuckle contact.",
-  "checks": "geometry, indices, weights, animation tracks and Blender import",
-  "geometry_sha256": "d593ca6825fb8197f72f0f85887bde52d8f54d372b86c164fd1ed34d55e179d0",
-  "proof": "Previews/Proof_ANM.jpg",
-  "preview": "Previews/Proof_ANM.jpg",
-  "default_selection": false
- },
- {
-  "id": "ANM_036_Chimpanzee",
-  "name": "Chimpanzee",
-  "category": "Land and Water",
-  "path": "Animals/Land and Water/ANM_036_Chimpanzee.glb",
-  "format": "GLB",
-  "size": 1075532,
-  "sha256": "46de077b435ffb2d748c3a7cc385198a1e2040c802cd15eea02cf5554397aa48",
-  "vertices": 12094,
-  "triangles": 21820,
-  "materials": 8,
-  "textures": 2,
-  "bones": 16,
-  "clips": [
-   "Look",
-   "Walk"
-  ],
-  "bounds": [
-   [
-    -0.24544256925582886,
-    8.318697553022503e-08,
-    -0.3744771182537079
-   ],
-   [
-    0.24544256925582886,
-    0.9034000039100647,
-    0.6632809638977051
-   ]
-  ],
-  "units": "m",
-  "up": "Y",
-  "version": 1,
-  "dependencies": [],
-  "source": "Tools/fauna.py",
-  "license": "original",
-  "status": "REJECTED",
-  "limitations": "Primate anatomy and hand support are inadequate.",
-  "checks": "geometry, indices, weights, animation tracks and Blender import",
-  "geometry_sha256": "97b9846fbbc8abf866ea456903ee5d72997e3a2fc2a9c317cd6e480d0b3bd2cc",
-  "proof": "Previews/Proof_ANM.jpg",
-  "preview": "Previews/Proof_ANM.jpg",
-  "default_selection": false
- },
- {
-  "id": "ANM_037_Kangaroo",
-  "name": "Kangaroo",
-  "category": "Land and Water",
-  "path": "Animals/Land and Water/ANM_037_Kangaroo.glb",
-  "format": "GLB",
-  "size": 1111864,
-  "sha256": "2372e1585fc31066bc14522e21e9485c04d746360a24ea09998eab0cefd33d96",
-  "vertices": 12270,
-  "triangles": 22120,
-  "materials": 8,
-  "textures": 2,
-  "bones": 16,
-  "clips": [
-   "Look",
-   "Walk"
-  ],
-  "bounds": [
-   [
-    -0.24544256925582886,
-    1.109159626366818e-07,
-    -1.0060045719146729
-   ],
-   [
-    0.24544256925582886,
-    1.4638999700546265,
-    0.7433235049247742
-   ]
-  ],
-  "units": "m",
-  "up": "Y",
-  "version": 1,
-  "dependencies": [],
-  "source": "Tools/fauna.py",
-  "license": "original",
-  "status": "REJECTED",
-  "limitations": "Requires bipedal hopping, long hind feet and tail support.",
-  "checks": "geometry, indices, weights, animation tracks and Blender import",
-  "geometry_sha256": "1b0aab2dcc26d671e32015af08bdaeb55e39ca860fc249194646d13c659a53c6",
-  "proof": "Previews/Proof_ANM.jpg",
-  "preview": "Previews/Proof_ANM.jpg",
-  "default_selection": false
- },
- {
   "id": "ANM_038_Squirrel",
   "name": "Squirrel",
   "category": "Land and Water",
@@ -29161,49 +28856,6 @@
   "default_selection": false
  },
  {
-  "id": "ANM_045_Turtle",
-  "name": "Turtle",
-  "category": "Land and Water",
-  "path": "Animals/Land and Water/ANM_045_Turtle.glb",
-  "format": "GLB",
-  "size": 1038288,
-  "sha256": "368400704ef930cc11e2ab404e49bab06eea97f86a3a3c03a4aff9e920463226",
-  "vertices": 11367,
-  "triangles": 20440,
-  "materials": 8,
-  "textures": 2,
-  "bones": 16,
-  "clips": [
-   "Look",
-   "Walk"
-  ],
-  "bounds": [
-   [
-    -0.36997100710868835,
-    -0.0586186982691288,
-    -0.3236936926841736
-   ],
-   [
-    0.36997100710868835,
-    0.3235996961593628,
-    0.3230936527252197
-   ]
-  ],
-  "units": "m",
-  "up": "Y",
-  "version": 1,
-  "dependencies": [],
-  "source": "Tools/fauna.py",
-  "license": "original",
-  "status": "REJECTED",
-  "limitations": "Shell and limb intersections require rebuilding.",
-  "checks": "geometry, indices, weights, animation tracks and Blender import",
-  "geometry_sha256": "22506f2beba7e77192dafbdcc073a6fc2e336ec59403c938d63570ed50d41bec",
-  "proof": "Previews/Proof_ANM.jpg",
-  "preview": "Previews/Proof_ANM.jpg",
-  "default_selection": false
- },
- {
   "id": "ANM_046_Shark",
   "name": "Shark",
   "category": "Land and Water",
@@ -29412,5 +29064,354 @@
   "proof": "Previews/Proof_ANM.jpg",
   "preview": "Previews/Proof_ANM.jpg",
   "default_selection": false
+ },
+ {
+  "id": "ANM_034_Monkey",
+  "name": "Monkey",
+  "category": "Land and Water",
+  "path": "Animals/Land and Water/ANM_034_Monkey.glb",
+  "format": "GLB",
+  "size": 852572,
+  "sha256": "fb36299f3473f9d1af02f04b73e0d261a5aa71b8af5164a645a56198cce3ea82",
+  "vertices": 8819,
+  "triangles": 15498,
+  "materials": 8,
+  "textures": 2,
+  "bones": 9,
+  "clips": [
+   "Scan"
+  ],
+  "bounds": [
+   [
+    -0.1585376113653183,
+    0.0004900372587144375,
+    -0.4390152394771576
+   ],
+   [
+    0.1585376113653183,
+    0.5131768584251404,
+    0.23458629846572876
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 3,
+  "dependencies": [],
+  "source": "Tools/fauna.py",
+  "license": "original",
+  "status": "REQUIRES_VISUAL_REVIEW",
+  "limitations": "Revised silhouette. Requires fresh visual, movement and contact approval. No automatic selection.",
+  "checks": "geometry, indices, weights, animation tracks and Blender import",
+  "geometry_sha256": "1140d0a4839a275638898ee48b08e8284acefdcc107193ba1297986ba07e497f",
+  "refinement": "Tools/repair_studies.py",
+  "default_selection": false,
+  "proof": "Previews/Proof_ANM.jpg",
+  "preview": "Previews/Proof_ANM.jpg"
+ },
+ {
+  "id": "ANM_035_Gorilla",
+  "name": "Gorilla",
+  "category": "Land and Water",
+  "path": "Animals/Land and Water/ANM_035_Gorilla.glb",
+  "format": "GLB",
+  "size": 799812,
+  "sha256": "9f8689d3b88d29c6f0de83455cbd52bf287f7bab35387582beaea6074fe70aee",
+  "vertices": 8643,
+  "triangles": 15198,
+  "materials": 8,
+  "textures": 2,
+  "bones": 9,
+  "clips": [
+   "Scan"
+  ],
+  "bounds": [
+   [
+    -0.580284059047699,
+    0.0011800896609202027,
+    -0.3598518371582031
+   ],
+   [
+    0.580284059047699,
+    1.2358136177062988,
+    0.5649220943450928
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 3,
+  "dependencies": [],
+  "source": "Tools/fauna.py",
+  "license": "original",
+  "status": "REQUIRES_VISUAL_REVIEW",
+  "limitations": "Revised silhouette. Requires fresh visual, movement and contact approval. No automatic selection.",
+  "checks": "geometry, indices, weights, animation tracks and Blender import",
+  "geometry_sha256": "9a53f8285adddfb6ddeb0ccb58156238a788ac8941d8e8caa5c4517c7a8b6497",
+  "refinement": "Tools/repair_studies.py",
+  "default_selection": false,
+  "proof": "Previews/Proof_ANM.jpg",
+  "preview": "Previews/Proof_ANM.jpg"
+ },
+ {
+  "id": "ANM_036_Chimpanzee",
+  "name": "Chimpanzee",
+  "category": "Land and Water",
+  "path": "Animals/Land and Water/ANM_036_Chimpanzee.glb",
+  "format": "GLB",
+  "size": 823116,
+  "sha256": "2353272ffb8fdd272b208cdd6b547c21ffb3d1ccb4ac1acc0a97ae1ec5618adc",
+  "vertices": 8643,
+  "triangles": 15198,
+  "materials": 8,
+  "textures": 2,
+  "bones": 9,
+  "clips": [
+   "Scan"
+  ],
+  "bounds": [
+   [
+    -0.31794852018356323,
+    0.0008200622978620231,
+    -0.25006651878356934
+   ],
+   [
+    0.31794852018356323,
+    0.8587857484817505,
+    0.39257296919822693
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 3,
+  "dependencies": [],
+  "source": "Tools/fauna.py",
+  "license": "original",
+  "status": "REQUIRES_VISUAL_REVIEW",
+  "limitations": "Revised silhouette. Requires fresh visual, movement and contact approval. No automatic selection.",
+  "checks": "geometry, indices, weights, animation tracks and Blender import",
+  "geometry_sha256": "249f677b1a11b8e82413188add1210d07d5e84d4109440bca7a98895248fe1cb",
+  "refinement": "Tools/repair_studies.py",
+  "default_selection": false,
+  "proof": "Previews/Proof_ANM.jpg",
+  "preview": "Previews/Proof_ANM.jpg"
+ },
+ {
+  "id": "ANM_037_Kangaroo",
+  "name": "Kangaroo",
+  "category": "Land and Water",
+  "path": "Animals/Land and Water/ANM_037_Kangaroo.glb",
+  "format": "GLB",
+  "size": 810172,
+  "sha256": "a9867a4b18290d453e3f59cbfba5bd0568251ddfcc4f8e7ce70280aa8b610134",
+  "vertices": 8222,
+  "triangles": 14862,
+  "materials": 8,
+  "textures": 2,
+  "bones": 9,
+  "clips": [
+   "Scan",
+   "Hop"
+  ],
+  "bounds": [
+   [
+    -0.35624000430107117,
+    1.0219996937621545e-07,
+    -1.3080862760543823
+   ],
+   [
+    0.35624000430107117,
+    1.657099962234497,
+    0.7410473227500916
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 3,
+  "dependencies": [],
+  "source": "Tools/fauna.py",
+  "license": "original",
+  "status": "REQUIRES_VISUAL_REVIEW",
+  "limitations": "Revised silhouette. Requires fresh visual, movement and contact approval. No automatic selection.",
+  "checks": "geometry, indices, weights, animation tracks and Blender import",
+  "geometry_sha256": "b5660867e16b5e8e74c9f5c9f159df4e5887d6e2f82c052fb8b7d7273524cdfc",
+  "refinement": "Tools/repair_studies.py",
+  "default_selection": false,
+  "proof": "Previews/Proof_ANM.jpg",
+  "preview": "Previews/Proof_ANM.jpg"
+ },
+ {
+  "id": "ANM_045_Turtle",
+  "name": "Turtle",
+  "category": "Land and Water",
+  "path": "Animals/Land and Water/ANM_045_Turtle.glb",
+  "format": "GLB",
+  "size": 916836,
+  "sha256": "1af75882d89f3eb72be30da2c4cccf705f0b98a3f10d5310691cb7de98129a4d",
+  "vertices": 9889,
+  "triangles": 17328,
+  "materials": 8,
+  "textures": 2,
+  "bones": 6,
+  "clips": [
+   "Explore"
+  ],
+  "bounds": [
+   [
+    -0.21521978080272675,
+    0.002474225126206875,
+    -0.22999045252799988
+   ],
+   [
+    0.21521978080272675,
+    0.17499768733978271,
+    0.3370276987552643
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 3,
+  "dependencies": [],
+  "source": "Tools/fauna.py",
+  "license": "original",
+  "status": "REQUIRES_VISUAL_REVIEW",
+  "limitations": "Revised silhouette. Requires fresh visual, movement and contact approval. No automatic selection.",
+  "checks": "geometry, indices, weights, animation tracks and Blender import",
+  "geometry_sha256": "b36f88bcbeb8c52a2fb3c228f7a1c6f27dfcffc2231e88d5d821e4a8792abcc3",
+  "refinement": "Tools/repair_studies.py",
+  "default_selection": false,
+  "proof": "Previews/Proof_ANM.jpg",
+  "preview": "Previews/Proof_ANM.jpg"
+ },
+ {
+  "id": "BRD_013_Peacock",
+  "name": "Peacock",
+  "category": "Birds",
+  "path": "Birds/BRD_013_Peacock.glb",
+  "format": "GLB",
+  "size": 4109956,
+  "sha256": "11d7e1724eb661805cd6ee265350fb4af7e051829a216f542f0970d042c4f9f5",
+  "vertices": 51993,
+  "triangles": 90704,
+  "materials": 10,
+  "textures": 4,
+  "bones": 9,
+  "clips": [
+   "Look"
+  ],
+  "bounds": [
+   [
+    -1.364606261253357,
+    -0.000717033282853663,
+    -0.6188979744911194
+   ],
+   [
+    1.364606261253357,
+    1.2758430242538452,
+    0.23029999434947968
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 3,
+  "dependencies": [],
+  "source": "Tools/aviary.py",
+  "license": "original",
+  "status": "REQUIRES_VISUAL_REVIEW",
+  "limitations": "Revised silhouette. Requires fresh visual, movement and contact approval. No automatic selection.",
+  "checks": "geometry, indices, weights, animation tracks and Blender import",
+  "geometry_sha256": "031b286a822bab71875d0f68494e959c2e189c6ae2acd9dbb4d396c6ce428def",
+  "refinement": "Tools/repair_studies.py",
+  "default_selection": false,
+  "proof": "Previews/Proof_BRD.jpg",
+  "preview": "Previews/Proof_BRD.jpg"
+ },
+ {
+  "id": "CLO_015_Traditional_shawl",
+  "name": "Traditional shawl",
+  "category": "Fitted",
+  "path": "Clothing/Fitted/CLO_015_Traditional_shawl.glb",
+  "format": "GLB",
+  "size": 927380,
+  "sha256": "592401686ab267de5410deda53c94eeb52e469951cd256ec912f2fa0babc6118",
+  "vertices": 9537,
+  "triangles": 18016,
+  "materials": 4,
+  "textures": 2,
+  "bones": 20,
+  "clips": [
+   "Observe",
+   "Walk"
+  ],
+  "bounds": [
+   [
+    -0.3659999966621399,
+    0.7910000085830688,
+    -0.15999209880828857
+   ],
+   [
+    0.3659999966621399,
+    1.472965121269226,
+    0.17899999022483826
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 3,
+  "dependencies": [],
+  "source": "Tools/tailor.py",
+  "license": "CC0 inputs, original tailoring",
+  "status": "REQUIRES_VISUAL_REVIEW",
+  "limitations": "Revised silhouette. Requires fresh visual, movement and contact approval. No automatic selection.",
+  "checks": "geometry, indices, weights, animation tracks and Blender import",
+  "geometry_sha256": "259e5da96b4183e11e22d18b562d7807c730c269a1ec570d8c01efca298ea559",
+  "host": "HUM_IND_003",
+  "refinement": "Tools/repair_studies.py",
+  "default_selection": false,
+  "proof": "Previews/Proof_CLO.jpg",
+  "preview": "Previews/Proof_CLO.jpg"
+ },
+ {
+  "id": "CLO_023_Denim_overalls",
+  "name": "Denim overalls",
+  "category": "Fitted",
+  "path": "Clothing/Fitted/CLO_023_Denim_overalls.glb",
+  "format": "GLB",
+  "size": 932688,
+  "sha256": "703d3e7d5daecbc7533415ae40c4df6ddb9854b0810ac4a650b0ca46145cd3cf",
+  "vertices": 10411,
+  "triangles": 20000,
+  "materials": 4,
+  "textures": 2,
+  "bones": 20,
+  "clips": [
+   "Observe",
+   "Walk"
+  ],
+  "bounds": [
+   [
+    -0.22088709473609924,
+    0.11313264816999435,
+    -0.12700000405311584
+   ],
+   [
+    0.22088709473609924,
+    1.4359999895095825,
+    0.17725883424282074
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 3,
+  "dependencies": [],
+  "source": "Tools/tailor.py",
+  "license": "CC0 inputs, original tailoring",
+  "status": "REQUIRES_VISUAL_REVIEW",
+  "limitations": "Revised silhouette. Requires fresh visual, movement and contact approval. No automatic selection.",
+  "checks": "geometry, indices, weights, animation tracks and Blender import",
+  "geometry_sha256": "094309d8de2a67afb099e3861eb67b62214ce44a9e26f0c4de32f0128c66810c",
+  "host": "HUM_IND_003",
+  "refinement": "Tools/repair_studies.py",
+  "default_selection": false,
+  "proof": "Previews/Proof_CLO.jpg",
+  "preview": "Previews/Proof_CLO.jpg"
  }
 ]

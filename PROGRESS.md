@@ -23,7 +23,7 @@ Branch codex-v8-studio-01. The first 626 assets comprise 519 previously indexed 
 
 ## Resume
 
-Use the current branch tip and 3d designs/asset_index.json. Preserve existing files. Check the pending IDs in Tools/catalogue.json if present. Run Tools/ledger.py from 3d designs after Blender checks. Verify the branch after each ten new files and the final partial batch. The earlier interrupted MP4 is not a deliverable.
+Use the current branch tip and 3d designs/asset_index.json. Preserve existing files. Tools/catalogue.json records the expansion requests. Compare its IDs to the live index before scheduling work. Run Tools/ledger.py from 3d designs after Blender checks. Verify the branch after each ten new files and the final partial batch. The earlier interrupted MP4 is not a deliverable.
 
 ## Verified recovery and expansion
 
@@ -32,3 +32,5 @@ Use the current branch tip and 3d designs/asset_index.json. Preserve existing fi
 - 4405d634, 7af96289 and 23f87de3 updated 30 study meshes. All 124 expansion files matched their remote Git blob hashes after refinement.
 - 57d66e9b published proof sheets covering all 700 GLBs. Quality Reports/Review.json records the visual triage. Existing background and limited-use classifications are inherited, not new hero approvals.
 - SCENE.md documents the 45-second scene, its tested offline checks and the missing Muse runtime. The nine Cycles previews are composition checks only. The MP4 is pending.
+- 6cd7e883 added the scene and first rejection list. The eight excluded studies were subsequently revised, compacted, reimported and marked for review. All eight remain excluded from automatic selection. The three primates have head scanning only. The kangaroo has a preliminary vertical hop and the turtle has a neck motion. More species-specific locomotion and fit checks are needed.
+- Current status covers 350 inherited background approvals, 112 inherited limited-use approvals and 288 review entries. Zero hero approvals. Next priority is motion and interaction review, improved surfaces and faces, then a full Muse proof run before production.

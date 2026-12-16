@@ -9,7 +9,7 @@ for r in rows:
   group=r['id'].split('_')[0];r['proof']='Previews/Proof_'+group+'.jpg'
   assert Path(r['proof']).exists(),r['id']
   if not r.get('preview'):r['preview']=r['proof']
- if r['id'][:7] in issues:
+ if r['id'][:7] in issues and r.get('version',1)<3:
   r.update(status='REJECTED',limitations=issues[r['id'][:7]],default_selection=False)
  elif r['status']=='REQUIRES_VISUAL_REVIEW':r['default_selection']=False
  assert hashlib.sha256(Path(r['path']).read_bytes()).hexdigest()==r['sha256']
@@ -17,4 +17,4 @@ assert len(rows)==len(set(x['sha256'] for x in rows))==750
 p.write_text(json.dumps(rows,indent=1))
 status=collections.Counter(r['status'] for r in rows)
 print(status)
-Path('Quality Reports/Review.json').write_text(json.dumps(dict(inventory=len(rows),quality=status,blocked=issues,technical='700 Blender imports. 50 ZIP integrity checks. No hero sign-off.',scope='Rest poses, sampled movement and staged Blender frames. No complete Muse playback or collision certification.'),indent=2))
+Path('Quality Reports/Review.json').write_text(json.dumps(dict(inventory=len(rows),quality=status,blocked=issues,revision_note='Eight failed first versions were revised. Keep the current studies out of automatic selection until detailed motion review. The blocked map records the original findings.',technical='700 Blender imports. 50 ZIP integrity checks. No hero sign-off.',scope='Rest poses, sampled movement and staged Blender frames. No complete Muse playback or collision certification.'),indent=2))

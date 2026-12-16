@@ -46,7 +46,9 @@ assert len(rows)==len({r['id'] for r in rows})==len({r['sha256'] for r in rows})
 save('asset_index.json',rows)
 c=Counter(r['path'].split('/')[0] for r in rows)
 print(len(rows),c)
-Path('../PROGRESS.md').write_text(f"""# V8 library checkpoint
+record=Path('../PROGRESS.md')
+suffix=record.read_text().partition('## Verified recovery and expansion')[2] if record.exists() else ''
+record.write_text(f"""# V8 library checkpoint
 
 Branch codex-v8-studio-01. The first 626 assets comprise 519 previously indexed entries plus 96 recovered people and 11 recovered garments. The 23 older prototypes are excluded.
 
@@ -57,5 +59,5 @@ Branch codex-v8-studio-01. The first 626 assets comprise 519 previously indexed 
 """+''.join(f'- {k} — {v}\n' for k,v in sorted(c.items()))+"""
 ## Resume
 
-Use the current branch tip and 3d designs/asset_index.json. Preserve existing files. Check the pending IDs in Tools/catalogue.json if present. Run Tools/ledger.py from 3d designs after Blender checks. Verify the branch after each ten new files and the final partial batch. The earlier interrupted MP4 is not a deliverable.
-""")
+Use the current branch tip and 3d designs/asset_index.json. Preserve existing files. Tools/catalogue.json records the expansion requests. Compare its IDs to the live index before scheduling work. Run Tools/ledger.py from 3d designs after Blender checks. Verify the branch after each ten new files and the final partial batch. The earlier interrupted MP4 is not a deliverable.
+"""+("\n## Verified recovery and expansion"+suffix if suffix else ""))
