@@ -2,14 +2,14 @@
 
 Branch codex-v8-studio-01. The first 626 assets comprise 519 previously indexed entries plus 96 recovered people and 11 recovered garments. The 23 older prototypes are excluded.
 
-636/750 inventoried (84.80%). 586 GLBs and 50 surface packs. 114 inventory slots remain. Blender import, SHA-256, position signatures and rig checks are technical checks only. No new hero approval. Review close-ups, garment collisions, species anatomy, action timing and Muse playback separately.
+646/750 inventoried (86.13%). 596 GLBs and 50 surface packs. 104 inventory slots remain. Blender import, SHA-256, position signatures and rig checks are technical checks only. No new hero approval. Review close-ups, garment collisions, species anatomy, action timing and Muse playback separately.
 
 ## Inventory
 
 - Animals — 6
 - Birds — 6
 - Buildings — 50
-- Clothing — 24
+- Clothing — 34
 - Everyday Objects — 50
 - Furniture — 50
 - Historical Houses — 50
