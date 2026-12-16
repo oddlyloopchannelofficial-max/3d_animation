@@ -2,7 +2,10 @@
 import numpy as np, json, struct, io
 from pathlib import Path
 from PIL import Image
-import trimesh as tm
+try:
+ import trimesh as tm
+except ImportError:
+ tm=None
 from scipy.spatial.transform import Rotation
 
 def unit(a):return a/np.maximum(1e-15,np.linalg.norm(a,axis=-1,keepdims=True))
@@ -32,7 +35,12 @@ class Model:
  def part(self,v,f,m,uv=None,skin=None):
   v=np.asarray(v);f=np.asarray(f);assert f.min()>=0 and f.max()<len(v)
   k,f=np.unique(f.ravel(),return_inverse=True);f=f.reshape(-1,3);v=v[k];assert len(v)<65535
-  n=tm.Trimesh(v,f,process=False).vertex_normals.copy()
+  if tm is not None:n=tm.Trimesh(v,f,process=False).vertex_normals.copy()
+  else:
+   a,b,c=v[f].transpose(1,0,2);face=np.cross(b-a,c-a)
+   n=np.zeros_like(v,dtype=float)
+   for k0 in range(3):np.add.at(n,f[:,k0],face)
+   n=unit(n)
   n[np.linalg.norm(n,axis=1)<.5]=[0,1,0]
   a=dict(POSITION=self.acc(v),NORMAL=self.acc(n),TEXCOORD_0=self.acc(v[:,:2] if uv is None else uv[k]))
   if skin:
