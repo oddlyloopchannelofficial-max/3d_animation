@@ -1,0 +1,1082 @@
+[
+ {
+  "id": "HUM_AME_003",
+  "name": "Orchard worker 003 (American)",
+  "category": "American",
+  "path": "Humans/American/HUM_AME_003.glb",
+  "format": "GLB",
+  "size": 1144780,
+  "sha256": "a4c5c933a875e80b18daa047f0a75116d4db781273fc6fdbe22db43da16a389a",
+  "vertices": 13900,
+  "triangles": 27062,
+  "materials": 11,
+  "textures": 3,
+  "bones": 20,
+  "clips": [
+   "Observe",
+   "Walk"
+  ],
+  "bounds": [
+   [
+    -0.5053414106369019,
+    0.0,
+    -0.1414615511894226
+   ],
+   [
+    0.5053414106369019,
+    1.6811603307724,
+    0.3753446638584137
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "HM08 + Tools/people.py",
+  "license": "CC0 inputs, original additions",
+  "status": "REQUIRES_VISUAL_REVIEW",
+  "preview": "Previews/Cast3.jpg",
+  "limitations": "Adult crowd study. Review wrist and hem intersections, headwear fit and facial detail. Clothing is illustrative.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load weights and 17 poses",
+  "gender": "female",
+  "seed": 61103,
+  "outfit": "Orchard worker",
+  "geometry_sha256": "518955ae86b277d355fbf8623ba40a45c560faa11d4804b83b960347b401218a",
+  "pivot": "Origin in asset coordinates, see bounds"
+ },
+ {
+  "id": "HUM_AME_004",
+  "name": "Road crew 004 (American)",
+  "category": "American",
+  "path": "Humans/American/HUM_AME_004.glb",
+  "format": "GLB",
+  "size": 1102184,
+  "sha256": "8b637b945131c9f60f1cba1f29f11420e79a39b255b08e3c25255855c1a1cfce",
+  "vertices": 13413,
+  "triangles": 26072,
+  "materials": 11,
+  "textures": 3,
+  "bones": 20,
+  "clips": [
+   "Observe",
+   "Walk"
+  ],
+  "bounds": [
+   [
+    -0.5088783502578735,
+    0.0,
+    -0.10978971421718597
+   ],
+   [
+    0.5088783502578735,
+    1.680932879447937,
+    0.3622286319732666
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "HM08 + Tools/people.py",
+  "license": "CC0 inputs, original additions",
+  "status": "REQUIRES_VISUAL_REVIEW",
+  "preview": "Previews/Cast3.jpg",
+  "limitations": "Adult crowd study. Review wrist and hem intersections, headwear fit and facial detail. Clothing is illustrative.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load weights and 17 poses",
+  "gender": "male",
+  "seed": 61104,
+  "outfit": "Road crew",
+  "geometry_sha256": "271ee6709a0ccb5dfc714e79f9176a1ec69c0048cc41364ee1e68a7519d83a74",
+  "pivot": "Origin in asset coordinates, see bounds"
+ },
+ {
+  "id": "HUM_AME_005",
+  "name": "Clinic staff 005 (American)",
+  "category": "American",
+  "path": "Humans/American/HUM_AME_005.glb",
+  "format": "GLB",
+  "size": 1110052,
+  "sha256": "6d45787fefdbccff9e9adc70b06d6ea77b0ff67cfa52ef427255f1f3c79cfa44",
+  "vertices": 13699,
+  "triangles": 26746,
+  "materials": 11,
+  "textures": 3,
+  "bones": 20,
+  "clips": [
+   "Observe",
+   "Walk"
+  ],
+  "bounds": [
+   [
+    -0.5842094421386719,
+    0.0,
+    -0.10298822075128555
+   ],
+   [
+    0.5842094421386719,
+    1.779166579246521,
+    0.3531072437763214
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "HM08 + Tools/people.py",
+  "license": "CC0 inputs, original additions",
+  "status": "REQUIRES_VISUAL_REVIEW",
+  "preview": "Previews/Cast3.jpg",
+  "limitations": "Adult crowd study. Review wrist and hem intersections, headwear fit and facial detail. Clothing is illustrative.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load weights and 17 poses",
+  "gender": "female",
+  "seed": 61105,
+  "outfit": "Clinic staff",
+  "geometry_sha256": "869386cebbe6a5ca1f97c01451413267f51636734990ed75536dd5a6d6c0d2fd",
+  "pivot": "Origin in asset coordinates, see bounds"
+ },
+ {
+  "id": "HUM_AME_006",
+  "name": "Cycling courier 006 (American)",
+  "category": "American",
+  "path": "Humans/American/HUM_AME_006.glb",
+  "format": "GLB",
+  "size": 1115196,
+  "sha256": "ae779561b0990b05bb4b984cdff6c426342638cb427dc27c6e92fc0b93368eee",
+  "vertices": 13832,
+  "triangles": 26904,
+  "materials": 11,
+  "textures": 3,
+  "bones": 20,
+  "clips": [
+   "Observe",
+   "Walk"
+  ],
+  "bounds": [
+   [
+    -0.5799406170845032,
+    0.0,
+    -0.11125078052282333
+   ],
+   [
+    0.5799406170845032,
+    1.8008184432983398,
+    0.3719977140426636
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "HM08 + Tools/people.py",
+  "license": "CC0 inputs, original additions",
+  "status": "REQUIRES_VISUAL_REVIEW",
+  "preview": "Previews/Cast3.jpg",
+  "limitations": "Adult crowd study. Review wrist and hem intersections, headwear fit and facial detail. Clothing is illustrative.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load weights and 17 poses",
+  "gender": "male",
+  "seed": 61106,
+  "outfit": "Cycling courier",
+  "geometry_sha256": "695d10641c91b62205b9e8b87b367f534a84443f92195d708c992f61a8812520",
+  "pivot": "Origin in asset coordinates, see bounds"
+ },
+ {
+  "id": "HUM_AME_007",
+  "name": "Warehouse staff 007 (American)",
+  "category": "American",
+  "path": "Humans/American/HUM_AME_007.glb",
+  "format": "GLB",
+  "size": 1104420,
+  "sha256": "b552e0328206befd08877c6988a3c78563cadfb9656e4bbb6bdcd5891b329524",
+  "vertices": 13425,
+  "triangles": 26104,
+  "materials": 11,
+  "textures": 3,
+  "bones": 20,
+  "clips": [
+   "Observe",
+   "Walk"
+  ],
+  "bounds": [
+   [
+    -0.5378652215003967,
+    0.0,
+    -0.10613780468702316
+   ],
+   [
+    0.5378652215003967,
+    1.6844135522842407,
+    0.3127179443836212
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "HM08 + Tools/people.py",
+  "license": "CC0 inputs, original additions",
+  "status": "REQUIRES_VISUAL_REVIEW",
+  "preview": "Previews/Cast3.jpg",
+  "limitations": "Adult crowd study. Review wrist and hem intersections, headwear fit and facial detail. Clothing is illustrative.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load weights and 17 poses",
+  "gender": "female",
+  "seed": 61107,
+  "outfit": "Warehouse staff",
+  "geometry_sha256": "2045fcb57d714c84454216cec495aecbb32057bda9e1c8b240852eea37f41a3e",
+  "pivot": "Origin in asset coordinates, see bounds"
+ },
+ {
+  "id": "HUM_AME_008",
+  "name": "Field biologist 008 (American)",
+  "category": "American",
+  "path": "Humans/American/HUM_AME_008.glb",
+  "format": "GLB",
+  "size": 1103232,
+  "sha256": "8227e87ba7f3e1cd756a46ef185118f76b5d7406b7fe3f0372e657ab3e705887",
+  "vertices": 13407,
+  "triangles": 26060,
+  "materials": 11,
+  "textures": 3,
+  "bones": 20,
+  "clips": [
+   "Observe",
+   "Walk"
+  ],
+  "bounds": [
+   [
+    -0.5113754272460938,
+    0.0,
+    -0.16181980073451996
+   ],
+   [
+    0.5113754272460938,
+    1.6762348413467407,
+    0.35735946893692017
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "HM08 + Tools/people.py",
+  "license": "CC0 inputs, original additions",
+  "status": "REQUIRES_VISUAL_REVIEW",
+  "preview": "Previews/Cast3.jpg",
+  "limitations": "Adult crowd study. Review wrist and hem intersections, headwear fit and facial detail. Clothing is illustrative.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load weights and 17 poses",
+  "gender": "male",
+  "seed": 61108,
+  "outfit": "Field biologist",
+  "geometry_sha256": "bef225fa653aec5513d5c8296237e225b9f567d21a28c3f1214889849f2d1405",
+  "pivot": "Origin in asset coordinates, see bounds"
+ },
+ {
+  "id": "HUM_AME_009",
+  "name": "Service crew 009 (American)",
+  "category": "American",
+  "path": "Humans/American/HUM_AME_009.glb",
+  "format": "GLB",
+  "size": 1069672,
+  "sha256": "ed24a94a6edc3a963749cb769271056c936472a21d1c5a47f3bd6d9a60a6999a",
+  "vertices": 13229,
+  "triangles": 25816,
+  "materials": 11,
+  "textures": 3,
+  "bones": 20,
+  "clips": [
+   "Observe",
+   "Walk"
+  ],
+  "bounds": [
+   [
+    -0.48824602365493774,
+    0.0,
+    -0.10143614560365677
+   ],
+   [
+    0.48824602365493774,
+    1.7096751928329468,
+    0.35164597630500793
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "HM08 + Tools/people.py",
+  "license": "CC0 inputs, original additions",
+  "status": "REQUIRES_VISUAL_REVIEW",
+  "preview": "Previews/Cast3.jpg",
+  "limitations": "Adult crowd study. Review wrist and hem intersections, headwear fit and facial detail. Clothing is illustrative.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load weights and 17 poses",
+  "gender": "female",
+  "seed": 61109,
+  "outfit": "Service crew",
+  "geometry_sha256": "727d77fa158a641af7bf53bd4f8970738001c5247dd57dab714b60c55f4f53c9",
+  "pivot": "Origin in asset coordinates, see bounds"
+ },
+ {
+  "id": "HUM_AME_010",
+  "name": "Resident 010 (American)",
+  "category": "American",
+  "path": "Humans/American/HUM_AME_010.glb",
+  "format": "GLB",
+  "size": 1083308,
+  "sha256": "9586099bb95368916556ef50dc5f34a052f3aa21e87c0fe9a6b4bfbf4a7e9bdd",
+  "vertices": 13065,
+  "triangles": 25660,
+  "materials": 9,
+  "textures": 3,
+  "bones": 20,
+  "clips": [
+   "Observe",
+   "Walk"
+  ],
+  "bounds": [
+   [
+    -0.5659059286117554,
+    0.0,
+    -0.12629784643650055
+   ],
+   [
+    0.5659059286117554,
+    1.7483240365982056,
+    0.36252060532569885
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "HM08 + Tools/people.py",
+  "license": "CC0 inputs, original additions",
+  "status": "REQUIRES_VISUAL_REVIEW",
+  "preview": "Previews/Cast3.jpg",
+  "limitations": "Adult crowd study. Review wrist and hem intersections, headwear fit and facial detail. Clothing is illustrative.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load weights and 17 poses",
+  "gender": "male",
+  "seed": 61110,
+  "outfit": "Resident",
+  "geometry_sha256": "d7056b1b8bb470268e1bbc0e5b5a9814a73a73bd455737ff37fa4936df759a97",
+  "pivot": "Origin in asset coordinates, see bounds"
+ },
+ {
+  "id": "HUM_AME_011",
+  "name": "Mechanic 011 (American)",
+  "category": "American",
+  "path": "Humans/American/HUM_AME_011.glb",
+  "format": "GLB",
+  "size": 1167808,
+  "sha256": "9dea7939b286342c8f2e9e721df0110b501ea6a649221ff03fd28d5f5eaae307",
+  "vertices": 14342,
+  "triangles": 28174,
+  "materials": 9,
+  "textures": 3,
+  "bones": 20,
+  "clips": [
+   "Observe",
+   "Walk"
+  ],
+  "bounds": [
+   [
+    -0.5465844869613647,
+    0.0,
+    -0.11367061734199524
+   ],
+   [
+    0.5465844869613647,
+    1.7152525186538696,
+    0.3223983347415924
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "HM08 + Tools/people.py",
+  "license": "CC0 inputs, original additions",
+  "status": "REQUIRES_VISUAL_REVIEW",
+  "preview": "Previews/Cast3.jpg",
+  "limitations": "Adult crowd study. Review wrist and hem intersections, headwear fit and facial detail. Clothing is illustrative.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load weights and 17 poses",
+  "gender": "female",
+  "seed": 61111,
+  "outfit": "Mechanic",
+  "geometry_sha256": "047c1f47e64ead1647b48c6278d7f49ac59d4c4dde1f6a06c70e426cceb2c907",
+  "pivot": "Origin in asset coordinates, see bounds"
+ },
+ {
+  "id": "HUM_AME_012",
+  "name": "Student 012 (American)",
+  "category": "American",
+  "path": "Humans/American/HUM_AME_012.glb",
+  "format": "GLB",
+  "size": 1125056,
+  "sha256": "11d7413e30a115e0fab8935f45307e5e293d5a6f0da513df14305ffbd45200a3",
+  "vertices": 13874,
+  "triangles": 27016,
+  "materials": 11,
+  "textures": 3,
+  "bones": 20,
+  "clips": [
+   "Observe",
+   "Walk"
+  ],
+  "bounds": [
+   [
+    -0.565066933631897,
+    0.0,
+    -0.1151280328631401
+   ],
+   [
+    0.565066933631897,
+    1.7179408073425293,
+    0.356136292219162
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "HM08 + Tools/people.py",
+  "license": "CC0 inputs, original additions",
+  "status": "REQUIRES_VISUAL_REVIEW",
+  "preview": "Previews/Cast3.jpg",
+  "limitations": "Adult crowd study. Review wrist and hem intersections, headwear fit and facial detail. Clothing is illustrative.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load weights and 17 poses",
+  "gender": "male",
+  "seed": 61112,
+  "outfit": "Student",
+  "geometry_sha256": "05871cc2223773047a31c21751f5c8d325c908e5ba8cefd24b61e8792f5c57fa",
+  "pivot": "Origin in asset coordinates, see bounds"
+ },
+ {
+  "id": "HUM_AME_013",
+  "name": "Office staff 013 (American)",
+  "category": "American",
+  "path": "Humans/American/HUM_AME_013.glb",
+  "format": "GLB",
+  "size": 1046240,
+  "sha256": "c0e4a1acbecf645859d149fb5f80dc28df5e4ca70052b6c7248f163edec5fbab",
+  "vertices": 12898,
+  "triangles": 25322,
+  "materials": 9,
+  "textures": 3,
+  "bones": 20,
+  "clips": [
+   "Observe",
+   "Walk"
+  ],
+  "bounds": [
+   [
+    -0.5322794318199158,
+    0.0,
+    -0.10340616852045059
+   ],
+   [
+    0.5322794318199158,
+    1.671545386314392,
+    0.3730928897857666
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "HM08 + Tools/people.py",
+  "license": "CC0 inputs, original additions",
+  "status": "REQUIRES_VISUAL_REVIEW",
+  "preview": "Previews/Cast3.jpg",
+  "limitations": "Adult crowd study. Review wrist and hem intersections, headwear fit and facial detail. Clothing is illustrative.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load weights and 17 poses",
+  "gender": "female",
+  "seed": 61113,
+  "outfit": "Office staff",
+  "geometry_sha256": "383e16c6eb717f3b76df27cc57a562dbc0f2f99e05b8441f54f25938a4b7caf5",
+  "pivot": "Origin in asset coordinates, see bounds"
+ },
+ {
+  "id": "HUM_AME_014",
+  "name": "Construction supervisor 014 (American)",
+  "category": "American",
+  "path": "Humans/American/HUM_AME_014.glb",
+  "format": "GLB",
+  "size": 1135588,
+  "sha256": "ae7cb76c7e73f8d4d1e216f397b4b0bc05f829a2d7002d5d57c49be225df91ad",
+  "vertices": 13908,
+  "triangles": 27062,
+  "materials": 11,
+  "textures": 3,
+  "bones": 20,
+  "clips": [
+   "Observe",
+   "Walk"
+  ],
+  "bounds": [
+   [
+    -0.5924224257469177,
+    0.0,
+    -0.12402769178152084
+   ],
+   [
+    0.5924224257469177,
+    1.742663860321045,
+    0.36883702874183655
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "HM08 + Tools/people.py",
+  "license": "CC0 inputs, original additions",
+  "status": "REQUIRES_VISUAL_REVIEW",
+  "preview": "Previews/Cast3.jpg",
+  "limitations": "Adult crowd study. Review wrist and hem intersections, headwear fit and facial detail. Clothing is illustrative.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load weights and 17 poses",
+  "gender": "male",
+  "seed": 61114,
+  "outfit": "Construction supervisor",
+  "geometry_sha256": "c7e3def18db9df9ed43e907bb404a38843e3eba278d7754681b36bea5473b99c",
+  "pivot": "Origin in asset coordinates, see bounds"
+ },
+ {
+  "id": "HUM_IND_003",
+  "name": "Orchard worker 003 (Indian)",
+  "category": "Indian",
+  "path": "Humans/Indian/HUM_IND_003.glb",
+  "format": "GLB",
+  "size": 1131548,
+  "sha256": "a53cab0b65c3e96c20b09dc084a35cdeb13833e2d8a5a0f9f72a131ea09457be",
+  "vertices": 13909,
+  "triangles": 27016,
+  "materials": 11,
+  "textures": 3,
+  "bones": 20,
+  "clips": [
+   "Observe",
+   "Walk"
+  ],
+  "bounds": [
+   [
+    -0.49813106656074524,
+    0.0,
+    -0.17509464919567108
+   ],
+   [
+    0.49813106656074524,
+    1.6228326559066772,
+    0.3204784095287323
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "HM08 + Tools/people.py",
+  "license": "CC0 inputs, original additions",
+  "status": "REQUIRES_VISUAL_REVIEW",
+  "preview": "Previews/Cast3.jpg",
+  "limitations": "Adult crowd study. Review wrist and hem intersections, headwear fit and facial detail. Clothing is illustrative.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load weights and 17 poses",
+  "gender": "male",
+  "seed": 61203,
+  "outfit": "Orchard worker",
+  "geometry_sha256": "6ce6b892421b1c7defabeb4f43d7ee6b72fbddbe07a89b040138f99e0e934bd0",
+  "pivot": "Origin in asset coordinates, see bounds"
+ },
+ {
+  "id": "HUM_IND_004",
+  "name": "Road crew 004 (Indian)",
+  "category": "Indian",
+  "path": "Humans/Indian/HUM_IND_004.glb",
+  "format": "GLB",
+  "size": 1102188,
+  "sha256": "10a7e444b8f7c8bd8d9119e8a474083fcfbe5c26e0d760cba81fdea70a2cb6ef",
+  "vertices": 13412,
+  "triangles": 26088,
+  "materials": 11,
+  "textures": 3,
+  "bones": 20,
+  "clips": [
+   "Observe",
+   "Walk"
+  ],
+  "bounds": [
+   [
+    -0.5597484707832336,
+    0.0,
+    -0.10257034003734589
+   ],
+   [
+    0.5597484707832336,
+    1.7501106262207031,
+    0.33826616406440735
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "HM08 + Tools/people.py",
+  "license": "CC0 inputs, original additions",
+  "status": "REQUIRES_VISUAL_REVIEW",
+  "preview": "Previews/Cast3.jpg",
+  "limitations": "Adult crowd study. Review wrist and hem intersections, headwear fit and facial detail. Clothing is illustrative.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load weights and 17 poses",
+  "gender": "female",
+  "seed": 61204,
+  "outfit": "Road crew",
+  "geometry_sha256": "ebd99eb6e53658158c0929fb1e7f6f8e47f99900665ed9c33a0872a4336dc90f",
+  "pivot": "Origin in asset coordinates, see bounds"
+ },
+ {
+  "id": "HUM_IND_005",
+  "name": "Clinic staff 005 (Indian)",
+  "category": "Indian",
+  "path": "Humans/Indian/HUM_IND_005.glb",
+  "format": "GLB",
+  "size": 1108764,
+  "sha256": "802fe480caad0bf92893eff095ef9f52cda3c820469e42f8a9920712e8982639",
+  "vertices": 13680,
+  "triangles": 26702,
+  "materials": 11,
+  "textures": 3,
+  "bones": 20,
+  "clips": [
+   "Observe",
+   "Walk"
+  ],
+  "bounds": [
+   [
+    -0.5543904304504395,
+    0.0,
+    -0.12049856036901474
+   ],
+   [
+    0.5543904304504395,
+    1.8191853761672974,
+    0.36303889751434326
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "HM08 + Tools/people.py",
+  "license": "CC0 inputs, original additions",
+  "status": "REQUIRES_VISUAL_REVIEW",
+  "preview": "Previews/Cast3.jpg",
+  "limitations": "Adult crowd study. Review wrist and hem intersections, headwear fit and facial detail. Clothing is illustrative.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load weights and 17 poses",
+  "gender": "male",
+  "seed": 61205,
+  "outfit": "Clinic staff",
+  "geometry_sha256": "6a014033121e7ab088c4e04d6095f4f44e9813f3d91737119391150c424b4a64",
+  "pivot": "Origin in asset coordinates, see bounds"
+ },
+ {
+  "id": "HUM_IND_006",
+  "name": "Cycling courier 006 (Indian)",
+  "category": "Indian",
+  "path": "Humans/Indian/HUM_IND_006.glb",
+  "format": "GLB",
+  "size": 1127600,
+  "sha256": "4c2b1245fd4ed922abf8e6c4fa9236ece1c2b3b5ffeb2b38f8783f8a8c81d969",
+  "vertices": 13893,
+  "triangles": 27026,
+  "materials": 11,
+  "textures": 3,
+  "bones": 20,
+  "clips": [
+   "Observe",
+   "Walk"
+  ],
+  "bounds": [
+   [
+    -0.4574762284755707,
+    0.0,
+    -0.10557656735181808
+   ],
+   [
+    0.4574762284755707,
+    1.6573771238327026,
+    0.3377666175365448
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "HM08 + Tools/people.py",
+  "license": "CC0 inputs, original additions",
+  "status": "REQUIRES_VISUAL_REVIEW",
+  "preview": "Previews/Cast3.jpg",
+  "limitations": "Adult crowd study. Review wrist and hem intersections, headwear fit and facial detail. Clothing is illustrative.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load weights and 17 poses",
+  "gender": "female",
+  "seed": 61206,
+  "outfit": "Cycling courier",
+  "geometry_sha256": "681a84f4e5d5581cf8995ba6398e55a8e8a02dca297898d6da7da65c198d0f6f",
+  "pivot": "Origin in asset coordinates, see bounds"
+ },
+ {
+  "id": "HUM_IND_007",
+  "name": "Warehouse staff 007 (Indian)",
+  "category": "Indian",
+  "path": "Humans/Indian/HUM_IND_007.glb",
+  "format": "GLB",
+  "size": 1086616,
+  "sha256": "5d7dfa7238a80cfd58364d4665ef6eafda2bc228e5b776bd081b8c4a1de89ffa",
+  "vertices": 13374,
+  "triangles": 26018,
+  "materials": 11,
+  "textures": 3,
+  "bones": 20,
+  "clips": [
+   "Observe",
+   "Walk"
+  ],
+  "bounds": [
+   [
+    -0.5453776717185974,
+    0.0,
+    -0.10894453525543213
+   ],
+   [
+    0.5453776717185974,
+    1.7540925741195679,
+    0.3638669550418854
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "HM08 + Tools/people.py",
+  "license": "CC0 inputs, original additions",
+  "status": "REQUIRES_VISUAL_REVIEW",
+  "preview": "Previews/Cast3.jpg",
+  "limitations": "Adult crowd study. Review wrist and hem intersections, headwear fit and facial detail. Clothing is illustrative.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load weights and 17 poses",
+  "gender": "male",
+  "seed": 61207,
+  "outfit": "Warehouse staff",
+  "geometry_sha256": "196fff95b125671af58252b67c0f6e13da751f25d147cbdb218df58719f0bd28",
+  "pivot": "Origin in asset coordinates, see bounds"
+ },
+ {
+  "id": "HUM_IND_008",
+  "name": "Field biologist 008 (Indian)",
+  "category": "Indian",
+  "path": "Humans/Indian/HUM_IND_008.glb",
+  "format": "GLB",
+  "size": 1096060,
+  "sha256": "e8a9c185e29a8d6db42254d2ca547b3e1916e4e09e80d9462757baf9ae13e98c",
+  "vertices": 13444,
+  "triangles": 26122,
+  "materials": 11,
+  "textures": 3,
+  "bones": 20,
+  "clips": [
+   "Observe",
+   "Walk"
+  ],
+  "bounds": [
+   [
+    -0.5142213702201843,
+    0.0,
+    -0.15636202692985535
+   ],
+   [
+    0.5142213702201843,
+    1.6573057174682617,
+    0.33422160148620605
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "HM08 + Tools/people.py",
+  "license": "CC0 inputs, original additions",
+  "status": "REQUIRES_VISUAL_REVIEW",
+  "preview": "Previews/Cast3.jpg",
+  "limitations": "Adult crowd study. Review wrist and hem intersections, headwear fit and facial detail. Clothing is illustrative.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load weights and 17 poses",
+  "gender": "female",
+  "seed": 61208,
+  "outfit": "Field biologist",
+  "geometry_sha256": "cd1b0e36e0d705110ce895183b65dc689077e8f70625efdbbb5a4e6c6985e5d4",
+  "pivot": "Origin in asset coordinates, see bounds"
+ },
+ {
+  "id": "HUM_IND_009",
+  "name": "Service crew 009 (Indian)",
+  "category": "Indian",
+  "path": "Humans/Indian/HUM_IND_009.glb",
+  "format": "GLB",
+  "size": 1054824,
+  "sha256": "368627575399dba99baed7c317dd97e27d84e0b49550bae17f8874040bd27d1d",
+  "vertices": 13236,
+  "triangles": 25774,
+  "materials": 11,
+  "textures": 3,
+  "bones": 20,
+  "clips": [
+   "Observe",
+   "Walk"
+  ],
+  "bounds": [
+   [
+    -0.5520980358123779,
+    0.0,
+    -0.1261301189661026
+   ],
+   [
+    0.5520980358123779,
+    1.9323381185531616,
+    0.3556121587753296
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "HM08 + Tools/people.py",
+  "license": "CC0 inputs, original additions",
+  "status": "REQUIRES_VISUAL_REVIEW",
+  "preview": "Previews/Cast3.jpg",
+  "limitations": "Adult crowd study. Review wrist and hem intersections, headwear fit and facial detail. Clothing is illustrative.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load weights and 17 poses",
+  "gender": "male",
+  "seed": 61209,
+  "outfit": "Service crew",
+  "geometry_sha256": "8809a89f032a113f81d6af4df5dd0c979a555c972bfc3afd258303eb1168a5f9",
+  "pivot": "Origin in asset coordinates, see bounds"
+ },
+ {
+  "id": "HUM_IND_010",
+  "name": "Resident 010 (Indian)",
+  "category": "Indian",
+  "path": "Humans/Indian/HUM_IND_010.glb",
+  "format": "GLB",
+  "size": 1168352,
+  "sha256": "fcae21c1996636d623dce8463e47d4a73d440b4f14e09fd052a27ec12dc7d914",
+  "vertices": 14669,
+  "triangles": 28836,
+  "materials": 9,
+  "textures": 3,
+  "bones": 20,
+  "clips": [
+   "Observe",
+   "Walk"
+  ],
+  "bounds": [
+   [
+    -0.5556399822235107,
+    0.0,
+    -0.09905984252691269
+   ],
+   [
+    0.5556399822235107,
+    1.6647963523864746,
+    0.3847818672657013
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "HM08 + Tools/people.py",
+  "license": "CC0 inputs, original additions",
+  "status": "REQUIRES_VISUAL_REVIEW",
+  "preview": "Previews/Cast3.jpg",
+  "limitations": "Adult crowd study. Review wrist and hem intersections, headwear fit and facial detail. Clothing is illustrative.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load weights and 17 poses",
+  "gender": "female",
+  "seed": 61210,
+  "outfit": "Resident",
+  "geometry_sha256": "13692678efecc3f251679e5fd9e7bdae479d3e8267ab573d1dd06a8fee6938bf",
+  "pivot": "Origin in asset coordinates, see bounds"
+ },
+ {
+  "id": "HUM_IND_011",
+  "name": "Mechanic 011 (Indian)",
+  "category": "Indian",
+  "path": "Humans/Indian/HUM_IND_011.glb",
+  "format": "GLB",
+  "size": 1131060,
+  "sha256": "01d418fd2c5cae19b28e77831905456388504e7e89201aa6ac03be454d9da818",
+  "vertices": 13971,
+  "triangles": 27466,
+  "materials": 9,
+  "textures": 3,
+  "bones": 20,
+  "clips": [
+   "Observe",
+   "Walk"
+  ],
+  "bounds": [
+   [
+    -0.5522770285606384,
+    0.0,
+    -0.11226258426904678
+   ],
+   [
+    0.5522770285606384,
+    1.7334046363830566,
+    0.3535545766353607
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "HM08 + Tools/people.py",
+  "license": "CC0 inputs, original additions",
+  "status": "REQUIRES_VISUAL_REVIEW",
+  "preview": "Previews/Cast3.jpg",
+  "limitations": "Adult crowd study. Review wrist and hem intersections, headwear fit and facial detail. Clothing is illustrative.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load weights and 17 poses",
+  "gender": "male",
+  "seed": 61211,
+  "outfit": "Mechanic",
+  "geometry_sha256": "7d9c9fb7324ac435811f72e4f8b56a71b781faf6271a897d7be3b2d6d7e48ab5",
+  "pivot": "Origin in asset coordinates, see bounds"
+ },
+ {
+  "id": "HUM_IND_012",
+  "name": "Student 012 (Indian)",
+  "category": "Indian",
+  "path": "Humans/Indian/HUM_IND_012.glb",
+  "format": "GLB",
+  "size": 1119228,
+  "sha256": "9148ac50bd6eaf2b2540808ec07adf6b3b77e742f38867e57d3e5ea76e2cc996",
+  "vertices": 13932,
+  "triangles": 27108,
+  "materials": 11,
+  "textures": 3,
+  "bones": 20,
+  "clips": [
+   "Observe",
+   "Walk"
+  ],
+  "bounds": [
+   [
+    -0.5126234889030457,
+    0.0,
+    -0.09910760074853897
+   ],
+   [
+    0.5126234889030457,
+    1.6217905282974243,
+    0.31843847036361694
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "HM08 + Tools/people.py",
+  "license": "CC0 inputs, original additions",
+  "status": "REQUIRES_VISUAL_REVIEW",
+  "preview": "Previews/Cast3.jpg",
+  "limitations": "Adult crowd study. Review wrist and hem intersections, headwear fit and facial detail. Clothing is illustrative.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load weights and 17 poses",
+  "gender": "female",
+  "seed": 61212,
+  "outfit": "Student",
+  "geometry_sha256": "934a81f9738af5c04acf6453706534d34397cf4f40f89ceef5405de5735ed234",
+  "pivot": "Origin in asset coordinates, see bounds"
+ },
+ {
+  "id": "HUM_IND_013",
+  "name": "Office staff 013 (Indian)",
+  "category": "Indian",
+  "path": "Humans/Indian/HUM_IND_013.glb",
+  "format": "GLB",
+  "size": 1162336,
+  "sha256": "507f07ca0e8f14dade7c879359cd1cddb5202f19c0a59bd3307ad377dd7b4870",
+  "vertices": 14027,
+  "triangles": 27514,
+  "materials": 9,
+  "textures": 3,
+  "bones": 20,
+  "clips": [
+   "Observe",
+   "Walk"
+  ],
+  "bounds": [
+   [
+    -0.5317444801330566,
+    0.0,
+    -0.11191791296005249
+   ],
+   [
+    0.5317444801330566,
+    1.605074167251587,
+    0.3437410891056061
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "HM08 + Tools/people.py",
+  "license": "CC0 inputs, original additions",
+  "status": "REQUIRES_VISUAL_REVIEW",
+  "preview": "Previews/Cast3.jpg",
+  "limitations": "Adult crowd study. Review wrist and hem intersections, headwear fit and facial detail. Clothing is illustrative.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load weights and 17 poses",
+  "gender": "male",
+  "seed": 61213,
+  "outfit": "Office staff",
+  "geometry_sha256": "d1150d4cbdf42f1b3af84f7313e301cea1a0ab6e9befb5cfbdb569da8e3c90e1",
+  "pivot": "Origin in asset coordinates, see bounds"
+ },
+ {
+  "id": "HUM_IND_014",
+  "name": "Construction supervisor 014 (Indian)",
+  "category": "Indian",
+  "path": "Humans/Indian/HUM_IND_014.glb",
+  "format": "GLB",
+  "size": 1135584,
+  "sha256": "f2b981f41928ac144f9fa38404ec06946dd61af88ea9ea85cce5e5b231900432",
+  "vertices": 13908,
+  "triangles": 27062,
+  "materials": 11,
+  "textures": 3,
+  "bones": 20,
+  "clips": [
+   "Observe",
+   "Walk"
+  ],
+  "bounds": [
+   [
+    -0.5134317874908447,
+    0.0,
+    -0.10599363595247269
+   ],
+   [
+    0.5134317874908447,
+    1.646864652633667,
+    0.3414951264858246
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "HM08 + Tools/people.py",
+  "license": "CC0 inputs, original additions",
+  "status": "REQUIRES_VISUAL_REVIEW",
+  "preview": "Previews/Cast3.jpg",
+  "limitations": "Adult crowd study. Review wrist and hem intersections, headwear fit and facial detail. Clothing is illustrative.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load weights and 17 poses",
+  "gender": "female",
+  "seed": 61214,
+  "outfit": "Construction supervisor",
+  "geometry_sha256": "3019d981a45339971d10dfc183e65b440a7ad31bf87c4076176cf098101d45fa",
+  "pivot": "Origin in asset coordinates, see bounds"
+ }
+]
