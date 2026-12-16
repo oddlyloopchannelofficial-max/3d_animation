@@ -47,6 +47,12 @@ for file in sorted(Path(".").rglob("*.glb"),key=lambda x: (not x.stem.startswith
  if cat=="Birds":rec.update(source="Tools/flight.py",preview="Previews/Flight.jpg",limitations="Flight only. Tucked feet omitted. Add world travel, use at distance.",status="APPROVED_WITH_LIMITATIONS")
  if cat=="Historical Houses":rec.update(source="Tools/heritage.py and Licenses/References.md",preview="Previews/Historic.jpg",limitations="Representative reconstruction only. Cosmetic fenestration, exterior shell.",status="APPROVED_BACKGROUND")
  if cat=='Vehicles':rec.update(source='Tools/transit.py',preview='Previews/Fleet.jpg',limitations='Background exteriors. Opaque cabins. Roll is in place. No steering, suspension or door animation.',status='APPROVED_WITH_LIMITATIONS')
+ if cat=="Vehicles" and int(file.stem.split("_")[1])>30:rec.update(source="Tools/harbour.py",limitations="Exterior only. Rail stock rolls in place. Watercraft are static, submerge lower hull in scene.")
  records.append(rec)
 print(Counter(i['category'] for i in records))
+for row in json.loads(Path("materials.json").read_text()):
+ assert digest(Path(row["path"]).read_bytes())==row["sha256"]
+ records.append(row)
+assert len({r["id"] for r in records})==len(records)
+assert all(Path(r["preview"]).is_file() for r in records)
 Path('asset_index.json').write_text(json.dumps(records,indent=1))

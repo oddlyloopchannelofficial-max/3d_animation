@@ -1,5 +1,1935 @@
 [
  {
+  "id": "VEH_001_Sedan",
+  "name": "VEH 001 Sedan",
+  "category": "Vehicles",
+  "path": "Vehicles/VEH_001_Sedan.glb",
+  "format": "GLB",
+  "size": 732992,
+  "sha256": "9bdd8ab58b06d5344a0459691d6ddf5d71414d8ff68ebdea9367a8069f12a96e",
+  "vertices": 10936,
+  "triangles": 15436,
+  "materials": 8,
+  "textures": 0,
+  "bones": 5,
+  "clips": [
+   "Roll"
+  ],
+  "bounds": [
+   [
+    -1.0826610326766968,
+    0.0,
+    -2.4127659797668457
+   ],
+   [
+    1.0826610326766968,
+    1.4795371294021606,
+    2.4127659797668457
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/transit.py",
+  "license": "original",
+  "status": "APPROVED_WITH_LIMITATIONS",
+  "preview": "Previews/Fleet.jpg",
+  "limitations": "Background exteriors. Opaque cabins. Roll is in place. No steering, suspension or door animation.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load weights and 17 poses"
+ },
+ {
+  "id": "VEH_002_Hatch",
+  "name": "VEH 002 Hatch",
+  "category": "Vehicles",
+  "path": "Vehicles/VEH_002_Hatch.glb",
+  "format": "GLB",
+  "size": 769140,
+  "sha256": "25817041bb3470e985b79e519d07aefd27a924281090ef11caf4c2065a98ede7",
+  "vertices": 11512,
+  "triangles": 16084,
+  "materials": 8,
+  "textures": 0,
+  "bones": 5,
+  "clips": [
+   "Roll"
+  ],
+  "bounds": [
+   [
+    -1.0142810344696045,
+    0.0,
+    -1.9677659273147583
+   ],
+   [
+    1.0142810344696045,
+    1.5493342876434326,
+    1.9677659273147583
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/transit.py",
+  "license": "original",
+  "status": "APPROVED_WITH_LIMITATIONS",
+  "preview": "Previews/Fleet.jpg",
+  "limitations": "Background exteriors. Opaque cabins. Roll is in place. No steering, suspension or door animation.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load weights and 17 poses"
+ },
+ {
+  "id": "VEH_003_Sport",
+  "name": "VEH 003 Sport",
+  "category": "Vehicles",
+  "path": "Vehicles/VEH_003_Sport.glb",
+  "format": "GLB",
+  "size": 696912,
+  "sha256": "34650f72eb379beec58117ebb6eb18411e0528ced7dc8f7afde0c86afc04f223",
+  "vertices": 10360,
+  "triangles": 14788,
+  "materials": 8,
+  "textures": 0,
+  "bones": 5,
+  "clips": [
+   "Roll"
+  ],
+  "bounds": [
+   [
+    -1.135261058807373,
+    0.0,
+    -2.267765998840332
+   ],
+   [
+    1.135261058807373,
+    1.269932746887207,
+    2.267765998840332
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/transit.py",
+  "license": "original",
+  "status": "APPROVED_WITH_LIMITATIONS",
+  "preview": "Previews/Fleet.jpg",
+  "limitations": "Background exteriors. Opaque cabins. Roll is in place. No steering, suspension or door animation.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load weights and 17 poses"
+ },
+ {
+  "id": "VEH_004_Estate",
+  "name": "VEH 004 Estate",
+  "category": "Vehicles",
+  "path": "Vehicles/VEH_004_Estate.glb",
+  "format": "GLB",
+  "size": 769244,
+  "sha256": "998a544900d8432769a935aaef8d390832eed5b6d0eef4f9cbb525b71abf2ab5",
+  "vertices": 11512,
+  "triangles": 16084,
+  "materials": 8,
+  "textures": 0,
+  "bones": 5,
+  "clips": [
+   "Roll"
+  ],
+  "bounds": [
+   [
+    -1.103701114654541,
+    0.0,
+    -2.527765989303589
+   ],
+   [
+    1.103701114654541,
+    1.55954909324646,
+    2.527765989303589
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/transit.py",
+  "license": "original",
+  "status": "APPROVED_WITH_LIMITATIONS",
+  "preview": "Previews/Fleet.jpg",
+  "limitations": "Background exteriors. Opaque cabins. Roll is in place. No steering, suspension or door animation.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load weights and 17 poses"
+ },
+ {
+  "id": "VEH_005_City",
+  "name": "VEH 005 City",
+  "category": "Vehicles",
+  "path": "Vehicles/VEH_005_City.glb",
+  "format": "GLB",
+  "size": 696836,
+  "sha256": "c449d206b34f338d2a3a7b3517fa4c4a1cdce556028851d32c2d7377938f20f2",
+  "vertices": 10360,
+  "triangles": 14788,
+  "materials": 8,
+  "textures": 0,
+  "bones": 5,
+  "clips": [
+   "Roll"
+  ],
+  "bounds": [
+   [
+    -0.9511610865592957,
+    0.0,
+    -1.6127660274505615
+   ],
+   [
+    0.9511610865592957,
+    1.539407730102539,
+    1.6127660274505615
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/transit.py",
+  "license": "original",
+  "status": "APPROVED_WITH_LIMITATIONS",
+  "preview": "Previews/Fleet.jpg",
+  "limitations": "Background exteriors. Opaque cabins. Roll is in place. No steering, suspension or door animation.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load weights and 17 poses"
+ },
+ {
+  "id": "VEH_006_Crossover",
+  "name": "VEH 006 Crossover",
+  "category": "Vehicles",
+  "path": "Vehicles/VEH_006_Crossover.glb",
+  "format": "GLB",
+  "size": 769136,
+  "sha256": "a0ae7d50cdcbf7a4dbc18741aaec2ea6f453d56e55fa4fc50b51b043c248cfaf",
+  "vertices": 11512,
+  "triangles": 16084,
+  "materials": 8,
+  "textures": 0,
+  "bones": 5,
+  "clips": [
+   "Roll"
+  ],
+  "bounds": [
+   [
+    -1.0826610326766968,
+    0.0,
+    -2.262765884399414
+   ],
+   [
+    1.0826610326766968,
+    1.7295001745224,
+    2.262765884399414
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/transit.py",
+  "license": "original",
+  "status": "APPROVED_WITH_LIMITATIONS",
+  "preview": "Previews/Fleet.jpg",
+  "limitations": "Background exteriors. Opaque cabins. Roll is in place. No steering, suspension or door animation.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load weights and 17 poses"
+ },
+ {
+  "id": "VEH_007_Tourer",
+  "name": "VEH 007 Tourer",
+  "category": "Vehicles",
+  "path": "Vehicles/VEH_007_Tourer.glb",
+  "format": "GLB",
+  "size": 732976,
+  "sha256": "4fd1e3fc52eb418e10c4386727f281e0faa1f0fb8488b0f837ae10bc89627db6",
+  "vertices": 10936,
+  "triangles": 15436,
+  "materials": 8,
+  "textures": 0,
+  "bones": 5,
+  "clips": [
+   "Roll"
+  ],
+  "bounds": [
+   [
+    -1.1457810401916504,
+    0.0,
+    -2.592766046524048
+   ],
+   [
+    1.1457810401916504,
+    1.4698649644851685,
+    2.592766046524048
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/transit.py",
+  "license": "original",
+  "status": "APPROVED_WITH_LIMITATIONS",
+  "preview": "Previews/Fleet.jpg",
+  "limitations": "Background exteriors. Opaque cabins. Roll is in place. No steering, suspension or door animation.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load weights and 17 poses"
+ },
+ {
+  "id": "VEH_008_Utility",
+  "name": "VEH 008 Utility",
+  "category": "Vehicles",
+  "path": "Vehicles/VEH_008_Utility.glb",
+  "format": "GLB",
+  "size": 769164,
+  "sha256": "586f0ad791054ca3dbe1e92462ea0e1f6a4b108eb4f6c33c28d16595d6bd25ee",
+  "vertices": 11512,
+  "triangles": 16084,
+  "materials": 8,
+  "textures": 0,
+  "bones": 5,
+  "clips": [
+   "Roll"
+  ],
+  "bounds": [
+   [
+    -1.177341103553772,
+    0.0,
+    -2.6127660274505615
+   ],
+   [
+    1.177341103553772,
+    1.948843240737915,
+    2.6127660274505615
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/transit.py",
+  "license": "original",
+  "status": "APPROVED_WITH_LIMITATIONS",
+  "preview": "Previews/Fleet.jpg",
+  "limitations": "Background exteriors. Opaque cabins. Roll is in place. No steering, suspension or door animation.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load weights and 17 poses"
+ },
+ {
+  "id": "VEH_009_Pickup",
+  "name": "VEH 009 Pickup",
+  "category": "Vehicles",
+  "path": "Vehicles/VEH_009_Pickup.glb",
+  "format": "GLB",
+  "size": 751124,
+  "sha256": "637746402eb5e3908b5f853d157e101d5c2abe50d6538d818707e8ddbf5f4fe4",
+  "vertices": 11224,
+  "triangles": 15760,
+  "materials": 8,
+  "textures": 0,
+  "bones": 5,
+  "clips": [
+   "Roll"
+  ],
+  "bounds": [
+   [
+    -1.1563010215759277,
+    0.0,
+    -2.782766103744507
+   ],
+   [
+    1.1563010215759277,
+    1.839338779449463,
+    2.782766103744507
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/transit.py",
+  "license": "original",
+  "status": "APPROVED_WITH_LIMITATIONS",
+  "preview": "Previews/Fleet.jpg",
+  "limitations": "Background exteriors. Opaque cabins. Roll is in place. No steering, suspension or door animation.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load weights and 17 poses"
+ },
+ {
+  "id": "VEH_010_Single_cab",
+  "name": "VEH 010 Single cab",
+  "category": "Vehicles",
+  "path": "Vehicles/VEH_010_Single_cab.glb",
+  "format": "GLB",
+  "size": 714956,
+  "sha256": "b73c6a064d13b99030cf7f8a73653678ddc36f9f5472ccc5d00be2b9c8c6ec0f",
+  "vertices": 10648,
+  "triangles": 15112,
+  "materials": 8,
+  "textures": 0,
+  "bones": 5,
+  "clips": [
+   "Roll"
+  ],
+  "bounds": [
+   [
+    -1.103701114654541,
+    0.0,
+    -2.632766008377075
+   ],
+   [
+    1.103701114654541,
+    1.7488107681274414,
+    2.632766008377075
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/transit.py",
+  "license": "original",
+  "status": "APPROVED_WITH_LIMITATIONS",
+  "preview": "Previews/Fleet.jpg",
+  "limitations": "Background exteriors. Opaque cabins. Roll is in place. No steering, suspension or door animation.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load weights and 17 poses"
+ },
+ {
+  "id": "VEH_011_People_carrier",
+  "name": "VEH 011 People carrier",
+  "category": "Vehicles",
+  "path": "Vehicles/VEH_011_People_carrier.glb",
+  "format": "GLB",
+  "size": 805288,
+  "sha256": "bb521bf0b41c5247a5ffdae364276d38cfe6c792356ad91690e095d1bfef274e",
+  "vertices": 12088,
+  "triangles": 16732,
+  "materials": 8,
+  "textures": 0,
+  "bones": 5,
+  "clips": [
+   "Roll"
+  ],
+  "bounds": [
+   [
+    -1.1247410774230957,
+    0.0,
+    -2.4877660274505615
+   ],
+   [
+    1.1247410774230957,
+    1.9393712282180786,
+    2.4877660274505615
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/transit.py",
+  "license": "original",
+  "status": "APPROVED_WITH_LIMITATIONS",
+  "preview": "Previews/Fleet.jpg",
+  "limitations": "Background exteriors. Opaque cabins. Roll is in place. No steering, suspension or door animation.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load weights and 17 poses"
+ },
+ {
+  "id": "VEH_012_Fastback",
+  "name": "VEH 012 Fastback",
+  "category": "Vehicles",
+  "path": "Vehicles/VEH_012_Fastback.glb",
+  "format": "GLB",
+  "size": 733004,
+  "sha256": "a4cb5b067779275077947c9c18e71221fb462f332759f3b8e968eecf110d9316",
+  "vertices": 10936,
+  "triangles": 15436,
+  "materials": 8,
+  "textures": 0,
+  "bones": 5,
+  "clips": [
+   "Roll"
+  ],
+  "bounds": [
+   [
+    -1.1142210960388184,
+    0.0,
+    -2.4727659225463867
+   ],
+   [
+    1.1142210960388184,
+    1.4499478340148926,
+    2.4727659225463867
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/transit.py",
+  "license": "original",
+  "status": "APPROVED_WITH_LIMITATIONS",
+  "preview": "Previews/Fleet.jpg",
+  "limitations": "Background exteriors. Opaque cabins. Roll is in place. No steering, suspension or door animation.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load weights and 17 poses"
+ },
+ {
+  "id": "VEH_013_Bus_01",
+  "name": "VEH 013 Bus 01",
+  "category": "Vehicles",
+  "path": "Vehicles/VEH_013_Bus_01.glb",
+  "format": "GLB",
+  "size": 775188,
+  "sha256": "76fa56d3efdef8e0d460cd90c4252cb22f218ec122d7ba45566aa9f504822956",
+  "vertices": 11608,
+  "triangles": 16192,
+  "materials": 8,
+  "textures": 0,
+  "bones": 5,
+  "clips": [
+   "Roll"
+  ],
+  "bounds": [
+   [
+    -1.250981092453003,
+    0.0,
+    -2.83776593208313
+   ],
+   [
+    1.250981092453003,
+    2.901402235031128,
+    2.83776593208313
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/transit.py",
+  "license": "original",
+  "status": "APPROVED_WITH_LIMITATIONS",
+  "preview": "Previews/Fleet.jpg",
+  "limitations": "Background exteriors. Opaque cabins. Roll is in place. No steering, suspension or door animation.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load weights and 17 poses"
+ },
+ {
+  "id": "VEH_014_Bus_02",
+  "name": "VEH 014 Bus 02",
+  "category": "Vehicles",
+  "path": "Vehicles/VEH_014_Bus_02.glb",
+  "format": "GLB",
+  "size": 799328,
+  "sha256": "27220326a211919287766a396c3f7802742151fb8502422a8b71bd32c091ea8c",
+  "vertices": 11992,
+  "triangles": 16624,
+  "materials": 8,
+  "textures": 0,
+  "bones": 5,
+  "clips": [
+   "Roll"
+  ],
+  "bounds": [
+   [
+    -1.2772810459136963,
+    0.0,
+    -3.5377659797668457
+   ],
+   [
+    1.2772810459136963,
+    2.9824023246765137,
+    3.5377659797668457
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/transit.py",
+  "license": "original",
+  "status": "APPROVED_WITH_LIMITATIONS",
+  "preview": "Previews/Fleet.jpg",
+  "limitations": "Background exteriors. Opaque cabins. Roll is in place. No steering, suspension or door animation.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load weights and 17 poses"
+ },
+ {
+  "id": "VEH_015_Bus_03",
+  "name": "VEH 015 Bus 03",
+  "category": "Vehicles",
+  "path": "Vehicles/VEH_015_Bus_03.glb",
+  "format": "GLB",
+  "size": 823452,
+  "sha256": "6cd916a5f8e629c06aa158f7be906da5cc64c3d319f1378ccf2110300d2026a9",
+  "vertices": 12376,
+  "triangles": 17056,
+  "materials": 8,
+  "textures": 0,
+  "bones": 5,
+  "clips": [
+   "Roll"
+  ],
+  "bounds": [
+   [
+    -1.3035811185836792,
+    0.0,
+    -4.122766017913818
+   ],
+   [
+    1.3035811185836792,
+    3.0634021759033203,
+    4.122766017913818
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/transit.py",
+  "license": "original",
+  "status": "APPROVED_WITH_LIMITATIONS",
+  "preview": "Previews/Fleet.jpg",
+  "limitations": "Background exteriors. Opaque cabins. Roll is in place. No steering, suspension or door animation.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load weights and 17 poses"
+ },
+ {
+  "id": "VEH_016_Bus_04",
+  "name": "VEH 016 Bus 04",
+  "category": "Vehicles",
+  "path": "Vehicles/VEH_016_Bus_04.glb",
+  "format": "GLB",
+  "size": 847468,
+  "sha256": "2de4d7f74e6843cc9039915b08330a2ade42dfba3e877bd1ce89b16245de5648",
+  "vertices": 12760,
+  "triangles": 17488,
+  "materials": 8,
+  "textures": 0,
+  "bones": 5,
+  "clips": [
+   "Roll"
+  ],
+  "bounds": [
+   [
+    -1.3298810720443726,
+    0.0,
+    -4.782765865325928
+   ],
+   [
+    1.3298810720443726,
+    3.144402265548706,
+    4.782765865325928
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/transit.py",
+  "license": "original",
+  "status": "APPROVED_WITH_LIMITATIONS",
+  "preview": "Previews/Fleet.jpg",
+  "limitations": "Background exteriors. Opaque cabins. Roll is in place. No steering, suspension or door animation.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load weights and 17 poses"
+ },
+ {
+  "id": "VEH_017_Bus_05",
+  "name": "VEH 017 Bus 05",
+  "category": "Vehicles",
+  "path": "Vehicles/VEH_017_Bus_05.glb",
+  "format": "GLB",
+  "size": 871584,
+  "sha256": "11e45b28567e5c0401f6dfc717b1bf1d11615c95b2cc4bc76e56167d56710359",
+  "vertices": 13144,
+  "triangles": 17920,
+  "materials": 8,
+  "textures": 0,
+  "bones": 5,
+  "clips": [
+   "Roll"
+  ],
+  "bounds": [
+   [
+    -1.356181025505066,
+    0.0,
+    -5.262765884399414
+   ],
+   [
+    1.356181025505066,
+    3.2254021167755127,
+    5.262765884399414
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/transit.py",
+  "license": "original",
+  "status": "APPROVED_WITH_LIMITATIONS",
+  "preview": "Previews/Fleet.jpg",
+  "limitations": "Background exteriors. Opaque cabins. Roll is in place. No steering, suspension or door animation.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load weights and 17 poses"
+ },
+ {
+  "id": "VEH_018_Bus_06",
+  "name": "VEH 018 Bus 06",
+  "category": "Vehicles",
+  "path": "Vehicles/VEH_018_Bus_06.glb",
+  "format": "GLB",
+  "size": 895620,
+  "sha256": "48343be81b631e09216a47f96a5925cf537f3c7a4fa7683ed14e3f1a772eaa8a",
+  "vertices": 13528,
+  "triangles": 18352,
+  "materials": 8,
+  "textures": 0,
+  "bones": 5,
+  "clips": [
+   "Roll"
+  ],
+  "bounds": [
+   [
+    -1.3824810981750488,
+    0.0,
+    -5.947765827178955
+   ],
+   [
+    1.3824810981750488,
+    3.3064022064208984,
+    5.947765827178955
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/transit.py",
+  "license": "original",
+  "status": "APPROVED_WITH_LIMITATIONS",
+  "preview": "Previews/Fleet.jpg",
+  "limitations": "Background exteriors. Opaque cabins. Roll is in place. No steering, suspension or door animation.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load weights and 17 poses"
+ },
+ {
+  "id": "VEH_019_Bus_07",
+  "name": "VEH 019 Bus 07",
+  "category": "Vehicles",
+  "path": "Vehicles/VEH_019_Bus_07.glb",
+  "format": "GLB",
+  "size": 919904,
+  "sha256": "6c5acadf0bbbef6830cbf92aab977414922f7ba829afd9896cabb7b008c27884",
+  "vertices": 13912,
+  "triangles": 18784,
+  "materials": 8,
+  "textures": 0,
+  "bones": 5,
+  "clips": [
+   "Roll"
+  ],
+  "bounds": [
+   [
+    -1.4087810516357422,
+    0.0,
+    -6.372766017913818
+   ],
+   [
+    1.4087810516357422,
+    3.387402296066284,
+    6.372766017913818
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/transit.py",
+  "license": "original",
+  "status": "APPROVED_WITH_LIMITATIONS",
+  "preview": "Previews/Fleet.jpg",
+  "limitations": "Background exteriors. Opaque cabins. Roll is in place. No steering, suspension or door animation.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load weights and 17 poses"
+ },
+ {
+  "id": "VEH_020_Bus_08",
+  "name": "VEH 020 Bus 08",
+  "category": "Vehicles",
+  "path": "Vehicles/VEH_020_Bus_08.glb",
+  "format": "GLB",
+  "size": 943812,
+  "sha256": "f25d7a2bae1c55d01791eac4602087fabc075bb34cabec2a2079420547d84d9f",
+  "vertices": 14296,
+  "triangles": 19216,
+  "materials": 8,
+  "textures": 0,
+  "bones": 5,
+  "clips": [
+   "Roll"
+  ],
+  "bounds": [
+   [
+    -1.435081124305725,
+    0.0,
+    -6.697765827178955
+   ],
+   [
+    1.435081124305725,
+    3.468402147293091,
+    6.697765827178955
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/transit.py",
+  "license": "original",
+  "status": "APPROVED_WITH_LIMITATIONS",
+  "preview": "Previews/Fleet.jpg",
+  "limitations": "Background exteriors. Opaque cabins. Roll is in place. No steering, suspension or door animation.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load weights and 17 poses"
+ },
+ {
+  "id": "VEH_021_Cargo_1",
+  "name": "VEH 021 Cargo 1",
+  "category": "Vehicles",
+  "path": "Vehicles/VEH_021_Cargo_1.glb",
+  "format": "GLB",
+  "size": 847528,
+  "sha256": "bf65fd729c1a2591b5e2fbfadcb2b0b60d430bb7cfb7a1d9c9451f215c271260",
+  "vertices": 12760,
+  "triangles": 17488,
+  "materials": 8,
+  "textures": 0,
+  "bones": 5,
+  "clips": [
+   "Roll"
+  ],
+  "bounds": [
+   [
+    -1.1826010942459106,
+    0.0,
+    -2.5377659797668457
+   ],
+   [
+    1.1826010942459106,
+    2.786191940307617,
+    2.5377659797668457
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/transit.py",
+  "license": "original",
+  "status": "APPROVED_WITH_LIMITATIONS",
+  "preview": "Previews/Fleet.jpg",
+  "limitations": "Background exteriors. Opaque cabins. Roll is in place. No steering, suspension or door animation.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load weights and 17 poses"
+ },
+ {
+  "id": "VEH_022_Cargo_2",
+  "name": "VEH 022 Cargo 2",
+  "category": "Vehicles",
+  "path": "Vehicles/VEH_022_Cargo_2.glb",
+  "format": "GLB",
+  "size": 943888,
+  "sha256": "666cbdeb6f7871cfac77aa7c30976dff88552256254897a56cf65981a0644f54",
+  "vertices": 14296,
+  "triangles": 19216,
+  "materials": 8,
+  "textures": 0,
+  "bones": 5,
+  "clips": [
+   "Roll"
+  ],
+  "bounds": [
+   [
+    -1.227837085723877,
+    0.0,
+    -3.207766056060791
+   ],
+   [
+    1.227837085723877,
+    2.925191879272461,
+    3.207766056060791
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/transit.py",
+  "license": "original",
+  "status": "APPROVED_WITH_LIMITATIONS",
+  "preview": "Previews/Fleet.jpg",
+  "limitations": "Background exteriors. Opaque cabins. Roll is in place. No steering, suspension or door animation.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load weights and 17 poses"
+ },
+ {
+  "id": "VEH_023_Cargo_3",
+  "name": "VEH 023 Cargo 3",
+  "category": "Vehicles",
+  "path": "Vehicles/VEH_023_Cargo_3.glb",
+  "format": "GLB",
+  "size": 1234604,
+  "sha256": "786cffc3b88c4ac8370859c1347adcd9d01ccf0291bf9c2d9720a6695fe71a55",
+  "vertices": 18648,
+  "triangles": 25640,
+  "materials": 8,
+  "textures": 0,
+  "bones": 7,
+  "clips": [
+   "Roll"
+  ],
+  "bounds": [
+   [
+    -1.2730730772018433,
+    0.0,
+    -3.817765951156616
+   ],
+   [
+    1.2730730772018433,
+    3.0641918182373047,
+    3.817765951156616
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/transit.py",
+  "license": "original",
+  "status": "APPROVED_WITH_LIMITATIONS",
+  "preview": "Previews/Fleet.jpg",
+  "limitations": "Background exteriors. Opaque cabins. Roll is in place. No steering, suspension or door animation.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load weights and 17 poses"
+ },
+ {
+  "id": "VEH_024_Cargo_4",
+  "name": "VEH 024 Cargo 4",
+  "category": "Vehicles",
+  "path": "Vehicles/VEH_024_Cargo_4.glb",
+  "format": "GLB",
+  "size": 1294876,
+  "sha256": "b5c3b71dee6946d716737c2a1c427d5b1a4108397bdcb69ab78abfe89d4ba676",
+  "vertices": 19608,
+  "triangles": 26720,
+  "materials": 8,
+  "textures": 0,
+  "bones": 7,
+  "clips": [
+   "Roll"
+  ],
+  "bounds": [
+   [
+    -1.3183090686798096,
+    0.0,
+    -4.192766189575195
+   ],
+   [
+    1.3183090686798096,
+    3.2031917572021484,
+    4.192766189575195
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/transit.py",
+  "license": "original",
+  "status": "APPROVED_WITH_LIMITATIONS",
+  "preview": "Previews/Fleet.jpg",
+  "limitations": "Background exteriors. Opaque cabins. Roll is in place. No steering, suspension or door animation.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load weights and 17 poses"
+ },
+ {
+  "id": "VEH_025_Cargo_5",
+  "name": "VEH 025 Cargo 5",
+  "category": "Vehicles",
+  "path": "Vehicles/VEH_025_Cargo_5.glb",
+  "format": "GLB",
+  "size": 1355160,
+  "sha256": "d5c74ef74af78d47709367e8cc6112ee043abc87a4bd59ee55c416dcbc6dd9aa",
+  "vertices": 20568,
+  "triangles": 27800,
+  "materials": 8,
+  "textures": 0,
+  "bones": 7,
+  "clips": [
+   "Roll"
+  ],
+  "bounds": [
+   [
+    -1.3635450601577759,
+    0.0,
+    -5.227766036987305
+   ],
+   [
+    1.3635450601577759,
+    3.3421919345855713,
+    5.227766036987305
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/transit.py",
+  "license": "original",
+  "status": "APPROVED_WITH_LIMITATIONS",
+  "preview": "Previews/Fleet.jpg",
+  "limitations": "Background exteriors. Opaque cabins. Roll is in place. No steering, suspension or door animation.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load weights and 17 poses"
+ },
+ {
+  "id": "VEH_026_Flat_6",
+  "name": "VEH 026 Flat 6",
+  "category": "Vehicles",
+  "path": "Vehicles/VEH_026_Flat_6.glb",
+  "format": "GLB",
+  "size": 811344,
+  "sha256": "b5e651c1f196b4ff83a991a5b1f6b55814e2e89706ac846992a807e1502fe54a",
+  "vertices": 12184,
+  "triangles": 16840,
+  "materials": 8,
+  "textures": 0,
+  "bones": 5,
+  "clips": [
+   "Roll"
+  ],
+  "bounds": [
+   [
+    -1.1826010942459106,
+    0.0,
+    -2.7927660942077637
+   ],
+   [
+    1.1826010942459106,
+    2.584604263305664,
+    2.7927660942077637
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/transit.py",
+  "license": "original",
+  "status": "APPROVED_WITH_LIMITATIONS",
+  "preview": "Previews/Fleet.jpg",
+  "limitations": "Background exteriors. Opaque cabins. Roll is in place. No steering, suspension or door animation.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load weights and 17 poses"
+ },
+ {
+  "id": "VEH_027_Flat_7",
+  "name": "VEH 027 Flat 7",
+  "category": "Vehicles",
+  "path": "Vehicles/VEH_027_Flat_7.glb",
+  "format": "GLB",
+  "size": 775192,
+  "sha256": "1cb141274bb639f2d49df198a4a6dc31b927704a66046e9e3d597738fd31d74d",
+  "vertices": 11608,
+  "triangles": 16192,
+  "materials": 8,
+  "textures": 0,
+  "bones": 5,
+  "clips": [
+   "Roll"
+  ],
+  "bounds": [
+   [
+    -1.227837085723877,
+    0.0,
+    -3.5477659702301025
+   ],
+   [
+    1.227837085723877,
+    2.724010944366455,
+    3.5477659702301025
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/transit.py",
+  "license": "original",
+  "status": "APPROVED_WITH_LIMITATIONS",
+  "preview": "Previews/Fleet.jpg",
+  "limitations": "Background exteriors. Opaque cabins. Roll is in place. No steering, suspension or door animation.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load weights and 17 poses"
+ },
+ {
+  "id": "VEH_028_Flat_8",
+  "name": "VEH 028 Flat 8",
+  "category": "Vehicles",
+  "path": "Vehicles/VEH_028_Flat_8.glb",
+  "format": "GLB",
+  "size": 1078004,
+  "sha256": "178cbe07e1f1df47e5a3ad4bde1ff5563d40e6b61598daaf079c4dd758cf5d8c",
+  "vertices": 16152,
+  "triangles": 22832,
+  "materials": 8,
+  "textures": 0,
+  "bones": 7,
+  "clips": [
+   "Roll"
+  ],
+  "bounds": [
+   [
+    -1.2730730772018433,
+    0.0,
+    -3.9127659797668457
+   ],
+   [
+    1.2730730772018433,
+    2.861947774887085,
+    3.9127659797668457
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/transit.py",
+  "license": "original",
+  "status": "APPROVED_WITH_LIMITATIONS",
+  "preview": "Previews/Fleet.jpg",
+  "limitations": "Background exteriors. Opaque cabins. Roll is in place. No steering, suspension or door animation.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load weights and 17 poses"
+ },
+ {
+  "id": "VEH_029_Flat_9",
+  "name": "VEH 029 Flat 9",
+  "category": "Vehicles",
+  "path": "Vehicles/VEH_029_Flat_9.glb",
+  "format": "GLB",
+  "size": 1041892,
+  "sha256": "029e90e46bd72497e6c49854c7c02ce26310aecdcd29657e0b31cbb29b919759",
+  "vertices": 15576,
+  "triangles": 22184,
+  "materials": 8,
+  "textures": 0,
+  "bones": 7,
+  "clips": [
+   "Roll"
+  ],
+  "bounds": [
+   [
+    -1.3183090686798096,
+    0.0,
+    -4.687766075134277
+   ],
+   [
+    1.3183090686798096,
+    3.0004444122314453,
+    4.687766075134277
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/transit.py",
+  "license": "original",
+  "status": "APPROVED_WITH_LIMITATIONS",
+  "preview": "Previews/Fleet.jpg",
+  "limitations": "Background exteriors. Opaque cabins. Roll is in place. No steering, suspension or door animation.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load weights and 17 poses"
+ },
+ {
+  "id": "VEH_030_Flat_10",
+  "name": "VEH 030 Flat 10",
+  "category": "Vehicles",
+  "path": "Vehicles/VEH_030_Flat_10.glb",
+  "format": "GLB",
+  "size": 1078016,
+  "sha256": "6eac873b4707c2579eb1cc8d70c88bf7e1b72f5c9c72118f6231b8c1893e0918",
+  "vertices": 16152,
+  "triangles": 22832,
+  "materials": 8,
+  "textures": 0,
+  "bones": 7,
+  "clips": [
+   "Roll"
+  ],
+  "bounds": [
+   [
+    -1.3635450601577759,
+    0.0,
+    -5.727766036987305
+   ],
+   [
+    1.3635450601577759,
+    3.138690710067749,
+    5.727766036987305
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/transit.py",
+  "license": "original",
+  "status": "APPROVED_WITH_LIMITATIONS",
+  "preview": "Previews/Fleet.jpg",
+  "limitations": "Background exteriors. Opaque cabins. Roll is in place. No steering, suspension or door animation.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load weights and 17 poses"
+ },
+ {
+  "id": "VEH_031_Dugout",
+  "name": "VEH 031 Dugout",
+  "category": "Vehicles",
+  "path": "Vehicles/VEH_031_Dugout.glb",
+  "format": "GLB",
+  "size": 46380,
+  "sha256": "e1272693f847f5c3f6948fc1c2a93b4997cb91d8c6ebb5249801f23adf41b1f4",
+  "vertices": 1025,
+  "triangles": 1572,
+  "materials": 8,
+  "textures": 0,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -0.39195001125335693,
+    0.0,
+    -2.4000000953674316
+   ],
+   [
+    0.39195001125335693,
+    0.5180000066757202,
+    2.4000000953674316
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/harbour.py",
+  "license": "original",
+  "status": "APPROVED_WITH_LIMITATIONS",
+  "preview": "Previews/Fleet.jpg",
+  "limitations": "Exterior only. Rail stock rolls in place. Watercraft are static, submerge lower hull in scene.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "VEH_032_Dinghy",
+  "name": "VEH 032 Dinghy",
+  "category": "Vehicles",
+  "path": "Vehicles/VEH_032_Dinghy.glb",
+  "format": "GLB",
+  "size": 46376,
+  "sha256": "0dadc8e4f469e53836eecef6f453053738cf161ac1fd47ec3dfde75cdc77fc72",
+  "vertices": 1025,
+  "triangles": 1572,
+  "materials": 8,
+  "textures": 0,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -0.7487249970436096,
+    0.0,
+    -1.649999976158142
+   ],
+   [
+    0.7487249970436096,
+    0.7139999866485596,
+    1.649999976158142
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/harbour.py",
+  "license": "original",
+  "status": "APPROVED_WITH_LIMITATIONS",
+  "preview": "Previews/Fleet.jpg",
+  "limitations": "Exterior only. Rail stock rolls in place. Watercraft are static, submerge lower hull in scene.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "VEH_033_Skiff",
+  "name": "VEH 033 Skiff",
+  "category": "Vehicles",
+  "path": "Vehicles/VEH_033_Skiff.glb",
+  "format": "GLB",
+  "size": 50096,
+  "sha256": "3ab04c17be0a23a31e2af5f5290daa7995913edb720bd09f8d4bd26e90d1bced",
+  "vertices": 1121,
+  "triangles": 1680,
+  "materials": 8,
+  "textures": 0,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -0.9848999977111816,
+    0.0,
+    -2.9000000953674316
+   ],
+   [
+    0.9848999977111816,
+    1.0080000162124634,
+    2.9000000953674316
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/harbour.py",
+  "license": "original",
+  "status": "APPROVED_WITH_LIMITATIONS",
+  "preview": "Previews/Fleet.jpg",
+  "limitations": "Exterior only. Rail stock rolls in place. Watercraft are static, submerge lower hull in scene.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "VEH_034_Longboat",
+  "name": "VEH 034 Longboat",
+  "category": "Vehicles",
+  "path": "Vehicles/VEH_034_Longboat.glb",
+  "format": "GLB",
+  "size": 61256,
+  "sha256": "fd73c2b47f9e905bbbda85a27ec82feab58d132b55245014a5203a28cdfd6347",
+  "vertices": 1409,
+  "triangles": 2004,
+  "materials": 8,
+  "textures": 0,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -0.7889249920845032,
+    0.0,
+    -4.349999904632568
+   ],
+   [
+    0.7889249920845032,
+    1.0640000104904175,
+    4.349999904632568
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/harbour.py",
+  "license": "original",
+  "status": "APPROVED_WITH_LIMITATIONS",
+  "preview": "Previews/Fleet.jpg",
+  "limitations": "Exterior only. Rail stock rolls in place. Watercraft are static, submerge lower hull in scene.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "VEH_035_Fishing_launch",
+  "name": "VEH 035 Fishing launch",
+  "category": "Vehicles",
+  "path": "Vehicles/VEH_035_Fishing_launch.glb",
+  "format": "GLB",
+  "size": 96336,
+  "sha256": "e7efd3f423870c3c462f9a50057fd23d78d1d0569464e02c206127c8151797d4",
+  "vertices": 2231,
+  "triangles": 3052,
+  "materials": 8,
+  "textures": 0,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -1.4170500040054321,
+    0.0,
+    -4.224999904632568
+   ],
+   [
+    1.4170500040054321,
+    4.2696661949157715,
+    4.224999904632568
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/harbour.py",
+  "license": "original",
+  "status": "APPROVED_WITH_LIMITATIONS",
+  "preview": "Previews/Fleet.jpg",
+  "limitations": "Exterior only. Rail stock rolls in place. Watercraft are static, submerge lower hull in scene.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "VEH_036_Pilot_boat",
+  "name": "VEH 036 Pilot boat",
+  "category": "Vehicles",
+  "path": "Vehicles/VEH_036_Pilot_boat.glb",
+  "format": "GLB",
+  "size": 92620,
+  "sha256": "e522257814f34c4d94702d240d8bfe0cdedabf6048fef4bc69c883d349a14537",
+  "vertices": 2135,
+  "triangles": 2944,
+  "materials": 8,
+  "textures": 0,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -1.7738250494003296,
+    0.0,
+    -5.699999809265137
+   ],
+   [
+    1.7738250494003296,
+    5.349266052246094,
+    5.699999809265137
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/harbour.py",
+  "license": "original",
+  "status": "APPROVED_WITH_LIMITATIONS",
+  "preview": "Previews/Fleet.jpg",
+  "limitations": "Exterior only. Rail stock rolls in place. Watercraft are static, submerge lower hull in scene.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "VEH_037_Tug",
+  "name": "VEH 037 Tug",
+  "category": "Vehicles",
+  "path": "Vehicles/VEH_037_Tug.glb",
+  "format": "GLB",
+  "size": 150604,
+  "sha256": "8ba8de086b98dd84a6af4ed8cfaff3eab11aab8540e70e588d25fb358a13ecc4",
+  "vertices": 3437,
+  "triangles": 5540,
+  "materials": 8,
+  "textures": 0,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -2.9565999507904053,
+    0.0,
+    -7.550000190734863
+   ],
+   [
+    2.9565999507904053,
+    4.329999923706055,
+    7.550000190734863
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/harbour.py",
+  "license": "original",
+  "status": "APPROVED_WITH_LIMITATIONS",
+  "preview": "Previews/Fleet.jpg",
+  "limitations": "Exterior only. Rail stock rolls in place. Watercraft are static, submerge lower hull in scene.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "VEH_038_Day_sailer",
+  "name": "VEH 038 Day sailer",
+  "category": "Vehicles",
+  "path": "Vehicles/VEH_038_Day_sailer.glb",
+  "format": "GLB",
+  "size": 83528,
+  "sha256": "38bf467f45e6779feeec13b334bce792fbc1be3177f2b7e8df9582f981a62c00",
+  "vertices": 1901,
+  "triangles": 3092,
+  "materials": 8,
+  "textures": 0,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -1.050225019454956,
+    0.0,
+    -3.234999895095825
+   ],
+   [
+    1.050225019454956,
+    5.183139801025391,
+    3.234999895095825
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/harbour.py",
+  "license": "original",
+  "status": "APPROVED_WITH_LIMITATIONS",
+  "preview": "Previews/Fleet.jpg",
+  "limitations": "Exterior only. Rail stock rolls in place. Watercraft are static, submerge lower hull in scene.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "VEH_039_Cutter",
+  "name": "VEH 039 Cutter",
+  "category": "Vehicles",
+  "path": "Vehicles/VEH_039_Cutter.glb",
+  "format": "GLB",
+  "size": 114900,
+  "sha256": "ac3abf6181fa5c0d4d5b33b6015b6c2d49f6b486a6a4c29e388afd5f9435fe9c",
+  "vertices": 2669,
+  "triangles": 3956,
+  "materials": 8,
+  "textures": 0,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -1.8642749786376953,
+    0.0,
+    -5.75
+   ],
+   [
+    1.8642749786376953,
+    9.123000144958496,
+    5.75
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/harbour.py",
+  "license": "original",
+  "status": "APPROVED_WITH_LIMITATIONS",
+  "preview": "Previews/Fleet.jpg",
+  "limitations": "Exterior only. Rail stock rolls in place. Watercraft are static, submerge lower hull in scene.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "VEH_040_Schooner",
+  "name": "VEH 040 Schooner",
+  "category": "Vehicles",
+  "path": "Vehicles/VEH_040_Schooner.glb",
+  "format": "GLB",
+  "size": 152112,
+  "sha256": "d50ca4c1552708ece7bf16e61bb0b66f52e3d2186fd3f84007d6be05200f4aa6",
+  "vertices": 3545,
+  "triangles": 5476,
+  "materials": 8,
+  "textures": 0,
+  "bones": 0,
+  "clips": [],
+  "bounds": [
+   [
+    -2.5024499893188477,
+    0.0,
+    -10.893600463867188
+   ],
+   [
+    2.5024499893188477,
+    13.76360034942627,
+    8.899999618530273
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/harbour.py",
+  "license": "original",
+  "status": "APPROVED_WITH_LIMITATIONS",
+  "preview": "Previews/Fleet.jpg",
+  "limitations": "Exterior only. Rail stock rolls in place. Watercraft are static, submerge lower hull in scene.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "VEH_041_Tram",
+  "name": "VEH 041 Tram",
+  "category": "Vehicles",
+  "path": "Vehicles/VEH_041_Tram.glb",
+  "format": "GLB",
+  "size": 1281184,
+  "sha256": "0d9bc18469775507e4f449b475e22a052e473375bfc764a2ba613a0c5c230e94",
+  "vertices": 19136,
+  "triangles": 27640,
+  "materials": 8,
+  "textures": 0,
+  "bones": 9,
+  "clips": [
+   "Roll"
+  ],
+  "bounds": [
+   [
+    -1.4972659349441528,
+    0.0,
+    -5.654265880584717
+   ],
+   [
+    1.4972659349441528,
+    4.110266208648682,
+    5.654265880584717
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/harbour.py",
+  "license": "original",
+  "status": "APPROVED_WITH_LIMITATIONS",
+  "preview": "Previews/Fleet.jpg",
+  "limitations": "Exterior only. Rail stock rolls in place. Watercraft are static, submerge lower hull in scene.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load weights and 17 poses"
+ },
+ {
+  "id": "VEH_042_Coach",
+  "name": "VEH 042 Coach",
+  "category": "Vehicles",
+  "path": "Vehicles/VEH_042_Coach.glb",
+  "format": "GLB",
+  "size": 1347408,
+  "sha256": "7ad9f012c36e6a0afa59840d4e0ba64ce07248a1d6ee2c235f458b7c90f9a1f9",
+  "vertices": 20192,
+  "triangles": 28828,
+  "materials": 8,
+  "textures": 0,
+  "bones": 9,
+  "clips": [
+   "Roll"
+  ],
+  "bounds": [
+   [
+    -1.4972659349441528,
+    0.0,
+    -10.154266357421875
+   ],
+   [
+    1.4972659349441528,
+    3.7503178119659424,
+    10.154266357421875
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/harbour.py",
+  "license": "original",
+  "status": "APPROVED_WITH_LIMITATIONS",
+  "preview": "Previews/Fleet.jpg",
+  "limitations": "Exterior only. Rail stock rolls in place. Watercraft are static, submerge lower hull in scene.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load weights and 17 poses"
+ },
+ {
+  "id": "VEH_043_Sleeper",
+  "name": "VEH 043 Sleeper",
+  "category": "Vehicles",
+  "path": "Vehicles/VEH_043_Sleeper.glb",
+  "format": "GLB",
+  "size": 1299268,
+  "sha256": "e766ea29f31c693ca46517b7e2ed5383db84e56c0b10d8344e48078a23559e90",
+  "vertices": 19424,
+  "triangles": 27964,
+  "materials": 8,
+  "textures": 0,
+  "bones": 9,
+  "clips": [
+   "Roll"
+  ],
+  "bounds": [
+   [
+    -1.4972659349441528,
+    0.0,
+    -11.654266357421875
+   ],
+   [
+    1.4972659349441528,
+    3.7503178119659424,
+    11.654266357421875
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/harbour.py",
+  "license": "original",
+  "status": "APPROVED_WITH_LIMITATIONS",
+  "preview": "Previews/Fleet.jpg",
+  "limitations": "Exterior only. Rail stock rolls in place. Watercraft are static, submerge lower hull in scene.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load weights and 17 poses"
+ },
+ {
+  "id": "VEH_044_Parcel_van",
+  "name": "VEH 044 Parcel van",
+  "category": "Vehicles",
+  "path": "Vehicles/VEH_044_Parcel_van.glb",
+  "format": "GLB",
+  "size": 1357256,
+  "sha256": "98ab0784c57a98d603f4a8698ab7cfe42ad703d91ca6864f9addd56fc49566bf",
+  "vertices": 20384,
+  "triangles": 29044,
+  "materials": 8,
+  "textures": 0,
+  "bones": 9,
+  "clips": [
+   "Roll"
+  ],
+  "bounds": [
+   [
+    -1.54926598072052,
+    0.0,
+    -7.154265880584717
+   ],
+   [
+    1.54926598072052,
+    3.7957775592803955,
+    7.154265880584717
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/harbour.py",
+  "license": "original",
+  "status": "APPROVED_WITH_LIMITATIONS",
+  "preview": "Previews/Fleet.jpg",
+  "limitations": "Exterior only. Rail stock rolls in place. Watercraft are static, submerge lower hull in scene.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load weights and 17 poses"
+ },
+ {
+  "id": "VEH_045_Gondola",
+  "name": "VEH 045 Gondola",
+  "category": "Vehicles",
+  "path": "Vehicles/VEH_045_Gondola.glb",
+  "format": "GLB",
+  "size": 1264716,
+  "sha256": "45dac2ddfe4c824c50f02ebc53240e21a3c7899265eba15ab2c2e9793009570e",
+  "vertices": 18944,
+  "triangles": 27424,
+  "materials": 8,
+  "textures": 0,
+  "bones": 9,
+  "clips": [
+   "Roll"
+  ],
+  "bounds": [
+   [
+    -1.49276602268219,
+    0.0,
+    -6.654265880584717
+   ],
+   [
+    1.49276602268219,
+    3.0992660522460938,
+    6.654265880584717
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/harbour.py",
+  "license": "original",
+  "status": "APPROVED_WITH_LIMITATIONS",
+  "preview": "Previews/Fleet.jpg",
+  "limitations": "Exterior only. Rail stock rolls in place. Watercraft are static, submerge lower hull in scene.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load weights and 17 poses"
+ },
+ {
+  "id": "VEH_046_Hopper",
+  "name": "VEH 046 Hopper",
+  "category": "Vehicles",
+  "path": "Vehicles/VEH_046_Hopper.glb",
+  "format": "GLB",
+  "size": 1283896,
+  "sha256": "58fcb5ae167f48f0f4b20f317d9836109d7373ff3156d83a56d91c1d3cc63dc2",
+  "vertices": 19232,
+  "triangles": 27748,
+  "materials": 8,
+  "textures": 0,
+  "bones": 9,
+  "clips": [
+   "Roll"
+  ],
+  "bounds": [
+   [
+    -1.49276602268219,
+    0.0,
+    -8.154266357421875
+   ],
+   [
+    1.49276602268219,
+    3.139266014099121,
+    8.154266357421875
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/harbour.py",
+  "license": "original",
+  "status": "APPROVED_WITH_LIMITATIONS",
+  "preview": "Previews/Fleet.jpg",
+  "limitations": "Exterior only. Rail stock rolls in place. Watercraft are static, submerge lower hull in scene.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load weights and 17 poses"
+ },
+ {
+  "id": "VEH_047_Flat_wagon",
+  "name": "VEH 047 Flat wagon",
+  "category": "Vehicles",
+  "path": "Vehicles/VEH_047_Flat_wagon.glb",
+  "format": "GLB",
+  "size": 1114060,
+  "sha256": "50bedfca60f6697405094d5473c83994b7c22f61d23a2ccac71dbb79afe28d2d",
+  "vertices": 16544,
+  "triangles": 24724,
+  "materials": 8,
+  "textures": 0,
+  "bones": 9,
+  "clips": [
+   "Roll"
+  ],
+  "bounds": [
+   [
+    -1.4192659854888916,
+    0.0,
+    -7.654265880584717
+   ],
+   [
+    1.4192659854888916,
+    2.839266061782837,
+    7.654265880584717
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/harbour.py",
+  "license": "original",
+  "status": "APPROVED_WITH_LIMITATIONS",
+  "preview": "Previews/Fleet.jpg",
+  "limitations": "Exterior only. Rail stock rolls in place. Watercraft are static, submerge lower hull in scene.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load weights and 17 poses"
+ },
+ {
+  "id": "VEH_048_Refrigerated",
+  "name": "VEH 048 Refrigerated",
+  "category": "Vehicles",
+  "path": "Vehicles/VEH_048_Refrigerated.glb",
+  "format": "GLB",
+  "size": 1417492,
+  "sha256": "340d2a1798563d576b23c0aa9d78c04ae359f728c581c533a561e5500eb4913a",
+  "vertices": 21344,
+  "triangles": 30124,
+  "materials": 8,
+  "textures": 0,
+  "bones": 9,
+  "clips": [
+   "Roll"
+  ],
+  "bounds": [
+   [
+    -1.54926598072052,
+    0.0,
+    -8.654266357421875
+   ],
+   [
+    1.54926598072052,
+    3.7957775592803955,
+    8.654266357421875
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/harbour.py",
+  "license": "original",
+  "status": "APPROVED_WITH_LIMITATIONS",
+  "preview": "Previews/Fleet.jpg",
+  "limitations": "Exterior only. Rail stock rolls in place. Watercraft are static, submerge lower hull in scene.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load weights and 17 poses"
+ },
+ {
+  "id": "VEH_049_Commuter",
+  "name": "VEH 049 Commuter",
+  "category": "Vehicles",
+  "path": "Vehicles/VEH_049_Commuter.glb",
+  "format": "GLB",
+  "size": 1389632,
+  "sha256": "02442dc9a48c9753afc60e7da1043bf60b96fbaa465359741b7ad7c1c78ede5e",
+  "vertices": 20864,
+  "triangles": 29584,
+  "materials": 8,
+  "textures": 0,
+  "bones": 9,
+  "clips": [
+   "Roll"
+  ],
+  "bounds": [
+   [
+    -1.4972659349441528,
+    0.0,
+    -11.154266357421875
+   ],
+   [
+    1.4972659349441528,
+    4.110266208648682,
+    11.154266357421875
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/harbour.py",
+  "license": "original",
+  "status": "APPROVED_WITH_LIMITATIONS",
+  "preview": "Previews/Fleet.jpg",
+  "limitations": "Exterior only. Rail stock rolls in place. Watercraft are static, submerge lower hull in scene.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load weights and 17 poses"
+ },
+ {
+  "id": "VEH_050_Observation",
+  "name": "VEH 050 Observation",
+  "category": "Vehicles",
+  "path": "Vehicles/VEH_050_Observation.glb",
+  "format": "GLB",
+  "size": 1293200,
+  "sha256": "7f754b4c15a40f7ac6ce7595f8d124168e26c6ed50aa5b19157cf000ae0bcda0",
+  "vertices": 19328,
+  "triangles": 27856,
+  "materials": 8,
+  "textures": 0,
+  "bones": 9,
+  "clips": [
+   "Roll"
+  ],
+  "bounds": [
+   [
+    -1.4972659349441528,
+    0.0,
+    -9.654266357421875
+   ],
+   [
+    1.4972659349441528,
+    4.220773696899414,
+    9.654266357421875
+   ]
+  ],
+  "units": "m",
+  "up": "Y",
+  "version": 1,
+  "dependencies": [],
+  "source": "Tools/harbour.py",
+  "license": "original",
+  "status": "APPROVED_WITH_LIMITATIONS",
+  "preview": "Previews/Fleet.jpg",
+  "limitations": "Exterior only. Rail stock rolls in place. Watercraft are static, submerge lower hull in scene.",
+  "checks": "GLB bounds indices area UV normal duplicate material image Muse load weights and 17 poses"
+ },
+ {
   "id": "ANM_001_Anemonefish",
   "name": "ANM 001 Anemonefish",
   "category": "Marine",
@@ -15591,5 +17521,955 @@
   "preview": "Previews/Garden.jpg",
   "limitations": "Static landscape silhouettes. No wind rig. Leaf webs use reverse faces for Muse.",
   "checks": "GLB bounds indices area UV normal duplicate material image Muse load"
+ },
+ {
+  "id": "MAT_001",
+  "name": "Skin",
+  "category": "Materials and Textures",
+  "path": "Materials and Textures/MAT_001_Skin.zip",
+  "format": "ZIP / PNG",
+  "size": 125637,
+  "sha256": "851d95d286a96fd86bda2c2e53530280f7ec824d6d4fc1a02ba0f2d02dc7655c",
+  "textures": 3,
+  "resolution": 256,
+  "source": "Tools/materials.py",
+  "seed": 1500,
+  "version": 1,
+  "license": "original",
+  "dependencies": [],
+  "preview": "Previews/Swatches.jpg",
+  "status": "REQUIRES_VISUAL_REVIEW",
+  "limitations": "Surface tile only, no transmission, subsurface or fiber shader. PNG round-trip checked."
+ },
+ {
+  "id": "MAT_002",
+  "name": "Hair",
+  "category": "Materials and Textures",
+  "path": "Materials and Textures/MAT_002_Hair.zip",
+  "format": "ZIP / PNG",
+  "size": 180441,
+  "sha256": "d608e27e16c519911533eaef9f90c71d840bdc189145f1a28bc96c9c6e2f5b22",
+  "textures": 3,
+  "resolution": 256,
+  "source": "Tools/materials.py",
+  "seed": 1501,
+  "version": 1,
+  "license": "original",
+  "dependencies": [],
+  "preview": "Previews/Swatches.jpg",
+  "status": "REQUIRES_VISUAL_REVIEW",
+  "limitations": "Surface tile only, no transmission, subsurface or fiber shader. PNG round-trip checked."
+ },
+ {
+  "id": "MAT_003",
+  "name": "Cotton",
+  "category": "Materials and Textures",
+  "path": "Materials and Textures/MAT_003_Cotton.zip",
+  "format": "ZIP / PNG",
+  "size": 326840,
+  "sha256": "5887d3f68c8a0b32d623b4274437194ca0659b853ae8154a1adeb553bc0eeed1",
+  "textures": 3,
+  "resolution": 256,
+  "source": "Tools/materials.py",
+  "seed": 1502,
+  "version": 1,
+  "license": "original",
+  "dependencies": [],
+  "preview": "Previews/Swatches.jpg",
+  "status": "REQUIRES_VISUAL_REVIEW",
+  "limitations": "Surface tile only, no transmission, subsurface or fiber shader. PNG round-trip checked."
+ },
+ {
+  "id": "MAT_004",
+  "name": "Linen",
+  "category": "Materials and Textures",
+  "path": "Materials and Textures/MAT_004_Linen.zip",
+  "format": "ZIP / PNG",
+  "size": 294217,
+  "sha256": "243684a74edd1b3f0adddc2c3693ac4d97bfe2a4c6257eccc40b1beea4ecd1e5",
+  "textures": 3,
+  "resolution": 256,
+  "source": "Tools/materials.py",
+  "seed": 1503,
+  "version": 1,
+  "license": "original",
+  "dependencies": [],
+  "preview": "Previews/Swatches.jpg",
+  "status": "REQUIRES_VISUAL_REVIEW",
+  "limitations": "Surface tile only, no transmission, subsurface or fiber shader. PNG round-trip checked."
+ },
+ {
+  "id": "MAT_005",
+  "name": "Denim",
+  "category": "Materials and Textures",
+  "path": "Materials and Textures/MAT_005_Denim.zip",
+  "format": "ZIP / PNG",
+  "size": 287228,
+  "sha256": "cae30cb4d6b8dc7d278889b683c7782756745d7cd3f98bf289d3eb01dbdf8719",
+  "textures": 3,
+  "resolution": 256,
+  "source": "Tools/materials.py",
+  "seed": 1504,
+  "version": 1,
+  "license": "original",
+  "dependencies": [],
+  "preview": "Previews/Swatches.jpg",
+  "status": "REQUIRES_VISUAL_REVIEW",
+  "limitations": "Surface tile only, no transmission, subsurface or fiber shader. PNG round-trip checked."
+ },
+ {
+  "id": "MAT_006",
+  "name": "Canvas",
+  "category": "Materials and Textures",
+  "path": "Materials and Textures/MAT_006_Canvas.zip",
+  "format": "ZIP / PNG",
+  "size": 290262,
+  "sha256": "616d8bf3c7d04f98f2b98107ec734aedb0261e89dce8b41b88a26d7e1d726d87",
+  "textures": 3,
+  "resolution": 256,
+  "source": "Tools/materials.py",
+  "seed": 1505,
+  "version": 1,
+  "license": "original",
+  "dependencies": [],
+  "preview": "Previews/Swatches.jpg",
+  "status": "REQUIRES_VISUAL_REVIEW",
+  "limitations": "Surface tile only, no transmission, subsurface or fiber shader. PNG round-trip checked."
+ },
+ {
+  "id": "MAT_007",
+  "name": "Leather",
+  "category": "Materials and Textures",
+  "path": "Materials and Textures/MAT_007_Leather.zip",
+  "format": "ZIP / PNG",
+  "size": 228499,
+  "sha256": "7b7e27110ee29ddc46991deaed5b7b82b46da11443626d4f1a7b590df3fe9c6a",
+  "textures": 3,
+  "resolution": 256,
+  "source": "Tools/materials.py",
+  "seed": 1506,
+  "version": 1,
+  "license": "original",
+  "dependencies": [],
+  "preview": "Previews/Swatches.jpg",
+  "status": "REQUIRES_VISUAL_REVIEW",
+  "limitations": "Surface tile only, no transmission, subsurface or fiber shader. PNG round-trip checked."
+ },
+ {
+  "id": "MAT_008",
+  "name": "Wool",
+  "category": "Materials and Textures",
+  "path": "Materials and Textures/MAT_008_Wool.zip",
+  "format": "ZIP / PNG",
+  "size": 272348,
+  "sha256": "d0ef0ac14ca3b7ad75a5fa4b2e76cd23a1f1f36c387decee330035d20f089342",
+  "textures": 3,
+  "resolution": 256,
+  "source": "Tools/materials.py",
+  "seed": 1507,
+  "version": 1,
+  "license": "original",
+  "dependencies": [],
+  "preview": "Previews/Swatches.jpg",
+  "status": "REQUIRES_VISUAL_REVIEW",
+  "limitations": "Surface tile only, no transmission, subsurface or fiber shader. PNG round-trip checked."
+ },
+ {
+  "id": "MAT_009",
+  "name": "Fur",
+  "category": "Materials and Textures",
+  "path": "Materials and Textures/MAT_009_Fur.zip",
+  "format": "ZIP / PNG",
+  "size": 199924,
+  "sha256": "577e478e45b5a5f0369205dbf548bc228e0409ea8f4b69dec073f8cd36b22fe3",
+  "textures": 3,
+  "resolution": 256,
+  "source": "Tools/materials.py",
+  "seed": 1508,
+  "version": 1,
+  "license": "original",
+  "dependencies": [],
+  "preview": "Previews/Swatches.jpg",
+  "status": "REQUIRES_VISUAL_REVIEW",
+  "limitations": "Surface tile only, no transmission, subsurface or fiber shader. PNG round-trip checked."
+ },
+ {
+  "id": "MAT_010",
+  "name": "Scales",
+  "category": "Materials and Textures",
+  "path": "Materials and Textures/MAT_010_Scales.zip",
+  "format": "ZIP / PNG",
+  "size": 148149,
+  "sha256": "d1c53efa037cf0d9b9c0860fb783193c323a8fd846e2005afbd1aa4a1a48c400",
+  "textures": 3,
+  "resolution": 256,
+  "source": "Tools/materials.py",
+  "seed": 1509,
+  "version": 1,
+  "license": "original",
+  "dependencies": [],
+  "preview": "Previews/Swatches.jpg",
+  "status": "REQUIRES_VISUAL_REVIEW",
+  "limitations": "Surface tile only, no transmission, subsurface or fiber shader. PNG round-trip checked."
+ },
+ {
+  "id": "MAT_011",
+  "name": "Feather",
+  "category": "Materials and Textures",
+  "path": "Materials and Textures/MAT_011_Feather.zip",
+  "format": "ZIP / PNG",
+  "size": 116679,
+  "sha256": "7c4729d3ef051f14f7c2be96bbe558882201a501bfb29c4c838908a89db18435",
+  "textures": 3,
+  "resolution": 256,
+  "source": "Tools/materials.py",
+  "seed": 1510,
+  "version": 1,
+  "license": "original",
+  "dependencies": [],
+  "preview": "Previews/Swatches.jpg",
+  "status": "REQUIRES_VISUAL_REVIEW",
+  "limitations": "Surface tile only, no transmission, subsurface or fiber shader. PNG round-trip checked."
+ },
+ {
+  "id": "MAT_012",
+  "name": "Oak",
+  "category": "Materials and Textures",
+  "path": "Materials and Textures/MAT_012_Oak.zip",
+  "format": "ZIP / PNG",
+  "size": 149428,
+  "sha256": "6c1f006d23da4e6d4fd38fabdf4e70849b8e49a12a571f3164d1b367e6d33124",
+  "textures": 3,
+  "resolution": 256,
+  "source": "Tools/materials.py",
+  "seed": 1511,
+  "version": 1,
+  "license": "original",
+  "dependencies": [],
+  "preview": "Previews/Swatches.jpg",
+  "status": "REQUIRES_VISUAL_REVIEW",
+  "limitations": "Surface tile only, no transmission, subsurface or fiber shader. PNG round-trip checked."
+ },
+ {
+  "id": "MAT_013",
+  "name": "Bark",
+  "category": "Materials and Textures",
+  "path": "Materials and Textures/MAT_013_Bark.zip",
+  "format": "ZIP / PNG",
+  "size": 128471,
+  "sha256": "2b1bb2e470b81e1c9917ff68642a158ba2d7676efb4121fe4f570d7c7873a3d9",
+  "textures": 3,
+  "resolution": 256,
+  "source": "Tools/materials.py",
+  "seed": 1512,
+  "version": 1,
+  "license": "original",
+  "dependencies": [],
+  "preview": "Previews/Swatches.jpg",
+  "status": "REQUIRES_VISUAL_REVIEW",
+  "limitations": "Surface tile only, no transmission, subsurface or fiber shader. PNG round-trip checked."
+ },
+ {
+  "id": "MAT_014",
+  "name": "Leaf",
+  "category": "Materials and Textures",
+  "path": "Materials and Textures/MAT_014_Leaf.zip",
+  "format": "ZIP / PNG",
+  "size": 119764,
+  "sha256": "189603846ff489472fb14901774e7f0cd2a97cd5d6683ffb363a1b9ee25bf8bf",
+  "textures": 3,
+  "resolution": 256,
+  "source": "Tools/materials.py",
+  "seed": 1513,
+  "version": 1,
+  "license": "original",
+  "dependencies": [],
+  "preview": "Previews/Swatches.jpg",
+  "status": "REQUIRES_VISUAL_REVIEW",
+  "limitations": "Surface tile only, no transmission, subsurface or fiber shader. PNG round-trip checked."
+ },
+ {
+  "id": "MAT_015",
+  "name": "Grass",
+  "category": "Materials and Textures",
+  "path": "Materials and Textures/MAT_015_Grass.zip",
+  "format": "ZIP / PNG",
+  "size": 195846,
+  "sha256": "6f32a90dab826ddd1c070669af1862620a06a996dd1d5dc172e743655b64d3ea",
+  "textures": 3,
+  "resolution": 256,
+  "source": "Tools/materials.py",
+  "seed": 1514,
+  "version": 1,
+  "license": "original",
+  "dependencies": [],
+  "preview": "Previews/Swatches.jpg",
+  "status": "REQUIRES_VISUAL_REVIEW",
+  "limitations": "Surface tile only, no transmission, subsurface or fiber shader. PNG round-trip checked."
+ },
+ {
+  "id": "MAT_016",
+  "name": "Granite",
+  "category": "Materials and Textures",
+  "path": "Materials and Textures/MAT_016_Granite.zip",
+  "format": "ZIP / PNG",
+  "size": 278039,
+  "sha256": "09755fc1aed6fe5557f884ab59ec601e4bb2808894d6e248121dea60099fe727",
+  "textures": 3,
+  "resolution": 256,
+  "source": "Tools/materials.py",
+  "seed": 1515,
+  "version": 1,
+  "license": "original",
+  "dependencies": [],
+  "preview": "Previews/Swatches.jpg",
+  "status": "REQUIRES_VISUAL_REVIEW",
+  "limitations": "Surface tile only, no transmission, subsurface or fiber shader. PNG round-trip checked."
+ },
+ {
+  "id": "MAT_017",
+  "name": "Brick",
+  "category": "Materials and Textures",
+  "path": "Materials and Textures/MAT_017_Brick.zip",
+  "format": "ZIP / PNG",
+  "size": 154236,
+  "sha256": "53354eb0c4d1e79ed8b420a832bde7cf5446a25305c4323ede4b50576776acb3",
+  "textures": 3,
+  "resolution": 256,
+  "source": "Tools/materials.py",
+  "seed": 1516,
+  "version": 1,
+  "license": "original",
+  "dependencies": [],
+  "preview": "Previews/Swatches.jpg",
+  "status": "REQUIRES_VISUAL_REVIEW",
+  "limitations": "Surface tile only, no transmission, subsurface or fiber shader. PNG round-trip checked."
+ },
+ {
+  "id": "MAT_018",
+  "name": "Adobe",
+  "category": "Materials and Textures",
+  "path": "Materials and Textures/MAT_018_Adobe.zip",
+  "format": "ZIP / PNG",
+  "size": 159672,
+  "sha256": "d51bbf6f414b204a2a2c17f5a89c4ef50de7a049f6a5245b079f0885e0c98963",
+  "textures": 3,
+  "resolution": 256,
+  "source": "Tools/materials.py",
+  "seed": 1517,
+  "version": 1,
+  "license": "original",
+  "dependencies": [],
+  "preview": "Previews/Swatches.jpg",
+  "status": "REQUIRES_VISUAL_REVIEW",
+  "limitations": "Surface tile only, no transmission, subsurface or fiber shader. PNG round-trip checked."
+ },
+ {
+  "id": "MAT_019",
+  "name": "Concrete",
+  "category": "Materials and Textures",
+  "path": "Materials and Textures/MAT_019_Concrete.zip",
+  "format": "ZIP / PNG",
+  "size": 188890,
+  "sha256": "f3aa651285836b9d43989b1b7f063dd28c096051032fb9eafed70f62b919bf28",
+  "textures": 3,
+  "resolution": 256,
+  "source": "Tools/materials.py",
+  "seed": 1518,
+  "version": 1,
+  "license": "original",
+  "dependencies": [],
+  "preview": "Previews/Swatches.jpg",
+  "status": "REQUIRES_VISUAL_REVIEW",
+  "limitations": "Surface tile only, no transmission, subsurface or fiber shader. PNG round-trip checked."
+ },
+ {
+  "id": "MAT_020",
+  "name": "Plaster",
+  "category": "Materials and Textures",
+  "path": "Materials and Textures/MAT_020_Plaster.zip",
+  "format": "ZIP / PNG",
+  "size": 203589,
+  "sha256": "1a4016273b50150e2cf4d933e798125ca0860bc435e99d942250f203e8f7d39e",
+  "textures": 3,
+  "resolution": 256,
+  "source": "Tools/materials.py",
+  "seed": 1519,
+  "version": 1,
+  "license": "original",
+  "dependencies": [],
+  "preview": "Previews/Swatches.jpg",
+  "status": "REQUIRES_VISUAL_REVIEW",
+  "limitations": "Surface tile only, no transmission, subsurface or fiber shader. PNG round-trip checked."
+ },
+ {
+  "id": "MAT_021",
+  "name": "Soil",
+  "category": "Materials and Textures",
+  "path": "Materials and Textures/MAT_021_Soil.zip",
+  "format": "ZIP / PNG",
+  "size": 268219,
+  "sha256": "115490afb50b7860e8a0d206492db55975222b22ef498350a7cf8f093dba49a3",
+  "textures": 3,
+  "resolution": 256,
+  "source": "Tools/materials.py",
+  "seed": 1520,
+  "version": 1,
+  "license": "original",
+  "dependencies": [],
+  "preview": "Previews/Swatches.jpg",
+  "status": "REQUIRES_VISUAL_REVIEW",
+  "limitations": "Surface tile only, no transmission, subsurface or fiber shader. PNG round-trip checked."
+ },
+ {
+  "id": "MAT_022",
+  "name": "Sand",
+  "category": "Materials and Textures",
+  "path": "Materials and Textures/MAT_022_Sand.zip",
+  "format": "ZIP / PNG",
+  "size": 103509,
+  "sha256": "30bee133cea6b196ab2e9953bdb391a1b65a7e25d3381e410b2411cfe2655e60",
+  "textures": 3,
+  "resolution": 256,
+  "source": "Tools/materials.py",
+  "seed": 1521,
+  "version": 1,
+  "license": "original",
+  "dependencies": [],
+  "preview": "Previews/Swatches.jpg",
+  "status": "REQUIRES_VISUAL_REVIEW",
+  "limitations": "Surface tile only, no transmission, subsurface or fiber shader. PNG round-trip checked."
+ },
+ {
+  "id": "MAT_023",
+  "name": "Gravel",
+  "category": "Materials and Textures",
+  "path": "Materials and Textures/MAT_023_Gravel.zip",
+  "format": "ZIP / PNG",
+  "size": 251937,
+  "sha256": "c3f37cd291a6d22339e4d07950a1f97811604f7ade9fd523966340b5a7c33fed",
+  "textures": 3,
+  "resolution": 256,
+  "source": "Tools/materials.py",
+  "seed": 1522,
+  "version": 1,
+  "license": "original",
+  "dependencies": [],
+  "preview": "Previews/Swatches.jpg",
+  "status": "REQUIRES_VISUAL_REVIEW",
+  "limitations": "Surface tile only, no transmission, subsurface or fiber shader. PNG round-trip checked."
+ },
+ {
+  "id": "MAT_024",
+  "name": "Asphalt",
+  "category": "Materials and Textures",
+  "path": "Materials and Textures/MAT_024_Asphalt.zip",
+  "format": "ZIP / PNG",
+  "size": 255189,
+  "sha256": "60962db064572a89d4b6fbefb2806a3886e0e70853a015e1e702ff370814718c",
+  "textures": 3,
+  "resolution": 256,
+  "source": "Tools/materials.py",
+  "seed": 1523,
+  "version": 1,
+  "license": "original",
+  "dependencies": [],
+  "preview": "Previews/Swatches.jpg",
+  "status": "REQUIRES_VISUAL_REVIEW",
+  "limitations": "Surface tile only, no transmission, subsurface or fiber shader. PNG round-trip checked."
+ },
+ {
+  "id": "MAT_025",
+  "name": "Terracotta",
+  "category": "Materials and Textures",
+  "path": "Materials and Textures/MAT_025_Terracotta.zip",
+  "format": "ZIP / PNG",
+  "size": 80933,
+  "sha256": "c4a36bc1d0931a0306566cd1a5b9c9a5ce0db26320fecda1bebd1f361280e0e8",
+  "textures": 3,
+  "resolution": 256,
+  "source": "Tools/materials.py",
+  "seed": 1524,
+  "version": 1,
+  "license": "original",
+  "dependencies": [],
+  "preview": "Previews/Swatches.jpg",
+  "status": "REQUIRES_VISUAL_REVIEW",
+  "limitations": "Surface tile only, no transmission, subsurface or fiber shader. PNG round-trip checked."
+ },
+ {
+  "id": "MAT_026",
+  "name": "Water",
+  "category": "Materials and Textures",
+  "path": "Materials and Textures/MAT_026_Water.zip",
+  "format": "ZIP / PNG",
+  "size": 96860,
+  "sha256": "37edc5eb9885f92cbb6b8de07a36404b624b86a556477e5a5e204549af68eaef",
+  "textures": 3,
+  "resolution": 256,
+  "source": "Tools/materials.py",
+  "seed": 1525,
+  "version": 1,
+  "license": "original",
+  "dependencies": [],
+  "preview": "Previews/Swatches.jpg",
+  "status": "REQUIRES_VISUAL_REVIEW",
+  "limitations": "Surface tile only, no transmission, subsurface or fiber shader. PNG round-trip checked."
+ },
+ {
+  "id": "MAT_027",
+  "name": "FrostedGlass",
+  "category": "Materials and Textures",
+  "path": "Materials and Textures/MAT_027_FrostedGlass.zip",
+  "format": "ZIP / PNG",
+  "size": 123112,
+  "sha256": "aace4fea849be2be234842569a34c8c0b58a4ebae11ec0c6bf993d0c5643f1ff",
+  "textures": 3,
+  "resolution": 256,
+  "source": "Tools/materials.py",
+  "seed": 1526,
+  "version": 1,
+  "license": "original",
+  "dependencies": [],
+  "preview": "Previews/Swatches.jpg",
+  "status": "REQUIRES_VISUAL_REVIEW",
+  "limitations": "Surface tile only, no transmission, subsurface or fiber shader. PNG round-trip checked."
+ },
+ {
+  "id": "MAT_028",
+  "name": "Steel",
+  "category": "Materials and Textures",
+  "path": "Materials and Textures/MAT_028_Steel.zip",
+  "format": "ZIP / PNG",
+  "size": 141774,
+  "sha256": "6a368dd6a24fea1eacb48ca04b8142c487d33b61ab91e35d25edee56f186be42",
+  "textures": 3,
+  "resolution": 256,
+  "source": "Tools/materials.py",
+  "seed": 1527,
+  "version": 1,
+  "license": "original",
+  "dependencies": [],
+  "preview": "Previews/Swatches.jpg",
+  "status": "REQUIRES_VISUAL_REVIEW",
+  "limitations": "Surface tile only, no transmission, subsurface or fiber shader. PNG round-trip checked."
+ },
+ {
+  "id": "MAT_029",
+  "name": "Aluminium",
+  "category": "Materials and Textures",
+  "path": "Materials and Textures/MAT_029_Aluminium.zip",
+  "format": "ZIP / PNG",
+  "size": 145106,
+  "sha256": "078e3bbc88da3612fecf6f93fb06dfe3dca8e9ad94be5e2454ae7aa7fe9dbeea",
+  "textures": 3,
+  "resolution": 256,
+  "source": "Tools/materials.py",
+  "seed": 1528,
+  "version": 1,
+  "license": "original",
+  "dependencies": [],
+  "preview": "Previews/Swatches.jpg",
+  "status": "REQUIRES_VISUAL_REVIEW",
+  "limitations": "Surface tile only, no transmission, subsurface or fiber shader. PNG round-trip checked."
+ },
+ {
+  "id": "MAT_030",
+  "name": "Copper",
+  "category": "Materials and Textures",
+  "path": "Materials and Textures/MAT_030_Copper.zip",
+  "format": "ZIP / PNG",
+  "size": 181064,
+  "sha256": "d3f19be9d642cd9145090d07de79bfaadbb4e0833bb450c3a0f5e2f5c9ef22ec",
+  "textures": 3,
+  "resolution": 256,
+  "source": "Tools/materials.py",
+  "seed": 1529,
+  "version": 1,
+  "license": "original",
+  "dependencies": [],
+  "preview": "Previews/Swatches.jpg",
+  "status": "REQUIRES_VISUAL_REVIEW",
+  "limitations": "Surface tile only, no transmission, subsurface or fiber shader. PNG round-trip checked."
+ },
+ {
+  "id": "MAT_031",
+  "name": "Iron",
+  "category": "Materials and Textures",
+  "path": "Materials and Textures/MAT_031_Iron.zip",
+  "format": "ZIP / PNG",
+  "size": 161342,
+  "sha256": "e876e67d168e366a70e488aff6573cb4fb77a6e2042ac00dae9f6d6477008ac5",
+  "textures": 3,
+  "resolution": 256,
+  "source": "Tools/materials.py",
+  "seed": 1530,
+  "version": 1,
+  "license": "original",
+  "dependencies": [],
+  "preview": "Previews/Swatches.jpg",
+  "status": "REQUIRES_VISUAL_REVIEW",
+  "limitations": "Surface tile only, no transmission, subsurface or fiber shader. PNG round-trip checked."
+ },
+ {
+  "id": "MAT_032",
+  "name": "Rubber",
+  "category": "Materials and Textures",
+  "path": "Materials and Textures/MAT_032_Rubber.zip",
+  "format": "ZIP / PNG",
+  "size": 97532,
+  "sha256": "af451b52810d6a004bcbc43f255542a553be8c76a314fe36b14b0cedeccd4471",
+  "textures": 3,
+  "resolution": 256,
+  "source": "Tools/materials.py",
+  "seed": 1531,
+  "version": 1,
+  "license": "original",
+  "dependencies": [],
+  "preview": "Previews/Swatches.jpg",
+  "status": "REQUIRES_VISUAL_REVIEW",
+  "limitations": "Surface tile only, no transmission, subsurface or fiber shader. PNG round-trip checked."
+ },
+ {
+  "id": "MAT_033",
+  "name": "Polymer",
+  "category": "Materials and Textures",
+  "path": "Materials and Textures/MAT_033_Polymer.zip",
+  "format": "ZIP / PNG",
+  "size": 115536,
+  "sha256": "c653417396e9d5370b89b0709e26d008413943acd349afe8303133be9fdc558a",
+  "textures": 3,
+  "resolution": 256,
+  "source": "Tools/materials.py",
+  "seed": 1532,
+  "version": 1,
+  "license": "original",
+  "dependencies": [],
+  "preview": "Previews/Swatches.jpg",
+  "status": "REQUIRES_VISUAL_REVIEW",
+  "limitations": "Surface tile only, no transmission, subsurface or fiber shader. PNG round-trip checked."
+ },
+ {
+  "id": "MAT_034",
+  "name": "Stoneware",
+  "category": "Materials and Textures",
+  "path": "Materials and Textures/MAT_034_Stoneware.zip",
+  "format": "ZIP / PNG",
+  "size": 172854,
+  "sha256": "7a05a84e6b0ca4522ce642887949bb57827977e7b3166c251b913a86f95945ad",
+  "textures": 3,
+  "resolution": 256,
+  "source": "Tools/materials.py",
+  "seed": 1533,
+  "version": 1,
+  "license": "original",
+  "dependencies": [],
+  "preview": "Previews/Swatches.jpg",
+  "status": "REQUIRES_VISUAL_REVIEW",
+  "limitations": "Surface tile only, no transmission, subsurface or fiber shader. PNG round-trip checked."
+ },
+ {
+  "id": "MAT_035",
+  "name": "CarPaint",
+  "category": "Materials and Textures",
+  "path": "Materials and Textures/MAT_035_CarPaint.zip",
+  "format": "ZIP / PNG",
+  "size": 150647,
+  "sha256": "848552f9c68cbe5809d866152099d05f8bf771308fd8fc9fdfbd189c3a01b1e7",
+  "textures": 3,
+  "resolution": 256,
+  "source": "Tools/materials.py",
+  "seed": 1534,
+  "version": 1,
+  "license": "original",
+  "dependencies": [],
+  "preview": "Previews/Swatches.jpg",
+  "status": "REQUIRES_VISUAL_REVIEW",
+  "limitations": "Surface tile only, no transmission, subsurface or fiber shader. PNG round-trip checked."
+ },
+ {
+  "id": "MAT_036",
+  "name": "Hemp",
+  "category": "Materials and Textures",
+  "path": "Materials and Textures/MAT_036_Hemp.zip",
+  "format": "ZIP / PNG",
+  "size": 270293,
+  "sha256": "1a9caa1043f15db9371e591ba81f462158349aa969d91708157f0201f4508b3a",
+  "textures": 3,
+  "resolution": 256,
+  "source": "Tools/materials.py",
+  "seed": 1535,
+  "version": 1,
+  "license": "original",
+  "dependencies": [],
+  "preview": "Previews/Swatches.jpg",
+  "status": "REQUIRES_VISUAL_REVIEW",
+  "limitations": "Surface tile only, no transmission, subsurface or fiber shader. PNG round-trip checked."
+ },
+ {
+  "id": "MAT_037",
+  "name": "OldTeak",
+  "category": "Materials and Textures",
+  "path": "Materials and Textures/MAT_037_OldTeak.zip",
+  "format": "ZIP / PNG",
+  "size": 129695,
+  "sha256": "12c57ea449b0483a1caf9ae809179ca94e30cbcc4c470bf15fc7dbe08778d436",
+  "textures": 3,
+  "resolution": 256,
+  "source": "Tools/materials.py",
+  "seed": 1536,
+  "version": 1,
+  "license": "original",
+  "dependencies": [],
+  "preview": "Previews/Swatches.jpg",
+  "status": "REQUIRES_VISUAL_REVIEW",
+  "limitations": "Surface tile only, no transmission, subsurface or fiber shader. PNG round-trip checked."
+ },
+ {
+  "id": "MAT_038",
+  "name": "Travertine",
+  "category": "Materials and Textures",
+  "path": "Materials and Textures/MAT_038_Travertine.zip",
+  "format": "ZIP / PNG",
+  "size": 144845,
+  "sha256": "cfee73dd6f8401ba1201c759a07f2085daa93685fddf0d8e9d3e2997406da9e6",
+  "textures": 3,
+  "resolution": 256,
+  "source": "Tools/materials.py",
+  "seed": 1537,
+  "version": 1,
+  "license": "original",
+  "dependencies": [],
+  "preview": "Previews/Swatches.jpg",
+  "status": "REQUIRES_VISUAL_REVIEW",
+  "limitations": "Surface tile only, no transmission, subsurface or fiber shader. PNG round-trip checked."
+ },
+ {
+  "id": "MAT_039",
+  "name": "Marble",
+  "category": "Materials and Textures",
+  "path": "Materials and Textures/MAT_039_Marble.zip",
+  "format": "ZIP / PNG",
+  "size": 123508,
+  "sha256": "4d25312a33226c73e7df6cf0eccabe2945409ba980e22093601bf00a9850ebad",
+  "textures": 3,
+  "resolution": 256,
+  "source": "Tools/materials.py",
+  "seed": 1538,
+  "version": 1,
+  "license": "original",
+  "dependencies": [],
+  "preview": "Previews/Swatches.jpg",
+  "status": "REQUIRES_VISUAL_REVIEW",
+  "limitations": "Surface tile only, no transmission, subsurface or fiber shader. PNG round-trip checked."
+ },
+ {
+  "id": "MAT_040",
+  "name": "Slate",
+  "category": "Materials and Textures",
+  "path": "Materials and Textures/MAT_040_Slate.zip",
+  "format": "ZIP / PNG",
+  "size": 103675,
+  "sha256": "00b24f97444266cc71dcdde905b706e9e46dfb43e8c139a822d67a1c9edbbfb8",
+  "textures": 3,
+  "resolution": 256,
+  "source": "Tools/materials.py",
+  "seed": 1539,
+  "version": 1,
+  "license": "original",
+  "dependencies": [],
+  "preview": "Previews/Swatches.jpg",
+  "status": "REQUIRES_VISUAL_REVIEW",
+  "limitations": "Surface tile only, no transmission, subsurface or fiber shader. PNG round-trip checked."
+ },
+ {
+  "id": "MAT_041",
+  "name": "Parquet",
+  "category": "Materials and Textures",
+  "path": "Materials and Textures/MAT_041_Parquet.zip",
+  "format": "ZIP / PNG",
+  "size": 146006,
+  "sha256": "1d239175034475af0201549524945bc548b5bd0ccaec13526e9417147754e16d",
+  "textures": 3,
+  "resolution": 256,
+  "source": "Tools/materials.py",
+  "seed": 1540,
+  "version": 1,
+  "license": "original",
+  "dependencies": [],
+  "preview": "Previews/Swatches.jpg",
+  "status": "REQUIRES_VISUAL_REVIEW",
+  "limitations": "Surface tile only, no transmission, subsurface or fiber shader. PNG round-trip checked."
+ },
+ {
+  "id": "MAT_042",
+  "name": "Cobble",
+  "category": "Materials and Textures",
+  "path": "Materials and Textures/MAT_042_Cobble.zip",
+  "format": "ZIP / PNG",
+  "size": 166495,
+  "sha256": "162ae61af46990f4cd04fb8c5ef52aab78c16eb3bd12e13f3a3c0cffd370ea9d",
+  "textures": 3,
+  "resolution": 256,
+  "source": "Tools/materials.py",
+  "seed": 1541,
+  "version": 1,
+  "license": "original",
+  "dependencies": [],
+  "preview": "Previews/Swatches.jpg",
+  "status": "REQUIRES_VISUAL_REVIEW",
+  "limitations": "Surface tile only, no transmission, subsurface or fiber shader. PNG round-trip checked."
+ },
+ {
+  "id": "MAT_043",
+  "name": "Sandstone",
+  "category": "Materials and Textures",
+  "path": "Materials and Textures/MAT_043_Sandstone.zip",
+  "format": "ZIP / PNG",
+  "size": 117686,
+  "sha256": "f9bda1d754c1982e71b7b5b1c67f5369086cb8eb82e454708d30efd284ebedf3",
+  "textures": 3,
+  "resolution": 256,
+  "source": "Tools/materials.py",
+  "seed": 1542,
+  "version": 1,
+  "license": "original",
+  "dependencies": [],
+  "preview": "Previews/Swatches.jpg",
+  "status": "REQUIRES_VISUAL_REVIEW",
+  "limitations": "Surface tile only, no transmission, subsurface or fiber shader. PNG round-trip checked."
+ },
+ {
+  "id": "MAT_044",
+  "name": "Rattan",
+  "category": "Materials and Textures",
+  "path": "Materials and Textures/MAT_044_Rattan.zip",
+  "format": "ZIP / PNG",
+  "size": 255241,
+  "sha256": "58ca2ea7634a96b66360ff197d3ae6f6a84051b1b57ead5fe7d35627820dc9de",
+  "textures": 3,
+  "resolution": 256,
+  "source": "Tools/materials.py",
+  "seed": 1543,
+  "version": 1,
+  "license": "original",
+  "dependencies": [],
+  "preview": "Previews/Swatches.jpg",
+  "status": "REQUIRES_VISUAL_REVIEW",
+  "limitations": "Surface tile only, no transmission, subsurface or fiber shader. PNG round-trip checked."
+ },
+ {
+  "id": "MAT_045",
+  "name": "Corduroy",
+  "category": "Materials and Textures",
+  "path": "Materials and Textures/MAT_045_Corduroy.zip",
+  "format": "ZIP / PNG",
+  "size": 211123,
+  "sha256": "bdd715d3203a99e1fb3d4b5e7788e525af4d4526aa96e5010afead5c62f7f839",
+  "textures": 3,
+  "resolution": 256,
+  "source": "Tools/materials.py",
+  "seed": 1544,
+  "version": 1,
+  "license": "original",
+  "dependencies": [],
+  "preview": "Previews/Swatches.jpg",
+  "status": "REQUIRES_VISUAL_REVIEW",
+  "limitations": "Surface tile only, no transmission, subsurface or fiber shader. PNG round-trip checked."
+ },
+ {
+  "id": "MAT_046",
+  "name": "Velvet",
+  "category": "Materials and Textures",
+  "path": "Materials and Textures/MAT_046_Velvet.zip",
+  "format": "ZIP / PNG",
+  "size": 192474,
+  "sha256": "8ace420d47b889a1f2f4a9ff0c718fc306c7c04528d1100b9e32f94df33ed13a",
+  "textures": 3,
+  "resolution": 256,
+  "source": "Tools/materials.py",
+  "seed": 1545,
+  "version": 1,
+  "license": "original",
+  "dependencies": [],
+  "preview": "Previews/Swatches.jpg",
+  "status": "REQUIRES_VISUAL_REVIEW",
+  "limitations": "Surface tile only, no transmission, subsurface or fiber shader. PNG round-trip checked."
+ },
+ {
+  "id": "MAT_047",
+  "name": "Brass",
+  "category": "Materials and Textures",
+  "path": "Materials and Textures/MAT_047_Brass.zip",
+  "format": "ZIP / PNG",
+  "size": 146962,
+  "sha256": "b0c26ed284d55d40f849c2bb343c7dcd19587dd266e696c676adac248bece853",
+  "textures": 3,
+  "resolution": 256,
+  "source": "Tools/materials.py",
+  "seed": 1546,
+  "version": 1,
+  "license": "original",
+  "dependencies": [],
+  "preview": "Previews/Swatches.jpg",
+  "status": "REQUIRES_VISUAL_REVIEW",
+  "limitations": "Surface tile only, no transmission, subsurface or fiber shader. PNG round-trip checked."
+ },
+ {
+  "id": "MAT_048",
+  "name": "Bronze",
+  "category": "Materials and Textures",
+  "path": "Materials and Textures/MAT_048_Bronze.zip",
+  "format": "ZIP / PNG",
+  "size": 176495,
+  "sha256": "0805879bcb5e70286b65c90c9384f540b6f29013df7ae18088ccf1de1f892be9",
+  "textures": 3,
+  "resolution": 256,
+  "source": "Tools/materials.py",
+  "seed": 1547,
+  "version": 1,
+  "license": "original",
+  "dependencies": [],
+  "preview": "Previews/Swatches.jpg",
+  "status": "REQUIRES_VISUAL_REVIEW",
+  "limitations": "Surface tile only, no transmission, subsurface or fiber shader. PNG round-trip checked."
+ },
+ {
+  "id": "MAT_049",
+  "name": "Porcelain",
+  "category": "Materials and Textures",
+  "path": "Materials and Textures/MAT_049_Porcelain.zip",
+  "format": "ZIP / PNG",
+  "size": 125832,
+  "sha256": "99c91a65d0a32fedbbc9f8924aa85e3279ef9c17aff8d78f2a6e5f006b12deaf",
+  "textures": 3,
+  "resolution": 256,
+  "source": "Tools/materials.py",
+  "seed": 1548,
+  "version": 1,
+  "license": "original",
+  "dependencies": [],
+  "preview": "Previews/Swatches.jpg",
+  "status": "REQUIRES_VISUAL_REVIEW",
+  "limitations": "Surface tile only, no transmission, subsurface or fiber shader. PNG round-trip checked."
+ },
+ {
+  "id": "MAT_050",
+  "name": "Mosaic",
+  "category": "Materials and Textures",
+  "path": "Materials and Textures/MAT_050_Mosaic.zip",
+  "format": "ZIP / PNG",
+  "size": 159931,
+  "sha256": "f074b46dec8797fe202cc4332a3023725070a13b1634e25ee2aeca35609ea5d1",
+  "textures": 3,
+  "resolution": 256,
+  "source": "Tools/materials.py",
+  "seed": 1549,
+  "version": 1,
+  "license": "original",
+  "dependencies": [],
+  "preview": "Previews/Swatches.jpg",
+  "status": "REQUIRES_VISUAL_REVIEW",
+  "limitations": "Surface tile only, no transmission, subsurface or fiber shader. PNG round-trip checked."
  }
 ]
