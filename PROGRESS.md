@@ -74,3 +74,4 @@ Initial revisions do not confer approval. After revisions, review all 750 includ
 - Batch 23 · BRD_020_Woodpecker through BRD_024_Robin · 180/700 upgraded, 520 pending. No hero approvals added. See 3d designs/Quality Reports/V93_23.md. Next BRD_025_BlueJay.
 - Batch 24 · BRD_025_BlueJay through BRD_029_Albatross · 185/700 upgraded, 515 pending. No hero approvals added. See 3d designs/Quality Reports/V93_24.md. Next BRD_030_Toucan.
 - Batch 25 · BRD_030_Toucan through BRD_034_Heron · 190/700 upgraded, 510 pending. No hero approvals added. See 3d designs/Quality Reports/V93_25.md. Next BRD_035_Ibis.
+- Batch 26 · BRD_035_Ibis through BRD_039_Kestrel · 195/700 upgraded, 505 pending. No hero approvals added. See 3d designs/Quality Reports/V93_26.md. Next BRD_040_Starling.
