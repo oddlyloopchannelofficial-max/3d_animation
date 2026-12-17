@@ -146,3 +146,7 @@ Initial revisions do not confer approval. After revisions, review all 750 includ
 - V10 batch 75 · CLO_033_Formal_office_clothing through CLO_037_Historical_British_waistcoat · 438/700 initial. Next CLO_038_Historical_British_worker_trousers. See 3d designs/Quality Reports/V10_75.json. No new approvals.
 
 Batch 76 starts with CLO_038_Historical_British_worker_trousers. Full animation passes for humans, animals, birds, mechanics and outfits remain 0 each. Demo 0/3600 frames. Use git rev-parse HEAD for checkpoint SHA and verify against origin. Recovery counts and tools are in Quality Reports/resume.json under 3d designs.
+
+- V10 batch 76 · CLO_038_Historical_British_worker_trousers through CLO_042_Historical_merchant_clothing · 443/700 initial. Next CLO_043_Winter_coat. See 3d designs/Quality Reports/V10_76.json. No new approvals.
+
+Batch 77 starts with CLO_043_Winter_coat. Full animation passes for humans, animals, birds, mechanics and outfits remain 0 each. Demo 0/3600 frames. Use git rev-parse HEAD for checkpoint SHA and verify against origin. Recovery counts and tools are in Quality Reports/resume.json under 3d designs.
