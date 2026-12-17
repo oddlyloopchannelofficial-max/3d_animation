@@ -1,6 +1,6 @@
-# Library checkpoint · batch 68
+# Library checkpoint · batch 69
 
-403/700 initial model upgrades. 297 remaining. Next **CLO_002_Folded_farmer_veshti**.
+408/700 initial model upgrades. 292 remaining. Next **CLO_007_Field_shirt**.
 Zero hero and material approvals. All 750 need final visual and runtime tests.
-Parent commit `a4640e97c7b7f45a353ad2ad2a102b7e8bc0eedc`. The containing commit supplies its own SHA via git rev-parse HEAD.
+Parent commit `b258a780222131f5f058366d99bea33f50f8a879`. The containing commit supplies its own SHA via git rev-parse HEAD.
 See [resume list](Quality%20Reports/resume.json) for exact IDs and [history](../PROGRESS.md) for prior batches.
