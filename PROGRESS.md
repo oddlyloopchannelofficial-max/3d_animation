@@ -354,3 +354,7 @@ Batch 126 starts with TER_036_Farmland. Full animation passes for humans, animal
 - V10 batch 126 · TER_036_Farmland through TER_040_Farmland · 690/700 initial. Next TER_041_Mesa. See 3d designs/Quality Reports/V10_126.json. No new approvals.
 
 Batch 127 starts with TER_041_Mesa. Full animation passes for humans, animals, birds, mechanics and outfits remain 0 each. Demo 0/3600 frames. Use git rev-parse HEAD for checkpoint SHA and verify against origin. Recovery counts and tools are in Quality Reports/resume.json under 3d designs.
+
+- V10 batch 127 · TER_041_Mesa through TER_045_Mesa · 695/700 initial. Next TER_046_Seabed. See 3d designs/Quality Reports/V10_127.json. No new approvals.
+
+Batch 128 starts with TER_046_Seabed. Full animation passes for humans, animals, birds, mechanics and outfits remain 0 each. Demo 0/3600 frames. Use git rev-parse HEAD for checkpoint SHA and verify against origin. Recovery counts and tools are in Quality Reports/resume.json under 3d designs.
