@@ -314,3 +314,7 @@ Batch 116 starts with PLT_036_Hosta. Full animation passes for humans, animals, 
 - V10 batch 116 · PLT_036_Hosta through PLT_040_Hosta · 640/700 initial. Next PLT_041_Sedge. See 3d designs/Quality Reports/V10_116.json. No new approvals.
 
 Batch 117 starts with PLT_041_Sedge. Full animation passes for humans, animals, birds, mechanics and outfits remain 0 each. Demo 0/3600 frames. Use git rev-parse HEAD for checkpoint SHA and verify against origin. Recovery counts and tools are in Quality Reports/resume.json under 3d designs.
+
+- V10 batch 117 · PLT_041_Sedge through PLT_045_Sedge · 645/700 initial. Next PLT_046_Rush. See 3d designs/Quality Reports/V10_117.json. No new approvals.
+
+Batch 118 starts with PLT_046_Rush. Full animation passes for humans, animals, birds, mechanics and outfits remain 0 each. Demo 0/3600 frames. Use git rev-parse HEAD for checkpoint SHA and verify against origin. Recovery counts and tools are in Quality Reports/resume.json under 3d designs.
