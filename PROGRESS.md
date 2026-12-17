@@ -250,3 +250,7 @@ Batch 100 starts with MEC_006_Bearing. Full animation passes for humans, animals
 - V10 batch 100 · MEC_006_Bearing through MEC_010_Bearing · 560/700 initial. Next MEC_011_Pulley. See 3d designs/Quality Reports/V10_100.json. No new approvals.
 
 Batch 101 starts with MEC_011_Pulley. Full animation passes for humans, animals, birds, mechanics and outfits remain 0 each. Demo 0/3600 frames. Use git rev-parse HEAD for checkpoint SHA and verify against origin. Recovery counts and tools are in Quality Reports/resume.json under 3d designs.
+
+- V10 batch 101 · MEC_011_Pulley through MEC_015_Pulley · 565/700 initial. Next MEC_016_Vented_disc. See 3d designs/Quality Reports/V10_101.json. No new approvals.
+
+Batch 102 starts with MEC_016_Vented_disc. Full animation passes for humans, animals, birds, mechanics and outfits remain 0 each. Demo 0/3600 frames. Use git rev-parse HEAD for checkpoint SHA and verify against origin. Recovery counts and tools are in Quality Reports/resume.json under 3d designs.
