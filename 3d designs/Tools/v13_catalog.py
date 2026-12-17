@@ -13,7 +13,7 @@ def export():
   y=m[x['id']];p=x['path']
   assert p in paths and y['uri']==p and y['sha256']==x['sha256'],p
   url='https://raw.githubusercontent.com/oddlyloopchannelofficial-max/3d_animation/'+rev+'/3d%20designs/'+urllib.parse.quote(p)
-  row={k:x.get(k,'') for k in 'id name format size sha256 version vertices triangles materials textures resolution bones units up'.split()}
+  row={k:x.get(k,'') for k in 'id name license format size sha256 version vertices triangles materials textures resolution bones units up'.split()}
   row.update(category=y['category'],path=p,stage=y['stage'],quality=y['status'],muse=y['muse'],clips=' | '.join(x.get('clips') or []),host=y.get('host'),keywords=' '.join((x['id'].replace('_',' '),y['category'],x['name'])).lower(),revision=rev,url=url)
   rows.append(row)
  with open('Muse Integration/catalogue.csv','w',encoding='utf8',newline='') as f:

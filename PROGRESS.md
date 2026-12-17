@@ -170,3 +170,7 @@ Batch 80 starts with HSE_HIST_006_Windcatcher. Full animation passes for humans,
 Batch 81 starts with HSE_HIST_011_Cabin. Full animation passes for humans, animals, birds, mechanics and outfits remain 0 each. Demo 0/3600 frames. Use git rev-parse HEAD for checkpoint SHA and verify against origin. Recovery counts and tools are in Quality Reports/resume.json under 3d designs.
 
 Verified Batch 80 asset commit f9de437ebbe8d85ebf83ff8ee1347a20b7112551. Catalogue and runtime instructions are in 3d designs/Muse Integration/V13.md. 750 paths checked, 38 local GLBs verified, 0 Muse passes. Stage 7 runtime testing is blocked without a connected Muse session. Batch 74 repair evidence is in Quality Reports/V13_74_repair.json. Verify branch SHA and original hashes for HSE_HIST_011_Cabin onward. Inspect Tools/heritage.py cabin section, roof and timber junctions, then render and audit before Batch 81. Do not apply windcatcher edits to cabins.
+
+- V10 batch 81 · HSE_HIST_011_Cabin through HSE_HIST_015_Cabin · 465/700 initial. Next HSE_HIST_016_Cabin. See 3d designs/Quality Reports/V10_81.json. No new approvals.
+
+Batch 82 starts with HSE_HIST_016_Cabin. Full animation passes for humans, animals, birds, mechanics and outfits remain 0 each. Demo 0/3600 frames. Use git rev-parse HEAD for checkpoint SHA and verify against origin. Recovery counts and tools are in Quality Reports/resume.json under 3d designs.
