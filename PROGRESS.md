@@ -140,3 +140,5 @@ Initial revisions do not confer approval. After revisions, review all 750 includ
 - V10 batch 72 · CLO_017_Polo_T-shirt through CLO_021_Office_trousers · 423/700 initial. Next CLO_022_Trousers. See 3d designs/Quality Reports/V10_72.json. No new approvals.
 
 - V10 batch 73 · CLO_022_Trousers through CLO_027_Mechanic_coveralls · 428/700 initial. Next CLO_028_Laboratory_coat. See 3d designs/Quality Reports/V10_73.json. No new approvals.
+
+- V10 batch 74 · CLO_028_Laboratory_coat through CLO_032_Business_suit · 433/700 initial. Next CLO_033_Formal_office_clothing. See 3d designs/Quality Reports/V10_74.json. No new approvals.
