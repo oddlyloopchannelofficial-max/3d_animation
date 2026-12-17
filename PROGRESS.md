@@ -270,3 +270,7 @@ Batch 105 starts with MEC_031_Shaft. Full animation passes for humans, animals, 
 - V10 batch 105 · MEC_031_Shaft through MEC_035_Shaft · 585/700 initial. Next MEC_036_Impeller. See 3d designs/Quality Reports/V10_105.json. No new approvals.
 
 Batch 106 starts with MEC_036_Impeller. Full animation passes for humans, animals, birds, mechanics and outfits remain 0 each. Demo 0/3600 frames. Use git rev-parse HEAD for checkpoint SHA and verify against origin. Recovery counts and tools are in Quality Reports/resume.json under 3d designs.
+
+- V10 batch 106 · MEC_036_Impeller through MEC_040_Impeller · 590/700 initial. Next MEC_041_Cooling_sleeve. See 3d designs/Quality Reports/V10_106.json. No new approvals.
+
+Batch 107 starts with MEC_041_Cooling_sleeve. Full animation passes for humans, animals, birds, mechanics and outfits remain 0 each. Demo 0/3600 frames. Use git rev-parse HEAD for checkpoint SHA and verify against origin. Recovery counts and tools are in Quality Reports/resume.json under 3d designs.
