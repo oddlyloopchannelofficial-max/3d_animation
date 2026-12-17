@@ -178,3 +178,7 @@ Batch 82 starts with HSE_HIST_016_Cabin. Full animation passes for humans, anima
 - V10 batch 82 · HSE_HIST_016_Cabin through HSE_HIST_020_Cabin · 470/700 initial. Next HSE_HIST_021_Terrace. See 3d designs/Quality Reports/V10_82.json. No new approvals.
 
 Batch 83 starts with HSE_HIST_021_Terrace. Full animation passes for humans, animals, birds, mechanics and outfits remain 0 each. Demo 0/3600 frames. Use git rev-parse HEAD for checkpoint SHA and verify against origin. Recovery counts and tools are in Quality Reports/resume.json under 3d designs.
+
+- V10 batch 83 · HSE_HIST_021_Terrace through HSE_HIST_025_Terrace · 475/700 initial. Next HSE_HIST_026_Terrace. See 3d designs/Quality Reports/V10_83.json. No new approvals.
+
+Batch 84 starts with HSE_HIST_026_Terrace. Full animation passes for humans, animals, birds, mechanics and outfits remain 0 each. Demo 0/3600 frames. Use git rev-parse HEAD for checkpoint SHA and verify against origin. Recovery counts and tools are in Quality Reports/resume.json under 3d designs.
