@@ -14,7 +14,7 @@ def inspect(p):
   z=np.frombuffer(view(a['bufferView']),{5126:'<f4',5123:'<u2',5125:'<u4',5121:'u1'}[a['componentType']]).reshape(a['count'],-1)
   assert np.isfinite(z).all()
   return z
- for im in j['images']:Image.open(io.BytesIO(view(im['bufferView']))).load()
+ for im in j.get('images',[]):Image.open(io.BytesIO(view(im['bufferView']))).load()
  points=[];tris=0
  for m in j['meshes']:
   for q in m['primitives']:
@@ -23,7 +23,7 @@ def inspect(p):
    assert q['material']<len(j['materials'])
    points.append(v);tris+=len(f)
  v=np.vstack(points)
- return dict(vertices=len(v),triangles=tris,materials=len(j['materials']),textures=len(j['textures']),sha256=hashlib.sha256(b).hexdigest(),size=n,bounds=[v.min(0).tolist(),v.max(0).tolist()],geometry_sha256=hashlib.sha256(v.tobytes()).hexdigest())
+ return dict(vertices=len(v),triangles=tris,materials=len(j['materials']),textures=len(j.get('textures',[])),sha256=hashlib.sha256(b).hexdigest(),size=n,bounds=[v.min(0).tolist(),v.max(0).tolist()],geometry_sha256=hashlib.sha256(v.tobytes()).hexdigest())
 def batch(num,parent,ids,src,note):
  a=json.load(open('asset_index.json'));by={x['id']:x for x in a}
  assert 1<=len(ids)<=5
