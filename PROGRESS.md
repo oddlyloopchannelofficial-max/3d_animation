@@ -112,3 +112,5 @@ Initial revisions do not confer approval. After revisions, review all 750 includ
 - V10 batch 58 · FUR_046_Double through FUR_050_Shelf_desk · 353/700 initial. Next OBJ_001_Espresso. See 3d designs/Quality Reports/V10_58.json. No new approvals.
 
 - V10 batch 59 · OBJ_001_Espresso through OBJ_005_Tankard · 358/700 initial. Next OBJ_006_Soup_crock. See 3d designs/Quality Reports/V10_59.json. No new approvals.
+
+- V10 batch 60 · OBJ_006_Soup_crock through OBJ_010_Noodle_bowl · 363/700 initial. Next OBJ_011_Salad_bowl. See 3d designs/Quality Reports/V10_60.json. No new approvals.
