@@ -120,3 +120,5 @@ Initial revisions do not confer approval. After revisions, review all 750 includ
 - V10 batch 62 · OBJ_016_Dinner_plate through OBJ_020_Incense_dish · 373/700 initial. Next OBJ_021_Bud_vase. See 3d designs/Quality Reports/V10_62.json. No new approvals.
 
 - V10 batch 63 · OBJ_021_Bud_vase through OBJ_025_Gourd_vase · 378/700 initial. Next OBJ_026_Bottle_vase. See 3d designs/Quality Reports/V10_63.json. No new approvals.
+
+- V10 batch 64 · OBJ_026_Bottle_vase through OBJ_030_Orchid_pot · 383/700 initial. Next OBJ_031_Terracotta_planter. See 3d designs/Quality Reports/V10_64.json. No new approvals.
