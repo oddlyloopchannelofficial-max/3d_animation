@@ -404,3 +404,5 @@ Batch 144 · Inspect sole correction for HUM_IND_026 through HUM_IND_030, 80/100
 Batch 145 · Inspect sole correction for HUM_IND_031 through HUM_IND_035, 85/100. Next HUM_IND_036. See 3d designs/Quality Reports/V14_145.json. Full motion approvals remain pending.
 
 Batch 146 · Inspect sole correction for HUM_IND_036 through HUM_IND_040, 90/100. Next HUM_IND_041. See 3d designs/Quality Reports/V14_146.json. Full motion approvals remain pending.
+
+Batch 147 · Inspect sole correction for HUM_IND_041 through HUM_IND_045, 95/100. Next HUM_IND_046. See 3d designs/Quality Reports/V14_147.json. Full motion approvals remain pending.
