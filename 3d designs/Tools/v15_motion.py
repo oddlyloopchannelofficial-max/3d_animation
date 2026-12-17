@@ -45,7 +45,7 @@ def chair(src,dst):
  lean=4*s*(1-s)
  hip=8*s+22*lean
  shin=-8*s-12*lean
- thigh=-92*s-10*lean
+ thigh=-80*s-10*lean
  angles={2:hip,3:3*s+12*lean,4:3*lean,6:-9*s-18*lean,
          10:thigh-hip,17:thigh-hip,11:shin-thigh,18:shin-thigh,12:-shin,19:-shin}
  for c in a['channels']:
@@ -77,3 +77,15 @@ if __name__=='__main__':
  assert src.resolve()!=dst.resolve()
  review(src,dst.with_name(dst.stem+'_gait.jpg'))
  chair(src,dst)
+
+def seat_test(path):
+ """Vertex clearance over a fixed seat footprint, in metres."""
+ j,d=load(path);t,m=pose(j,d,'SitStand')
+ result=[]
+ for p,n,u,b,w,f,tex in list(mesh(j,d))[:3]:
+  M=sum(m[:,b[:,i],:3]*w[None,:,i,None,None] for i in range(4))
+  v=np.einsum('tijk,ik->tij',M[:,:,:,:3],p)+M[:,:,:,3]
+  inside=(abs(v[:,:,0])<=.25)&(v[:,:,2]<=-.15)&(v[:,:,2]>=-.55)
+  clearance=np.where(inside,v[:,:,1],2).min(1)-.387
+  result.append(dict(min_mm=round(float(clearance.min()*1000),3),penetrating_keys=int(sum(clearance<0)),within_mm=int(sum(abs(clearance)<.001))))
+ return result
