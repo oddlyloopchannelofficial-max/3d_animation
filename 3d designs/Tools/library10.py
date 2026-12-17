@@ -18,6 +18,7 @@ def rebuild(a,parent,batch):
   row=dict(id=i,name=x['name'],category=category(x),uri=x['path'],sha256=x['sha256'],status='VISUAL_REVIEW_PENDING',stage='INITIAL_UPGRADE_COMPLETED' if i in done else 'CREATED',muse='PENDING',source=x.get('source_v10') or x.get('source_v9') or x.get('refinement') or x['source'],preview=x.get('preview'),evidence=x.get('report_v10',x.get('checks')),selectable=False)
   if pack:row.update(surface=x.get('surface'))
   else:row.update(up=x.get('up'),units=x.get('units'),bounds=x.get('bounds'),joints=x.get('bones'),clips=x.get('clips',[]),host=x.get('host'),materials='GLB primitive bindings')
+  if x.get('status')=='REWORK_REQUIRED':row['status']='REWORK_REQUIRED'
   rows.append(row)
  todo.sort(key=lambda i:({'FUR':0,'OBJ':1}.get(i.split('_')[0],2),i))
  save('asset_manifest.json',rows)

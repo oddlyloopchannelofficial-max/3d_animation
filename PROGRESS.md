@@ -160,3 +160,7 @@ Batch 78 starts with CLO_047_Traditional_sandals. Full animation passes for huma
 Batch 79 starts with HSE_HIST_001_Windcatcher. Full animation passes for humans, animals, birds, mechanics and outfits remain 0 each. Demo 0/3600 frames. Use git rev-parse HEAD for checkpoint SHA and verify against origin. Recovery counts and tools are in Quality Reports/resume.json under 3d designs.
 
 Batch 74 repair after 5c8bd477d4a4df361075b49f9e2867e283fe4742. Tapered waist extensions on 028 and 032. Removed detached wrist fragments from trouser primitive on 029. Short white doctor coat and longer blue scientist coat. First draft showed trousers through panels. Second pass widened 030 and 031. Check side seams, animated clearance, tiled UV scale and host fit before approval. See 3d designs/Quality Reports/V13_74_repair.json. Initial count unchanged at 450/700. Next HSE_HIST_001_Windcatcher.
+
+- V10 batch 79 · HSE_HIST_001_Windcatcher through HSE_HIST_005_Windcatcher · 455/700 initial. Next HSE_HIST_006_Windcatcher. See 3d designs/Quality Reports/V10_79.json. No new approvals.
+
+Batch 80 starts with HSE_HIST_006_Windcatcher. Full animation passes for humans, animals, birds, mechanics and outfits remain 0 each. Demo 0/3600 frames. Use git rev-parse HEAD for checkpoint SHA and verify against origin. Recovery counts and tools are in Quality Reports/resume.json under 3d designs.
