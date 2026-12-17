@@ -326,3 +326,7 @@ Batch 119 starts with TER_001_Alpine. Full animation passes for humans, animals,
 - V10 batch 119 · TER_001_Alpine through TER_005_Alpine · 655/700 initial. Next TER_006_Gorge. See 3d designs/Quality Reports/V10_119.json. No new approvals.
 
 Batch 120 starts with TER_006_Gorge. Full animation passes for humans, animals, birds, mechanics and outfits remain 0 each. Demo 0/3600 frames. Use git rev-parse HEAD for checkpoint SHA and verify against origin. Recovery counts and tools are in Quality Reports/resume.json under 3d designs.
+
+- V10 batch 120 · TER_006_Gorge through TER_010_Gorge · 660/700 initial. Next TER_011_Caldera. See 3d designs/Quality Reports/V10_120.json. No new approvals.
+
+Batch 121 starts with TER_011_Caldera. Full animation passes for humans, animals, birds, mechanics and outfits remain 0 each. Demo 0/3600 frames. Use git rev-parse HEAD for checkpoint SHA and verify against origin. Recovery counts and tools are in Quality Reports/resume.json under 3d designs.
