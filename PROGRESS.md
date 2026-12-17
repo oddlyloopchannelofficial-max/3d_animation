@@ -262,3 +262,7 @@ Batch 103 starts with MEC_021_Spring. Full animation passes for humans, animals,
 - V10 batch 103 · MEC_021_Spring through MEC_025_Spring · 575/700 initial. Next MEC_026_Flange. See 3d designs/Quality Reports/V10_103.json. No new approvals.
 
 Batch 104 starts with MEC_026_Flange. Full animation passes for humans, animals, birds, mechanics and outfits remain 0 each. Demo 0/3600 frames. Use git rev-parse HEAD for checkpoint SHA and verify against origin. Recovery counts and tools are in Quality Reports/resume.json under 3d designs.
+
+- V10 batch 104 · MEC_026_Flange through MEC_030_Flange · 580/700 initial. Next MEC_031_Shaft. See 3d designs/Quality Reports/V10_104.json. No new approvals.
+
+Batch 105 starts with MEC_031_Shaft. Full animation passes for humans, animals, birds, mechanics and outfits remain 0 each. Demo 0/3600 frames. Use git rev-parse HEAD for checkpoint SHA and verify against origin. Recovery counts and tools are in Quality Reports/resume.json under 3d designs.
