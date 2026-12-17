@@ -106,3 +106,5 @@ Initial revisions do not confer approval. After revisions, review all 750 includ
 - Batch 55 · FUR_031_Bedside through FUR_035_Kitchen_hutch · 338/700 upgraded, 362 pending. No hero approvals added. See 3d designs/Quality Reports/V93_55.md. Next FUR_036_Media_console.
 
 - V10 batch 56 · FUR_036_Media_console through FUR_040_Three_seater · 343/700 initial. Next FUR_041_Sectional. See 3d designs/Quality Reports/V10_56.json. No new approvals.
+
+- V10 batch 57 · FUR_041_Sectional through FUR_045_Single · 348/700 initial. Next FUR_046_Double. See 3d designs/Quality Reports/V10_57.json. No new approvals.
