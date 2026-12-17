@@ -408,3 +408,5 @@ Batch 146 · Inspect sole correction for HUM_IND_036 through HUM_IND_040, 90/100
 Batch 147 · Inspect sole correction for HUM_IND_041 through HUM_IND_045, 95/100. Next HUM_IND_046. See 3d designs/Quality Reports/V14_147.json. Full motion approvals remain pending.
 
 Batch 148 · Inspect sole correction for HUM_IND_046 through HUM_IND_050, 100/100. Next HUM_AME_001. See 3d designs/Quality Reports/V14_148.json. Full motion approvals remain pending.
+
+Batch 149 · Stage 4 · HUM_AME_001. Walk/Bend samples reviewed, original SitStand draft added and refined. See 3d designs/Quality Reports/V15_149.json. No approval changes. Historical catalogue remains pinned. Next batch 150 · HUM_AME_001 — test SitStand against a seat, inspect hand/knee clearance and hip compression, evaluate Walk stance sliding with travel and review continuous playback. Do not append SitStand again.
