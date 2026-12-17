@@ -294,3 +294,7 @@ Batch 111 starts with PLT_011_Broadleaf. Full animation passes for humans, anima
 - V10 batch 111 · PLT_011_Broadleaf through PLT_015_Broadleaf · 615/700 initial. Next PLT_016_Willow. See 3d designs/Quality Reports/V10_111.json. No new approvals.
 
 Batch 112 starts with PLT_016_Willow. Full animation passes for humans, animals, birds, mechanics and outfits remain 0 each. Demo 0/3600 frames. Use git rev-parse HEAD for checkpoint SHA and verify against origin. Recovery counts and tools are in Quality Reports/resume.json under 3d designs.
+
+- V10 batch 112 · PLT_016_Willow through PLT_020_Willow · 620/700 initial. Next PLT_021_Agave. See 3d designs/Quality Reports/V10_112.json. No new approvals.
+
+Batch 113 starts with PLT_021_Agave. Full animation passes for humans, animals, birds, mechanics and outfits remain 0 each. Demo 0/3600 frames. Use git rev-parse HEAD for checkpoint SHA and verify against origin. Recovery counts and tools are in Quality Reports/resume.json under 3d designs.
