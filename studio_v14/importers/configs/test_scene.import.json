@@ -1,0 +1,222 @@
+{
+ "file": "/home/hatch/workspace/3d_animation/studio_v14/tests_asset/work/test_scene.usdz",
+ "format": "USDZ",
+ "imported_utc": "2026-12-17T08:42:28.263072+00:00",
+ "steps": {
+  "validate": {
+   "ok": true,
+   "bytes": 162033,
+   "magic_hex": "504b0304"
+  },
+  "geometry_inspect": {
+   "ok": true,
+   "meshes": 2,
+   "vertices": 490,
+   "triangles": 518
+  },
+  "texture_inspect": {
+   "ok": true,
+   "images": [
+    {
+     "name": "sand_texture.png",
+     "size_px": [
+      512,
+      512
+     ],
+     "filepath": "/tmp/blender_JP9CUR/usd_textures_tmp/sand_texture.png"
+    }
+   ]
+  },
+  "material_inspect": {
+   "ok": true,
+   "materials": [
+    "TestPBR"
+   ],
+   "detail": null
+  },
+  "rig_inspect": {
+   "ok": true,
+   "skins": null,
+   "joints_per_skin": [
+    2
+   ],
+   "joint_names": [
+    [
+     "bone_0",
+     "bone_1"
+    ]
+   ]
+  },
+  "animation_inspect": {
+   "ok": true,
+   "animations": []
+  },
+  "scale_normalize": {
+   "ok": true,
+   "bbox_size_m_assumed": [
+    2.049999952316284,
+    1.0,
+    1.0
+   ],
+   "height_axis_y_m": 1.0,
+   "target_height_m": null,
+   "uniform_scale_to_target": null,
+   "unit_suspect": null
+  },
+  "orientation": {
+   "ok": true,
+   "assumed_up": "Y (glTF) / Z (Blender/FBX/USD import converts)",
+   "bbox_size": [
+    2.049999952316284,
+    1.0,
+    1.0
+   ],
+   "longest_axis": "X",
+   "ground_offset_min_y": -0.5,
+   "note": "forward axis cannot be proven from bbox alone; visual check required"
+  },
+  "bbox": {
+   "ok": true,
+   "bounds": [
+    [
+     -0.5,
+     -0.5,
+     0.0
+    ],
+    [
+     1.5499999523162842,
+     0.5,
+     1.0
+    ]
+   ],
+   "size": [
+    2.049999952316284,
+    1.0,
+    1.0
+   ],
+   "caveat": "bind-pose accessor bounds, node transforms ignored for GLB/GLTF"
+  },
+  "texture_refs": {
+   "ok": true,
+   "missing": []
+  },
+  "test_render_hook": {
+   "ok": null,
+   "status": "not_run (hook available; pass do_still=True for a 160px Workbench still)"
+  },
+  "movement_test_hook": {
+   "ok": null,
+   "status": "channel/target check only; deformation needs rendered preview",
+   "clips": []
+  },
+  "save_config": {
+   "ok": true,
+   "config": "/home/hatch/workspace/3d_animation/studio_v14/importers/configs/test_scene.import.json"
+  },
+  "register": {
+   "ok": true,
+   "registry": "/home/hatch/workspace/3d_animation/studio_v14/importers/import_registry.json",
+   "entries": 18
+  }
+ },
+ "bytes": 162033,
+ "sha256": "a676e90d9a067d6544068388175788f26940765139a05f7e47a23ff033d8e1f3",
+ "info": {
+  "blender": {
+   "mode": "inspect",
+   "input": "/home/hatch/workspace/3d_animation/studio_v14/tests_asset/work/test_scene.usdz",
+   "new_objects": [
+    "_materials",
+    "Armature",
+    "Cube",
+    "Sphere"
+   ],
+   "objects": 4,
+   "object_names": [
+    "_materials",
+    "Armature",
+    "Cube",
+    "Sphere"
+   ],
+   "meshes": 2,
+   "vertices": 490,
+   "polygons": 518,
+   "armatures": [
+    "Armature"
+   ],
+   "bones": {
+    "Armature": 2
+   },
+   "actions": [],
+   "materials": [
+    "TestPBR"
+   ],
+   "images": [
+    {
+     "name": "sand_texture.png",
+     "size_px": [
+      512,
+      512
+     ],
+     "filepath": "/tmp/blender_JP9CUR/usd_textures_tmp/sand_texture.png"
+    }
+   ],
+   "bbox_world": [
+    [
+     -0.5,
+     -0.5,
+     0.0
+    ],
+    [
+     1.5499999523162842,
+     0.5,
+     1.0
+    ]
+   ],
+   "bbox_size": [
+    2.049999952316284,
+    1.0,
+    1.0
+   ],
+   "ok": true
+  },
+  "meshes": 2,
+  "triangles": 518,
+  "vertices": 490,
+  "materials": [
+   "TestPBR"
+  ],
+  "images": [
+   {
+    "name": "sand_texture.png",
+    "size_px": [
+     512,
+     512
+    ],
+    "filepath": "/tmp/blender_JP9CUR/usd_textures_tmp/sand_texture.png"
+   }
+  ],
+  "joints": [
+   [
+    "bone_0",
+    "bone_1"
+   ]
+  ],
+  "animations": [],
+  "bounds": [
+   [
+    -0.5,
+    -0.5,
+    0.0
+   ],
+   [
+    1.5499999523162842,
+    0.5,
+    1.0
+   ]
+  ],
+  "missing_texture_refs": []
+ },
+ "config_file": "/home/hatch/workspace/3d_animation/studio_v14/importers/configs/test_scene.import.json",
+ "ok": true
+}

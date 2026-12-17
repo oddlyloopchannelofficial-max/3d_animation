@@ -1,0 +1,2376 @@
+{
+ "run_utc": "2026-12-17T08:41:53.682607+00:00",
+ "evidence": {
+  "ps_before_heavy_steps": [
+   "root        3959  0.0  0.0   2816  1712 ?        S    08:40   0:00 /bin/sh /usr/bin/xvfb-run -a /home/hatch/workspace/tools/renderer-venv/bin/python v14_tests.py --mode preview --tests 1,5,12,2,3,4,6,7,8",
+   "root        3982 72.6  5.7 1560036 469444 ?      Sl   08:40   0:44 /home/hatch/workspace/tools/renderer-venv/bin/python v14_tests.py --mode preview --tests 1,5,12,2,3,4,6,7,8"
+  ],
+  "index_stats": {
+   "entries": 750,
+   "hero": 0,
+   "versions": {
+    "1": 307,
+    "2": 8,
+    "3": 2,
+    "9": 388,
+    "10": 45
+   }
+  },
+  "searches": {
+   "by_id_camel": [
+    "ANM_018_Camel"
+   ],
+   "keyword_persian_robe": [
+    "CLO_039_Historical_Persian_robe"
+   ],
+   "category_historical_houses_top3": [
+    "HSE_HIST_030_Terrace",
+    "HSE_HIST_028_Terrace",
+    "HSE_HIST_029_Terrace"
+   ],
+   "era_historical_kind_building_top3": [
+    "HSE_HIST_030_Terrace",
+    "HSE_HIST_028_Terrace",
+    "HSE_HIST_029_Terrace"
+   ],
+   "era_modern_kind_vehicle_top3": [
+    "VEH_048_Refrigerated",
+    "VEH_044_Parcel_van",
+    "VEH_042_Coach"
+   ],
+   "kind_animal_clip_walk_minbones16_top5": [
+    "ANM_041_Crocodile",
+    "ANM_042_Alligator",
+    "ANM_020_Lion",
+    "ANM_044_Lizard",
+    "ANM_023_Cheetah"
+   ],
+   "kind_human_gender_female_top3": [
+    "HUM_AME_017",
+    "HUM_IND_043",
+    "HUM_IND_031"
+   ],
+   "clothing_for_HUM_IND_013": [
+    "CLO_001_Veshti",
+    "CLO_010_Traditional_kurta_set",
+    "CLO_009_Cotton_kurta",
+    "CLO_003_Traditional_dhoti",
+    "CLO_041_Medieval_civilian_clothing",
+    "CLO_042_Historical_merchant_clothing",
+    "CLO_039_Historical_Persian_robe",
+    "CLO_040_Historical_Persian_tunic",
+    "CLO_030_Doctor_clothing_set",
+    "CLO_031_Scientist_clothing_set",
+    "CLO_014_Salwar_kameez",
+    "CLO_032_Business_suit",
+    "CLO_028_Laboratory_coat",
+    "CLO_044_Outdoor_jacket",
+    "CLO_046_Raincoat",
+    "CLO_043_Winter_coat",
+    "CLO_027_Mechanic_coveralls",
+    "CLO_033_Formal_office_clothing",
+    "CLO_018_Casual_shirt",
+    "CLO_036_Historical_British_worker_shirt",
+    "CLO_019_Office_shirt",
+    "CLO_016_Tee",
+    "CLO_022_Trousers",
+    "CLO_020_Jeans",
+    "CLO_038_Historical_British_worker_trousers",
+    "CLO_049_Casual_shoes"
+   ],
+   "material_min_textures3_top3": [
+    "MAT_001",
+    "MAT_002",
+    "MAT_003"
+   ],
+   "status_approved_background_count": 220
+  },
+  "script_to_assets": {
+   "topics_detected": [
+    "yakhchal_dome",
+    "ice",
+    "desert_sand",
+    "water_pool_qanat",
+    "worker_human",
+    "persian_clothing",
+    "camel",
+    "palm_trees",
+    "village_houses",
+    "vessels",
+    "mud_brick",
+    "tools",
+    "night_sky"
+   ],
+   "required": [
+    {
+     "topic": "yakhchal_dome",
+     "script_triggers": [
+      "yakhchal",
+      "dome",
+      "domed"
+     ],
+     "candidates": [
+      {
+       "id": "HSE_HIST_009_Windcatcher",
+       "version": 1,
+       "status": "APPROVED_BACKGROUND",
+       "kind": "building",
+       "era_heuristic": "historical",
+       "selection_tier": 5,
+       "bones": 0,
+       "clips": []
+      },
+      {
+       "id": "HSE_HIST_007_Windcatcher",
+       "version": 1,
+       "status": "APPROVED_BACKGROUND",
+       "kind": "building",
+       "era_heuristic": "historical",
+       "selection_tier": 5,
+       "bones": 0,
+       "clips": []
+      },
+      {
+       "id": "HSE_HIST_005_Windcatcher",
+       "version": 1,
+       "status": "APPROVED_BACKGROUND",
+       "kind": "building",
+       "era_heuristic": "historical",
+       "selection_tier": 5,
+       "bones": 0,
+       "clips": []
+      },
+      {
+       "id": "HSE_HIST_010_Windcatcher",
+       "version": 1,
+       "status": "APPROVED_BACKGROUND",
+       "kind": "building",
+       "era_heuristic": "historical",
+       "selection_tier": 5,
+       "bones": 0,
+       "clips": []
+      },
+      {
+       "id": "HSE_HIST_008_Windcatcher",
+       "version": 1,
+       "status": "APPROVED_BACKGROUND",
+       "kind": "building",
+       "era_heuristic": "historical",
+       "selection_tier": 5,
+       "bones": 0,
+       "clips": []
+      },
+      {
+       "id": "HSE_HIST_003_Windcatcher",
+       "version": 1,
+       "status": "APPROVED_BACKGROUND",
+       "kind": "building",
+       "era_heuristic": "historical",
+       "selection_tier": 5,
+       "bones": 0,
+       "clips": []
+      }
+     ],
+     "chosen": "HSE_HIST_009_Windcatcher",
+     "gap_or_limit": "No domed mud-brick yakhchal in library; dome is procedural, windcatcher houses are background only.",
+     "fallback": null
+    },
+    {
+     "topic": "ice",
+     "script_triggers": [
+      "ice"
+     ],
+     "candidates": [
+      {
+       "id": "MAT_027",
+       "version": 9,
+       "status": "REQUIRES_VISUAL_REVIEW",
+       "kind": "material",
+       "era_heuristic": "neutral/unknown",
+       "selection_tier": 3,
+       "bones": null,
+       "clips": null
+      }
+     ],
+     "chosen": "MAT_027",
+     "gap_or_limit": "No true ice material/model; MAT_027 FrostedGlass is a proxy only.",
+     "fallback": null
+    },
+    {
+     "topic": "desert_sand",
+     "script_triggers": [
+      "desert"
+     ],
+     "candidates": [
+      {
+       "id": "TER_016_Dunes",
+       "version": 1,
+       "status": "APPROVED_BACKGROUND",
+       "kind": "terrain",
+       "era_heuristic": "neutral/unknown",
+       "selection_tier": 5,
+       "bones": 0,
+       "clips": []
+      },
+      {
+       "id": "MAT_022",
+       "version": 9,
+       "status": "REQUIRES_VISUAL_REVIEW",
+       "kind": "material",
+       "era_heuristic": "neutral/unknown",
+       "selection_tier": 3,
+       "bones": null,
+       "clips": null
+      },
+      {
+       "id": "MAT_043",
+       "version": 9,
+       "status": "REQUIRES_VISUAL_REVIEW",
+       "kind": "material",
+       "era_heuristic": "neutral/unknown",
+       "selection_tier": 3,
+       "bones": null,
+       "clips": null
+      },
+      {
+       "id": "TER_017_Dunes",
+       "version": 1,
+       "status": "APPROVED_BACKGROUND",
+       "kind": "terrain",
+       "era_heuristic": "neutral/unknown",
+       "selection_tier": 5,
+       "bones": 0,
+       "clips": []
+      },
+      {
+       "id": "TER_018_Dunes",
+       "version": 1,
+       "status": "APPROVED_BACKGROUND",
+       "kind": "terrain",
+       "era_heuristic": "neutral/unknown",
+       "selection_tier": 5,
+       "bones": 0,
+       "clips": []
+      },
+      {
+       "id": "TER_019_Dunes",
+       "version": 1,
+       "status": "APPROVED_BACKGROUND",
+       "kind": "terrain",
+       "era_heuristic": "neutral/unknown",
+       "selection_tier": 5,
+       "bones": 0,
+       "clips": []
+      }
+     ],
+     "chosen": "TER_016_Dunes",
+     "gap_or_limit": null,
+     "fallback": null
+    },
+    {
+     "topic": "water_pool_qanat",
+     "script_triggers": [
+      "water",
+      "pool"
+     ],
+     "candidates": [
+      {
+       "id": "MAT_026",
+       "version": 9,
+       "status": "REQUIRES_VISUAL_REVIEW",
+       "kind": "material",
+       "era_heuristic": "neutral/unknown",
+       "selection_tier": 3,
+       "bones": null,
+       "clips": null
+      },
+      {
+       "id": "OBJ_033_Water_matka",
+       "version": 1,
+       "status": "APPROVED_BACKGROUND",
+       "kind": "object",
+       "era_heuristic": "neutral/unknown",
+       "selection_tier": 5,
+       "bones": 0,
+       "clips": []
+      }
+     ],
+     "chosen": "MAT_026",
+     "gap_or_limit": "No qanat/channel geometry; procedural channel + MAT_026 surface cue.",
+     "fallback": null
+    },
+    {
+     "topic": "worker_human",
+     "script_triggers": [
+      "worker",
+      "men"
+     ],
+     "candidates": [
+      {
+       "id": "HUM_IND_001",
+       "version": 9,
+       "status": "REQUIRES_VISUAL_REVIEW",
+       "kind": "human",
+       "era_heuristic": "neutral/unknown",
+       "selection_tier": 3,
+       "bones": 20,
+       "clips": [
+        "Observe",
+        "Walk",
+        "Greet",
+        "Inspect",
+        "Bend"
+       ]
+      },
+      {
+       "id": "HUM_IND_002",
+       "version": 9,
+       "status": "REQUIRES_VISUAL_REVIEW",
+       "kind": "human",
+       "era_heuristic": "neutral/unknown",
+       "selection_tier": 3,
+       "bones": 20,
+       "clips": [
+        "Observe",
+        "Walk",
+        "Greet",
+        "Inspect",
+        "Bend"
+       ]
+      },
+      {
+       "id": "HUM_IND_031",
+       "version": 9,
+       "status": "REQUIRES_VISUAL_REVIEW",
+       "kind": "human",
+       "era_heuristic": "modern",
+       "selection_tier": 3,
+       "bones": 20,
+       "clips": [
+        "Observe",
+        "Walk",
+        "Greet",
+        "Inspect",
+        "Bend"
+       ]
+      },
+      {
+       "id": "HUM_IND_043",
+       "version": 9,
+       "status": "REQUIRES_VISUAL_REVIEW",
+       "kind": "human",
+       "era_heuristic": "neutral/unknown",
+       "selection_tier": 3,
+       "bones": 20,
+       "clips": [
+        "Observe",
+        "Walk",
+        "Greet",
+        "Inspect",
+        "Bend"
+       ]
+      },
+      {
+       "id": "HUM_IND_010",
+       "version": 9,
+       "status": "REQUIRES_VISUAL_REVIEW",
+       "kind": "human",
+       "era_heuristic": "neutral/unknown",
+       "selection_tier": 3,
+       "bones": 20,
+       "clips": [
+        "Observe",
+        "Walk",
+        "Greet",
+        "Inspect",
+        "Bend"
+       ]
+      },
+      {
+       "id": "HUM_IND_020",
+       "version": 9,
+       "status": "REQUIRES_VISUAL_REVIEW",
+       "kind": "human",
+       "era_heuristic": "neutral/unknown",
+       "selection_tier": 3,
+       "bones": 20,
+       "clips": [
+        "Observe",
+        "Walk",
+        "Greet",
+        "Inspect",
+        "Bend"
+       ]
+      }
+     ],
+     "chosen": "HUM_IND_001",
+     "gap_or_limit": "No historical/Persian human; modern Indian hosts re-dressed. Index DOES record gender (031=female) despite V13 sync note.",
+     "fallback": null
+    },
+    {
+     "topic": "persian_clothing",
+     "script_triggers": [
+      "robe"
+     ],
+     "candidates": [
+      {
+       "id": "CLO_039_Historical_Persian_robe",
+       "version": 1,
+       "status": "REQUIRES_VISUAL_REVIEW",
+       "kind": "clothing",
+       "era_heuristic": "historical",
+       "selection_tier": 5,
+       "bones": 20,
+       "clips": [
+        "Observe",
+        "Walk"
+       ]
+      },
+      {
+       "id": "CLO_040_Historical_Persian_tunic",
+       "version": 1,
+       "status": "REQUIRES_VISUAL_REVIEW",
+       "kind": "clothing",
+       "era_heuristic": "historical",
+       "selection_tier": 5,
+       "bones": 20,
+       "clips": [
+        "Observe",
+        "Walk"
+       ]
+      },
+      {
+       "id": "CLO_042_Historical_merchant_clothing",
+       "version": 1,
+       "status": "REQUIRES_VISUAL_REVIEW",
+       "kind": "clothing",
+       "era_heuristic": "historical",
+       "selection_tier": 5,
+       "bones": 20,
+       "clips": [
+        "Observe",
+        "Walk"
+       ]
+      },
+      {
+       "id": "CLO_015_Traditional_shawl",
+       "version": 3,
+       "status": "REQUIRES_VISUAL_REVIEW",
+       "kind": "clothing",
+       "era_heuristic": "historical",
+       "selection_tier": 4,
+       "bones": 20,
+       "clips": [
+        "Observe",
+        "Walk"
+       ]
+      }
+     ],
+     "chosen": "CLO_039_Historical_Persian_robe",
+     "gap_or_limit": "No turban/headscarf asset; procedural turban required.",
+     "fallback": null
+    },
+    {
+     "topic": "camel",
+     "script_triggers": [
+      "camel"
+     ],
+     "candidates": [
+      {
+       "id": "ANM_018_Camel",
+       "version": 9,
+       "status": "REQUIRES_VISUAL_REVIEW",
+       "kind": "animal",
+       "era_heuristic": "neutral/unknown",
+       "selection_tier": 3,
+       "bones": 16,
+       "clips": [
+        "Look",
+        "Walk"
+       ]
+      }
+     ],
+     "chosen": "ANM_018_Camel",
+     "gap_or_limit": "Exactly one camel in library.",
+     "fallback": null
+    },
+    {
+     "topic": "palm_trees",
+     "script_triggers": [
+      "palm",
+      "tree"
+     ],
+     "candidates": [
+      {
+       "id": "PLT_005_Palm",
+       "version": 1,
+       "status": "APPROVED_BACKGROUND",
+       "kind": "plant",
+       "era_heuristic": "neutral/unknown",
+       "selection_tier": 5,
+       "bones": 0,
+       "clips": []
+      },
+      {
+       "id": "PLT_003_Palm",
+       "version": 1,
+       "status": "APPROVED_BACKGROUND",
+       "kind": "plant",
+       "era_heuristic": "neutral/unknown",
+       "selection_tier": 5,
+       "bones": 0,
+       "clips": []
+      },
+      {
+       "id": "PLT_004_Palm",
+       "version": 1,
+       "status": "APPROVED_BACKGROUND",
+       "kind": "plant",
+       "era_heuristic": "neutral/unknown",
+       "selection_tier": 5,
+       "bones": 0,
+       "clips": []
+      },
+      {
+       "id": "PLT_002_Palm",
+       "version": 1,
+       "status": "APPROVED_BACKGROUND",
+       "kind": "plant",
+       "era_heuristic": "neutral/unknown",
+       "selection_tier": 5,
+       "bones": 0,
+       "clips": []
+      },
+      {
+       "id": "PLT_001_Palm",
+       "version": 1,
+       "status": "APPROVED_BACKGROUND",
+       "kind": "plant",
+       "era_heuristic": "neutral/unknown",
+       "selection_tier": 5,
+       "bones": 0,
+       "clips": []
+      }
+     ],
+     "chosen": "PLT_005_Palm",
+     "gap_or_limit": "v1 palms, cartoonish up close (V12 test06); distance only.",
+     "fallback": null
+    },
+    {
+     "topic": "village_houses",
+     "script_triggers": [
+      "village",
+      "house",
+      "houses",
+      "windcatcher"
+     ],
+     "candidates": [
+      {
+       "id": "HSE_HIST_009_Windcatcher",
+       "version": 1,
+       "status": "APPROVED_BACKGROUND",
+       "kind": "building",
+       "era_heuristic": "historical",
+       "selection_tier": 5,
+       "bones": 0,
+       "clips": []
+      },
+      {
+       "id": "HSE_HIST_007_Windcatcher",
+       "version": 1,
+       "status": "APPROVED_BACKGROUND",
+       "kind": "building",
+       "era_heuristic": "historical",
+       "selection_tier": 5,
+       "bones": 0,
+       "clips": []
+      },
+      {
+       "id": "HSE_HIST_030_Terrace",
+       "version": 1,
+       "status": "APPROVED_BACKGROUND",
+       "kind": "building",
+       "era_heuristic": "historical",
+       "selection_tier": 5,
+       "bones": 0,
+       "clips": []
+      },
+      {
+       "id": "HSE_HIST_028_Terrace",
+       "version": 1,
+       "status": "APPROVED_BACKGROUND",
+       "kind": "building",
+       "era_heuristic": "historical",
+       "selection_tier": 5,
+       "bones": 0,
+       "clips": []
+      },
+      {
+       "id": "HSE_HIST_029_Terrace",
+       "version": 1,
+       "status": "APPROVED_BACKGROUND",
+       "kind": "building",
+       "era_heuristic": "historical",
+       "selection_tier": 5,
+       "bones": 0,
+       "clips": []
+      },
+      {
+       "id": "HSE_HIST_026_Terrace",
+       "version": 1,
+       "status": "APPROVED_BACKGROUND",
+       "kind": "building",
+       "era_heuristic": "historical",
+       "selection_tier": 5,
+       "bones": 0,
+       "clips": []
+      }
+     ],
+     "chosen": "HSE_HIST_009_Windcatcher",
+     "gap_or_limit": "v1, background >=15 m only.",
+     "fallback": null
+    },
+    {
+     "topic": "vessels",
+     "script_triggers": [
+      "jar"
+     ],
+     "candidates": [
+      {
+       "id": "OBJ_033_Water_matka",
+       "version": 1,
+       "status": "APPROVED_BACKGROUND",
+       "kind": "object",
+       "era_heuristic": "neutral/unknown",
+       "selection_tier": 5,
+       "bones": 0,
+       "clips": []
+      },
+      {
+       "id": "OBJ_036_Amphora",
+       "version": 1,
+       "status": "APPROVED_BACKGROUND",
+       "kind": "object",
+       "era_heuristic": "neutral/unknown",
+       "selection_tier": 5,
+       "bones": 0,
+       "clips": []
+      },
+      {
+       "id": "OBJ_023_Moon_flask",
+       "version": 10,
+       "status": "VISUAL_REVIEW_PENDING",
+       "kind": "object",
+       "era_heuristic": "neutral/unknown",
+       "selection_tier": 3,
+       "bones": 0,
+       "clips": []
+      },
+      {
+       "id": "OBJ_025_Gourd_vase",
+       "version": 10,
+       "status": "VISUAL_REVIEW_PENDING",
+       "kind": "object",
+       "era_heuristic": "neutral/unknown",
+       "selection_tier": 3,
+       "bones": 0,
+       "clips": []
+      },
+      {
+       "id": "OBJ_037_Storage_jar",
+       "version": 1,
+       "status": "APPROVED_BACKGROUND",
+       "kind": "object",
+       "era_heuristic": "neutral/unknown",
+       "selection_tier": 5,
+       "bones": 0,
+       "clips": []
+      },
+      {
+       "id": "OBJ_021_Bud_vase",
+       "version": 10,
+       "status": "VISUAL_REVIEW_PENDING",
+       "kind": "object",
+       "era_heuristic": "neutral/unknown",
+       "selection_tier": 3,
+       "bones": 0,
+       "clips": []
+      }
+     ],
+     "chosen": "OBJ_033_Water_matka",
+     "gap_or_limit": null,
+     "fallback": null
+    },
+    {
+     "topic": "mud_brick",
+     "script_triggers": [
+      "brick",
+      "mud",
+      "wall"
+     ],
+     "candidates": [
+      {
+       "id": "MAT_018",
+       "version": 9,
+       "status": "REQUIRES_VISUAL_REVIEW",
+       "kind": "material",
+       "era_heuristic": "neutral/unknown",
+       "selection_tier": 3,
+       "bones": null,
+       "clips": null
+      },
+      {
+       "id": "MAT_017",
+       "version": 9,
+       "status": "REQUIRES_VISUAL_REVIEW",
+       "kind": "material",
+       "era_heuristic": "neutral/unknown",
+       "selection_tier": 3,
+       "bones": null,
+       "clips": null
+      },
+      {
+       "id": "MAT_043",
+       "version": 9,
+       "status": "REQUIRES_VISUAL_REVIEW",
+       "kind": "material",
+       "era_heuristic": "neutral/unknown",
+       "selection_tier": 3,
+       "bones": null,
+       "clips": null
+      }
+     ],
+     "chosen": "MAT_018",
+     "gap_or_limit": null,
+     "fallback": null
+    },
+    {
+     "topic": "tools",
+     "script_triggers": [
+      "shovel",
+      "harvest"
+     ],
+     "candidates": [],
+     "chosen": null,
+     "gap_or_limit": "GAP: no harvesting/ice tools in the 750; procedural or manual request.",
+     "fallback": "procedural"
+    },
+    {
+     "topic": "night_sky",
+     "script_triggers": [
+      "night"
+     ],
+     "candidates": [
+      {
+       "id": "OBJ_023_Moon_flask",
+       "version": 10,
+       "status": "VISUAL_REVIEW_PENDING",
+       "kind": "object",
+       "era_heuristic": "neutral/unknown",
+       "selection_tier": 3,
+       "bones": 0,
+       "clips": []
+      }
+     ],
+     "chosen": "OBJ_023_Moon_flask",
+     "gap_or_limit": "No sky/HDRI asset in index; procedural sky/HDRI manual request.",
+     "fallback": null
+    }
+   ]
+  },
+  "download_test": [
+   {
+    "id": "MEC_021_Spring",
+    "result": "downloaded_sha_verified",
+    "path": "/home/hatch/workspace/3d_animation/studio_v14/asset_manager/cache/MEC_021_Spring.glb",
+    "bytes": 85056,
+    "sha256": "c003bab81be4f8cdc5325e2536766c786e64b52699859b919374ac9faffda050",
+    "url": "https://raw.githubusercontent.com/oddlyloopchannelofficial-max/3d_animation/ba902f3dacc5eeee704ff1f24d923262163a183d/3d%20designs/Mechanical%20Components/MEC_021_Spring.glb"
+   },
+   {
+    "id": "ANM_018_Camel",
+    "result": "already_cached_sha_verified",
+    "path": "/home/hatch/workspace/3d_animation/studio_v12/asset_import/imported_yakhchal/ANM_018_Camel.glb",
+    "bytes": 998300
+   }
+  ],
+  "cache_registry": {
+   "cached_files": 34,
+   "states": {
+    "up_to_date_at_pin": 33,
+    "UPDATE_AVAILABLE_OR_MISMATCH": 1
+   },
+   "non_up_to_date": {
+    "BLD_021_Workshop.glb": {
+     "id": "BLD_021_Workshop",
+     "path": "/home/hatch/workspace/3d_animation/studio_v12/asset_import/imported/BLD_021_Workshop.glb",
+     "bytes": 236368,
+     "sha256": "1934bf6bf0f0af4056ca848a4c7fa48951216076d373509f2d245afd1910fffd",
+     "index_version": 9,
+     "state": "UPDATE_AVAILABLE_OR_MISMATCH",
+     "source": "library"
+    }
+   }
+  },
+  "pbr_zip_import": {
+   "file": "/home/hatch/workspace/3d_animation/studio_v12/asset_import/imported_v13/MAT_022_Sand.zip",
+   "format": "ZIP",
+   "imported_utc": "2026-12-17T08:41:54.590793+00:00",
+   "steps": {
+    "validate": {
+     "ok": true,
+     "bytes": 287184,
+     "magic_hex": "504b0304",
+     "zip_testzip_bad_entry": null
+    },
+    "geometry_inspect": {
+     "ok": true,
+     "meshes": 0,
+     "vertices": null,
+     "triangles": 0
+    },
+    "texture_inspect": {
+     "ok": true,
+     "images": [
+      {
+       "name": "BaseColor.png",
+       "bytes": 120997,
+       "dimensions_px": [
+        512,
+        512
+       ],
+       "format": "PNG"
+      },
+      {
+       "name": "Normal.png",
+       "bytes": 95499,
+       "dimensions_px": [
+        512,
+        512
+       ],
+       "format": "PNG"
+      },
+      {
+       "name": "ORM.png",
+       "bytes": 70094,
+       "dimensions_px": [
+        512,
+        512
+       ],
+       "format": "PNG"
+      }
+     ]
+    },
+    "material_inspect": {
+     "ok": true,
+     "materials": [],
+     "detail": null
+    },
+    "rig_inspect": {
+     "ok": true,
+     "skins": null,
+     "joints_per_skin": [],
+     "joint_names": []
+    },
+    "animation_inspect": {
+     "ok": true,
+     "animations": []
+    },
+    "scale_normalize": {
+     "ok": true,
+     "bbox_size_m_assumed": null,
+     "height_axis_y_m": null,
+     "target_height_m": null,
+     "uniform_scale_to_target": null,
+     "unit_suspect": null
+    },
+    "orientation": {
+     "ok": true,
+     "assumed_up": "Y (glTF) / Z (Blender/FBX/USD import converts)",
+     "bbox_size": null,
+     "longest_axis": null,
+     "ground_offset_min_y": null,
+     "note": "forward axis cannot be proven from bbox alone; visual check required"
+    },
+    "bbox": {
+     "ok": false,
+     "bounds": null,
+     "size": null,
+     "caveat": "bind-pose accessor bounds, node transforms ignored for GLB/GLTF"
+    },
+    "texture_refs": {
+     "ok": true,
+     "missing": []
+    },
+    "test_render_hook": {
+     "ok": null,
+     "status": "not_run (hook available; pass do_still=True for a 160px Workbench still)"
+    },
+    "movement_test_hook": {
+     "ok": null,
+     "status": "channel/target check only; deformation needs rendered preview",
+     "clips": []
+    },
+    "save_config": {
+     "ok": true,
+     "config": "/home/hatch/workspace/3d_animation/studio_v14/importers/configs/MAT_022_Sand.import.json"
+    },
+    "register": {
+     "ok": true,
+     "registry": "/home/hatch/workspace/3d_animation/studio_v14/importers/import_registry.json",
+     "entries": 18
+    }
+   },
+   "bytes": 287184,
+   "sha256": "1f60359db5e01ea8935b036a29e75517f22b4b3a5e4c661597c0a70c1c94dd08",
+   "info": {
+    "zip_bad_entry": null,
+    "entries": [
+     {
+      "name": "BaseColor.png",
+      "bytes": 120997,
+      "dimensions_px": [
+       512,
+       512
+      ],
+      "format": "PNG"
+     },
+     {
+      "name": "Normal.png",
+      "bytes": 95499,
+      "dimensions_px": [
+       512,
+       512
+      ],
+      "format": "PNG"
+     },
+     {
+      "name": "ORM.png",
+      "bytes": 70094,
+      "dimensions_px": [
+       512,
+       512
+      ],
+      "format": "PNG"
+     },
+     {
+      "name": "surface.json",
+      "bytes": 184,
+      "dimensions_px": null,
+      "format": null
+     }
+    ],
+    "surface_json": {
+     "tile_metres": 1.0,
+     "base_color": "sRGB",
+     "normal": "linear OpenGL +Y",
+     "orm": "linear R cavity proxy, G roughness, B metallic",
+     "muse_fallback": {
+      "roughness": 0.8401,
+      "metallic": 0
+     }
+    },
+    "meshes": 0,
+    "triangles": 0,
+    "images": [
+     {
+      "name": "BaseColor.png",
+      "bytes": 120997,
+      "dimensions_px": [
+       512,
+       512
+      ],
+      "format": "PNG"
+     },
+     {
+      "name": "Normal.png",
+      "bytes": 95499,
+      "dimensions_px": [
+       512,
+       512
+      ],
+      "format": "PNG"
+     },
+     {
+      "name": "ORM.png",
+      "bytes": 70094,
+      "dimensions_px": [
+       512,
+       512
+      ],
+      "format": "PNG"
+     }
+    ],
+    "joints": [],
+    "animations": [],
+    "materials": [],
+    "missing_texture_refs": []
+   },
+   "config_file": "/home/hatch/workspace/3d_animation/studio_v14/importers/configs/MAT_022_Sand.import.json",
+   "ok": true
+  },
+  "format_roundtrip": {
+   "glb": {
+    "export_ok": true,
+    "export_bytes": 195648,
+    "export_objects": 3,
+    "export_meshes": 2,
+    "reimport_ok": true,
+    "reimport_objects": 4,
+    "reimport_meshes": 3,
+    "reimport_vertices": 2050,
+    "reimport_armatures": [
+     "TestArmature"
+    ],
+    "reimport_bones": {
+     "TestArmature": 2
+    },
+    "reimport_actions": [
+     "TestWave"
+    ],
+    "reimport_materials": [
+     "TestPBR"
+    ],
+    "reimport_images": [
+     {
+      "name": "sand_texture",
+      "size_px": [
+       512,
+       512
+      ],
+      "filepath": ""
+     }
+    ],
+    "import_pipeline_ok": true,
+    "pipeline_triangles": 972,
+    "pipeline_missing_refs": []
+   },
+   "gltf": {
+    "export_ok": true,
+    "export_bytes": 5860,
+    "export_objects": 3,
+    "export_meshes": 2,
+    "reimport_ok": true,
+    "reimport_objects": 4,
+    "reimport_meshes": 3,
+    "reimport_vertices": 2050,
+    "reimport_armatures": [
+     "TestArmature"
+    ],
+    "reimport_bones": {
+     "TestArmature": 2
+    },
+    "reimport_actions": [
+     "TestWave"
+    ],
+    "reimport_materials": [
+     "TestPBR"
+    ],
+    "reimport_images": [
+     {
+      "name": "sand_texture",
+      "size_px": [
+       512,
+       512
+      ],
+      "filepath": "/home/hatch/workspace/3d_animation/studio_v14/tests_asset/work/sand_texture.png"
+     }
+    ],
+    "import_pipeline_ok": true,
+    "pipeline_triangles": 972,
+    "pipeline_missing_refs": []
+   },
+   "fbx": {
+    "export_ok": true,
+    "export_bytes": 59084,
+    "export_objects": 3,
+    "export_meshes": 2,
+    "reimport_ok": true,
+    "reimport_objects": 3,
+    "reimport_meshes": 2,
+    "reimport_vertices": 490,
+    "reimport_armatures": [
+     "TestArmature"
+    ],
+    "reimport_bones": {
+     "TestArmature": 3
+    },
+    "reimport_actions": [
+     "TestArmature|TestArmature|TestWave"
+    ],
+    "reimport_materials": [
+     "TestPBR"
+    ],
+    "reimport_images": [
+     {
+      "name": "sand_texture.png",
+      "size_px": [
+       512,
+       512
+      ],
+      "filepath": "/home/hatch/workspace/3d_animation/studio_v14/tests_asset/work/sand_texture.png"
+     }
+    ],
+    "import_pipeline_ok": true,
+    "pipeline_triangles": 518,
+    "pipeline_missing_refs": []
+   },
+   "obj": {
+    "export_ok": true,
+    "export_bytes": 63681,
+    "export_objects": 3,
+    "export_meshes": 2,
+    "reimport_ok": true,
+    "reimport_objects": 2,
+    "reimport_meshes": 2,
+    "reimport_vertices": 490,
+    "reimport_armatures": [],
+    "reimport_bones": {},
+    "reimport_actions": [],
+    "reimport_materials": [
+     "TestPBR"
+    ],
+    "reimport_images": [
+     {
+      "name": "sand_texture.png",
+      "size_px": [
+       512,
+       512
+      ],
+      "filepath": "/home/hatch/workspace/3d_animation/studio_v14/tests_asset/work/sand_texture.png"
+     }
+    ],
+    "import_pipeline_ok": true,
+    "pipeline_triangles": 518,
+    "pipeline_missing_refs": []
+   },
+   "blend": {
+    "export_ok": true,
+    "export_bytes": 107932,
+    "export_objects": 3,
+    "export_meshes": 2,
+    "reimport_ok": true,
+    "reimport_objects": 3,
+    "reimport_meshes": 2,
+    "reimport_vertices": 490,
+    "reimport_armatures": [
+     "TestArmature"
+    ],
+    "reimport_bones": {
+     "TestArmature": 2
+    },
+    "reimport_actions": [
+     "TestWave"
+    ],
+    "reimport_materials": [
+     "TestPBR"
+    ],
+    "reimport_images": [
+     {
+      "name": "sand_texture.png",
+      "size_px": [
+       512,
+       512
+      ],
+      "filepath": "/home/hatch/workspace/3d_animation/studio_v14/tests_asset/work/sand_texture.png"
+     }
+    ],
+    "import_pipeline_ok": true,
+    "pipeline_triangles": 518,
+    "pipeline_missing_refs": []
+   },
+   "usd": {
+    "export_ok": true,
+    "export_bytes": 40676,
+    "export_objects": 3,
+    "export_meshes": 2,
+    "reimport_ok": true,
+    "reimport_objects": 4,
+    "reimport_meshes": 2,
+    "reimport_vertices": 490,
+    "reimport_armatures": [
+     "Armature"
+    ],
+    "reimport_bones": {
+     "Armature": 2
+    },
+    "reimport_actions": [],
+    "reimport_materials": [
+     "TestPBR"
+    ],
+    "reimport_images": [
+     {
+      "name": "sand_texture.png",
+      "size_px": [
+       512,
+       512
+      ],
+      "filepath": "/home/hatch/workspace/3d_animation/studio_v14/tests_asset/work/textures/sand_texture.png"
+     }
+    ],
+    "import_pipeline_ok": true,
+    "pipeline_triangles": 518,
+    "pipeline_missing_refs": []
+   },
+   "usdz": {
+    "export_ok": true,
+    "export_bytes": 162033,
+    "export_objects": 3,
+    "export_meshes": 2,
+    "reimport_ok": true,
+    "reimport_objects": 4,
+    "reimport_meshes": 2,
+    "reimport_vertices": 490,
+    "reimport_armatures": [
+     "Armature"
+    ],
+    "reimport_bones": {
+     "Armature": 2
+    },
+    "reimport_actions": [],
+    "reimport_materials": [
+     "TestPBR"
+    ],
+    "reimport_images": [
+     {
+      "name": "sand_texture.png",
+      "size_px": [
+       512,
+       512
+      ],
+      "filepath": "/tmp/blender_Pc76Fl/usd_textures_tmp/sand_texture.png"
+     }
+    ],
+    "import_pipeline_ok": true,
+    "pipeline_triangles": 518,
+    "pipeline_missing_refs": []
+   }
+  },
+  "zip_package_intake": [
+   {
+    "file": "OBJ_033_Water_matka.glb",
+    "ok": true,
+    "triangles": 19872
+   },
+   {
+    "file": "sand_texture.png",
+    "ok": true,
+    "triangles": 0
+   }
+  ],
+  "manual_glb_intake": [
+   {
+    "file": "OBJ_023_Moon_flask.glb",
+    "ok": true,
+    "triangles": 32832,
+    "materials": [
+     "Thrown glaze",
+     "Slip"
+    ]
+   }
+  ],
+  "image_formats": {
+   "png": [
+    {
+     "name": "sand_texture.png",
+     "dimensions_px": [
+      512,
+      512
+     ],
+     "format": "PNG"
+    }
+   ],
+   "jpg": [
+    {
+     "name": "sand_texture.jpg",
+     "dimensions_px": [
+      512,
+      512
+     ],
+     "format": "JPEG"
+    }
+   ],
+   "jpg_bytes": 12508,
+   "blender_made_hdr_exr": {
+    "mode": "make_images",
+    "input": "/home/hatch/workspace/3d_animation/studio_v14/tests_asset/work",
+    "test_env.hdr": 142,
+    "test_env.exr": 2082,
+    "ok": true
+   },
+   "test_env.hdr": {
+    "pipeline": [
+     {
+      "name": "test_env.hdr",
+      "dimensions_px": null,
+      "format": "HDR(Radiance)"
+     }
+    ],
+    "blender_load": {
+     "mode": "inspect",
+     "input": "/home/hatch/workspace/3d_animation/studio_v14/tests_asset/work/test_env.hdr",
+     "image": "test_env.hdr",
+     "size_px": [
+      16,
+      8
+     ],
+     "objects": 0,
+     "object_names": [],
+     "meshes": 0,
+     "vertices": 0,
+     "polygons": 0,
+     "armatures": [],
+     "bones": {},
+     "actions": [],
+     "materials": [],
+     "images": [
+      {
+       "name": "test_env.hdr",
+       "size_px": [
+        16,
+        8
+       ],
+       "filepath": "/home/hatch/workspace/3d_animation/studio_v14/tests_asset/work/test_env.hdr"
+      }
+     ],
+     "bbox_world": null,
+     "bbox_size": null,
+     "ok": true
+    }
+   },
+   "test_env.exr": {
+    "pipeline": [
+     {
+      "name": "test_env.exr",
+      "dimensions_px": null,
+      "format": "EXR"
+     }
+    ],
+    "blender_load": {
+     "mode": "inspect",
+     "input": "/home/hatch/workspace/3d_animation/studio_v14/tests_asset/work/test_env.exr",
+     "image": "test_env.exr",
+     "size_px": [
+      16,
+      8
+     ],
+     "objects": 0,
+     "object_names": [],
+     "meshes": 0,
+     "vertices": 0,
+     "polygons": 0,
+     "armatures": [],
+     "bones": {},
+     "actions": [],
+     "materials": [],
+     "images": [
+      {
+       "name": "test_env.exr",
+       "size_px": [
+        16,
+        8
+       ],
+       "filepath": "/home/hatch/workspace/3d_animation/studio_v14/tests_asset/work/test_env.exr"
+      }
+     ],
+     "bbox_world": null,
+     "bbox_size": null,
+     "ok": true
+    }
+   }
+  },
+  "matka_before": {
+   "triangles": 19872,
+   "bounds": [
+    [
+     -0.13898228108882904,
+     0.0,
+     -0.13898228108882904
+    ],
+    [
+     0.13898228108882904,
+     0.2815000116825104,
+     0.13898228108882904
+    ]
+   ]
+  },
+  "scale_orientation_correction": {
+   "mode": "transform",
+   "input": "/home/hatch/workspace/3d_animation/studio_v12/asset_import/imported_yakhchal/OBJ_033_Water_matka.glb",
+   "objects": 1,
+   "object_names": [
+    "Mesh_0"
+   ],
+   "meshes": 1,
+   "vertices": 10585,
+   "polygons": 19872,
+   "armatures": [],
+   "bones": {},
+   "actions": [],
+   "materials": [
+    "Slip",
+    "Thrown glaze"
+   ],
+   "images": [
+    {
+     "name": "Image_0",
+     "size_px": [
+      192,
+      192
+     ],
+     "filepath": ""
+    }
+   ],
+   "bbox_world": [
+    [
+     -0.3474557101726532,
+     -0.3474557101726532,
+     0.0
+    ],
+    [
+     0.3474557101726532,
+     0.3474557101726532,
+     0.7037500143051147
+    ]
+   ],
+   "bbox_size": [
+    0.6949114203453064,
+    0.6949114203453064,
+    0.7037500143051147
+   ],
+   "exported": "/home/hatch/workspace/3d_animation/studio_v14/tests_asset/work/matka_scaled_x2p5.glb",
+   "export_bytes": 508208,
+   "ok": true,
+   "reimported_bounds": [
+    [
+     -0.13898228108882904,
+     0,
+     -0.13898228108882904
+    ],
+    [
+     0.13898228108882904,
+     0.2815000116825104,
+     0.13898228108882904
+    ]
+   ],
+   "reimported_triangles": 19872,
+   "exported_node_scales": [
+    [
+     2.5,
+     2.5,
+     2.5
+    ]
+   ],
+   "note": "accessor bounds ignore node scale; effective height = 0.2815m x 2.5 = 0.7038m, matching Blender bbox_size"
+  },
+  "material_texture_swap": {
+   "mode": "swap_material",
+   "input": "/home/hatch/workspace/3d_animation/studio_v12/asset_import/imported_yakhchal/OBJ_033_Water_matka.glb",
+   "objects": 1,
+   "object_names": [
+    "Mesh_0"
+   ],
+   "meshes": 1,
+   "vertices": 10585,
+   "polygons": 19872,
+   "armatures": [],
+   "bones": {},
+   "actions": [],
+   "materials": [
+    "Slip",
+    "SwappedSandPBR",
+    "Thrown glaze"
+   ],
+   "images": [
+    {
+     "name": "Image_0",
+     "size_px": [
+      192,
+      192
+     ],
+     "filepath": ""
+    },
+    {
+     "name": "sand_texture.png",
+     "size_px": [
+      512,
+      512
+     ],
+     "filepath": "/home/hatch/workspace/3d_animation/studio_v14/tests_asset/work/sand_texture.png"
+    }
+   ],
+   "bbox_world": [
+    [
+     -0.13898228108882904,
+     -0.13898228108882904,
+     0.0
+    ],
+    [
+     0.13898228108882904,
+     0.13898228108882904,
+     0.2815000116825104
+    ]
+   ],
+   "bbox_size": [
+    0.2779645621776581,
+    0.2779645621776581,
+    0.2815000116825104
+   ],
+   "exported": "/home/hatch/workspace/3d_animation/studio_v14/tests_asset/work/matka_sand_material.glb",
+   "export_bytes": 580364,
+   "ok": true,
+   "reimported_materials": [
+    "SwappedSandPBR"
+   ],
+   "reimported_images": [
+    {
+     "name": "sand_texture",
+     "mimeType": "image/png",
+     "ref": "embedded(bufferView)",
+     "dimensions_px": [
+      512,
+      512
+     ],
+     "format": "PNG"
+    }
+   ]
+  },
+  "combine_two_assets": {
+   "mode": "combine",
+   "input": "/home/hatch/workspace/3d_animation/studio_v12/asset_import/imported_yakhchal/OBJ_033_Water_matka.glb",
+   "objects": 2,
+   "object_names": [
+    "Mesh_0",
+    "Mesh_0.001"
+   ],
+   "meshes": 2,
+   "vertices": 22836,
+   "polygons": 42816,
+   "armatures": [],
+   "bones": {},
+   "actions": [],
+   "materials": [
+    "Slip",
+    "Slip.001",
+    "Thrown glaze",
+    "Thrown glaze.001"
+   ],
+   "images": [
+    {
+     "name": "Image_0",
+     "size_px": [
+      192,
+      192
+     ],
+     "filepath": ""
+    },
+    {
+     "name": "Image_0.001",
+     "size_px": [
+      192,
+      192
+     ],
+     "filepath": ""
+    }
+   ],
+   "bbox_world": [
+    [
+     -0.13898228108882904,
+     -0.13898228108882904,
+     0.0
+    ],
+    [
+     2.2026872634887695,
+     0.13898228108882904,
+     0.3449999988079071
+    ]
+   ],
+   "bbox_size": [
+    2.3416695445775986,
+    0.2779645621776581,
+    0.3449999988079071
+   ],
+   "exported": "/home/hatch/workspace/3d_animation/studio_v14/tests_asset/work/matka_plus_amphora.glb",
+   "export_bytes": 1077700,
+   "ok": true,
+   "reimported": {
+    "meshes": 2,
+    "triangles": 42816,
+    "materials": [
+     "Slip",
+     "Thrown glaze",
+     "Slip.001",
+     "Thrown glaze.001"
+    ],
+    "expected_triangles_sum": 42816
+   }
+  },
+  "missing_texture": {
+   "detected_missing": {
+    "ok": false,
+    "missing": [
+     "textures/definitely_missing.png"
+    ]
+   },
+   "repair": {
+    "repairs": [
+     {
+      "missing": "textures/definitely_missing.png",
+      "repaired_with": "placeholder_4x4.png",
+      "method": "generated_placeholder_FLAG_FOR_ARTIST"
+     }
+    ],
+    "repaired_file": "/home/hatch/workspace/3d_animation/studio_v14/tests_asset/work/broken_missing_texture.repaired.gltf"
+   },
+   "after_repair_texture_refs": {
+    "ok": true,
+    "missing": []
+   }
+  },
+  "ps_before_still": [
+   "root        3959  0.0  0.0   2816  1712 ?        S    08:40   0:00 /bin/sh /usr/bin/xvfb-run -a /home/hatch/workspace/tools/renderer-venv/bin/python v14_tests.py --mode preview --tests 1,5,12,2,3,4,6,7,8",
+   "root        3982 68.6  6.2 1625520 515448 ?      Rl   08:40   1:23 /home/hatch/workspace/tools/renderer-venv/bin/python v14_tests.py --mode preview --tests 1,5,12,2,3,4,6,7,8",
+   "root        4463  0.0  0.0   4468  3608 ?        S    08:42   0:00 /bin/bash --norc --noprofile -c umask 0007; cd ~/workspace/3d_animation/studio_v12/quality_control && python3 - <<'PY' p='capability_tests.py'; s=open(p).read() # village: persian houses v4 + palms v4 s=s.replace('''    if houses:         for x, z, ry, s in [(12.5, -5, 0.9, 0.8), (-13, -5, 0.55, 0.85),                             (13.5, -14, -0.25, 0.95), (-13.5, -14, 0.3, 0.95)]:             items += glb_static(\"windcatcher\",                                 T(x, 0, z) @ RY(ry + ASSET_YAW[\"windcatcher\"])                                 @ S(s), name=\"windcatcher_house\")     if palms:         mats = [T(x, 0, z) @ RY(ry) @ S(s) for x, z, ry, s in                 [(12.5, -8.5, 0.3, 0.62), (-12.5, -9, 1.7, 0.58),                  (8.2, 13.5, 2.9, 0.66), (-8.8, 13, 0.9, 0.6),                  (15.5, -13.5, 4.0, 0.7), (-18, 1.5, 2.2, 0.64)]]         items += glb_instanced(\"palm\", mats, name=\"palm\")''', '''    if houses:         if _arch4 is not None:             for x, z, ry, sd in [(13.5, -6, -0.7, 9), (-13.5, -6, 0.7, 21),                                   (14, -15, -0.3, 33), (-14, -15, 0.35, 47)]:                 items += _arch4.persian_house(center=(x, 0, z), yaw=ry, seed=sd)         else:             for x, z, ry, s in [(12.5, -5, 0.9, 0.8), (-13, -5, 0.55, 0.85)]:                 items += glb_static(\"windcatcher\", T(x, 0, z) @ RY(ry) @ S(s),                                     name=\"windcatcher_house\")     if palms:         items += palms_v4([(12.5, -8.5, 7.2, 31), (-12.5, -9, 6.8, 37),                            (8.2, 13.5, 7.6, 41), (-8.8, 13, 7.0, 43),                            (16.5, -13.5, 8.0, 53), (-18, 1.5, 7.4, 59)])''') # test04 camel v4 pacing + palms s=s.replace('''    items = ground() + mountains()     items += glb_instanced(\"palm\", [T(11, 0, -10) @ S(0.66),                                     T(-12, 0, -8) @ RY(2.0) @ S(0.6)],                            name=\"palm\")     speed = 1.15  # m/s assumed; stride check in clip review     x = lerp(-3.2, -3.2 + speed * 4.0, t / 4.0)     yaw = math.pi / 2 + ASSET_YAW[\"camel\"]  # head end +Z local -> +X (verified round1)     camel, pose = glb_posed(\"camel\", \"Walk\", t, T(x, 0, 0) @ RY(yaw),                             name=\"camel\")     items += camel''', '''    items = ground() + mountains()     items += palms_v4([(11, -10, 7.6, 61), (-12, -8, 7.0, 67)], t=t)     speed = 0.59  # camel_v4 measured pace ground speed     x = lerp(-2.4, -2.4 + speed * 4.0, t / 4.0)     yaw = math.pi / 2 + ASSET_YAW[\"camel\"]     if _camel4 is not None:         camel, _cinfo = _camel4.camel_items(_camel4.load_camel(), t=t,                                             matrix=T(x, 0, 0) @ RY(yaw),                                             gait=\"pace\", saddle=True)     else:         camel, pose = glb_posed(\"camel\", \"Walk\", t, T(x, 0, 0) @ RY(yaw),                                 name=\"camel\")     items += camel''') # handler speed match: handler walks beside; keep position relative x (already), remove matka load duplication? keep # test06 full env v4 s=s.replace('''    items = [Item(displaced_disc(200, 48, 3.0, 32.0, seed=8), mat_sand(),                   np.eye(4), cast_shadow=False, name=\"ground\")]     items += glb_static(\"dunes\", T(-30, -2.4, -78) @ RY(0.4) @ S(0.75),                         name=\"dunes\")     items += glb_static(\"dunes\", T(46, -2.8, -66) @ RY(2.2) @ S(0.6),                         name=\"dunes\")     items += mountains()     palm_mats = []     rng = np.random.default_rng(6)     for x, z in [(9.5, 4), (-11, 1), (13, -5), (-14, -6), (7.5, -12),                  (-8, -13), (16, 5), (-17, 6), (12, 11)]:         palm_mats.append(T(x, 0, z) @ RY(rng.uniform(0, 6.28))                          @ S(rng.uniform(0.62, 0.82)))     items += glb_instanced(\"palm\", palm_mats, name=\"palm\")     items += yakhchal_dome(center=(0, 0, -21))     items += glb_static(\"windcatcher\", T(17, 0, -15) @ RY(-0.6) @ S(0.9),                         name=\"windcatcher_house\")''', '''    if _env4 is not None:         items = _env4.desert_environment(palms=False)         items += palms_v4([(9.5, 4, 7.4, 71), (-11, 1, 6.8, 73),                            (13, -5, 7.8, 79), (-14, -6, 7.2, 83),                            (7.5, -12, 8.2, 89), (-8, -13, 7.6, 97),                            (16, 5, 7.0, 101), (-17, 6, 7.8, 103),                            (12, 11, 6.6, 107)], t=t)     else:         items = ground() + mountains()     items += yakhchal_dome(center=(0, 0, -21))     if _arch4 is not None:         items += _arch4.persian_house(center=(17, 0, -15), yaw=-0.6, seed=61)     items += basin(center=(0, 0, -9), sheet_frac=0.4, t=t)''') # remove old test06 rocks block (env4 scatter replaces) - keep, harmless foreground # test08 palms s=s.replace('''    items += glb_instanced(\"palm\", [T(-4.6, 0, -3.6) @ S(0.62),                                     T(4.6, 0, -5.5) @ RY(1.9) @ S(0.66)],                            name=\"palm\")''', '''    items += palms_v4([(-4.6, -3.6, 7.2, 109), (4.6, -5.5, 7.6, 113)], t=t)''') # test10 palms + house s=s.replace('''    items += glb_static(\"windcatcher\", T(10.5, 0, -12.5) @ RY(0.9) @ S(0.75),                         name=\"windcatcher_house\")     items += glb_instanced(\"palm\", [T(-9.5, 0, -3) @ S(0.62),                                     T(13.5, 0, 1.5) @ RY(2.4) @ S(0.58)],                            name=\"palm\")''', '''    if _arch4 is not None:         items += _arch4.persian_house(center=(11.5, 0, -13), yaw=-0.8, seed=67)     items += palms_v4([(-9.5, -3, 7.2, 127), (13.5, 1.5, 6.8, 131)], t=t)''') # basin time for water animation in tests 07 s=s.replace('items = ground(50, flat_r=12) + basin(sheet_frac=lerp(0.15, 0.75, t / 3.0))',             'items = ground(50, flat_r=12) + basin(sheet_frac=lerp(0.15, 0.75, t / 3.0), t=t)') open(p,'w').write(s) print('builders patched') PY ~/workspace/tools/renderer-venv/bin/python capability_tests.py --test all --mode dry-run 2>&1 | tail -n 20",
+   "root        4465 45.4  3.5 518672 289940 ?       Rl   08:42   0:14 /home/hatch/workspace/tools/renderer-venv/bin/python capability_tests.py --test all --mode dry-run"
+  ],
+  "test_render_hook": {
+   "ok": true,
+   "still": "/home/hatch/workspace/3d_animation/studio_v14/tests_asset/work/matka_still.png",
+   "still_bytes": 9321,
+   "engine": "CYCLES CPU 160x160 4spp (Workbench/EEVEE need absent libEGL)",
+   "error": null
+  },
+  "scale_normalize_matka_to_0p45m": {
+   "ok": true,
+   "bbox_size_m_assumed": [
+    0.2779645621776581,
+    0.2815000116825104,
+    0.2779645621776581
+   ],
+   "height_axis_y_m": 0.2815000116825104,
+   "target_height_m": 0.45,
+   "uniform_scale_to_target": 1.598579,
+   "unit_suspect": null
+  },
+  "rig_HUM_IND_031": {
+   "joints": [
+    [
+     "root",
+     "pelvis",
+     "spine-3",
+     "spine-1",
+     "neck",
+     "head",
+     "l-shoulder",
+     "l-elbow",
+     "l-hand",
+     "l-upper-leg",
+     "l-knee",
+     "l-ankle",
+     "l-foot-2",
+     "r-shoulder",
+     "r-elbow",
+     "r-hand",
+     "r-upper-leg",
+     "r-knee",
+     "r-ankle",
+     "r-foot-2"
+    ]
+   ],
+   "animations": [
+    {
+     "name": "Observe",
+     "channels": 5,
+     "duration_s": 4.0
+    },
+    {
+     "name": "Walk",
+     "channels": 20,
+     "duration_s": 1.2
+    },
+    {
+     "name": "Greet",
+     "channels": 8,
+     "duration_s": 4.2
+    },
+    {
+     "name": "Inspect",
+     "channels": 9,
+     "duration_s": 4.2
+    },
+    {
+     "name": "Bend",
+     "channels": 13,
+     "duration_s": 4.2
+    }
+   ],
+   "index_gender": "female",
+   "index_bones": 20
+  },
+  "rig_HUM_IND_001": {
+   "joints": [
+    [
+     "root",
+     "pelvis",
+     "spine-3",
+     "spine-1",
+     "neck",
+     "head",
+     "l-shoulder",
+     "l-elbow",
+     "l-hand",
+     "l-upper-leg",
+     "l-knee",
+     "l-ankle",
+     "l-foot-2",
+     "r-shoulder",
+     "r-elbow",
+     "r-hand",
+     "r-upper-leg",
+     "r-knee",
+     "r-ankle",
+     "r-foot-2"
+    ]
+   ],
+   "animations": [
+    {
+     "name": "Observe",
+     "channels": 5,
+     "duration_s": 4.0
+    },
+    {
+     "name": "Walk",
+     "channels": 20,
+     "duration_s": 1.2
+    },
+    {
+     "name": "Greet",
+     "channels": 8,
+     "duration_s": 4.2
+    },
+    {
+     "name": "Inspect",
+     "channels": 9,
+     "duration_s": 4.2
+    },
+    {
+     "name": "Bend",
+     "channels": 13,
+     "duration_s": 4.2
+    }
+   ],
+   "index_gender": null,
+   "index_bones": 20
+  },
+  "rig_camel": {
+   "joints": [
+    [
+     "Chest",
+     "Neck",
+     "Head",
+     "Tail",
+     "Limb0",
+     "Shank0",
+     "Foot0",
+     "Limb1",
+     "Shank1",
+     "Foot1",
+     "Limb2",
+     "Shank2",
+     "Foot2",
+     "Limb3",
+     "Shank3",
+     "Foot3"
+    ]
+   ],
+   "animations": [
+    {
+     "name": "Look",
+     "channels": 3,
+     "duration_s": 3.6
+    },
+    {
+     "name": "Walk",
+     "channels": 15,
+     "duration_s": 1.303
+    }
+   ],
+   "index_gender": null,
+   "index_bones": null
+  },
+  "retarget_name_mapping": {
+   "shared_joints": [
+    "head",
+    "l-ankle",
+    "l-elbow",
+    "l-foot-2",
+    "l-hand",
+    "l-knee",
+    "l-shoulder",
+    "l-upper-leg",
+    "neck",
+    "pelvis",
+    "r-ankle",
+    "r-elbow",
+    "r-foot-2",
+    "r-hand",
+    "r-knee",
+    "r-shoulder",
+    "r-upper-leg",
+    "root",
+    "spine-1",
+    "spine-3"
+   ],
+   "shared_count": 20,
+   "only_in_001": [],
+   "only_in_031": []
+  },
+  "renderer_loader_HUM_IND_031": {
+   "ok": true,
+   "clips": {
+    "Observe": 4.0,
+    "Walk": 1.2,
+    "Greet": 4.2,
+    "Inspect": 4.2,
+    "Bend": 4.2
+   },
+   "materials": [
+    "Cotton",
+    "Twill",
+    "Complexion",
+    "Hair",
+    "Sclera",
+    "Iris",
+    "Pupil",
+    "Fitted textile",
+    "Boot"
+   ],
+   "nodes": 21,
+   "pose_prims": 24,
+   "joints": 21,
+   "warnings": [],
+   "blob_reads": 1
+  },
+  "renderer_loader_camel": {
+   "ok": true,
+   "clips": {
+    "Look": 3.6,
+    "Walk": 1.303
+   },
+   "materials": [
+    "Mantle",
+    "Chest",
+    "Charcoal",
+    "Cornea",
+    "Ivory",
+    "Inner ear",
+    "Honey",
+    "Mane"
+   ],
+   "nodes": 17,
+   "pose_prims": 23,
+   "joints": 17,
+   "warnings": [],
+   "blob_reads": 1
+  },
+  "retarget_blender": {
+   "mode": "retarget",
+   "input": "/home/hatch/workspace/3d_animation/studio_v12/asset_import/imported_yakhchal/HUM_IND_001.glb",
+   "src_armatures": {
+    "Armature": [
+     "root",
+     "pelvis",
+     "spine-3",
+     "spine-1",
+     "neck",
+     "head",
+     "l-shoulder",
+     "l-elbow",
+     "l-hand",
+     "r-shoulder",
+     "r-elbow",
+     "r-hand",
+     "l-upper-leg",
+     "l-knee",
+     "l-ankle",
+     "l-foot-2",
+     "r-upper-leg",
+     "r-knee",
+     "r-ankle",
+     "r-foot-2"
+    ]
+   },
+   "dst_armatures": {
+    "Armature.001": [
+     "root",
+     "pelvis",
+     "spine-3",
+     "spine-1",
+     "neck",
+     "head",
+     "l-shoulder",
+     "l-elbow",
+     "l-hand",
+     "r-shoulder",
+     "r-elbow",
+     "r-hand",
+     "l-upper-leg",
+     "l-knee",
+     "l-ankle",
+     "l-foot-2",
+     "r-upper-leg",
+     "r-knee",
+     "r-ankle",
+     "r-foot-2"
+    ]
+   },
+   "src_actions": [
+    "Bend",
+    "Greet",
+    "Inspect",
+    "Observe",
+    "Walk"
+   ],
+   "dst_armature_name": "Armature.001",
+   "walk_frame_range": [
+    0.0,
+    28.80000114440918
+   ],
+   "assigned_action": "Walk",
+   "bone_head_movement_m_f1_to_f15": {
+    "root": 0.009,
+    "pelvis": 0.009,
+    "spine-3": 0.014,
+    "spine-1": 0.015,
+    "neck": 0.0128,
+    "head": 0.0148,
+    "l-shoulder": 0.0285,
+    "l-elbow": 0.1213,
+    "l-hand": 0.2219,
+    "r-shoulder": 0.0284,
+    "r-elbow": 0.1213,
+    "r-hand": 0.2223,
+    "l-upper-leg": 0.0172,
+    "l-knee": 0.2234,
+    "l-ankle": 0.4557,
+    "l-foot-2": 0.4557,
+    "r-upper-leg": 0.0173,
+    "r-knee": 0.236,
+    "r-ankle": 0.4819,
+    "r-foot-2": 0.4819
+   },
+   "bones_moved_over_1cm": 18,
+   "exported": "/home/hatch/workspace/3d_animation/studio_v14/tests_asset/work/HUM_IND_031_with_001_walk.glb",
+   "export_bytes": 1418736,
+   "objects": 3,
+   "object_names": [
+    "Armature.001",
+    "Icosphere.001",
+    "Mesh_0.001"
+   ],
+   "meshes": 2,
+   "vertices": 14859,
+   "polygons": 29218,
+   "armatures": [
+    "Armature.001"
+   ],
+   "bones": {
+    "Armature.001": 20
+   },
+   "actions": [
+    "Bend",
+    "Bend.001",
+    "Greet",
+    "Greet.001",
+    "Inspect",
+    "Inspect.001",
+    "Observe",
+    "Observe.001",
+    "Walk",
+    "Walk.001"
+   ],
+   "materials": [
+    "Boot",
+    "Complexion",
+    "Complexion.001",
+    "Cotton",
+    "Fitted textile",
+    "Hair",
+    "Hair.001",
+    "Iris",
+    "Iris.001",
+    "Pupil",
+    "Pupil.001",
+    "Sclera",
+    "Sclera.001",
+    "Twill",
+    "Veshti",
+    "Woven border"
+   ],
+   "images": [
+    {
+     "name": "Image_0",
+     "size_px": [
+      96,
+      96
+     ],
+     "filepath": ""
+    },
+    {
+     "name": "Image_1",
+     "size_px": [
+      96,
+      96
+     ],
+     "filepath": ""
+    },
+    {
+     "name": "Image_2",
+     "size_px": [
+      96,
+      96
+     ],
+     "filepath": ""
+    },
+    {
+     "name": "Image_2.001",
+     "size_px": [
+      384,
+      256
+     ],
+     "filepath": ""
+    },
+    {
+     "name": "Image_3",
+     "size_px": [
+      128,
+      128
+     ],
+     "filepath": ""
+    },
+    {
+     "name": "Image_3.001",
+     "size_px": [
+      128,
+      128
+     ],
+     "filepath": ""
+    },
+    {
+     "name": "Image_4",
+     "size_px": [
+      128,
+      128
+     ],
+     "filepath": ""
+    },
+    {
+     "name": "Image_4.001",
+     "size_px": [
+      128,
+      128
+     ],
+     "filepath": ""
+    },
+    {
+     "name": "Image_5",
+     "size_px": [
+      128,
+      128
+     ],
+     "filepath": ""
+    },
+    {
+     "name": "Image_5.001",
+     "size_px": [
+      128,
+      128
+     ],
+     "filepath": ""
+    },
+    {
+     "name": "Image_6",
+     "size_px": [
+      128,
+      128
+     ],
+     "filepath": ""
+    },
+    {
+     "name": "Image_6.001",
+     "size_px": [
+      128,
+      128
+     ],
+     "filepath": ""
+    },
+    {
+     "name": "Image_7",
+     "size_px": [
+      128,
+      128
+     ],
+     "filepath": ""
+    },
+    {
+     "name": "Image_7.001",
+     "size_px": [
+      128,
+      128
+     ],
+     "filepath": ""
+    },
+    {
+     "name": "Image_8",
+     "size_px": [
+      128,
+      128
+     ],
+     "filepath": ""
+    },
+    {
+     "name": "Image_8.001",
+     "size_px": [
+      128,
+      128
+     ],
+     "filepath": ""
+    },
+    {
+     "name": "Image_9",
+     "size_px": [
+      128,
+      128
+     ],
+     "filepath": ""
+    },
+    {
+     "name": "Image_9.001",
+     "size_px": [
+      128,
+      128
+     ],
+     "filepath": ""
+    }
+   ],
+   "bbox_world": [
+    [
+     -0.9510578513145447,
+     -0.9999999403953552,
+     -1.0
+    ],
+    [
+     0.9510578513145447,
+     0.9999999403953552,
+     1.6903921365737915
+    ]
+   ],
+   "bbox_size": [
+    1.9021157026290894,
+    1.9999998807907104,
+    2.6903921365737915
+   ],
+   "ok": true
+  },
+  "retarget_reimported": {
+   "triangles": 29138,
+   "joints": [
+    20
+   ],
+   "animations": [
+    {
+     "name": "Bend",
+     "channels": 60,
+     "duration_s": 4.167
+    },
+    {
+     "name": "Bend.001",
+     "channels": 60,
+     "duration_s": 4.167
+    },
+    {
+     "name": "Greet",
+     "channels": 60,
+     "duration_s": 4.167
+    },
+    {
+     "name": "Greet.001",
+     "channels": 60,
+     "duration_s": 4.167
+    },
+    {
+     "name": "Inspect",
+     "channels": 60,
+     "duration_s": 4.167
+    },
+    {
+     "name": "Inspect.001",
+     "channels": 60,
+     "duration_s": 4.167
+    },
+    {
+     "name": "Observe",
+     "channels": 60,
+     "duration_s": 4
+    },
+    {
+     "name": "Observe.001",
+     "channels": 60,
+     "duration_s": 4
+    },
+    {
+     "name": "Walk",
+     "channels": 60,
+     "duration_s": 1.167
+    },
+    {
+     "name": "Walk.001",
+     "channels": 60,
+     "duration_s": 1.167
+    }
+   ]
+  }
+ },
+ "questions_1_20": [
+  {
+   "q": 1,
+   "question": "Search library index by category/keyword/ID?",
+   "classification": "VERIFIED_WORKING",
+   "evidence": "searches: {'by_id_camel': ['ANM_018_Camel'], 'keyword_persian_robe': ['CLO_039_Historical_Persian_robe'], 'category_historical_houses_top3': ['HSE_HIST_030_Terrace', 'HSE_HIST_028_Terrace', 'HSE_HIST_029_Terrace'], 'era_historical_kind_building_top3': ['HSE_HIST_030_Terrace', 'HSE_HIST_028_Terrace', 'HSE_HIST_029_Terrace'], 'era_modern_kind_vehicle_top3': ['VEH_048_Refrigerated', 'VEH_044_Parcel_van', 'VEH_042_Coach'], 'kind_animal_clip_walk_minbones16_top5': ['ANM_041_Crocodile', 'ANM_042_Alligator', 'ANM_020_Lion', 'ANM_044_Lizard', 'ANM_023_Cheetah'], 'kind_human_gender_female_top3': ['HUM_AME_017', 'HUM_IND_043', 'HUM_IND_031'], 'clothing_for_HUM_IND_013': ['CLO_001_Veshti', 'CLO_010_Traditional_kurta_set', 'CLO_009_Cotton_kurta', 'CLO_003_Traditional_dhoti', 'CLO_041_Medieval_civilian_clothing', 'CLO_042_Historical_merchant_clothing', 'CLO_039_Historical_Persian_robe', 'CLO_040_Historical_Persian_tunic', 'CLO_030_Doctor_clothing_set', 'CLO_031_Scientist_clothing_set', 'CLO_014_Salwar_kameez', 'CLO_032_Business_suit', 'CLO_028_Laboratory_coat', 'CLO_044_Outdoor_jacket', 'CLO_046_Raincoat', 'CLO_043_Winter_coat', 'CLO_027_Mechanic_coveralls', 'CLO_033_Formal_office_clothing', 'CLO_018_Casual_shirt', 'CLO_036_Historical_British_worker_shirt', 'CLO_019_Office_shirt', 'CLO_016_Tee', 'CLO_022_Trousers', 'CLO_020_Jeans', 'CLO_038_Historical_British_worker_trousers', 'CLO_049_Casual_shoes'], 'material_min_textures3_top3': ['MAT_001', 'MAT_002', 'MAT_003'], 'status_approved_background_count': 220}",
+   "limits": ""
+  },
+  {
+   "q": 2,
+   "question": "Filter historical vs modern?",
+   "classification": "WORKING_WITH_LIMITATIONS",
+   "evidence": "era searches: ['HSE_HIST_030_Terrace', 'HSE_HIST_028_Terrace', 'HSE_HIST_029_Terrace'] / ['VEH_048_Refrigerated', 'VEH_044_Parcel_van', 'VEH_042_Coach']",
+   "limits": "Index has no era field; keyword heuristic (era_of), neutral/unknown otherwise."
+  },
+  {
+   "q": 3,
+   "question": "Filter human/animal/clothing/building/material etc.?",
+   "classification": "VERIFIED_WORKING",
+   "evidence": "kind_of from path; animal/human/material searches returned results.",
+   "limits": ""
+  },
+  {
+   "q": 4,
+   "question": "Clothing compatibility by host?",
+   "classification": "WORKING_WITH_LIMITATIONS",
+   "evidence": "clothing_for HUM_IND_013 -> ['CLO_001_Veshti', 'CLO_010_Traditional_kurta_set', 'CLO_009_Cotton_kurta', 'CLO_003_Traditional_dhoti', 'CLO_041_Medieval_civilian_clothing', 'CLO_042_Historical_merchant_clothing', 'CLO_039_Historical_Persian_robe', 'CLO_040_Historical_Persian_tunic', 'CLO_030_Doctor_clothing_set', 'CLO_031_Scientist_clothing_set', 'CLO_014_Salwar_kameez', 'CLO_032_Business_suit', 'CLO_028_Laboratory_coat', 'CLO_044_Outdoor_jacket', 'CLO_046_Raincoat', 'CLO_043_Winter_coat', 'CLO_027_Mechanic_coveralls', 'CLO_033_Formal_office_clothing', 'CLO_018_Casual_shirt', 'CLO_036_Historical_British_worker_shirt', 'CLO_019_Office_shirt', 'CLO_016_Tee', 'CLO_022_Trousers', 'CLO_020_Jeans', 'CLO_038_Historical_British_worker_trousers', 'CLO_049_Casual_shoes']",
+   "limits": "Host-authored only; other-host fit on shared 20-joint skeleton NOT claimed, needs rendered fit check."
+  },
+  {
+   "q": 5,
+   "question": "Filter by rig (bones) / animation clip availability?",
+   "classification": "VERIFIED_WORKING",
+   "evidence": "animal Walk>=16 bones: ['ANM_041_Crocodile', 'ANM_042_Alligator', 'ANM_020_Lion', 'ANM_044_Lizard', 'ANM_023_Cheetah']",
+   "limits": ""
+  },
+  {
+   "q": 6,
+   "question": "Filter by material/texture count and quality status?",
+   "classification": "VERIFIED_WORKING",
+   "evidence": "material>=3 textures: ['MAT_001', 'MAT_002', 'MAT_003']; APPROVED_BACKGROUND count 220",
+   "limits": "Status is library claim, not our visual approval; zero HERO at pin."
+  },
+  {
+   "q": 7,
+   "question": "Script -> required-asset list (Yakhchal topics)?",
+   "classification": "WORKING_WITH_LIMITATIONS",
+   "evidence": "topics: ['yakhchal_dome', 'ice', 'desert_sand', 'water_pool_qanat', 'worker_human', 'persian_clothing', 'camel', 'palm_trees', 'village_houses', 'vessels', 'mud_brick', 'tools', 'night_sky']",
+   "limits": "Keyword topic map, curated known ids first; gaps flagged (tools, turban, dome, ice)."
+  },
+  {
+   "q": 8,
+   "question": "Download only required assets via pinned-SHA route, SHA-256 verified, no re-download of cached?",
+   "classification": "VERIFIED_WORKING",
+   "evidence": "[{'id': 'MEC_021_Spring', 'result': 'downloaded_sha_verified', 'path': '/home/hatch/workspace/3d_animation/studio_v14/asset_manager/cache/MEC_021_Spring.glb', 'bytes': 85056, 'sha256': 'c003bab81be4f8cdc5325e2536766c786e64b52699859b919374ac9faffda050', 'url': 'https://raw.githubusercontent.com/oddlyloopchannelofficial-max/3d_animation/ba902f3dacc5eeee704ff1f24d923262163a183d/3d%20designs/Mechanical%20Components/MEC_021_Spring.glb'}, {'id': 'ANM_018_Camel', 'result': 'already_cached_sha_verified', 'path': '/home/hatch/workspace/3d_animation/studio_v12/asset_import/imported_yakhchal/ANM_018_Camel.glb', 'bytes': 998300}]",
+   "limits": ""
+  },
+  {
+   "q": 9,
+   "question": "Cache registry + version/update detection vs index?",
+   "classification": "VERIFIED_WORKING",
+   "evidence": "{'cached_files': 34, 'states': {'up_to_date_at_pin': 33, 'UPDATE_AVAILABLE_OR_MISMATCH': 1}, 'non_up_to_date': {'BLD_021_Workshop.glb': {'id': 'BLD_021_Workshop', 'path': '/home/hatch/workspace/3d_animation/studio_v12/asset_import/imported/BLD_021_Workshop.glb', 'bytes': 236368, 'sha256': '1934bf6bf0f0af4056ca848a4c7fa48951216076d373509f2d245afd1910fffd', 'index_version': 9, 'state': 'UPDATE_AVAILABLE_OR_MISMATCH', 'source': 'library'}}}",
+   "limits": "Detects mismatch vs pinned index snapshot only; branch tip moves live, re-pin to check newer."
+  },
+  {
+   "q": 10,
+   "question": "Selection priority hero>manual>upgraded>improved>legal external>procedural encoded?",
+   "classification": "WORKING_WITH_LIMITATIONS",
+   "evidence": "selection_rank() tiers 1-6; all library picks tier>=3 in tests.",
+   "limits": "Tier 1 empty (zero hero approvals); manual tier only via manual_ids argument."
+  },
+  {
+   "q": 11,
+   "question": "Import GLB (native parse + renderer glb_loader_v3 + Blender)?",
+   "classification": "VERIFIED_WORKING",
+   "evidence": "roundtrip {'export_ok': True, 'export_bytes': 195648, 'export_objects': 3, 'export_meshes': 2, 'reimport_ok': True, 'reimport_objects': 4, 'reimport_meshes': 3, 'reimport_vertices': 2050, 'reimport_armatures': ['TestArmature'], 'reimport_bones': {'TestArmature': 2}, 'reimport_actions': ['TestWave'], 'reimport_materials': ['TestPBR'], 'reimport_images': [{'name': 'sand_texture', 'size_px': [512, 512], 'filepath': ''}], 'import_pipeline_ok': True, 'pipeline_triangles': 972, 'pipeline_missing_refs': []}; loader {'ok': True, 'clips': {'Observe': 4.0, 'Walk': 1.2, 'Greet': 4.2, 'Inspect': 4.2, 'Bend': 4.2}, 'materials': ['Cotton', 'Twill', 'Complexion', 'Hair', 'Sclera', 'Iris', 'Pupil', 'Fitted textile', 'Boot'], 'nodes': 21, 'pose_prims': 24, 'joints': 21, 'warnings': [], 'blob_reads': 1}",
+   "limits": ""
+  },
+  {
+   "q": 12,
+   "question": "Import GLTF with external buffer/texture refs?",
+   "classification": "VERIFIED_WORKING",
+   "evidence": "roundtrip {'export_ok': True, 'export_bytes': 5860, 'export_objects': 3, 'export_meshes': 2, 'reimport_ok': True, 'reimport_objects': 4, 'reimport_meshes': 3, 'reimport_vertices': 2050, 'reimport_armatures': ['TestArmature'], 'reimport_bones': {'TestArmature': 2}, 'reimport_actions': ['TestWave'], 'reimport_materials': ['TestPBR'], 'reimport_images': [{'name': 'sand_texture', 'size_px': [512, 512], 'filepath': '/home/hatch/workspace/3d_animation/studio_v14/tests_asset/work/sand_texture.png'}], 'import_pipeline_ok': True, 'pipeline_triangles': 972, 'pipeline_missing_refs': []}",
+   "limits": ""
+  },
+  {
+   "q": 13,
+   "question": "Import FBX / OBJ / .blend?",
+   "classification": "WORKING_WITH_LIMITATIONS",
+   "evidence": "fbx={'export_ok': True, 'export_bytes': 59084, 'export_objects': 3, 'export_meshes': 2, 'reimport_ok': True, 'reimport_objects': 3, 'reimport_meshes': 2, 'reimport_vertices': 490, 'reimport_armatures': ['TestArmature'], 'reimport_bones': {'TestArmature': 3}, 'reimport_actions': ['TestArmature|TestArmature|TestWave'], 'reimport_materials': ['TestPBR'], 'reimport_images': [{'name': 'sand_texture.png', 'size_px': [512, 512], 'filepath': '/home/hatch/workspace/3d_animation/studio_v14/tests_asset/work/sand_texture.png'}], 'import_pipeline_ok': True, 'pipeline_triangles': 518, 'pipeline_missing_refs': []} obj={'export_ok': True, 'export_bytes': 63681, 'export_objects': 3, 'export_meshes': 2, 'reimport_ok': True, 'reimport_objects': 2, 'reimport_meshes': 2, 'reimport_vertices': 490, 'reimport_armatures': [], 'reimport_bones': {}, 'reimport_actions': [], 'reimport_materials': ['TestPBR'], 'reimport_images': [{'name': 'sand_texture.png', 'size_px': [512, 512], 'filepath': '/home/hatch/workspace/3d_animation/studio_v14/tests_asset/work/sand_texture.png'}], 'import_pipeline_ok': True, 'pipeline_triangles': 518, 'pipeline_missing_refs': []} blend={'export_ok': True, 'export_bytes': 107932, 'export_objects': 3, 'export_meshes': 2, 'reimport_ok': True, 'reimport_objects': 3, 'reimport_meshes': 2, 'reimport_vertices': 490, 'reimport_armatures': ['TestArmature'], 'reimport_bones': {'TestArmature': 2}, 'reimport_actions': ['TestWave'], 'reimport_materials': ['TestPBR'], 'reimport_images': [{'name': 'sand_texture.png', 'size_px': [512, 512], 'filepath': '/home/hatch/workspace/3d_animation/studio_v14/tests_asset/work/sand_texture.png'}], 'import_pipeline_ok': True, 'pipeline_triangles': 518, 'pipeline_missing_refs': []}",
+   "limits": "Via Blender headless. OBJ round-trip loses armature/action entirely (format limit); FBX keeps armature+action but bone count changed 2->3 in test."
+  },
+  {
+   "q": 14,
+   "question": "Import USD / USDZ?",
+   "classification": "WORKING_WITH_LIMITATIONS",
+   "evidence": "usd={'export_ok': True, 'export_bytes': 40676, 'export_objects': 3, 'export_meshes': 2, 'reimport_ok': True, 'reimport_objects': 4, 'reimport_meshes': 2, 'reimport_vertices': 490, 'reimport_armatures': ['Armature'], 'reimport_bones': {'Armature': 2}, 'reimport_actions': [], 'reimport_materials': ['TestPBR'], 'reimport_images': [{'name': 'sand_texture.png', 'size_px': [512, 512], 'filepath': '/home/hatch/workspace/3d_animation/studio_v14/tests_asset/work/textures/sand_texture.png'}], 'import_pipeline_ok': True, 'pipeline_triangles': 518, 'pipeline_missing_refs': []} usdz={'export_ok': True, 'export_bytes': 162033, 'export_objects': 3, 'export_meshes': 2, 'reimport_ok': True, 'reimport_objects': 4, 'reimport_meshes': 2, 'reimport_vertices': 490, 'reimport_armatures': ['Armature'], 'reimport_bones': {'Armature': 2}, 'reimport_actions': [], 'reimport_materials': ['TestPBR'], 'reimport_images': [{'name': 'sand_texture.png', 'size_px': [512, 512], 'filepath': '/tmp/blender_Pc76Fl/usd_textures_tmp/sand_texture.png'}], 'import_pipeline_ok': True, 'pipeline_triangles': 518, 'pipeline_missing_refs': []}",
+   "limits": "Via Blender wm.usd_import/export; geometry/material/armature round-trip, but test action did NOT survive USD/USDZ round-trip (actions=[] on re-import)."
+  },
+  {
+   "q": 15,
+   "question": "ZIP package extraction + manual-upload intake (GLB, ZIP+textures)?",
+   "classification": "VERIFIED_WORKING",
+   "evidence": "zip intake [{'file': 'OBJ_033_Water_matka.glb', 'ok': True, 'triangles': 19872}, {'file': 'sand_texture.png', 'ok': True, 'triangles': 0}]; manual [{'file': 'OBJ_023_Moon_flask.glb', 'ok': True, 'triangles': 32832, 'materials': ['Thrown glaze', 'Slip']}]",
+   "limits": "Simulated with local files; zip-slip guard included. Real user upload path untested."
+  },
+  {
+   "q": 16,
+   "question": "PNG/JPG/PBR-pack/HDRI(HDR/EXR) presence + inspection?",
+   "classification": "WORKING_WITH_LIMITATIONS",
+   "evidence": "{'png': \"[{'name': 'sand_texture.png', 'dimensions_px': [512, 512], 'format': 'PNG'}]\", 'jpg': \"[{'name': 'sand_texture.jpg', 'dimensions_px': [512, 512], 'format': 'JPEG'}]\", 'jpg_bytes': '12508', 'blender_made_hdr_exr': \"{'mode': 'make_images', 'input': '/home/hatch/workspace/3d_animation/studio_v14/tests_asset/work', 'test_env.hdr': 142, 'test_env.exr': 2082, 'ok': True}\", 'test_env.hdr': \"{'pipeline': [{'name': 'test_env.hdr', 'dimensions_px': None, 'format': 'HDR(Radiance)'}], 'blender_load': {'mode': 'inspect', 'input': '/home/hatch/workspace/3d_animation/studio_v14/tests_asset/work/test_env.hdr', 'image': 'test_env.hdr', 'size_px': [16, 8], 'objects': 0, 'object_names': [], 'meshe\", 'test_env.exr': \"{'pipeline': [{'name': 'test_env.exr', 'dimensions_px': None, 'format': 'EXR'}], 'blender_load': {'mode': 'inspect', 'input': '/home/hatch/workspace/3d_animation/studio_v14/tests_asset/work/test_env.exr', 'image': 'test_env.exr', 'size_px': [16, 8], 'objects': 0, 'object_names': [], 'meshes': 0, 've\"}",
+   "limits": "Dims/format inspected; HDR/EXR created+loaded in Blender, not used as scene lighting here."
+  },
+  {
+   "q": 17,
+   "question": "14-step import pipeline (validate..register) with config JSON?",
+   "classification": "VERIFIED_WORKING",
+   "evidence": "import_asset() records all 14 steps; configs in importers/configs/, registry importers/import_registry.json.",
+   "limits": "Test-render hook is 160px Cycles-CPU 4spp still only (Workbench/EEVEE need absent libEGL); movement hook is channel/target check, not deformation proof."
+  },
+  {
+   "q": 18,
+   "question": "Geometry modification: scale/orientation correction, combine two assets?",
+   "classification": "WORKING_WITH_LIMITATIONS",
+   "evidence": "scale {'mode': 'transform', 'input': '/home/hatch/workspace/3d_animation/studio_v12/asset_import/imported_yakhchal/OBJ_033_Water_matka.glb', 'objects': 1, 'object_names': ['Mesh_0'], 'meshes': 1, 'vertices': 10585, 'polygons': 19872, 'armatures': [], 'bones': {}, 'actions': [], 'materials': ['Slip', 'Thrown glaze'], 'images': [{'name': 'Image_0', 'size_px': [192, 192], 'filepath': ''}], 'bbox_world': [[; combine {'mode': 'combine', 'input': '/home/hatch/workspace/3d_animation/studio_v12/asset_import/imported_yakhchal/OBJ_033_Water_matka.glb', 'objects': 2, 'object_names': ['Mesh_0', 'Mesh_0.001'], 'meshes': 2, 'vertices': 22836, 'polygons': 42816, 'armatures': [], 'bones': {}, 'actions': [], 'materials': ['Slip', 'Slip.001', 'Thrown glaze', 'Thrown glaze.001'], 'images': [{'name': 'Image_0', 'size_px': [1",
+   "limits": "Via Blender transform+GLB export; no mesh editing (sculpt/retopo/decimate) tested."
+  },
+  {
+   "q": 19,
+   "question": "Material/texture swap + missing-texture detection/repair?",
+   "classification": "WORKING_WITH_LIMITATIONS",
+   "evidence": "swap {'mode': 'swap_material', 'input': '/home/hatch/workspace/3d_animation/studio_v12/asset_import/imported_yakhchal/OBJ_033_Water_matka.glb', 'objects': 1, 'object_names': ['Mesh_0'], 'meshes': 1, 'vertices': 10585, 'polygons': 19872, 'armatures': [], 'bones': {}, 'actions': [], 'materials': ['Slip', '; missing {'detected_missing': {'ok': False, 'missing': ['textures/definitely_missing.png']}, 'repair': {'repairs': [{'missing': 'textures/definitely_missing.png', 'repaired_with': 'placeholder_4x4.png', 'method': 'generated_placeholder_FLAG_FOR_ARTIST'}], 'repaired_file': '/home/hatch/workspace/3d_animation/studio_v14/tests_asset/work/broken_missing_texture.repaired.gltf'}, 'after_repair_texture_refs': {'ok': True, 'missing': []}}",
+   "limits": "Whole-material swap only; placeholder repair flagged for artist, not a quality fix."
+  },
+  {
+   "q": 20,
+   "question": "Rig/animation inspect + human->human clip retarget (same 20-joint skeleton)?",
+   "classification": "WORKING_WITH_LIMITATIONS",
+   "evidence": "mapping 20/20 shared; blender retarget bones_moved=18; reimported {'triangles': 29138, 'joints': [20], 'animations': [{'name': 'Bend', 'channels': 60, 'duration_s': 4.167}, {'name': 'Bend.001', 'channels': 60, 'duration_s': 4.167}, {'name': 'Greet', 'channels': 60, 'duration_s': 4.167}, {'name': 'Greet.001', 'channels': 60, 'duration_s': 4.167}, {'name': 'Inspect', 'channels': 60, 'duration_s': 4.167}, {'name': 'Inspect.001', 'channels': 60, 'duration_s': 4.167}, {'name': 'Observe', 'channels': 60, 'duration_s': 4}, {'name': 'Observe.001', 'channels': 60, 'duration_s': 4}, {'name': 'Walk', 'channels': 60, 'duration_s': 1.167}, {'name': 'Walk.001', 'channels': 60, 'duration_s': 1.167}]}",
+   "limits": "Same-skeleton action assignment only; no IK/foot-lock/proportion retarget, no deformation quality proof without rendered preview. Camel (16 joints, different names) not retargetable from human clips."
+  }
+ ]
+}

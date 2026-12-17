@@ -1,0 +1,222 @@
+{
+ "file": "/home/hatch/workspace/3d_animation/studio_v14/tests_asset/work/broken_missing_texture.repaired.gltf",
+ "format": "GLTF",
+ "imported_utc": "2026-12-17T08:42:54.070125+00:00",
+ "steps": {
+  "validate": {
+   "ok": true,
+   "bytes": 6102,
+   "magic_hex": "7b0a2022"
+  },
+  "geometry_inspect": {
+   "ok": true,
+   "meshes": 2,
+   "vertices": 2008,
+   "triangles": 972
+  },
+  "texture_inspect": {
+   "ok": true,
+   "images": [
+    {
+     "name": "sand_texture",
+     "mimeType": "image/png",
+     "ref": "placeholder_4x4.png",
+     "dimensions_px": [
+      4,
+      4
+     ],
+     "format": "PNG"
+    }
+   ]
+  },
+  "material_inspect": {
+   "ok": true,
+   "materials": [
+    "TestPBR"
+   ],
+   "detail": [
+    {
+     "name": "TestPBR",
+     "alphaMode": "OPAQUE",
+     "doubleSided": true,
+     "has_basecolor_tex": true,
+     "metallic": 0,
+     "roughness": 0.44999998807907104
+    }
+   ]
+  },
+  "rig_inspect": {
+   "ok": true,
+   "skins": 1,
+   "joints_per_skin": [
+    2
+   ],
+   "joint_names": [
+    [
+     "root",
+     "spine"
+    ]
+   ]
+  },
+  "animation_inspect": {
+   "ok": true,
+   "animations": [
+    {
+     "name": "TestWave",
+     "channels": 6,
+     "duration_s": 0.5,
+     "target_nodes": [
+      "root",
+      "spine"
+     ]
+    }
+   ]
+  },
+  "scale_normalize": {
+   "ok": true,
+   "bbox_size_m_assumed": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "height_axis_y_m": 1.0,
+   "target_height_m": null,
+   "uniform_scale_to_target": null,
+   "unit_suspect": null
+  },
+  "orientation": {
+   "ok": true,
+   "assumed_up": "Y (glTF) / Z (Blender/FBX/USD import converts)",
+   "bbox_size": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "longest_axis": "X",
+   "ground_offset_min_y": -0.5,
+   "note": "forward axis cannot be proven from bbox alone; visual check required"
+  },
+  "bbox": {
+   "ok": true,
+   "bounds": [
+    [
+     -0.5,
+     -0.5,
+     -0.5
+    ],
+    [
+     0.5,
+     0.5,
+     0.5
+    ]
+   ],
+   "size": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "caveat": "bind-pose accessor bounds, node transforms ignored for GLB/GLTF"
+  },
+  "texture_refs": {
+   "ok": true,
+   "missing": []
+  },
+  "test_render_hook": {
+   "ok": null,
+   "status": "not_run (hook available; pass do_still=True for a 160px Workbench still)"
+  },
+  "movement_test_hook": {
+   "ok": true,
+   "status": "channel/target check only; deformation needs rendered preview",
+   "clips": [
+    {
+     "clip": "TestWave",
+     "duration_s": 0.5,
+     "channels": 6,
+     "targets_in_skin": 2,
+     "targets_total": 2
+    }
+   ]
+  },
+  "save_config": {
+   "ok": true,
+   "config": "/home/hatch/workspace/3d_animation/studio_v14/importers/configs/broken_missing_texture.repaired.import.json"
+  },
+  "register": {
+   "ok": true,
+   "registry": "/home/hatch/workspace/3d_animation/studio_v14/importers/import_registry.json",
+   "entries": 18
+  }
+ },
+ "bytes": 6102,
+ "sha256": "e115f85d0aa74d6ce44b19c69f4d0172e843dfcef8de45c3823e6d04f6971d00",
+ "info": {
+  "generator": "Khronos glTF Blender I/O v5.2.42",
+  "nodes": 5,
+  "meshes": 2,
+  "primitives": 2,
+  "vertices": 2008,
+  "triangles": 972,
+  "materials": [
+   "TestPBR"
+  ],
+  "material_detail": [
+   {
+    "name": "TestPBR",
+    "alphaMode": "OPAQUE",
+    "doubleSided": true,
+    "has_basecolor_tex": true,
+    "metallic": 0,
+    "roughness": 0.44999998807907104
+   }
+  ],
+  "textures": 1,
+  "images": [
+   {
+    "name": "sand_texture",
+    "mimeType": "image/png",
+    "ref": "placeholder_4x4.png",
+    "dimensions_px": [
+     4,
+     4
+    ],
+    "format": "PNG"
+   }
+  ],
+  "skins": 1,
+  "joints": [
+   [
+    "root",
+    "spine"
+   ]
+  ],
+  "animations": [
+   {
+    "name": "TestWave",
+    "channels": 6,
+    "duration_s": 0.5,
+    "target_nodes": [
+     "root",
+     "spine"
+    ]
+   }
+  ],
+  "bounds_bind_pose_node_transforms_ignored": [
+   [
+    -0.5,
+    -0.5,
+    -0.5
+   ],
+   [
+    0.5,
+    0.5,
+    0.5
+   ]
+  ],
+  "missing_texture_refs": [],
+  "missing_buffer_refs": [],
+  "extensions_used": []
+ },
+ "config_file": "/home/hatch/workspace/3d_animation/studio_v14/importers/configs/broken_missing_texture.repaired.import.json",
+ "ok": true
+}

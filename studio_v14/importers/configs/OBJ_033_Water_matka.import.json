@@ -1,0 +1,206 @@
+{
+ "file": "/home/hatch/workspace/3d_animation/studio_v12/asset_import/imported_yakhchal/OBJ_033_Water_matka.glb",
+ "format": "GLB",
+ "imported_utc": "2026-12-17T08:42:54.081272+00:00",
+ "steps": {
+  "validate": {
+   "ok": true,
+   "bytes": 508196,
+   "magic_hex": "676c5446"
+  },
+  "geometry_inspect": {
+   "ok": true,
+   "meshes": 1,
+   "vertices": 10585,
+   "triangles": 19872
+  },
+  "texture_inspect": {
+   "ok": true,
+   "images": [
+    {
+     "name": null,
+     "mimeType": "image/png",
+     "ref": "embedded(bufferView)",
+     "dimensions_px": [
+      192,
+      192
+     ],
+     "format": "PNG"
+    }
+   ]
+  },
+  "material_inspect": {
+   "ok": true,
+   "materials": [
+    "Thrown glaze",
+    "Slip"
+   ],
+   "detail": [
+    {
+     "name": "Thrown glaze",
+     "alphaMode": "OPAQUE",
+     "doubleSided": true,
+     "has_basecolor_tex": true,
+     "metallic": 0,
+     "roughness": 0.68
+    },
+    {
+     "name": "Slip",
+     "alphaMode": "OPAQUE",
+     "doubleSided": true,
+     "has_basecolor_tex": false,
+     "metallic": 0,
+     "roughness": 0.38
+    }
+   ]
+  },
+  "rig_inspect": {
+   "ok": true,
+   "skins": 0,
+   "joints_per_skin": [],
+   "joint_names": []
+  },
+  "animation_inspect": {
+   "ok": true,
+   "animations": []
+  },
+  "scale_normalize": {
+   "ok": true,
+   "bbox_size_m_assumed": [
+    0.2779645621776581,
+    0.2815000116825104,
+    0.2779645621776581
+   ],
+   "height_axis_y_m": 0.2815000116825104,
+   "target_height_m": 0.45,
+   "uniform_scale_to_target": 1.598579,
+   "unit_suspect": null
+  },
+  "orientation": {
+   "ok": true,
+   "assumed_up": "Y (glTF) / Z (Blender/FBX/USD import converts)",
+   "bbox_size": [
+    0.2779645621776581,
+    0.2815000116825104,
+    0.2779645621776581
+   ],
+   "longest_axis": "Y",
+   "ground_offset_min_y": 0.0,
+   "note": "forward axis cannot be proven from bbox alone; visual check required"
+  },
+  "bbox": {
+   "ok": true,
+   "bounds": [
+    [
+     -0.13898228108882904,
+     0.0,
+     -0.13898228108882904
+    ],
+    [
+     0.13898228108882904,
+     0.2815000116825104,
+     0.13898228108882904
+    ]
+   ],
+   "size": [
+    0.2779645621776581,
+    0.2815000116825104,
+    0.2779645621776581
+   ],
+   "caveat": "bind-pose accessor bounds, node transforms ignored for GLB/GLTF"
+  },
+  "texture_refs": {
+   "ok": true,
+   "missing": []
+  },
+  "test_render_hook": {
+   "ok": true,
+   "still": "/home/hatch/workspace/3d_animation/studio_v14/tests_asset/work/matka_still.png",
+   "still_bytes": 9321,
+   "engine": "CYCLES CPU 160x160 4spp (Workbench/EEVEE need absent libEGL)",
+   "error": null
+  },
+  "movement_test_hook": {
+   "ok": null,
+   "status": "channel/target check only; deformation needs rendered preview",
+   "clips": []
+  },
+  "save_config": {
+   "ok": true,
+   "config": "/home/hatch/workspace/3d_animation/studio_v14/importers/configs/OBJ_033_Water_matka.import.json"
+  },
+  "register": {
+   "ok": true,
+   "registry": "/home/hatch/workspace/3d_animation/studio_v14/importers/import_registry.json",
+   "entries": 18
+  }
+ },
+ "bytes": 508196,
+ "sha256": "1e35dbc22a5480e9500f70e0d171f87a20009489b16accfefb7a830f7612e5fe",
+ "info": {
+  "generator": "V8 Studio",
+  "nodes": 1,
+  "meshes": 1,
+  "primitives": 2,
+  "vertices": 10585,
+  "triangles": 19872,
+  "materials": [
+   "Thrown glaze",
+   "Slip"
+  ],
+  "material_detail": [
+   {
+    "name": "Thrown glaze",
+    "alphaMode": "OPAQUE",
+    "doubleSided": true,
+    "has_basecolor_tex": true,
+    "metallic": 0,
+    "roughness": 0.68
+   },
+   {
+    "name": "Slip",
+    "alphaMode": "OPAQUE",
+    "doubleSided": true,
+    "has_basecolor_tex": false,
+    "metallic": 0,
+    "roughness": 0.38
+   }
+  ],
+  "textures": 1,
+  "images": [
+   {
+    "name": null,
+    "mimeType": "image/png",
+    "ref": "embedded(bufferView)",
+    "dimensions_px": [
+     192,
+     192
+    ],
+    "format": "PNG"
+   }
+  ],
+  "skins": 0,
+  "joints": [],
+  "animations": [],
+  "bounds_bind_pose_node_transforms_ignored": [
+   [
+    -0.13898228108882904,
+    0.0,
+    -0.13898228108882904
+   ],
+   [
+    0.13898228108882904,
+    0.2815000116825104,
+    0.13898228108882904
+   ]
+  ],
+  "missing_texture_refs": [],
+  "missing_buffer_refs": [],
+  "extensions_used": [],
+  "glb_version": 2,
+  "declared_length": 508196,
+  "length_matches_file": true
+ },
+ "config_file": "/home/hatch/workspace/3d_animation/studio_v14/importers/configs/OBJ_033_Water_matka.import.json",
+ "ok": true
+}

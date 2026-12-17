@@ -1,0 +1,203 @@
+{
+ "file": "/home/hatch/workspace/3d_animation/studio_v14/tests_asset/work/intake_manual/OBJ_023_Moon_flask.glb",
+ "format": "GLB",
+ "imported_utc": "2026-12-17T08:42:35.077284+00:00",
+ "steps": {
+  "validate": {
+   "ok": true,
+   "bytes": 934484,
+   "magic_hex": "676c5446"
+  },
+  "geometry_inspect": {
+   "ok": true,
+   "meshes": 1,
+   "vertices": 17511,
+   "triangles": 32832
+  },
+  "texture_inspect": {
+   "ok": true,
+   "images": [
+    {
+     "name": null,
+     "mimeType": "image/png",
+     "ref": "embedded(bufferView)",
+     "dimensions_px": [
+      384,
+      384
+     ],
+     "format": "PNG"
+    }
+   ]
+  },
+  "material_inspect": {
+   "ok": true,
+   "materials": [
+    "Thrown glaze",
+    "Slip"
+   ],
+   "detail": [
+    {
+     "name": "Thrown glaze",
+     "alphaMode": "OPAQUE",
+     "doubleSided": true,
+     "has_basecolor_tex": true,
+     "metallic": 0,
+     "roughness": 0.29
+    },
+    {
+     "name": "Slip",
+     "alphaMode": "OPAQUE",
+     "doubleSided": true,
+     "has_basecolor_tex": false,
+     "metallic": 0,
+     "roughness": 0.38
+    }
+   ]
+  },
+  "rig_inspect": {
+   "ok": true,
+   "skins": 0,
+   "joints_per_skin": [],
+   "joint_names": []
+  },
+  "animation_inspect": {
+   "ok": true,
+   "animations": []
+  },
+  "scale_normalize": {
+   "ok": true,
+   "bbox_size_m_assumed": [
+    0.3083721399307251,
+    0.226500004529953,
+    0.2033943086862564
+   ],
+   "height_axis_y_m": 0.226500004529953,
+   "target_height_m": null,
+   "uniform_scale_to_target": null,
+   "unit_suspect": null
+  },
+  "orientation": {
+   "ok": true,
+   "assumed_up": "Y (glTF) / Z (Blender/FBX/USD import converts)",
+   "bbox_size": [
+    0.3083721399307251,
+    0.226500004529953,
+    0.2033943086862564
+   ],
+   "longest_axis": "X",
+   "ground_offset_min_y": 0.0,
+   "note": "forward axis cannot be proven from bbox alone; visual check required"
+  },
+  "bbox": {
+   "ok": true,
+   "bounds": [
+    [
+     -0.15418606996536255,
+     0.0,
+     -0.1016971543431282
+    ],
+    [
+     0.15418606996536255,
+     0.226500004529953,
+     0.1016971543431282
+    ]
+   ],
+   "size": [
+    0.3083721399307251,
+    0.226500004529953,
+    0.2033943086862564
+   ],
+   "caveat": "bind-pose accessor bounds, node transforms ignored for GLB/GLTF"
+  },
+  "texture_refs": {
+   "ok": true,
+   "missing": []
+  },
+  "test_render_hook": {
+   "ok": null,
+   "status": "not_run (hook available; pass do_still=True for a 160px Workbench still)"
+  },
+  "movement_test_hook": {
+   "ok": null,
+   "status": "channel/target check only; deformation needs rendered preview",
+   "clips": []
+  },
+  "save_config": {
+   "ok": true,
+   "config": "/home/hatch/workspace/3d_animation/studio_v14/importers/configs/OBJ_023_Moon_flask.import.json"
+  },
+  "register": {
+   "ok": true,
+   "registry": "/home/hatch/workspace/3d_animation/studio_v14/importers/import_registry.json",
+   "entries": 18
+  }
+ },
+ "bytes": 934484,
+ "sha256": "ee356f8a2be719d9e8cd82b4315ab46d9ee483eaa61ee8c956fe93d237b41ee6",
+ "info": {
+  "generator": "V8 Studio",
+  "nodes": 1,
+  "meshes": 1,
+  "primitives": 6,
+  "vertices": 17511,
+  "triangles": 32832,
+  "materials": [
+   "Thrown glaze",
+   "Slip"
+  ],
+  "material_detail": [
+   {
+    "name": "Thrown glaze",
+    "alphaMode": "OPAQUE",
+    "doubleSided": true,
+    "has_basecolor_tex": true,
+    "metallic": 0,
+    "roughness": 0.29
+   },
+   {
+    "name": "Slip",
+    "alphaMode": "OPAQUE",
+    "doubleSided": true,
+    "has_basecolor_tex": false,
+    "metallic": 0,
+    "roughness": 0.38
+   }
+  ],
+  "textures": 1,
+  "images": [
+   {
+    "name": null,
+    "mimeType": "image/png",
+    "ref": "embedded(bufferView)",
+    "dimensions_px": [
+     384,
+     384
+    ],
+    "format": "PNG"
+   }
+  ],
+  "skins": 0,
+  "joints": [],
+  "animations": [],
+  "bounds_bind_pose_node_transforms_ignored": [
+   [
+    -0.15418606996536255,
+    0.0,
+    -0.1016971543431282
+   ],
+   [
+    0.15418606996536255,
+    0.226500004529953,
+    0.1016971543431282
+   ]
+  ],
+  "missing_texture_refs": [],
+  "missing_buffer_refs": [],
+  "extensions_used": [],
+  "glb_version": 2,
+  "declared_length": 934484,
+  "length_matches_file": true
+ },
+ "config_file": "/home/hatch/workspace/3d_animation/studio_v14/importers/configs/OBJ_023_Moon_flask.import.json",
+ "ok": true
+}

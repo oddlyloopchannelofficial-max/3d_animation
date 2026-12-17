@@ -1,0 +1,112 @@
+{
+ "file": "/home/hatch/workspace/3d_animation/studio_v14/tests_asset/work/sand_texture.jpg",
+ "format": "JPG",
+ "imported_utc": "2026-12-17T08:42:35.287400+00:00",
+ "steps": {
+  "validate": {
+   "ok": true,
+   "bytes": 12508,
+   "magic_hex": "ffd8ffe0"
+  },
+  "geometry_inspect": {
+   "ok": true,
+   "meshes": 0,
+   "vertices": null,
+   "triangles": 0
+  },
+  "texture_inspect": {
+   "ok": true,
+   "images": [
+    {
+     "name": "sand_texture.jpg",
+     "dimensions_px": [
+      512,
+      512
+     ],
+     "format": "JPEG"
+    }
+   ]
+  },
+  "material_inspect": {
+   "ok": true,
+   "materials": [],
+   "detail": null
+  },
+  "rig_inspect": {
+   "ok": true,
+   "skins": null,
+   "joints_per_skin": [],
+   "joint_names": []
+  },
+  "animation_inspect": {
+   "ok": true,
+   "animations": []
+  },
+  "scale_normalize": {
+   "ok": true,
+   "bbox_size_m_assumed": null,
+   "height_axis_y_m": null,
+   "target_height_m": null,
+   "uniform_scale_to_target": null,
+   "unit_suspect": null
+  },
+  "orientation": {
+   "ok": true,
+   "assumed_up": "Y (glTF) / Z (Blender/FBX/USD import converts)",
+   "bbox_size": null,
+   "longest_axis": null,
+   "ground_offset_min_y": null,
+   "note": "forward axis cannot be proven from bbox alone; visual check required"
+  },
+  "bbox": {
+   "ok": false,
+   "bounds": null,
+   "size": null,
+   "caveat": "bind-pose accessor bounds, node transforms ignored for GLB/GLTF"
+  },
+  "texture_refs": {
+   "ok": true,
+   "missing": []
+  },
+  "test_render_hook": {
+   "ok": null,
+   "status": "not_run (hook available; pass do_still=True for a 160px Workbench still)"
+  },
+  "movement_test_hook": {
+   "ok": null,
+   "status": "channel/target check only; deformation needs rendered preview",
+   "clips": []
+  },
+  "save_config": {
+   "ok": true,
+   "config": "/home/hatch/workspace/3d_animation/studio_v14/importers/configs/sand_texture.import.json"
+  },
+  "register": {
+   "ok": true,
+   "registry": "/home/hatch/workspace/3d_animation/studio_v14/importers/import_registry.json",
+   "entries": 18
+  }
+ },
+ "bytes": 12508,
+ "sha256": "3e0a4bcc0893bf540e9f15fdbf2597eb7089f1ce07900860766f7d7711a70c56",
+ "info": {
+  "images": [
+   {
+    "name": "sand_texture.jpg",
+    "dimensions_px": [
+     512,
+     512
+    ],
+    "format": "JPEG"
+   }
+  ],
+  "meshes": 0,
+  "triangles": 0,
+  "joints": [],
+  "animations": [],
+  "materials": [],
+  "missing_texture_refs": []
+ },
+ "config_file": "/home/hatch/workspace/3d_animation/studio_v14/importers/configs/sand_texture.import.json",
+ "ok": true
+}

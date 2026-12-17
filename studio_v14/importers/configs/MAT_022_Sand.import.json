@@ -1,0 +1,197 @@
+{
+ "file": "/home/hatch/workspace/3d_animation/studio_v12/asset_import/imported_v13/MAT_022_Sand.zip",
+ "format": "ZIP",
+ "imported_utc": "2026-12-17T08:41:54.590793+00:00",
+ "steps": {
+  "validate": {
+   "ok": true,
+   "bytes": 287184,
+   "magic_hex": "504b0304",
+   "zip_testzip_bad_entry": null
+  },
+  "geometry_inspect": {
+   "ok": true,
+   "meshes": 0,
+   "vertices": null,
+   "triangles": 0
+  },
+  "texture_inspect": {
+   "ok": true,
+   "images": [
+    {
+     "name": "BaseColor.png",
+     "bytes": 120997,
+     "dimensions_px": [
+      512,
+      512
+     ],
+     "format": "PNG"
+    },
+    {
+     "name": "Normal.png",
+     "bytes": 95499,
+     "dimensions_px": [
+      512,
+      512
+     ],
+     "format": "PNG"
+    },
+    {
+     "name": "ORM.png",
+     "bytes": 70094,
+     "dimensions_px": [
+      512,
+      512
+     ],
+     "format": "PNG"
+    }
+   ]
+  },
+  "material_inspect": {
+   "ok": true,
+   "materials": [],
+   "detail": null
+  },
+  "rig_inspect": {
+   "ok": true,
+   "skins": null,
+   "joints_per_skin": [],
+   "joint_names": []
+  },
+  "animation_inspect": {
+   "ok": true,
+   "animations": []
+  },
+  "scale_normalize": {
+   "ok": true,
+   "bbox_size_m_assumed": null,
+   "height_axis_y_m": null,
+   "target_height_m": null,
+   "uniform_scale_to_target": null,
+   "unit_suspect": null
+  },
+  "orientation": {
+   "ok": true,
+   "assumed_up": "Y (glTF) / Z (Blender/FBX/USD import converts)",
+   "bbox_size": null,
+   "longest_axis": null,
+   "ground_offset_min_y": null,
+   "note": "forward axis cannot be proven from bbox alone; visual check required"
+  },
+  "bbox": {
+   "ok": false,
+   "bounds": null,
+   "size": null,
+   "caveat": "bind-pose accessor bounds, node transforms ignored for GLB/GLTF"
+  },
+  "texture_refs": {
+   "ok": true,
+   "missing": []
+  },
+  "test_render_hook": {
+   "ok": null,
+   "status": "not_run (hook available; pass do_still=True for a 160px Workbench still)"
+  },
+  "movement_test_hook": {
+   "ok": null,
+   "status": "channel/target check only; deformation needs rendered preview",
+   "clips": []
+  },
+  "save_config": {
+   "ok": true,
+   "config": "/home/hatch/workspace/3d_animation/studio_v14/importers/configs/MAT_022_Sand.import.json"
+  },
+  "register": {
+   "ok": true,
+   "registry": "/home/hatch/workspace/3d_animation/studio_v14/importers/import_registry.json",
+   "entries": 18
+  }
+ },
+ "bytes": 287184,
+ "sha256": "1f60359db5e01ea8935b036a29e75517f22b4b3a5e4c661597c0a70c1c94dd08",
+ "info": {
+  "zip_bad_entry": null,
+  "entries": [
+   {
+    "name": "BaseColor.png",
+    "bytes": 120997,
+    "dimensions_px": [
+     512,
+     512
+    ],
+    "format": "PNG"
+   },
+   {
+    "name": "Normal.png",
+    "bytes": 95499,
+    "dimensions_px": [
+     512,
+     512
+    ],
+    "format": "PNG"
+   },
+   {
+    "name": "ORM.png",
+    "bytes": 70094,
+    "dimensions_px": [
+     512,
+     512
+    ],
+    "format": "PNG"
+   },
+   {
+    "name": "surface.json",
+    "bytes": 184,
+    "dimensions_px": null,
+    "format": null
+   }
+  ],
+  "surface_json": {
+   "tile_metres": 1.0,
+   "base_color": "sRGB",
+   "normal": "linear OpenGL +Y",
+   "orm": "linear R cavity proxy, G roughness, B metallic",
+   "muse_fallback": {
+    "roughness": 0.8401,
+    "metallic": 0
+   }
+  },
+  "meshes": 0,
+  "triangles": 0,
+  "images": [
+   {
+    "name": "BaseColor.png",
+    "bytes": 120997,
+    "dimensions_px": [
+     512,
+     512
+    ],
+    "format": "PNG"
+   },
+   {
+    "name": "Normal.png",
+    "bytes": 95499,
+    "dimensions_px": [
+     512,
+     512
+    ],
+    "format": "PNG"
+   },
+   {
+    "name": "ORM.png",
+    "bytes": 70094,
+    "dimensions_px": [
+     512,
+     512
+    ],
+    "format": "PNG"
+   }
+  ],
+  "joints": [],
+  "animations": [],
+  "materials": [],
+  "missing_texture_refs": []
+ },
+ "config_file": "/home/hatch/workspace/3d_animation/studio_v14/importers/configs/MAT_022_Sand.import.json",
+ "ok": true
+}

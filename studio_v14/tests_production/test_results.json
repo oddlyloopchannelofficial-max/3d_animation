@@ -1,0 +1,267 @@
+{
+ "test19": {
+  "synthetic_known_boundaries": {
+   "known": [
+    [
+     0.5,
+     2.5
+    ],
+    [
+     3.2,
+     5.0
+    ],
+    [
+     5.8,
+     8.8
+    ],
+    [
+     9.5,
+     11.0
+    ],
+    [
+     11.8,
+     14.8
+    ]
+   ],
+   "detected": [
+    [
+     0.5,
+     2.5
+    ],
+    [
+     3.2,
+     5.0
+    ],
+    [
+     5.8,
+     8.8
+    ],
+    [
+     9.5,
+     11.0
+    ],
+    [
+     11.8,
+     14.8
+    ]
+   ],
+   "max_boundary_error_s": 0.0,
+   "mean_boundary_error_s": 0.0,
+   "alignment_method": "direct_1to1",
+   "shots": 5,
+   "pass": true
+  },
+  "over_target": {
+   "audio_s": 15.3,
+   "target_s": 10,
+   "over_by_s": 5.3,
+   "fits": false,
+   "suggestions": [
+    "Audio is 5.3s over the 10s target. Speed/pitch will NOT be altered.",
+    "Option A: trim/condense the script and re-record the longest lines.",
+    "Option B: extend the video target to 16s (918 frames at 60fps) and re-plan shots.",
+    "Option C: split into two parts at a sentence boundary.",
+    "Option D: tighten pauses in CapCut editing (user-side), then re-run sync."
+   ],
+   "speed_pitch_altered": false,
+   "pass": true
+  },
+  "real_voice_excerpt": {
+   "file": "Video_Project_6__5__0_2efh.m4a",
+   "full_duration_s": 1020.288,
+   "analysed_window_s": [
+    30,
+    90
+   ],
+   "segments_found": 13,
+   "voiced_fraction": 0.584,
+   "first_segments": [
+    {
+     "start": 30.0,
+     "end": 31.36
+    },
+    {
+     "start": 32.52,
+     "end": 36.56
+    },
+    {
+     "start": 37.0,
+     "end": 39.78
+    },
+    {
+     "start": 40.96,
+     "end": 44.28
+    },
+    {
+     "start": 45.34,
+     "end": 47.92
+    }
+   ],
+   "pass": true
+  },
+  "tamil_yakhchal_11line": {
+   "lines_parsed": 11,
+   "sentences": 11,
+   "shots": 11,
+   "method": "direct_1to1",
+   "total_s": 60.0,
+   "cues_in_bounds": true,
+   "tamil_unicode_preserved": true,
+   "pass": true
+  },
+  "srt_roundtrip": {
+   "tamil_entries": 11,
+   "english_entries": 5,
+   "problems": [],
+   "roundtrip_exact": true,
+   "pass": true
+  },
+  "burned_in": {
+   "style_scaled": {
+    "FontName": "Noto Sans Tamil",
+    "FontSize": 18,
+    "PrimaryColour": "&H00FFFFFF",
+    "OutlineColour": "&H00000000",
+    "BackColour": "&H80000000",
+    "BorderStyle": 3,
+    "Outline": 1,
+    "Shadow": 0,
+    "Alignment": 2,
+    "MarginL": 20,
+    "MarginR": 20,
+    "MarginV": 47,
+    "Bold": 1
+   },
+   "output": "test19_burned.mp4",
+   "width": 360,
+   "height": 640,
+   "duration_s": 3.0,
+   "frame_differs_from_plain": true,
+   "plain_png_bytes": 2034,
+   "burned_png_bytes": 24040,
+   "note": "pixel-difference proves libass rendered; Tamil shaping needs visual check before production (sidecar SRT is authoritative)",
+   "pass": true,
+   "visual_inspection": "Frame extracted and inspected 2026-12-17: Tamil 'பனிக்கட்டி உருவாகிறது' shaped/rendered correctly with English below, bottom-centre boxed style; libass re-wrapped to 4 lines at test size -> use <=22 chars/line for burn-in."
+  },
+  "pass": true
+ },
+ "test20": {
+  "total_frames": 120,
+  "fps": 12,
+  "segment_frames": 30,
+  "initial_rendered": 120,
+  "damage": {
+   "deleted": "35-44,119",
+   "truncated": 70,
+   "byte_flip_same_size": 5
+  },
+  "scan_missing": [
+   35,
+   36,
+   37,
+   38,
+   39,
+   40,
+   41,
+   42,
+   43,
+   44,
+   119
+  ],
+  "scan_corrupt": [
+   5,
+   70
+  ],
+  "resume_plan_exact": true,
+  "resume_by_segment": {
+   "0": [
+    5
+   ],
+   "1": [
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44
+   ],
+   "2": [
+    70
+   ],
+   "3": [
+    119
+   ]
+  },
+  "resume_rendered_count": 13,
+  "valid_frames_untouched": true,
+  "restored_frames_identical": true,
+  "config_hash_guard_refuses_mismatch": true,
+  "assemble": {
+   "output": "/home/hatch/workspace/3d_animation/studio_v14/tests_production/artifacts/test20_assembled.mp4",
+   "width": 128,
+   "height": 228,
+   "frames": 120,
+   "duration_s": 10.0,
+   "expected_frames": 120,
+   "expected_duration_s": 10.0,
+   "verified": true
+  },
+  "pass": true
+ },
+ "pass": true,
+ "q49_60_classifications": {
+  "_note": "Q49-60 question text was not supplied to workstream C; topics below are the rendering/production scope items from the task brief, numbered for parent remapping. Classifications are evidence-based.",
+  "Q49_voiceover_duration_and_phrase_segmentation": {
+   "status": "PASS",
+   "evidence": "TEST19 synthetic 0.000s max boundary error; real 1020.288s voice excerpt 13 segments/60s"
+  },
+  "Q50_transcript_alignment_tamil_english": {
+   "status": "PASS_WITH_LIMITS",
+   "evidence": "Tamil 11-line + English 5-sentence aligned; word cues proportional estimates, no ASR"
+  },
+  "Q51_over_target_handling_no_speed_pitch_change": {
+   "status": "PASS",
+   "evidence": "15.3s vs 10s flagged +4 options; speed_pitch_altered=false"
+  },
+  "Q52_captions_srt_tamil_english": {
+   "status": "PASS",
+   "evidence": "SRT round-trip exact, Tamil 11 + English 5, validation clean"
+  },
+  "Q53_burned_in_captions_mobile_safe_margins": {
+   "status": "PASS_WITH_LIMITS",
+   "evidence": "libass burn-in frame visually inspected, Tamil shaping correct; <=22 chars/line needed; sidecar SRT authoritative"
+  },
+  "Q54_render_interruption_recovery": {
+   "status": "PASS",
+   "evidence": "TEST20 exact 13-frame resume; V11 real precedent frame 3300/3600 resumed, ffprobe verified"
+  },
+  "Q55_corrupt_frame_detection": {
+   "status": "PASS",
+   "evidence": "truncated + same-size byte-flip both caught (PNG IEND + sha256)"
+  },
+  "Q56_config_camera_timing_integrity": {
+   "status": "PASS",
+   "evidence": "config-hash mismatch refuses resume (TEST20)"
+  },
+  "Q57_segment_rendering_and_assembly_verification": {
+   "status": "PASS",
+   "evidence": "TEST20 assemble ffprobe 120f/10.000s verified; V11 12x300 segments"
+  },
+  "Q58_performance_60s_render_estimate": {
+   "status": "PASS_WITH_LIMITS",
+   "evidence": "measured 0.64-2.04 s/f; planning range ~65-105min render labelled estimate; no V14 full-scene bench yet"
+  },
+  "Q59_two_hour_production_target": {
+   "status": "AT_RISK",
+   "evidence": "needs <=1.50 s/f avg with 30min non-render; sustained hero/DOF (2.038) or contention or SS1.25 breaks it"
+  },
+  "Q60_production_workflow_and_documentation": {
+   "status": "PASS",
+   "evidence": "17-step workflow + sync/recovery/limitations/README docs written; audio reconciliation documented"
+  }
+ }
+}

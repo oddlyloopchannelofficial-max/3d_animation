@@ -1,0 +1,106 @@
+{
+ "file": "/home/hatch/workspace/3d_animation/studio_v14/tests_asset/work/test_env.exr",
+ "format": "EXR",
+ "imported_utc": "2026-12-17T08:42:40.210342+00:00",
+ "steps": {
+  "validate": {
+   "ok": true,
+   "bytes": 2082,
+   "magic_hex": "762f3101"
+  },
+  "geometry_inspect": {
+   "ok": true,
+   "meshes": 0,
+   "vertices": null,
+   "triangles": 0
+  },
+  "texture_inspect": {
+   "ok": true,
+   "images": [
+    {
+     "name": "test_env.exr",
+     "dimensions_px": null,
+     "format": "EXR"
+    }
+   ]
+  },
+  "material_inspect": {
+   "ok": true,
+   "materials": [],
+   "detail": null
+  },
+  "rig_inspect": {
+   "ok": true,
+   "skins": null,
+   "joints_per_skin": [],
+   "joint_names": []
+  },
+  "animation_inspect": {
+   "ok": true,
+   "animations": []
+  },
+  "scale_normalize": {
+   "ok": true,
+   "bbox_size_m_assumed": null,
+   "height_axis_y_m": null,
+   "target_height_m": null,
+   "uniform_scale_to_target": null,
+   "unit_suspect": null
+  },
+  "orientation": {
+   "ok": true,
+   "assumed_up": "Y (glTF) / Z (Blender/FBX/USD import converts)",
+   "bbox_size": null,
+   "longest_axis": null,
+   "ground_offset_min_y": null,
+   "note": "forward axis cannot be proven from bbox alone; visual check required"
+  },
+  "bbox": {
+   "ok": false,
+   "bounds": null,
+   "size": null,
+   "caveat": "bind-pose accessor bounds, node transforms ignored for GLB/GLTF"
+  },
+  "texture_refs": {
+   "ok": true,
+   "missing": []
+  },
+  "test_render_hook": {
+   "ok": null,
+   "status": "not_run (hook available; pass do_still=True for a 160px Workbench still)"
+  },
+  "movement_test_hook": {
+   "ok": null,
+   "status": "channel/target check only; deformation needs rendered preview",
+   "clips": []
+  },
+  "save_config": {
+   "ok": true,
+   "config": "/home/hatch/workspace/3d_animation/studio_v14/importers/configs/test_env.import.json"
+  },
+  "register": {
+   "ok": true,
+   "registry": "/home/hatch/workspace/3d_animation/studio_v14/importers/import_registry.json",
+   "entries": 18
+  }
+ },
+ "bytes": 2082,
+ "sha256": "cec0df142a37de4ed81510c9c294dd5c8da937a3ba87a2b3df7b2511ae81601e",
+ "info": {
+  "images": [
+   {
+    "name": "test_env.exr",
+    "dimensions_px": null,
+    "format": "EXR"
+   }
+  ],
+  "meshes": 0,
+  "triangles": 0,
+  "joints": [],
+  "animations": [],
+  "materials": [],
+  "missing_texture_refs": []
+ },
+ "config_file": "/home/hatch/workspace/3d_animation/studio_v14/importers/configs/test_env.import.json",
+ "ok": true
+}
