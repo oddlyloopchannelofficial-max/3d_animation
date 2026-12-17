@@ -9,3 +9,9 @@ Stages 1 and 2 count 750 indexed paths in Git. Stage 4 has no full motion or fit
 Batch 128 requires rework. Added current-aligned seabed ripples. Review sediment scale. See the [surface report](Quality%20Reports/V10_128.json). Verify HUM_AME_001 SHA-256 and inspect the Inspect clip for planted-foot displacement. Preserve Walk, Observe, Greet and Bend. Review rendered motion before approval.
 
 Batch 129 starts with HUM_AME_001. Full animation passes for humans, animals, birds, mechanics and outfits remain 0 each. Demo 0/3600 frames. Use git rev-parse HEAD for checkpoint SHA and verify against origin. Recovery counts and tools are in Quality Reports/resume.json under 3d designs.
+
+### Stage 3 checkpoint
+
+Batch 128 asset commit `f598c5811019ccd6fc22e8c5aa405589db10d21b` has 700/700 initial upgrades and 50 indexed material packs. The 240 GLBs revised in Batches 81–128 have individual metrics, Blender previews and a cross-check in 3d designs/Quality Reports/V14_initial.json. The previous 460 initial upgrades retain their recorded evidence. All Hero, motion, fit, material and Muse approvals remain pending. Runtime access is unverified. Stage 8 has 0/3600 frames. No overall production approval.
+
+Stage 4 starts at HUM_AME_001, Inspect. Verify the stored SHA-256 and measure both feet through the clip. Compare synchronized rendered samples. Preserve other clips. Review every listed rework item before Hero approval. The catalogue is pinned to the asset commit above.
