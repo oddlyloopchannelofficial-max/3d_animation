@@ -306,3 +306,7 @@ Batch 114 starts with PLT_026_Meadow. Full animation passes for humans, animals,
 - V10 batch 114 · PLT_026_Meadow through PLT_030_Meadow · 630/700 initial. Next PLT_031_Sunflower. See 3d designs/Quality Reports/V10_114.json. No new approvals.
 
 Batch 115 starts with PLT_031_Sunflower. Full animation passes for humans, animals, birds, mechanics and outfits remain 0 each. Demo 0/3600 frames. Use git rev-parse HEAD for checkpoint SHA and verify against origin. Recovery counts and tools are in Quality Reports/resume.json under 3d designs.
+
+- V10 batch 115 · PLT_031_Sunflower through PLT_035_Sunflower · 635/700 initial. Next PLT_036_Hosta. See 3d designs/Quality Reports/V10_115.json. No new approvals.
+
+Batch 116 starts with PLT_036_Hosta. Full animation passes for humans, animals, birds, mechanics and outfits remain 0 each. Demo 0/3600 frames. Use git rev-parse HEAD for checkpoint SHA and verify against origin. Recovery counts and tools are in Quality Reports/resume.json under 3d designs.
