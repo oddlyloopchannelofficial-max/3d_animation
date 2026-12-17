@@ -114,3 +114,5 @@ Initial revisions do not confer approval. After revisions, review all 750 includ
 - V10 batch 59 · OBJ_001_Espresso through OBJ_005_Tankard · 358/700 initial. Next OBJ_006_Soup_crock. See 3d designs/Quality Reports/V10_59.json. No new approvals.
 
 - V10 batch 60 · OBJ_006_Soup_crock through OBJ_010_Noodle_bowl · 363/700 initial. Next OBJ_011_Salad_bowl. See 3d designs/Quality Reports/V10_60.json. No new approvals.
+
+- V10 batch 61 · OBJ_011_Salad_bowl through OBJ_015_Tea_saucer · 368/700 initial. Next OBJ_016_Dinner_plate. See 3d designs/Quality Reports/V10_61.json. No new approvals.
