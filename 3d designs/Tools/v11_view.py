@@ -7,7 +7,14 @@ for pattern in sys.argv[sys.argv.index('--')+1:]:
   b.ops.wm.read_factory_settings(use_empty=True)
   b.ops.import_scene.gltf(filepath=os.path.abspath(p))
   s=b.context.scene
-  pts=[o.matrix_world@Vector(c) for o in s.objects if o.type=='MESH' for c in o.bound_box]
+  deps=b.context.evaluated_depsgraph_get()
+  pts=[]
+  for obj in s.objects:
+   if obj.type!='MESH':continue
+   if any(o.type=='ARMATURE' for o in s.objects) and not any(m.type=='ARMATURE' for m in obj.modifiers):continue
+   ev=obj.evaluated_get(deps)
+   pts.extend(ev.matrix_world@v.co for v in ev.data.vertices)
+  assert pts
   lo=Vector(map(min,zip(*pts)));hi=Vector(map(max,zip(*pts)));center=(hi+lo)*.5
   scale=max(hi-lo)
   b.ops.object.camera_add(location=center+Vector((1,-2,1.04))*scale)

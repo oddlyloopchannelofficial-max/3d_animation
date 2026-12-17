@@ -242,3 +242,7 @@ Batch 98 starts with HSE_MOD_046_Homestead. Full animation passes for humans, an
 - V10 batch 98 · HSE_MOD_046_Homestead through HSE_MOD_050_Homestead · 550/700 initial. Next MEC_001_Gear. See 3d designs/Quality Reports/V10_98.json. No new approvals.
 
 Batch 99 starts with MEC_001_Gear. Full animation passes for humans, animals, birds, mechanics and outfits remain 0 each. Demo 0/3600 frames. Use git rev-parse HEAD for checkpoint SHA and verify against origin. Recovery counts and tools are in Quality Reports/resume.json under 3d designs.
+
+- V10 batch 99 · MEC_001_Gear through MEC_005_Gear · 555/700 initial. Next MEC_006_Bearing. See 3d designs/Quality Reports/V10_99.json. No new approvals.
+
+Batch 100 starts with MEC_006_Bearing. Full animation passes for humans, animals, birds, mechanics and outfits remain 0 each. Demo 0/3600 frames. Use git rev-parse HEAD for checkpoint SHA and verify against origin. Recovery counts and tools are in Quality Reports/resume.json under 3d designs.
