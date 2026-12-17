@@ -108,3 +108,5 @@ Initial revisions do not confer approval. After revisions, review all 750 includ
 - V10 batch 56 · FUR_036_Media_console through FUR_040_Three_seater · 343/700 initial. Next FUR_041_Sectional. See 3d designs/Quality Reports/V10_56.json. No new approvals.
 
 - V10 batch 57 · FUR_041_Sectional through FUR_045_Single · 348/700 initial. Next FUR_046_Double. See 3d designs/Quality Reports/V10_57.json. No new approvals.
+
+- V10 batch 58 · FUR_046_Double through FUR_050_Shelf_desk · 353/700 initial. Next OBJ_001_Espresso. See 3d designs/Quality Reports/V10_58.json. No new approvals.
