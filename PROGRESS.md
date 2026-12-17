@@ -206,3 +206,7 @@ Batch 89 starts with HSE_MOD_001_Veranda. Full animation passes for humans, anim
 - V10 batch 89 · HSE_MOD_001_Veranda through HSE_MOD_005_Veranda · 505/700 initial. Next HSE_MOD_006_Terrace. See 3d designs/Quality Reports/V10_89.json. No new approvals.
 
 Batch 90 starts with HSE_MOD_006_Terrace. Full animation passes for humans, animals, birds, mechanics and outfits remain 0 each. Demo 0/3600 frames. Use git rev-parse HEAD for checkpoint SHA and verify against origin. Recovery counts and tools are in Quality Reports/resume.json under 3d designs.
+
+- V10 batch 90 · HSE_MOD_006_Terrace through HSE_MOD_010_Terrace · 510/700 initial. Next HSE_MOD_011_Gabled. See 3d designs/Quality Reports/V10_90.json. No new approvals.
+
+Batch 91 starts with HSE_MOD_011_Gabled. Full animation passes for humans, animals, birds, mechanics and outfits remain 0 each. Demo 0/3600 frames. Use git rev-parse HEAD for checkpoint SHA and verify against origin. Recovery counts and tools are in Quality Reports/resume.json under 3d designs.
