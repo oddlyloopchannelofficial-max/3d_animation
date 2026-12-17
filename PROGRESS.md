@@ -342,3 +342,7 @@ Batch 123 starts with TER_021_Coast. Full animation passes for humans, animals, 
 - V10 batch 123 · TER_021_Coast through TER_025_Coast · 675/700 initial. Next TER_026_Highlands. See 3d designs/Quality Reports/V10_123.json. No new approvals.
 
 Batch 124 starts with TER_026_Highlands. Full animation passes for humans, animals, birds, mechanics and outfits remain 0 each. Demo 0/3600 frames. Use git rev-parse HEAD for checkpoint SHA and verify against origin. Recovery counts and tools are in Quality Reports/resume.json under 3d designs.
+
+- V10 batch 124 · TER_026_Highlands through TER_030_Highlands · 680/700 initial. Next TER_031_River. See 3d designs/Quality Reports/V10_124.json. No new approvals.
+
+Batch 125 starts with TER_031_River. Full animation passes for humans, animals, birds, mechanics and outfits remain 0 each. Demo 0/3600 frames. Use git rev-parse HEAD for checkpoint SHA and verify against origin. Recovery counts and tools are in Quality Reports/resume.json under 3d designs.
