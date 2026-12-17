@@ -370,3 +370,5 @@ Batch 128 asset commit `f598c5811019ccd6fc22e8c5aa405589db10d21b` has 700/700 in
 Stage 4 starts at HUM_AME_001, Inspect. Verify the stored SHA-256 and measure both feet through the clip. Compare synchronized rendered samples. Preserve other clips. Review every listed rework item before Hero approval. The catalogue is pinned to the asset commit above.
 
 Batch 129 · Inspect sole correction for HUM_AME_001 through HUM_AME_005, 5/100. Next HUM_AME_006. See 3d designs/Quality Reports/V14_129.json. Full motion approvals remain pending.
+
+Batch 130 · Inspect sole correction for HUM_AME_006 through HUM_AME_010, 10/100. Next HUM_AME_011. See 3d designs/Quality Reports/V14_130.json. Full motion approvals remain pending.
