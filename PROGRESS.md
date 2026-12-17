@@ -234,3 +234,7 @@ Batch 96 starts with HSE_MOD_036_Apartment. Full animation passes for humans, an
 - V10 batch 96 · HSE_MOD_036_Apartment through HSE_MOD_040_Apartment · 540/700 initial. Next HSE_MOD_041_Courtyard. See 3d designs/Quality Reports/V10_96.json. No new approvals.
 
 Batch 97 starts with HSE_MOD_041_Courtyard. Full animation passes for humans, animals, birds, mechanics and outfits remain 0 each. Demo 0/3600 frames. Use git rev-parse HEAD for checkpoint SHA and verify against origin. Recovery counts and tools are in Quality Reports/resume.json under 3d designs.
+
+- V10 batch 97 · HSE_MOD_041_Courtyard through HSE_MOD_045_Courtyard · 545/700 initial. Next HSE_MOD_046_Homestead. See 3d designs/Quality Reports/V10_97.json. No new approvals.
+
+Batch 98 starts with HSE_MOD_046_Homestead. Full animation passes for humans, animals, birds, mechanics and outfits remain 0 each. Demo 0/3600 frames. Use git rev-parse HEAD for checkpoint SHA and verify against origin. Recovery counts and tools are in Quality Reports/resume.json under 3d designs.
