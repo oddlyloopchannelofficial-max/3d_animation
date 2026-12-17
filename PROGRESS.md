@@ -214,3 +214,7 @@ Batch 91 starts with HSE_MOD_011_Gabled. Full animation passes for humans, anima
 - V10 batch 91 · HSE_MOD_011_Gabled through HSE_MOD_015_Gabled · 515/700 initial. Next HSE_MOD_016_Townhouse. See 3d designs/Quality Reports/V10_91.json. No new approvals.
 
 Batch 92 starts with HSE_MOD_016_Townhouse. Full animation passes for humans, animals, birds, mechanics and outfits remain 0 each. Demo 0/3600 frames. Use git rev-parse HEAD for checkpoint SHA and verify against origin. Recovery counts and tools are in Quality Reports/resume.json under 3d designs.
+
+- V10 batch 92 · HSE_MOD_016_Townhouse through HSE_MOD_020_Townhouse · 520/700 initial. Next HSE_MOD_021_Ranch. See 3d designs/Quality Reports/V10_92.json. No new approvals.
+
+Batch 93 starts with HSE_MOD_021_Ranch. Full animation passes for humans, animals, birds, mechanics and outfits remain 0 each. Demo 0/3600 frames. Use git rev-parse HEAD for checkpoint SHA and verify against origin. Recovery counts and tools are in Quality Reports/resume.json under 3d designs.
