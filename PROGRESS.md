@@ -382,3 +382,5 @@ Batch 133 · Inspect sole correction for HUM_AME_021 through HUM_AME_025, 25/100
 Batch 134 · Inspect sole correction for HUM_AME_026 through HUM_AME_030, 30/100. Next HUM_AME_031. See 3d designs/Quality Reports/V14_134.json. Full motion approvals remain pending.
 
 Batch 135 · Inspect sole correction for HUM_AME_031 through HUM_AME_035, 35/100. Next HUM_AME_036. See 3d designs/Quality Reports/V14_135.json. Full motion approvals remain pending.
+
+Batch 136 · Inspect sole correction for HUM_AME_036 through HUM_AME_040, 40/100. Next HUM_AME_041. See 3d designs/Quality Reports/V14_136.json. Full motion approvals remain pending.
