@@ -334,3 +334,7 @@ Batch 121 starts with TER_011_Caldera. Full animation passes for humans, animals
 - V10 batch 121 · TER_011_Caldera through TER_015_Caldera · 665/700 initial. Next TER_016_Dunes. See 3d designs/Quality Reports/V10_121.json. No new approvals.
 
 Batch 122 starts with TER_016_Dunes. Full animation passes for humans, animals, birds, mechanics and outfits remain 0 each. Demo 0/3600 frames. Use git rev-parse HEAD for checkpoint SHA and verify against origin. Recovery counts and tools are in Quality Reports/resume.json under 3d designs.
+
+- V10 batch 122 · TER_016_Dunes through TER_020_Dunes · 670/700 initial. Next TER_021_Coast. See 3d designs/Quality Reports/V10_122.json. No new approvals.
+
+Batch 123 starts with TER_021_Coast. Full animation passes for humans, animals, birds, mechanics and outfits remain 0 each. Demo 0/3600 frames. Use git rev-parse HEAD for checkpoint SHA and verify against origin. Recovery counts and tools are in Quality Reports/resume.json under 3d designs.
