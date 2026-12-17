@@ -126,3 +126,5 @@ Initial revisions do not confer approval. After revisions, review all 750 includ
 - V10 batch 65 · OBJ_031_Terracotta_planter through OBJ_035_Oil_cruet · 388/700 initial. Next OBJ_036_Amphora. See 3d designs/Quality Reports/V10_65.json. No new approvals.
 
 - V10 batch 66 · OBJ_036_Amphora through OBJ_040_Mortar · 393/700 initial. Next OBJ_041_Egg_cup. See 3d designs/Quality Reports/V10_66.json. No new approvals.
+
+- V10 batch 67 · OBJ_041_Egg_cup through OBJ_045_Salt_cellar · 398/700 initial. Next OBJ_046_Sake_flask. See 3d designs/Quality Reports/V10_67.json. No new approvals.
