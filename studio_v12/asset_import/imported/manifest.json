@@ -1,0 +1,302 @@
+{
+ "generated": "2026-12-16 (IST evening), V12 Phase 2 binary-access investigation",
+ "repo": "oddlyloopchannelofficial-max/3d_animation",
+ "branch": "codex-v8-studio-01",
+ "pinned_commit": "3e1715f272f8ebc1d9a43cbdf068b632835882dc",
+ "pinned_commit_note": "V9.3 batch 23 (180/700). Branch was advancing live during investigation: 52472ff4 batch22 -> 3e1715f2 batch23 -> 3ab2ac7c batch24 -> cb95ce4f batch25 (190/700) at last check 2026-12-16T16:55:55Z. Candidate files unaffected by bird batches 23-25.",
+ "route": "unauthenticated raw.githubusercontent.com pinned to commit SHA; size+SHA-256 verified vs asset_index.json",
+ "assets": [
+  {
+   "id": "HUM_IND_030",
+   "name": "Cycling courier 030 (Indian)",
+   "category": "Indian",
+   "repo_path": "3d designs/Humans/Indian/HUM_IND_030.glb",
+   "format": "GLB",
+   "size": 1353528,
+   "sha256": "afffee1eb1669e5dae99e00cb15b488bf41963261cebb0d4ecdb01d257d58cc7",
+   "status": "REQUIRES_VISUAL_REVIEW",
+   "license": "CC0 inputs, original additions",
+   "limitations": "Adult crowd study. Review wrist and hem intersections, headwear fit and facial detail. Clothing is illustrative.",
+   "index_vertices": 12579,
+   "index_triangles": 24680,
+   "index_bones": 20,
+   "index_clips": [
+    "Observe",
+    "Walk",
+    "Greet",
+    "Inspect",
+    "Bend"
+   ],
+   "download": {
+    "id": "HUM_IND_030",
+    "url": "https://raw.githubusercontent.com/oddlyloopchannelofficial-max/3d_animation/3e1715f272f8ebc1d9a43cbdf068b632835882dc/3d%20designs/Humans/Indian/HUM_IND_030.glb",
+    "repo_path": "3d designs/Humans/Indian/HUM_IND_030.glb",
+    "curl_stdout": "http:200 size:1353528 time:1.791184",
+    "curl_stderr": "",
+    "exit": 0,
+    "downloaded_size": 1353528,
+    "index_size": 1353528,
+    "sha256": "afffee1eb1669e5dae99e00cb15b488bf41963261cebb0d4ecdb01d257d58cc7",
+    "index_sha256": "afffee1eb1669e5dae99e00cb15b488bf41963261cebb0d4ecdb01d257d58cc7",
+    "size_match": true,
+    "sha_match": true,
+    "file": "/tmp/v12_github/dl/HUM_IND_030.glb",
+    "wall_s": 1.89
+   },
+   "local_file": "imported/HUM_IND_030.glb",
+   "parse": {
+    "file": "HUM_IND_030.glb",
+    "bytes": 1353528,
+    "magic": "glTF",
+    "version": 2,
+    "declared_length": 1353528,
+    "chunks": [
+     [
+      "0x4e4942",
+      1319596
+     ]
+    ],
+    "asset": {
+     "version": "2.0",
+     "generator": "V9 surface and motion revision"
+    },
+    "scenes": 1,
+    "nodes": 21,
+    "meshes": 1,
+    "primitives": 13,
+    "materials": 9,
+    "textures": 10,
+    "images": 10,
+    "samplers": 0,
+    "skins": 1,
+    "skin_joints": [
+     20
+    ],
+    "animations": 5,
+    "animation_names": [
+     "Observe",
+     "Walk",
+     "Greet",
+     "Inspect",
+     "Bend"
+    ],
+    "accessors": 150,
+    "bufferViews": 160,
+    "buffers": [
+     1319596
+    ],
+    "position_vertices_unique_accessors": 12579,
+    "triangles_from_indices": 24680,
+    "extensionsUsed": null,
+    "extensionsRequired": null
+   }
+  },
+  {
+   "id": "BLD_021_Workshop",
+   "name": "BLD 021 Workshop",
+   "category": "Buildings",
+   "repo_path": "3d designs/Buildings/BLD_021_Workshop.glb",
+   "format": "GLB",
+   "size": 236368,
+   "sha256": "1934bf6bf0f0af4056ca848a4c7fa48951216076d373509f2d245afd1910fffd",
+   "status": "APPROVED_BACKGROUND",
+   "license": "original",
+   "limitations": "Street exteriors, fixed doors and opaque glass. No working interiors.",
+   "index_vertices": 3658,
+   "index_triangles": 1828,
+   "index_bones": 0,
+   "index_clips": [],
+   "download": {
+    "id": "BLD_021_Workshop",
+    "url": "https://raw.githubusercontent.com/oddlyloopchannelofficial-max/3d_animation/3e1715f272f8ebc1d9a43cbdf068b632835882dc/3d%20designs/Buildings/BLD_021_Workshop.glb",
+    "repo_path": "3d designs/Buildings/BLD_021_Workshop.glb",
+    "curl_stdout": "http:200 size:236368 time:0.768399",
+    "curl_stderr": "",
+    "exit": 0,
+    "downloaded_size": 236368,
+    "index_size": 236368,
+    "sha256": "1934bf6bf0f0af4056ca848a4c7fa48951216076d373509f2d245afd1910fffd",
+    "index_sha256": "1934bf6bf0f0af4056ca848a4c7fa48951216076d373509f2d245afd1910fffd",
+    "size_match": true,
+    "sha_match": true,
+    "file": "/tmp/v12_github/dl/BLD_021_Workshop.glb",
+    "wall_s": 0.82
+   },
+   "local_file": "imported/BLD_021_Workshop.glb",
+   "parse": {
+    "file": "BLD_021_Workshop.glb",
+    "bytes": 236368,
+    "magic": "glTF",
+    "version": 2,
+    "declared_length": 236368,
+    "chunks": [
+     [
+      "0x4e4942",
+      227804
+     ]
+    ],
+    "asset": {
+     "version": "2.0",
+     "generator": "V8 Studio"
+    },
+    "scenes": 1,
+    "nodes": 1,
+    "meshes": 1,
+    "primitives": 8,
+    "materials": 9,
+    "textures": 9,
+    "images": 9,
+    "samplers": 0,
+    "skins": 0,
+    "skin_joints": [],
+    "animations": 0,
+    "animation_names": [],
+    "accessors": 32,
+    "bufferViews": 41,
+    "buffers": [
+     227804
+    ],
+    "position_vertices_unique_accessors": 3658,
+    "triangles_from_indices": 1828,
+    "extensionsUsed": null,
+    "extensionsRequired": null
+   }
+  },
+  {
+   "id": "ANM_043_Snake",
+   "name": "Snake",
+   "category": "Land and Water",
+   "repo_path": "3d designs/Animals/Land and Water/ANM_043_Snake.glb",
+   "format": "GLB",
+   "size": 648952,
+   "sha256": "95bad98b5b6110c0d87f85a692497c77160f2ea3f19b4db55d869bc0bcdce593",
+   "status": "REQUIRES_VISUAL_REVIEW",
+   "license": "original",
+   "limitations": "Study. Motion, close-up and Muse checks pending final sign-off.",
+   "index_vertices": 4221,
+   "index_triangles": 7736,
+   "index_bones": 15,
+   "index_clips": [
+    "Slither"
+   ],
+   "download": {
+    "id": "ANM_043_Snake",
+    "url": "https://raw.githubusercontent.com/oddlyloopchannelofficial-max/3d_animation/3e1715f272f8ebc1d9a43cbdf068b632835882dc/3d%20designs/Animals/Land%20and%20Water/ANM_043_Snake.glb",
+    "repo_path": "3d designs/Animals/Land and Water/ANM_043_Snake.glb",
+    "curl_stdout": "http:200 size:648952 time:1.898786",
+    "curl_stderr": "",
+    "exit": 0,
+    "downloaded_size": 648952,
+    "index_size": 648952,
+    "sha256": "95bad98b5b6110c0d87f85a692497c77160f2ea3f19b4db55d869bc0bcdce593",
+    "index_sha256": "95bad98b5b6110c0d87f85a692497c77160f2ea3f19b4db55d869bc0bcdce593",
+    "size_match": true,
+    "sha_match": true,
+    "file": "/tmp/v12_github/dl/ANM_043_Snake.glb",
+    "wall_s": 1.98
+   },
+   "local_file": "imported/ANM_043_Snake.glb",
+   "parse": {
+    "file": "ANM_043_Snake.glb",
+    "bytes": 648952,
+    "magic": "glTF",
+    "version": 2,
+    "declared_length": 648952,
+    "chunks": [
+     [
+      "0x4e4942",
+      631748
+     ]
+    ],
+    "asset": {
+     "version": "2.0",
+     "generator": "V8 Studio",
+     "extras": {
+      "source": "Tools/v93_fauna.py",
+      "license": "original",
+      "limitations": "Study only. Check silhouettes, deformation, species details, ground contact and performance before scene use."
+     }
+    },
+    "scenes": 1,
+    "nodes": 16,
+    "meshes": 1,
+    "primitives": 9,
+    "materials": 10,
+    "textures": 3,
+    "images": 3,
+    "samplers": 0,
+    "skins": 1,
+    "skin_joints": [
+     15
+    ],
+    "animations": 1,
+    "animation_names": [
+     "Slither"
+    ],
+    "accessors": 71,
+    "bufferViews": 74,
+    "buffers": [
+     631748
+    ],
+    "position_vertices_unique_accessors": 4221,
+    "triangles_from_indices": 7736,
+    "extensionsUsed": null,
+    "extensionsRequired": null
+   }
+  },
+  {
+   "id": "MAT_025",
+   "name": "Terracotta",
+   "category": "Materials and Textures",
+   "repo_path": "3d designs/Materials and Textures/MAT_025_Terracotta.zip",
+   "format": "ZIP / PNG",
+   "size": 206644,
+   "sha256": "0bdfa00ea9800153b647db948ad2deb1c6268c5cabf16f3c0b12f34c2a33e014",
+   "status": "REQUIRES_VISUAL_REVIEW",
+   "license": "original",
+   "limitations": "Tiling surface. Scalar fallback in Muse. No transmission or fibre shading. Scale is an authoring suggestion.",
+   "index_vertices": null,
+   "index_triangles": null,
+   "index_bones": null,
+   "index_clips": null,
+   "download": {
+    "id": "MAT_025",
+    "url": "https://raw.githubusercontent.com/oddlyloopchannelofficial-max/3d_animation/3e1715f272f8ebc1d9a43cbdf068b632835882dc/3d%20designs/Materials%20and%20Textures/MAT_025_Terracotta.zip",
+    "repo_path": "3d designs/Materials and Textures/MAT_025_Terracotta.zip",
+    "curl_stdout": "http:200 size:206644 time:0.868019",
+    "curl_stderr": "",
+    "exit": 0,
+    "downloaded_size": 206644,
+    "index_size": 206644,
+    "sha256": "0bdfa00ea9800153b647db948ad2deb1c6268c5cabf16f3c0b12f34c2a33e014",
+    "index_sha256": "0bdfa00ea9800153b647db948ad2deb1c6268c5cabf16f3c0b12f34c2a33e014",
+    "size_match": true,
+    "sha_match": true,
+    "file": "/tmp/v12_github/dl/MAT_025_Terracotta.zip",
+    "wall_s": 0.9
+   },
+   "local_file": "imported/MAT_025_Terracotta.zip",
+   "parse": {
+    "entries": [
+     {
+      "name": "BaseColor.png",
+      "size": 109182
+     },
+     {
+      "name": "Normal.png",
+      "size": 50372
+     },
+     {
+      "name": "ORM.png",
+      "size": 46496
+     },
+     {
+      "name": "surface.json",
+      "size": 184
+     }
+    ],
+    "testzip": null
+   }
+  }
+ ]
+}

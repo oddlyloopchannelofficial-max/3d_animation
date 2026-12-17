@@ -1,0 +1,1206 @@
+{
+  "purpose": "V12 Yakhchal + studio asset acquisition (metadata/download only, no rendering)",
+  "repo": "oddlyloopchannelofficial-max/3d_animation",
+  "branch": "codex-v8-studio-01",
+  "pinned_commit": "e29eb98aa329f8b4e90234234b187e93502e6c44",
+  "pinned_commit_message": "V9.3 batch 41 - BLD 011 Station through BLD 015 Station (268/700)",
+  "index_snapshot": "asset_index_snapshot_e29eb98a.json",
+  "fetched_utc": "2026-12-16T17:06:47.795630+00:00",
+  "assets": [
+    {
+      "id": "HSE_HIST_009_Windcatcher",
+      "file": "HSE_HIST_009_Windcatcher.glb",
+      "index_entry": {
+        "id": "HSE_HIST_009_Windcatcher",
+        "name": "HSE HIST 009 Windcatcher",
+        "category": "Historical Houses",
+        "path": "Historical Houses/HSE_HIST_009_Windcatcher.glb",
+        "format": "GLB",
+        "size": 397328,
+        "sha256": "72a78b9b050d669b49b6b59fc66ce5d8ec0edff06263ef017943c150b9c0a657",
+        "vertices": 5952,
+        "triangles": 2976,
+        "materials": 8,
+        "textures": 16,
+        "bones": 0,
+        "clips": [],
+        "bounds": [
+          [
+            -5.545000076293945,
+            0,
+            -5.545000076293945
+          ],
+          [
+            5.545000076293945,
+            9.104999542236328,
+            10.40999984741211
+          ]
+        ],
+        "units": "m",
+        "up": "Y",
+        "version": 1,
+        "dependencies": [],
+        "source": "Tools/heritage.py and Licenses/References.md",
+        "license": "original",
+        "status": "APPROVED_BACKGROUND",
+        "preview": "Previews/Historic.jpg",
+        "limitations": "Representative reconstruction only. Cosmetic fenestration, exterior shell.",
+        "checks": "GLB bounds indices area UV normal duplicate material image Muse load",
+        "proof": "Previews/Proof_HSE.jpg"
+      },
+      "download": {
+        "url": "https://raw.githubusercontent.com/oddlyloopchannelofficial-max/3d_animation/e29eb98aa329f8b4e90234234b187e93502e6c44/3d%20designs/Historical%20Houses/HSE_HIST_009_Windcatcher.glb",
+        "bytes": 397328,
+        "sha256": "72a78b9b050d669b49b6b59fc66ce5d8ec0edff06263ef017943c150b9c0a657",
+        "size_match": true,
+        "sha_match": true
+      },
+      "parsed": {
+        "glb_version": 2,
+        "declared_length": 397328,
+        "length_matches_file": true,
+        "generator": "V8 Studio",
+        "extensions_used": [],
+        "extensions_required": [],
+        "nodes": 1,
+        "meshes": 1,
+        "primitives": 6,
+        "materials": 8,
+        "material_names": [
+          "Wall",
+          "Timber",
+          "Frame",
+          "Recess",
+          "Cover",
+          "Hardware",
+          "Plinth",
+          "Brick"
+        ],
+        "textures": 16,
+        "images": 16,
+        "image_mime_types": [
+          "image/png"
+        ],
+        "skins": 0,
+        "joints": [],
+        "animations": [],
+        "vertices": 5952,
+        "triangles": 2976,
+        "position_bounds_bind_pose_node_transforms_ignored": [
+          [
+            -5.545000076293945,
+            0.0,
+            -5.545000076293945
+          ],
+          [
+            5.545000076293945,
+            9.104999542236328,
+            10.40999984741211
+          ]
+        ]
+      }
+    },
+    {
+      "id": "ANM_018_Camel",
+      "file": "ANM_018_Camel.glb",
+      "index_entry": {
+        "id": "ANM_018_Camel",
+        "name": "Camel",
+        "category": "Land and Water",
+        "path": "Animals/Land and Water/ANM_018_Camel.glb",
+        "format": "GLB",
+        "size": 998300,
+        "sha256": "4ff9a64cf0ece3bffdb911df17068b8dafc09c9af0851649bd6da19873517408",
+        "vertices": 9553,
+        "triangles": 17368,
+        "materials": 8,
+        "textures": 8,
+        "bones": 16,
+        "clips": [
+          "Look",
+          "Walk"
+        ],
+        "bounds": [
+          [
+            -0.4073713421821594,
+            1.971839367342909e-07,
+            -1.3195894956588745
+          ],
+          [
+            0.4073713421821594,
+            2.649980068206787,
+            1.5771958827972412
+          ]
+        ],
+        "units": "m",
+        "up": "Y",
+        "version": 9,
+        "dependencies": [],
+        "source": "Tools/fauna.py",
+        "license": "original",
+        "status": "REQUIRES_VISUAL_REVIEW",
+        "limitations": "Study only. Check silhouettes, deformation, species details, ground contact and performance before scene use.",
+        "checks": "V9 indices, weights, animation times and quaternion norms. See V9 review before use.",
+        "geometry_sha256": "65b09cfddd1e8f8381c00a14cf50a74b7a0953ab3ae53b1b15003bc5915e9fa0",
+        "refinement": "Tools/refine.py",
+        "proof": "Previews/Proof_ANM.jpg",
+        "preview": "Previews/Proof_ANM.jpg",
+        "default_selection": false,
+        "v9_changes": [
+          "tangent microrelief and PBR tuning"
+        ],
+        "source_v9": "Tools/v9build.py"
+      },
+      "download": {
+        "url": "https://raw.githubusercontent.com/oddlyloopchannelofficial-max/3d_animation/e29eb98aa329f8b4e90234234b187e93502e6c44/3d%20designs/Animals/Land%20and%20Water/ANM_018_Camel.glb",
+        "bytes": 998300,
+        "sha256": "4ff9a64cf0ece3bffdb911df17068b8dafc09c9af0851649bd6da19873517408",
+        "size_match": true,
+        "sha_match": true
+      },
+      "parsed": {
+        "glb_version": 2,
+        "declared_length": 998300,
+        "length_matches_file": true,
+        "generator": "V9 surface and motion revision",
+        "extensions_used": [],
+        "extensions_required": [],
+        "nodes": 17,
+        "meshes": 1,
+        "primitives": 23,
+        "materials": 8,
+        "material_names": [
+          "Mantle",
+          "Chest",
+          "Charcoal",
+          "Cornea",
+          "Ivory",
+          "Inner ear",
+          "Honey",
+          "Mane"
+        ],
+        "textures": 8,
+        "images": 8,
+        "image_mime_types": [
+          "image/png"
+        ],
+        "skins": 1,
+        "joints": [
+          16
+        ],
+        "animations": [
+          {
+            "name": "Look",
+            "channels": 3,
+            "duration_s": 3.6
+          },
+          {
+            "name": "Walk",
+            "channels": 15,
+            "duration_s": 1.303
+          }
+        ],
+        "vertices": 9553,
+        "triangles": 17368,
+        "position_bounds_bind_pose_node_transforms_ignored": [
+          [
+            -0.4073713421821594,
+            1.971839367342909e-07,
+            -1.3195894956588745
+          ],
+          [
+            0.4073713421821594,
+            2.649980068206787,
+            1.5771958827972412
+          ]
+        ]
+      }
+    },
+    {
+      "id": "PLT_005_Palm",
+      "file": "PLT_005_Palm.glb",
+      "index_entry": {
+        "id": "PLT_005_Palm",
+        "name": "PLT 005 Palm",
+        "category": "Trees and Plants",
+        "path": "Trees and Plants/PLT_005_Palm.glb",
+        "format": "GLB",
+        "size": 457036,
+        "sha256": "060d85e04b11a3b635f26c90e9b4dd8b04c70ff02750e81f6d7044a943903717",
+        "vertices": 10828,
+        "triangles": 10400,
+        "materials": 7,
+        "textures": 7,
+        "bones": 0,
+        "clips": [],
+        "bounds": [
+          [
+            -3.4473586082458496,
+            -0.05519944429397583,
+            -3.9285919666290283
+          ],
+          [
+            2.7420294284820557,
+            11.597825050354004,
+            1.65005362033844
+          ]
+        ],
+        "units": "m",
+        "up": "Y",
+        "version": 1,
+        "dependencies": [],
+        "source": "Tools/grove.py",
+        "license": "original",
+        "status": "APPROVED_BACKGROUND",
+        "preview": "Previews/Garden.jpg",
+        "limitations": "Static landscape silhouettes. No wind rig. Leaf webs use reverse faces for Muse.",
+        "checks": "GLB bounds indices area UV normal duplicate material image Muse load",
+        "proof": "Previews/Proof_PLT.jpg"
+      },
+      "download": {
+        "url": "https://raw.githubusercontent.com/oddlyloopchannelofficial-max/3d_animation/e29eb98aa329f8b4e90234234b187e93502e6c44/3d%20designs/Trees%20and%20Plants/PLT_005_Palm.glb",
+        "bytes": 457036,
+        "sha256": "060d85e04b11a3b635f26c90e9b4dd8b04c70ff02750e81f6d7044a943903717",
+        "size_match": true,
+        "sha_match": true
+      },
+      "parsed": {
+        "glb_version": 2,
+        "declared_length": 457036,
+        "length_matches_file": true,
+        "generator": "V8 Studio",
+        "extensions_used": [],
+        "extensions_required": [],
+        "nodes": 1,
+        "meshes": 1,
+        "primitives": 5,
+        "materials": 7,
+        "material_names": [
+          "Cambium",
+          "Foliage 1",
+          "Foliage 2",
+          "Foliage 3",
+          "Foliage 4",
+          "Foliage 5",
+          "Foliage 6"
+        ],
+        "textures": 7,
+        "images": 7,
+        "image_mime_types": [
+          "image/png"
+        ],
+        "skins": 0,
+        "joints": [],
+        "animations": [],
+        "vertices": 10828,
+        "triangles": 10400,
+        "position_bounds_bind_pose_node_transforms_ignored": [
+          [
+            -3.4473586082458496,
+            -0.05519944429397583,
+            -3.9285919666290283
+          ],
+          [
+            2.7420294284820557,
+            11.597825050354004,
+            1.65005362033844
+          ]
+        ]
+      }
+    },
+    {
+      "id": "OBJ_036_Amphora",
+      "file": "OBJ_036_Amphora.glb",
+      "index_entry": {
+        "id": "OBJ_036_Amphora",
+        "name": "OBJ 036 Amphora",
+        "category": "Everyday Objects",
+        "path": "Everyday Objects/OBJ_036_Amphora.glb",
+        "format": "GLB",
+        "size": 581912,
+        "sha256": "a54df05c68fdfcfada5890d025bb360024b2d09001e9a45c63db350c49743fa6",
+        "vertices": 12251,
+        "triangles": 22944,
+        "materials": 2,
+        "textures": 1,
+        "bones": 0,
+        "clips": [],
+        "bounds": [
+          [
+            -0.20268724858760834,
+            0,
+            -0.10499989241361618
+          ],
+          [
+            0.20268724858760834,
+            0.3449999988079071,
+            0.10499989241361618
+          ]
+        ],
+        "units": "m",
+        "up": "Y",
+        "version": 1,
+        "dependencies": [],
+        "source": "Tools/pottery.py",
+        "license": "original",
+        "status": "APPROVED_BACKGROUND",
+        "preview": "Previews/Ceramics.jpg",
+        "limitations": "Turned studio collection. Open seam and separate handle shells. Visual meshes only.",
+        "checks": "GLB bounds indices area UV normal duplicate material image Muse load",
+        "proof": "Previews/Proof_OBJ.jpg"
+      },
+      "download": {
+        "url": "https://raw.githubusercontent.com/oddlyloopchannelofficial-max/3d_animation/e29eb98aa329f8b4e90234234b187e93502e6c44/3d%20designs/Everyday%20Objects/OBJ_036_Amphora.glb",
+        "bytes": 581912,
+        "sha256": "a54df05c68fdfcfada5890d025bb360024b2d09001e9a45c63db350c49743fa6",
+        "size_match": true,
+        "sha_match": true
+      },
+      "parsed": {
+        "glb_version": 2,
+        "declared_length": 581912,
+        "length_matches_file": true,
+        "generator": "V8 Studio",
+        "extensions_used": [],
+        "extensions_required": [],
+        "nodes": 1,
+        "meshes": 1,
+        "primitives": 4,
+        "materials": 2,
+        "material_names": [
+          "Thrown glaze",
+          "Slip"
+        ],
+        "textures": 1,
+        "images": 1,
+        "image_mime_types": [
+          "image/png"
+        ],
+        "skins": 0,
+        "joints": [],
+        "animations": [],
+        "vertices": 12251,
+        "triangles": 22944,
+        "position_bounds_bind_pose_node_transforms_ignored": [
+          [
+            -0.20268724858760834,
+            0.0,
+            -0.10499989241361618
+          ],
+          [
+            0.20268724858760834,
+            0.3449999988079071,
+            0.10499989241361618
+          ]
+        ]
+      }
+    },
+    {
+      "id": "OBJ_033_Water_matka",
+      "file": "OBJ_033_Water_matka.glb",
+      "index_entry": {
+        "id": "OBJ_033_Water_matka",
+        "name": "OBJ 033 Water matka",
+        "category": "Everyday Objects",
+        "path": "Everyday Objects/OBJ_033_Water_matka.glb",
+        "format": "GLB",
+        "size": 508196,
+        "sha256": "1e35dbc22a5480e9500f70e0d171f87a20009489b16accfefb7a830f7612e5fe",
+        "vertices": 10585,
+        "triangles": 19872,
+        "materials": 2,
+        "textures": 1,
+        "bones": 0,
+        "clips": [],
+        "bounds": [
+          [
+            -0.13898228108882904,
+            0,
+            -0.13898228108882904
+          ],
+          [
+            0.13898228108882904,
+            0.2815000116825104,
+            0.13898228108882904
+          ]
+        ],
+        "units": "m",
+        "up": "Y",
+        "version": 1,
+        "dependencies": [],
+        "source": "Tools/pottery.py",
+        "license": "original",
+        "status": "APPROVED_BACKGROUND",
+        "preview": "Previews/Ceramics.jpg",
+        "limitations": "Turned studio collection. Open seam and separate handle shells. Visual meshes only.",
+        "checks": "GLB bounds indices area UV normal duplicate material image Muse load",
+        "proof": "Previews/Proof_OBJ.jpg"
+      },
+      "download": {
+        "url": "https://raw.githubusercontent.com/oddlyloopchannelofficial-max/3d_animation/e29eb98aa329f8b4e90234234b187e93502e6c44/3d%20designs/Everyday%20Objects/OBJ_033_Water_matka.glb",
+        "bytes": 508196,
+        "sha256": "1e35dbc22a5480e9500f70e0d171f87a20009489b16accfefb7a830f7612e5fe",
+        "size_match": true,
+        "sha_match": true
+      },
+      "parsed": {
+        "glb_version": 2,
+        "declared_length": 508196,
+        "length_matches_file": true,
+        "generator": "V8 Studio",
+        "extensions_used": [],
+        "extensions_required": [],
+        "nodes": 1,
+        "meshes": 1,
+        "primitives": 2,
+        "materials": 2,
+        "material_names": [
+          "Thrown glaze",
+          "Slip"
+        ],
+        "textures": 1,
+        "images": 1,
+        "image_mime_types": [
+          "image/png"
+        ],
+        "skins": 0,
+        "joints": [],
+        "animations": [],
+        "vertices": 10585,
+        "triangles": 19872,
+        "position_bounds_bind_pose_node_transforms_ignored": [
+          [
+            -0.13898228108882904,
+            0.0,
+            -0.13898228108882904
+          ],
+          [
+            0.13898228108882904,
+            0.2815000116825104,
+            0.13898228108882904
+          ]
+        ]
+      }
+    },
+    {
+      "id": "CLO_039_Historical_Persian_robe",
+      "file": "CLO_039_Historical_Persian_robe.glb",
+      "index_entry": {
+        "id": "CLO_039_Historical_Persian_robe",
+        "name": "Historical Persian robe",
+        "category": "Fitted",
+        "path": "Clothing/Fitted/CLO_039_Historical_Persian_robe.glb",
+        "format": "GLB",
+        "size": 980404,
+        "sha256": "8e995ab891db210e9e7ae9166f3baf991cc7640c5a9bbff68b5e9e429236c491",
+        "vertices": 11067,
+        "triangles": 20616,
+        "materials": 4,
+        "textures": 2,
+        "bones": 20,
+        "clips": [
+          "Observe",
+          "Walk"
+        ],
+        "bounds": [
+          [
+            -0.5325102210044861,
+            0.11299999803304672,
+            -0.17623670399188995
+          ],
+          [
+            0.5325102210044861,
+            1.422326922416687,
+            0.2804526388645172
+          ]
+        ],
+        "units": "m",
+        "up": "Y",
+        "version": 1,
+        "dependencies": [],
+        "source": "Tools/tailor.py",
+        "license": "CC0 inputs, original tailoring",
+        "status": "REQUIRES_VISUAL_REVIEW",
+        "limitations": "Host specific. Hide covered body and default clothes. Cloth simulation and intersections require review.",
+        "checks": "geometry, indices, weights, animation tracks and Blender import",
+        "geometry_sha256": "8381a7e7bed3dc67069c837d7fb7066e23dd2cf3be16a0ba9f9f913e32baa83a",
+        "host": "HUM_IND_013",
+        "proof": "Previews/Proof_CLO.jpg",
+        "preview": "Previews/Proof_CLO.jpg",
+        "default_selection": false
+      },
+      "download": {
+        "url": "https://raw.githubusercontent.com/oddlyloopchannelofficial-max/3d_animation/e29eb98aa329f8b4e90234234b187e93502e6c44/3d%20designs/Clothing/Fitted/CLO_039_Historical_Persian_robe.glb",
+        "bytes": 980404,
+        "sha256": "8e995ab891db210e9e7ae9166f3baf991cc7640c5a9bbff68b5e9e429236c491",
+        "size_match": true,
+        "sha_match": true
+      },
+      "parsed": {
+        "glb_version": 2,
+        "declared_length": 980404,
+        "length_matches_file": true,
+        "generator": "V8 Studio",
+        "extensions_used": [],
+        "extensions_required": [],
+        "nodes": 21,
+        "meshes": 1,
+        "primitives": 14,
+        "materials": 4,
+        "material_names": [
+          "Tailored weave",
+          "Woven edging",
+          "Piping",
+          "Lining"
+        ],
+        "textures": 2,
+        "images": 2,
+        "image_mime_types": [
+          "image/png"
+        ],
+        "skins": 1,
+        "joints": [
+          20
+        ],
+        "animations": [
+          {
+            "name": "Observe",
+            "channels": 5,
+            "duration_s": 4.0
+          },
+          {
+            "name": "Walk",
+            "channels": 20,
+            "duration_s": 1.2
+          }
+        ],
+        "vertices": 11067,
+        "triangles": 20616,
+        "position_bounds_bind_pose_node_transforms_ignored": [
+          [
+            -0.5325102210044861,
+            0.11299999803304672,
+            -0.17623670399188995
+          ],
+          [
+            0.5325102210044861,
+            1.422326922416687,
+            0.2804526388645172
+          ]
+        ]
+      }
+    },
+    {
+      "id": "CLO_040_Historical_Persian_tunic",
+      "file": "CLO_040_Historical_Persian_tunic.glb",
+      "index_entry": {
+        "id": "CLO_040_Historical_Persian_tunic",
+        "name": "Historical Persian tunic",
+        "category": "Fitted",
+        "path": "Clothing/Fitted/CLO_040_Historical_Persian_tunic.glb",
+        "format": "GLB",
+        "size": 997772,
+        "sha256": "03312dd432d9d52ab5bb22e2d761b3c28f48404221eedb50ab4e280acf12dffa",
+        "vertices": 11067,
+        "triangles": 20616,
+        "materials": 4,
+        "textures": 2,
+        "bones": 20,
+        "clips": [
+          "Observe",
+          "Walk"
+        ],
+        "bounds": [
+          [
+            -0.5329333543777466,
+            0.6150000095367432,
+            -0.17579104006290436
+          ],
+          [
+            0.5329333543777466,
+            1.422326922416687,
+            0.2810811996459961
+          ]
+        ],
+        "units": "m",
+        "up": "Y",
+        "version": 1,
+        "dependencies": [],
+        "source": "Tools/tailor.py",
+        "license": "CC0 inputs, original tailoring",
+        "status": "REQUIRES_VISUAL_REVIEW",
+        "limitations": "Host specific. Hide covered body and default clothes. Cloth simulation and intersections require review.",
+        "checks": "geometry, indices, weights, animation tracks and Blender import",
+        "geometry_sha256": "9ebb9cbf3027eebfcf34270d60dd6c05049be5d65d8bcdaea64df6417b1a46a1",
+        "host": "HUM_IND_013",
+        "proof": "Previews/Proof_CLO.jpg",
+        "preview": "Previews/Proof_CLO.jpg",
+        "default_selection": false
+      },
+      "download": {
+        "url": "https://raw.githubusercontent.com/oddlyloopchannelofficial-max/3d_animation/e29eb98aa329f8b4e90234234b187e93502e6c44/3d%20designs/Clothing/Fitted/CLO_040_Historical_Persian_tunic.glb",
+        "bytes": 997772,
+        "sha256": "03312dd432d9d52ab5bb22e2d761b3c28f48404221eedb50ab4e280acf12dffa",
+        "size_match": true,
+        "sha_match": true
+      },
+      "parsed": {
+        "glb_version": 2,
+        "declared_length": 997772,
+        "length_matches_file": true,
+        "generator": "V8 Studio",
+        "extensions_used": [],
+        "extensions_required": [],
+        "nodes": 21,
+        "meshes": 1,
+        "primitives": 14,
+        "materials": 4,
+        "material_names": [
+          "Tailored weave",
+          "Woven edging",
+          "Piping",
+          "Lining"
+        ],
+        "textures": 2,
+        "images": 2,
+        "image_mime_types": [
+          "image/png"
+        ],
+        "skins": 1,
+        "joints": [
+          20
+        ],
+        "animations": [
+          {
+            "name": "Observe",
+            "channels": 5,
+            "duration_s": 4.0
+          },
+          {
+            "name": "Walk",
+            "channels": 20,
+            "duration_s": 1.2
+          }
+        ],
+        "vertices": 11067,
+        "triangles": 20616,
+        "position_bounds_bind_pose_node_transforms_ignored": [
+          [
+            -0.5329333543777466,
+            0.6150000095367432,
+            -0.17579104006290436
+          ],
+          [
+            0.5329333543777466,
+            1.422326922416687,
+            0.2810811996459961
+          ]
+        ]
+      }
+    },
+    {
+      "id": "HUM_IND_001",
+      "file": "HUM_IND_001.glb",
+      "index_entry": {
+        "id": "HUM_IND_001",
+        "name": "HUM IND 001",
+        "category": "Indian",
+        "path": "Humans/Indian/HUM_IND_001.glb",
+        "format": "GLB",
+        "size": 2261692,
+        "sha256": "17748eed926fb499869b8abd30611c28b8566a6623cc752ee71fea5a628c31e5",
+        "vertices": 26626,
+        "triangles": 50444,
+        "materials": 9,
+        "textures": 10,
+        "bones": 20,
+        "clips": [
+          "Observe",
+          "Walk",
+          "Greet",
+          "Inspect",
+          "Bend"
+        ],
+        "bounds": [
+          [
+            -0.5494978427886963,
+            0,
+            -0.13818104565143585
+          ],
+          [
+            0.5494978427886963,
+            1.7365264892578125,
+            0.35751456022262573
+          ]
+        ],
+        "units": "m",
+        "up": "Y",
+        "version": 9,
+        "dependencies": [],
+        "source": "HM08 + Tools/people.py",
+        "license": "CC0 inputs, original additions",
+        "status": "REQUIRES_VISUAL_REVIEW",
+        "preview": "Previews/People.jpg",
+        "limitations": "Inspect hair, neck, cuffs and joint weighting before use.",
+        "checks": "V9 indices, weights, animation times and quaternion norms. See V9 review before use.",
+        "proof": "Previews/Proof_HUM.jpg",
+        "default_selection": false,
+        "geometry_sha256": "9f9cee2ca2ad4da645c3ab75a1be6d70345414d37a8206a8d853c3ad1fe78b44",
+        "v9_changes": [
+          "Greet Inspect Bend",
+          "Walk",
+          "iris fibres",
+          "tangent microrelief and PBR tuning"
+        ],
+        "source_v9": "Tools/v9build.py"
+      },
+      "download": {
+        "url": "https://raw.githubusercontent.com/oddlyloopchannelofficial-max/3d_animation/e29eb98aa329f8b4e90234234b187e93502e6c44/3d%20designs/Humans/Indian/HUM_IND_001.glb",
+        "bytes": 2261692,
+        "sha256": "17748eed926fb499869b8abd30611c28b8566a6623cc752ee71fea5a628c31e5",
+        "size_match": true,
+        "sha_match": true
+      },
+      "parsed": {
+        "glb_version": 2,
+        "declared_length": 2261692,
+        "length_matches_file": true,
+        "generator": "V9 surface and motion revision",
+        "extensions_used": [],
+        "extensions_required": [],
+        "nodes": 21,
+        "meshes": 1,
+        "primitives": 13,
+        "materials": 9,
+        "material_names": [
+          "Cotton",
+          "Twill",
+          "Complexion",
+          "Hair",
+          "Sclera",
+          "Iris",
+          "Pupil",
+          "Veshti",
+          "Woven border"
+        ],
+        "textures": 10,
+        "images": 10,
+        "image_mime_types": [
+          "image/png"
+        ],
+        "skins": 1,
+        "joints": [
+          20
+        ],
+        "animations": [
+          {
+            "name": "Observe",
+            "channels": 5,
+            "duration_s": 4.0
+          },
+          {
+            "name": "Walk",
+            "channels": 20,
+            "duration_s": 1.2
+          },
+          {
+            "name": "Greet",
+            "channels": 8,
+            "duration_s": 4.2
+          },
+          {
+            "name": "Inspect",
+            "channels": 9,
+            "duration_s": 4.2
+          },
+          {
+            "name": "Bend",
+            "channels": 13,
+            "duration_s": 4.2
+          }
+        ],
+        "vertices": 26626,
+        "triangles": 50444,
+        "position_bounds_bind_pose_node_transforms_ignored": [
+          [
+            -0.5494978427886963,
+            0.0,
+            -0.13818104565143585
+          ],
+          [
+            0.5494978427886963,
+            1.7365264892578125,
+            0.35751456022262573
+          ]
+        ]
+      }
+    },
+    {
+      "id": "HUM_IND_002",
+      "file": "HUM_IND_002.glb",
+      "index_entry": {
+        "id": "HUM_IND_002",
+        "name": "HUM IND 002",
+        "category": "Indian",
+        "path": "Humans/Indian/HUM_IND_002.glb",
+        "format": "GLB",
+        "size": 1752512,
+        "sha256": "2c307569bcd35078b3d7d99e461232e582137024d18de70befa19132a0aad2d7",
+        "vertices": 19268,
+        "triangles": 38064,
+        "materials": 7,
+        "textures": 8,
+        "bones": 20,
+        "clips": [
+          "Observe",
+          "Walk",
+          "Greet",
+          "Inspect",
+          "Bend"
+        ],
+        "bounds": [
+          [
+            -0.4871598482131958,
+            0,
+            -0.097050741314888
+          ],
+          [
+            0.4871598482131958,
+            1.605854868888855,
+            0.334753155708313
+          ]
+        ],
+        "units": "m",
+        "up": "Y",
+        "version": 9,
+        "dependencies": [],
+        "source": "HM08 + Tools/people.py",
+        "license": "CC0 inputs, original additions",
+        "status": "REQUIRES_VISUAL_REVIEW",
+        "preview": "Previews/People.jpg",
+        "limitations": "Inspect hair, neck, cuffs and joint weighting before use.",
+        "checks": "V9 indices, weights, animation times and quaternion norms. See V9 review before use.",
+        "proof": "Previews/Proof_HUM.jpg",
+        "default_selection": false,
+        "geometry_sha256": "3e7adc042c136eb9aed05f8b00365f1db12f16bda8a5449ce63fc6965916557e",
+        "v9_changes": [
+          "Greet Inspect Bend",
+          "iris fibres",
+          "tangent microrelief and PBR tuning"
+        ],
+        "source_v9": "Tools/v9build.py"
+      },
+      "download": {
+        "url": "https://raw.githubusercontent.com/oddlyloopchannelofficial-max/3d_animation/e29eb98aa329f8b4e90234234b187e93502e6c44/3d%20designs/Humans/Indian/HUM_IND_002.glb",
+        "bytes": 1752512,
+        "sha256": "2c307569bcd35078b3d7d99e461232e582137024d18de70befa19132a0aad2d7",
+        "size_match": true,
+        "sha_match": true
+      },
+      "parsed": {
+        "glb_version": 2,
+        "declared_length": 1752512,
+        "length_matches_file": true,
+        "generator": "V9 surface and motion revision",
+        "extensions_used": [],
+        "extensions_required": [],
+        "nodes": 21,
+        "meshes": 1,
+        "primitives": 13,
+        "materials": 7,
+        "material_names": [
+          "Cotton",
+          "Twill",
+          "Complexion",
+          "Hair",
+          "Sclera",
+          "Iris",
+          "Pupil"
+        ],
+        "textures": 8,
+        "images": 8,
+        "image_mime_types": [
+          "image/png"
+        ],
+        "skins": 1,
+        "joints": [
+          20
+        ],
+        "animations": [
+          {
+            "name": "Observe",
+            "channels": 5,
+            "duration_s": 4.0
+          },
+          {
+            "name": "Walk",
+            "channels": 20,
+            "duration_s": 1.2
+          },
+          {
+            "name": "Greet",
+            "channels": 8,
+            "duration_s": 4.2
+          },
+          {
+            "name": "Inspect",
+            "channels": 9,
+            "duration_s": 4.2
+          },
+          {
+            "name": "Bend",
+            "channels": 13,
+            "duration_s": 4.2
+          }
+        ],
+        "vertices": 19268,
+        "triangles": 38064,
+        "position_bounds_bind_pose_node_transforms_ignored": [
+          [
+            -0.4871598482131958,
+            0.0,
+            -0.097050741314888
+          ],
+          [
+            0.4871598482131958,
+            1.605854868888855,
+            0.334753155708313
+          ]
+        ]
+      }
+    },
+    {
+      "id": "TER_016_Dunes",
+      "file": "TER_016_Dunes.glb",
+      "index_entry": {
+        "id": "TER_016_Dunes",
+        "name": "TER 016 Dunes",
+        "category": "Mountains and Terrain",
+        "path": "Mountains and Terrain/TER_016_Dunes.glb",
+        "format": "GLB",
+        "size": 481220,
+        "sha256": "f85140532a2b96f2c3bca6972aec31f10a33afc3a4edcc1e8e744e9b076ad231",
+        "vertices": 6561,
+        "triangles": 12800,
+        "materials": 1,
+        "textures": 1,
+        "bones": 0,
+        "clips": [],
+        "bounds": [
+          [
+            -75,
+            0,
+            -75
+          ],
+          [
+            75,
+            9.643918991088867,
+            75
+          ]
+        ],
+        "units": "m",
+        "up": "Y",
+        "version": 1,
+        "dependencies": [],
+        "source": "Tools/land.py",
+        "license": "original",
+        "status": "APPROVED_BACKGROUND",
+        "preview": "Previews/Relief.jpg",
+        "limitations": "Open heightfield. Water and foliage are surface cues only. Use at landscape scale.",
+        "checks": "GLB bounds indices area UV normal duplicate material image Muse load",
+        "proof": "Previews/Proof_TER.jpg"
+      },
+      "download": {
+        "url": "https://raw.githubusercontent.com/oddlyloopchannelofficial-max/3d_animation/e29eb98aa329f8b4e90234234b187e93502e6c44/3d%20designs/Mountains%20and%20Terrain/TER_016_Dunes.glb",
+        "bytes": 481220,
+        "sha256": "f85140532a2b96f2c3bca6972aec31f10a33afc3a4edcc1e8e744e9b076ad231",
+        "size_match": true,
+        "sha_match": true
+      },
+      "parsed": {
+        "glb_version": 2,
+        "declared_length": 481220,
+        "length_matches_file": true,
+        "generator": "V8 Studio",
+        "extensions_used": [],
+        "extensions_required": [],
+        "nodes": 1,
+        "meshes": 1,
+        "primitives": 1,
+        "materials": 1,
+        "material_names": [
+          "Dunes"
+        ],
+        "textures": 1,
+        "images": 1,
+        "image_mime_types": [
+          "image/png"
+        ],
+        "skins": 0,
+        "joints": [],
+        "animations": [],
+        "vertices": 6561,
+        "triangles": 12800,
+        "position_bounds_bind_pose_node_transforms_ignored": [
+          [
+            -75.0,
+            0.0,
+            -75.0
+          ],
+          [
+            75.0,
+            9.643918991088867,
+            75.0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "MAT_018",
+      "file": "MAT_018_Adobe.zip",
+      "index_entry": {
+        "id": "MAT_018",
+        "name": "Adobe",
+        "category": "Materials and Textures",
+        "path": "Materials and Textures/MAT_018_Adobe.zip",
+        "format": "ZIP / PNG",
+        "size": 568796,
+        "sha256": "78fadbb33e3c7850a38cc1dc7a6757f1b32c27aca0da1f50a709d1cfbd6162eb",
+        "textures": 3,
+        "resolution": 512,
+        "source": "Tools/v9packs.py",
+        "seed": 1517,
+        "version": 9,
+        "license": "original",
+        "dependencies": [],
+        "preview": "Previews/V9_surfaces_11.jpg",
+        "status": "REQUIRES_VISUAL_REVIEW",
+        "limitations": "Tiling surface. Scalar fallback in Muse. No transmission or fibre shading. Scale is an authoring suggestion.",
+        "default_selection": false,
+        "material_approval": "PENDING_RUNTIME_REVIEW",
+        "surface": {
+          "tile_metres": 1,
+          "base_color": "sRGB",
+          "normal": "linear OpenGL +Y",
+          "orm": "linear R cavity proxy, G roughness, B metallic",
+          "muse_fallback": {
+            "roughness": 0.8818,
+            "metallic": 0
+          }
+        }
+      },
+      "download": {
+        "url": "https://raw.githubusercontent.com/oddlyloopchannelofficial-max/3d_animation/e29eb98aa329f8b4e90234234b187e93502e6c44/3d%20designs/Materials%20and%20Textures/MAT_018_Adobe.zip",
+        "bytes": 568796,
+        "sha256": "78fadbb33e3c7850a38cc1dc7a6757f1b32c27aca0da1f50a709d1cfbd6162eb",
+        "size_match": true,
+        "sha_match": true
+      },
+      "parsed": {
+        "zip_test_bad_entry": null,
+        "entries": [
+          {
+            "name": "BaseColor.png",
+            "bytes": 195247
+          },
+          {
+            "name": "Normal.png",
+            "bytes": 284245
+          },
+          {
+            "name": "ORM.png",
+            "bytes": 88710
+          },
+          {
+            "name": "surface.json",
+            "bytes": 184
+          }
+        ],
+        "surface_json": {
+          "tile_metres": 1.0,
+          "base_color": "sRGB",
+          "normal": "linear OpenGL +Y",
+          "orm": "linear R cavity proxy, G roughness, B metallic",
+          "muse_fallback": {
+            "roughness": 0.8818,
+            "metallic": 0
+          }
+        }
+      }
+    },
+    {
+      "id": "MAT_026",
+      "file": "MAT_026_Water.zip",
+      "index_entry": {
+        "id": "MAT_026",
+        "name": "Water",
+        "category": "Materials and Textures",
+        "path": "Materials and Textures/MAT_026_Water.zip",
+        "format": "ZIP / PNG",
+        "size": 259883,
+        "sha256": "487ca47bca981c5d4a139924c46efbb15a91f4133c90114e276fa029c406b098",
+        "textures": 3,
+        "resolution": 512,
+        "source": "Tools/v9packs.py",
+        "seed": 1525,
+        "version": 9,
+        "license": "original",
+        "dependencies": [],
+        "preview": "Previews/V9_surfaces_21.jpg",
+        "status": "REQUIRES_VISUAL_REVIEW",
+        "limitations": "Tiling surface. Scalar fallback in Muse. No transmission or fibre shading. Scale is an authoring suggestion.",
+        "default_selection": false,
+        "material_approval": "PENDING_RUNTIME_REVIEW",
+        "surface": {
+          "tile_metres": 2.5,
+          "base_color": "sRGB",
+          "normal": "linear OpenGL +Y",
+          "orm": "linear R cavity proxy, G roughness, B metallic",
+          "muse_fallback": {
+            "roughness": 0.1201,
+            "metallic": 0
+          }
+        }
+      },
+      "download": {
+        "url": "https://raw.githubusercontent.com/oddlyloopchannelofficial-max/3d_animation/e29eb98aa329f8b4e90234234b187e93502e6c44/3d%20designs/Materials%20and%20Textures/MAT_026_Water.zip",
+        "bytes": 259883,
+        "sha256": "487ca47bca981c5d4a139924c46efbb15a91f4133c90114e276fa029c406b098",
+        "size_match": true,
+        "sha_match": true
+      },
+      "parsed": {
+        "zip_test_bad_entry": null,
+        "entries": [
+          {
+            "name": "BaseColor.png",
+            "bytes": 94833
+          },
+          {
+            "name": "Normal.png",
+            "bytes": 95303
+          },
+          {
+            "name": "ORM.png",
+            "bytes": 69153
+          },
+          {
+            "name": "surface.json",
+            "bytes": 184
+          }
+        ],
+        "surface_json": {
+          "tile_metres": 2.5,
+          "base_color": "sRGB",
+          "normal": "linear OpenGL +Y",
+          "orm": "linear R cavity proxy, G roughness, B metallic",
+          "muse_fallback": {
+            "roughness": 0.1201,
+            "metallic": 0
+          }
+        }
+      }
+    }
+  ],
+  "total_bytes": 10245051
+}

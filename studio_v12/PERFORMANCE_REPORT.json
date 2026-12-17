@@ -1,0 +1,71 @@
+{
+ "schema": "studio_v12/performance_report/v1",
+ "seeded": "2026-12-16",
+ "measured": {
+  "renderer_v2_bench_s_per_frame": {
+   "test_A_human_carrying_ice": 1.8,
+   "test_B_yakhchal_environment": 1.7,
+   "test_C_ice_water_macro": 1.96
+  },
+  "renderer_v2_45s_extrapolation_render_min": [
+   81,
+   86
+  ],
+  "v11_recent_s_per_frame": [
+   0.8,
+   0.94
+  ],
+  "environment_v2_bench_s_per_frame": {
+   "avg": 0.805,
+   "worst": 1.038
+  },
+  "first_queue_render_s_per_frame": [
+   0.47,
+   0.49
+  ]
+ },
+ "unproven": [
+  "120 min total production for Renderer V2 quality without optimization",
+  "95/100 quality"
+ ],
+ "constraints": {
+  "budget_inr": 0,
+  "personal_hardware": false,
+  "heavy_rendering": "sequential_only"
+ },
+ "note": "Measured numbers only; extrapolations labelled as such.",
+ "v11_render": {
+  "frames_done_approx": 2400,
+  "frames_total": 3600,
+  "recent_s_per_frame": 0.908,
+  "avg_s_per_frame": 1.341
+ },
+ "updated": "2026-12-17",
+ "v12_capability_2026_12_17": {
+  "bench_test09_profile_sync": {
+   "frames": 24,
+   "mean_s": 1.388,
+   "median_s": 1.385,
+   "p95_s": 1.666,
+   "est_3600f_min_LABELLED_ESTIMATE": 83.3
+  },
+  "vs_v2_bench_s": [
+   1.7,
+   1.96
+  ],
+  "clip_mean_render_s": {
+   "01": 1.243,
+   "02": 1.106,
+   "03": 0.821,
+   "04": 0.638,
+   "05": 1.002,
+   "06": 0.764,
+   "07": 1.082,
+   "08": 1.05,
+   "09": 2.038,
+   "10": 1.07
+  },
+  "ao_fusion": "depth_ao pass 0.66s -> 0.008s (quarter-res AO fused into composite)",
+  "lighting_locked": "AO on, shadow 1536, blob keep"
+ }
+}

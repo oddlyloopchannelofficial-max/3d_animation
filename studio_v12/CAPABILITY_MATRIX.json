@@ -1,0 +1,157 @@
+{
+ "schema": "studio_v12/capability_matrix/v1",
+ "seeded": "2026-12-16",
+ "score_policy": "Evidence-based only. 95/100 aspirational; no invented scores. V10 62/100 user-judged; Renderer V2 tests 72-76/100 self-assessed; neither professional standard.",
+ "capabilities": {
+  "asset_import": {
+   "status": "BLOCKED",
+   "baseline": "GitHub library branch codex-v8-studio-01 tip 01ed4f0e (to re-verify), 700 GLB + 50 packs in '3d designs'; binary GLB download previously blocked, no authorized route verified. Local procedural assets in projects/005_yakhchal_ice/quality_v2/assets_v2.py.",
+   "next_action": "Re-verify branch tip; prove ONE remote GLB download + import + render preview before bulk import. Do not overwrite library; use isolated files/branch."
+  },
+  "asset_validation": {
+   "status": "PLANNED",
+   "baseline": "No dedicated V12 validator yet. Prior practice: preview-inspect in projects/005_yakhchal_ice/quality_v2/ (previews/, contact_sheet_tests.png, REPORT.md). Classification scheme in ASSET_MANIFEST.json.",
+   "next_action": "Build validator checklist + preview render harness; classify library assets only after close-up inspection; no hero approval assumed."
+  },
+  "model_generation": {
+   "status": "BASELINE_RECOVERED",
+   "baseline": "projects/005_yakhchal_ice/quality_v2/assets_v2.py (yakhchal set, ice, palms, fold tunic); pipeline projects/shared_prod/prod.py untouched.",
+   "next_action": "Reference assets_v2.py in place (do not copy yet); audit bevel/topology/detail vs Zack D. Films benchmark; plan hero-quality rebuilds."
+  },
+  "character": {
+   "status": "BASELINE_RECOVERED",
+   "baseline": "MPFB2 human (CC0, walk/facial verified in V6.0); Quality V2 MPFB2 face/hands via projects/005_yakhchal_ice/quality_v2/assets_v2.py. V10 robe-cone bodies were a stated limit.",
+   "next_action": "Close-up face/hand/body test at 1080x1920; fix proportions/grip; no HERO_APPROVED until gate passes."
+  },
+  "animation": {
+   "status": "PLANNED",
+   "baseline": "projects/shared_prod/prod.py untouched (existing production animation); V6.0 MPFB2 walk verified. No dedicated V12 animation module yet.",
+   "next_action": "Extract/reference existing motion code without breaking prod.py; add gait/contact/slow-mo capability tests."
+  },
+  "clothing": {
+   "status": "BASELINE_RECOVERED",
+   "baseline": "Fold tunic in projects/005_yakhchal_ice/quality_v2/assets_v2.py; V10 robe-cone clothing approximated (stated limit).",
+   "next_action": "Garment-over-body test with movement; replace cone/robe approximation; check clipping and fold readability."
+  },
+  "animals": {
+   "status": "PLANNED",
+   "baseline": "V6.0: CC BY dog rigged+walk; fish/bird/snake/insect/dinosaur motion validated but models below hero quality. No V12 animal module/assets yet.",
+   "next_action": "Hero animal sourcing/manual-download list review; species gait tests; none HERO_APPROVED."
+  },
+  "architecture": {
+   "status": "BASELINE_RECOVERED",
+   "baseline": "Procedural yakhchal set in projects/005_yakhchal_ice/quality_v2/assets_v2.py; environment v2 detailed houses (V6 benchmark).",
+   "next_action": "Architecture close-up/midground test; add construction detail, weathering, scale cues."
+  },
+  "environment": {
+   "status": "BASELINE_RECOVERED",
+   "baseline": "Environment v2 (leaf-card trees, detailed houses, snowline mountains, 0.805s avg/1.038 worst bench); Quality V2 leaflet palms + desert/mountains in assets_v2.py.",
+   "next_action": "Environment capability test (Test B successor); depth/composition audit; palm/vegetation improvement."
+  },
+  "materials": {
+   "status": "BASELINE_RECOVERED",
+   "baseline": "Renderer V2 GGX + bump in projects/005_yakhchal_ice/quality_v2/renderer_v2.py commit b0f6cb2c on branch muse-yakhchal-005; layered ice in assets_v2.py.",
+   "next_action": "Material macro tests (ice/water successor to Test C); controlled saturation, no glossy-toy look."
+  },
+  "renderer": {
+   "status": "BASELINE_RECOVERED",
+   "baseline": "projects/005_yakhchal_ice/quality_v2/renderer_v2.py commit b0f6cb2c on branch muse-yakhchal-005 (1536 PCF shadows, contact shadows, GGX, bump, ACES, haze, split-tone grade). Pipeline projects/shared_prod/prod.py untouched.",
+   "next_action": "Recover/reference renderer_v2.py in place; benchmark before changes; do not copy/overwrite validated code yet."
+  },
+  "lighting": {
+   "status": "BASELINE_RECOVERED",
+   "baseline": "Renderer V2 lighting in renderer_v2.py (b0f6cb2c): 1536 PCF shadows, contact shadows, ACES, split-tone grade.",
+   "next_action": "Lighting layer test (Sun layer); check shadow softness, exposure, skin/material readability."
+  },
+  "atmosphere": {
+   "status": "BASELINE_RECOVERED",
+   "baseline": "Haze in renderer_v2.py (b0f6cb2c). No dedicated atmosphere system yet.",
+   "next_action": "Atmosphere test at desert scale; ensure haze adds depth without washing detail."
+  },
+  "camera": {
+   "status": "PLANNED",
+   "baseline": "Spidercam living-world camera in projects/shared_prod/prod.py untouched; V11 60s production using existing pipeline.",
+   "next_action": "Reference prod.py camera; define V12 camera moves/composition gates; no simultaneous heavy renders."
+  },
+  "educational_effects": {
+   "status": "PLANNED",
+   "baseline": "Selective inverted-hull yellow outline verified (V6 benchmark, true outline not tint); labels/captions in existing prod.py pipeline untouched.",
+   "next_action": "Annotation readability test at final resolution; max labels, outline preserves original material."
+  },
+  "audio": {
+   "status": "PLANNED",
+   "baseline": "Existing productions: SFX + Tamil captions + timestamped script + .srt, no suitable free Tamil TTS; voiceover left for CapCut. No copyrighted music.",
+   "next_action": "Audio layer test; loudness/sync QA; never delay for unsuitable TTS."
+  },
+  "quality_control": {
+   "status": "PLANNED",
+   "baseline": "Quality V2 tests A/B/C + REPORT.md in projects/005_yakhchal_ice/quality_v2/; gates seeded in QUALITY_GATES.json.",
+   "next_action": "Run 10 layers + 10 capability tests sequentially; checkpoint each validated layer."
+  },
+  "rendering": {
+   "status": "PLANNED",
+   "baseline": "V11: projects/005_yakhchal_v11, 12x300 segments, ~1500/3600 frames at 16:52 UTC 2026-12-16, ~0.8-0.94 s/frame recent. Renderer V2 bench A 1.80 / B 1.70 / C 1.96 s/frame.",
+   "next_action": "Heavy rendering sequential only; wait for V11; never cut resolution/fps/geometry/lighting silently for time."
+  },
+  "optimization": {
+   "status": "PLANNED",
+   "baseline": "Measured: Renderer V2 1.70-1.96 s/frame; 45s extrapolation 81-86 min render alone; 120 min total unproven without optimization. Cycles/Eevee numbers in prior system (see memory), not V12 baseline.",
+   "next_action": "Profile renderer_v2.py on representative frames; benchmark any change; report limits honestly, zero-cost only."
+  }
+ },
+ "capability_tests": {
+  "01": {
+   "status": "PASS_WITH_LIMITS",
+   "limits": "Eyes/brows read, facing +Z correct, DOF clean; turban still chef-like, beard mask-like, sash stripes gaudy. Not hero close-up grade."
+  },
+  "02": {
+   "status": "PASS_WITH_LIMITS",
+   "limits": "Walk/lift/carry evidenced, palms under block, feet planted in frames; striped trousers, camera framing fixed after 2 clip re-renders."
+  },
+  "03": {
+   "status": "PASS_WITH_LIMITS",
+   "limits": "Bend + walk, robe/tunic length readable, legs present; trousers pale/striped, scarf helmet-like."
+  },
+  "04": {
+   "status": "PASS_WITH_LIMITS",
+   "limits": "One hump confirmed, head +X, pacing gait, handler scale ok; woven texture, tube muzzle, shoe feet, matka on flank. Midground only."
+  },
+  "05": {
+   "status": "PASS_WITH_LIMITS",
+   "limits": "Dome/buttress/arch read, house readable >=~15m, shadows ground; adobe blocks large, house primitive up close."
+  },
+  "06": {
+   "status": "FAIL",
+   "limits": "Palm frond shadows + haze work, but mountains still cone-like, dunes read as dark arches, palm cartoonish. Background only."
+  },
+  "07": {
+   "status": "PASS_WITH_LIMITS",
+   "limits": "Frosted translucent block, teal rippled water, sheet grows; sheet still plank-like strips, block styrofoam-leaning."
+  },
+  "08": {
+   "status": "PASS",
+   "limits": "AO on, shadow 1536, blob keep locked; cast+frond shadows, one exposure holds skin/brick/ice."
+  },
+  "09": {
+   "status": "PASS_WITH_LIMITS",
+   "limits": "Continuous spidercam, dome reveal, DOF pull; worker small at start, palm frond edge intrusion t0.2."
+  },
+  "10": {
+   "status": "PASS_WITH_LIMITS",
+   "limits": "Labels legible, cutaway interior + below-ground ice store readable, ground section fixed; outline weakly evidenced (block behind worker), arrow thick."
+  }
+ },
+ "asset_classifications_2026_12_17": {
+  "HUM_IND_001_002": "MIDGROUND (portrait usable stylized; turban/beard limit hero)",
+  "persian_robe_tunic": "MIDGROUND (shared-pose fit ok; template/sash stripes)",
+  "ANM_018_camel": "MIDGROUND (one hump, gait ok; texture/muzzle/feet limit)",
+  "windcatcher_house": "BACKGROUND >=15m (primitive closer)",
+  "PLT_005_palm": "BACKGROUND (silhouette/frond shadow; cartoon fronds)",
+  "matka_amphora": "MIDGROUND props (saturated glaze muted; scale care)",
+  "procedural_dome": "MIDGROUND (silhouette reads; block scale large)",
+  "procedural_ice_water": "MIDGROUND (frosted block ok; sheet plank-like)",
+  "dunes_mountains": "BACKGROUND far only (cone/arch read)",
+  "hero_approved": "NONE"
+ },
+ "phase9_10_updated": "2026-12-17"
+}

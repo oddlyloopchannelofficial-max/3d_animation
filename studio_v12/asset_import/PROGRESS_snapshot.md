@@ -1,0 +1,73 @@
+# V8 library checkpoint
+
+Branch codex-v8-studio-01. The first 626 assets comprise 519 previously indexed entries plus 96 recovered people and 11 recovered garments. The 23 older prototypes are excluded.
+
+750/750 inventoried (100.00%). 700 GLBs and 50 surface packs. 0 inventory slots remain. Blender import, SHA-256, position signatures and rig checks are technical checks only. No new hero approval. Review close-ups, garment collisions, species anatomy, action timing and Muse playback separately.
+
+## Inventory
+
+- Animals — 50
+- Birds — 50
+- Buildings — 50
+- Clothing — 50
+- Everyday Objects — 50
+- Furniture — 50
+- Historical Houses — 50
+- Humans — 100
+- Materials and Textures — 50
+- Mechanical Components — 50
+- Modern Houses — 50
+- Mountains and Terrain — 50
+- Trees and Plants — 50
+- Vehicles — 50
+
+## Resume
+
+Use the current branch tip and 3d designs/asset_index.json. Preserve existing files. Tools/catalogue.json records the expansion requests. Compare its IDs to the live index before scheduling work. Run Tools/ledger.py from 3d designs after Blender checks. Verify the branch after each ten new files and the final partial batch. The earlier interrupted MP4 is not a deliverable.
+
+## Verified recovery and expansion
+
+- 6e71d4e6 secured all 107 recovered files and reconciled 626 entries. Every recovered GLB was read back through GitHub and matched its Git blob SHA.
+- 9860ff49 reached 750 after twelve groups of ten and one group of four. Tools/catalogue.json lists the 124 added IDs and names.
+- 4405d634, 7af96289 and 23f87de3 updated 30 study meshes. All 124 expansion files matched their remote Git blob hashes after refinement.
+- 57d66e9b published proof sheets covering all 700 GLBs. Quality Reports/Review.json records the visual triage. Existing background and limited-use classifications are inherited, not new hero approvals.
+- SCENE.md documents the 45-second scene, its tested offline checks and the missing Muse runtime. The nine Cycles previews are composition checks only. The MP4 is pending.
+- 6cd7e883 added the scene and first rejection list. The eight excluded studies were subsequently revised, compacted, reimported and marked for review. All eight remain excluded from automatic selection. The three primates have head scanning only. The kangaroo has a preliminary vertical hop and the turtle has a neck motion. More species-specific locomotion and fit checks are needed.
+- Current status covers 350 inherited background approvals, 112 inherited limited-use approvals and 288 review entries. Zero hero approvals. Next priority is motion and interaction review, improved surfaces and faces, then a full Muse proof run before production.
+
+## V9  •  16 December 2026
+
+Recovery base c636c25d. All 750 digests and GLB or ZIP structures checked. See Quality Reports/V9_baseline.json. No hero promotions.
+
+- V9 surface pass MAT 1 through 10. ZIP decode, seam checks and CPU sphere previews passed. Renderer approval pending.
+- V9 surface pass MAT 11 through 20. ZIP decode, seam checks and CPU sphere previews passed. Renderer approval pending.
+- V9 surface pass MAT 21 through 30. ZIP decode, seam checks and CPU sphere previews passed. Renderer approval pending.
+- V9 surface pass MAT 31 through 40. ZIP decode, seam checks and CPU sphere previews passed. Renderer approval pending.
+- V9 surface pass MAT 41 through 50. ZIP decode, seam checks and CPU sphere previews passed. Renderer approval pending.
+- Mesh batch 01 • BRD_013_Peacock through CLO_045_Running_set. 10/700 upgraded. Blender import and bounds passed. Hero approval pending.
+- Mesh batch 02 • HUM_AME_001 through HUM_AME_010. 20/700 upgraded. Blender import and bounds passed. Hero approval pending.
+- Mesh batch 03 • HUM_AME_011 through HUM_AME_020. 30/700 upgraded. Blender import and bounds passed. Hero approval pending.
+- Mesh batch 04 • HUM_AME_021 through HUM_AME_030. 40/700 upgraded. Blender import and bounds passed. Hero approval pending.
+- Mesh batch 05 • HUM_AME_031 through HUM_AME_040. 50/700 upgraded. Blender import and bounds passed. Hero approval pending.
+- Mesh batch 06 • HUM_AME_041 through HUM_AME_050. 60/700 upgraded. Blender import and bounds passed. Hero approval pending.
+- Mesh batch 07 • HUM_IND_001 through HUM_IND_010. 70/700 upgraded. Blender import and bounds passed. Hero approval pending.
+- Mesh batch 08 • HUM_IND_011 through HUM_IND_020. 80/700 upgraded. Blender import and bounds passed. Hero approval pending.
+- Mesh batch 09 • HUM_IND_021 through HUM_IND_030. 90/700 upgraded. Blender import and bounds passed. Hero approval pending.
+- Mesh batch 10 • HUM_IND_031 through HUM_IND_040. 100/700 upgraded. Blender import and bounds passed. Hero approval pending.
+- Mesh batch 11 • HUM_IND_041 through HUM_IND_050. 110/700 upgraded. Blender import and bounds passed. Hero approval pending.
+- Mesh batch 12 • ANM_001_Anemonefish through ANM_010_Bull. 120/700 upgraded. Blender import and bounds passed. Hero approval pending.
+- Mesh batch 13 • ANM_011_Buffalo through ANM_020_Lion. 130/700 upgraded. Blender import and bounds passed. Hero approval pending.
+- Mesh batch 14 • ANM_021_Tiger through ANM_025_Fox. 135/700 upgraded (19.29%). 565 remaining. Hero approval pending. See 3d designs/Quality Reports/V92_14.md. Resume at ANM_026_Bear after checking the live replacement log.
+
+## V9.3 completion criteria
+
+Initial revisions do not confer approval. After revisions, review all 750 including the first 135. Require evidence for 700 APPROVED_HERO models and 50 production-ready packs. Inspect anatomy, continuous natural motion, fit and deformation, surfaces, lighting and close-ups as applicable, test Muse playback and preserve sources and proof. Rework and re-render failures. No additional spend.
+
+- Batch 15 · ANM_026_Bear through ANM_030_Giraffe · 140/700 upgraded, 560 pending. No hero approvals added. See 3d designs/Quality Reports/V93_15.md. Next ANM_031_Zebra.
+- Batch 16 · ANM_031_Zebra through ANM_035_Gorilla · 145/700 upgraded, 555 pending. No hero approvals added. See 3d designs/Quality Reports/V93_16.md. Next ANM_036_Chimpanzee.
+- Batch 17 · ANM_036_Chimpanzee through ANM_040_Mouse · 150/700 upgraded, 550 pending. No hero approvals added. See 3d designs/Quality Reports/V93_17.md. Next ANM_041_Crocodile.
+- Batch 18 · ANM_041_Crocodile through ANM_045_Turtle · 155/700 upgraded, 545 pending. No hero approvals added. See 3d designs/Quality Reports/V93_18.md. Next ANM_046_Shark.
+- Batch 19 · ANM_046_Shark through ANM_050_Crab · 160/700 upgraded, 540 pending. No hero approvals added. See 3d designs/Quality Reports/V93_19.md. Next BRD_001_Gull.
+- Batch 20 · BRD_001_Gull through BRD_005_Mallard · 165/700 upgraded, 535 pending. No hero approvals added. See 3d designs/Quality Reports/V93_20.md. Next BRD_006_Pigeon.
+- Batch 21 · BRD_006_Pigeon through BRD_010_Hawk · 170/700 upgraded, 530 pending. No hero approvals added. See 3d designs/Quality Reports/V93_21.md. Next BRD_011_Owl.
+- Batch 22 · BRD_011_Owl through BRD_017_Flamingo · 175/700 upgraded, 525 pending. No hero approvals added. See 3d designs/Quality Reports/V93_22.md. Next BRD_020_Woodpecker.

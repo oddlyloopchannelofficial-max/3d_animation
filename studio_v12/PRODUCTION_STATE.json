@@ -1,0 +1,95 @@
+{
+ "schema": "studio_v12/production_state/v1",
+ "seeded": "2026-12-16",
+ "note": "Seeded 2026-12-16 at V12 start. Heavy render (V11) running on VM; this scaffolding is non-render, CPU-light work.",
+ "default_spec": {
+  "duration_s": 60,
+  "width": 1080,
+  "height": 1920,
+  "fps": 60,
+  "frames": 3600
+ },
+ "constraints": {
+  "budget_inr": 0,
+  "personal_hardware": false,
+  "heavy_rendering": "sequential_only",
+  "quality_over_time": true,
+  "never_silently_cut": [
+   "resolution",
+   "fps",
+   "geometry",
+   "texture",
+   "lighting"
+  ]
+ },
+ "projects": {
+  "v10_yakhchal": {
+   "path": "projects/005_yakhchal_ice",
+   "duration_s": 45,
+   "user_score_out_of_100": 62,
+   "professional_standard": false
+  },
+  "renderer_v2_tests": {
+   "path": "projects/005_yakhchal_ice/quality_v2",
+   "tests": [
+    "A_human_carrying_ice_4s",
+    "B_yakhchal_environment_5s",
+    "C_ice_water_macro_4s"
+   ],
+   "self_assessed_score_range": [
+    72,
+    76
+   ],
+   "professional_standard": false
+  },
+  "v11_yakhchal_60s": {
+   "path": "projects/005_yakhchal_v11",
+   "status": "RENDERING_AT_V12_START",
+   "segments": "12x300",
+   "frames_done_at_2026_12_16_1652_utc": "~1500/3600",
+   "recent_s_per_frame": [
+    0.8,
+    0.94
+   ],
+   "outcome": "PENDING"
+  }
+ },
+ "baselines": {
+  "renderer": "projects/005_yakhchal_ice/quality_v2/renderer_v2.py commit b0f6cb2c branch muse-yakhchal-005",
+  "assets": "projects/005_yakhchal_ice/quality_v2/assets_v2.py",
+  "pipeline": "projects/shared_prod/prod.py untouched"
+ },
+ "github_library": {
+  "branch": "codex-v8-studio-01",
+  "tip": "01ed4f0e",
+  "tip_status": "TO_RE_VERIFY",
+  "glb_count": 700,
+  "packs": 50,
+  "hero_approval": false,
+  "binary_download": "PREVIOUSLY_BLOCKED"
+ },
+ "modules": {
+  "asset_import": "BLOCKED",
+  "asset_validation": "PLANNED",
+  "model_generation": "BASELINE_RECOVERED",
+  "character": "BASELINE_RECOVERED",
+  "animation": "PLANNED",
+  "clothing": "BASELINE_RECOVERED",
+  "animals": "PLANNED",
+  "architecture": "BASELINE_RECOVERED",
+  "environment": "BASELINE_RECOVERED",
+  "materials": "BASELINE_RECOVERED",
+  "renderer": "BASELINE_RECOVERED",
+  "lighting": "BASELINE_RECOVERED",
+  "atmosphere": "BASELINE_RECOVERED",
+  "camera": "PLANNED",
+  "educational_effects": "PLANNED",
+  "audio": "PLANNED",
+  "quality_control": "PLANNED",
+  "rendering": "PLANNED",
+  "optimization": "PLANNED"
+ },
+ "phase": "Phase1-10 complete; capability tests 08 PASS, 01-05/07/09/10 PASS_WITH_LIMITS, 06 FAIL; 60s production NOT started (gate fail); GitHub push pending approval (branch muse-studio-v12 creation interrupted by service restart, user offline)",
+ "updated": "2026-12-17T01:06+05:30",
+ "next_action": "User verdict on V12_TEST_01..10 clips; if accept level, 60s production ~83min render estimate; else hero-asset fixes (headwear/beard, camel, mountains/palm, ice sheet). GitHub: create muse-studio-v12 from muse-yakhchal-005 b0f6cb2c, push 44 text files manifest /tmp/v12_paths.txt (regenerate)."
+}

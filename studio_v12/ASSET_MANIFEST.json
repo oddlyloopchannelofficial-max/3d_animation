@@ -1,0 +1,51 @@
+{
+  "schema": "studio_v12/asset_manifest/v1",
+  "seeded": "2026-12-16",
+  "classification_scheme": [
+    "HERO_APPROVED",
+    "MIDGROUND_APPROVED",
+    "BACKGROUND_APPROVED",
+    "REQUIRES_IMPROVEMENT",
+    "REJECTED"
+  ],
+  "policy": "No hero approval assumed. Close-up inspection required before HERO_APPROVED. Library: codex-v8-studio-01 tip 01ed4f0e to re-verify, 700 GLB + 50 packs, binary download previously blocked, none classified yet.",
+  "hero_approved_count": 0,
+  "local_assets": [
+    {
+      "id": "mpfb2_humans",
+      "classification": "REQUIRES_IMPROVEMENT",
+      "justification": "MPFB2 face/hands improved in Quality V2, but overall tests 72-76/100 and V10 robe-cone/imprecise grip limits; no close-up hero gate passed yet.",
+      "source": "projects/005_yakhchal_ice/quality_v2/assets_v2.py / MPFB2 (CC0)"
+    },
+    {
+      "id": "environment_mountains",
+      "classification": "MIDGROUND_APPROVED",
+      "justification": "Environment v2 snowline mountains / desert backdrop read at distance in tests (72-76/100 overall); not inspected/passed as hero close-up.",
+      "source": "projects/005_yakhchal_ice/quality_v2/assets_v2.py / MPFB2 (CC0)"
+    },
+    {
+      "id": "yakhchal_procedural_set",
+      "classification": "REQUIRES_IMPROVEMENT",
+      "justification": "Procedural yakhchal in assets_v2.py; V10 judged 62/100 overall, architecture detail/weathering not yet hero-validated.",
+      "source": "projects/005_yakhchal_ice/quality_v2/assets_v2.py / MPFB2 (CC0)"
+    },
+    {
+      "id": "ice_layered",
+      "classification": "MIDGROUND_APPROVED",
+      "justification": "Layered ice macro (Test C) improved material read, but within 72-76/100 self-assessment; not hero-approved at macro close-up gate.",
+      "source": "projects/005_yakhchal_ice/quality_v2/assets_v2.py / MPFB2 (CC0)"
+    },
+    {
+      "id": "palms_leaflet",
+      "classification": "REQUIRES_IMPROVEMENT",
+      "justification": "Leaflet palms improved over segmented fronds (V10 limit), still stylized within 72-76/100 tests; vegetation realism not hero-validated.",
+      "source": "projects/005_yakhchal_ice/quality_v2/assets_v2.py / MPFB2 (CC0)"
+    }
+  ],
+  "library_assets": {
+    "status": "UNCLASSIFIED",
+    "count_glb": 700,
+    "packs": 50,
+    "reason": "Binary download previously blocked; no close-up inspection; no hero approval."
+  }
+}

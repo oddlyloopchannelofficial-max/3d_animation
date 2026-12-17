@@ -1,0 +1,29 @@
+{
+  "schema": "studio_v12/render_manifest/v1",
+  "seeded": "2026-12-16",
+  "heavy_rendering": "sequential_only",
+  "active_at_seed": {
+    "project": "projects/005_yakhchal_v11",
+    "spec": "60s 1080x1920 native 60fps 3600 frames",
+    "segments": "12x300",
+    "progress_at_2026_12_16_1652_utc": "~1500/3600 frames",
+    "recent_s_per_frame": [
+      0.8,
+      0.94
+    ]
+  },
+  "renderer_v2_bench_s_per_frame": {
+    "test_A": 1.8,
+    "test_B": 1.7,
+    "test_C": 1.96,
+    "extrapolated_45s_render_min": [
+      81,
+      86
+    ],
+    "note": "Render alone; 120 min total production unproven without optimization."
+  },
+  "v12_production": {
+    "status": "NOT_STARTED",
+    "gate": "Only after 10 layers + 10 capability tests pass quality gates."
+  }
+}

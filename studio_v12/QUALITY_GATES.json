@@ -1,0 +1,145 @@
+{
+ "schema": "studio_v12/quality_gates/v1",
+ "seeded": "2026-12-16",
+ "target_score_out_of_100": 95,
+ "target_is_aspirational": true,
+ "invented_scores_allowed": false,
+ "baseline_evidence": {
+  "v10_yakhchal_user_score": 62,
+  "renderer_v2_tests_self_assessed": [
+   72,
+   76
+  ],
+  "professional_standard_met": false
+ },
+ "layers": [
+  {
+   "layer": "Shapes",
+   "status": "PENDING",
+   "evidence": "Baseline evidence only: V10 62/100, Renderer V2 tests 72-76/100; layer not yet validated in V12."
+  },
+  {
+   "layer": "Clay",
+   "status": "PENDING",
+   "evidence": "Baseline evidence only: V10 62/100, Renderer V2 tests 72-76/100; layer not yet validated in V12."
+  },
+  {
+   "layer": "Sun",
+   "status": "PENDING",
+   "evidence": "Baseline evidence only: V10 62/100, Renderer V2 tests 72-76/100; layer not yet validated in V12."
+  },
+  {
+   "layer": "Color",
+   "status": "PENDING",
+   "evidence": "Baseline evidence only: V10 62/100, Renderer V2 tests 72-76/100; layer not yet validated in V12."
+  },
+  {
+   "layer": "People",
+   "status": "PENDING",
+   "evidence": "Baseline evidence only: V10 62/100, Renderer V2 tests 72-76/100; layer not yet validated in V12."
+  },
+  {
+   "layer": "Air",
+   "status": "PENDING",
+   "evidence": "Baseline evidence only: V10 62/100, Renderer V2 tests 72-76/100; layer not yet validated in V12."
+  },
+  {
+   "layer": "Camera",
+   "status": "PENDING",
+   "evidence": "Baseline evidence only: V10 62/100, Renderer V2 tests 72-76/100; layer not yet validated in V12."
+  },
+  {
+   "layer": "Effects",
+   "status": "PENDING",
+   "evidence": "Baseline evidence only: V10 62/100, Renderer V2 tests 72-76/100; layer not yet validated in V12."
+  },
+  {
+   "layer": "Audio",
+   "status": "PENDING",
+   "evidence": "Baseline evidence only: V10 62/100, Renderer V2 tests 72-76/100; layer not yet validated in V12."
+  },
+  {
+   "layer": "Quality",
+   "status": "PENDING",
+   "evidence": "Baseline evidence only: V10 62/100, Renderer V2 tests 72-76/100; layer not yet validated in V12."
+  }
+ ],
+ "capability_tests": [
+  {
+   "id": "capability_test_01",
+   "status": "PASS_WITH_LIMITS",
+   "evidence": "quality_control/previews/final/test_01/contact_sheet.png + previews/clip_frames/test_01_clip_sheet.png + ~/workspace/your_files/V12_TEST_01_Human_Portrait.mp4 (3.0s 1080x1920 60fps 180f 3029030B ffprobe)",
+   "limits": "Eyes/brows read, facing +Z correct, DOF clean; turban still chef-like, beard mask-like, sash stripes gaudy. Not hero close-up grade."
+  },
+  {
+   "id": "capability_test_02",
+   "status": "PASS_WITH_LIMITS",
+   "evidence": "quality_control/previews/final/test_02/contact_sheet.png + previews/clip_frames/test_02_clip_sheet.png + ~/workspace/your_files/V12_TEST_02_Walk_Lift_Carry.mp4 (4.0s 1080x1920 60fps 240f 6659834B ffprobe)",
+   "limits": "Walk/lift/carry evidenced, palms under block, feet planted in frames; striped trousers, camera framing fixed after 2 clip re-renders."
+  },
+  {
+   "id": "capability_test_03",
+   "status": "PASS_WITH_LIMITS",
+   "evidence": "quality_control/previews/final/test_03/contact_sheet.png + previews/clip_frames/test_03_clip_sheet.png + ~/workspace/your_files/V12_TEST_03_Clothing_Bend_Walk.mp4 (4.0s 1080x1920 60fps 240f 6296478B ffprobe)",
+   "limits": "Bend + walk, robe/tunic length readable, legs present; trousers pale/striped, scarf helmet-like."
+  },
+  {
+   "id": "capability_test_04",
+   "status": "PASS_WITH_LIMITS",
+   "evidence": "quality_control/previews/final/test_04/contact_sheet.png + previews/clip_frames/test_04_clip_sheet.png + ~/workspace/your_files/V12_TEST_04_Camel_Walk.mp4 (4.0s 1080x1920 60fps 240f 5037984B ffprobe)",
+   "limits": "One hump confirmed, head +X, pacing gait, handler scale ok; woven texture, tube muzzle, shoe feet, matka on flank. Midground only."
+  },
+  {
+   "id": "capability_test_05",
+   "status": "PASS_WITH_LIMITS",
+   "evidence": "quality_control/previews/final/test_05/contact_sheet.png + previews/clip_frames/test_05_clip_sheet.png + ~/workspace/your_files/V12_TEST_05_Architecture.mp4 (4.0s 1080x1920 60fps 240f 4986013B ffprobe)",
+   "limits": "Dome/buttress/arch read, house readable >=~15m, shadows ground; adobe blocks large, house primitive up close."
+  },
+  {
+   "id": "capability_test_06",
+   "status": "FAIL",
+   "evidence": "quality_control/previews/final/test_06/contact_sheet.png + previews/clip_frames/test_06_clip_sheet.png + ~/workspace/your_files/V12_TEST_06_Environment.mp4 (4.0s 1080x1920 60fps 240f 5825201B ffprobe)",
+   "limits": "Palm frond shadows + haze work, but mountains still cone-like, dunes read as dark arches, palm cartoonish. Background only."
+  },
+  {
+   "id": "capability_test_07",
+   "status": "PASS_WITH_LIMITS",
+   "evidence": "quality_control/previews/final/test_07/contact_sheet.png + previews/clip_frames/test_07_clip_sheet.png + ~/workspace/your_files/V12_TEST_07_Ice_Water_Macro.mp4 (3.0s 1080x1920 60fps 180f 3427340B ffprobe)",
+   "limits": "Frosted translucent block, teal rippled water, sheet grows; sheet still plank-like strips, block styrofoam-leaning."
+  },
+  {
+   "id": "capability_test_08",
+   "status": "PASS",
+   "evidence": "quality_control/previews/final/test_08/contact_sheet.png + previews/clip_frames/test_08_clip_sheet.png + ~/workspace/your_files/V12_TEST_08_Lighting_AO_Shadow.mp4 (3.0s 1080x1920 60fps 180f 1459023B ffprobe)",
+   "limits": "AO on, shadow 1536, blob keep locked; cast+frond shadows, one exposure holds skin/brick/ice."
+  },
+  {
+   "id": "capability_test_09",
+   "status": "PASS_WITH_LIMITS",
+   "evidence": "quality_control/previews/final/test_09/contact_sheet.png + previews/clip_frames/test_09_clip_sheet.png + ~/workspace/your_files/V12_TEST_09_Spidercam_DOF.mp4 (4.0s 1080x1920 60fps 240f 6647479B ffprobe)",
+   "limits": "Continuous spidercam, dome reveal, DOF pull; worker small at start, palm frond edge intrusion t0.2."
+  },
+  {
+   "id": "capability_test_10",
+   "status": "PASS_WITH_LIMITS",
+   "evidence": "quality_control/previews/final/test_10/contact_sheet.png + previews/clip_frames/test_10_clip_sheet.png + ~/workspace/your_files/V12_TEST_10_Educational_Cutaway.mp4 (4.0s 1080x1920 60fps 240f 4685049B ffprobe)",
+   "limits": "Labels legible, cutaway interior + below-ground ice store readable, ground section fixed; outline weakly evidenced (block behind worker), arrow thick."
+  }
+ ],
+ "rules": [
+  "Preview-inspect-correct-reinspect per layer",
+  "Validated checkpoint per layer",
+  "Honest PASS/FAIL/BLOCKED",
+  "Never full-render with unresolved critical defects",
+  "Never silently cut resolution/fps/geometry/texture/lighting for time"
+ ],
+ "lighting_defaults_locked": {
+  "ao": "on (quarter-res, fused into composite)",
+  "shadow_size": 1536,
+  "blob_shadows": "keep",
+  "basis": "Test08 A/B previews + bench pass timings; 1024/2048 visually indistinguishable at test distance, 1536 middle cost"
+ },
+ "phase9_10_updated": "2026-12-17",
+ "production_60s_justified": false,
+ "production_note": "Capability system works end-to-end and beats V2 bench, but visual quality remains stylized (turban/beard, camel texture, cone mountains, plank ice sheet); not Zack benchmark, no invented score. 60s production NOT justified on quality gate; user verdict on clips required."
+}
