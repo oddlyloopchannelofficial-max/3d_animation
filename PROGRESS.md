@@ -136,3 +136,5 @@ Initial revisions do not confer approval. After revisions, review all 750 includ
 - V10 batch 70 · CLO_007_Field_shirt through CLO_011_Saree · 413/700 initial. Next CLO_012_Saree_blouse. See 3d designs/Quality Reports/V10_70.json. No new approvals.
 
 - V10 batch 71 · CLO_012_Saree_blouse through CLO_016_Tee · 418/700 initial. Next CLO_017_Polo_T-shirt. See 3d designs/Quality Reports/V10_71.json. No new approvals.
+
+- V10 batch 72 · CLO_017_Polo_T-shirt through CLO_021_Office_trousers · 423/700 initial. Next CLO_022_Trousers. See 3d designs/Quality Reports/V10_72.json. No new approvals.

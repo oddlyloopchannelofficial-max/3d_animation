@@ -1,6 +1,6 @@
-# Library checkpoint · batch 71
+# Library checkpoint · batch 72
 
-418/700 initial model upgrades. 282 remaining. Next **CLO_017_Polo_T-shirt**.
+423/700 initial model upgrades. 277 remaining. Next **CLO_022_Trousers**.
 Zero hero and material approvals. All 750 need final visual and runtime tests.
-Parent commit `dfc54b308885f39df17c07ae50255c84d22a51a0`. The containing commit supplies its own SHA via git rev-parse HEAD.
+Parent commit `6defaecb12f2a4c233e11165855af008fb2e988e`. The containing commit supplies its own SHA via git rev-parse HEAD.
 See [resume list](Quality%20Reports/resume.json) for exact IDs and [history](../PROGRESS.md) for prior batches.
