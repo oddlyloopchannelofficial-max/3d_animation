@@ -174,3 +174,7 @@ Verified Batch 80 asset commit f9de437ebbe8d85ebf83ff8ee1347a20b7112551. Catalog
 - V10 batch 81 · HSE_HIST_011_Cabin through HSE_HIST_015_Cabin · 465/700 initial. Next HSE_HIST_016_Cabin. See 3d designs/Quality Reports/V10_81.json. No new approvals.
 
 Batch 82 starts with HSE_HIST_016_Cabin. Full animation passes for humans, animals, birds, mechanics and outfits remain 0 each. Demo 0/3600 frames. Use git rev-parse HEAD for checkpoint SHA and verify against origin. Recovery counts and tools are in Quality Reports/resume.json under 3d designs.
+
+- V10 batch 82 · HSE_HIST_016_Cabin through HSE_HIST_020_Cabin · 470/700 initial. Next HSE_HIST_021_Terrace. See 3d designs/Quality Reports/V10_82.json. No new approvals.
+
+Batch 83 starts with HSE_HIST_021_Terrace. Full animation passes for humans, animals, birds, mechanics and outfits remain 0 each. Demo 0/3600 frames. Use git rev-parse HEAD for checkpoint SHA and verify against origin. Recovery counts and tools are in Quality Reports/resume.json under 3d designs.
