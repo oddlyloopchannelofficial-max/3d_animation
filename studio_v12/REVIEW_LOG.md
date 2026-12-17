@@ -29,3 +29,14 @@ Seeded 2026-12-16 at V12 start. Heavy render (V11) running on VM; this scaffoldi
 - Bench test09 profile_sync 24f: mean 1.388 median 1.385 p95 1.666 s/frame; 3600f ESTIMATE 83.3min. vs V2 1.70-1.96. Lighting locked: AO on, shadow 1536, blob keep.
 - Unit tests after fixes: renderer 45/45, character 62/62.
 - 60s production NOT started, GitHub NOT pushed (per instruction). Quality gate does NOT justify 60s: stylized, below Zack benchmark; user clip verdict required.
+
+## V13 hero correction — 2026-12-17
+- Studio push DONE: branch muse-studio-v12 created from muse-yakhchal-005 b0f6cb2c, commit 9e6e296565fb0bf890ba43e0e0f62f58ea9985b7 (52 text files, verified head). User approved.
+- Library sync: codex-v8-studio-01 tip ba902f3dacc5 (2026-12-17 08:30 UTC), PROGRESS 383/700 initial upgrades (368 claim superseded), zero hero approvals. Index snapshot asset_import/asset_index_latest.json.
+- Visual-only override applied to test harness: labels disabled (arrows/outlines only), encode -an (no audio track).
+- Workstreams: human/clothing/animation, environment/architecture/ice-water/camel, asset sync/classify. Renders sequential after integration.
+
+## V13 hero tests rendered 2026-12-17
+- 10 clips silent/no-audio/no-text, 1080x1920/60fps ffprobe verified, your_files/V13HERO_TEST_01..10. Render mean 1.08-2.19 s/frame; 60s extrapolation ~95-130min render (labelled estimate).
+- Verdicts: 08 PASS; 01-07,09,10 PASS_WITH_LIMITS (06 upgraded FAIL->PASS_WITH_LIMITS: cone mountains/cartoon palms eliminated, mountains still pale/pointy, sand pattern visible). Hero-approved 0. Gate: 60s NOT started.
+- Fixes during rounds: snowline bare-desert, camel saddle/matka removed, cutaway inner-shell/soil/pit/beams clip, interior emissive lift, mountain height/color.

@@ -46,7 +46,7 @@ import numpy as np
 _HERE = os.path.dirname(os.path.abspath(__file__))
 _STUDIO = os.path.dirname(_HERE)
 _REPO = os.path.dirname(_STUDIO)
-for _p in (os.path.join(_STUDIO, "renderer"),
+for _p in (_HERE, os.path.join(_STUDIO, "renderer"),
            os.path.join(_STUDIO, "asset_import"),
            os.path.join(_STUDIO, "clothing")):
     if _p not in sys.path:
@@ -56,6 +56,7 @@ from renderer_v3 import Item, Material, TextureRef  # noqa: E402
 from glb_loader_v3 import (apply_material_roles, classify_human_materials,  # noqa: E402
                            load_glb_v3, slerp, trs_matrix)
 import clothing_v3 as clo  # noqa: E402
+import hero_human_v4 as hv4  # noqa: E402  (V13 hero correction helpers)
 
 # --------------------------------------------------------------------- sources
 SOURCES = {
@@ -349,8 +350,14 @@ class CharacterSpec:
     # (suit prim is torso+legs); hiding it leaves gaps. Default keeps it
     # retextured as an under-layer. Library bodies are complete, so their
     # default clothes are always hidden when dressed.
-    face_correction: bool = False      # hook: enable per production need
+    face_correction: bool = True       # V4: default ON — with no
+    # face_region it runs the safe global skin cleanup (low-frequency
+    # blotch/seam compression, hero_human_v4.clean_skin_texture); with a
+    # face_region it runs the targeted cheek-mark inpaint instead.
     face_region: tuple = None          # (u0,v0,u1,v1) UV box for the mark
+    skin_cleanup_strength: float = 0.55
+    face_detail: bool = True           # eyelid crescents (+ brow/lip
+    # overlays only where the asset lacks those prims), landmark-placed
     seed: int = 1
 
 
@@ -368,6 +375,8 @@ class CarrySpec:
     bob_follow: float = 1.0
     lean: float = 0.09                 # spine load-lean (rad)
     finger_curl: float = 0.85          # 0..1 (MPFB fingers only)
+    finger_spread: float = 1.0         # V4 per-finger spread scale
+    thumb_oppose: float = 0.7          # V4 thumb opposition 0..1
 
 
 # --------------------------------------------------------------------- character
@@ -414,16 +423,56 @@ class CharacterV3:
                 f"trouser_{sp.seed}", sp.trouser_color, seed=sp.seed + 4),
             "headwear": clo.fabric_material(
                 f"headwear_{sp.seed}", sp.headwear_color, seed=sp.seed + 6),
-            "beard": Material(
-                color="#ffffff", roughness=0.98,
-                texture=clo.hair_texture(f"beard_{sp.seed}", sp.beard_color,
-                                         seed=sp.seed + 8),
-                tex_repeat=(3, 2), bump_strength=0.5, double_sided=True,
-                name="beard"),
+            "beard": clo.hair_material(
+                "beard", sp.beard_color, seed=sp.seed + 8),
         }
         self.face_report = None
         if sp.face_correction:
             self._apply_face_correction()
+        # V4 face landmarks + overlay meshes (built once, head-local)
+        self.face_landmarks = hv4.measure_face_landmarks(
+            self.asset, self.roles, self.head_bounds)
+        self._face_overlay = {}
+        if sp.face_detail:
+            parts = hv4.face_overlay_parts(self.face_landmarks,
+                                           self.head_bounds)
+            # overlay colour from measured median skin tone when the
+            # cleanup measured one (MPFB bake), else from the tint
+            median = (self.face_report or {}).get("median_skin_rgb")
+            if median and (self.face_report or {}).get(
+                    "warm_px_frac", 0) > 0.05:
+                base = (np.array(median, float) / 255.0) ** 2.2
+                base = base * np.array(self._skin_tint(), float)
+            else:
+                base = np.array(self._skin_tint(), float) \
+                    * np.array([0.42, 0.26, 0.18])
+            skin_shadow = Material(
+                color=tuple(base * 0.72), roughness=0.62,
+                translucency=0.10, name="eyelid_v4")
+            lip_mat = Material(
+                color=tuple(base * np.array([1.05, 0.45, 0.42])),
+                roughness=0.48, clearcoat=0.25, translucency=0.10,
+                name="lips_v4")
+            brow_mat = clo.hair_material("brow_v4", sp.hair_color,
+                                         seed=sp.seed + 12)
+            for kind, mat in (("eyelid", skin_shadow), ("brow", brow_mat),
+                              ("lips", lip_mat)):
+                if parts[kind]:
+                    self._face_overlay[kind] = (
+                        clo._merge(parts[kind], f"face_{kind}_v4"), mat)
+        # limb measurements from rest pose (gait / sit / leg IK)
+        rest = clo.rest_world_matrices(self.asset)
+        def _rp(canonical):
+            return rest[self._joint(canonical)][:3, 3]
+        self.limb_lengths = {}
+        for side in ("L", "R"):
+            self.limb_lengths[f"thigh_{side}"] = float(
+                np.linalg.norm(_rp(f"knee_{side}") - _rp(f"hip_{side}")))
+            self.limb_lengths[f"shin_{side}"] = float(
+                np.linalg.norm(_rp(f"ankle_{side}") - _rp(f"knee_{side}")))
+            self.limb_lengths[f"ankle_h_{side}"] = float(
+                _rp(f"ankle_{side}")[1])
+        self._prim_keep_cache = {}
         self._pose_cache = {}
         self._walk_info = None
 
@@ -568,36 +617,78 @@ class CharacterV3:
             skin = mats[self.roles["body"]]
             tint = np.array(self._skin_tint(), float)
             skin.color = tuple(np.array(skin.color, float) * tint)
-            skin.roughness = 0.55
-            skin.bump_strength = min(skin.bump_strength, 0.03)
+            skin.roughness = 0.52
+            # V4: pore detail via a weak albedo-independent normal map
+            # (cannot amplify a cheek mark the way luminance bump did);
+            # bump_strength 0 because the shader skips bump when a
+            # normal texture is present. Wrap-lighting translucency
+            # stays at the audit cap 0.12 (subsurface-like terminator).
+            skin.normal_texture = clo.fab4.skin_normal_texture(
+                f"skin_{sp.seed}", seed=sp.seed + 14)
+            skin.normal_strength = 0.35
+            skin.bump_strength = 0.0
             skin.translucency = 0.12
-            skin.spec_boost = 0.85
-            skin.fresnel_strength = 0.85
+            skin.spec_boost = 0.9
+            skin.fresnel_strength = 0.9
             skin.reflect_strength = 0.7
         for role in ("lips", "ears", "nails"):
             if role in self.roles:
                 m = mats[self.roles[role]]
-                m.roughness = 0.6
-                m.bump_strength = min(m.bump_strength, 0.03)
-                m.translucency = 0.08
+                m.bump_strength = 0.0
+                if role == "lips":
+                    m.roughness = 0.46
+                    m.clearcoat = 0.3
+                    m.translucency = 0.10
+                elif role == "ears":
+                    m.roughness = 0.58
+                    m.translucency = 0.18   # backlit ear glow
+                else:
+                    m.roughness = 0.42
+                    m.clearcoat = 0.35
+                    m.translucency = 0.05
         if "eyes" in self.roles:      # MPFB low-poly eye prim
             mats[self.roles["eyes"]] = Material(
-                color="#2a1c12", roughness=0.22, spec_boost=1.6,
-                name=self.roles["eyes"])
-        for role, rough in (("sclera", 0.3), ("iris", 0.18), ("pupil", 0.18)):
+                color="#241610", roughness=0.14, spec_boost=1.8,
+                clearcoat=0.6, name=self.roles["eyes"])
+        # V4 eye materials: sclera was tan (0.745,0.666,0.56 linear);
+        # whiten it, gloss iris/pupil with clearcoat (wet eye).
+        if "sclera" in self.roles:
+            m = mats[self.roles["sclera"]]
+            m.color = (0.82, 0.80, 0.76)
+            m.roughness = 0.22
+            m.clearcoat = 0.5
+            m.spec_boost = 1.5
+        if "iris" in self.roles:
+            m = mats[self.roles["iris"]]
+            m.roughness = 0.12
+            m.clearcoat = 0.7
+            m.spec_boost = 1.7
+        if "pupil" in self.roles:
+            m = mats[self.roles["pupil"]]
+            m.color = (0.004, 0.003, 0.003)
+            m.roughness = 0.10
+            m.clearcoat = 0.7
+            m.spec_boost = 1.7
+        for role in ("brows", "lashes"):
             if role in self.roles:
-                mats[self.roles[role]].roughness = rough
-                mats[self.roles[role]].spec_boost = 1.4
+                m = mats[self.roles[role]]
+                m.roughness = 0.92
+                m.bump_strength = 0.0
+                m.color = tuple(np.array(m.color, float) * 0.55)
         if "hair" in self.roles:
             hair = mats[self.roles["hair"]]
             hair.texture = clo.hair_texture(
                 f"hair_{sp.seed}", sp.hair_color, seed=sp.seed + 10)
+            hair.normal_texture = clo.fab4.hair_normal_texture(
+                f"hair_{sp.seed}", seed=sp.seed + 10)
+            hair.normal_strength = 0.8
             hair.color = (1, 1, 1)
             hair.roughness = 0.92
-            hair.bump_strength = 0.4
-            if sp.headwear in ("turban", "scarf") \
-                    and sp.hide_hair_under_headwear:
-                hidden.add(self.roles["hair"])
+            hair.bump_strength = 0.0
+            # V4: do NOT hide the hair material under headwear — on the
+            # library rig the brow strips share this material, so hiding
+            # it erased the brows (face defect). Scalp prims are filtered
+            # per-prim in pose_local (_prim_filter); brow strips stay.
         if "brows" in self.roles:
             mats[self.roles["brows"]].roughness = 0.9
         # default clothes: hidden under garment/procedural dress (kills the
@@ -622,6 +713,10 @@ class CharacterV3:
             suit = mats[self.roles["suit"]]
             suit.texture = clo.fabric_texture(
                 f"suit_{sp.seed}", sp.robe_color, seed=sp.seed + 1)
+            suit.normal_texture = clo.fab4.fabric_normal_texture(
+                f"suit_{sp.seed}", seed=sp.seed + 1)
+            suit.normal_strength = 0.6
+            suit.bump_strength = 0.0
             suit.color = (1, 1, 1)
             suit.roughness = 0.94
         for n in self.roles.get("default_clothes_all", []):
@@ -631,8 +726,11 @@ class CharacterV3:
                 tr.texture = clo.fabric_texture(
                     f"trouser_{sp.seed}", sp.trouser_color,
                     seed=sp.seed + 4)
+                tr.normal_texture = clo.fab4.fabric_normal_texture(
+                    f"trouser_{sp.seed}", seed=sp.seed + 4)
+                tr.normal_strength = 0.6
                 tr.color = (1, 1, 1); tr.roughness = 0.94
-                tr.bump_strength = 0.3
+                tr.bump_strength = 0.0
         if "shoes" in self.roles:
             shoes = mats[self.roles["shoes"]]
             shoes.color = tuple(np.array(shoes.color) * 0.55
@@ -658,9 +756,12 @@ class CharacterV3:
                 mm.texture = clo.fabric_texture(
                     f"garment_{sp.seed}_{sp.clothing}", sp.robe_color,
                     seed=sp.seed + 20, trim_rgb=(150, 118, 76))
+                mm.normal_texture = clo.fab4.fabric_normal_texture(
+                    f"garment_{sp.seed}_{sp.clothing}", seed=sp.seed + 20)
+                mm.normal_strength = 0.65
                 mm.color = (1, 1, 1)
                 mm.roughness = 0.92
-                mm.bump_strength = 0.35
+                mm.bump_strength = 0.0
                 mm.translucency = 0.06
                 mm.double_sided = True
             elif "edging" in lname:
@@ -671,24 +772,68 @@ class CharacterV3:
         return mats
 
     def _apply_face_correction(self):
-        """Hook: repair cheek mark on a COPY of the body albedo texture."""
+        """V4 skin cleanup on COPIES of body/lips/ears albedo.
+
+        With spec.face_region: targeted cheek-mark inpaint (old hook).
+        Without: global low-frequency blotch/seam compression
+        (hero_human_v4.clean_skin_texture) — safe by construction, so
+        it is now default-on. Small tiled textures (<256 px, library
+        128 px Complexion) get a milder strength so the tile pattern
+        is not washed out."""
         if "body" not in self.roles:
             self.face_report = {"repaired": False, "reason": "no body role"}
             return
-        skin = self.materials[self.roles["body"]]
-        tex = skin.texture
-        if tex is None or getattr(tex, "array", None) is None:
-            self.face_report = {"repaired": False,
-                                "reason": "body material has no texture"}
-            return
-        fixed, report = repair_skin_texture(tex.array,
-                                            region=self.spec.face_region)
-        report = {k: v for k, v in report.items() if k != "mask"}
-        self.face_report = report
-        if report.get("repaired"):
-            skin.texture = TextureRef(
-                name=tex.name + ":facefix", array=fixed,
-                wrap_s=tex.wrap_s, wrap_t=tex.wrap_t, srgb=tex.srgb)
+        reports = {}
+        for role in ("body", "lips", "ears"):
+            if role not in self.roles:
+                continue
+            mat = self.materials[self.roles[role]]
+            tex = mat.texture
+            if tex is None or getattr(tex, "array", None) is None:
+                continue
+            if self.spec.face_region is not None and role == "body":
+                fixed, report = repair_skin_texture(
+                    tex.array, region=self.spec.face_region)
+                report = {k: v for k, v in report.items() if k != "mask"}
+                changed = bool(report.get("repaired"))
+            else:
+                strength = self.spec.skin_cleanup_strength
+                if min(tex.array.shape[:2]) < 256:
+                    strength *= 0.45
+                fixed, report = hv4.clean_skin_texture(
+                    tex.array, strength=strength)
+                changed = strength > 0
+                report["repaired"] = changed
+            reports[role] = report
+            if changed:
+                mat.texture = TextureRef(
+                    name=tex.name + ":skinfix_v4", array=fixed,
+                    wrap_s=tex.wrap_s, wrap_t=tex.wrap_t, srgb=tex.srgb)
+        self.face_report = reports.get("body", {"repaired": False})
+        self.face_report["roles"] = reports
+
+    def _prim_filter(self, asset, prim, mat_name):
+        """Per-prim keep filter for body skinning (V4).
+
+        Under turban/scarf, hide scalp-hair prims but KEEP brow strips
+        that share the Hair material on the library rig (thin wide
+        prims near eye height). MPFB2 scalp hair is one tall prim and
+        brows are a separate material, so this also does the right
+        thing there."""
+        sp = self.spec
+        if mat_name != self.roles.get("hair"):
+            return True
+        if sp.headwear not in ("turban", "scarf") \
+                or not sp.hide_hair_under_headwear:
+            return True
+        pos = prim["pos"]
+        lo, hi = pos.min(axis=0), pos.max(axis=0)
+        key = (mat_name, tuple(np.round(lo, 3)), tuple(np.round(hi, 3)))
+        if key not in self._prim_keep_cache:
+            size = hi - lo
+            is_brow_strip = size[1] < 0.02 and size[0] > 0.02
+            self._prim_keep_cache[key] = bool(is_brow_strip)
+        return self._prim_keep_cache[key]
 
     # ---------------------------------------------------------- pose core
     def resolve_clip(self, clip):
@@ -894,9 +1039,74 @@ class CharacterV3:
                 "target_error": float(np.linalg.norm(
                     world[wr][:3, 3] - np.asarray(wrist_target, float)))}
 
-    def _finger_curl(self, trs, side, amount):
-        """MPFB2 finger curl via world-delta about the palm lateral axis.
-        Library rig has no finger joints — no-op (recorded in info)."""
+    def _solve_leg_ik(self, trs, side, ankle_target, pole_dir=(0, 0, 1),
+                      foot_pitch=None):
+        """Two-bone IK for one leg (hip/knee/ankle) + foot orientation.
+
+        Same align+twist construction as the arm solver, pole forward
+        so knees bend anatomically. foot_pitch: desired toe-down angle
+        (rad, + = toe down / heel raised); None keeps current pitch.
+        Returns info dict. This is the foot-planting primitive: solve
+        ankles to planted targets after pelvis/spine motion and the
+        feet stay put instead of skating with the root."""
+        hip = self._joint(f"hip_{side}")
+        knee = self._joint(f"knee_{side}")
+        ank = self._joint(f"ankle_{side}")
+        world = self._world(trs)
+        p_hip, p_knee, p_ank = (world[hip][:3, 3], world[knee][:3, 3],
+                                world[ank][:3, 3])
+        len1 = np.linalg.norm(p_knee - p_hip)
+        len2 = np.linalg.norm(p_ank - p_knee)
+        sol = two_bone_ik(p_hip, ankle_target, len1, len2, pole_dir)
+        d1_cur, d1_des = _norm(p_knee - p_hip), _norm(sol["knee"]
+                                                      if "knee" in sol
+                                                      else sol["elbow"] - p_hip)
+        d2_des = _norm(sol["wrist"] - sol["elbow"])
+        R_hip = world[hip][:3, :3]
+        R_hip = R_hip / np.maximum(np.linalg.norm(R_hip, axis=0), 1e-12)
+        R_align = _align_R(d1_cur, d1_des)
+        n_cur = _norm(np.cross(d1_cur, _norm(p_ank - p_knee)))
+        n_des = _norm(np.cross(d1_des, d2_des))
+        if np.linalg.norm(n_cur) > 0.1 and np.linalg.norm(n_des) > 0.1:
+            n_rot = R_align @ n_cur
+            cos_a = max(-1, min(1, float(np.dot(n_rot, n_des))))
+            sin_a = float(np.dot(d1_des, np.cross(n_rot, n_des)))
+            R_align = _rot_axis_angle(
+                d1_des, math.atan2(sin_a, cos_a)) @ R_align
+        self._set_world_rotation(trs, hip, R_align @ R_hip)
+        world = self._world(trs)
+        p_knee2, p_ank2 = world[knee][:3, 3], world[ank][:3, 3]
+        R_knee = world[knee][:3, :3]
+        R_knee = R_knee / np.maximum(np.linalg.norm(R_knee, axis=0), 1e-12)
+        R_align2 = _align_R(p_ank2 - p_knee2, sol["wrist"] - p_knee2)
+        self._set_world_rotation(trs, knee, R_align2 @ R_knee)
+        if foot_pitch is not None:
+            toe = self._joint(f"toe_{side}")
+            if toe in trs:
+                world = self._world(trs)
+                d = world[toe][:3, 3] - world[ank][:3, 3]
+                cur = math.atan2(-d[1], d[2])   # + = toe down
+                delta = max(-1.2, min(1.2, foot_pitch - cur))
+                self._world_delta(trs, f"ankle_{side}", (1, 0, 0), delta)
+        world = self._world(trs)
+        return {"knee": world[knee][:3, 3].copy(),
+                "ankle": world[ank][:3, 3].copy(),
+                "extension": sol["extension"],
+                "reachable": sol["reachable"],
+                "target_error": float(np.linalg.norm(
+                    world[ank][:3, 3]
+                    - np.asarray(ankle_target, float)))}
+
+
+    def _finger_curl(self, trs, side, amount, spread=1.0,
+                     thumb_oppose=0.7):
+        """MPFB2 palms-up grip curl (V4 profile). Library rig has no
+        finger joints — no-op (returns False).
+
+        Per-finger/per-segment angles from hero_human_v4 (index flatter
+        under the load, pinky curls most), slight finger spread about
+        the palm normal, metacarpal arch, and thumb opposition toward
+        the palm centre instead of in-plane curl."""
         if self.rig_name != "mpfb" or amount <= 0:
             return False
         world = self._world(trs)
@@ -906,87 +1116,288 @@ class CharacterV3:
         finger_dir = _norm(R_wr @ self.palm_axes[side]["finger_local"])
         palm_n = _norm(R_wr @ self.palm_axes[side]["palm_local"])
         lateral = _norm(np.cross(palm_n, finger_dir))
-        # curl rotates fingertips toward palm: axis sign so that rotating
-        # finger_dir moves it toward -palm... fingertips curl under block:
-        # rotate about lateral by -angle takes finger_dir toward palm_n
-        # when lateral = palm x finger. Verified in unit test by checking
-        # fingertip displacement direction.
-        curls = {1: 0.55, 2: 0.75, 3: 0.55}
+        side_sign = 1.0 if side == "L" else -1.0
         for f in range(1, 6):
             for seg_i in range(1, 4):
                 joint = f"finger{f}-{seg_i}.{side}"
-                if joint in trs:
-                    scale = 0.6 if f == 1 else 1.0     # thumb less curl
-                    self._world_delta(trs, joint, lateral,
-                                      -curls[seg_i] * amount * scale)
+                if joint not in trs:
+                    continue
+                ang = hv4.finger_curl_angles(amount, f, seg_i)
+                self._world_delta(trs, joint, lateral, -ang)
+            # spread at the base joint, fanning away from middle finger
+            base = f"finger{f}-1.{side}"
+            if base in trs and spread:
+                self._world_delta(
+                    trs, base, palm_n,
+                    hv4.FINGER_SPREAD.get(f, 0.0) * amount * spread
+                    * side_sign)
+            meta = f"metacarpal{f}.{side}"
+            if meta in trs:
+                self._world_delta(trs, meta, lateral,
+                                  -0.10 * amount
+                                  * hv4.FINGER_CURL.get(f, 0.9))
+        # thumb opposition: rotate thumb base about the finger axis so
+        # the thumb pad turns toward the load / palm centre
+        thumb = f"finger1-1.{side}"
+        if thumb in trs and thumb_oppose:
+            self._world_delta(trs, thumb, finger_dir,
+                              thumb_oppose * 0.55 * amount * side_sign)
         return True
 
     # ---------------------------------------------------------- presets
+    def gait_params(self, style="walk"):
+        """Procedural gait parameters at this character's scale.
+        Translate the root at root_speed_m_s and advance preset t in
+        seconds: stance feet then plant with zero slide by construction
+        (hero_human_v4.gait_cycle)."""
+        # step length from measured leg length: a fixed 0.68 m step
+        # over-extends the library leg (ankle target unreachable at
+        # heel strike, foot floats). 0.58x leg = brisk walk matching
+        # the authored clip speed; run strides longer with flight.
+        leg = float(np.mean([self.limb_lengths[f"thigh_{sd}"]
+                             + self.limb_lengths[f"shin_{sd}"]
+                             for sd in ("L", "R")]))
+        step_local = leg * (0.58 if style == "walk" else 1.15)
+        cadence = 1.80 if style == "walk" else 2.90
+        return {"style": style, "step_length_local_m": step_local,
+                "step_length_m": step_local * self.scale,
+                "cadence_steps_s": cadence,
+                "cycle_duration_s": 2.0 / cadence,
+                "root_speed_m_s": step_local * self.scale * cadence}
+
+    def gait_phase_for_distance(self, distance_m, style="walk"):
+        """Preset t (s) after travelling distance_m at gait speed."""
+        gp = self.gait_params(style)
+        return distance_m / gp["root_speed_m_s"]
+
+    def _plant_feet(self, trs, ankle_targets, foot_pitch=0.0):
+        """Leg-IK both ankles to planted targets (foot planting)."""
+        return {side: self._solve_leg_ik(
+            trs, side, ankle_targets[side], pole_dir=(0, 0, 1),
+            foot_pitch=foot_pitch) for side in ("L", "R")}
+
+    def _apply_gait_preset(self, trs, style, amount, t, planted):
+        gp = self.gait_params(style)
+        phase = (t / gp["cycle_duration_s"]) % 1.0
+        g = hv4.gait_cycle(phase, style=style,
+                           step_length=gp["step_length_local_m"])
+        a = amount
+        root = self._joint("root")
+        # gait crouch: hip height is ~leg length standing, so without
+        # a pelvis drop the heel-strike ankle target is unreachable
+        # and the foot floats (measured leg IK error 28 mm).
+        crouch = (-0.034 if style == "walk" else -0.048) \
+            * (self.native_height / 1.70)
+        trs[root][0] = trs[root][0] + np.array(
+            [g["pelvis"]["x"] * a, (g["pelvis"]["y"] + crouch) * a, 0])
+        self._world_delta(trs, "pelvis", (0, 0, 1), g["pelvis"]["roll"] * a)
+        self._world_delta(trs, "pelvis", (0, 1, 0), g["pelvis"]["yaw"] * a)
+        self._world_delta(trs, "chest", (0, 1, 0), g["shoulder_yaw"] * a)
+        self._world_delta(trs, "chest", (1, 0, 0), g["spine_pitch"] * a)
+        self._world_delta(trs, "head", (1, 0, 0), g["head_pitch"] * a)
+        world = self._world(trs)
+        pelvis_p = world[self._joint("pelvis")][:3, 3]
+        info = {"gait": g, "gait_params": gp, "phase": phase,
+                "root_speed_m_s": gp["root_speed_m_s"]}
+        info["legs"] = {}
+        for side in ("L", "R"):
+            hip_p = world[self._joint(f"hip_{side}")][:3, 3]
+            foot = g["feet"][side]
+            target = np.array([
+                pelvis_p[0] + (hip_p[0] - pelvis_p[0]) * 0.72,
+                self.limb_lengths[f"ankle_h_{side}"] + foot["y"],
+                pelvis_p[2] + foot["z"]])
+            target = planted[side] * (1 - a) + target * a
+            info["legs"][side] = self._solve_leg_ik(
+                trs, side, target, pole_dir=(0, 0, 1),
+                foot_pitch=foot["pitch"] * a)
+            # arm swing opposite same-side leg (carry overrides later);
+            # adduction brings rest/observe A-pose arms to the body
+            self._world_delta(trs, f"shoulder_{side}", (0, 0, 1),
+                              (-0.30 if side == "L" else 0.30) * a)
+            self._world_delta(trs, f"shoulder_{side}", (1, 0, 0),
+                              -g["arm_swing"][side] * a)
+            self._world_delta(trs, f"elbow_{side}", (1, 0, 0),
+                              -g["elbow_bend"][side] * 0.55 * a)
+        return info
+
     def _apply_preset(self, trs, preset, amount, t):
-        """Rig-independent pose presets. Returns extra info (IK targets
-        applied later for drinking/pour are handled here directly)."""
+        """Rig-independent pose presets (V4 expanded).
+
+        idle/stand | bend | lift | pour | drinking (V3) plus
+        walk_cycle | run_cycle (procedural gait, foot-planted; use with
+        clip="observe" (library) / "rest" (MPFB), root at root_speed_m_s,
+        t in seconds) | walk_enhance (weight-transfer overlay on the
+        authored walk clip) | sit | turn (amount = turn progress for a
+        90-degree stepping turn) | gesture (raised-hand wave/point).
+        bend/lift/sit/stand plant the feet with leg IK after pelvis
+        motion, so feet do not skate or sink with the root drop.
+        Returns extra info dict."""
         info = {}
         a = max(0.0, min(1.0, amount))
         X, Y, Z = (1, 0, 0), (0, 1, 0), (0, 0, 1)
         if preset is None or a == 0:
             return info
-        if preset == "idle":
+        world0 = self._world(trs)
+        planted = {side: world0[self._joint(f"ankle_{side}")][:3, 3].copy()
+                   for side in ("L", "R")}
+        wrist0 = {side: world0[self._joint(f"wrist_{side}")][:3, 3].copy()
+                  for side in ("L", "R")}
+        pelvis0 = world0[self._joint("pelvis")][:3, 3].copy()
+        lf = self.native_height / 1.70
+        root = self._joint("root")
+
+        if preset in ("idle", "stand"):
             breathe = math.sin(t * 2 * math.pi * 0.22)
             sway = math.sin(t * 2 * math.pi * 0.07)
             self._world_delta(trs, "chest", X, 0.018 * breathe * a)
             self._world_delta(trs, "head", X, -0.015 * breathe * a)
-            self._world_delta(trs, "pelvis", Z, 0.02 * sway * a)
-            root = self._joint("root")
+            # weight shift onto one leg + pelvis roll (standing, not
+            # a frozen T-pose mannequin)
+            shift = (0.030 * lf if preset == "stand" else 0.014 * lf)
             trs[root][0] = trs[root][0] + np.array(
-                [0.012 * sway * a, 0.004 * breathe * a, 0])
+                [shift * a + 0.010 * sway * a, 0.004 * breathe * a, 0])
+            self._world_delta(trs, "pelvis", Z, -0.045 * a)
+            self._world_delta(trs, "chest", Z, 0.030 * a)
+            info["legs"] = self._plant_feet(trs, planted)
+            info["weight_shift_m"] = shift * a
         elif preset == "bend":
-            # spine pitch forward, arms counter-rotate to keep hanging,
-            # slight knee bend + pelvis drop
             self._world_delta(trs, "pelvis", X, 0.22 * a)
             self._world_delta(trs, "spine_low", X, 0.30 * a)
             self._world_delta(trs, "chest", X, 0.34 * a)
             self._world_delta(trs, "neck", X, -0.18 * a)
             self._world_delta(trs, "head", X, -0.10 * a)
-            for side in ("L", "R"):
-                self._world_delta(trs, f"shoulder_{side}", X, -0.55 * a)
-                self._world_delta(trs, f"hip_{side}", X, -0.28 * a)
-                self._world_delta(trs, f"knee_{side}", X, 0.34 * a)
-                self._world_delta(trs, f"ankle_{side}", X, -0.10 * a)
-            root = self._joint("root")
             trs[root][0] = trs[root][0] + np.array([0, -0.10 * a, -0.03 * a])
+            info["legs"] = self._plant_feet(trs, planted)
+            # arms hang toward the ground in front (IK, not fixed quats)
+            world = self._world(trs)
+            for side, sign in (("L", 1), ("R", -1)):
+                sh = world[self._joint(f"shoulder_{side}")][:3, 3]
+                goal = sh + np.array([sign * 0.05, -0.54 * lf, 0.10 * lf])
+                info.setdefault("arms", {})[side] = self._solve_arm_ik(
+                    trs, side, wrist0[side] * (1 - a) + goal * a,
+                    pole_dir=(sign * 0.7, -1, -0.4))
         elif preset == "lift":
-            # squat-lift: hips/knees flex, spine pitched, arms reach down-
-            # forward to the load; head up
             self._world_delta(trs, "pelvis", X, 0.30 * a)
             self._world_delta(trs, "spine_low", X, 0.22 * a)
             self._world_delta(trs, "chest", X, 0.20 * a)
             self._world_delta(trs, "neck", X, -0.28 * a)
             self._world_delta(trs, "head", X, -0.14 * a)
-            for side in ("L", "R"):
-                self._world_delta(trs, f"hip_{side}", X, -0.85 * a)
-                self._world_delta(trs, f"knee_{side}", X, 1.05 * a)
-                self._world_delta(trs, f"ankle_{side}", X, -0.25 * a)
-                self._world_delta(trs, f"shoulder_{side}", X, -0.95 * a)
-                self._world_delta(trs, f"elbow_{side}", X, -0.15 * a)
-            root = self._joint("root")
             trs[root][0] = trs[root][0] + np.array([0, -0.30 * a, -0.06 * a])
+            info["legs"] = self._plant_feet(trs, planted)
+            # hands reach down-forward to the load at ground level
+            for side, sign in (("L", 1), ("R", -1)):
+                goal = np.array([sign * 0.27 * lf, 0.30 * lf,
+                                 pelvis0[2] + 0.40 * lf])
+                info.setdefault("arms", {})[side] = self._solve_arm_ik(
+                    trs, side, wrist0[side] * (1 - a) + goal * a,
+                    pole_dir=(sign * 0.8, -1, -0.3), palm_up=True,
+                    finger_dir=(0, -0.3, 1))
+                self._finger_curl(trs, side, 0.7 * a)
+        elif preset in ("walk_cycle", "run_cycle"):
+            info.update(self._apply_gait_preset(
+                trs, "walk" if preset == "walk_cycle" else "run",
+                a, t, planted))
+        elif preset == "walk_enhance":
+            # weight-transfer overlay on the authored walk clip
+            clip = self.resolve_clip("walk")
+            dur = self.asset.clips[clip].duration or 1.0
+            g = hv4.gait_cycle((t / dur) % 1.0, style="walk",
+                               step_length=self.gait_params(
+                                   "walk")["step_length_local_m"])
+            trs[root][0] = trs[root][0] + np.array(
+                [g["pelvis"]["x"] * 0.8 * a, 0, 0])
+            self._world_delta(trs, "pelvis", Z, g["pelvis"]["roll"] * a)
+            self._world_delta(trs, "chest", Y, g["shoulder_yaw"] * 0.7 * a)
+            self._world_delta(trs, "head", X, g["head_pitch"] * a)
+            for side in ("L", "R"):
+                self._world_delta(trs, f"shoulder_{side}", X,
+                                  -g["arm_swing"][side] * 0.35 * a)
+            info["gait"] = g
+        elif preset == "sit":
+            seat_y = 0.50 * lf
+            drop = max(0.0, pelvis0[1] - seat_y) * a
+            trs[root][0] = trs[root][0] + np.array([0, -drop, -0.04 * a])
+            self._world_delta(trs, "pelvis", X, 0.10 * a)
+            self._world_delta(trs, "chest", X, 0.08 * a)
+            self._world_delta(trs, "head", X, -0.06 * a)
+            targets = {}
+            for side, sign in (("L", 1), ("R", -1)):
+                targets[side] = planted[side] * (1 - a) + np.array([
+                    sign * 0.11 * lf,
+                    self.limb_lengths[f"ankle_h_{side}"],
+                    pelvis0[2] + 0.42 * lf]) * a
+            info["legs"] = self._plant_feet(trs, targets)
+            info["seat_y_local"] = seat_y
+            # hands rest on thighs
+            for side, sign in (("L", 1), ("R", -1)):
+                goal = np.array([sign * 0.15 * lf, seat_y + 0.16 * lf,
+                                 pelvis0[2] + 0.26 * lf])
+                info.setdefault("arms", {})[side] = self._solve_arm_ik(
+                    trs, side, wrist0[side] * (1 - a) + goal * a,
+                    pole_dir=(sign * 0.9, -1, -0.2), palm_up=False)
+        elif preset == "turn":
+            # 90-degree stepping turn; amount = progress 0..1. Head
+            # leads, pelvis follows, stepping foot arcs around, pivot
+            # foot stays planted (caller eases root rot_y to match).
+            ang = a * math.pi / 2
+            lead = math.sin(min(a * 1.4, 1.0) * math.pi / 2)
+            self._world_delta(trs, "head", Y, 0.55 * lead)
+            self._world_delta(trs, "chest", Y, 0.38 * ang)
+            self._world_delta(trs, "pelvis", Y, 0.30 * ang)
+            trs[root][0] = trs[root][0] + np.array(
+                [0, -0.018 * math.sin(math.pi * a), 0])
+            # stepping foot (R) arcs from planted to turned stance
+            start = planted["R"]
+            rel = start - np.array([pelvis0[0], start[1], pelvis0[2]])
+            ca, sa = math.cos(ang), math.sin(ang)
+            turned = np.array([pelvis0[0] + rel[0] * ca + rel[2] * sa,
+                               start[1],
+                               pelvis0[2] - rel[0] * sa + rel[2] * ca])
+            step_target = start * (1 - a) + turned * a
+            step_target[1] += 0.07 * lf * math.sin(math.pi * a)
+            info["legs"] = {
+                "L": self._solve_leg_ik(trs, "L", planted["L"],
+                                        foot_pitch=0.0),
+                "R": self._solve_leg_ik(trs, "R", step_target,
+                                        foot_pitch=0.15
+                                        * math.sin(math.pi * a))}
+            self._world_delta(trs, "ankle_L", Y, 0.5 * ang)
+            for side, sign in (("L", 1), ("R", -1)):
+                self._world_delta(trs, f"shoulder_{side}", X,
+                                  sign * 0.22 * math.sin(math.pi * a))
+            info["turn_angle_rad"] = ang
+        elif preset == "gesture":
+            # raised right hand wave/point, head + chest turn to it
+            world = self._world(trs)
+            head_p = world[self._joint("head")][:3, 3]
+            wave = math.sin(t * 2 * math.pi * 1.5)
+            goal = head_p + np.array([-0.34 * lf,
+                                      (0.16 + 0.035 * wave) * lf,
+                                      0.20 * lf])
+            info["arms"] = {"R": self._solve_arm_ik(
+                trs, "R", wrist0["R"] * (1 - a) + goal * a,
+                pole_dir=(-0.9, -0.6, -0.3), palm_up=True,
+                finger_dir=(wave * 0.25, 1, 0.15))}
+            self._finger_curl(trs, "R", 0.12 * a)
+            self._world_delta(trs, "chest", Y, -0.20 * a)
+            self._world_delta(trs, "head", Y, -0.28 * a)
+            self._world_delta(trs, "head", X, -0.10 * a)
+            self._world_delta(trs, "shoulder_L", X, 0.15 * a)
+            info["hand_target"] = goal
         elif preset in ("pour", "drinking"):
             side = "R"
             world = self._world(trs)
             head_p = world[self._joint("head")][:3, 3]
             chest_p = world[self._joint("chest")][:3, 3]
             if preset == "drinking":
-                # hand to mouth: target just below/front of face
                 target = head_p + np.array([-0.05, -0.10, 0.17]) \
                     * self.body_scale
                 pole = np.array([-0.6, -1.0, -0.2])
             else:
-                # pour: hand raised front, wrist tilted over
                 target = chest_p + np.array([-0.16, 0.16, 0.42]) \
                     * self.body_scale
                 pole = np.array([-0.8, -1.0, 0.1])
-            # blend: solve IK on a copy, slerp joint quats by amount
-            import copy as _copy
             trs_ik = {k: [v[0].copy(), v[1].copy(), v[2].copy()]
                       for k, v in trs.items()}
             info["ik"] = self._solve_arm_ik(
@@ -1002,13 +1413,14 @@ class CharacterV3:
             self._world_delta(trs, "head", X,
                               (0.16 if preset == "pour" else -0.22) * a)
             if preset == "pour":
-                # wrist roll-over tilt
                 self._world_delta(trs, f"wrist_{side}", Z, 0.85 * a)
             self._finger_curl(trs, side, 0.8 * a)
             info["hand_target"] = target
         else:
-            raise ValueError(f"unknown preset {preset!r}; use idle|bend|"
-                             "lift|pour|drinking")
+            raise ValueError(
+                f"unknown preset {preset!r}; use idle|stand|bend|lift|"
+                "pour|drinking|walk_cycle|run_cycle|walk_enhance|sit|"
+                "turn|gesture")
         return info
 
     # ---------------------------------------------------------- carry
@@ -1044,10 +1456,34 @@ class CharacterV3:
             R_wr = world[wr][:3, :3]
             R_wr = R_wr / np.maximum(np.linalg.norm(R_wr, axis=0), 1e-12)
             fdir = _norm(R_wr @ self.palm_axes[side]["finger_local"])
-            arm["palm_center"] = world[wr][:3, 3] + fdir * 0.075 \
+            wrist_p = world[wr][:3, 3]
+            arm["palm_center"] = wrist_p + fdir * 0.075 \
                 + np.array([0, 0.012, 0])
             arm["finger_dir"] = fdir
-            self._finger_curl(trs, side, carry.finger_curl)
+            # V4 contact points under the block (for contact shadow /
+            # focus placement): heel, palm centre, fingertips, thumb.
+            lateral = _norm(np.cross((0, 1, 0), fdir)) \
+                if abs(fdir[1]) < 0.95 else np.array([1.0, 0, 0])
+            arm["contact_points"] = {
+                "palm_heel": wrist_p + fdir * 0.025
+                + np.array([0, 0.010, 0]),
+                "palm_center": arm["palm_center"].copy(),
+                "fingertips": wrist_p + fdir * 0.165
+                + np.array([0, 0.014, 0]),
+                "thumb": wrist_p + fdir * 0.070
+                + lateral * sign * 0.045 + np.array([0, 0.016, 0]),
+            }
+            # curl by fingertip reach: if fingertips pass the block's
+            # front edge they curl up around it; if they end under the
+            # block they stay flatter, pressing the underside.
+            front_edge_z = carry.forward + carry.block_d / 2
+            reach = arm["contact_points"]["fingertips"][2] - front_edge_z
+            curl = carry.finger_curl * float(
+                np.clip(0.72 + reach * 3.2, 0.55, 1.15))
+            arm["finger_curl_applied"] = curl
+            arm["fingers_curled"] = self._finger_curl(
+                trs, side, curl, spread=carry.finger_spread,
+                thumb_oppose=carry.thumb_oppose)
             info["arms"][side] = arm
         # block matrix (local): rests on palm planes, slight pitch from
         # achieved palm height difference
@@ -1175,13 +1611,23 @@ class CharacterV3:
         Returns (items_local, info). Items share meshes across cache hits;
         treat as read-only.
         """
-        clip_name = self.resolve_clip(clip) if clip else None
+        try:
+            clip_name = self.resolve_clip(clip) if clip else None
+        except KeyError:
+            # procedural presets (gait/sit/turn/...) build the pose from
+            # rest; MPFB2 has no Observe clip to start from.
+            if preset in ("walk_cycle", "run_cycle", "sit", "turn",
+                          "gesture", "stand", "idle", "bend", "lift"):
+                clip_name = None
+            else:
+                raise
         if carry is True:
             carry = CarrySpec()
         elif isinstance(carry, dict):
             carry = CarrySpec(**carry)
-        dur = self.asset.clips[clip_name].duration if clip_name else 0
-        bucket = int(round((t % dur) * 120)) if dur else 0
+        # bucket on absolute t: time-dependent presets (gait/gesture)
+        # must not collide in cache when clip is rest (dur=0)
+        bucket = int(round(t * 120))
         key = (clip_name, bucket, preset, round(preset_amount, 3),
                None if carry is None else tuple(sorted(
                    vars(carry).items())),
@@ -1214,10 +1660,11 @@ class CharacterV3:
         info["ground_contact"] = self.ground_contact(joints)
 
         items = []
-        # body
+        # body (prim filter keeps library brow strips under headwear)
         items += clo.skin_prims(self.asset, world,
                                 materials_by_name=self.materials,
-                                hidden_names=self.hidden)
+                                hidden_names=self.hidden,
+                                prim_filter=self._prim_filter)
         # garment
         if self.garment_mode_used == "shared":
             items += clo.skin_prims(
@@ -1236,9 +1683,9 @@ class CharacterV3:
             items += clo.procedural_tunic_items(
                 joints, self.cloth_mats, body_scale=self.body_scale,
                 hem_sway=hem_sway)
-        # headwear + beard follow head matrix
+        # headwear + beard + face overlays follow head matrix
         sp = self.spec
-        if sp.headwear or sp.beard:
+        if sp.headwear or sp.beard or self._face_overlay:
             attach = clo.head_attachment_matrix(
                 world[self._joint("head")], self.head_bounds)
             info["head_center_local"] = attach[:3, 3].copy()
@@ -1250,6 +1697,8 @@ class CharacterV3:
             if sp.beard:
                 mesh = clo.beard_mesh(self.head_bounds, style=sp.beard)
                 items.append(Item(mesh, self.cloth_mats["beard"], attach))
+            for kind, (mesh, mat) in self._face_overlay.items():
+                items.append(Item(mesh, mat, attach))
         if len(self._pose_cache) > 240:
             self._pose_cache.clear()
         self._pose_cache[key] = (items, info)
@@ -1295,6 +1744,10 @@ class CharacterV3:
             for side in ("L", "R"):
                 arm = dict(ci["arms"][side])
                 arm["palm_center_world"] = to_world(arm["palm_center"])
+                if "contact_points" in arm:
+                    arm["contact_points_world"] = {
+                        k: to_world(v)
+                        for k, v in arm["contact_points"].items()}
                 if arm.get("palm_normal") is not None:
                     arm["palm_normal_world"] = _norm(R @ arm["palm_normal"])
                 ci["arms"][side] = arm

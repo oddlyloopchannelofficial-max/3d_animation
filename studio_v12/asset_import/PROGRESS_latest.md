@@ -1,0 +1,124 @@
+# V8 library checkpoint
+
+Branch codex-v8-studio-01. The first 626 assets comprise 519 previously indexed entries plus 96 recovered people and 11 recovered garments. The 23 older prototypes are excluded.
+
+750/750 inventoried (100.00%). 700 GLBs and 50 surface packs. 0 inventory slots remain. Blender import, SHA-256, position signatures and rig checks are technical checks only. No new hero approval. Review close-ups, garment collisions, species anatomy, action timing and Muse playback separately.
+
+## Inventory
+
+- Animals — 50
+- Birds — 50
+- Buildings — 50
+- Clothing — 50
+- Everyday Objects — 50
+- Furniture — 50
+- Historical Houses — 50
+- Humans — 100
+- Materials and Textures — 50
+- Mechanical Components — 50
+- Modern Houses — 50
+- Mountains and Terrain — 50
+- Trees and Plants — 50
+- Vehicles — 50
+
+## Resume
+
+Use the current branch tip and 3d designs/asset_index.json. Preserve existing files. Tools/catalogue.json records the expansion requests. Compare its IDs to the live index before scheduling work. Run Tools/ledger.py from 3d designs after Blender checks. Verify the branch after each ten new files and the final partial batch. The earlier interrupted MP4 is not a deliverable.
+
+## Verified recovery and expansion
+
+- 6e71d4e6 secured all 107 recovered files and reconciled 626 entries. Every recovered GLB was read back through GitHub and matched its Git blob SHA.
+- 9860ff49 reached 750 after twelve groups of ten and one group of four. Tools/catalogue.json lists the 124 added IDs and names.
+- 4405d634, 7af96289 and 23f87de3 updated 30 study meshes. All 124 expansion files matched their remote Git blob hashes after refinement.
+- 57d66e9b published proof sheets covering all 700 GLBs. Quality Reports/Review.json records the visual triage. Existing background and limited-use classifications are inherited, not new hero approvals.
+- SCENE.md documents the 45-second scene, its tested offline checks and the missing Muse runtime. The nine Cycles previews are composition checks only. The MP4 is pending.
+- 6cd7e883 added the scene and first rejection list. The eight excluded studies were subsequently revised, compacted, reimported and marked for review. All eight remain excluded from automatic selection. The three primates have head scanning only. The kangaroo has a preliminary vertical hop and the turtle has a neck motion. More species-specific locomotion and fit checks are needed.
+- Current status covers 350 inherited background approvals, 112 inherited limited-use approvals and 288 review entries. Zero hero approvals. Next priority is motion and interaction review, improved surfaces and faces, then a full Muse proof run before production.
+
+## V9  •  16 December 2026
+
+Recovery base c636c25d. All 750 digests and GLB or ZIP structures checked. See Quality Reports/V9_baseline.json. No hero promotions.
+
+- V9 surface pass MAT 1 through 10. ZIP decode, seam checks and CPU sphere previews passed. Renderer approval pending.
+- V9 surface pass MAT 11 through 20. ZIP decode, seam checks and CPU sphere previews passed. Renderer approval pending.
+- V9 surface pass MAT 21 through 30. ZIP decode, seam checks and CPU sphere previews passed. Renderer approval pending.
+- V9 surface pass MAT 31 through 40. ZIP decode, seam checks and CPU sphere previews passed. Renderer approval pending.
+- V9 surface pass MAT 41 through 50. ZIP decode, seam checks and CPU sphere previews passed. Renderer approval pending.
+- Mesh batch 01 • BRD_013_Peacock through CLO_045_Running_set. 10/700 upgraded. Blender import and bounds passed. Hero approval pending.
+- Mesh batch 02 • HUM_AME_001 through HUM_AME_010. 20/700 upgraded. Blender import and bounds passed. Hero approval pending.
+- Mesh batch 03 • HUM_AME_011 through HUM_AME_020. 30/700 upgraded. Blender import and bounds passed. Hero approval pending.
+- Mesh batch 04 • HUM_AME_021 through HUM_AME_030. 40/700 upgraded. Blender import and bounds passed. Hero approval pending.
+- Mesh batch 05 • HUM_AME_031 through HUM_AME_040. 50/700 upgraded. Blender import and bounds passed. Hero approval pending.
+- Mesh batch 06 • HUM_AME_041 through HUM_AME_050. 60/700 upgraded. Blender import and bounds passed. Hero approval pending.
+- Mesh batch 07 • HUM_IND_001 through HUM_IND_010. 70/700 upgraded. Blender import and bounds passed. Hero approval pending.
+- Mesh batch 08 • HUM_IND_011 through HUM_IND_020. 80/700 upgraded. Blender import and bounds passed. Hero approval pending.
+- Mesh batch 09 • HUM_IND_021 through HUM_IND_030. 90/700 upgraded. Blender import and bounds passed. Hero approval pending.
+- Mesh batch 10 • HUM_IND_031 through HUM_IND_040. 100/700 upgraded. Blender import and bounds passed. Hero approval pending.
+- Mesh batch 11 • HUM_IND_041 through HUM_IND_050. 110/700 upgraded. Blender import and bounds passed. Hero approval pending.
+- Mesh batch 12 • ANM_001_Anemonefish through ANM_010_Bull. 120/700 upgraded. Blender import and bounds passed. Hero approval pending.
+- Mesh batch 13 • ANM_011_Buffalo through ANM_020_Lion. 130/700 upgraded. Blender import and bounds passed. Hero approval pending.
+- Mesh batch 14 • ANM_021_Tiger through ANM_025_Fox. 135/700 upgraded (19.29%). 565 remaining. Hero approval pending. See 3d designs/Quality Reports/V92_14.md. Resume at ANM_026_Bear after checking the live replacement log.
+
+## V9.3 completion criteria
+
+Initial revisions do not confer approval. After revisions, review all 750 including the first 135. Require evidence for 700 APPROVED_HERO models and 50 production-ready packs. Inspect anatomy, continuous natural motion, fit and deformation, surfaces, lighting and close-ups as applicable, test Muse playback and preserve sources and proof. Rework and re-render failures. No additional spend.
+
+- Batch 15 · ANM_026_Bear through ANM_030_Giraffe · 140/700 upgraded, 560 pending. No hero approvals added. See 3d designs/Quality Reports/V93_15.md. Next ANM_031_Zebra.
+- Batch 16 · ANM_031_Zebra through ANM_035_Gorilla · 145/700 upgraded, 555 pending. No hero approvals added. See 3d designs/Quality Reports/V93_16.md. Next ANM_036_Chimpanzee.
+- Batch 17 · ANM_036_Chimpanzee through ANM_040_Mouse · 150/700 upgraded, 550 pending. No hero approvals added. See 3d designs/Quality Reports/V93_17.md. Next ANM_041_Crocodile.
+- Batch 18 · ANM_041_Crocodile through ANM_045_Turtle · 155/700 upgraded, 545 pending. No hero approvals added. See 3d designs/Quality Reports/V93_18.md. Next ANM_046_Shark.
+- Batch 19 · ANM_046_Shark through ANM_050_Crab · 160/700 upgraded, 540 pending. No hero approvals added. See 3d designs/Quality Reports/V93_19.md. Next BRD_001_Gull.
+- Batch 20 · BRD_001_Gull through BRD_005_Mallard · 165/700 upgraded, 535 pending. No hero approvals added. See 3d designs/Quality Reports/V93_20.md. Next BRD_006_Pigeon.
+- Batch 21 · BRD_006_Pigeon through BRD_010_Hawk · 170/700 upgraded, 530 pending. No hero approvals added. See 3d designs/Quality Reports/V93_21.md. Next BRD_011_Owl.
+- Batch 22 · BRD_011_Owl through BRD_017_Flamingo · 175/700 upgraded, 525 pending. No hero approvals added. See 3d designs/Quality Reports/V93_22.md. Next BRD_020_Woodpecker.
+- Batch 23 · BRD_020_Woodpecker through BRD_024_Robin · 180/700 upgraded, 520 pending. No hero approvals added. See 3d designs/Quality Reports/V93_23.md. Next BRD_025_BlueJay.
+- Batch 24 · BRD_025_BlueJay through BRD_029_Albatross · 185/700 upgraded, 515 pending. No hero approvals added. See 3d designs/Quality Reports/V93_24.md. Next BRD_030_Toucan.
+- Batch 25 · BRD_030_Toucan through BRD_034_Heron · 190/700 upgraded, 510 pending. No hero approvals added. See 3d designs/Quality Reports/V93_25.md. Next BRD_035_Ibis.
+- Batch 26 · BRD_035_Ibis through BRD_039_Kestrel · 195/700 upgraded, 505 pending. No hero approvals added. See 3d designs/Quality Reports/V93_26.md. Next BRD_040_Starling.
+- Batch 27 · BRD_040_Starling through BRD_047_Dove · 200/700 upgraded, 500 pending. No hero approvals added. See 3d designs/Quality Reports/V93_27.md. Next BRD_048_Cardinal.
+- Batch 28 · BRD_048_Cardinal through BRD_050_Hoopoe · 203/700 upgraded, 497 pending. No hero approvals added. See 3d designs/Quality Reports/V93_28.md. Next VEH_001_Sedan.
+- Batch 29 · VEH_001_Sedan through VEH_005_City · 208/700 upgraded, 492 pending. No hero approvals added. See 3d designs/Quality Reports/V93_29.md. Next VEH_006_Crossover.
+- Batch 30 · VEH_006_Crossover through VEH_010_Single_cab · 213/700 upgraded, 487 pending. No hero approvals added. See 3d designs/Quality Reports/V93_30.md. Next VEH_011_People_carrier.
+- Batch 31 · VEH_011_People_carrier through VEH_015_Bus_03 · 218/700 upgraded, 482 pending. No hero approvals added. See 3d designs/Quality Reports/V93_31.md. Next VEH_016_Bus_04.
+- Batch 32 · VEH_016_Bus_04 through VEH_020_Bus_08 · 223/700 upgraded, 477 pending. No hero approvals added. See 3d designs/Quality Reports/V93_32.md. Next VEH_021_Cargo_1.
+- Batch 33 · VEH_021_Cargo_1 through VEH_025_Cargo_5 · 228/700 upgraded, 472 pending. No hero approvals added. See 3d designs/Quality Reports/V93_33.md. Next VEH_026_Flat_6.
+- Batch 34 · VEH_026_Flat_6 through VEH_030_Flat_10 · 233/700 upgraded, 467 pending. No hero approvals added. See 3d designs/Quality Reports/V93_34.md. Next VEH_031_Dugout.
+- Batch 35 · VEH_031_Dugout through VEH_035_Fishing_launch · 238/700 upgraded, 462 pending. No hero approvals added. See 3d designs/Quality Reports/V93_35.md. Next VEH_036_Pilot_boat.
+- Batch 36 · VEH_036_Pilot_boat through VEH_040_Schooner · 243/700 upgraded, 457 pending. No hero approvals added. See 3d designs/Quality Reports/V93_36.md. Next VEH_041_Tram.
+- Batch 37 · VEH_041_Tram through VEH_045_Gondola · 248/700 upgraded, 452 pending. No hero approvals added. See 3d designs/Quality Reports/V93_37.md. Next VEH_046_Hopper.
+- Batch 38 · VEH_046_Hopper through VEH_050_Observation · 253/700 upgraded, 447 pending. No hero approvals added. See 3d designs/Quality Reports/V93_38.md. Next BLD_001_Market.
+- Batch 39 · BLD_001_Market through BLD_005_Market · 258/700 upgraded, 442 pending. No hero approvals added. See 3d designs/Quality Reports/V93_39.md. Next BLD_006_Clinic.
+- Batch 40 · BLD_006_Clinic through BLD_010_Clinic · 263/700 upgraded, 437 pending. No hero approvals added. See 3d designs/Quality Reports/V93_40.md. Next BLD_011_Station.
+- Batch 41 · BLD_011_Station through BLD_015_Station · 268/700 upgraded, 432 pending. No hero approvals added. See 3d designs/Quality Reports/V93_41.md. Next BLD_016_Academy.
+- Batch 42 · BLD_016_Academy through BLD_020_Academy · 273/700 upgraded, 427 pending. No hero approvals added. See 3d designs/Quality Reports/V93_42.md. Next BLD_021_Workshop.
+- Batch 43 · BLD_021_Workshop through BLD_025_Workshop · 278/700 upgraded, 422 pending. No hero approvals added. See 3d designs/Quality Reports/V93_43.md. Next BLD_026_Offices.
+- Batch 44 · BLD_026_Offices through BLD_030_Offices · 283/700 upgraded, 417 pending. No hero approvals added. See 3d designs/Quality Reports/V93_44.md. Next BLD_031_Depot.
+- Batch 45 · BLD_031_Depot through BLD_035_Depot · 288/700 upgraded, 412 pending. No hero approvals added. See 3d designs/Quality Reports/V93_45.md. Next BLD_036_Mill.
+- Batch 46 · BLD_036_Mill through BLD_040_Mill · 293/700 upgraded, 407 pending. No hero approvals added. See 3d designs/Quality Reports/V93_46.md. Next BLD_041_Cafe.
+- Batch 47 · BLD_041_Cafe through BLD_045_Cafe · 298/700 upgraded, 402 pending. No hero approvals added. See 3d designs/Quality Reports/V93_47.md. Next BLD_046_Laboratory.
+- Batch 48 · BLD_046_Laboratory through BLD_050_Laboratory · 303/700 upgraded, 397 pending. No hero approvals added. See 3d designs/Quality Reports/V93_48.md. Next FUR_001_Bistro.
+- Batch 49 · FUR_001_Bistro through FUR_005_Worktable · 308/700 upgraded, 392 pending. No hero approvals added. See 3d designs/Quality Reports/V93_49.md. Next FUR_006_Coffee_table.
+- Batch 50 · FUR_006_Coffee_table through FUR_010_Dining_round · 313/700 upgraded, 387 pending. No hero approvals added. See 3d designs/Quality Reports/V93_50.md. Next FUR_011_Piano_bench.
+- Batch 51 · FUR_011_Piano_bench through FUR_015_Spindle_chair · 318/700 upgraded, 382 pending. No hero approvals added. See 3d designs/Quality Reports/V93_51.md. Next FUR_016_Reading_chair.
+- Batch 52 · FUR_016_Reading_chair through FUR_020_Desk_chair · 323/700 upgraded, 377 pending. No hero approvals added. See 3d designs/Quality Reports/V93_52.md. Next FUR_021_Settee.
+- Batch 53 · FUR_021_Settee through FUR_025_Display_cubes · 328/700 upgraded, 372 pending. No hero approvals added. See 3d designs/Quality Reports/V93_53.md. Next FUR_026_Library_wall.
+- Batch 54 · FUR_026_Library_wall through FUR_030_Linen_press · 333/700 upgraded, 367 pending. No hero approvals added. See 3d designs/Quality Reports/V93_54.md. Next FUR_031_Bedside.
+- Batch 55 · FUR_031_Bedside through FUR_035_Kitchen_hutch · 338/700 upgraded, 362 pending. No hero approvals added. See 3d designs/Quality Reports/V93_55.md. Next FUR_036_Media_console.
+
+- V10 batch 56 · FUR_036_Media_console through FUR_040_Three_seater · 343/700 initial. Next FUR_041_Sectional. See 3d designs/Quality Reports/V10_56.json. No new approvals.
+
+- V10 batch 57 · FUR_041_Sectional through FUR_045_Single · 348/700 initial. Next FUR_046_Double. See 3d designs/Quality Reports/V10_57.json. No new approvals.
+
+- V10 batch 58 · FUR_046_Double through FUR_050_Shelf_desk · 353/700 initial. Next OBJ_001_Espresso. See 3d designs/Quality Reports/V10_58.json. No new approvals.
+
+- V10 batch 59 · OBJ_001_Espresso through OBJ_005_Tankard · 358/700 initial. Next OBJ_006_Soup_crock. See 3d designs/Quality Reports/V10_59.json. No new approvals.
+
+- V10 batch 60 · OBJ_006_Soup_crock through OBJ_010_Noodle_bowl · 363/700 initial. Next OBJ_011_Salad_bowl. See 3d designs/Quality Reports/V10_60.json. No new approvals.
+
+- V10 batch 61 · OBJ_011_Salad_bowl through OBJ_015_Tea_saucer · 368/700 initial. Next OBJ_016_Dinner_plate. See 3d designs/Quality Reports/V10_61.json. No new approvals.
+
+- V10 batch 62 · OBJ_016_Dinner_plate through OBJ_020_Incense_dish · 373/700 initial. Next OBJ_021_Bud_vase. See 3d designs/Quality Reports/V10_62.json. No new approvals.
+
+- V10 batch 63 · OBJ_021_Bud_vase through OBJ_025_Gourd_vase · 378/700 initial. Next OBJ_026_Bottle_vase. See 3d designs/Quality Reports/V10_63.json. No new approvals.
+
+- V10 batch 64 · OBJ_026_Bottle_vase through OBJ_030_Orchid_pot · 383/700 initial. Next OBJ_031_Terracotta_planter. See 3d designs/Quality Reports/V10_64.json. No new approvals.

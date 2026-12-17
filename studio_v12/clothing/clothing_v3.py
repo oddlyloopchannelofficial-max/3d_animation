@@ -47,8 +47,11 @@ import numpy as np
 _HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(_HERE, "..", "renderer"))
 sys.path.insert(0, os.path.join(_HERE, "..", "asset_import"))
+if _HERE not in sys.path:
+    sys.path.insert(0, _HERE)
 from renderer_v3 import Item, Material, MeshV3, TextureRef  # noqa: E402
 from glb_loader_v3 import trs_matrix  # noqa: E402
+import fabric_v4 as fab4  # noqa: E402  (V13 hero correction surface detail)
 
 # --------------------------------------------------------------------- math
 def _norm(v):
@@ -128,75 +131,41 @@ _TEX_CACHE = {}
 
 
 def fabric_texture(name, base_rgb, seed=3, size=256, trim_rgb=None):
-    """Procedural woven fabric (weave + fold shading + fibre noise).
-
-    Cached by (name, colour, seed, trim): texture name is the renderer
-    cache identity, so identical parameters must give identical pixels.
-    """
-    key = (name, tuple(base_rgb), seed, size,
-           tuple(trim_rgb) if trim_rgb else None)
-    if key in _TEX_CACHE:
-        return _TEX_CACHE[key]
-    rng = np.random.default_rng(seed)
-    S = size
-    img = np.zeros((S, S, 4), np.float64)
-    img[..., :3] = base_rgb
-    img[..., 3] = 255
-    yy, xx = np.mgrid[0:S, 0:S]
-    weave = (np.sin(xx * 3.1) + np.sin(yy * 3.1)) * 0.020
-    # soft fold shading: low-frequency noise stretched vertically
-    fold_noise = _blur2d(rng.normal(0, 1, (S // 16, S // 4)), 2)
-    folds = np.kron(fold_noise, np.ones((16, 4)))[:S, :S]
-    folds = _blur2d(folds, 6)
-    folds /= (np.abs(folds).max() + 1e-9)
-    mottle = _blur2d(rng.normal(0, 1, (S, S)), 10)
-    mottle /= (np.abs(mottle).max() + 1e-9)
-    img[..., :3] *= (1 + weave[..., None] + folds[..., None] * 0.10
-                     + mottle[..., None] * 0.05)
-    img[..., :3] += rng.normal(0, 3.5, (S, S, 1))
-    if trim_rgb is not None:      # woven trim bands (v near 1 = hem)
-        for y0 in (S - 30, S - 18):
-            img[y0:y0 + 6, :, :3] = trim_rgb
-        for x in range(0, S, 32):
-            img[S - 42:S - 32, x:x + 10, :3] = np.array(trim_rgb) * 0.85
-    ref = TextureRef(name=f"fabric_v3:{name}:{seed}",
-                     array=np.clip(img, 0, 255).astype(np.uint8),
-                     wrap_s="repeat", wrap_t="repeat", srgb=True)
-    _TEX_CACHE[key] = ref
-    return ref
+    """Procedural woven fabric albedo (V4: thread shading matched to the
+    normal-map weave + dye mottling; see fabric_v4). Cached there."""
+    return fab4.fabric_albedo_v4(name, base_rgb, seed=seed, size=size,
+                                 trim_rgb=trim_rgb)
 
 
 def hair_texture(name, base_rgb, seed=5, size=256):
-    """Strand-streak hair/beard texture (vertical streaks + noise)."""
-    key = ("hair", name, tuple(base_rgb), seed, size)
-    if key in _TEX_CACHE:
-        return _TEX_CACHE[key]
-    rng = np.random.default_rng(seed)
-    S = size
-    img = np.zeros((S, S, 4), np.float64)
-    img[..., :3] = base_rgb
-    img[..., 3] = 255
-    streak = _blur2d(rng.normal(0, 1, (S // 32, S)), 1)
-    streak = np.kron(streak, np.ones((32, 1)))[:S, :S]
-    streak = _blur2d(streak, 2)
-    streak /= (np.abs(streak).max() + 1e-9)
-    img[..., :3] *= (1 + streak[..., None] * 0.35)
-    img[..., :3] += rng.normal(0, 4, (S, S, 1))
-    ref = TextureRef(name=f"hair_v3:{name}:{seed}",
-                     array=np.clip(img, 0, 255).astype(np.uint8),
-                     wrap_s="repeat", wrap_t="repeat", srgb=True)
-    _TEX_CACHE[key] = ref
-    return ref
+    """Strand-clump hair/beard albedo (V4; see fabric_v4)."""
+    return fab4.hair_albedo_v4(name, base_rgb, seed=seed, size=size)
 
 
 def fabric_material(name, base_rgb, seed=3, trim_rgb=None, roughness=0.94,
                     bump=0.35, translucency=0.08, tex_repeat=(2, 2)):
+    """Cloth material with a real tangent-space normal map (renderer_v3
+    normal_texture slot). NOTE: the shader skips luminance bump when a
+    normal texture is present, so bump_strength is set 0 here instead of
+    carrying a dead parameter; `bump` now scales normal_strength."""
     return Material(color="#ffffff", roughness=roughness,
                     texture=fabric_texture(name, base_rgb, seed,
                                            trim_rgb=trim_rgb),
-                    tex_repeat=tex_repeat, bump_strength=bump,
+                    normal_texture=fab4.fabric_normal_texture(name, seed),
+                    normal_strength=max(0.15, min(1.2, bump * 1.8)),
+                    tex_repeat=tex_repeat, bump_strength=0.0,
                     translucency=translucency, double_sided=True,
                     name=name)
+
+
+def hair_material(name, base_rgb, seed=5, roughness=0.96,
+                  tex_repeat=(3, 2)):
+    """Hair/beard material: strand albedo + strand normal map."""
+    return Material(color="#ffffff", roughness=roughness,
+                    texture=hair_texture(name, base_rgb, seed),
+                    normal_texture=fab4.hair_normal_texture(name, seed),
+                    normal_strength=0.85, tex_repeat=tex_repeat,
+                    bump_strength=0.0, double_sided=True, name=name)
 
 
 # --------------------------------------------------------------------- primitives
@@ -232,7 +201,7 @@ def lathe(profile, seg=36, ellipse=(1.0, 1.0), fold_amp=0.0, fold_lobes=9,
 
 def _rings_mesh(centers, radii, frames, seg=20, cap_start=False,
                 cap_end=False, fold_amp=0.0, fold_lobes=7, name="tube",
-                v_scale=1.0):
+                v_scale=1.0, fold_amps=None, fold_twist=0.7):
     """Tube through ring stations. radii = [(rx, rz), ...] per station.
 
     Caps are inward-folded return rings + centre fan, so openings read as
@@ -252,10 +221,24 @@ def _rings_mesh(centers, radii, frames, seg=20, cap_start=False,
                                (c - inward, (rx * 0.82, rz * 0.82), fr)]
     pos, uv, idx = [], [], []
     n = len(stations)
+    # per-station fold amplitude (V4: hem folds stronger than collar —
+    # previously a scalar mean was used and the profile amps were lost).
+    # Cap return stations inherit the nearest end amp, damped.
+    if fold_amps is None:
+        amps = [fold_amp] * n
+    else:
+        amps = list(fold_amps)
+        if cap_start:
+            amps = [amps[0] * 0.4, amps[0] * 0.7] + amps
+        if cap_end:
+            amps = amps + [amps[-1] * 0.7, amps[-1] * 0.4]
+        amps = (amps + [fold_amp] * n)[:n]
     for j, (c, (rx, rz), (side, up, fwd)) in enumerate(stations):
         for i in range(seg + 1):
             a = i / seg * 2 * math.pi
-            fold = 1.0 + fold_amp * math.sin(a * fold_lobes + j * 0.7)
+            fold = 1.0 + amps[j] * (
+                math.sin(a * fold_lobes + j * fold_twist)
+                + 0.35 * math.sin(a * (fold_lobes + 6) - j * fold_twist * 1.6)) / 1.35
             p = c + side * (math.cos(a) * rx * fold) \
                 + fwd * (math.sin(a) * rz * fold)
             pos.append(tuple(p))
@@ -284,7 +267,8 @@ def _rings_mesh(centers, radii, frames, seg=20, cap_start=False,
 
 
 def bent_tube(points, radius_profile, seg=18, cap_start=True, cap_end=True,
-              samples_per_span=5, fold_amp=0.012, name="bent_tube"):
+              samples_per_span=5, fold_amp=0.012, name="bent_tube",
+              wrinkle_amp=0.030):
     """Continuous tube along a joint polyline (shoulder-elbow-wrist etc).
 
     radius_profile: [(t_along_whole_tube 0..1, radius), ...] — interpolated
@@ -301,7 +285,7 @@ def bent_tube(points, radius_profile, seg=18, cap_start=True, cap_end=True,
     # and bends are smooth segments rather than a kink at the joint.
     total_len = sum(np.linalg.norm(pts[i + 1] - pts[i])
                     for i in range(len(pts) - 1))
-    n_samples = max(10, int(total_len / 0.035),
+    n_samples = max(10, int(total_len / 0.020),
                     samples_per_span * (len(pts) - 1))
     ext = [pts[0] * 2 - pts[1]] + pts + [pts[-1] * 2 - pts[-2]] \
         if len(pts) > 1 else pts
@@ -350,10 +334,33 @@ def bent_tube(points, radius_profile, seg=18, cap_start=True, cap_end=True,
         fwd = _norm(np.cross(side, tan))
         side = _norm(np.cross(tan, fwd))
         frames.append((side.copy(), tan.copy(), fwd.copy()))
-    radii = [(radius_at(t), radius_at(t) * 0.94) for t in cum]
+    # V4 bend wrinkles: fold amplitude grows with centreline curvature
+    # (cloth compresses on the inside of a knee/elbow bend), plus a
+    # shallow radius ripple (compression rings) near interior joints.
+    # Radius itself never pinches: ripple is +-2.5% around the smooth
+    # profile, whose joint bulge key stays >= neighbours.
+    curv = np.zeros(len(samples))
+    for i in range(1, len(samples) - 1):
+        curv[i] = np.linalg.norm(tangents[i + 1] - tangents[i - 1])
+    if len(curv) > 2:
+        curv[0], curv[-1] = curv[1], curv[-2]
+    joint_ts = []
+    for jp in pts[1:-1]:
+        d = [np.linalg.norm(sm - jp) for sm in samples]
+        joint_ts.append(float(cum[int(np.argmin(d))]))
+    radii, fold_amps = [], []
+    for i, t in enumerate(cum):
+        r = radius_at(t)
+        for jt in joint_ts:
+            dt = t - jt
+            r *= 1.0 - 0.025 * math.exp(-(dt / 0.10) ** 2) \
+                * math.cos(dt * 55.0)
+        radii.append((r, r * 0.94))
+        fold_amps.append(fold_amp + wrinkle_amp * min(1.0, curv[i] * 2.2))
     parts = _rings_mesh(samples, radii, frames, seg=seg,
                         cap_start=cap_start, cap_end=cap_end,
-                        fold_amp=fold_amp, name=name)
+                        fold_amp=fold_amp, fold_amps=fold_amps,
+                        fold_twist=0.55, name=name)
     return _mesh(*parts, name)
 
 
@@ -481,7 +488,7 @@ def garment_fit_report(garment, host):
 
 def skin_prims(asset, world_by_name, materials_by_name=None,
                hidden_names=frozenset(), bone_map=None, mode="shared",
-               host_rest_by_name=None, inflate_m=0.0):
+               host_rest_by_name=None, inflate_m=0.0, prim_filter=None):
     """CPU-skin an asset's prims with an external pose.
 
     mode="shared": joint matrix = host_world[mapped] @ garment_ibm.
@@ -501,6 +508,8 @@ def skin_prims(asset, world_by_name, materials_by_name=None,
         mat_idx = prim["material"]
         name = asset.material_names[mat_idx] if mat_idx is not None else ""
         if name in hidden_names:
+            continue
+        if prim_filter is not None and not prim_filter(asset, prim, name):
             continue
         if materials_by_name is not None and name in materials_by_name:
             mat = materials_by_name[name]
@@ -575,23 +584,41 @@ def procedural_tunic_items(joints, mats, body_scale=1.0, hem_sway=(0, 0, 0),
             (3.6, 0.232, 0.190, 0.008), (4.6, 0.228, 0.186, 0.006),
             (5.4, 0.185, 0.158, 0.004), (5.85, 0.118, 0.106, 0.002),
             (6.0, 0.082, 0.076, 0.0)]
-    centers, radii, frames = [], [], []
+    centers, radii, frames, fold_amps = [], [], [], []
     sway = np.asarray(hem_sway, float)
     for ct, rx, rz, fold in prof:
         c = curve_at(ct)
         # hem sway (secondary motion) fading up the body
         c = c + sway * max(0.0, 1.0 - ct / 2.2)
         tan = curve_at(min(ct + 0.08, 6.0)) - curve_at(max(ct - 0.08, 0.0))
-        centers.append(c)
+        fr = _frame(tan)
+        # V4 front/back asymmetry: chest/belly sit forward of the spine
+        # line, hem hangs slightly back — a centred ellipse reads as a
+        # barrel/cone (V11 robe defect).
+        fwd_off = (0.018 * math.exp(-((ct - 4.2) / 1.3) ** 2)
+                   - 0.010 * math.exp(-((ct - 0.4) / 0.9) ** 2)) * s
+        centers.append(c + fr[2] * fwd_off)
         radii.append((rx * s, rz * s))
-        frames.append(_frame(tan))
-    # fold amplitude per station via _rings_mesh scalar approx: use mean,
-    # plus geometric flare already in profile; stronger folds at hem are
-    # baked by scaling radii modulation in a second pass below.
-    parts = _rings_mesh(centers, radii, frames, seg=40, cap_start=True,
-                        cap_end=False, fold_amp=0.045, fold_lobes=9,
-                        name="tunic_v3")
+        frames.append(fr)
+        # fold displacement as fraction of radius: strong at hem,
+        # near-zero at collar (profile `fold` is absolute metres)
+        fold_amps.append(min(0.11, fold / max(rx, 0.05) * 1.15))
+    parts = _rings_mesh(centers, radii, frames, seg=44, cap_start=True,
+                        cap_end=False, fold_lobes=9, fold_amps=fold_amps,
+                        fold_twist=0.45, name="tunic_v3")
     items.append(Item(_mesh(*parts, name="tunic_v3"), mats["robe"],
+                      np.eye(4), dynamic=True))
+    # hem band: rolled edge with thickness at the tunic opening
+    hem_fr = frames[0]
+    hem_parts = _rings_mesh(
+        [centers[0] - hem_fr[1] * 0.016 * s, centers[0],
+         centers[0] + hem_fr[1] * 0.020 * s],
+        [(radii[0][0] * 0.99, radii[0][1] * 0.99),
+         (radii[0][0] * 1.025, radii[0][1] * 1.025),
+         (radii[0][0] * 0.995, radii[0][1] * 0.995)],
+        [hem_fr] * 3, seg=44, fold_amps=[fold_amps[0]] * 3,
+        fold_lobes=9, name="tunic_hem")
+    items.append(Item(_mesh(*hem_parts, name="tunic_hem"), mats["robe"],
                       np.eye(4), dynamic=True))
     # collar roll at neck
     collar_c = centers[-1] + frames[-1][1] * 0.012 * s
@@ -619,16 +646,25 @@ def procedural_tunic_items(joints, mats, body_scale=1.0, hem_sway=(0, 0, 0),
         items.append(Item(_mesh(*sash_parts, name="sash_v3"), mats["sash"],
                           np.eye(4), dynamic=True))
         knot_c = waist_c + fwd * 0.205 * s + side * 0.085 * s
-        knot = ellipsoid((0.052 * s, 0.045 * s, 0.040 * s), seg=14, rings=10)
-        knot_pos = [tuple(np.asarray(p) + knot_c) for p in knot[0]]
-        items.append(Item(_mesh(knot_pos, knot[1], knot[2], "sash_knot"),
-                          mats["sash"], np.eye(4), dynamic=True))
-        for dx, bend in ((0.045, 0.18), (0.125, -0.10)):
+        # crossed knot: two flattened ellipsoids rotated against each
+        # other (a single ball reads as a pom-pom, not tied cloth)
+        knot_parts = []
+        for ang in (0.6, -0.6):
+            knot = ellipsoid((0.058 * s, 0.034 * s, 0.036 * s),
+                             seg=14, rings=10)
+            ca, sa = math.cos(ang), math.sin(ang)
+            knot_parts.append((
+                [tuple(knot_c + side * (p[0] * ca - p[1] * sa)
+                       + up * (p[0] * sa + p[1] * ca) + fwd * p[2])
+                 for p in knot[0]], knot[1], knot[2]))
+        items.append(Item(_merge(knot_parts, "sash_knot"), mats["sash"],
+                          np.eye(4), dynamic=True))
+        for dx, bend, twist in ((0.045, 0.18, 0.35), (0.125, -0.10, -0.5)):
             top = waist_c + fwd * 0.20 * s + side * dx * s - up * 0.03 * s
-            drape = ribbon_drape(top, 0.062 * s, 0.27 * s,
-                                 (side, up, fwd), bend=bend,
-                                 name="sash_end")
-            items.append(Item(_mesh(*drape, name="sash_end"), mats["sash"],
+            drape = fab4.thick_ribbon(top, 0.062 * s, 0.27 * s,
+                                      (side, up, fwd), bend=bend,
+                                      twist=twist, thickness=0.007 * s)
+            items.append(Item(_merge(drape, "sash_end"), mats["sash"],
                               np.eye(4), dynamic=True))
 
     # --- sleeves + trousers: continuous capped bent tubes, joint bulge
@@ -669,14 +705,36 @@ def procedural_tunic_items(joints, mats, body_scale=1.0, hem_sway=(0, 0, 0),
             l1 = np.linalg.norm(knee - top)
             l2 = np.linalg.norm(hem - knee)
             tj = l1 / max(l1 + l2, 1e-9)
+            # anatomical profile: thigh -> above-knee -> knee bulge
+            # (>= both neighbours, no pinch/segmentation) -> calf ->
+            # ankle. Extra centreline points keep the profile stations
+            # registered to the leg during bend/walk/lift.
+            mid_thigh = top + (knee - top) * 0.5
+            calf = knee + (hem - knee) * 0.38
             leg = bent_tube(
-                [top, hip, knee, hem],
-                [(0.0, 0.108 * s), (tj * 0.5, 0.100 * s),
-                 (tj, 0.094 * s),                   # knee bulge >= neighbours
-                 (min(tj + 0.22, 0.96), 0.082 * s), (1.0, 0.064 * s)],
-                seg=18, cap_start=True, cap_end=True,
+                [top, hip, mid_thigh, knee, calf, hem],
+                [(0.0, 0.110 * s), (tj * 0.45, 0.102 * s),
+                 (tj * 0.82, 0.093 * s),
+                 (tj, 0.096 * s),                   # knee bulge >= neighbours
+                 (min(tj + 0.20, 0.94), 0.085 * s),  # calf
+                 (0.97, 0.066 * s), (1.0, 0.063 * s)],
+                seg=20, cap_start=True, cap_end=True,
                 name=f"trouser_{side_name}")
             items.append(Item(leg, mats["trouser"], np.eye(4), dynamic=True))
+            # trouser hem cuff band (thickness at the opening)
+            hem_dir = _norm(hem - calf)
+            cuff_fr = _frame(hem_dir)
+            cuff_parts = _rings_mesh(
+                [hem - hem_dir * 0.030 * s, hem - hem_dir * 0.004 * s,
+                 hem + hem_dir * 0.004 * s],
+                [(0.066 * s, 0.062 * s), (0.069 * s, 0.065 * s),
+                 (0.064 * s, 0.060 * s)],
+                [cuff_fr] * 3, seg=20, cap_start=False, cap_end=True,
+                fold_amp=0.02, fold_lobes=9,
+                name=f"trouser_cuff_{side_name}")
+            items.append(Item(_mesh(*cuff_parts,
+                                    name=f"trouser_cuff_{side_name}"),
+                              mats["trouser"], np.eye(4), dynamic=True))
     return items
 
 
@@ -750,80 +808,111 @@ _HEADWEAR_CACHE = {}
 
 
 def turban_mesh(head_bounds, wrap=0.017, style="turban"):
-    """Turban sized from head bounds: outer radius = head half-width/depth
-    + wrap thickness. Elliptical, 3 asymmetric wrap rings + dome + knot +
-    back tail. Built around head centre (origin), brow line ~ -0.15*height.
-    Cached by rounded dimensions."""
-    hw, hh, hd = head_bounds["half_extents"]
-    key = (style, round(float(hw), 3), round(float(hh), 3),
-           round(float(hd), 3), round(wrap, 3))
+    """Headwear sized from measured head bounds (V4 hero correction).
+
+    Turban: authentic wrapped construction, NOT stacked lathe rings
+    (V12 chef-stack defect: 4 bulging rings + dome stood ~0.16 m above
+    the brow). Now: a low skull-cap shell following the head ellipse,
+    three DIAGONAL cloth wraps (elliptical torus bands whose centreline
+    rises/falls around the head, flattened band section, fold
+    displacement, phases offset so folds never rib), a low gathered
+    crown inset between the wraps, a flattened front twist, and a
+    thick back tail drape. Total height above brow ~ head half-height
+    + wrap, i.e. the turban ends just above the skull.
+    Built around head centre (origin), +Z forward. Cached.
+    """
+    hw, hh, hd = [float(v) for v in head_bounds["half_extents"]]
+    key = ("v4", style, round(hw, 3), round(hh, 3), round(hd, 3),
+           round(wrap, 3))
     if key in _HEADWEAR_CACHE:
         return _HEADWEAR_CACHE[key]
     rx, rz = hw + wrap, hd + wrap * 0.92
-    brow = hh * 0.30  # above eyes (eyes ~+0.58hh rel centre; round2 covered them)
+    brow = hh * 0.30
+    frame = (np.array([1., 0, 0]), np.array([0., 1, 0]),
+             np.array([0., 0, 1]))
     parts = []
     if style == "turban":
-        # stacked wrap rings, each a lathe band with slight tilt baked as
-        # y-offset modulation via ellipse phase — approximated by ring
-        # centre offsets (asymmetric wrap look without shearing normals)
-        ring_specs = [(0.00, 1.00, 0.024), (0.030, 1.03, 0.027),
-                      (0.060, 0.96, 0.025), (0.086, 0.85, 0.022)]
-        for dy, r_scale, band_h in ring_specs:
-            prof = [(rx * r_scale * 0.86, brow + dy - band_h),
-                    (rx * r_scale, brow + dy),
-                    (rx * r_scale * 0.88, brow + dy + band_h)]
-            parts.append(lathe(prof, seg=36,
-                               ellipse=(1.0, rz / max(rx, 1e-6)),
-                               fold_amp=0.004, fold_lobes=13,
-                               fold_twist=2.0, name="turban_ring"))
-        # dome cap closing the top
-        dome = ellipsoid((rx * 0.82, hh * 0.62, rz * 0.82), seg=28, rings=12)
-        dome_pos = [tuple(np.asarray(p) + (0, brow + 0.092, -0.006))
-                    for p in dome[0]]
-        parts.append((dome_pos, dome[1], dome[2]))
-        # front knot
-        knot = ellipsoid((rx * 0.26, 0.026, rz * 0.24), seg=16, rings=10)
-        knot_pos = [tuple(np.asarray(p) + (rx * 0.42, brow + 0.062, rz * 0.72))
-                    for p in knot[0]]
-        parts.append((knot_pos, knot[1], knot[2]))
-        # back tail drape
-        tail = ribbon_drape((rx * 0.25, brow + 0.02, -rz * 0.92),
-                            rx * 1.5, hh * 1.5,
-                            (np.array([1., 0, 0]), np.array([0., 1, 0]),
-                             np.array([0., 0, 1])),
-                            bend=0.35, name="turban_tail")
-        parts.append(tail)
+        # skull-cap shell: lathe profile hugging the head ellipse from
+        # just above the brow to the crown (no ring bulges)
+        prof = []
+        for t in (0.0, 0.25, 0.5, 0.75, 0.92, 1.0):
+            ang = t * math.pi / 2
+            prof.append((max(rx * math.cos(ang) ** 0.72, 0.012),
+                         brow - 0.008 + (hh + wrap * 0.7 - brow)
+                         * math.sin(ang) ** 0.9))
+        parts.append(lathe(prof, seg=40, ellipse=(1.0, rz / max(rx, 1e-6)),
+                           fold_amp=0.0025, fold_lobes=13, fold_twist=1.5,
+                           name="turban_cap"))
+        # three diagonal wraps, low to high; each rises toward the back
+        # on alternating sides like real wound cloth. Outer radius =
+        # centreline + tube stays <= hw + wrap + ~0.013.
+        tube = 0.021 + wrap * 0.25
+        wraps = [
+            # (centre_y, radius_scale, tilt_amp, tilt_phase, fold_phase)
+            (brow + 0.012, 0.99, 0.016, 0.4, 0.0),
+            (brow + hh * 0.42, 1.00, 0.020, 2.6, 2.1),
+            (brow + hh * 0.66, 0.90, 0.015, 5.1, 4.4),
+        ]
+        for cy, rs, tilt, tphase, fphase in wraps:
+            parts.append(fab4.wrap_torus(
+                (rx - tube * 0.55) * rs, (rz - tube * 0.55) * rs, tube,
+                centre_y=cy, tilt_amp=tilt, tilt_phase=tphase,
+                fold_amp=0.13, fold_lobes=9, seed_phase=fphase))
+        # low gathered crown between the top wrap (not a dome on top)
+        crown = ellipsoid((rx * 0.52, hh * 0.26, rz * 0.52),
+                          seg=24, rings=10)
+        parts.append(([tuple(np.asarray(q) + (0, brow + hh * 0.70, -0.004))
+                       for q in crown[0]], crown[1], crown[2]))
+        # flattened front twist where the wrap ends tuck in
+        twist = ellipsoid((rx * 0.30, 0.020, rz * 0.20), seg=16, rings=10)
+        parts.append(([tuple(np.asarray(q)
+                             + (rx * 0.30, brow + hh * 0.40, rz * 0.80))
+                       for q in twist[0]], twist[1], twist[2]))
+        # back tail: thick cloth strip with twist + fold wave
+        parts += fab4.thick_ribbon(
+            (rx * 0.22, brow + hh * 0.18, -rz * 0.94),
+            rx * 1.35, hh * 1.9, frame, bend=0.38, twist=0.45,
+            thickness=0.007)
     elif style == "scarf":
-        # dome shell over crown, open at face: lathe from brow to top,
-        # pushed back so the face stays clear
-        prof = [(rx * 1.02, brow - 0.01), (rx * 1.05, brow + hh * 0.35),
-                (rx * 0.94, brow + hh * 0.85), (rx * 0.62, brow + hh * 1.28),
-                (rx * 0.18, brow + hh * 1.48)]
-        shell = lathe(prof, seg=36, ellipse=(1.0, rz / max(rx, 1e-6)),
-                      fold_amp=0.003, fold_lobes=11, name="scarf_shell")
-        shell_pos = [tuple(np.asarray(p) + (0, 0, -hd * 0.16))
-                     for p in shell[0]]
-        parts.append((shell_pos, shell[1], shell[2]))
-        # back + side drapes
-        frame = (np.array([1., 0, 0]), np.array([0., 1, 0]),
-                 np.array([0., 0, 1]))
-        parts.append(ribbon_drape((0, brow + hh * 0.3, -rz * 0.98),
-                                  rx * 2.0, hh * 3.4, frame, bend=0.30,
-                                  name="scarf_back"))
+        top_y = hh + 0.026
+        prof = [(rx * 1.02, brow - 0.01),
+                (rx * 1.05, brow + (top_y - brow) * 0.35),
+                (rx * 0.94, brow + (top_y - brow) * 0.68),
+                (rx * 0.62, brow + (top_y - brow) * 0.90),
+                (rx * 0.18, top_y)]
+        shell = lathe(prof, seg=40, ellipse=(1.0, rz / max(rx, 1e-6)),
+                      fold_amp=0.005, fold_lobes=11, fold_twist=2.2,
+                      name="scarf_shell")
+        parts.append(([tuple(np.asarray(q) + (0, 0, -hd * 0.16))
+                       for q in shell[0]], shell[1], shell[2]))
+        parts += fab4.thick_ribbon((0, brow + hh * 0.3, -rz * 0.98),
+                                   rx * 2.0, hh * 3.4, frame, bend=0.30,
+                                   twist=0.25, thickness=0.006)
         for sx in (-1, 1):
-            parts.append(ribbon_drape(
-                (sx * rx * 0.96, brow + hh * 0.25, -hd * 0.1),
-                rx * 0.85, hh * 2.7, frame, bend=0.12, name="scarf_side"))
+            # side drapes: width runs front-back, normal faces outward
+            side_frame = (np.array([0., 0, 1]), np.array([0., 1, 0]),
+                          np.array([float(sx), 0, 0]))
+            parts += fab4.thick_ribbon(
+                (sx * rx * 0.98, brow + hh * 0.25, -hd * 0.1),
+                rx * 0.95, hh * 2.7, side_frame, bend=-0.04,
+                twist=sx * 0.18, wave=0.006, thickness=0.006)
     elif style == "cap":
-        prof = [(rx * 0.98, brow + 0.005), (rx * 1.0, brow + hh * 0.42),
-                (rx * 0.88, brow + hh * 0.92), (rx * 0.55, brow + hh * 1.30),
-                (rx * 0.16, brow + hh * 1.46)]
-        parts.append(lathe(prof, seg=32, ellipse=(1.0, rz / max(rx, 1e-6)),
-                           fold_amp=0.002, fold_lobes=17, name="cap"))
+        top_y = hh + 0.020
+        prof = [(rx * 0.98, brow + 0.005),
+                (rx * 1.0, brow + (top_y - brow) * 0.38),
+                (rx * 0.88, brow + (top_y - brow) * 0.70),
+                (rx * 0.55, brow + (top_y - brow) * 0.92),
+                (rx * 0.16, top_y)]
+        # 6 panel seams via fold lobes
+        parts.append(lathe(prof, seg=42, ellipse=(1.0, rz / max(rx, 1e-6)),
+                           fold_amp=0.0035, fold_lobes=6, name="cap"))
         band = [(rx * 1.01, brow - 0.012), (rx * 1.03, brow + 0.014),
                 (rx * 1.0, brow + 0.036)]
-        parts.append(lathe(band, seg=32, ellipse=(1.0, rz / max(rx, 1e-6)),
-                           name="cap_band"))
+        parts.append(lathe(band, seg=42, ellipse=(1.0, rz / max(rx, 1e-6)),
+                           fold_amp=0.002, fold_lobes=17, name="cap_band"))
+        button = ellipsoid((0.016, 0.010, 0.016), seg=12, rings=8)
+        parts.append(([tuple(np.asarray(q) + (0, top_y, 0))
+                       for q in button[0]], button[1], button[2]))
     else:
         raise ValueError(f"unknown headwear style {style!r}")
     mesh = _merge(parts, name=f"headwear_{style}")
@@ -832,46 +921,70 @@ def turban_mesh(head_bounds, wrap=0.017, style="turban"):
 
 
 def beard_mesh(head_bounds, style="full"):
-    """Beard sized from head bounds, built around head centre.
-    Styles: full | short | long. Lathe-ish tapered shell hugging the jaw,
-    front-weighted, with strand-fold displacement."""
-    hw, hh, hd = head_bounds["half_extents"]
-    key = ("beard", style, round(float(hw), 3), round(float(hh), 3),
-           round(float(hd), 3))
+    """Beard V4: jaw-following shaped shell, not a mask cone.
+
+    Parametric shell over the front/sides only (angular span ~+-118 deg
+    from +Z, so it never wraps the back of the neck): the top edge
+    rises into sideburns at the sides and dips below the lip at the
+    front, tucks inward at the cheek line (no hard mask edge), bulk
+    grows from cheek to chin, the bottom edge length follows a
+    chin-centred profile and closes under the jaw, and radial strand
+    grooves + clump displacement grow toward the tip. Moustache is two
+    swept tapered wings with a philtrum gap, not one ellipsoid blob.
+    Built around head centre, +Z forward. Cached.
+    """
+    hw, hh, hd = [float(v) for v in head_bounds["half_extents"]]
+    key = ("v4beard", style, round(hw, 3), round(hh, 3), round(hd, 3))
     if key in _HEADWEAR_CACHE:
         return _HEADWEAR_CACHE[key]
-    length = {"short": 0.45, "full": 0.72, "long": 1.15}[style]
-    chin_y = -hh * 0.92
-    # profile top (cheek line) -> pointed bottom; radius in x, z scaled
-    prof = [(hw * 0.80, -hh * 0.60), (hw * 0.90, -hh * 0.74),
-            (hw * 0.92, chin_y), (hw * 0.74, chin_y - hh * 0.40 * length),
-            (hw * 0.44, chin_y - hh * 0.80 * length),
-            (hw * 0.13, chin_y - hh * 1.05 * length)]
-    seg = 32
+    length = {"short": 0.38, "full": 0.68, "long": 1.12}[style]
+    bulk = {"short": 0.006, "full": 0.013, "long": 0.017}[style]
+    seg_a, seg_r = 44, 12          # angular x row resolution
+    span = math.radians(118)
     pos, uv, idx = [], [], []
-    for j, (r, y) in enumerate(prof):
-        for i in range(seg + 1):
-            a = i / seg * 2 * math.pi
-            # only front/sides: pull back vertices (sin a < 0 is -Z... our
-            # lathe: x=cos, z=sin; front is +Z => sin a > 0) inward so the
-            # shell hugs the jaw instead of forming a full cone
-            front = max(0.0, math.sin(a))
-            rr = r * (0.55 + 0.45 * front)
-            fold = 1 + 0.05 * math.sin(a * 15 + y * 22)
-            pos.append((math.cos(a) * rr * fold, y,
-                        math.sin(a) * (hd + 0.012) * (0.55 + 0.45 * front)
-                        * fold + hd * 0.10))
-            uv.append((i / seg, j / (len(prof) - 1)))
-    for j in range(len(prof) - 1):
-        for i in range(seg):
-            a = j * (seg + 1) + i
-            b = a + seg + 1
-            idx += [a, b, a + 1, a + 1, b, b + 1]
-    # moustache band
-    mo = ellipsoid((hw * 0.44, hh * 0.10, hd * 0.24), seg=18, rings=10)
-    mo_pos = [tuple(np.asarray(p) + (0, -hh * 0.64, hd * 0.86))
-              for p in mo[0]]
-    mesh = _merge([(pos, uv, idx), (mo_pos, mo[1], mo[2])],
-                  name=f"beard_{style}")
+    for j in range(seg_r + 1):
+        t = j / seg_r              # 0 cheek line .. 1 tip
+        for i in range(seg_a + 1):
+            a = -span + (i / seg_a) * 2 * span   # 0 = front (+Z)
+            side_f = abs(a) / span               # 0 front .. 1 sideburn
+            front_f = math.cos(min(abs(a), math.pi / 2))
+            # top edge: below-lip at front, rising to sideburn at sides
+            y_top = -hh * (0.58 - 0.34 * side_f ** 1.6)
+            # bottom edge: longest at chin centre, shorter at jaw sides
+            drop = hh * (0.52 + length) * (1.0 - 0.45 * side_f ** 2)
+            y = y_top - drop * (t ** 0.92)
+            # jaw ellipse radius at this height: cheek width -> chin
+            # taper -> under-jaw closure (z pulls back at the tip)
+            jaw = 1.0 - 0.30 * t ** 1.7
+            tuck = 0.90 + 0.10 * min(1.0, t * 4)   # cheek-line tuck-in
+            grow = bulk * math.sin(min(t * 1.15, 1.0) * math.pi / 2)
+            rx = (hw * 0.94 * jaw + grow) * tuck
+            rz = (hd * 0.96 * jaw + grow) * tuck
+            # strand grooves + clumps, growing toward the tip
+            groove = 1.0 + (0.028 * math.sin(a * 30 + t * 5.0)
+                            + 0.045 * math.sin(a * 11 - t * 3.0)) * t
+            x = math.sin(a) * rx * groove
+            z = math.cos(a) * rz * groove + hd * 0.06
+            # tip closes under the chin
+            z -= hd * 0.38 * max(0.0, t - 0.78) / 0.22 * front_f
+            pos.append((x, y, z))
+            uv.append((i / seg_a * 2.0, t))
+    for j in range(seg_r):
+        for i in range(seg_a):
+            a0 = j * (seg_a + 1) + i
+            b0 = a0 + seg_a + 1
+            idx += [a0, b0, a0 + 1, a0 + 1, b0, b0 + 1]
+    parts = [(pos, uv, idx)]
+    # moustache: two swept wings angled down-out from the philtrum
+    for sx in (-1, 1):
+        wing = ellipsoid((hw * 0.30, hh * 0.075, hd * 0.16),
+                         seg=16, rings=10)
+        ang = sx * 0.42
+        ca, sa = math.cos(ang), math.sin(ang)
+        centre = np.array([sx * hw * 0.30, -hh * 0.60, hd * 0.88])
+        parts.append(([tuple(centre + np.array(
+            [q[0] * ca - q[1] * sa, q[0] * sa + q[1] * ca, q[2]]))
+            for q in wing[0]], wing[1], wing[2]))
+    mesh = _merge(parts, name=f"beard_{style}")
     _HEADWEAR_CACHE[key] = mesh
     return mesh

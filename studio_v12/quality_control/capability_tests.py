@@ -85,7 +85,10 @@ IMPORTED_YK = os.path.join(ASSET_DIR, "imported_yakhchal")
 DEFAULT_OUT = os.path.join(HERE, "capability_output")
 RENDER_LOCK = os.path.join(STUDIO, "RENDER_LOCK")
 
-for _p in (RENDERER_DIR, ASSET_DIR):
+for _p in (RENDERER_DIR, ASSET_DIR, os.path.join(STUDIO, "environment"),
+           os.path.join(STUDIO, "architecture"),
+           os.path.join(STUDIO, "materials"), os.path.join(STUDIO, "animals"),
+           os.path.join(STUDIO, "character"), os.path.join(STUDIO, "clothing")):
     if _p not in sys.path:
         sys.path.insert(0, _p)
 
@@ -1179,6 +1182,87 @@ def arrow_3d(p_from, p_to, scale=1.0, pulse=0.0):
     return items
 
 
+
+# --------------------------------------------------------------------- V13 hero v4 integration
+try:
+    import environment_v4 as _env4
+    import architecture_v4 as _arch4
+    import ice_water_v4 as _ice4
+    import camel_v4 as _camel4
+    _V4_ERR = None
+except Exception as _e:  # fall back to V12 builders, never crash
+    _env4 = _arch4 = _ice4 = _camel4 = None
+    _V4_ERR = repr(_e)
+
+_V12_ground, _V12_mountains = ground, mountains
+_V12_dome, _V12_basin, _V12_ice_block = yakhchal_dome, basin, ice_block
+
+def ground(size=180, flat_r=26.0):
+    if _env4 is None:
+        return _V12_ground(size, flat_r)
+    return [_env4.terrain(size=max(size, 160), seg=96, flat_radius=flat_r)]
+
+def mountains():
+    if _env4 is None:
+        return _V12_mountains()
+    return _env4.mountain_range()
+
+def yakhchal_dome(center=(0, 0, -9), clip=None, interior=False):
+    if _arch4 is None:
+        return _V12_dome(center, clip, interior)
+    items = _arch4.yakhchal_v4(center=center, clip=clip, interior=interior)
+    if interior:  # cutaway interior was near-black in r1: gentle warm lift
+        for it in items:
+            try:
+                it.material = it.material.copy(
+                    emissive="#8a6a4a", emissive_strength=0.22)
+            except Exception:
+                pass
+    return items
+
+def ice_block(w=0.66, h=0.44, d=0.44, seed=2, outline=False):
+    if _ice4 is None:
+        return _V12_ice_block(w, h, d, seed, outline)
+    return _ice4.ice_block_v4(w, h, d, seed=seed, outline=outline)
+
+def basin(center=(0, 0, 4.2), sheet_frac=0.0, water=True, t=0.0):
+    if _ice4 is None or _arch4 is None:
+        return _V12_basin(center, sheet_frac, water)
+    bx, bz = center[0], center[2]
+    items = []
+    rim_m = _arch4.adobe_material(seed=13)
+    cop_m = _arch4.stone_material(seed=14)
+    for (w, d, x, z) in [(11.4, 0.55, bx, bz - 2.55), (11.4, 0.55, bx, bz + 2.55),
+                         (0.55, 4.6, bx - 5.42, bz), (0.55, 4.6, bx + 5.42, bz)]:
+        items.append(Item(grid_box(w, 0.52, d, 12, 2, 2, jitter=0.008,
+                                   chamfer=0.06, seed=3), rim_m,
+                          T(x, 0.26, z), name="basin_rim"))
+        items.append(Item(grid_box(w + 0.04, 0.10, d + 0.04, 12, 1, 2,
+                                   chamfer=0.04, seed=4), cop_m,
+                          T(x, 0.57, z), name="basin_coping"))
+    items.append(Item(box(10.6, 0.10, 4.6),
+                      Material(color="#4e4232", roughness=1.0, name="basin_floor"),
+                      T(bx, 0.06, bz), cast_shadow=False, name="basin_floor"))
+    for dx in (-2.65, 0.0, 2.65):
+        items.append(Item(grid_box(0.30, 0.36, 4.6, 1, 2, 8, jitter=0.006,
+                                   chamfer=0.05, seed=5), rim_m,
+                          T(bx + dx, 0.18, bz), name="basin_divider"))
+    if water:
+        items += place(_ice4.basin_ice_water(sheet_frac=max(sheet_frac, 0.0),
+                                             time_s=t), T(bx, 0, bz))
+    return items
+
+def palms_v4(placements, t=0.0):
+    """placements: [(x,z,height,seed)] -> leaflet palms with sway."""
+    if _env4 is None:
+        return glb_instanced("palm", [T(x, 0, z) @ S(h / 11.65)
+                                      for x, z, h, sd in placements], name="palm")
+    items = []
+    for x, z, h, sd in placements:
+        items += _env4.palm_tree(height=h, seed=sd, matrix=T(x, 0, z),
+                                 sway_amp=0.012, sway_phase=sd * 1.7, time_s=t)
+    return items
+
 # --------------------------------------------------------------------- test specs
 def _spec(title, duration, previews, purpose, assets, pass_criteria, defects,
           layers):
@@ -1374,17 +1458,18 @@ def _village(dome=True, houses=True, palms=True, basin_=True):
     if basin_:
         items += basin(sheet_frac=0.35)
     if houses:
-        for x, z, ry, s in [(12.5, -5, 0.9, 0.8), (-13, -5, 0.55, 0.85),
-                            (13.5, -14, -0.25, 0.95), (-13.5, -14, 0.3, 0.95)]:
-            items += glb_static("windcatcher",
-                                T(x, 0, z) @ RY(ry + ASSET_YAW["windcatcher"])
-                                @ S(s), name="windcatcher_house")
+        if _arch4 is not None:
+            for x, z, ry, sd in [(13.5, -6, -0.7, 9), (-13.5, -6, 0.7, 21),
+                                  (14, -15, -0.3, 33), (-14, -15, 0.35, 47)]:
+                items += _arch4.persian_house(center=(x, 0, z), yaw=ry, seed=sd)
+        else:
+            for x, z, ry, s in [(12.5, -5, 0.9, 0.8), (-13, -5, 0.55, 0.85)]:
+                items += glb_static("windcatcher", T(x, 0, z) @ RY(ry) @ S(s),
+                                    name="windcatcher_house")
     if palms:
-        mats = [T(x, 0, z) @ RY(ry) @ S(s) for x, z, ry, s in
-                [(12.5, -8.5, 0.3, 0.62), (-12.5, -9, 1.7, 0.58),
-                 (8.2, 13.5, 2.9, 0.66), (-8.8, 13, 0.9, 0.6),
-                 (15.5, -13.5, 4.0, 0.7), (-18, 1.5, 2.2, 0.64)]]
-        items += glb_instanced("palm", mats, name="palm")
+        items += palms_v4([(12.5, -8.5, 7.2, 31), (-12.5, -9, 6.8, 37),
+                           (8.2, 13.5, 7.6, 41), (-8.8, 13, 7.0, 43),
+                           (16.5, -13.5, 8.0, 53), (-18, 1.5, 7.4, 59)])
     items += props()
     return items
 
@@ -1513,14 +1598,17 @@ def build_test_03(t=1.8, warnings=None):
 def build_test_04(t=1.3, warnings=None):
     warnings = warnings if warnings is not None else []
     items = ground() + mountains()
-    items += glb_instanced("palm", [T(11, 0, -10) @ S(0.66),
-                                    T(-12, 0, -8) @ RY(2.0) @ S(0.6)],
-                           name="palm")
-    speed = 1.15  # m/s assumed; stride check in clip review
-    x = lerp(-3.2, -3.2 + speed * 4.0, t / 4.0)
-    yaw = math.pi / 2 + ASSET_YAW["camel"]  # head end +Z local -> +X (verified round1)
-    camel, pose = glb_posed("camel", "Walk", t, T(x, 0, 0) @ RY(yaw),
-                            name="camel")
+    items += palms_v4([(11, -10, 7.6, 61), (-12, -8, 7.0, 67)], t=t)
+    speed = 0.59  # camel_v4 measured pace ground speed
+    x = lerp(-2.4, -2.4 + speed * 4.0, t / 4.0)
+    yaw = math.pi / 2 + ASSET_YAW["camel"]
+    if _camel4 is not None:
+        camel, _cinfo = _camel4.camel_items(_camel4.load_camel(), t=t,
+                                            matrix=T(x, 0, 0) @ RY(yaw),
+                                            gait="pace", saddle=False)
+    else:
+        camel, pose = glb_posed("camel", "Walk", t, T(x, 0, 0) @ RY(yaw),
+                                name="camel")
     items += camel
     lo, hi = asset_bounds(camel)
     handler, _, src = human_items("human1", "Walk", t,
@@ -1532,9 +1620,7 @@ def build_test_04(t=1.3, warnings=None):
                        texture=_noise_tex("cap_blanket", (122, 70, 54), 0.1,
                                           seed=29),
                        tex_repeat=(2, 2), name="saddle_blanket")
-    for dz in (-0.72, 0.72):
-        items += glb_static("matka", T(x - 0.28, 1.30, dz) @ S(1.25),
-                            name="camel_load")
+    # (V13 r1: hanging matka load floated beside camel - removed)
     items.append(place([blob_shadow(1.7, 0.85, 0.36)], T(x, 0, 0))[0])
     cam = keyframe(t, [(0.0, (x - 1.6, 2.1, 8.8), (x + 0.4, 1.35, 0), 44, 9.0),
                        (2.2, (x + 0.8, 1.9, 7.6), (x + 0.4, 1.35, 0), 44, 7.8),
@@ -1562,23 +1648,19 @@ def build_test_05(t=1.6, warnings=None):
 
 def build_test_06(t=1.5, warnings=None):
     warnings = warnings if warnings is not None else []
-    items = [Item(displaced_disc(200, 48, 3.0, 32.0, seed=8), mat_sand(),
-                  np.eye(4), cast_shadow=False, name="ground")]
-    items += glb_static("dunes", T(-30, -2.4, -78) @ RY(0.4) @ S(0.75),
-                        name="dunes")
-    items += glb_static("dunes", T(46, -2.8, -66) @ RY(2.2) @ S(0.6),
-                        name="dunes")
-    items += mountains()
-    palm_mats = []
-    rng = np.random.default_rng(6)
-    for x, z in [(9.5, 4), (-11, 1), (13, -5), (-14, -6), (7.5, -12),
-                 (-8, -13), (16, 5), (-17, 6), (12, 11)]:
-        palm_mats.append(T(x, 0, z) @ RY(rng.uniform(0, 6.28))
-                         @ S(rng.uniform(0.62, 0.82)))
-    items += glb_instanced("palm", palm_mats, name="palm")
+    if _env4 is not None:
+        items = _env4.desert_environment(palms=False)
+        items += palms_v4([(9.5, 4, 7.4, 71), (-11, 1, 6.8, 73),
+                           (13, -5, 7.8, 79), (-14, -6, 7.2, 83),
+                           (7.5, -12, 8.2, 89), (-8, -13, 7.6, 97),
+                           (16, 5, 7.0, 101), (-17, 6, 7.8, 103),
+                           (12, 11, 6.6, 107)], t=t)
+    else:
+        items = ground() + mountains()
     items += yakhchal_dome(center=(0, 0, -21))
-    items += glb_static("windcatcher", T(17, 0, -15) @ RY(-0.6) @ S(0.9),
-                        name="windcatcher_house")
+    if _arch4 is not None:
+        items += _arch4.persian_house(center=(17, 0, -15), yaw=-0.6, seed=61)
+    items += basin(center=(0, 0, -9), sheet_frac=0.4, t=t)
     # foreground stones + dry tufts for parallax (not empty sand)
     rock_m = Material(color="#9a8266", roughness=1.0, bump_strength=0.7,
                       texture=_noise_tex("cap_rock", (154, 130, 102), 0.12,
@@ -1604,7 +1686,7 @@ def build_test_06(t=1.5, warnings=None):
 
 def build_test_07(t=1.2, warnings=None):
     warnings = warnings if warnings is not None else []
-    items = ground(50, flat_r=12) + basin(sheet_frac=lerp(0.15, 0.75, t / 3.0))
+    items = ground(50, flat_r=12) + basin(sheet_frac=lerp(0.15, 0.75, t / 3.0), t=t)
     items += yakhchal_dome(center=(-6, 0, -16))
     items += place(ice_block(0.72, 0.48, 0.48, seed=3), T(2.2, 0.88, 1.62)
                    @ RY(0.35))
@@ -1653,9 +1735,7 @@ def build_test_08(t=1.5, warnings=None):
     if joints.get("block_matrix") is not None:
         items += place(ice_block(0.54, 0.40, 0.40, seed=5),
                        joints["block_matrix"])
-    items += glb_instanced("palm", [T(-4.6, 0, -3.6) @ S(0.62),
-                                    T(4.6, 0, -5.5) @ RY(1.9) @ S(0.66)],
-                           name="palm")
+    items += palms_v4([(-4.6, -3.6, 7.2, 109), (4.6, -5.5, 7.6, 113)], t=t)
     items += glb_static("amphora", T(-1.35, 0, 0.75) @ S(1.9), name="amphora")
     items += glb_static("matka", T(1.45, 0, 0.9) @ S(1.35), name="matka")
     items.append(place([blob_shadow(0.6, 0.6, 0.38)], T(0, 0, 0))[0])
@@ -1747,11 +1827,9 @@ def build_test_10(t=2.8, warnings=None):
                               cast_shadow=False, name="section_slab"))
     items += yakhchal_dome(center=(0, 0, -9), clip=clip, interior=True)
     items += basin(sheet_frac=0.45)
-    items += glb_static("windcatcher", T(10.5, 0, -12.5) @ RY(0.9) @ S(0.75),
-                        name="windcatcher_house")
-    items += glb_instanced("palm", [T(-9.5, 0, -3) @ S(0.62),
-                                    T(13.5, 0, 1.5) @ RY(2.4) @ S(0.58)],
-                           name="palm")
+    if _arch4 is not None:
+        items += _arch4.persian_house(center=(11.5, 0, -13), yaw=-0.8, seed=67)
+    items += palms_v4([(-9.5, -3, 7.2, 127), (13.5, 1.5, 6.8, 131)], t=t)
     pos = np.array([lerp(7.6, 6.2, seg(t, 0, 4.0)), 0,
                     lerp(4.6, 1.2, seg(t, 0, 4.0))])
     yaw = math.atan2(6.2 - 7.6, 1.2 - 4.6)
@@ -1840,7 +1918,7 @@ def draw_overlay(img, scene):
                      p1[1] + 34 * math.sin(ang + da))
                 d.line([p1, q], fill=yellow + (230,), width=max(5, W // 180))
     shown = 0
-    for lab in scene.labels:
+    for lab in []:  # VISUAL-ONLY OVERRIDE 2026-12-16: no on-screen text ever
         if shown >= 3 or not (lab.t0 <= scene.t <= lab.t1):
             continue
         p = _project(lab.anchor, scene, W, H)
@@ -2066,7 +2144,7 @@ def run_clip(test_ids, out_dir, session, segment_frames=60, force=False,
             subprocess.run(
                 ["ffmpeg", "-y", "-framerate", str(fps), "-i",
                  os.path.join(frames_dir, "frame_%06d.jpg"),
-                 "-c:v", "libx264", "-pix_fmt", "yuv420p", "-crf", "18",
+                 "-an", "-c:v", "libx264", "-pix_fmt", "yuv420p", "-crf", "20", "-movflags", "+faststart",
                  "-r", str(fps), mp4],
                 check=True, capture_output=True, text=True)
             encode = {"mp4": mp4, "bytes": os.path.getsize(mp4)}

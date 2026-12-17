@@ -174,3 +174,84 @@ ice_item.matrix = info["carry"]["block_matrix"]   # exact palm contact
 - Pose cache key rounds preset/carry params; per-frame unique overrides
   (e.g. look-at) will miss cache and re-skin (~27k–61k verts) — budget
   accordingly or quantise.
+
+## 5. V13 hero correction (V4 code, 2026-12-17)
+
+Code + unit checks only, **no rendering** (coordinator owns renders);
+visual verdict pending. Files: `character/hero_human_v4.py` (new),
+`clothing/fabric_v4.py` (new), edits to `character_v3.py`,
+`clothing_v3.py`, tests now **112 checks** (62 legacy + 50 V4), all
+passing. Adapter API unchanged (capability_tests human_items protocol
+regression-tested verbatim); new spec fields all have defaults.
+
+- **Turban** (chef-stack fix): skull-cap shell + 3 diagonal elliptical
+  torus wraps (centreline rises/falls around head, flattened band
+  section, fold displacement, offset phases) + low gathered crown +
+  front twist + thick twisted tail. Measured library_001: width
+  0.230 m, top 0.136 above head centre (hh=0.104, i.e. skull+32 mm;
+  V3 stacked rings+dome reached ~brow+0.16). Scarf/cap tops also
+  lowered to skull+~25 mm; scarf side drapes now run front-back
+  (width 0.29→0.237 m) with real cloth thickness (thick_ribbon:
+  front/back faces + edge strips; also sash ends, turban tail).
+- **Beard** (mask fix): jaw-following shell, angular span ±118° (never
+  wraps neck: zmin −0.045 vs head back −0.110), top edge rises to
+  sideburns / dips below lip, cheek tuck-in, bulk grows to chin,
+  strand grooves+clumps, under-jaw closure; moustache = two swept
+  wings with philtrum gap. Strand albedo+normal maps (fabric_v4).
+- **Skin/face**: `face_correction` now default ON. Without a
+  `face_region` it runs global low-frequency blotch/seam compression
+  (`clean_skin_texture`, strength 0.55; 0.45× on <256 px tiled
+  textures) on body/lips/ears copies — MPFB bake low-freq luminance
+  std 14.55→6.55, detail band kept, alpha preserved. With a region,
+  old targeted inpaint. Pore normal map (strength 0.35) replaces
+  luminance bump (bump=0: shader skips bump when normal map present);
+  wrap translucency stays at audit cap 0.12. **Bug found+fixed:**
+  hiding hair material under turban erased library brow strips (same
+  material) — now per-prim filter (`skin_prims(prim_filter=...)`)
+  hides scalp prims, keeps brow strips. Face landmarks measured from
+  prim bounds (eyes/brows/lips/ears/nose tip); eyelid crescents on
+  measured eye bounds, brow/lip overlays only where prims absent
+  (library lips). Sclera whitened (was tan), iris/pupil/lips/nails
+  clearcoat gloss, ears translucency 0.18.
+- **Hands/carry**: per-finger/per-segment curl profile (pinky>index>
+  thumb), spread, metacarpal arch, thumb opposition; curl amount
+  scaled by fingertip reach vs block front edge; contact points
+  (heel/palm/fingertips/thumb) in info, world versions in items().
+  Library rig still has no finger joints (palm-plane only).
+- **Animation**: leg two-bone IK (`_solve_leg_ik`, pole forward, foot
+  pitch) + procedural gait (`hero_human_v4.gait_cycle`): stance foot
+  backward travel = root speed at `gait_speed()` → zero slide by
+  construction; duty walk 0.62/run 0.36 (flight phase), pelvis
+  bob/sway-to-stance/roll/yaw, shoulder counter-rotation, arm swing,
+  head stabilisation, heel-toe pitch. Presets added: `walk_cycle`,
+  `run_cycle` (t in seconds, translate root at
+  `info["preset"]["root_speed_m_s"]`; step length from measured leg
+  length — fixed 0.68 m step over-extended and floated the foot;
+  gait crouch included; max leg-IK error ≤6 mm over cycle),
+  `walk_enhance` (weight-transfer overlay on authored Walk), `stand`,
+  `sit` (seat height, hands on thighs), `turn` (amount=progress,
+  pivot planted/stepping arc), `gesture`. bend/lift now plant feet
+  via leg IK and reach arms by IK (hang / to load). Procedural
+  presets fall back to rest pose when the clip is absent (MPFB has
+  no Observe). Pose cache now buckets absolute t (gait/gesture on
+  rest clip previously collided).
+- **Clothing**: weave albedo matched to tangent-space normal maps on
+  all cloth (robe/sash/trouser/headwear/garment weave/suit/twill;
+  bump zeroed as dead parameter), tunic per-station fold amps now
+  actually applied (hem≫collar; scalar mean was used before),
+  front/back asymmetry, hem band, crossed sash knot, trouser
+  anatomical profile (thigh→knee bulge ≥ neighbours→calf→ankle) +
+  cuff bands, bent-tube bend wrinkles (curvature-scaled folds +
+  compression ripple, denser stations). Shared-pose garment route
+  unchanged (knee form there is the authored mesh; only normal
+  detail + inflate apply).
+- Cost: library carry pose ~60.9k tris (was ~52.5k), pose build
+  ~0.1 s, character construction ~0.4–1.1 s first time (texture
+  generation, cached by seed/colour after).
+
+Honest limits: no visual verification yet — eyelid/lip overlay
+placement, turban wrap proportions, beard bulk, skin-cleanup strength
+and gait crouch/arm adduction all need coordinator renders. Library
+faces remain 128 px texture; no strand geometry, no facial morphs,
+no cloth simulation; garment knee segmentation on the shared-pose
+robe cannot be fixed from this layer.
