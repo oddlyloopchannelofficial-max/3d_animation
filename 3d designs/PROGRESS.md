@@ -67,3 +67,11 @@ Verified parent 1f193f0a1f1c115095c7115abe41339fddfe7907. For this checkpoint SH
 Inventory 750/750. Initial upgrades 700/700. Inspect sole checks 100/100. APPROVED_HERO 0/700 (700 remaining). APPROVED_MATERIAL 0/50 (50 remaining). Production 0/750. Every category in the inventory has zero approvals. Full animation and clothing passes 0. Muse 0/750, BLOCKED across all 750 without runtime access. Blender surface samples 50/50. HUM_AME_001 remains REWORK_REQUIRED.
 
 Next batch 158. Current MAT_026. Next MAT_027. Test transmission on MAT_026 and MAT_027. Revisit Inspect and Walk compression and validate Greet and Observe before promoting the trial.
+
+## Batch 158 · Water and frosted glass transmission test scenes
+
+Verified parent 299cdba489d85703af30621ab06d24f8f1f44cc9. For this checkpoint SHA use git log -1 --format=%H -- PROGRESS.md.
+
+Inventory 750/750. Initial upgrades 700/700. Inspect sole checks 100/100. APPROVED_HERO 0/700 (700 remaining). APPROVED_MATERIAL 0/50 (50 remaining). Production 0/750. Every category in the inventory has zero approvals. Full animation and clothing passes 0. Muse 0/750, BLOCKED across all 750 without runtime access. Blender surface samples 50/50. HUM_AME_001 remains REWORK_REQUIRED.
+
+Next batch 159. Current HUM_AME_001. Next MAT_026. Compare Batch 157 trouser weights against the original in Inspect and Walk. Adapt pose sampling for Observe and Greet. Resolve remaining waist compression before replacing the active GLB. Test optical scenes on solid hosts.

@@ -77,5 +77,88 @@
       ]
     },
     "reimported_images": 3
+  },
+  "trial": {
+    "batch": 158,
+    "parent": "299cdba489d85703af30621ab06d24f8f1f44cc9",
+    "stats": {
+      "sha256": "487ca47bca981c5d4a139924c46efbb15a91f4133c90114e276fa029c406b098",
+      "surface": {
+        "tile_metres": 2.5,
+        "base_color": "sRGB",
+        "normal": "linear OpenGL +Y",
+        "orm": "linear R cavity proxy, G roughness, B metallic",
+        "muse_fallback": {
+          "roughness": 0.1201,
+          "metallic": 0
+        }
+      },
+      "BaseColor": {
+        "mean_RGB": [
+          0.2156,
+          0.4587,
+          0.545
+        ],
+        "wrap_vs_interior_MAE": [
+          [
+            0,
+            0.001183
+          ],
+          [
+            0,
+            0.000481
+          ]
+        ]
+      },
+      "Normal": {
+        "mean_RGB": [
+          0.5,
+          0.5,
+          1
+        ],
+        "wrap_vs_interior_MAE": [
+          [
+            0,
+            0.000983
+          ],
+          [
+            0,
+            0.000566
+          ]
+        ]
+      },
+      "ORM": {
+        "mean_RGB": [
+          0.9954,
+          0.1201,
+          0
+        ],
+        "wrap_vs_interior_MAE": [
+          [
+            0,
+            0.000712
+          ],
+          [
+            0,
+            0.000298
+          ]
+        ]
+      },
+      "reimported_images": 3,
+      "extensions": {
+        "KHR_materials_transmission": {
+          "transmissionFactor": 1
+        },
+        "KHR_materials_ior": {
+          "ior": 1.3329999446868896
+        }
+      },
+      "transmission": 1,
+      "ior": 1.3329999446868896
+    },
+    "method": "Tools/optical_test.py. Transmission shader override in demonstration GLB only, reimported before adding checker. Original ZIP unchanged.",
+    "review": "Checker shifts with ripples. Excessive blue absorption on sphere, inspect thickness and neutral tint.",
+    "limitations": "48 samples, noisy reflections. Test extension support in Muse and verify on intended host. Not approved.",
+    "evidence": "Preview Renders/V16/MAT_026 (jpg and glb)"
   }
 }

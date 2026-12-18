@@ -77,5 +77,85 @@
       ]
     },
     "reimported_images": 3
+  },
+  "trial": {
+    "batch": 158,
+    "parent": "299cdba489d85703af30621ab06d24f8f1f44cc9",
+    "stats": {
+      "sha256": "825da84646373cb0307b78237abb9f4ae4b7e9b879e15b6ee1bd93f1956d759c",
+      "surface": {
+        "tile_metres": 1,
+        "base_color": "sRGB",
+        "normal": "linear OpenGL +Y",
+        "orm": "linear R cavity proxy, G roughness, B metallic",
+        "muse_fallback": {
+          "roughness": 0.3902,
+          "metallic": 0
+        }
+      },
+      "BaseColor": {
+        "mean_RGB": [
+          0.7046,
+          0.8103,
+          0.8064
+        ],
+        "wrap_vs_interior_MAE": [
+          [
+            0,
+            0.002617
+          ],
+          [
+            0,
+            0.002595
+          ]
+        ]
+      },
+      "Normal": {
+        "mean_RGB": [
+          0.5,
+          0.5,
+          1
+        ],
+        "wrap_vs_interior_MAE": [
+          [
+            0,
+            0.001232
+          ],
+          [
+            0,
+            0.001226
+          ]
+        ]
+      },
+      "ORM": {
+        "mean_RGB": [
+          0.9995,
+          0.3902,
+          0
+        ],
+        "wrap_vs_interior_MAE": [
+          [
+            0,
+            0.000218
+          ],
+          [
+            0,
+            0.000219
+          ]
+        ]
+      },
+      "reimported_images": 3,
+      "extensions": {
+        "KHR_materials_transmission": {
+          "transmissionFactor": 1
+        }
+      },
+      "transmission": 1,
+      "ior": 1.5
+    },
+    "method": "Tools/optical_test.py. Transmission shader override in demonstration GLB only, reimported before adding checker. Original ZIP unchanged.",
+    "review": "Diffuse checker visible under frosted plane. High noise on sphere, test thickness on solid pane.",
+    "limitations": "48 samples, noisy reflections. Test extension support in Muse and verify on intended host. Not approved.",
+    "evidence": "Preview Renders/V16/MAT_027 (jpg and glb)"
   }
 }
