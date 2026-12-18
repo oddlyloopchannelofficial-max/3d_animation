@@ -304,6 +304,82 @@
     "status": "candidate, pending art approval"
   },
   {
+    "id": "cottage_07",
+    "source": "../3d designs/ChatGPT_batch02/Houses/cottage_07.gltf",
+    "sha256": "df059182e48a7fb6db8c8100b54a1a243de58f6e9c4fff2d49eff5af6bcfa2a3",
+    "parts": 14,
+    "builder": "joinery.py",
+    "mesh": "cottage_07/mesh.json",
+    "glb": "cottage_07/cottage_07.glb",
+    "glb_sha256": "f094c42a4110aad7d1eb93663d978c6c1ed45101f3398b54e29d45156dc349d9",
+    "validation": "cottage_07/validation.json",
+    "previews": [
+      "cottage_07/before.png",
+      "cottage_07/draft_close.png",
+      "cottage_07/clay.png",
+      "cottage_07/after.png",
+      "cottage_07/close.png"
+    ],
+    "status": "candidate, pending art approval"
+  },
+  {
+    "id": "cottage_08",
+    "source": "../3d designs/ChatGPT_batch02/Houses/cottage_08.gltf",
+    "sha256": "52b85d205d264910e19368b599649becd8e94b0b7b6f654d82f1d7ffb5e34746",
+    "parts": 14,
+    "builder": "joinery.py",
+    "mesh": "cottage_08/mesh.json",
+    "glb": "cottage_08/cottage_08.glb",
+    "glb_sha256": "316c6b09a183818a7a6e28fe65f3b839081c1addfc7e8bfea275ea942591a0b6",
+    "validation": "cottage_08/validation.json",
+    "previews": [
+      "cottage_08/before.png",
+      "cottage_08/draft_close.png",
+      "cottage_08/clay.png",
+      "cottage_08/after.png",
+      "cottage_08/close.png"
+    ],
+    "status": "candidate, pending art approval"
+  },
+  {
+    "id": "cottage_09",
+    "source": "../3d designs/ChatGPT_batch02/Houses/cottage_09.gltf",
+    "sha256": "7055dca2967cb3c571d54adfae7df810fb545c6dd83181eab74c59f16e22608e",
+    "parts": 14,
+    "builder": "joinery.py",
+    "mesh": "cottage_09/mesh.json",
+    "glb": "cottage_09/cottage_09.glb",
+    "glb_sha256": "6210faffc78a794d24bf523e716c5e1536186d9e9394505342b8740aa991e1f5",
+    "validation": "cottage_09/validation.json",
+    "previews": [
+      "cottage_09/before.png",
+      "cottage_09/draft_close.png",
+      "cottage_09/clay.png",
+      "cottage_09/after.png",
+      "cottage_09/close.png"
+    ],
+    "status": "candidate, pending art approval"
+  },
+  {
+    "id": "cottage_10",
+    "source": "../3d designs/ChatGPT_batch02/Houses/cottage_10.gltf",
+    "sha256": "da3132c2588000e8bbd008cb653a1e7947c01732f0c6b2a8fcfb96703c7d81f0",
+    "parts": 14,
+    "builder": "joinery.py",
+    "mesh": "cottage_10/mesh.json",
+    "glb": "cottage_10/cottage_10.glb",
+    "glb_sha256": "fa5502b9161e6ea2784d61d94868a49bd0f5ed24f22399c766fc6bc4c9aa2029",
+    "validation": "cottage_10/validation.json",
+    "previews": [
+      "cottage_10/before.png",
+      "cottage_10/draft_close.png",
+      "cottage_10/clay.png",
+      "cottage_10/after.png",
+      "cottage_10/close.png"
+    ],
+    "status": "candidate, pending art approval"
+  },
+  {
     "id": "glazed_ceramic_bowl",
     "source": "../3d designs/Everyday Objects/glazed_ceramic_bowl.gltf",
     "sha256": "204e74ca0046b7d3c293abaf8b57faafe48c88cd8706ed42c954187c946e3244",
@@ -376,6 +452,25 @@
       "MEC_006_Bearing/clay.png",
       "MEC_006_Bearing/after.png",
       "MEC_006_Bearing/close.png"
+    ],
+    "status": "candidate, pending art approval"
+  },
+  {
+    "id": "BLD_001_Market",
+    "source": "3d designs/Buildings/BLD_001_Market.glb",
+    "commit": "ac963801d637fbc084eb7298ed4af9fb3b4c68ce",
+    "sha256": "0eefe411e214dd2d66058fe93a7db0a5dfd7677da43be0efcfbdcc5251124586",
+    "builder": "market.py",
+    "mesh": "BLD_001_Market/mesh.json",
+    "glb": "BLD_001_Market/BLD_001_Market.glb",
+    "glb_sha256": "37e98e505e67865c495503c36921cddb8f773251f441f48d7b76c96302b9d889",
+    "validation": "BLD_001_Market/validation.json",
+    "previews": [
+      "BLD_001_Market/before.png",
+      "BLD_001_Market/draft_close.png",
+      "BLD_001_Market/clay.png",
+      "BLD_001_Market/after.png",
+      "BLD_001_Market/close.png"
     ],
     "status": "candidate, pending art approval"
   }
