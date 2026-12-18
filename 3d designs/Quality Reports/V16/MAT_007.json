@@ -1,0 +1,81 @@
+{
+  "id": "MAT_007",
+  "name": "Leather",
+  "category": "Materials and Textures",
+  "path": "Materials and Textures/MAT_007_Leather.zip",
+  "parent": "662bab3ecfdf458563938782e03af932b951399c",
+  "batch": 152,
+  "original_sha256": "f59c104ddecab90e8dfc3c59f8c18d48daca3e0adb28029097f610b48196afb9",
+  "current_sha256": "f59c104ddecab90e8dfc3c59f8c18d48daca3e0adb28029097f610b48196afb9",
+  "status": "REWORK_REQUIRED",
+  "muse": "BLOCKED",
+  "preview": "3d designs/Preview Renders/V16/sheet1.jpg",
+  "review": "Large polygon cells look like stone",
+  "method": "Tools/v16_surface.py, Blender 4.3.2 Cycles 12 samples. ZIP CRC, decoded three 512 square maps, embedded GLB sphere and plane round trip, studio render after reimport. Contact sheet review. Axis 0 and 1 seam comparisons in normalized pixel values. Geometry, rig, animation and fit N/A for standalone maps.",
+  "limitations": "Unmodified pack. Needs close inspection on intended host, repeated UVs, second lighting setup, physical scale and runtime tests. ORM red not connected. No transmission or displacement in test shader.",
+  "stats": {
+    "sha256": "f59c104ddecab90e8dfc3c59f8c18d48daca3e0adb28029097f610b48196afb9",
+    "surface": {
+      "tile_metres": 0.26,
+      "base_color": "sRGB",
+      "normal": "linear OpenGL +Y",
+      "orm": "linear R cavity proxy, G roughness, B metallic",
+      "muse_fallback": {
+        "roughness": 0.4334,
+        "metallic": 0
+      }
+    },
+    "BaseColor": {
+      "mean_RGB": [
+        0.46,
+        0.2651,
+        0.1637
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0,
+          0.007423
+        ],
+        [
+          0,
+          0.007258
+        ]
+      ]
+    },
+    "Normal": {
+      "mean_RGB": [
+        0.5,
+        0.5,
+        0.9981
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0,
+          0.010808
+        ],
+        [
+          0,
+          0.010682
+        ]
+      ]
+    },
+    "ORM": {
+      "mean_RGB": [
+        0.9893,
+        0.4334,
+        0
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0,
+          0.001591
+        ],
+        [
+          0,
+          0.001565
+        ]
+      ]
+    },
+    "reimported_images": 3
+  }
+}

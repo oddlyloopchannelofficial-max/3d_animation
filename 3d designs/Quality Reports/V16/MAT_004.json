@@ -1,0 +1,81 @@
+{
+  "id": "MAT_004",
+  "name": "Linen",
+  "category": "Materials and Textures",
+  "path": "Materials and Textures/MAT_004_Linen.zip",
+  "parent": "662bab3ecfdf458563938782e03af932b951399c",
+  "batch": 152,
+  "original_sha256": "e229e1b57a8ca42c5b901721031f27863b2652a3812756b47ce3469d676507d7",
+  "current_sha256": "e229e1b57a8ca42c5b901721031f27863b2652a3812756b47ce3469d676507d7",
+  "status": "UNDER_INSPECTION",
+  "muse": "BLOCKED",
+  "preview": "3d designs/Preview Renders/V16/sheet1.jpg",
+  "review": "Strong stepped weave requires scale test",
+  "method": "Tools/v16_surface.py, Blender 4.3.2 Cycles 12 samples. ZIP CRC, decoded three 512 square maps, embedded GLB sphere and plane round trip, studio render after reimport. Contact sheet review. Axis 0 and 1 seam comparisons in normalized pixel values. Geometry, rig, animation and fit N/A for standalone maps.",
+  "limitations": "Unmodified pack. Needs close inspection on intended host, repeated UVs, second lighting setup, physical scale and runtime tests. ORM red not connected. No transmission or displacement in test shader.",
+  "stats": {
+    "sha256": "e229e1b57a8ca42c5b901721031f27863b2652a3812756b47ce3469d676507d7",
+    "surface": {
+      "tile_metres": 0.09,
+      "base_color": "sRGB",
+      "normal": "linear OpenGL +Y",
+      "orm": "linear R cavity proxy, G roughness, B metallic",
+      "muse_fallback": {
+        "roughness": 0.81,
+        "metallic": 0
+      }
+    },
+    "BaseColor": {
+      "mean_RGB": [
+        0.7746,
+        0.6769,
+        0.5204
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0,
+          0.035848
+        ],
+        [
+          0,
+          0.036003
+        ]
+      ]
+    },
+    "Normal": {
+      "mean_RGB": [
+        0.5001,
+        0.4999,
+        0.9928
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0,
+          0.015707
+        ],
+        [
+          0,
+          0.015734
+        ]
+      ]
+    },
+    "ORM": {
+      "mean_RGB": [
+        0.976,
+        0.81,
+        0
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0,
+          0.002818
+        ],
+        [
+          0,
+          0.002819
+        ]
+      ]
+    },
+    "reimported_images": 3
+  }
+}

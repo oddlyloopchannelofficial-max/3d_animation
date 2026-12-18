@@ -1,0 +1,81 @@
+{
+  "id": "MAT_008",
+  "name": "Wool",
+  "category": "Materials and Textures",
+  "path": "Materials and Textures/MAT_008_Wool.zip",
+  "parent": "662bab3ecfdf458563938782e03af932b951399c",
+  "batch": 152,
+  "original_sha256": "c13b3f670c78fedb4d3f1dcf1b441bdd0b003d73b844016bd6cf24e34d5bc3a5",
+  "current_sha256": "c13b3f670c78fedb4d3f1dcf1b441bdd0b003d73b844016bd6cf24e34d5bc3a5",
+  "status": "REWORK_REQUIRED",
+  "muse": "BLOCKED",
+  "preview": "3d designs/Preview Renders/V16/sheet1.jpg",
+  "review": "Zigzag lacks wool fuzz",
+  "method": "Tools/v16_surface.py, Blender 4.3.2 Cycles 12 samples. ZIP CRC, decoded three 512 square maps, embedded GLB sphere and plane round trip, studio render after reimport. Contact sheet review. Axis 0 and 1 seam comparisons in normalized pixel values. Geometry, rig, animation and fit N/A for standalone maps.",
+  "limitations": "Unmodified pack. Needs close inspection on intended host, repeated UVs, second lighting setup, physical scale and runtime tests. ORM red not connected. No transmission or displacement in test shader.",
+  "stats": {
+    "sha256": "c13b3f670c78fedb4d3f1dcf1b441bdd0b003d73b844016bd6cf24e34d5bc3a5",
+    "surface": {
+      "tile_metres": 0.23,
+      "base_color": "sRGB",
+      "normal": "linear OpenGL +Y",
+      "orm": "linear R cavity proxy, G roughness, B metallic",
+      "muse_fallback": {
+        "roughness": 0.92,
+        "metallic": 0
+      }
+    },
+    "BaseColor": {
+      "mean_RGB": [
+        0.5733,
+        0.5382,
+        0.4953
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0,
+          0.028423
+        ],
+        [
+          0,
+          0.02798
+        ]
+      ]
+    },
+    "Normal": {
+      "mean_RGB": [
+        0.5,
+        0.5,
+        0.9952
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0,
+          0.012732
+        ],
+        [
+          0,
+          0.012382
+        ]
+      ]
+    },
+    "ORM": {
+      "mean_RGB": [
+        0.9803,
+        0.92,
+        0
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0,
+          0.002532
+        ],
+        [
+          0,
+          0.002261
+        ]
+      ]
+    },
+    "reimported_images": 3
+  }
+}

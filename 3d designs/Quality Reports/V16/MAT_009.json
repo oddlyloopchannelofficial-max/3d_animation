@@ -1,0 +1,81 @@
+{
+  "id": "MAT_009",
+  "name": "Fur",
+  "category": "Materials and Textures",
+  "path": "Materials and Textures/MAT_009_Fur.zip",
+  "parent": "662bab3ecfdf458563938782e03af932b951399c",
+  "batch": 152,
+  "original_sha256": "6ff9904fb9ed6c33018260331f73913e78fd772f6141be85b281f5db0b9d2911",
+  "current_sha256": "6ff9904fb9ed6c33018260331f73913e78fd772f6141be85b281f5db0b9d2911",
+  "status": "REWORK_REQUIRED",
+  "muse": "BLOCKED",
+  "preview": "3d designs/Preview Renders/V16/sheet1.jpg",
+  "review": "Brown streaks lack fur depth",
+  "method": "Tools/v16_surface.py, Blender 4.3.2 Cycles 12 samples. ZIP CRC, decoded three 512 square maps, embedded GLB sphere and plane round trip, studio render after reimport. Contact sheet review. Axis 0 and 1 seam comparisons in normalized pixel values. Geometry, rig, animation and fit N/A for standalone maps.",
+  "limitations": "Unmodified pack. Needs close inspection on intended host, repeated UVs, second lighting setup, physical scale and runtime tests. ORM red not connected. No transmission or displacement in test shader.",
+  "stats": {
+    "sha256": "6ff9904fb9ed6c33018260331f73913e78fd772f6141be85b281f5db0b9d2911",
+    "surface": {
+      "tile_metres": 0.19,
+      "base_color": "sRGB",
+      "normal": "linear OpenGL +Y",
+      "orm": "linear R cavity proxy, G roughness, B metallic",
+      "muse_fallback": {
+        "roughness": 0.8706,
+        "metallic": 0
+      }
+    },
+    "BaseColor": {
+      "mean_RGB": [
+        0.5763,
+        0.4042,
+        0.2922
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0,
+          0.007166
+        ],
+        [
+          0,
+          0.012615
+        ]
+      ]
+    },
+    "Normal": {
+      "mean_RGB": [
+        0.5,
+        0.5,
+        0.9984
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0,
+          0.010685
+        ],
+        [
+          0,
+          0.014363
+        ]
+      ]
+    },
+    "ORM": {
+      "mean_RGB": [
+        0.9886,
+        0.8706,
+        0
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0,
+          0.001099
+        ],
+        [
+          0,
+          0.002085
+        ]
+      ]
+    },
+    "reimported_images": 3
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "id": "MAT_002",
+  "name": "Hair",
+  "category": "Materials and Textures",
+  "path": "Materials and Textures/MAT_002_Hair.zip",
+  "parent": "662bab3ecfdf458563938782e03af932b951399c",
+  "batch": 152,
+  "original_sha256": "3d00d606cca005221c4a71960311e36c8aed1f1ac4b4ac5780cd5797a87f32e3",
+  "current_sha256": "3d00d606cca005221c4a71960311e36c8aed1f1ac4b4ac5780cd5797a87f32e3",
+  "status": "UNDER_INSPECTION",
+  "muse": "BLOCKED",
+  "preview": "3d designs/Preview Renders/V16/sheet1.jpg",
+  "review": "Hair reads as a continuous streaked surface",
+  "method": "Tools/v16_surface.py, Blender 4.3.2 Cycles 12 samples. ZIP CRC, decoded three 512 square maps, embedded GLB sphere and plane round trip, studio render after reimport. Contact sheet review. Axis 0 and 1 seam comparisons in normalized pixel values. Geometry, rig, animation and fit N/A for standalone maps.",
+  "limitations": "Unmodified pack. Needs close inspection on intended host, repeated UVs, second lighting setup, physical scale and runtime tests. ORM red not connected. No transmission or displacement in test shader.",
+  "stats": {
+    "sha256": "3d00d606cca005221c4a71960311e36c8aed1f1ac4b4ac5780cd5797a87f32e3",
+    "surface": {
+      "tile_metres": 0.12,
+      "base_color": "sRGB",
+      "normal": "linear OpenGL +Y",
+      "orm": "linear R cavity proxy, G roughness, B metallic",
+      "muse_fallback": {
+        "roughness": 0.4802,
+        "metallic": 0
+      }
+    },
+    "BaseColor": {
+      "mean_RGB": [
+        0.2143,
+        0.1508,
+        0.123
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0,
+          0.002763
+        ],
+        [
+          0,
+          0.004996
+        ]
+      ]
+    },
+    "Normal": {
+      "mean_RGB": [
+        0.5,
+        0.5,
+        0.9983
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0,
+          0.010682
+        ],
+        [
+          0,
+          0.014681
+        ]
+      ]
+    },
+    "ORM": {
+      "mean_RGB": [
+        0.9883,
+        0.4802,
+        0
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0,
+          0.001097
+        ],
+        [
+          0,
+          0.002137
+        ]
+      ]
+    },
+    "reimported_images": 3
+  }
+}
