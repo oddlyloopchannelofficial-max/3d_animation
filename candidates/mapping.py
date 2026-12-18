@@ -16,8 +16,8 @@ for r in rows:
  state='indexes agree';actual=''
  if r['sha256']!=m['sha256']:
   state='index conflict'
-  if Path('../../human_checked.json').exists():
-   actual=json.load(open('../../human_checked.json'))[blob]
+  if Path('conflicts_checked.json').exists():
+   actual=json.load(open('conflicts_checked.json'))[blob]
    state+=' / '+('manifest matches' if actual==m['sha256'] else 'CSV matches' if actual==r['sha256'] else 'neither matches')
  library[k]=dict(id=k,path=path,blob=blob,format=r['format'],quality=r['quality'],csv_sha256=r['sha256'],manifest_sha256=m['sha256'],comparison=state,actual_sha256=actual)
 links=[]

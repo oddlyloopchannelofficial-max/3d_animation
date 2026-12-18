@@ -492,5 +492,43 @@
       "MEC_007_Bearing/close.png"
     ],
     "status": "candidate, pending art approval"
+  },
+  {
+    "id": "BLD_002_Market",
+    "source": "3d designs/Buildings/BLD_002_Market.glb",
+    "commit": "ac963801d637fbc084eb7298ed4af9fb3b4c68ce",
+    "sha256": "d8b3488b41a8583de597ad20b8c23e30c0ecc6251291feb8cb8a20b9beaba879",
+    "builder": "market.py",
+    "mesh": "BLD_002_Market/mesh.json",
+    "glb": "BLD_002_Market/BLD_002_Market.glb",
+    "glb_sha256": "b418190afc905c4b6ccc1af95cb63173ff411a57d69c1f0dafffd4bb7f1d0455",
+    "validation": "BLD_002_Market/validation.json",
+    "previews": [
+      "BLD_002_Market/before.png",
+      "BLD_002_Market/draft_close.png",
+      "BLD_002_Market/clay.png",
+      "BLD_002_Market/after.png",
+      "BLD_002_Market/close.png"
+    ],
+    "status": "candidate, pending art approval"
+  },
+  {
+    "id": "BLD_003_Market",
+    "source": "3d designs/Buildings/BLD_003_Market.glb",
+    "commit": "ac963801d637fbc084eb7298ed4af9fb3b4c68ce",
+    "sha256": "23acf76f166ce58bfe785f92f771a7fa93f1a54a58ad9c78c9c2baad3499bfbc",
+    "builder": "market.py",
+    "mesh": "BLD_003_Market/mesh.json",
+    "glb": "BLD_003_Market/BLD_003_Market.glb",
+    "glb_sha256": "e93e241ccdac7a72cb228b4118e2df5ac1c42661145dd176ea7ecf1f2d2f3df0",
+    "validation": "BLD_003_Market/validation.json",
+    "previews": [
+      "BLD_003_Market/before.png",
+      "BLD_003_Market/draft_close.png",
+      "BLD_003_Market/clay.png",
+      "BLD_003_Market/after.png",
+      "BLD_003_Market/close.png"
+    ],
+    "status": "candidate, pending art approval"
   }
 ]
