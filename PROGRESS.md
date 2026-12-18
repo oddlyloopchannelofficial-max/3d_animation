@@ -412,3 +412,11 @@ Batch 148 · Inspect sole correction for HUM_IND_046 through HUM_IND_050, 100/10
 Batch 149 · Stage 4 · HUM_AME_001. Walk/Bend samples reviewed, original SitStand draft added and refined. See 3d designs/Quality Reports/V15_149.json. No approval changes. Historical catalogue remains pinned. Next batch 150 · HUM_AME_001 — test SitStand against a seat, inspect hand/knee clearance and hip compression, evaluate Walk stance sliding with travel and review continuous playback. Do not append SitStand again.
 
 Batch 150 · Stage 4 · SitStand seat clearance corrected at sampled vertices. See 3d designs/Quality Reports/V15_150.json. No new approvals. Next batch 151 · HUM_AME_001 — measure hand to knee clearance and hip deformation in SitStand, then test Walk stance slip with travel and inspect continuous playback. Keep other actions and host fitting pending.
+
+## Batch 151 · HUM_AME_001 hip trial and gait evidence
+
+Verified parent c2759cb4ea6dee6efb329029ee6a4092544ab327. For this checkpoint SHA use git log -1 --format=%H -- PROGRESS.md.
+
+Inventory 750/750. Initial upgrades 700/700. Inspect sole checks 100/100. APPROVED_HERO 0/700 (700 remaining). APPROVED_MATERIAL 0/50 (50 remaining). Production 0/750. Every category in the inventory has zero approvals. Full animation and clothing passes 0. Muse 0/750, BLOCKED across all 750 without runtime access. Blender surface samples 0/50. HUM_AME_001 remains REWORK_REQUIRED.
+
+Next batch 152. Current MAT_001. Next MAT_002. Inspect MAT_001 through MAT_010 on sphere and plane after GLB round trip. Retain hip trial for localized weight repair.
