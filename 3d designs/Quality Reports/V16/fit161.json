@@ -1,0 +1,154 @@
+{
+  "fit159": {
+    "sha256": "7d6d60cf2ad9d470be21edc5e089959c4a384e17efb5cd0af4eea12fa83f7cb8",
+    "keys_min_max_preview": {
+      "Observe": [
+        49,
+        0.99903,
+        1.00094,
+        24
+      ],
+      "Walk": [
+        73,
+        0.45107,
+        1.57994,
+        25
+      ],
+      "Greet": [
+        127,
+        0.97377,
+        1.03052,
+        63
+      ],
+      "Inspect": [
+        127,
+        0.68472,
+        1.10443,
+        83
+      ],
+      "Bend": [
+        127,
+        0.43008,
+        1.67851,
+        63
+      ],
+      "SitStand": [
+        127,
+        0.23,
+        2.12559,
+        19
+      ]
+    },
+    "seat": [
+      {
+        "min_mm": 226.596,
+        "penetrating_keys": 0,
+        "within_mm": 0
+      },
+      {
+        "min_mm": 51.711,
+        "penetrating_keys": 0,
+        "within_mm": 0
+      },
+      {
+        "min_mm": 0.157,
+        "penetrating_keys": 0,
+        "within_mm": 25
+      }
+    ],
+    "feet": [
+      {
+        "samples": 127,
+        "vertices": 133,
+        "max_mm": 0.00004,
+        "minimum_y_mm": 0
+      },
+      {
+        "samples": 127,
+        "vertices": 133,
+        "max_mm": 0.00004,
+        "minimum_y_mm": 0
+      }
+    ]
+  },
+  "fit161": {
+    "sha256": "78c73d01db2c502d48d68f02161530f2cb5e3c3a94dff2fbdb1189f4ac57f5a7",
+    "keys_min_max_preview": {
+      "Observe": [
+        49,
+        0.99903,
+        1.00094,
+        24
+      ],
+      "Walk": [
+        73,
+        0.50412,
+        1.59337,
+        57
+      ],
+      "Greet": [
+        127,
+        0.97379,
+        1.02846,
+        63
+      ],
+      "Inspect": [
+        127,
+        0.78331,
+        1.11032,
+        83
+      ],
+      "Bend": [
+        127,
+        0.54606,
+        1.64554,
+        63
+      ],
+      "SitStand": [
+        127,
+        0.36074,
+        2.10056,
+        46
+      ]
+    },
+    "seat": [
+      {
+        "min_mm": 226.596,
+        "penetrating_keys": 0,
+        "within_mm": 0
+      },
+      {
+        "min_mm": 51.711,
+        "penetrating_keys": 0,
+        "within_mm": 0
+      },
+      {
+        "min_mm": 0.157,
+        "penetrating_keys": 0,
+        "within_mm": 25
+      }
+    ],
+    "feet": [
+      {
+        "samples": 127,
+        "vertices": 133,
+        "max_mm": 0.00004,
+        "minimum_y_mm": 0
+      },
+      {
+        "samples": 127,
+        "vertices": 133,
+        "max_mm": 0.00004,
+        "minimum_y_mm": 0
+      }
+    ]
+  },
+  "review": {
+    "id": "HUM_AME_001",
+    "status": "REWORK_REQUIRED",
+    "parent": "525035cf77872c0fcf97f976db1b98a61063c051",
+    "method": "Run Tools/fit161.py with fit159.glb and original.glb in scratch using PROOF_SO per V14 and OPENBLAS_NUM_THREADS=1. L-BFGS-B hit 260 iterations on 70 unique trouser vertices. Optimized alternate keys. Evaluated all 630 keys across six clips. Tuple order as in review160.md. Blender 4.3.2 imported all six actions.",
+    "visual": "fit161.jpg shows batch 159 then 161. waist161.jpg shows active, 159, 161. Inspect rear key 83, seated rear and side key 53. Seated shirt intersects trousers. Run Tools/hem161.py only to reproduce rejected variant in final row of hem161.jpg. Reweight and flare still leave jagged sides. Do not promote.",
+    "muse": "BLOCKED"
+  }
+}

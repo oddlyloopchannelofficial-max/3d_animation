@@ -86,3 +86,12 @@ Parent ac963801d637fbc084eb7298ed4af9fb3b4c68ce. Resolve published checkpoint wi
 Recovered damaged Batch 157 trial to its recorded hash. Active human and both material ZIPs unchanged. Trial 159 improves Walk and SitStand compression but Inspect remains below baseline. Solid transmission reimports passed in Blender. See 3d designs/Quality Reports/V16/review160.md.
 
 Next batch 161. HUM_AME_001 — resolve Inspect compression with seam-aware weights, check waist in rear and side views and retest all six clips. Keep production GLB unchanged. Validate optical reference materials in Muse when available.
+
+
+## Batch 161 · HUM_AME_001 six-action weight optimization
+
+Parent 525035cf77872c0fcf97f976db1b98a61063c051. Resolve checkpoint via git log -1 --format=%H -- "3d designs/Quality Reports/V16/fit161.json". 750 IDs. Initial upgrades 700/700. APPROVED_HERO 0/700. APPROVED_MATERIAL 0/50. Production 0/750. Muse tests blocked for 750 without an accessible runtime. No active model replacement. No final film.
+
+REWORK_REQUIRED. Inspect minimum hip edge ratio improved from 0.685 to 0.783 and SitStand from 0.230 to 0.361 vs batch 159. Walk maximum worsened from 1.580 to 1.593. Rear and side views show shirt penetration at the seated waist. Additional hem reweight and flare trial still clips. See Quality Reports/V16/fit161.json and Preview Renders/V16/waist161.jpg and hem161.jpg.
+
+Next batch 162. HUM_AME_001 — reconstruct a continuous shirt hem with a fitted seated corrective, then check both sides and all transitions for intersections. Use fit161.glb as trial only. Reject hem161.py output.
