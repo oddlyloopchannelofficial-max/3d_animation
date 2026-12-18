@@ -24,13 +24,14 @@ for m in ob.data.materials:
 stone=mat('Honed basalt',(.21,.225,.24),.66)
 for i in range(0 if final else 3):
  box('Tread',(0,-4.32-i*.32,.045*(3-i)),(2.45,.32,.09*(3-i)),stone,.012)
+if final:exec(Path('repair.py').read_text())
 if final:exec(Path('entry.py').read_text())
 if final:
  op.object.select_all(action='DESELECT')
  for o in parts:o.select_set(True)
  op.export_scene.gltf(filepath=str(out/(name+'.glb')),use_selection=True)
  bm=bmesh.new();bm.from_mesh(ob.data)
- (out/'mesh.json').write_text(json.dumps(dict(parts=len(parts),original_nonmanifold_edges=sum(not e.is_manifold for e in bm.edges))))
+ (out/'mesh.json').write_text(json.dumps(dict(parts=len(parts),nonmanifold_edges=sum(not e.is_manifold for e in bm.edges))))
 render('after' if final else 'draft');render('close' if final else 'draft_close')
 clay=mat('Clay',(.5,.49,.47))
 for o in parts:
