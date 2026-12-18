@@ -1,5 +1,81 @@
 [
   {
+    "id": "table_01",
+    "source": "../3d designs/ChatGPT_batch02/Furniture/table_01.gltf",
+    "sha256": "b1785d4626c6b0059152e2383372d81e339407eee3fda709495a1fa23ccf6ef3",
+    "parts": 7,
+    "builder": "joinery.py",
+    "mesh": "table_01/mesh.json",
+    "glb": "table_01/table_01.glb",
+    "glb_sha256": "662f83d0c69a0f1328abf56ccd624c923f9eb7788b6d4572cfdeda7f5dd50025",
+    "validation": "table_01/validation.json",
+    "previews": [
+      "table_01/before.png",
+      "table_01/draft_close.png",
+      "table_01/clay.png",
+      "table_01/after.png",
+      "table_01/close.png"
+    ],
+    "status": "candidate, pending art approval"
+  },
+  {
+    "id": "table_02",
+    "source": "../3d designs/ChatGPT_batch02/Furniture/table_02.gltf",
+    "sha256": "8c57609da8f7b0748e490be88b56fd32f3e9923cca52fd07caf38c7a2eb3ac15",
+    "parts": 7,
+    "builder": "joinery.py",
+    "mesh": "table_02/mesh.json",
+    "glb": "table_02/table_02.glb",
+    "glb_sha256": "ef78afedbd03f15dc8272842effbca2c5efd3f3c029cd78009ca897b5a3cd81a",
+    "validation": "table_02/validation.json",
+    "previews": [
+      "table_02/before.png",
+      "table_02/draft_close.png",
+      "table_02/clay.png",
+      "table_02/after.png",
+      "table_02/close.png"
+    ],
+    "status": "candidate, pending art approval"
+  },
+  {
+    "id": "table_03",
+    "source": "../3d designs/ChatGPT_batch02/Furniture/table_03.gltf",
+    "sha256": "5424aae67f8482ee32f1e1a349ee7aba0d5aee908ef0351c7676d7dd982deaf0",
+    "parts": 7,
+    "builder": "joinery.py",
+    "mesh": "table_03/mesh.json",
+    "glb": "table_03/table_03.glb",
+    "glb_sha256": "6215278b04d90caacb2e9cea33e72bc5053919af14ccb59ba62e237bb446e657",
+    "validation": "table_03/validation.json",
+    "previews": [
+      "table_03/before.png",
+      "table_03/draft_close.png",
+      "table_03/clay.png",
+      "table_03/after.png",
+      "table_03/close.png"
+    ],
+    "status": "candidate, pending art approval"
+  },
+  {
+    "id": "table_04",
+    "source": "../3d designs/ChatGPT_batch02/Furniture/table_04.gltf",
+    "sha256": "de11dcbcfee1394ac23c60a6987379062f78b2608bdcf1e4f76b8004869c9962",
+    "parts": 7,
+    "builder": "joinery.py",
+    "mesh": "table_04/mesh.json",
+    "glb": "table_04/table_04.glb",
+    "glb_sha256": "d2f2bba32e7481b884833a6f6ab9a3efec0d5e905b5145c9f615e6a899434fab",
+    "validation": "table_04/validation.json",
+    "previews": [
+      "table_04/before.png",
+      "table_04/draft_close.png",
+      "table_04/clay.png",
+      "table_04/after.png",
+      "table_04/close.png"
+    ],
+    "status": "candidate, pending art approval"
+  },
+  {
     "id": "glazed_ceramic_bowl",
     "source": "../3d designs/Everyday Objects/glazed_ceramic_bowl.gltf",
     "sha256": "204e74ca0046b7d3c293abaf8b57faafe48c88cd8706ed42c954187c946e3244",
@@ -15,6 +91,25 @@
       "glazed_ceramic_bowl/clay.png",
       "glazed_ceramic_bowl/after.png",
       "glazed_ceramic_bowl/close.png"
+    ],
+    "status": "candidate, pending art approval"
+  },
+  {
+    "id": "stoneware_cup",
+    "source": "../3d designs/Everyday Objects/stoneware_cup.gltf",
+    "sha256": "c357a9d70563fdcb70dd8cc3a24cfea986fe861970ae2dd8d3fa4a902c09c72b",
+    "parts": 1,
+    "builder": "build.py",
+    "mesh": "stoneware_cup/mesh.json",
+    "glb": "stoneware_cup/stoneware_cup.glb",
+    "glb_sha256": "841dcbe6fa136e4b4b923b92c7929bde0f59c4a4eb5a6f6f3c99399ff81f3f97",
+    "validation": "stoneware_cup/validation.json",
+    "previews": [
+      "stoneware_cup/before.png",
+      "stoneware_cup/draft_close.png",
+      "stoneware_cup/clay.png",
+      "stoneware_cup/after.png",
+      "stoneware_cup/close.png"
     ],
     "status": "candidate, pending art approval"
   },
