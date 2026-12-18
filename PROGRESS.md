@@ -476,3 +476,14 @@ Verified parent 299cdba489d85703af30621ab06d24f8f1f44cc9. For this checkpoint SH
 Inventory 750/750. Initial upgrades 700/700. Inspect sole checks 100/100. APPROVED_HERO 0/700 (700 remaining). APPROVED_MATERIAL 0/50 (50 remaining). Production 0/750. Every category in the inventory has zero approvals. Full animation and clothing passes 0. Muse 0/750, BLOCKED across all 750 without runtime access. Blender surface samples 50/50. HUM_AME_001 remains REWORK_REQUIRED.
 
 Next batch 159. Current HUM_AME_001. Next MAT_026. Compare Batch 157 trouser weights against the original in Inspect and Walk. Adapt pose sampling for Observe and Greet. Resolve remaining waist compression before replacing the active GLB. Test optical scenes on solid hosts.
+
+
+## Batches 159 and 160 · Six-action hip comparison and optical solids
+
+Parent ac963801d637fbc084eb7298ed4af9fb3b4c68ce. Resolve published checkpoint with git log -1 --format=%H -- "3d designs/Quality Reports/V16/review160.md".
+
+750 unique indexed IDs and paths. Initial upgrades 700/700. APPROVED_HERO 0/700. APPROVED_MATERIAL 0/50. Production 0/750. Muse 0/750. No runtime executable or connected Muse test service available. No final film.
+
+Recovered damaged Batch 157 trial to its recorded hash. Active human and both material ZIPs unchanged. Trial 159 improves Walk and SitStand compression but Inspect remains below baseline. Solid transmission reimports passed in Blender. See 3d designs/Quality Reports/V16/review160.md.
+
+Next batch 161. HUM_AME_001 — resolve Inspect compression with seam-aware weights, check waist in rear and side views and retest all six clips. Keep production GLB unchanged. Validate optical reference materials in Muse when available.
