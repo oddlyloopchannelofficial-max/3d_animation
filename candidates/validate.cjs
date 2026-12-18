@@ -3,7 +3,7 @@ const fs=require('fs'),validator=require('gltf-validator'),crypto=require('crypt
  const rows=[];
  const selected=process.argv.slice(2);
  const previous=fs.existsSync('catalogue.json')?require('./catalogue.json'):[];
- for(const item of require('./originals.json').concat(require('./studio_inputs.json'),require('./market_input.json'))){
+ for(const item of require('./originals.json').concat(require('./studio_inputs.json'),require('./market_input.json'),require('./bearing7.json'))){
  const id=item.id,file=id+'/'+id+'.glb';
  const prior=previous.find(x=>x.id===id);
  if(selected.length&&!selected.includes(id)){if(prior)rows.push(prior); continue;}

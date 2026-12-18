@@ -444,7 +444,7 @@
     "builder": "bearing.py",
     "mesh": "MEC_006_Bearing/mesh.json",
     "glb": "MEC_006_Bearing/MEC_006_Bearing.glb",
-    "glb_sha256": "f58e6f3cd4ca5078f1c0a8ded24067e0b043445630a4afaabd6cbe150e4a47d2",
+    "glb_sha256": "696ddcd1012d07c040514a65454128ca4ef28c8c121baaffaf4816513231af3f",
     "validation": "MEC_006_Bearing/validation.json",
     "previews": [
       "MEC_006_Bearing/before.png",
@@ -471,6 +471,25 @@
       "BLD_001_Market/clay.png",
       "BLD_001_Market/after.png",
       "BLD_001_Market/close.png"
+    ],
+    "status": "candidate, pending art approval"
+  },
+  {
+    "id": "MEC_007_Bearing",
+    "source": "3d designs/Mechanical Components/MEC_007_Bearing.glb",
+    "commit": "ac963801d637fbc084eb7298ed4af9fb3b4c68ce",
+    "sha256": "98ad1d4a02695754075ea6dddffd8e5b4e64a8d79b393e9e43919e7cdc6e1efa",
+    "builder": "bearing.py",
+    "mesh": "MEC_007_Bearing/mesh.json",
+    "glb": "MEC_007_Bearing/MEC_007_Bearing.glb",
+    "glb_sha256": "a48516e03a2c2d84415c8277e7b3f4e043ef57807e2f627057251889fd1f7078",
+    "validation": "MEC_007_Bearing/validation.json",
+    "previews": [
+      "MEC_007_Bearing/before.png",
+      "MEC_007_Bearing/draft_close.png",
+      "MEC_007_Bearing/clay.png",
+      "MEC_007_Bearing/after.png",
+      "MEC_007_Bearing/close.png"
     ],
     "status": "candidate, pending art approval"
   }
