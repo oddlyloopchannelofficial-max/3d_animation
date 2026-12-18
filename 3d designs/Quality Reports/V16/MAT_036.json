@@ -1,0 +1,81 @@
+{
+  "id": "MAT_036",
+  "name": "Hemp",
+  "category": "Materials and Textures",
+  "path": "Materials and Textures/MAT_036_Hemp.zip",
+  "parent": "64f7e0af47d197e7b069383a40e28d4467ad93d9",
+  "batch": 155,
+  "original_sha256": "c01ca4e4a5e44fdcd344d8b2e7d26f6a0aef1a7a7e9c54506ae6f0f694953502",
+  "current_sha256": "c01ca4e4a5e44fdcd344d8b2e7d26f6a0aef1a7a7e9c54506ae6f0f694953502",
+  "status": "UNDER_INSPECTION",
+  "muse": "BLOCKED",
+  "preview": "3d designs/Preview Renders/V16/sheet4.jpg",
+  "review": "Check square weave against hemp reference",
+  "method": "Tools/v16_surface.py, Blender 4.3.2 Cycles 12 samples. ZIP CRC, decoded three 512 square maps, embedded GLB sphere and plane round trip, studio render after reimport. Contact sheet review. Axis 0 and 1 seam comparisons in normalized pixel values. Geometry, rig, animation and fit N/A for standalone maps.",
+  "limitations": "Unmodified pack. Needs close inspection on intended host, repeated UVs, second lighting setup, physical scale and runtime tests. ORM red not connected. No transmission or displacement in test shader.",
+  "stats": {
+    "sha256": "c01ca4e4a5e44fdcd344d8b2e7d26f6a0aef1a7a7e9c54506ae6f0f694953502",
+    "surface": {
+      "tile_metres": 0.23,
+      "base_color": "sRGB",
+      "normal": "linear OpenGL +Y",
+      "orm": "linear R cavity proxy, G roughness, B metallic",
+      "muse_fallback": {
+        "roughness": 0.88,
+        "metallic": 0
+      }
+    },
+    "BaseColor": {
+      "mean_RGB": [
+        0.6423,
+        0.5516,
+        0.394
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0,
+          0.026884
+        ],
+        [
+          0,
+          0.027849
+        ]
+      ]
+    },
+    "Normal": {
+      "mean_RGB": [
+        0.5,
+        0.5,
+        0.9958
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0,
+          0.012169
+        ],
+        [
+          0,
+          0.01377
+        ]
+      ]
+    },
+    "ORM": {
+      "mean_RGB": [
+        0.9826,
+        0.88,
+        0
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0,
+          0.002015
+        ],
+        [
+          0,
+          0.002404
+        ]
+      ]
+    },
+    "reimported_images": 3
+  }
+}

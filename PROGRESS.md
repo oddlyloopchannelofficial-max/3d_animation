@@ -444,3 +444,11 @@ Verified parent 77d240a50c32777550e4edde5b95defd64232bd2. For this checkpoint SH
 Inventory 750/750. Initial upgrades 700/700. Inspect sole checks 100/100. APPROVED_HERO 0/700 (700 remaining). APPROVED_MATERIAL 0/50 (50 remaining). Production 0/750. Every category in the inventory has zero approvals. Full animation and clothing passes 0. Muse 0/750, BLOCKED across all 750 without runtime access. Blender surface samples 30/50. HUM_AME_001 remains REWORK_REQUIRED.
 
 Next batch 155. Current MAT_031. Next MAT_032. Inspect next ten packs on sphere and plane after GLB round trip.
+
+## Batch 155 · MAT_031 through MAT_040 Blender surface inspection
+
+Verified parent 64f7e0af47d197e7b069383a40e28d4467ad93d9. For this checkpoint SHA use git log -1 --format=%H -- PROGRESS.md.
+
+Inventory 750/750. Initial upgrades 700/700. Inspect sole checks 100/100. APPROVED_HERO 0/700 (700 remaining). APPROVED_MATERIAL 0/50 (50 remaining). Production 0/750. Every category in the inventory has zero approvals. Full animation and clothing passes 0. Muse 0/750, BLOCKED across all 750 without runtime access. Blender surface samples 40/50. HUM_AME_001 remains REWORK_REQUIRED.
+
+Next batch 156. Current MAT_041. Next MAT_042. Inspect next ten packs on sphere and plane after GLB round trip.

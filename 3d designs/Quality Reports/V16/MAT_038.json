@@ -1,0 +1,81 @@
+{
+  "id": "MAT_038",
+  "name": "Travertine",
+  "category": "Materials and Textures",
+  "path": "Materials and Textures/MAT_038_Travertine.zip",
+  "parent": "64f7e0af47d197e7b069383a40e28d4467ad93d9",
+  "batch": 155,
+  "original_sha256": "dac5f1207624ebe7012d6a2cff6b9cf22fd6340ccf08cf018a9fb8c206172118",
+  "current_sha256": "dac5f1207624ebe7012d6a2cff6b9cf22fd6340ccf08cf018a9fb8c206172118",
+  "status": "REWORK_REQUIRED",
+  "muse": "BLOCKED",
+  "preview": "3d designs/Preview Renders/V16/sheet4.jpg",
+  "review": "Vertical streaks lack stone pores",
+  "method": "Tools/v16_surface.py, Blender 4.3.2 Cycles 12 samples. ZIP CRC, decoded three 512 square maps, embedded GLB sphere and plane round trip, studio render after reimport. Contact sheet review. Axis 0 and 1 seam comparisons in normalized pixel values. Geometry, rig, animation and fit N/A for standalone maps.",
+  "limitations": "Unmodified pack. Needs close inspection on intended host, repeated UVs, second lighting setup, physical scale and runtime tests. ORM red not connected. No transmission or displacement in test shader.",
+  "stats": {
+    "sha256": "dac5f1207624ebe7012d6a2cff6b9cf22fd6340ccf08cf018a9fb8c206172118",
+    "surface": {
+      "tile_metres": 1,
+      "base_color": "sRGB",
+      "normal": "linear OpenGL +Y",
+      "orm": "linear R cavity proxy, G roughness, B metallic",
+      "muse_fallback": {
+        "roughness": 0.6096,
+        "metallic": 0
+      }
+    },
+    "BaseColor": {
+      "mean_RGB": [
+        0.7936,
+        0.6961,
+        0.586
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0,
+          0.004
+        ],
+        [
+          0,
+          0.0149
+        ]
+      ]
+    },
+    "Normal": {
+      "mean_RGB": [
+        0.5,
+        0.5,
+        0.999
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0,
+          0.000889
+        ],
+        [
+          0,
+          0.003544
+        ]
+      ]
+    },
+    "ORM": {
+      "mean_RGB": [
+        0.9906,
+        0.6096,
+        0
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0,
+          0.000437
+        ],
+        [
+          0,
+          0.001631
+        ]
+      ]
+    },
+    "reimported_images": 3
+  }
+}

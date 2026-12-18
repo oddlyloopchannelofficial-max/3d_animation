@@ -1,0 +1,81 @@
+{
+  "id": "MAT_031",
+  "name": "Iron",
+  "category": "Materials and Textures",
+  "path": "Materials and Textures/MAT_031_Iron.zip",
+  "parent": "64f7e0af47d197e7b069383a40e28d4467ad93d9",
+  "batch": 155,
+  "original_sha256": "0d8350c9d3dd9ba1132fa57115042b16f1cb2566d2acb7d004105b319cd04e88",
+  "current_sha256": "0d8350c9d3dd9ba1132fa57115042b16f1cb2566d2acb7d004105b319cd04e88",
+  "status": "REWORK_REQUIRED",
+  "muse": "BLOCKED",
+  "preview": "3d designs/Preview Renders/V16/sheet4.jpg",
+  "review": "Large cells dominate iron",
+  "method": "Tools/v16_surface.py, Blender 4.3.2 Cycles 12 samples. ZIP CRC, decoded three 512 square maps, embedded GLB sphere and plane round trip, studio render after reimport. Contact sheet review. Axis 0 and 1 seam comparisons in normalized pixel values. Geometry, rig, animation and fit N/A for standalone maps.",
+  "limitations": "Unmodified pack. Needs close inspection on intended host, repeated UVs, second lighting setup, physical scale and runtime tests. ORM red not connected. No transmission or displacement in test shader.",
+  "stats": {
+    "sha256": "0d8350c9d3dd9ba1132fa57115042b16f1cb2566d2acb7d004105b319cd04e88",
+    "surface": {
+      "tile_metres": 1,
+      "base_color": "sRGB",
+      "normal": "linear OpenGL +Y",
+      "orm": "linear R cavity proxy, G roughness, B metallic",
+      "muse_fallback": {
+        "roughness": 0.5514,
+        "metallic": 1
+      }
+    },
+    "BaseColor": {
+      "mean_RGB": [
+        0.4095,
+        0.3854,
+        0.3854
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0,
+          0.005364
+        ],
+        [
+          0,
+          0.005174
+        ]
+      ]
+    },
+    "Normal": {
+      "mean_RGB": [
+        0.5,
+        0.5,
+        1
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0,
+          0.003021
+        ],
+        [
+          0,
+          0.003017
+        ]
+      ]
+    },
+    "ORM": {
+      "mean_RGB": [
+        0.9933,
+        0.5514,
+        1
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0,
+          0.000714
+        ],
+        [
+          0,
+          0.000733
+        ]
+      ]
+    },
+    "reimported_images": 3
+  }
+}
