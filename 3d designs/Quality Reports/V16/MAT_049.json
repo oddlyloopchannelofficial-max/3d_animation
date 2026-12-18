@@ -1,0 +1,81 @@
+{
+  "id": "MAT_049",
+  "name": "Porcelain",
+  "category": "Materials and Textures",
+  "path": "Materials and Textures/MAT_049_Porcelain.zip",
+  "parent": "4c192977677f1ac19673d56573336b6998f8a71c",
+  "batch": 156,
+  "original_sha256": "cf7ded4f74fa30a1b2940a75fd10110de1f926ba9d049406ed70888facd8ef8a",
+  "current_sha256": "cf7ded4f74fa30a1b2940a75fd10110de1f926ba9d049406ed70888facd8ef8a",
+  "status": "UNDER_INSPECTION",
+  "muse": "BLOCKED",
+  "preview": "3d designs/Preview Renders/V16/sheet5.jpg",
+  "review": "Check white highlight clipping",
+  "method": "Tools/v16_surface.py, Blender 4.3.2 Cycles 12 samples. ZIP CRC, decoded three 512 square maps, embedded GLB sphere and plane round trip, studio render after reimport. Contact sheet review. Axis 0 and 1 seam comparisons in normalized pixel values. Geometry, rig, animation and fit N/A for standalone maps.",
+  "limitations": "Unmodified pack. Needs close inspection on intended host, repeated UVs, second lighting setup, physical scale and runtime tests. ORM red not connected. No transmission or displacement in test shader.",
+  "stats": {
+    "sha256": "cf7ded4f74fa30a1b2940a75fd10110de1f926ba9d049406ed70888facd8ef8a",
+    "surface": {
+      "tile_metres": 1,
+      "base_color": "sRGB",
+      "normal": "linear OpenGL +Y",
+      "orm": "linear R cavity proxy, G roughness, B metallic",
+      "muse_fallback": {
+        "roughness": 0.1798,
+        "metallic": 0
+      }
+    },
+    "BaseColor": {
+      "mean_RGB": [
+        0.9624,
+        0.9389,
+        0.8996
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0,
+          0.003114
+        ],
+        [
+          0,
+          0.003114
+        ]
+      ]
+    },
+    "Normal": {
+      "mean_RGB": [
+        0.5,
+        0.5,
+        1
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0,
+          0.001215
+        ],
+        [
+          0,
+          0.001219
+        ]
+      ]
+    },
+    "ORM": {
+      "mean_RGB": [
+        0.9995,
+        0.1798,
+        0
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0,
+          0.000208
+        ],
+        [
+          0,
+          0.000207
+        ]
+      ]
+    },
+    "reimported_images": 3
+  }
+}

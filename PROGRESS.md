@@ -452,3 +452,11 @@ Verified parent 64f7e0af47d197e7b069383a40e28d4467ad93d9. For this checkpoint SH
 Inventory 750/750. Initial upgrades 700/700. Inspect sole checks 100/100. APPROVED_HERO 0/700 (700 remaining). APPROVED_MATERIAL 0/50 (50 remaining). Production 0/750. Every category in the inventory has zero approvals. Full animation and clothing passes 0. Muse 0/750, BLOCKED across all 750 without runtime access. Blender surface samples 40/50. HUM_AME_001 remains REWORK_REQUIRED.
 
 Next batch 156. Current MAT_041. Next MAT_042. Inspect next ten packs on sphere and plane after GLB round trip.
+
+## Batch 156 · MAT_041 through MAT_050 Blender surface inspection
+
+Verified parent 4c192977677f1ac19673d56573336b6998f8a71c. For this checkpoint SHA use git log -1 --format=%H -- PROGRESS.md.
+
+Inventory 750/750. Initial upgrades 700/700. Inspect sole checks 100/100. APPROVED_HERO 0/700 (700 remaining). APPROVED_MATERIAL 0/50 (50 remaining). Production 0/750. Every category in the inventory has zero approvals. Full animation and clothing passes 0. Muse 0/750, BLOCKED across all 750 without runtime access. Blender surface samples 50/50. HUM_AME_001 remains REWORK_REQUIRED.
+
+Next batch 157. Current HUM_AME_001. Next MAT_026. Localize the most compressed trouser edges in Batch 151, preserve chair clearance, review continuous gait and fit. Repair missing transmission in MAT_026 and MAT_027.
