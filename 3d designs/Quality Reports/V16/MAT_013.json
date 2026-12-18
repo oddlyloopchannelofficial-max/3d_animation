@@ -1,0 +1,81 @@
+{
+  "id": "MAT_013",
+  "name": "Bark",
+  "category": "Materials and Textures",
+  "path": "Materials and Textures/MAT_013_Bark.zip",
+  "parent": "b8c1fcaf5c1137f16e7ee1b50cf6ef8c7c8b1f55",
+  "batch": 153,
+  "original_sha256": "5d79143927345fa79cb07c83c7be39fdef170a8ce9108ec5be59275a49b17370",
+  "current_sha256": "5d79143927345fa79cb07c83c7be39fdef170a8ce9108ec5be59275a49b17370",
+  "status": "REWORK_REQUIRED",
+  "muse": "BLOCKED",
+  "preview": "3d designs/Preview Renders/V16/sheet2.jpg",
+  "review": "Bark lacks deep fissures",
+  "method": "Tools/v16_surface.py, Blender 4.3.2 Cycles 12 samples. ZIP CRC, decoded three 512 square maps, embedded GLB sphere and plane round trip, studio render after reimport. Contact sheet review. Axis 0 and 1 seam comparisons in normalized pixel values. Geometry, rig, animation and fit N/A for standalone maps.",
+  "limitations": "Unmodified pack. Needs close inspection on intended host, repeated UVs, second lighting setup, physical scale and runtime tests. ORM red not connected. No transmission or displacement in test shader.",
+  "stats": {
+    "sha256": "5d79143927345fa79cb07c83c7be39fdef170a8ce9108ec5be59275a49b17370",
+    "surface": {
+      "tile_metres": 1,
+      "base_color": "sRGB",
+      "normal": "linear OpenGL +Y",
+      "orm": "linear R cavity proxy, G roughness, B metallic",
+      "muse_fallback": {
+        "roughness": 0.9188,
+        "metallic": 0
+      }
+    },
+    "BaseColor": {
+      "mean_RGB": [
+        0.3812,
+        0.2712,
+        0.2004
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0,
+          0.001538
+        ],
+        [
+          0,
+          0.005921
+        ]
+      ]
+    },
+    "Normal": {
+      "mean_RGB": [
+        0.5,
+        0.5,
+        0.9991
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0,
+          0.000826
+        ],
+        [
+          0,
+          0.003316
+        ]
+      ]
+    },
+    "ORM": {
+      "mean_RGB": [
+        0.991,
+        0.9188,
+        0
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0,
+          0.000406
+        ],
+        [
+          0,
+          0.001568
+        ]
+      ]
+    },
+    "reimported_images": 3
+  }
+}

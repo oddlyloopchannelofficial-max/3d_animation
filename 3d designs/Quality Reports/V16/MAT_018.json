@@ -1,0 +1,81 @@
+{
+  "id": "MAT_018",
+  "name": "Adobe",
+  "category": "Materials and Textures",
+  "path": "Materials and Textures/MAT_018_Adobe.zip",
+  "parent": "b8c1fcaf5c1137f16e7ee1b50cf6ef8c7c8b1f55",
+  "batch": 153,
+  "original_sha256": "78fadbb33e3c7850a38cc1dc7a6757f1b32c27aca0da1f50a709d1cfbd6162eb",
+  "current_sha256": "78fadbb33e3c7850a38cc1dc7a6757f1b32c27aca0da1f50a709d1cfbd6162eb",
+  "status": "UNDER_INSPECTION",
+  "muse": "BLOCKED",
+  "preview": "3d designs/Preview Renders/V16/sheet2.jpg",
+  "review": "Regular brick courses need adobe reference",
+  "method": "Tools/v16_surface.py, Blender 4.3.2 Cycles 12 samples. ZIP CRC, decoded three 512 square maps, embedded GLB sphere and plane round trip, studio render after reimport. Contact sheet review. Axis 0 and 1 seam comparisons in normalized pixel values. Geometry, rig, animation and fit N/A for standalone maps.",
+  "limitations": "Unmodified pack. Needs close inspection on intended host, repeated UVs, second lighting setup, physical scale and runtime tests. ORM red not connected. No transmission or displacement in test shader.",
+  "stats": {
+    "sha256": "78fadbb33e3c7850a38cc1dc7a6757f1b32c27aca0da1f50a709d1cfbd6162eb",
+    "surface": {
+      "tile_metres": 1,
+      "base_color": "sRGB",
+      "normal": "linear OpenGL +Y",
+      "orm": "linear R cavity proxy, G roughness, B metallic",
+      "muse_fallback": {
+        "roughness": 0.8818,
+        "metallic": 0
+      }
+    },
+    "BaseColor": {
+      "mean_RGB": [
+        0.7591,
+        0.5851,
+        0.4315
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0,
+          0.005875
+        ],
+        [
+          0,
+          0.003496
+        ]
+      ]
+    },
+    "Normal": {
+      "mean_RGB": [
+        0.5,
+        0.5,
+        0.9996
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0,
+          0.00547
+        ],
+        [
+          0,
+          0.004897
+        ]
+      ]
+    },
+    "ORM": {
+      "mean_RGB": [
+        0.9942,
+        0.8818,
+        0
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0,
+          0.000837
+        ],
+        [
+          0,
+          0.000628
+        ]
+      ]
+    },
+    "reimported_images": 3
+  }
+}
