@@ -25,8 +25,8 @@ def cottage():
   a=sign*X*.60
   box('Casing',(a,-1.79,1.7),(.96,.11,1.13),trim,.012)
   box('Glass',(a,-1.85,1.7),(.8,.025,.97),glass)
-  box('Mullion',(a,-1.88,1.7),(.045,.04,.98),trim)
-  box('Transom',(a,-1.88,1.7),(.81,.04,.05),trim)
+  box('Mullion',(a,-1.88,1.7),(.045,.046,.98),trim)
+  box('Transom',(a,-1.88,1.7),(.81,.05,.05),trim)
   box('Sill',(a,-1.87,1.095),(1.11,.28,.09),stone,.012)
   if final:
    box('Side casing',(sign*(X+.04),0,1.7),(.1,1.28,1.13),trim,.012)
@@ -34,10 +34,25 @@ def cottage():
    box('Side sill',(sign*(X+.09),0,1.095),(.28,1.4,.09),stone,.012)
  box('Entry',(0,-1.79,1.24),(1.08,.14,2),trim,.015)
  for j in range(7):box('Door board',((j-3)*.13,-1.88,1.19),(.128,.055,1.9),m,.006)
- box('Step',(0,-2,.16),(1.35,.71,.16),stone,.015)
+ box('Step',(0,-2.10,.12),(1.35,.5,.24),stone,.015)
  if final:
-  box('Lower tread',(0,-2.5,.04),(1.5,.36,.08),stone,.015)
+  box('Lower tread',(0,-2.53,.06),(1.5,.36,.12),stone,.015)
   box('Latch',(.32,-1.93,1.18),(.09,.06,.24),roof,.01)
   box('Lever',(.26,-1.99,1.18),(.2,.075,.042),trim,.012)
   box('Chimney',(-.57,.81,H+rise+.07),(.45,.5,1.04),stone,.015)
   box('Crown',(-.57,.81,H+rise+.61),(.56,.61,.09),trim,.012)
+ if final:
+  for side in (-1,1):
+   a=side*X*.6
+   box('Rear frame',(a,1.785,1.7),(.96,.1,1.13),trim,.012)
+   for j in [-1,1]:
+    box('Rear pane',(a+j*.21,1.844,1.7),(.375,.022,.96),glass)
+   box('Rear sill',(a,1.85,1.095),(1.12,.27,.09),stone,.012)
+   box('Eaves',(side*(X+.22),0,H-.22*rise/X-.085),(.078,4.14,.145),trim,.008)
+   for j in [-1,1]:
+    box('Corner board',(side*(X-.042),j*1.752,(H+.24)/2),(.09,.036,H-.24),trim,.004)
+  for j in range(6):
+   box('Vent slat',(0,-1.79,H+.10+.061*j),(.58-.055*j,.072,.038),trim,.005).rotation_euler.x=.38
+  box('Vent shadow',(0,-1.753,H+.249),(.36,.016,.37),glass)
+  box('Flue',(-.57,.81,H+rise+.74),(.25,.25,.19),stone,.01)
+  box('Flue opening',(-.57,.81,H+rise+.836),(.194,.194,.004),mat('Soot',(.008,.009,.01),.97),.001)

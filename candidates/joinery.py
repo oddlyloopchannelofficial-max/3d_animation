@@ -11,6 +11,9 @@ def box(label,pos,size,m,r=.003,taper=1):
   for l in f.loop_indices:
    p=o.data.vertices[o.data.loops[l].vertex_index].co
    uv.data[l].uv=(.5+.96*p[a]/size[a],.5+.93*p[c]/size[c])
+   if label in ('Taper','Post','Door board','Long rail','Return'):
+    offset=.12+.76*((len(parts)*.618034)%1)
+    uv.data[l].uv=(.5+.94*p[a]/size[a],offset+.2*p[c]/size[c])
  mod=o.modifiers.new('Eased edges','BEVEL');mod.width=r;mod.segments=4
  op.object.modifier_apply(modifier=mod.name)
  o.data.materials.append(m);parts.append(o);return o
@@ -46,16 +49,16 @@ for row in json.load(open('originals.json')):
  if name not in sys.argv:continue
  raw=json.load(open(row['source']));out=Path(name).resolve();out.mkdir(exist_ok=True)
  op.wm.read_factory_settings(use_empty=True);s=b.context.scene;s.render.engine='CYCLES';s.cycles.use_denoising=False;s.render.resolution_percentage=100
- s['pixels']=320 if final else 256
- s['samples']=6 if final else 3
- s['distance']=1.55 if final else 1.25
+ s['pixels']=352 if final else 256
+ s['samples']=8 if final else 3
+ s['distance']=1.92 if final else 1.25
  s.world=b.data.worlds.new('Studio');s.world.color=(.36,.39,.43)
  op.import_scene.gltf(filepath=str(Path(row['source']).resolve()))
  old=list(s.objects);D=raw['accessors'][0]['max'][0]*2;Dz=.758
  house=name.startswith('cottage')
  if house:
   D=max(D*1.12,5.55);Dz=2*raw['nodes'][1]['translation'][1]+.7
-  s['distance']=1.88 if final else 1.25
+  s['distance']=2.25 if final else 1.25
  op.mesh.primitive_plane_add(size=D*500);b.context.object.data.materials.append(mat('Slate',(.085,.095,.11)))
  op.object.camera_add();cam=s.camera=b.context.object;cam.data.clip_start=.001
  for x,y,z,power in [(-1,-1,1.6,65),(1,.6,1.2,75),(.8,-1,.4,15)]:
