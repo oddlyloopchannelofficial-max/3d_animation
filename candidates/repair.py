@@ -7,6 +7,7 @@ acc=doc['accessors'][prim['attributes']['POSITION']]
 buf=doc['bufferViews'][acc['bufferView']]
 xyz=np.frombuffer(data,'<f4',acc['count']*3,28+n+buf.get('byteOffset',0)).reshape(-1,24,3)
 xyz=xyz[:,:,[0,2,1]].copy();xyz[:,:,1]*=-1
+xyz=np.round(xyz,5)
 axes=[np.unique(t) for t in xyz.reshape(-1,3).T]
 solid=set()
 for group in xyz:
