@@ -1,0 +1,40 @@
+[
+  {
+    "id": "glazed_ceramic_bowl",
+    "source": "../3d designs/Everyday Objects/glazed_ceramic_bowl.gltf",
+    "sha256": "204e74ca0046b7d3c293abaf8b57faafe48c88cd8706ed42c954187c946e3244",
+    "parts": 1,
+    "builder": "build.py",
+    "mesh": "glazed_ceramic_bowl/mesh.json",
+    "glb": "glazed_ceramic_bowl/glazed_ceramic_bowl.glb",
+    "glb_sha256": "ea9bafae666dc227724957350aef0d24f02694a4b497a1dacf4a2fbccc303a1c",
+    "validation": "glazed_ceramic_bowl/validation.json",
+    "previews": [
+      "glazed_ceramic_bowl/before.png",
+      "glazed_ceramic_bowl/draft_close.png",
+      "glazed_ceramic_bowl/clay.png",
+      "glazed_ceramic_bowl/after.png",
+      "glazed_ceramic_bowl/close.png"
+    ],
+    "status": "candidate, pending art approval"
+  },
+  {
+    "id": "terracotta_water_jar",
+    "source": "../3d designs/Everyday Objects/terracotta_water_jar.gltf",
+    "sha256": "19751ec8015d29c62d7efe7a332925c116d4ff9076f9f8a35458e0e3f8d31745",
+    "parts": 1,
+    "builder": "build.py",
+    "mesh": "terracotta_water_jar/mesh.json",
+    "glb": "terracotta_water_jar/terracotta_water_jar.glb",
+    "glb_sha256": "0f0c262117e1ab6c2bdc481fa64cfce7641b03273188e1ec30a706f820520b95",
+    "validation": "terracotta_water_jar/validation.json",
+    "previews": [
+      "terracotta_water_jar/before.png",
+      "terracotta_water_jar/draft_close.png",
+      "terracotta_water_jar/clay.png",
+      "terracotta_water_jar/after.png",
+      "terracotta_water_jar/close.png"
+    ],
+    "status": "candidate, pending art approval"
+  }
+]
