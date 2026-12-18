@@ -30,10 +30,18 @@ def finish(i):
   stripe=(abs(v-a)<.009)|(abs(v-a+.037)<.004)|(v>.978)
   if i==0:stripe|=abs(v-.61-.03*np.sin(36*pi*u))<.006
   col[stripe]=[(.31,.145,.095),(.72,.55,.31),(.19,.27,.32)][i]
+ if final:
+  # The inner wall has its own slip. Avoid painting the exterior foot and banding through the body.
+  inside=np.array([(.59,.28,.16),(.19,.53,.53),(.88,.815,.70)][i])*(1+.021*n[...,None]+.01*bands[...,None])
+  gloss=[.75,.17,.255][i]+.018*n
+  inside[n>2.84]*=.51
+  inside[v>.978]=col[v>.978];gloss[v>.978]=rough[v>.978]
+  col=np.concatenate((col,inside[::-1]));rough=np.concatenate((rough,gloss[::-1]));h*=2
+  for arr in (col,rough):arr[:,-1]=arr[:,0]
  for label,arr,slot in [('Slip',col,'Base Color'),('Finish',np.repeat(rough[...,None],3,2),'Roughness')]:
   im=b.data.images.new(name+label,w,h)
   if slot=='Roughness':im.colorspace_settings.name='Non-Color'
-  im.pixels.foreach_set(np.dstack([arr.clip(0,1),np.ones_like(v)]).astype('f').ravel());im.pack()
+  im.pixels.foreach_set(np.dstack([arr.clip(0,1),np.ones((h,w))]).astype('f').ravel());im.pack()
   node=t.nodes.new('ShaderNodeTexImage');node.image=im;node.extension='EXTEND'
   t.links.new(node.outputs[0],p.inputs[slot])
  return m
@@ -43,6 +51,12 @@ def pot(i,profile):
   r=P[1,0];P=np.vstack(([[0,H*.009],[.76*r,H*.009],[.79*r,0]],P[1:]))
  for _ in range(3):
   P=np.vstack((P[0],np.stack((.75*P[:-1]+.25*P[1:],.25*P[:-1]+.75*P[1:]),1).reshape(-1,2),P[-1]))
+ peak=int(P[:,1].argmax())
+ # Reserve UV area for near-horizontal surfaces at the interior floor and recessed base.
+ arc=np.r_[0.,np.cumsum(np.linalg.norm(np.diff(P,axis=0),axis=1))]
+ vmap=.5*P[:,1]/P[peak,1]
+ vmap[:peak+1]=.94*vmap[:peak+1]+.03*arc[:peak+1]/arc[peak]
+ vmap[peak:]=.5+.5*(arc[peak:]-arc[peak])/(arc[-1]-arc[peak])
  N=160;verts=[];faces=[];rings=[]
  for r,z in P:
   row=[]
@@ -59,7 +73,8 @@ def pot(i,profile):
   f.use_smooth=True;j=f.index%N
   for l in f.loop_indices:
    idx=me.loops[l].vertex_index
-   uv.data[l].uv=((j+(.5 if idx in (0,len(verts)-1) else int((idx-1)%N!=j)))/N, .002+.996*verts[idx][2]/H)
+   ring=0 if idx==0 else len(P)-1 if idx==len(verts)-1 else 1+(idx-1)//N
+   uv.data[l].uv=((j+(.5 if idx in (0,len(verts)-1) else int((idx-1)%N!=j)))/N, .001+.998*vmap[ring] if final else .002+.996*verts[idx][2]/H)
  ob=b.data.objects.new(name,me);b.context.collection.objects.link(ob);me.materials.append(finish(i))
  bm=bmesh.new();bm.from_mesh(me);assert all(e.is_manifold and e.is_contiguous for e in bm.edges) and bm.calc_volume(signed=True)>0
  return dict(triangles=sum(len(f.verts)-2 for f in bm.faces),volume_m3=bm.calc_volume(),nonmanifold_edges=0)
