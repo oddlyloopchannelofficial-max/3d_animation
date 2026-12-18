@@ -59,3 +59,11 @@ Verified parent 4c192977677f1ac19673d56573336b6998f8a71c. For this checkpoint SH
 Inventory 750/750. Initial upgrades 700/700. Inspect sole checks 100/100. APPROVED_HERO 0/700 (700 remaining). APPROVED_MATERIAL 0/50 (50 remaining). Production 0/750. Every category in the inventory has zero approvals. Full animation and clothing passes 0. Muse 0/750, BLOCKED across all 750 without runtime access. Blender surface samples 50/50. HUM_AME_001 remains REWORK_REQUIRED.
 
 Next batch 157. Current HUM_AME_001. Next MAT_026. Localize the most compressed trouser edges in Batch 151, preserve chair clearance, review continuous gait and fit. Repair missing transmission in MAT_026 and MAT_027.
+
+## Batch 157 · HUM_AME_001 localized trouser correction trial
+
+Verified parent 1f193f0a1f1c115095c7115abe41339fddfe7907. For this checkpoint SHA use git log -1 --format=%H -- PROGRESS.md.
+
+Inventory 750/750. Initial upgrades 700/700. Inspect sole checks 100/100. APPROVED_HERO 0/700 (700 remaining). APPROVED_MATERIAL 0/50 (50 remaining). Production 0/750. Every category in the inventory has zero approvals. Full animation and clothing passes 0. Muse 0/750, BLOCKED across all 750 without runtime access. Blender surface samples 50/50. HUM_AME_001 remains REWORK_REQUIRED.
+
+Next batch 158. Current MAT_026. Next MAT_027. Test transmission on MAT_026 and MAT_027. Revisit Inspect and Walk compression and validate Greet and Observe before promoting the trial.

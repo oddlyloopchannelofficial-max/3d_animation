@@ -2,8 +2,8 @@
   "id": "HUM_AME_001",
   "category": "Humans",
   "path": "3d designs/Humans/American/HUM_AME_001.glb",
-  "parent": "c2759cb4ea6dee6efb329029ee6a4092544ab327",
-  "batch": 151,
+  "parent": "1f193f0a1f1c115095c7115abe41339fddfe7907",
+  "batch": 157,
   "status": "REWORK_REQUIRED",
   "muse": "BLOCKED",
   "before": {
@@ -50,20 +50,20 @@
     ]
   },
   "after": {
-    "sha256": "4102046aecd4a6bfd00fe0089fcd2a2ae2eacc40fba0b9c74bd8da8af6484a61",
+    "sha256": "cf675666244bba99c816b2637903168565e9faa25b5c6fdd06add54687359e74",
     "seat": [
       {
-        "min_mm": 228.452,
+        "min_mm": 226.596,
         "penetrating_keys": 0,
         "within_mm": 0
       },
       {
-        "min_mm": 52.041,
+        "min_mm": 51.711,
         "penetrating_keys": 0,
         "within_mm": 0
       },
       {
-        "min_mm": 0.162,
+        "min_mm": 0.157,
         "penetrating_keys": 0,
         "within_mm": 25
       }
@@ -82,14 +82,14 @@
         "minimum_y_mm": 0
       }
     ],
-    "hand_knee_vertex_mm": 46.91,
+    "hand_knee_vertex_mm": 45.74,
     "hip_edge_range": [
-      0.045,
-      2.552
+      0.202,
+      2.274
     ],
     "worst_frame_p05_p95": [
-      0.56,
-      1.963
+      0.578,
+      1.946
     ]
   },
   "walk_stance": [
@@ -117,7 +117,45 @@
   ],
   "active_sha256": "4d8557dfc15be5535a7698c68d0411b7632d7b2d674c47af31689495894e9978",
   "candidate": "Quality Reports/V16/HUM_AME_001.glb (non-inventory trial)",
-  "method": "Tools/v16.py original.glb candidate.glb with PROOF_SO per v14. Move pelvis pitch to spine and compensate thighs, smooth trouser weights once. Keep original active. No topology or material changes. 6 Blender 4.3.2 actions including one SitStand. Other five clip definitions and original buffer prefix preserved.",
-  "review": "First two rows original, last two trial. Seated rear waist still uneven. Worst edge compression worsens despite better upper stretch. Vertex samples only over 127 keys, dominant hand weights vs trouser rest height 340–560 mm. Seat per V15_150. Hip ratios for trouser edges above 690 mm longer than 2 mm. Walk rows give side sign, first/last key, fitted speed m/s and peak-to-peak mean sole Z drift mm at 0.810 m/s, contact below 0.5 mm. No lateral or continuous collision clearance claim.",
-  "evidence": "Preview Renders/V16/hip.jpg, SitStand.mp4 and Walk.mp4. Two-view raw RGB24 360x240 via ffmpeg libx264 CRF17, 30 and 60 fps respectively. In-place playback. Full visual playback, weight transfer, host fit, action coverage, appearance and material validation pending."
+  "method": "Tools/v16_local.py orig.glb finaltrial.glb with PROOF_SO as in V14. Counter-rotate thighs and spine after pelvis pitch adjustment. Smooth posterior weights, iteratively rebalance front fold influences. Run regress.py orig.glb finaltrial.glb. Blender 4.3.2 imports all six actions including one SitStand. Original stays active. No topology/material changes.",
+  "review": "First two rows original, last two trial. Seated rear waist still uneven. Compression and stretch improve in SitStand, but Inspect and Walk minimum ratios decrease. Observe and Greet skipped by regression tool due to incompatible track assumptions. Review waist and host fit before promotion. Vertex samples only over 127 keys, dominant hand weights vs trouser rest height 340–560 mm. Seat per V15_150. Hip ratios for trouser edges above 690 mm longer than 2 mm. Walk rows give side sign, first/last key, fitted speed m/s and peak-to-peak mean sole Z drift mm at 0.810 m/s, contact below 0.5 mm. No lateral or continuous collision clearance claim.",
+  "evidence": "Preview Renders/V16/hip157.jpg and SitStand157.mp4. See Batch 151 for Walk and baseline. Reviewed side-frame grids of Batch 151 and selected new poses. Real-time playback and continuous collisions, weight transfer and remaining actions pending.",
+  "regression": {
+    "orig.glb": {
+      "Walk": [
+        0.385,
+        1.821
+      ],
+      "Inspect": [
+        0.719,
+        1.098
+      ],
+      "Bend": [
+        0.281,
+        1.98
+      ],
+      "SitStand": [
+        0.054,
+        2.731
+      ]
+    },
+    "finaltrial.glb": {
+      "Walk": [
+        0.383,
+        1.649
+      ],
+      "Inspect": [
+        0.685,
+        1.098
+      ],
+      "Bend": [
+        0.441,
+        1.778
+      ],
+      "SitStand": [
+        0.202,
+        2.274
+      ]
+    }
+  }
 }
