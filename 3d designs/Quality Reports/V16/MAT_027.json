@@ -1,0 +1,81 @@
+{
+  "id": "MAT_027",
+  "name": "FrostedGlass",
+  "category": "Materials and Textures",
+  "path": "Materials and Textures/MAT_027_FrostedGlass.zip",
+  "parent": "77d240a50c32777550e4edde5b95defd64232bd2",
+  "batch": 154,
+  "original_sha256": "825da84646373cb0307b78237abb9f4ae4b7e9b879e15b6ee1bd93f1956d759c",
+  "current_sha256": "825da84646373cb0307b78237abb9f4ae4b7e9b879e15b6ee1bd93f1956d759c",
+  "status": "REWORK_REQUIRED",
+  "muse": "BLOCKED",
+  "preview": "3d designs/Preview Renders/V16/sheet3.jpg",
+  "review": "Opaque pale surface lacks glass transmission",
+  "method": "Tools/v16_surface.py, Blender 4.3.2 Cycles 12 samples. ZIP CRC, decoded three 512 square maps, embedded GLB sphere and plane round trip, studio render after reimport. Contact sheet review. Axis 0 and 1 seam comparisons in normalized pixel values. Geometry, rig, animation and fit N/A for standalone maps.",
+  "limitations": "Unmodified pack. Needs close inspection on intended host, repeated UVs, second lighting setup, physical scale and runtime tests. ORM red not connected. No transmission or displacement in test shader.",
+  "stats": {
+    "sha256": "825da84646373cb0307b78237abb9f4ae4b7e9b879e15b6ee1bd93f1956d759c",
+    "surface": {
+      "tile_metres": 1,
+      "base_color": "sRGB",
+      "normal": "linear OpenGL +Y",
+      "orm": "linear R cavity proxy, G roughness, B metallic",
+      "muse_fallback": {
+        "roughness": 0.3902,
+        "metallic": 0
+      }
+    },
+    "BaseColor": {
+      "mean_RGB": [
+        0.7046,
+        0.8103,
+        0.8064
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0,
+          0.002617
+        ],
+        [
+          0,
+          0.002595
+        ]
+      ]
+    },
+    "Normal": {
+      "mean_RGB": [
+        0.5,
+        0.5,
+        1
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0,
+          0.001232
+        ],
+        [
+          0,
+          0.001226
+        ]
+      ]
+    },
+    "ORM": {
+      "mean_RGB": [
+        0.9995,
+        0.3902,
+        0
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0,
+          0.000218
+        ],
+        [
+          0,
+          0.000219
+        ]
+      ]
+    },
+    "reimported_images": 3
+  }
+}

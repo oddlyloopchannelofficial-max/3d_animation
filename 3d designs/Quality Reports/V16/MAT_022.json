@@ -1,0 +1,81 @@
+{
+  "id": "MAT_022",
+  "name": "Sand",
+  "category": "Materials and Textures",
+  "path": "Materials and Textures/MAT_022_Sand.zip",
+  "parent": "77d240a50c32777550e4edde5b95defd64232bd2",
+  "batch": 154,
+  "original_sha256": "1f60359db5e01ea8935b036a29e75517f22b4b3a5e4c661597c0a70c1c94dd08",
+  "current_sha256": "1f60359db5e01ea8935b036a29e75517f22b4b3a5e4c661597c0a70c1c94dd08",
+  "status": "UNDER_INSPECTION",
+  "muse": "BLOCKED",
+  "preview": "3d designs/Preview Renders/V16/sheet3.jpg",
+  "review": "Broad ripples need physical scale test",
+  "method": "Tools/v16_surface.py, Blender 4.3.2 Cycles 12 samples. ZIP CRC, decoded three 512 square maps, embedded GLB sphere and plane round trip, studio render after reimport. Contact sheet review. Axis 0 and 1 seam comparisons in normalized pixel values. Geometry, rig, animation and fit N/A for standalone maps.",
+  "limitations": "Unmodified pack. Needs close inspection on intended host, repeated UVs, second lighting setup, physical scale and runtime tests. ORM red not connected. No transmission or displacement in test shader.",
+  "stats": {
+    "sha256": "1f60359db5e01ea8935b036a29e75517f22b4b3a5e4c661597c0a70c1c94dd08",
+    "surface": {
+      "tile_metres": 1,
+      "base_color": "sRGB",
+      "normal": "linear OpenGL +Y",
+      "orm": "linear R cavity proxy, G roughness, B metallic",
+      "muse_fallback": {
+        "roughness": 0.8401,
+        "metallic": 0
+      }
+    },
+    "BaseColor": {
+      "mean_RGB": [
+        0.8627,
+        0.7568,
+        0.5686
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0,
+          0.002131
+        ],
+        [
+          0,
+          0.000887
+        ]
+      ]
+    },
+    "Normal": {
+      "mean_RGB": [
+        0.5,
+        0.5,
+        1
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0,
+          0.000986
+        ],
+        [
+          0,
+          0.000568
+        ]
+      ]
+    },
+    "ORM": {
+      "mean_RGB": [
+        0.9953,
+        0.8401,
+        0
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0,
+          0.000713
+        ],
+        [
+          0,
+          0.000304
+        ]
+      ]
+    },
+    "reimported_images": 3
+  }
+}

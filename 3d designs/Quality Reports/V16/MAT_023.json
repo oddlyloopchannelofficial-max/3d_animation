@@ -1,0 +1,81 @@
+{
+  "id": "MAT_023",
+  "name": "Gravel",
+  "category": "Materials and Textures",
+  "path": "Materials and Textures/MAT_023_Gravel.zip",
+  "parent": "77d240a50c32777550e4edde5b95defd64232bd2",
+  "batch": 154,
+  "original_sha256": "24bb05db4cb3e9680ba83d21e52ebce51e4d947cfb10403b0d668068636be324",
+  "current_sha256": "24bb05db4cb3e9680ba83d21e52ebce51e4d947cfb10403b0d668068636be324",
+  "status": "REWORK_REQUIRED",
+  "muse": "BLOCKED",
+  "preview": "3d designs/Preview Renders/V16/sheet3.jpg",
+  "review": "Polygon network lacks loose gravel",
+  "method": "Tools/v16_surface.py, Blender 4.3.2 Cycles 12 samples. ZIP CRC, decoded three 512 square maps, embedded GLB sphere and plane round trip, studio render after reimport. Contact sheet review. Axis 0 and 1 seam comparisons in normalized pixel values. Geometry, rig, animation and fit N/A for standalone maps.",
+  "limitations": "Unmodified pack. Needs close inspection on intended host, repeated UVs, second lighting setup, physical scale and runtime tests. ORM red not connected. No transmission or displacement in test shader.",
+  "stats": {
+    "sha256": "24bb05db4cb3e9680ba83d21e52ebce51e4d947cfb10403b0d668068636be324",
+    "surface": {
+      "tile_metres": 1,
+      "base_color": "sRGB",
+      "normal": "linear OpenGL +Y",
+      "orm": "linear R cavity proxy, G roughness, B metallic",
+      "muse_fallback": {
+        "roughness": 0.8238,
+        "metallic": 0
+      }
+    },
+    "BaseColor": {
+      "mean_RGB": [
+        0.5339,
+        0.5105,
+        0.4715
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0,
+          0.01368
+        ],
+        [
+          0,
+          0.013936
+        ]
+      ]
+    },
+    "Normal": {
+      "mean_RGB": [
+        0.5,
+        0.5,
+        0.9977
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0,
+          0.012531
+        ],
+        [
+          0,
+          0.012594
+        ]
+      ]
+    },
+    "ORM": {
+      "mean_RGB": [
+        0.9884,
+        0.8238,
+        0
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0,
+          0.001721
+        ],
+        [
+          0,
+          0.001737
+        ]
+      ]
+    },
+    "reimported_images": 3
+  }
+}

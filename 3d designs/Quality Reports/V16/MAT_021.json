@@ -1,0 +1,81 @@
+{
+  "id": "MAT_021",
+  "name": "Soil",
+  "category": "Materials and Textures",
+  "path": "Materials and Textures/MAT_021_Soil.zip",
+  "parent": "77d240a50c32777550e4edde5b95defd64232bd2",
+  "batch": 154,
+  "original_sha256": "42291654e452c969210416302070caa85fab1e83c4e89e10dec619e04ce76760",
+  "current_sha256": "42291654e452c969210416302070caa85fab1e83c4e89e10dec619e04ce76760",
+  "status": "UNDER_INSPECTION",
+  "muse": "BLOCKED",
+  "preview": "3d designs/Preview Renders/V16/sheet3.jpg",
+  "review": "Pebble flecks need soil breakup",
+  "method": "Tools/v16_surface.py, Blender 4.3.2 Cycles 12 samples. ZIP CRC, decoded three 512 square maps, embedded GLB sphere and plane round trip, studio render after reimport. Contact sheet review. Axis 0 and 1 seam comparisons in normalized pixel values. Geometry, rig, animation and fit N/A for standalone maps.",
+  "limitations": "Unmodified pack. Needs close inspection on intended host, repeated UVs, second lighting setup, physical scale and runtime tests. ORM red not connected. No transmission or displacement in test shader.",
+  "stats": {
+    "sha256": "42291654e452c969210416302070caa85fab1e83c4e89e10dec619e04ce76760",
+    "surface": {
+      "tile_metres": 1,
+      "base_color": "sRGB",
+      "normal": "linear OpenGL +Y",
+      "orm": "linear R cavity proxy, G roughness, B metallic",
+      "muse_fallback": {
+        "roughness": 0.9377,
+        "metallic": 0
+      }
+    },
+    "BaseColor": {
+      "mean_RGB": [
+        0.4634,
+        0.3287,
+        0.2218
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0,
+          0.016979
+        ],
+        [
+          0,
+          0.016988
+        ]
+      ]
+    },
+    "Normal": {
+      "mean_RGB": [
+        0.5,
+        0.5,
+        0.9973
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0,
+          0.029278
+        ],
+        [
+          0,
+          0.02927
+        ]
+      ]
+    },
+    "ORM": {
+      "mean_RGB": [
+        0.9851,
+        0.9377,
+        0
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0,
+          0.002939
+        ],
+        [
+          0,
+          0.00294
+        ]
+      ]
+    },
+    "reimported_images": 3
+  }
+}
