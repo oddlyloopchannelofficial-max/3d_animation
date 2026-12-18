@@ -55,7 +55,7 @@ for row in json.load(open('originals.json')):
  house=name.startswith('cottage')
  if house:
   D=max(D*1.12,5.55);Dz=2*raw['nodes'][1]['translation'][1]+.7
-  s['distance']=1.38 if final else 1.25
+  s['distance']=1.88 if final else 1.25
  op.mesh.primitive_plane_add(size=D*500);b.context.object.data.materials.append(mat('Slate',(.085,.095,.11)))
  op.object.camera_add();cam=s.camera=b.context.object;cam.data.clip_start=.001
  for x,y,z,power in [(-1,-1,1.6,65),(1,.6,1.2,75),(.8,-1,.4,15)]:

@@ -3,7 +3,7 @@ const fs=require('fs'),validator=require('gltf-validator'),crypto=require('crypt
  const rows=[];
  const selected=process.argv.slice(2);
  const previous=fs.existsSync('catalogue.json')?require('./catalogue.json'):[];
- for(const item of require('./originals.json')){
+ for(const item of require('./originals.json').concat(require('./studio_inputs.json'))){
  const id=item.id,file=id+'/'+id+'.glb';
  const prior=previous.find(x=>x.id===id);
  if(selected.length&&!selected.includes(id)){if(prior)rows.push(prior); continue;}
@@ -12,7 +12,7 @@ const fs=require('fs'),validator=require('gltf-validator'),crypto=require('crypt
  fs.writeFileSync(id+'/validation.json',JSON.stringify(report,null,2));
  console.log(id,report.issues,report.info.totalTriangleCount);
  if(report.issues.numErrors||report.issues.numWarnings)throw Error(id);
- rows.push({...item,builder:(id.startsWith('table')||id.startsWith('cottage'))?'joinery.py':'build.py',mesh:id+'/mesh.json',glb:file,glb_sha256:crypto.createHash('sha256').update(bytes).digest('hex'),validation:id+'/validation.json',previews:['before','draft_close','clay','after','close'].map(x=>id+'/'+x+'.png'),status:'candidate, pending art approval'});
+ rows.push({...item,builder:id.startsWith('MEC')?'bearing.py':(id.startsWith('table')||id.startsWith('cottage'))?'joinery.py':'build.py',mesh:id+'/mesh.json',glb:file,glb_sha256:crypto.createHash('sha256').update(bytes).digest('hex'),validation:id+'/validation.json',previews:['before','draft_close','clay','after','close'].map(x=>id+'/'+x+'.png'),status:'candidate, pending art approval'});
  }
  for(const id of selected)if(!rows.some(x=>x.id===id))throw Error('Incomplete '+id);
  for(const row of rows)for(const path of [...row.previews,row.glb,row.validation,row.mesh,row.builder])if(!fs.existsSync(path))throw Error(path);
