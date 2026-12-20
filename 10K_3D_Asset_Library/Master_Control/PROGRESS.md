@@ -1,67 +1,55 @@
-# Muse V24 · Acquisition and quality review
+# Muse V24 · Batch 004
 
-**Partial delivery** · Batch 002 is the last remotely verified batch. Batch 003 adds 80 local CC0 candidates. No professional or Muse approvals.
+**380 acquired candidates out of 12,500 (3.04%).** 12,120 remain. No surplus. 190 Indian-focused and 190 international. Scene use is provisional. Three Indian historical characters are artistic approximations. None is a documented period reconstruction.
 
-| Measure | Evidence |
-|---|---|
-| Acquisition | 280 / 12,500 (2.24%). 12,220 remain. No surplus. |
-| Scene focus | 140 Indian and 140 international. Focus is provisional, not origin. |
-| Historical Indian characters | Three royal or military candidates. Zero historically verified reconstructions. |
-| Original work | One reproducible wrap study and four motion tests, excluded from acquisition totals |
-| Source terms | 270 Mint entries and 10 Poly Haven entries under CC0 |
-| Basic technical checks | 273 meshes, 3 HDRIs, 4 PBR sets. 315 files in staged bundles. |
-| Remote | 200 master records, 80 local only. 0 of 10 category remotes verified. |
-| Production | 0 approved. Overall completion cannot be inferred from acquisition. |
-| Spend | ₹0 added. No paid service enabled. |
+Ten private repositories received the assets. Independent clones verified 975 files including 415 primary and dependency files. There are 370 Mint and 10 Poly Haven records licensed CC0. Four upper-body motion studies, 87 repair sets and a procedural wrap study are excluded from acquisition counts. Additional spending was ₹0.
 
-## Category staging
+**No professional or live Muse approvals.** The acquisition percentage does not measure overall production readiness. The review film was decoded successfully and measured 2,700 frames at 1080 × 1920, 60 fps, 45 seconds. It is silent and uses three portrait animations with camera studies of seven other subjects.
 
-All byte values exclude Git history, indexes and previews. Each local SHA appears in REPOSITORY_REGISTRY.json. Remote SHA and category usage are unknown.
+| Repository and verified revision | Count | Target | Deficit | Source MB | Tracked MB | Projected source GB |
+|---|---:|---:|---:|---:|---:|---:|
+| [historical-humans](https://github.com/oddlyloopchannelofficial-max/muse-3d-historical-humans) · [6fe35cf3](https://github.com/oddlyloopchannelofficial-max/muse-3d-historical-humans/commit/6fe35cf34ff1824448f44d70730cace2e3dfeb4e) | 28 | 1500 | 1472 | 59.40 | 79.70 | 3.18 |
+| [modern-humans](https://github.com/oddlyloopchannelofficial-max/muse-3d-modern-humans) · [391f1616](https://github.com/oddlyloopchannelofficial-max/muse-3d-modern-humans/commit/391f1616ff6ec294d9e1769b0959d96bf7a9ab59) | 52 | 1500 | 1448 | 88.53 | 100.34 | 2.55 |
+| [clothing](https://github.com/oddlyloopchannelofficial-max/muse-3d-clothing) · [67e623d1](https://github.com/oddlyloopchannelofficial-max/muse-3d-clothing/commit/67e623d1d6b009ae118d3e2403c538dd919c2c64) | 16 | 1200 | 1184 | 26.09 | 39.83 | 1.96 |
+| [animals](https://github.com/oddlyloopchannelofficial-max/muse-3d-animals) · [d4e60303](https://github.com/oddlyloopchannelofficial-max/muse-3d-animals/commit/d4e60303932315d3e53df081f3c33c20bdcb6511) | 52 | 1000 | 948 | 102.66 | 115.82 | 1.97 |
+| [birds-aquatic](https://github.com/oddlyloopchannelofficial-max/muse-3d-birds-aquatic) · [39d50bbc](https://github.com/oddlyloopchannelofficial-max/muse-3d-birds-aquatic/commit/39d50bbcb018a2a6cdf54d093b1e5926a57e6981) | 38 | 800 | 762 | 66.56 | 71.59 | 1.40 |
+| [architecture](https://github.com/oddlyloopchannelofficial-max/muse-3d-architecture) · [f4b8c2e1](https://github.com/oddlyloopchannelofficial-max/muse-3d-architecture/commit/f4b8c2e196c8556d9a05179663b4a279696f6b02) | 77 | 1500 | 1423 | 225.35 | 346.62 | 4.39 |
+| [environments](https://github.com/oddlyloopchannelofficial-max/muse-3d-environments) · [7be12b99](https://github.com/oddlyloopchannelofficial-max/muse-3d-environments/commit/7be12b99ef70232032a5f70147f9406925a2aa2f) | 31 | 1500 | 1469 | 89.50 | 133.52 | 4.33 |
+| [vehicles-machinery](https://github.com/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery) · [9716921f](https://github.com/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/commit/9716921f0eeda90eaf5de50d5a05f8c260ca835d) | 25 | 1200 | 1175 | 52.86 | 75.56 | 2.54 |
+| [objects](https://github.com/oddlyloopchannelofficial-max/muse-3d-objects) · [cf54f1f7](https://github.com/oddlyloopchannelofficial-max/muse-3d-objects/commit/cf54f1f7f2c9e1f0abb6cfb7158675c0ba95b1d0) | 57 | 1500 | 1443 | 94.53 | 104.45 | 2.49 |
+| [materials](https://github.com/oddlyloopchannelofficial-max/muse-3d-materials) · [3057cd6f](https://github.com/oddlyloopchannelofficial-max/muse-3d-materials/commit/3057cd6f7a894acaf9c90cd65fdad25691ce1fde) | 4 | 800 | 796 | 12.83 | 13.14 | 2.57 |
 
-| Category | Count | Target | Remaining | Payload MB | Projected GB |
-|---|---:|---:|---:|---:|---:|
-| historical-humans | 13 | 1500 | 1487 | 30.80 | 3.55 |
-| modern-humans | 42 | 1500 | 1458 | 72.71 | 2.60 |
-| clothing | 16 | 1200 | 1184 | 26.09 | 1.96 |
-| animals | 26 | 1000 | 974 | 46.86 | 1.80 |
-| birds-aquatic | 23 | 800 | 777 | 40.59 | 1.41 |
-| architecture | 67 | 1500 | 1433 | 192.53 | 4.31 |
-| environments | 22 | 1500 | 1478 | 67.92 | 4.63 |
-| vehicles-machinery | 25 | 1200 | 1175 | 52.86 | 2.54 |
-| objects | 42 | 1500 | 1458 | 70.13 | 2.50 |
-| materials | 4 | 800 | 796 | 12.83 | 2.57 |
+Tracked files sum to 1,080,558,238 bytes including 818,304,965 bytes of primary bundles. These are logical file sizes. GitHub reported zero KiB for the new repositories at polling time, so actual compressed history and billable usage remain unconfirmed. See [receipts](Verified) and [full SHAs](REPOSITORY_REGISTRY.json).
 
-The staged files total 613,320,565 bytes. Recovered originals total 455,081,726 bytes. Three corrected descriptors are 105 bytes smaller in total. Batch 003 adds 158,238,944 bytes.
-
-Sample means project 27.87 GB before overhead. Historical people exceed the 3 GB warning at target. Architecture and environments exceed 4 GB. Reassess before scaling. Use pinned CC0 source links with hash checks for external retrieval and retain generators for procedural content. External availability is separate from GitHub storage. [GitHub repository limits](https://docs.github.com/en/repositories/creating-and-managing-repositories/repository-limits) recommend at most 10 GB on disk and external storage for generated files. This does not promise a free 40 GB allocation.
+At the current category means, source payloads alone project to 27.38 GB. Architecture and environments exceed 4 GB each at target. Reassess at 3 GB per repository. The 40 GB aggregate is a planning ceiling. [GitHub limits](https://docs.github.com/en/repositories/creating-and-managing-repositories/repository-limits) do not establish a storage entitlement. No paid LFS or compute was enabled.
 
 ## A–Z audit
 
-| Gate | Evidence and work remaining |
+| Gate | Evidence and outstanding work |
 |---|---|
-| A Acquisition | 280 candidates. Original 750 excluded. |
-| B Binary integrity | All 315 staged dependencies checked by size and SHA-256. |
-| C Cultural accuracy | Period evidence insufficient. No Chola attribution made. |
-| D Duplicates | 280 primary hashes and 273 normalized point sets distinct. 39,060 preview pairs screened. Multi-view review pending. |
-| E Environments | 22 candidates. Scene-scale review pending. |
-| F Organization | Ten local Git repositories. Remote creation blocked. |
-| G Geometry | Removed 234 zero-area triangles in 71 review copies. Reimports passed. Originals preserved. |
-| H Human anatomy | Head and torso studies only. No anatomy approval. |
-| I Integration | Offline adapter tested. No live runtime. |
-| J Joints | Four three-bone rigs. Limb, hand and facial controls missing. |
-| K Keyframes | Checked 241 frames per rig, including loop endpoint. Worst edge strain reduced from 16.4% to 7.1%. No motion approval. |
-| L License | CC0 sources documented. Other rights and AI accuracy remain open. |
-| M Materials | Basic image loading checked. Corrected three glTF files. PBR fidelity pending. |
-| N Naming | Unique asset IDs retained. |
-| O Optimization | Source generators retained. Full LOD and compression work pending. |
-| P Production | No sign-offs. |
-| Q Quality evidence | Diagnostic images, contact sheet and movement studies only. |
-| R Remote | Master payload pinned. No category SHA established. |
-| S Scale | Bounds recorded. Scene units and physical dimensions need review. |
-| T Textures | 12 repaired image references loaded. UV quality pending. |
-| U Usability | Retrieval tested for individual models. Complete scene tests pending. |
-| V Visual consistency | Batch 003 contact sheet reviewed. Detailed turntables pending. |
-| W Workflow | Rebuild and validation scripts supplied. No automatic reset trigger established. |
-| X Cross-repository | Local category verification complete. Live federation pending. |
-| Y Performance | 128-frame portrait diagnostic, 270 × 480 at 15 fps. Final 2,700-frame production pending. |
+| A Acquisition | 380 candidates. Original 750 excluded. |
+| B Integrity | 415 source bundle files and all release files verified. |
+| C Culture | No confirmed period reconstruction. No era assigned from dress alone. |
+| D Duplicates | 380 distinct hashes, 373 distinct normalized vertex sets. 72,010 preview comparisons. Multi-view equivalence pending. |
+| E Environments | 31 candidates. Scene-scale review pending. |
+| F Organization | Ten private repositories verified. |
+| G Geometry | 272 zero-area triangles removed in 87 separate copies. Blender reimport passed. Topology and silhouette QA pending. |
+| H Anatomy | Portrait deformation tested. Full anatomy pending. |
+| I Integration | 373 mesh records searched and loaded offline. No live Muse test. |
+| J Joints | Four three-bone studies. No full-body approval. |
+| K Keyframes | 241 frames per study. Zero measured foot drift. Highest relative edge strain 7.14%. |
+| L Licensing | CC0 evidence retained. Other rights and source accuracy require review. |
+| M Materials | 12 offline Studio renders. Image loading checked. Physical fidelity pending. |
+| N Naming | Unique stable IDs preserved. |
+| O Optimization | LOD and full storage optimization pending. |
+| P Production | No approvals. |
+| Q Quality evidence | Diagnostic previews, offline renders, motion checks and review reel. |
+| R Remote | Fresh category clones, pinned commits and checksums. |
+| S Scale | Bounding boxes checked. Physical measurements pending. |
+| T Texture | Repaired three external glTF image path sets. Studio UV orientation corrected for diagnostic renders. |
+| U Usability | Sampled private downloads and cache rechecks in all ten categories. |
+| V Visual consistency | Additional scene lighting and multi-angle tests needed. |
+| W Workflow | Recovery code and checkpoints saved. No unattended continuation active. |
+| X Cross-repository | On-demand GitHub retrieval tested. Live scene assembly pending. |
+| Y Yield | Review reel meets technical format. Final cinematic demonstrations incomplete. |
 | Z Cost | ₹0 additional expenditure. |

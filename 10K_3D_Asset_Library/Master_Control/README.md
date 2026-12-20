@@ -1,46 +1,45 @@
-# Muse V24 master control
+# Muse V24 · Central control
 
-Start with [the audit](PROGRESS.md), [checkpoint](RESUME_CHECKPOINT.json), [next operation](NEXT_ACTION.md) and [batch sheet](Batch-003.jpg). All assets are restricted to review in this adapter. Copyright terms and quality gates are separate. The old V21 index remains intact.
+[Current audit](PROGRESS.md) · [Pinned catalog](MASTER_ASSET_INDEX.json) · [Resume](NEXT_ACTION.md) · [Storage](STORAGE_TRACKER.json)
 
-## Search and load
+All ten private category repositories contain review candidates. Category commits in the central index pin the primary files, external dependencies, previews, license records, available repairs and animation studies. Original pre-V24 designs are excluded. Retrieved files remain ineligible for automatic production selection.
 
-Run from this folder with Python 3, curl, Git and Blender 4.3.2. Search ranks catalog words. An exact ID is required for loading. Check descriptions before use. No automatic period or costume inference is made.
+## Search and retrieve
+
+Run inside Master_Control. Python 3 and a GitHub CLI session with read access to the private categories are needed for downloads. The CLI resolves by Git blob ID, checks SHA-256 and caches locally. Use an exact ID for loading. Use --categories with a parent directory of verified checkouts for local use.
 
 ```sh
-python muse.py 'find an Indian farmer'
-python muse.py --id V24-MINT-ANCIENT-ROMAN-WOMAN --cache /tmp/v24-cache
-blender -b --python-exit-code 1 -P muse.py -- --id V20-PH-ARMCHAIR_01 --cache /tmp/v24-cache --load
+python muse.py "Indian farmer"
+python muse.py --id V24-MINT-ASIATIC-LION --cache /tmp/v24
+python muse.py --id V20-PH-ARMCHAIR_01 --review --cache /tmp/v24
+python muse.py --id V21-MINT-INDIAN-MAHARAJA-KING --study --cache /tmp/v24
+blender -b --python-exit-code 1 -P muse.py -- --id V24-MINT-RICE-PLANT --cache /tmp/v24 --load
 ```
 
-Supply `--categories /path/to/categories` to prefer staged files. Without local payloads, the resolver downloads the first 200 records from a pinned GitHub revision and batch 003 from Mint. It checks each dependency before use. No cross-repository remote approval is implied.
+The study option selects a portrait Blender file. Review selects a repaired bundle where available. Each is a derivative, never a separate count. Source licenses cover CC0 assets. Powered by Poly Haven for the ten Poly Haven records. Mint models are AI approximations. No verified historical reconstruction is claimed.
 
-## Regenerate studies
+## Reproduction
 
-Use an empty output folder. These are artistic studies with no reconstruction or fitting claim. The animation files use the four original CC0 inputs from the parent library. The final argument list for the wrap is waist in metres, length in metres and pleat count.
+Use Blender 4.3.2. The portrait script reads the old master payload, which remains present alongside Master_Control. The veshti takes waist, length in metres and pleat count. The separate wrap is a contemporary design study. The corrected Studio render pass compensates for the renderer's vertical texture inversion and lowers exposure.
 
 ```sh
 blender -b --python-exit-code 1 -P veshti.py -- /tmp/veshti.glb 0.84 1.01 7
 blender -b --python-exit-code 1 -P portrait.py -- "$PWD/.." /tmp/portraits
-blender -b --python-exit-code 1 -P film.py -- /tmp/portraits /tmp/shots
-ffmpeg -framerate 15 -i /tmp/shots/%04d.jpg -pix_fmt yuv420p -c:v libx264 -crf 18 -movflags faststart /tmp/Portrait-review.mp4
+blender -b --python-exit-code 1 -P check_motion.py -- /tmp/portraits /tmp/motion.json
+blender -b --python-exit-code 1 -P bake.py -- /tmp/portraits /tmp/v24/scratch/bake
 ```
 
-## Evidence and maintenance
-
-`recovery.jsonl` retains three original image failures. `repairs.jsonl` supersedes them and `003.jsonl` covers the new files. `QUALITY_TRACKER.json` combines these results by ID. Run `verify.py` after extracting or copying the category archive. Run `remote_check.py` only after repository access is available. It performs fresh shallow clones and checksum comparisons. The reference for each asset is in SOURCE_REGISTRY.json. Powered by Poly Haven for the ten Poly Haven records.
-
-## Non-destructive review copies
-
-The category archive contains original meshes with the three repaired glTF references. Generate separate filtered copies in a new folder with Python and NumPy. The review files preserve the original records. Do not add them to the acquisition count.
+For Studio testing, obtain asset_manager.py from studio_v14/asset_manager, glb_loader_v3.py from studio_v12/asset_import and renderer_v3.py from studio_v12/renderer in 3d_animation at 2497d9c6576c9e38886c062264936d3c5d14d70c. Place those modules on PYTHONPATH. studio_test.py checks their hashes. Use NumPy, Pillow, pygltflib 1.16.5, ModernGL 5.13.0, EGL and FFmpeg. Studio here means the repository's offline modules. A connected Muse AI service was unavailable.
 
 ```sh
-python clean_faces.py /workspace/categories /tmp/v24-review
-blender -b --python-exit-code 1 -P audit.py -- /tmp/v24-review /tmp/v24-review/edits.json /tmp/v24-review/reimport.jsonl
-python verify_clean.py /tmp/v24-review
-python similar.py ..
-blender -b --python-exit-code 1 -P check_motion.py -- /tmp/portraits /tmp/v24-motion.json
+python studio_test.py /tmp/v24/categories
+python render_corrected.py /tmp/v24/categories
+python reel.py /tmp/v24 --test
+python reel.py /tmp/v24
 ```
 
-All 234 flagged triangles were exactly zero area at source. The 71 reimports retained bounds at five decimal places, UV presence, material counts and image dimensions. School Desk lost a distinct unused point in Blender after filtering. Its bounds did not change. Comparison of all 39,060 preview pairs ranked visually unrelated subjects together in some cases. The 12 nearest pairs in Similarity.jpg showed no clear duplicate. Do not treat this single-view test as proof of uniqueness.
+The silent 45-second review is generated in /tmp/v24. The custom EGL shader uses the Studio loader, three Blender motion bakes and seven static subjects with camera orbits. No walking, wildlife animation or mechanical validation is implied. The stills in Studio are diagnostic. The original, wider falloff and selected motion tests appear in motion_before.json, motion_after.json and motion.json. Only the selected pass was used for the updated studies.
 
-The motion files record maximum fractional edge length change on rest edges longer than 0.0001 scene units. motion_before.json is the first pass, motion_after.json the wider weight transition trial, and motion.json the selected result. Widening the transition helped three figures but worsened the farmer. The farmer uses the original transition and smaller head angles to limit distortion around the tool. The bottom tenth of each mesh stayed fixed through all frames. This is a standing upper-body test. No walking, cloth or facial approval follows from it.
+## Maintenance
+
+Use verify.py for local file checks, remote_check.py for fresh primary payload checks and retrieval_test.py for on-demand samples. Verified contains release receipts. Run similar.py with the parent library path to rank preview pairs. clean_faces.py creates isolated derivative copies. Preserve original glTFs and source licenses. Scripts under legacy represent the superseded batch 003 workflow. Do not use them on current releases.
