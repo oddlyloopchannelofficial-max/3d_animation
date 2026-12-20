@@ -1,0 +1,67 @@
+{
+  "asset_id": "V21-MINT-INDIAN-TOURIST-BUS",
+  "source_path": "10_Vehicles/Indian/indian-tourist-bus.glb",
+  "file_readable": true,
+  "checksum_pass": true,
+  "blender_import": true,
+  "geometry_status": "TECHNICAL_PASS",
+  "texture_status": "PASS",
+  "scale_status": "REVIEW_REQUIRED",
+  "orientation_status": "REVIEW_REQUIRED",
+  "preview_status": "RENDERED",
+  "production_approval_status": "NOT_APPROVED",
+  "muse_compatibility_status": "MUSE_TEST_PENDING",
+  "actual_sha256": "ba8eec3daf561ea257ec986d22e81ad8e20ab4d88c7984f2f86f2c687cc8799b",
+  "mesh_count": 1,
+  "vertices": 14785,
+  "triangles": 19432,
+  "materials": 1,
+  "uv_meshes": 1,
+  "textures": [
+    {
+      "name": "diffuse",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "normal",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "orm",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    }
+  ],
+  "bounds_m": [
+    [
+      -0.31804585456848145,
+      -0.9462195038795471,
+      -0.4122774004936218
+    ],
+    [
+      0.31947213411331177,
+      0.9470723271369934,
+      0.40648579597473145
+    ]
+  ],
+  "dimensions_m": [
+    0.6375179886817932,
+    1.8932918310165405,
+    0.8187631964683533
+  ],
+  "geometry_fingerprint": "00bd97dc1120c3baf6ede875189b9a3007976bba50f88bdf9dbcb3f44a91caad",
+  "armatures": 0,
+  "animation_clips": [],
+  "preview_path": "Previews/Batch_002/V21-MINT-INDIAN-TOURIST-BUS.png"
+}

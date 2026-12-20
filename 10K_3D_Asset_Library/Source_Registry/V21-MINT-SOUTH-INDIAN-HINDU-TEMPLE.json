@@ -1,0 +1,64 @@
+{
+  "asset_id": "V21-MINT-SOUTH-INDIAN-HINDU-TEMPLE",
+  "asset_name": "South Indian Hindu Temple",
+  "category": "07_Buildings",
+  "subcategory": "buildings",
+  "classification": "Indian",
+  "classification_evidence": "Listed in the pinned Mint India collection; cultural or landmark accuracy remains unapproved.",
+  "original_source_url": "https://mint.gg/free-3d-models/south-indian-hindu-temple",
+  "original_creator": "Mint AI 3D Modeler (provider-reported)",
+  "license": "CC0-1.0",
+  "license_evidence": "https://github.com/mintdotgg/free-3d-models/blob/208079d7a393d4f6efa4050d7856588e21d88efa/README.md#license",
+  "attribution_required": false,
+  "files": [
+    {
+      "path": "07_Buildings/Indian/south-indian-hindu-temple.glb",
+      "sha256": "edf957656ce2863c44f01d1cc41ea38bc611b8128e161c5bb354aaf7e0ac8910",
+      "bytes": 3529640
+    }
+  ],
+  "primary_repository_path": "07_Buildings/Indian/south-indian-hindu-temple.glb",
+  "file_format": "GLB",
+  "file_size_bytes": 3529640,
+  "sha256": "edf957656ce2863c44f01d1cc41ea38bc611b8128e161c5bb354aaf7e0ac8910",
+  "geometry_validation_status": "TECHNICAL_PASS",
+  "texture_validation_status": "PASS",
+  "scale_validation_status": "REVIEW_REQUIRED",
+  "orientation_validation_status": "REVIEW_REQUIRED",
+  "geometry_fingerprint": "e171ff8dbe43a5a889f08b1dbf0f5bbf39eb43429139024ae5af68f4a2e55d80",
+  "geometry_statistics": {
+    "mesh_count": 1,
+    "vertices": 18756,
+    "triangles": 19164,
+    "materials": 1,
+    "uv_meshes": 1,
+    "bounds_m": [
+      [
+        -0.9533262252807617,
+        -0.9623324871063232,
+        -0.6910359263420105
+      ],
+      [
+        0.9559553861618042,
+        0.9528303146362305,
+        0.6896641850471497
+      ]
+    ],
+    "dimensions_m": [
+      1.909281611442566,
+      1.9151628017425537,
+      1.3807001113891602
+    ]
+  },
+  "rigging_available": false,
+  "animation_available": false,
+  "animation_clips": [],
+  "preview_path": "Previews/Batch_002/V21-MINT-SOUTH-INDIAN-HINDU-TEMPLE.png",
+  "validation_report": "Validation_Reports/Batch_002/V21-MINT-SOUTH-INDIAN-HINDU-TEMPLE.json",
+  "github_verification_status": "PENDING_BATCH_002_REMOTE_COMMIT",
+  "production_approval_status": "NOT_APPROVED",
+  "muse_compatibility_status": "MUSE_TEST_PENDING",
+  "batch": 2,
+  "description": "A South Indian temple complex with a tall tiered gopuram gateway tower covered in colorful sculpted detail, set within a square walled enclosure.",
+  "validation_notes": "Static AI-generated mesh. Blender import, embedded texture decode, geometry and diagnostic preview passed. Real-world scale, anatomy or architecture accuracy, functional details and close-up quality remain unapproved."
+}

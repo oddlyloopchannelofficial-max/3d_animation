@@ -1,0 +1,67 @@
+{
+  "asset_id": "V21-MINT-CARGO-AUTO-RICKSHAW",
+  "source_path": "10_Vehicles/Indian/cargo-auto-rickshaw.glb",
+  "file_readable": true,
+  "checksum_pass": true,
+  "blender_import": true,
+  "geometry_status": "TECHNICAL_PASS",
+  "texture_status": "PASS",
+  "scale_status": "REVIEW_REQUIRED",
+  "orientation_status": "REVIEW_REQUIRED",
+  "preview_status": "RENDERED",
+  "production_approval_status": "NOT_APPROVED",
+  "muse_compatibility_status": "MUSE_TEST_PENDING",
+  "actual_sha256": "3c039e88b968af2fba18c66120d97d9ac9b964093305cfb2c89421b244aea932",
+  "mesh_count": 1,
+  "vertices": 19251,
+  "triangles": 19072,
+  "materials": 1,
+  "uv_meshes": 1,
+  "textures": [
+    {
+      "name": "diffuse",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "normal",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "orm",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    }
+  ],
+  "bounds_m": [
+    [
+      -0.7575407028198242,
+      -0.9505286812782288,
+      -0.6886467337608337
+    ],
+    [
+      0.7573810815811157,
+      0.9551675915718079,
+      0.6902520060539246
+    ]
+  ],
+  "dimensions_m": [
+    1.51492178440094,
+    1.9056962728500366,
+    1.3788987398147583
+  ],
+  "geometry_fingerprint": "b6773f5f389b3963aaddd759f39e0a3d4eb63d7fe435d492015a6bce562a2916",
+  "armatures": 0,
+  "animation_clips": [],
+  "preview_path": "Previews/Batch_002/V21-MINT-CARGO-AUTO-RICKSHAW.png"
+}

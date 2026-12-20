@@ -1,0 +1,67 @@
+{
+  "asset_id": "V21-MINT-INDIAN-POLICE-CAR",
+  "source_path": "10_Vehicles/Indian/indian-police-car.glb",
+  "file_readable": true,
+  "checksum_pass": true,
+  "blender_import": true,
+  "geometry_status": "TECHNICAL_PASS",
+  "texture_status": "PASS",
+  "scale_status": "REVIEW_REQUIRED",
+  "orientation_status": "REVIEW_REQUIRED",
+  "preview_status": "RENDERED",
+  "production_approval_status": "NOT_APPROVED",
+  "muse_compatibility_status": "MUSE_TEST_PENDING",
+  "actual_sha256": "e71a903579fe3236824911961b1afa9da5a0dc31acc64def04c111adf1c357ac",
+  "mesh_count": 1,
+  "vertices": 18314,
+  "triangles": 19846,
+  "materials": 1,
+  "uv_meshes": 1,
+  "textures": [
+    {
+      "name": "diffuse",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "normal",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "orm",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    }
+  ],
+  "bounds_m": [
+    [
+      -0.48417240381240845,
+      -0.9480357766151428,
+      -0.44896137714385986
+    ],
+    [
+      0.48425185680389404,
+      0.9468091130256653,
+      0.43651825189590454
+    ]
+  ],
+  "dimensions_m": [
+    0.9684242606163025,
+    1.894844889640808,
+    0.8854796290397644
+  ],
+  "geometry_fingerprint": "6b6a8d449e825fca04caf48c6b092e798c07af474d4fe388c044484ddb4e043e",
+  "armatures": 0,
+  "animation_clips": [],
+  "preview_path": "Previews/Batch_002/V21-MINT-INDIAN-POLICE-CAR.png"
+}

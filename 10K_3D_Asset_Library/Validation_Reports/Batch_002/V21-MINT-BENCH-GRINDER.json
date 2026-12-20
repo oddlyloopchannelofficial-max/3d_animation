@@ -1,0 +1,67 @@
+{
+  "asset_id": "V21-MINT-BENCH-GRINDER",
+  "source_path": "13_Mechanical_Components/International/bench-grinder.glb",
+  "file_readable": true,
+  "checksum_pass": true,
+  "blender_import": true,
+  "geometry_status": "TECHNICAL_PASS",
+  "texture_status": "PASS",
+  "scale_status": "REVIEW_REQUIRED",
+  "orientation_status": "REVIEW_REQUIRED",
+  "preview_status": "RENDERED",
+  "production_approval_status": "NOT_APPROVED",
+  "muse_compatibility_status": "MUSE_TEST_PENDING",
+  "actual_sha256": "7c27f68779f2cd94a942f62bf20e218e95e2483087e0100cc0e1481932341d3a",
+  "mesh_count": 1,
+  "vertices": 16066,
+  "triangles": 18642,
+  "materials": 1,
+  "uv_meshes": 1,
+  "textures": [
+    {
+      "name": "diffuse",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "normal",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "orm",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    }
+  ],
+  "bounds_m": [
+    [
+      -0.9628394246101379,
+      -0.441582053899765,
+      -0.6690989136695862
+    ],
+    [
+      0.9635912775993347,
+      0.4222888648509979,
+      0.6538501381874084
+    ]
+  ],
+  "dimensions_m": [
+    1.9264307022094727,
+    0.8638709187507629,
+    1.3229490518569946
+  ],
+  "geometry_fingerprint": "1b62b05adc9fc5e423e08098deac0e0990b33eb2d29e2f078a134dfcae9ac754",
+  "armatures": 0,
+  "animation_clips": [],
+  "preview_path": "Previews/Batch_002/V21-MINT-BENCH-GRINDER.png"
+}

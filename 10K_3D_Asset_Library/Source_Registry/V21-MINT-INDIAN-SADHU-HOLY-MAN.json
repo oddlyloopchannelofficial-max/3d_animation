@@ -1,0 +1,64 @@
+{
+  "asset_id": "V21-MINT-INDIAN-SADHU-HOLY-MAN",
+  "asset_name": "Indian Sadhu Holy Man",
+  "category": "01_Humans",
+  "subcategory": "characters",
+  "classification": "Indian",
+  "classification_evidence": "Listed in the pinned Mint India collection; cultural or landmark accuracy remains unapproved.",
+  "original_source_url": "https://mint.gg/free-3d-models/indian-sadhu-holy-man",
+  "original_creator": "Mint AI 3D Modeler (provider-reported)",
+  "license": "CC0-1.0",
+  "license_evidence": "https://github.com/mintdotgg/free-3d-models/blob/208079d7a393d4f6efa4050d7856588e21d88efa/README.md#license",
+  "attribution_required": false,
+  "files": [
+    {
+      "path": "01_Humans/Indian/indian-sadhu-holy-man.glb",
+      "sha256": "a634918637f02335c5a907cbea37d53862fe94df9f4f24801ed59611881c8e8e",
+      "bytes": 1926836
+    }
+  ],
+  "primary_repository_path": "01_Humans/Indian/indian-sadhu-holy-man.glb",
+  "file_format": "GLB",
+  "file_size_bytes": 1926836,
+  "sha256": "a634918637f02335c5a907cbea37d53862fe94df9f4f24801ed59611881c8e8e",
+  "geometry_validation_status": "TECHNICAL_PASS",
+  "texture_validation_status": "PASS",
+  "scale_validation_status": "REVIEW_REQUIRED",
+  "orientation_validation_status": "REVIEW_REQUIRED",
+  "geometry_fingerprint": "81fda3eec9e5ccc9be3b171bdd3087d861c58a936952411f5744cb37a1dda434",
+  "geometry_statistics": {
+    "mesh_count": 1,
+    "vertices": 13698,
+    "triangles": 19202,
+    "materials": 1,
+    "uv_meshes": 1,
+    "bounds_m": [
+      [
+        -0.4243781566619873,
+        -0.33337271213531494,
+        -0.9430272579193115
+      ],
+      [
+        0.41966915130615234,
+        0.3346661925315857,
+        0.9566497802734375
+      ]
+    ],
+    "dimensions_m": [
+      0.8440473079681396,
+      0.6680389046669006,
+      1.899677038192749
+    ]
+  },
+  "rigging_available": false,
+  "animation_available": false,
+  "animation_clips": [],
+  "preview_path": "Previews/Batch_002/V21-MINT-INDIAN-SADHU-HOLY-MAN.png",
+  "validation_report": "Validation_Reports/Batch_002/V21-MINT-INDIAN-SADHU-HOLY-MAN.json",
+  "github_verification_status": "PENDING_BATCH_002_REMOTE_COMMIT",
+  "production_approval_status": "NOT_APPROVED",
+  "muse_compatibility_status": "MUSE_TEST_PENDING",
+  "batch": 2,
+  "description": "A realistic elderly sadhu standing barefoot in an orange kurta and wrapped lower cloth, with a long gray beard, hair piled in a topknot and a red mark on the forehead.",
+  "validation_notes": "Static AI-generated mesh. Blender import, embedded texture decode, geometry and diagnostic preview passed. Real-world scale, anatomy or architecture accuracy, functional details and close-up quality remain unapproved."
+}

@@ -1,0 +1,67 @@
+{
+  "asset_id": "V21-MINT-ASH-TREE",
+  "source_path": "08_Trees_Plants/International/ash-tree.glb",
+  "file_readable": true,
+  "checksum_pass": true,
+  "blender_import": true,
+  "geometry_status": "TECHNICAL_PASS",
+  "texture_status": "PASS",
+  "scale_status": "REVIEW_REQUIRED",
+  "orientation_status": "REVIEW_REQUIRED",
+  "preview_status": "RENDERED",
+  "production_approval_status": "NOT_APPROVED",
+  "muse_compatibility_status": "MUSE_TEST_PENDING",
+  "actual_sha256": "bde388c4f7d66dd66a4c73caa21cc4d2da3fcec5f92464527244a90a1033e5b6",
+  "mesh_count": 1,
+  "vertices": 19496,
+  "triangles": 18598,
+  "materials": 1,
+  "uv_meshes": 1,
+  "textures": [
+    {
+      "name": "diffuse",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "normal",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "orm",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    }
+  ],
+  "bounds_m": [
+    [
+      -0.5392444729804993,
+      -0.5472233295440674,
+      -0.9524523019790649
+    ],
+    [
+      0.5393213629722595,
+      0.5505626201629639,
+      0.9388507604598999
+    ]
+  ],
+  "dimensions_m": [
+    1.0785658359527588,
+    1.0977859497070312,
+    1.8913030624389648
+  ],
+  "geometry_fingerprint": "e3c7e19a94692eddeabfe5ddb8270b7977337f5a4e43f52f8ca172493f02296b",
+  "armatures": 0,
+  "animation_clips": [],
+  "preview_path": "Previews/Batch_002/V21-MINT-ASH-TREE.png"
+}

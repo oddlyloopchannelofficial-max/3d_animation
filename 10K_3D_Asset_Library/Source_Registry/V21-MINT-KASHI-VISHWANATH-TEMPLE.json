@@ -1,0 +1,64 @@
+{
+  "asset_id": "V21-MINT-KASHI-VISHWANATH-TEMPLE",
+  "asset_name": "Kashi Vishwanath Temple",
+  "category": "07_Buildings",
+  "subcategory": "buildings",
+  "classification": "Indian",
+  "classification_evidence": "Listed in the pinned Mint India collection; cultural or landmark accuracy remains unapproved.",
+  "original_source_url": "https://mint.gg/free-3d-models/kashi-vishwanath-temple",
+  "original_creator": "Mint AI 3D Modeler (provider-reported)",
+  "license": "CC0-1.0",
+  "license_evidence": "https://github.com/mintdotgg/free-3d-models/blob/208079d7a393d4f6efa4050d7856588e21d88efa/README.md#license",
+  "attribution_required": false,
+  "files": [
+    {
+      "path": "07_Buildings/Indian/kashi-vishwanath-temple.glb",
+      "sha256": "fda7c19f0410373302b955be411978665aae6036bec60ba0fc9a082907a6fe62",
+      "bytes": 3928332
+    }
+  ],
+  "primary_repository_path": "07_Buildings/Indian/kashi-vishwanath-temple.glb",
+  "file_format": "GLB",
+  "file_size_bytes": 3928332,
+  "sha256": "fda7c19f0410373302b955be411978665aae6036bec60ba0fc9a082907a6fe62",
+  "geometry_validation_status": "TECHNICAL_PASS",
+  "texture_validation_status": "PASS",
+  "scale_validation_status": "REVIEW_REQUIRED",
+  "orientation_validation_status": "REVIEW_REQUIRED",
+  "geometry_fingerprint": "4731bb14da68b3f03c8e6f61bbd49efccf929035474ef02f17bbd0e7fbbb5420",
+  "geometry_statistics": {
+    "mesh_count": 1,
+    "vertices": 20938,
+    "triangles": 19068,
+    "materials": 1,
+    "uv_meshes": 1,
+    "bounds_m": [
+      [
+        -0.6256294846534729,
+        -0.699941873550415,
+        -0.9445379972457886
+      ],
+      [
+        0.6282431483268738,
+        0.6910221576690674,
+        0.9441277980804443
+      ]
+    ],
+    "dimensions_m": [
+      1.2538726329803467,
+      1.3909640312194824,
+      1.888665795326233
+    ]
+  },
+  "rigging_available": false,
+  "animation_available": false,
+  "animation_clips": [],
+  "preview_path": "Previews/Batch_002/V21-MINT-KASHI-VISHWANATH-TEMPLE.png",
+  "validation_report": "Validation_Reports/Batch_002/V21-MINT-KASHI-VISHWANATH-TEMPLE.json",
+  "github_verification_status": "PENDING_BATCH_002_REMOTE_COMMIT",
+  "production_approval_status": "NOT_APPROVED",
+  "muse_compatibility_status": "MUSE_TEST_PENDING",
+  "batch": 2,
+  "description": "A model of a stone Hindu temple in pale, finely textured white with a tall central tower topped by a golden finial and flagpole.",
+  "validation_notes": "Static AI-generated mesh. Blender import, embedded texture decode, geometry and diagnostic preview passed. Real-world scale, anatomy or architecture accuracy, functional details and close-up quality remain unapproved."
+}

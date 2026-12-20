@@ -1,0 +1,67 @@
+{
+  "asset_id": "V21-MINT-AUTUMN-ASPEN-TREE",
+  "source_path": "08_Trees_Plants/International/autumn-aspen-tree.glb",
+  "file_readable": true,
+  "checksum_pass": true,
+  "blender_import": true,
+  "geometry_status": "TECHNICAL_PASS",
+  "texture_status": "PASS",
+  "scale_status": "REVIEW_REQUIRED",
+  "orientation_status": "REVIEW_REQUIRED",
+  "preview_status": "RENDERED",
+  "production_approval_status": "NOT_APPROVED",
+  "muse_compatibility_status": "MUSE_TEST_PENDING",
+  "actual_sha256": "ff3120da1f978b96a6ff99b901adcef49decffd3fb4c3cd0107683c28db4c9ac",
+  "mesh_count": 1,
+  "vertices": 23897,
+  "triangles": 19194,
+  "materials": 1,
+  "uv_meshes": 1,
+  "textures": [
+    {
+      "name": "diffuse",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "normal",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "orm",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    }
+  ],
+  "bounds_m": [
+    [
+      -0.39894431829452515,
+      -0.39426952600479126,
+      -0.9477445483207703
+    ],
+    [
+      0.39957618713378906,
+      0.3960726261138916,
+      0.9478314518928528
+    ]
+  ],
+  "dimensions_m": [
+    0.7985205054283142,
+    0.7903421521186829,
+    1.895576000213623
+  ],
+  "geometry_fingerprint": "d843722580b7e8e46f5f298028242c939c6bbd2a6f6d68f5cf2fc50252f38f74",
+  "armatures": 0,
+  "animation_clips": [],
+  "preview_path": "Previews/Batch_002/V21-MINT-AUTUMN-ASPEN-TREE.png"
+}

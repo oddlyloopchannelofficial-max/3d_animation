@@ -1,0 +1,64 @@
+{
+  "asset_id": "V21-MINT-BLOWTORCH",
+  "asset_name": "Blowtorch",
+  "category": "13_Mechanical_Components",
+  "subcategory": "tools",
+  "classification": "International",
+  "classification_evidence": "General international catalog asset; no Indian classification asserted.",
+  "original_source_url": "https://mint.gg/free-3d-models/blowtorch",
+  "original_creator": "Mint AI 3D Modeler (provider-reported)",
+  "license": "CC0-1.0",
+  "license_evidence": "https://github.com/mintdotgg/free-3d-models/blob/208079d7a393d4f6efa4050d7856588e21d88efa/README.md#license",
+  "attribution_required": false,
+  "files": [
+    {
+      "path": "13_Mechanical_Components/International/blowtorch.glb",
+      "sha256": "62975a385229e41bb0d67411f1a9cf6cbb6e9bbd2617c54b454c65e607e55a43",
+      "bytes": 1492520
+    }
+  ],
+  "primary_repository_path": "13_Mechanical_Components/International/blowtorch.glb",
+  "file_format": "GLB",
+  "file_size_bytes": 1492520,
+  "sha256": "62975a385229e41bb0d67411f1a9cf6cbb6e9bbd2617c54b454c65e607e55a43",
+  "geometry_validation_status": "TECHNICAL_PASS",
+  "texture_validation_status": "PASS",
+  "scale_validation_status": "REVIEW_REQUIRED",
+  "orientation_validation_status": "REVIEW_REQUIRED",
+  "geometry_fingerprint": "42027b4d85b24d6f854095f0ad42af76d7c24afe5c20181d5b0f8f0155bc74f7",
+  "geometry_statistics": {
+    "mesh_count": 1,
+    "vertices": 13166,
+    "triangles": 19982,
+    "materials": 1,
+    "uv_meshes": 1,
+    "bounds_m": [
+      [
+        -0.21278715133666992,
+        -0.8987703919410706,
+        -0.950607419013977
+      ],
+      [
+        0.21307611465454102,
+        0.8989567160606384,
+        0.9483697414398193
+      ]
+    ],
+    "dimensions_m": [
+      0.42586326599121094,
+      1.797727108001709,
+      1.8989771604537964
+    ]
+  },
+  "rigging_available": false,
+  "animation_available": false,
+  "animation_clips": [],
+  "preview_path": "Previews/Batch_002/V21-MINT-BLOWTORCH.png",
+  "validation_report": "Validation_Reports/Batch_002/V21-MINT-BLOWTORCH.json",
+  "github_verification_status": "PENDING_BATCH_002_REMOTE_COMMIT",
+  "production_approval_status": "NOT_APPROVED",
+  "muse_compatibility_status": "MUSE_TEST_PENDING",
+  "batch": 2,
+  "description": "Built around a bright blue cylindrical gas canister with faint blurred lettering, this blowtorch has a brass valve fitting at the top and a long pale gray metal torch tube ending in a flared nozzle\u2026",
+  "validation_notes": "Static AI-generated mesh. Blender import, embedded texture decode, geometry and diagnostic preview passed. Real-world scale, anatomy or architecture accuracy, functional details and close-up quality remain unapproved."
+}

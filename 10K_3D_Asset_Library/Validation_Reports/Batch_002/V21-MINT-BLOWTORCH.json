@@ -1,0 +1,67 @@
+{
+  "asset_id": "V21-MINT-BLOWTORCH",
+  "source_path": "13_Mechanical_Components/International/blowtorch.glb",
+  "file_readable": true,
+  "checksum_pass": true,
+  "blender_import": true,
+  "geometry_status": "TECHNICAL_PASS",
+  "texture_status": "PASS",
+  "scale_status": "REVIEW_REQUIRED",
+  "orientation_status": "REVIEW_REQUIRED",
+  "preview_status": "RENDERED",
+  "production_approval_status": "NOT_APPROVED",
+  "muse_compatibility_status": "MUSE_TEST_PENDING",
+  "actual_sha256": "62975a385229e41bb0d67411f1a9cf6cbb6e9bbd2617c54b454c65e607e55a43",
+  "mesh_count": 1,
+  "vertices": 13166,
+  "triangles": 19982,
+  "materials": 1,
+  "uv_meshes": 1,
+  "textures": [
+    {
+      "name": "diffuse",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "normal",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "orm",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    }
+  ],
+  "bounds_m": [
+    [
+      -0.21278715133666992,
+      -0.8987703919410706,
+      -0.950607419013977
+    ],
+    [
+      0.21307611465454102,
+      0.8989567160606384,
+      0.9483697414398193
+    ]
+  ],
+  "dimensions_m": [
+    0.42586326599121094,
+    1.797727108001709,
+    1.8989771604537964
+  ],
+  "geometry_fingerprint": "42027b4d85b24d6f854095f0ad42af76d7c24afe5c20181d5b0f8f0155bc74f7",
+  "armatures": 0,
+  "animation_clips": [],
+  "preview_path": "Previews/Batch_002/V21-MINT-BLOWTORCH.png"
+}

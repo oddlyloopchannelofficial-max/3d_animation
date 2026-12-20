@@ -1,0 +1,64 @@
+{
+  "asset_id": "V21-MINT-ALDER-TREE",
+  "asset_name": "Alder Tree",
+  "category": "08_Trees_Plants",
+  "subcategory": "trees",
+  "classification": "International",
+  "classification_evidence": "General international catalog asset; no Indian classification asserted.",
+  "original_source_url": "https://mint.gg/free-3d-models/alder-tree",
+  "original_creator": "Mint AI 3D Modeler (provider-reported)",
+  "license": "CC0-1.0",
+  "license_evidence": "https://github.com/mintdotgg/free-3d-models/blob/208079d7a393d4f6efa4050d7856588e21d88efa/README.md#license",
+  "attribution_required": false,
+  "files": [
+    {
+      "path": "08_Trees_Plants/International/alder-tree.glb",
+      "sha256": "b040952117d698447544e7f927e77d46d83e3a8f3ecd1225467c8b71091900a4",
+      "bytes": 3241468
+    }
+  ],
+  "primary_repository_path": "08_Trees_Plants/International/alder-tree.glb",
+  "file_format": "GLB",
+  "file_size_bytes": 3241468,
+  "sha256": "b040952117d698447544e7f927e77d46d83e3a8f3ecd1225467c8b71091900a4",
+  "geometry_validation_status": "TECHNICAL_PASS",
+  "texture_validation_status": "PASS",
+  "scale_validation_status": "REVIEW_REQUIRED",
+  "orientation_validation_status": "REVIEW_REQUIRED",
+  "geometry_fingerprint": "b048d65c6edf117e1279ec3b1251abc79c0fa87f48fbc425d36cb29a4dc683d8",
+  "geometry_statistics": {
+    "mesh_count": 1,
+    "vertices": 18577,
+    "triangles": 18636,
+    "materials": 1,
+    "uv_meshes": 1,
+    "bounds_m": [
+      [
+        -0.6400474309921265,
+        -0.6499776840209961,
+        -0.950448751449585
+      ],
+      [
+        0.6381176710128784,
+        0.6465141773223877,
+        0.9357795715332031
+      ]
+    ],
+    "dimensions_m": [
+      1.2781651020050049,
+      1.2964918613433838,
+      1.886228322982788
+    ]
+  },
+  "rigging_available": false,
+  "animation_available": false,
+  "animation_clips": [],
+  "preview_path": "Previews/Batch_002/V21-MINT-ALDER-TREE.png",
+  "validation_report": "Validation_Reports/Batch_002/V21-MINT-ALDER-TREE.json",
+  "github_verification_status": "PENDING_BATCH_002_REMOTE_COMMIT",
+  "production_approval_status": "NOT_APPROVED",
+  "muse_compatibility_status": "MUSE_TEST_PENDING",
+  "batch": 2,
+  "description": "A stylized deciduous tree with a smooth gray trunk supporting a tall, rounded canopy built from stacked green tiers with wavy edges.",
+  "validation_notes": "Static AI-generated mesh. Blender import, embedded texture decode, geometry and diagnostic preview passed. Real-world scale, anatomy or architecture accuracy, functional details and close-up quality remain unapproved."
+}

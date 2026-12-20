@@ -1,0 +1,64 @@
+{
+  "asset_id": "V21-MINT-INDIAN-ROYAL-PALACE",
+  "asset_name": "Indian Royal Palace",
+  "category": "07_Buildings",
+  "subcategory": "buildings",
+  "classification": "Indian",
+  "classification_evidence": "Listed in the pinned Mint India collection; cultural or landmark accuracy remains unapproved.",
+  "original_source_url": "https://mint.gg/free-3d-models/indian-royal-palace",
+  "original_creator": "Mint AI 3D Modeler (provider-reported)",
+  "license": "CC0-1.0",
+  "license_evidence": "https://github.com/mintdotgg/free-3d-models/blob/208079d7a393d4f6efa4050d7856588e21d88efa/README.md#license",
+  "attribution_required": false,
+  "files": [
+    {
+      "path": "07_Buildings/Indian/indian-royal-palace.glb",
+      "sha256": "d99c46c2a2fc9d5d9cf2cce62ea63b41f552602405d11ca9828e98bc917936f5",
+      "bytes": 2958708
+    }
+  ],
+  "primary_repository_path": "07_Buildings/Indian/indian-royal-palace.glb",
+  "file_format": "GLB",
+  "file_size_bytes": 2958708,
+  "sha256": "d99c46c2a2fc9d5d9cf2cce62ea63b41f552602405d11ca9828e98bc917936f5",
+  "geometry_validation_status": "TECHNICAL_PASS",
+  "texture_validation_status": "PASS",
+  "scale_validation_status": "REVIEW_REQUIRED",
+  "orientation_validation_status": "REVIEW_REQUIRED",
+  "geometry_fingerprint": "bd708160e4a44fef65ae9625f39309b332664c708ba8ea38d6ad0aca470c05b4",
+  "geometry_statistics": {
+    "mesh_count": 1,
+    "vertices": 25566,
+    "triangles": 19938,
+    "materials": 1,
+    "uv_meshes": 1,
+    "bounds_m": [
+      [
+        -0.7351071834564209,
+        -0.7281942963600159,
+        -0.9483808279037476
+      ],
+      [
+        0.7342696189880371,
+        0.72989422082901,
+        0.9400399923324585
+      ]
+    ],
+    "dimensions_m": [
+      1.469376802444458,
+      1.4580885171890259,
+      1.888420820236206
+    ]
+  },
+  "rigging_available": false,
+  "animation_available": false,
+  "animation_clips": [],
+  "preview_path": "Previews/Batch_002/V21-MINT-INDIAN-ROYAL-PALACE.png",
+  "validation_report": "Validation_Reports/Batch_002/V21-MINT-INDIAN-ROYAL-PALACE.json",
+  "github_verification_status": "PENDING_BATCH_002_REMOTE_COMMIT",
+  "production_approval_status": "NOT_APPROVED",
+  "muse_compatibility_status": "MUSE_TEST_PENDING",
+  "batch": 2,
+  "description": "A multi-story palace in pale sandstone tones with stepped overhanging ledges, carved lattice-style window screens, and a rooftop terrace crowned by four domed pavilions on slender columns.",
+  "validation_notes": "Static AI-generated mesh. Blender import, embedded texture decode, geometry and diagnostic preview passed. Real-world scale, anatomy or architecture accuracy, functional details and close-up quality remain unapproved."
+}

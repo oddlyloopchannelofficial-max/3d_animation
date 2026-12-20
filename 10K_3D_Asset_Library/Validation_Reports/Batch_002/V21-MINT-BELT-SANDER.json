@@ -1,0 +1,67 @@
+{
+  "asset_id": "V21-MINT-BELT-SANDER",
+  "source_path": "13_Mechanical_Components/International/belt-sander.glb",
+  "file_readable": true,
+  "checksum_pass": true,
+  "blender_import": true,
+  "geometry_status": "TECHNICAL_PASS",
+  "texture_status": "PASS",
+  "scale_status": "REVIEW_REQUIRED",
+  "orientation_status": "REVIEW_REQUIRED",
+  "preview_status": "RENDERED",
+  "production_approval_status": "NOT_APPROVED",
+  "muse_compatibility_status": "MUSE_TEST_PENDING",
+  "actual_sha256": "200135e69acaf43e04d4ba93fef863c09de4facd3a09279b44a4698677d505f8",
+  "mesh_count": 1,
+  "vertices": 14773,
+  "triangles": 18588,
+  "materials": 1,
+  "uv_meshes": 1,
+  "textures": [
+    {
+      "name": "diffuse",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "normal",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "orm",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    }
+  ],
+  "bounds_m": [
+    [
+      -0.3883557617664337,
+      -0.9605906009674072,
+      -0.6629830598831177
+    ],
+    [
+      0.38805463910102844,
+      0.9539459943771362,
+      0.6577209234237671
+    ]
+  ],
+  "dimensions_m": [
+    0.7764104008674622,
+    1.9145365953445435,
+    1.3207039833068848
+  ],
+  "geometry_fingerprint": "e590854bbe12eb62f261bfc0d53a173a631f26a69539de875867899c9339e5f2",
+  "armatures": 0,
+  "animation_clips": [],
+  "preview_path": "Previews/Batch_002/V21-MINT-BELT-SANDER.png"
+}

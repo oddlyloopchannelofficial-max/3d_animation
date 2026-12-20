@@ -1,0 +1,64 @@
+{
+  "asset_id": "V21-MINT-ASH-TREE",
+  "asset_name": "Ash Tree",
+  "category": "08_Trees_Plants",
+  "subcategory": "trees",
+  "classification": "International",
+  "classification_evidence": "General international catalog asset; no Indian classification asserted.",
+  "original_source_url": "https://mint.gg/free-3d-models/ash-tree",
+  "original_creator": "Mint AI 3D Modeler (provider-reported)",
+  "license": "CC0-1.0",
+  "license_evidence": "https://github.com/mintdotgg/free-3d-models/blob/208079d7a393d4f6efa4050d7856588e21d88efa/README.md#license",
+  "attribution_required": false,
+  "files": [
+    {
+      "path": "08_Trees_Plants/International/ash-tree.glb",
+      "sha256": "bde388c4f7d66dd66a4c73caa21cc4d2da3fcec5f92464527244a90a1033e5b6",
+      "bytes": 3887660
+    }
+  ],
+  "primary_repository_path": "08_Trees_Plants/International/ash-tree.glb",
+  "file_format": "GLB",
+  "file_size_bytes": 3887660,
+  "sha256": "bde388c4f7d66dd66a4c73caa21cc4d2da3fcec5f92464527244a90a1033e5b6",
+  "geometry_validation_status": "TECHNICAL_PASS",
+  "texture_validation_status": "PASS",
+  "scale_validation_status": "REVIEW_REQUIRED",
+  "orientation_validation_status": "REVIEW_REQUIRED",
+  "geometry_fingerprint": "e3c7e19a94692eddeabfe5ddb8270b7977337f5a4e43f52f8ca172493f02296b",
+  "geometry_statistics": {
+    "mesh_count": 1,
+    "vertices": 19496,
+    "triangles": 18598,
+    "materials": 1,
+    "uv_meshes": 1,
+    "bounds_m": [
+      [
+        -0.5392444729804993,
+        -0.5472233295440674,
+        -0.9524523019790649
+      ],
+      [
+        0.5393213629722595,
+        0.5505626201629639,
+        0.9388507604598999
+      ]
+    ],
+    "dimensions_m": [
+      1.0785658359527588,
+      1.0977859497070312,
+      1.8913030624389648
+    ]
+  },
+  "rigging_available": false,
+  "animation_available": false,
+  "animation_clips": [],
+  "preview_path": "Previews/Batch_002/V21-MINT-ASH-TREE.png",
+  "validation_report": "Validation_Reports/Batch_002/V21-MINT-ASH-TREE.json",
+  "github_verification_status": "PENDING_BATCH_002_REMOTE_COMMIT",
+  "production_approval_status": "NOT_APPROVED",
+  "muse_compatibility_status": "MUSE_TEST_PENDING",
+  "batch": 2,
+  "description": "Tiered rows of bulbous green leaf clusters build a tapered, rounded crown on a smooth pale gray trunk.",
+  "validation_notes": "Static AI-generated mesh. Blender import, embedded texture decode, geometry and diagnostic preview passed. Real-world scale, anatomy or architecture accuracy, functional details and close-up quality remain unapproved."
+}

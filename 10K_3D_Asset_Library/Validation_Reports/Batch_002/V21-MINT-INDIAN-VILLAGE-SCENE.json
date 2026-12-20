@@ -1,0 +1,67 @@
+{
+  "asset_id": "V21-MINT-INDIAN-VILLAGE-SCENE",
+  "source_path": "07_Buildings/Indian/indian-village-scene.glb",
+  "file_readable": true,
+  "checksum_pass": true,
+  "blender_import": true,
+  "geometry_status": "TECHNICAL_PASS",
+  "texture_status": "PASS",
+  "scale_status": "REVIEW_REQUIRED",
+  "orientation_status": "REVIEW_REQUIRED",
+  "preview_status": "RENDERED",
+  "production_approval_status": "NOT_APPROVED",
+  "muse_compatibility_status": "MUSE_TEST_PENDING",
+  "actual_sha256": "d4305edda651aa704e49c00ec4d74ea0ff78edcfd70527ca857d8b6af253badb",
+  "mesh_count": 1,
+  "vertices": 17658,
+  "triangles": 19390,
+  "materials": 1,
+  "uv_meshes": 1,
+  "textures": [
+    {
+      "name": "diffuse",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "normal",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "orm",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    }
+  ],
+  "bounds_m": [
+    [
+      -0.9529279470443726,
+      -0.8943917155265808,
+      -0.7863878011703491
+    ],
+    [
+      0.9547443389892578,
+      0.8862931132316589,
+      0.766905665397644
+    ]
+  ],
+  "dimensions_m": [
+    1.9076722860336304,
+    1.7806848287582397,
+    1.5532934665679932
+  ],
+  "geometry_fingerprint": "69ec8fd0a29575f1bd3a68b5a29f5cf9376c8be2347504fa881f509c7f57c03f",
+  "armatures": 0,
+  "animation_clips": [],
+  "preview_path": "Previews/Batch_002/V21-MINT-INDIAN-VILLAGE-SCENE.png"
+}

@@ -1,0 +1,67 @@
+{
+  "asset_id": "V21-MINT-CARTOON-WOMAN-IN-SARI",
+  "source_path": "01_Humans/Indian/cartoon-woman-in-sari.glb",
+  "file_readable": true,
+  "checksum_pass": true,
+  "blender_import": true,
+  "geometry_status": "TECHNICAL_PASS",
+  "texture_status": "PASS",
+  "scale_status": "REVIEW_REQUIRED",
+  "orientation_status": "REVIEW_REQUIRED",
+  "preview_status": "RENDERED",
+  "production_approval_status": "NOT_APPROVED",
+  "muse_compatibility_status": "MUSE_TEST_PENDING",
+  "actual_sha256": "586a5d6d36e5f2b4b27e849c165f0a03a57fdcd5b357b6af973ac45f0ff532fb",
+  "mesh_count": 1,
+  "vertices": 13725,
+  "triangles": 19438,
+  "materials": 1,
+  "uv_meshes": 1,
+  "textures": [
+    {
+      "name": "diffuse",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "normal",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "orm",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    }
+  ],
+  "bounds_m": [
+    [
+      -0.5217861533164978,
+      -0.36805403232574463,
+      -0.9513862133026123
+    ],
+    [
+      0.5268347859382629,
+      0.36854684352874756,
+      0.9494707584381104
+    ]
+  ],
+  "dimensions_m": [
+    1.0486209392547607,
+    0.7366008758544922,
+    1.9008569717407227
+  ],
+  "geometry_fingerprint": "b3c49f24cb7f4732a90c322b3b4fbf4f49c1d0de3694e7ed48ef2d468a70ac23",
+  "armatures": 0,
+  "animation_clips": [],
+  "preview_path": "Previews/Batch_002/V21-MINT-CARTOON-WOMAN-IN-SARI.png"
+}

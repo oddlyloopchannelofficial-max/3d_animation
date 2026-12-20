@@ -1,0 +1,67 @@
+{
+  "asset_id": "V21-MINT-INDIAN-MAN-IN-NAMASTE-POSE",
+  "source_path": "01_Humans/Indian/indian-man-in-namaste-pose.glb",
+  "file_readable": true,
+  "checksum_pass": true,
+  "blender_import": true,
+  "geometry_status": "TECHNICAL_PASS",
+  "texture_status": "PASS",
+  "scale_status": "REVIEW_REQUIRED",
+  "orientation_status": "REVIEW_REQUIRED",
+  "preview_status": "RENDERED",
+  "production_approval_status": "NOT_APPROVED",
+  "muse_compatibility_status": "MUSE_TEST_PENDING",
+  "actual_sha256": "940aa9010adf9f4bdf36acb0fda1f069942cc89926704b8300f0635be323f0a9",
+  "mesh_count": 1,
+  "vertices": 14490,
+  "triangles": 19652,
+  "materials": 1,
+  "uv_meshes": 1,
+  "textures": [
+    {
+      "name": "diffuse",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "normal",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "orm",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    }
+  ],
+  "bounds_m": [
+    [
+      -0.33832427859306335,
+      -0.2582746744155884,
+      -0.9580132961273193
+    ],
+    [
+      0.3378232419490814,
+      0.26443326473236084,
+      0.9557329416275024
+    ]
+  ],
+  "dimensions_m": [
+    0.6761475205421448,
+    0.5227079391479492,
+    1.9137462377548218
+  ],
+  "geometry_fingerprint": "d774aa75667cf0e0eb19c55c2a804c3fd845372f05b4efd1e121d8eb8801bbf3",
+  "armatures": 0,
+  "animation_clips": [],
+  "preview_path": "Previews/Batch_002/V21-MINT-INDIAN-MAN-IN-NAMASTE-POSE.png"
+}

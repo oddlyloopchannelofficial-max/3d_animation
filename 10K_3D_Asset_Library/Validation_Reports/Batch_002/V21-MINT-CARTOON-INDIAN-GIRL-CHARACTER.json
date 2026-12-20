@@ -1,0 +1,67 @@
+{
+  "asset_id": "V21-MINT-CARTOON-INDIAN-GIRL-CHARACTER",
+  "source_path": "01_Humans/Indian/cartoon-indian-girl-character.glb",
+  "file_readable": true,
+  "checksum_pass": true,
+  "blender_import": true,
+  "geometry_status": "TECHNICAL_PASS",
+  "texture_status": "PASS",
+  "scale_status": "REVIEW_REQUIRED",
+  "orientation_status": "REVIEW_REQUIRED",
+  "preview_status": "RENDERED",
+  "production_approval_status": "NOT_APPROVED",
+  "muse_compatibility_status": "MUSE_TEST_PENDING",
+  "actual_sha256": "2e22d5f83c698786daa6c4aecfcd3f86696a69150034779dbdaab6983ea86bdd",
+  "mesh_count": 1,
+  "vertices": 13906,
+  "triangles": 19456,
+  "materials": 1,
+  "uv_meshes": 1,
+  "textures": [
+    {
+      "name": "diffuse",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "normal",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "orm",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    }
+  ],
+  "bounds_m": [
+    [
+      -0.5802825689315796,
+      -0.4514271914958954,
+      -0.9501677751541138
+    ],
+    [
+      0.5819582939147949,
+      0.4485994279384613,
+      0.9496588706970215
+    ]
+  ],
+  "dimensions_m": [
+    1.1622408628463745,
+    0.9000266194343567,
+    1.8998266458511353
+  ],
+  "geometry_fingerprint": "5130ce6a9beef3f64b1767625580a84899d932eb44fb650434510c845f3c4d82",
+  "armatures": 0,
+  "animation_clips": [],
+  "preview_path": "Previews/Batch_002/V21-MINT-CARTOON-INDIAN-GIRL-CHARACTER.png"
+}

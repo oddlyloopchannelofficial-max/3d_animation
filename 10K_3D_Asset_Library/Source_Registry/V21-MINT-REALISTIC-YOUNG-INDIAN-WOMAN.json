@@ -1,0 +1,64 @@
+{
+  "asset_id": "V21-MINT-REALISTIC-YOUNG-INDIAN-WOMAN",
+  "asset_name": "Realistic Young Indian Woman",
+  "category": "01_Humans",
+  "subcategory": "characters",
+  "classification": "Indian",
+  "classification_evidence": "Listed in the pinned Mint India collection; cultural or landmark accuracy remains unapproved.",
+  "original_source_url": "https://mint.gg/free-3d-models/realistic-young-indian-woman",
+  "original_creator": "Mint AI 3D Modeler (provider-reported)",
+  "license": "CC0-1.0",
+  "license_evidence": "https://github.com/mintdotgg/free-3d-models/blob/208079d7a393d4f6efa4050d7856588e21d88efa/README.md#license",
+  "attribution_required": false,
+  "files": [
+    {
+      "path": "01_Humans/Indian/realistic-young-indian-woman.glb",
+      "sha256": "81ffd14852ba5aa9b86ed8e12b11929e2cf5c99b02be6c99a3df9363e5cb5e66",
+      "bytes": 1613684
+    }
+  ],
+  "primary_repository_path": "01_Humans/Indian/realistic-young-indian-woman.glb",
+  "file_format": "GLB",
+  "file_size_bytes": 1613684,
+  "sha256": "81ffd14852ba5aa9b86ed8e12b11929e2cf5c99b02be6c99a3df9363e5cb5e66",
+  "geometry_validation_status": "TECHNICAL_PASS",
+  "texture_validation_status": "PASS",
+  "scale_validation_status": "REVIEW_REQUIRED",
+  "orientation_validation_status": "REVIEW_REQUIRED",
+  "geometry_fingerprint": "9dffa0aac474b3de060574a5e3437de321da5a66f6badff19c314c1ebb955461",
+  "geometry_statistics": {
+    "mesh_count": 1,
+    "vertices": 13637,
+    "triangles": 19320,
+    "materials": 1,
+    "uv_meshes": 1,
+    "bounds_m": [
+      [
+        -0.3269039988517761,
+        -0.19000104069709778,
+        -0.9478700160980225
+      ],
+      [
+        0.3290005922317505,
+        0.19232529401779175,
+        0.9535200595855713
+      ]
+    ],
+    "dimensions_m": [
+      0.6559045910835266,
+      0.3823263347148895,
+      1.9013900756835938
+    ]
+  },
+  "rigging_available": false,
+  "animation_available": false,
+  "animation_clips": [],
+  "preview_path": "Previews/Batch_002/V21-MINT-REALISTIC-YOUNG-INDIAN-WOMAN.png",
+  "validation_report": "Validation_Reports/Batch_002/V21-MINT-REALISTIC-YOUNG-INDIAN-WOMAN.json",
+  "github_verification_status": "PENDING_BATCH_002_REMOTE_COMMIT",
+  "production_approval_status": "NOT_APPROVED",
+  "muse_compatibility_status": "MUSE_TEST_PENDING",
+  "batch": 2,
+  "description": "Realistic young woman with long black hair in a side braid, wearing a loose magenta short-sleeved top, light blue jeans with faint knee distressing, and tan sandals.",
+  "validation_notes": "Static AI-generated mesh. Blender import, embedded texture decode, geometry and diagnostic preview passed. Real-world scale, anatomy or architecture accuracy, functional details and close-up quality remain unapproved."
+}

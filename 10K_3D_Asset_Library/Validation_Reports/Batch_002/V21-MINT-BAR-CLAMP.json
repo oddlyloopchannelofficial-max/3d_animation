@@ -1,0 +1,67 @@
+{
+  "asset_id": "V21-MINT-BAR-CLAMP",
+  "source_path": "13_Mechanical_Components/International/bar-clamp.glb",
+  "file_readable": true,
+  "checksum_pass": true,
+  "blender_import": true,
+  "geometry_status": "TECHNICAL_PASS",
+  "texture_status": "PASS",
+  "scale_status": "REVIEW_REQUIRED",
+  "orientation_status": "REVIEW_REQUIRED",
+  "preview_status": "RENDERED",
+  "production_approval_status": "NOT_APPROVED",
+  "muse_compatibility_status": "MUSE_TEST_PENDING",
+  "actual_sha256": "6ce7e3b17818c6da629cbe21bdc8cbb6ba955713c506998d494fe1b4e2db93a9",
+  "mesh_count": 1,
+  "vertices": 15996,
+  "triangles": 18720,
+  "materials": 1,
+  "uv_meshes": 1,
+  "textures": [
+    {
+      "name": "diffuse",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "normal",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "orm",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    }
+  ],
+  "bounds_m": [
+    [
+      -0.08585499227046967,
+      -0.9541527628898621,
+      -0.3746894896030426
+    ],
+    [
+      0.08560018241405487,
+      0.9478307366371155,
+      0.3728683888912201
+    ]
+  ],
+  "dimensions_m": [
+    0.17145517468452454,
+    1.9019834995269775,
+    0.7475578784942627
+  ],
+  "geometry_fingerprint": "40a8bd3b06a2239e5f3b469812c5d6339344521ce756f94379e1921d7c1344dc",
+  "armatures": 0,
+  "animation_clips": [],
+  "preview_path": "Previews/Batch_002/V21-MINT-BAR-CLAMP.png"
+}

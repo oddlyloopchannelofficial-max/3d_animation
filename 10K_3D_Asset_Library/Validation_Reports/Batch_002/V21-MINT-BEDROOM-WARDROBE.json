@@ -1,0 +1,67 @@
+{
+  "asset_id": "V21-MINT-BEDROOM-WARDROBE",
+  "source_path": "11_Furniture/International/bedroom-wardrobe.glb",
+  "file_readable": true,
+  "checksum_pass": true,
+  "blender_import": true,
+  "geometry_status": "TECHNICAL_PASS",
+  "texture_status": "PASS",
+  "scale_status": "REVIEW_REQUIRED",
+  "orientation_status": "REVIEW_REQUIRED",
+  "preview_status": "RENDERED",
+  "production_approval_status": "NOT_APPROVED",
+  "muse_compatibility_status": "MUSE_TEST_PENDING",
+  "actual_sha256": "bcd1a71b26e5109d1ef180342f8f40a5ac2a13d4f7f8ebf743c486c25ad8aa3a",
+  "mesh_count": 1,
+  "vertices": 14832,
+  "triangles": 19492,
+  "materials": 1,
+  "uv_meshes": 1,
+  "textures": [
+    {
+      "name": "diffuse",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "normal",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "orm",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    }
+  ],
+  "bounds_m": [
+    [
+      -0.5663926601409912,
+      -0.257163941860199,
+      -0.9501752853393555
+    ],
+    [
+      0.5658392906188965,
+      0.254984974861145,
+      0.9493995904922485
+    ]
+  ],
+  "dimensions_m": [
+    1.1322319507598877,
+    0.512148916721344,
+    1.899574875831604
+  ],
+  "geometry_fingerprint": "2411f6141d8099bb8d000125e5d4c11e0365e7266edcab70c49c657fadcad229",
+  "armatures": 0,
+  "animation_clips": [],
+  "preview_path": "Previews/Batch_002/V21-MINT-BEDROOM-WARDROBE.png"
+}

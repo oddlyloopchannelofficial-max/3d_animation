@@ -1,0 +1,67 @@
+{
+  "asset_id": "V21-MINT-AUTUMN-BEECH-TREE",
+  "source_path": "08_Trees_Plants/International/autumn-beech-tree.glb",
+  "file_readable": true,
+  "checksum_pass": true,
+  "blender_import": true,
+  "geometry_status": "TECHNICAL_PASS",
+  "texture_status": "PASS",
+  "scale_status": "REVIEW_REQUIRED",
+  "orientation_status": "REVIEW_REQUIRED",
+  "preview_status": "RENDERED",
+  "production_approval_status": "NOT_APPROVED",
+  "muse_compatibility_status": "MUSE_TEST_PENDING",
+  "actual_sha256": "7c2746164a546f6a50305fd39a67605a330d9ecc3e26776869eaa000843dbf7f",
+  "mesh_count": 1,
+  "vertices": 25414,
+  "triangles": 18846,
+  "materials": 1,
+  "uv_meshes": 1,
+  "textures": [
+    {
+      "name": "diffuse",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "normal",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "orm",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    }
+  ],
+  "bounds_m": [
+    [
+      -0.8824369311332703,
+      -0.8811248540878296,
+      -0.9486881494522095
+    ],
+    [
+      0.8847925066947937,
+      0.8846303224563599,
+      0.9094482660293579
+    ]
+  ],
+  "dimensions_m": [
+    1.767229437828064,
+    1.7657551765441895,
+    1.8581364154815674
+  ],
+  "geometry_fingerprint": "364c6d7ae73bc733904c5261d6d3aa707e8b17826e1816f4c89171f1b7b138ce",
+  "armatures": 0,
+  "animation_clips": [],
+  "preview_path": "Previews/Batch_002/V21-MINT-AUTUMN-BEECH-TREE.png"
+}

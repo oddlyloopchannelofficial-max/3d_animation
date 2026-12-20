@@ -1,0 +1,67 @@
+{
+  "asset_id": "V21-MINT-INDIAN-ROYAL-PALACE",
+  "source_path": "07_Buildings/Indian/indian-royal-palace.glb",
+  "file_readable": true,
+  "checksum_pass": true,
+  "blender_import": true,
+  "geometry_status": "TECHNICAL_PASS",
+  "texture_status": "PASS",
+  "scale_status": "REVIEW_REQUIRED",
+  "orientation_status": "REVIEW_REQUIRED",
+  "preview_status": "RENDERED",
+  "production_approval_status": "NOT_APPROVED",
+  "muse_compatibility_status": "MUSE_TEST_PENDING",
+  "actual_sha256": "d99c46c2a2fc9d5d9cf2cce62ea63b41f552602405d11ca9828e98bc917936f5",
+  "mesh_count": 1,
+  "vertices": 25566,
+  "triangles": 19938,
+  "materials": 1,
+  "uv_meshes": 1,
+  "textures": [
+    {
+      "name": "diffuse",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "normal",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "orm",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    }
+  ],
+  "bounds_m": [
+    [
+      -0.7351071834564209,
+      -0.7281942963600159,
+      -0.9483808279037476
+    ],
+    [
+      0.7342696189880371,
+      0.72989422082901,
+      0.9400399923324585
+    ]
+  ],
+  "dimensions_m": [
+    1.469376802444458,
+    1.4580885171890259,
+    1.888420820236206
+  ],
+  "geometry_fingerprint": "bd708160e4a44fef65ae9625f39309b332664c708ba8ea38d6ad0aca470c05b4",
+  "armatures": 0,
+  "animation_clips": [],
+  "preview_path": "Previews/Batch_002/V21-MINT-INDIAN-ROYAL-PALACE.png"
+}

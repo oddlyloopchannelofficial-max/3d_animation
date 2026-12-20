@@ -1,0 +1,67 @@
+{
+  "asset_id": "V21-MINT-ALLEN-KEY-SET",
+  "source_path": "13_Mechanical_Components/International/allen-key-set.glb",
+  "file_readable": true,
+  "checksum_pass": true,
+  "blender_import": true,
+  "geometry_status": "TECHNICAL_PASS",
+  "texture_status": "PASS",
+  "scale_status": "REVIEW_REQUIRED",
+  "orientation_status": "REVIEW_REQUIRED",
+  "preview_status": "RENDERED",
+  "production_approval_status": "NOT_APPROVED",
+  "muse_compatibility_status": "MUSE_TEST_PENDING",
+  "actual_sha256": "e4e89dd63a9ee7e315e00b642bceb29c381cda076bd7dd4ec97cbef6b2acec93",
+  "mesh_count": 1,
+  "vertices": 13095,
+  "triangles": 19006,
+  "materials": 1,
+  "uv_meshes": 1,
+  "textures": [
+    {
+      "name": "diffuse",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "normal",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "orm",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    }
+  ],
+  "bounds_m": [
+    [
+      -0.9474486708641052,
+      -0.6456443071365356,
+      -0.16522333025932312
+    ],
+    [
+      0.9519644379615784,
+      0.6394989490509033,
+      0.16728246212005615
+    ]
+  ],
+  "dimensions_m": [
+    1.8994131088256836,
+    1.285143256187439,
+    0.3325057923793793
+  ],
+  "geometry_fingerprint": "b43b73fb59dad31e2167fa98f6ab6d376e8dbc38317cd8f616f38c2612263759",
+  "armatures": 0,
+  "animation_clips": [],
+  "preview_path": "Previews/Batch_002/V21-MINT-ALLEN-KEY-SET.png"
+}

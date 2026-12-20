@@ -1,0 +1,67 @@
+{
+  "asset_id": "V21-MINT-TAJ-MAHAL",
+  "source_path": "07_Buildings/Indian/taj-mahal.glb",
+  "file_readable": true,
+  "checksum_pass": true,
+  "blender_import": true,
+  "geometry_status": "TECHNICAL_PASS",
+  "texture_status": "PASS",
+  "scale_status": "REVIEW_REQUIRED",
+  "orientation_status": "REVIEW_REQUIRED",
+  "preview_status": "RENDERED",
+  "production_approval_status": "NOT_APPROVED",
+  "muse_compatibility_status": "MUSE_TEST_PENDING",
+  "actual_sha256": "16e1225e57fd5efe3129cfb01de26466cba92b66c506136bc9abb2e0e5c0fb99",
+  "mesh_count": 1,
+  "vertices": 20152,
+  "triangles": 19594,
+  "materials": 1,
+  "uv_meshes": 1,
+  "textures": [
+    {
+      "name": "diffuse",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "normal",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "orm",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    }
+  ],
+  "bounds_m": [
+    [
+      -0.9517870545387268,
+      -0.9555232524871826,
+      -0.7483261227607727
+    ],
+    [
+      0.9510346055030823,
+      0.9508910179138184,
+      0.7078161835670471
+    ]
+  ],
+  "dimensions_m": [
+    1.902821660041809,
+    1.906414270401001,
+    1.4561423063278198
+  ],
+  "geometry_fingerprint": "3a3036456285ee535256133d5e8d95cbfe50c5ab4eb81d50b8d1eb6fb558c778",
+  "armatures": 0,
+  "animation_clips": [],
+  "preview_path": "Previews/Batch_002/V21-MINT-TAJ-MAHAL.png"
+}

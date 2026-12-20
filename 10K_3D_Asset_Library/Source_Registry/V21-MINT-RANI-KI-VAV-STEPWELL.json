@@ -1,0 +1,64 @@
+{
+  "asset_id": "V21-MINT-RANI-KI-VAV-STEPWELL",
+  "asset_name": "Rani Ki Vav Stepwell",
+  "category": "07_Buildings",
+  "subcategory": "buildings",
+  "classification": "Indian",
+  "classification_evidence": "Listed in the pinned Mint India collection; cultural or landmark accuracy remains unapproved.",
+  "original_source_url": "https://mint.gg/free-3d-models/rani-ki-vav-stepwell",
+  "original_creator": "Mint AI 3D Modeler (provider-reported)",
+  "license": "CC0-1.0",
+  "license_evidence": "https://github.com/mintdotgg/free-3d-models/blob/208079d7a393d4f6efa4050d7856588e21d88efa/README.md#license",
+  "attribution_required": false,
+  "files": [
+    {
+      "path": "07_Buildings/Indian/rani-ki-vav-stepwell.glb",
+      "sha256": "348f604f7c505cbc9583b46fec5b8622fa20cd7b7ab961baed8fba039cfbe47f",
+      "bytes": 3447312
+    }
+  ],
+  "primary_repository_path": "07_Buildings/Indian/rani-ki-vav-stepwell.glb",
+  "file_format": "GLB",
+  "file_size_bytes": 3447312,
+  "sha256": "348f604f7c505cbc9583b46fec5b8622fa20cd7b7ab961baed8fba039cfbe47f",
+  "geometry_validation_status": "TECHNICAL_PASS",
+  "texture_validation_status": "PASS",
+  "scale_validation_status": "REVIEW_REQUIRED",
+  "orientation_validation_status": "REVIEW_REQUIRED",
+  "geometry_fingerprint": "bf99bb7d1f96975beceafe2de162813be462ffee643f0728abcaab3f791f43a7",
+  "geometry_statistics": {
+    "mesh_count": 1,
+    "vertices": 27843,
+    "triangles": 19872,
+    "materials": 1,
+    "uv_meshes": 1,
+    "bounds_m": [
+      [
+        -0.9385560750961304,
+        -0.9466571807861328,
+        -0.8531171679496765
+      ],
+      [
+        0.9386943578720093,
+        0.9511756896972656,
+        0.8666122555732727
+      ]
+    ],
+    "dimensions_m": [
+      1.8772504329681396,
+      1.8978328704833984,
+      1.7197294235229492
+    ]
+  },
+  "rigging_available": false,
+  "animation_available": false,
+  "animation_clips": [],
+  "preview_path": "Previews/Batch_002/V21-MINT-RANI-KI-VAV-STEPWELL.png",
+  "validation_report": "Validation_Reports/Batch_002/V21-MINT-RANI-KI-VAV-STEPWELL.json",
+  "github_verification_status": "PENDING_BATCH_002_REMOTE_COMMIT",
+  "production_approval_status": "NOT_APPROVED",
+  "muse_compatibility_status": "MUSE_TEST_PENDING",
+  "batch": 2,
+  "description": "A sandstone model of a multi-level stepwell with stacked terraces, rows of carved pillars, ornate layered ledges and a small circular well with dark water at one corner.",
+  "validation_notes": "Static AI-generated mesh. Blender import, embedded texture decode, geometry and diagnostic preview passed. Real-world scale, anatomy or architecture accuracy, functional details and close-up quality remain unapproved."
+}

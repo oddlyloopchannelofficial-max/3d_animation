@@ -1,0 +1,67 @@
+{
+  "asset_id": "V21-MINT-BARREL-CHAIR",
+  "source_path": "11_Furniture/International/barrel-chair.glb",
+  "file_readable": true,
+  "checksum_pass": true,
+  "blender_import": true,
+  "geometry_status": "TECHNICAL_PASS",
+  "texture_status": "PASS",
+  "scale_status": "REVIEW_REQUIRED",
+  "orientation_status": "REVIEW_REQUIRED",
+  "preview_status": "RENDERED",
+  "production_approval_status": "NOT_APPROVED",
+  "muse_compatibility_status": "MUSE_TEST_PENDING",
+  "actual_sha256": "3b4bd3af815525c730e01bd5b89ec71e511a124a10ac10f9b9b3eacf8ba80a6a",
+  "mesh_count": 1,
+  "vertices": 12343,
+  "triangles": 18578,
+  "materials": 1,
+  "uv_meshes": 1,
+  "textures": [
+    {
+      "name": "diffuse",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "normal",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "orm",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    }
+  ],
+  "bounds_m": [
+    [
+      -0.9063743948936462,
+      -0.915563702583313,
+      -0.9590812921524048
+    ],
+    [
+      0.907370388507843,
+      0.9167999029159546,
+      0.9489656686782837
+    ]
+  ],
+  "dimensions_m": [
+    1.8137447834014893,
+    1.8323636054992676,
+    1.9080469608306885
+  ],
+  "geometry_fingerprint": "5f7fa6243a28080cbc3feb311625b804d3d0dd31a7d14e15b7ee834e777930fd",
+  "armatures": 0,
+  "animation_clips": [],
+  "preview_path": "Previews/Batch_002/V21-MINT-BARREL-CHAIR.png"
+}

@@ -1,0 +1,67 @@
+{
+  "asset_id": "V21-MINT-RANI-KI-VAV-STEPWELL",
+  "source_path": "07_Buildings/Indian/rani-ki-vav-stepwell.glb",
+  "file_readable": true,
+  "checksum_pass": true,
+  "blender_import": true,
+  "geometry_status": "TECHNICAL_PASS",
+  "texture_status": "PASS",
+  "scale_status": "REVIEW_REQUIRED",
+  "orientation_status": "REVIEW_REQUIRED",
+  "preview_status": "RENDERED",
+  "production_approval_status": "NOT_APPROVED",
+  "muse_compatibility_status": "MUSE_TEST_PENDING",
+  "actual_sha256": "348f604f7c505cbc9583b46fec5b8622fa20cd7b7ab961baed8fba039cfbe47f",
+  "mesh_count": 1,
+  "vertices": 27843,
+  "triangles": 19872,
+  "materials": 1,
+  "uv_meshes": 1,
+  "textures": [
+    {
+      "name": "diffuse",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "normal",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "orm",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    }
+  ],
+  "bounds_m": [
+    [
+      -0.9385560750961304,
+      -0.9466571807861328,
+      -0.8531171679496765
+    ],
+    [
+      0.9386943578720093,
+      0.9511756896972656,
+      0.8666122555732727
+    ]
+  ],
+  "dimensions_m": [
+    1.8772504329681396,
+    1.8978328704833984,
+    1.7197294235229492
+  ],
+  "geometry_fingerprint": "bf99bb7d1f96975beceafe2de162813be462ffee643f0728abcaab3f791f43a7",
+  "armatures": 0,
+  "animation_clips": [],
+  "preview_path": "Previews/Batch_002/V21-MINT-RANI-KI-VAV-STEPWELL.png"
+}

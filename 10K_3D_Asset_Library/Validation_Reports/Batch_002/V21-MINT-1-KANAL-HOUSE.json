@@ -1,0 +1,67 @@
+{
+  "asset_id": "V21-MINT-1-KANAL-HOUSE",
+  "source_path": "07_Buildings/International/1-kanal-house.glb",
+  "file_readable": true,
+  "checksum_pass": true,
+  "blender_import": true,
+  "geometry_status": "TECHNICAL_PASS",
+  "texture_status": "PASS",
+  "scale_status": "REVIEW_REQUIRED",
+  "orientation_status": "REVIEW_REQUIRED",
+  "preview_status": "RENDERED",
+  "production_approval_status": "NOT_APPROVED",
+  "muse_compatibility_status": "MUSE_TEST_PENDING",
+  "actual_sha256": "6269813bca4953fd16aed34b42516be27ed0076bb1e90146ab54f4bcbc8037db",
+  "mesh_count": 1,
+  "vertices": 16887,
+  "triangles": 19370,
+  "materials": 1,
+  "uv_meshes": 1,
+  "textures": [
+    {
+      "name": "diffuse",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "normal",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "orm",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    }
+  ],
+  "bounds_m": [
+    [
+      -0.9428173303604126,
+      -0.9587723612785339,
+      -0.6023478507995605
+    ],
+    [
+      0.9441648721694946,
+      0.952658474445343,
+      0.613038182258606
+    ]
+  ],
+  "dimensions_m": [
+    1.8869822025299072,
+    1.911430835723877,
+    1.2153860330581665
+  ],
+  "geometry_fingerprint": "5a827e8ed91286956f09b7452ea039784a8ceb96689ba5136d4bf9cfe6cf0bb7",
+  "armatures": 0,
+  "animation_clips": [],
+  "preview_path": "Previews/Batch_002/V21-MINT-1-KANAL-HOUSE.png"
+}

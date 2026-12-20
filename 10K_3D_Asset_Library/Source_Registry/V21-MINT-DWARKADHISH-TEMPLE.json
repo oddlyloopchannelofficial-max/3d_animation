@@ -1,0 +1,64 @@
+{
+  "asset_id": "V21-MINT-DWARKADHISH-TEMPLE",
+  "asset_name": "Dwarkadhish Temple",
+  "category": "07_Buildings",
+  "subcategory": "buildings",
+  "classification": "Indian",
+  "classification_evidence": "Listed in the pinned Mint India collection; cultural or landmark accuracy remains unapproved.",
+  "original_source_url": "https://mint.gg/free-3d-models/dwarkadhish-temple",
+  "original_creator": "Mint AI 3D Modeler (provider-reported)",
+  "license": "CC0-1.0",
+  "license_evidence": "https://github.com/mintdotgg/free-3d-models/blob/208079d7a393d4f6efa4050d7856588e21d88efa/README.md#license",
+  "attribution_required": false,
+  "files": [
+    {
+      "path": "07_Buildings/Indian/dwarkadhish-temple.glb",
+      "sha256": "3f923328205c6b7d7b4741817313c50d9e58b2b2b3b1e8acf133a0d04e3b1f89",
+      "bytes": 3569272
+    }
+  ],
+  "primary_repository_path": "07_Buildings/Indian/dwarkadhish-temple.glb",
+  "file_format": "GLB",
+  "file_size_bytes": 3569272,
+  "sha256": "3f923328205c6b7d7b4741817313c50d9e58b2b2b3b1e8acf133a0d04e3b1f89",
+  "geometry_validation_status": "TECHNICAL_PASS",
+  "texture_validation_status": "PASS",
+  "scale_validation_status": "REVIEW_REQUIRED",
+  "orientation_validation_status": "REVIEW_REQUIRED",
+  "geometry_fingerprint": "8c87916937dffd9fed0e89bbcc047f27a3c64b483d66e4484f17bc515e662c6a",
+  "geometry_statistics": {
+    "mesh_count": 1,
+    "vertices": 24654,
+    "triangles": 19598,
+    "materials": 1,
+    "uv_meshes": 1,
+    "bounds_m": [
+      [
+        -0.7934622168540955,
+        -0.7885223627090454,
+        -0.9558106660842896
+      ],
+      [
+        0.7935498356819153,
+        0.7916285991668701,
+        0.7819820642471313
+      ]
+    ],
+    "dimensions_m": [
+      1.5870120525360107,
+      1.5801509618759155,
+      1.737792730331421
+    ]
+  },
+  "rigging_available": false,
+  "animation_available": false,
+  "animation_clips": [],
+  "preview_path": "Previews/Batch_002/V21-MINT-DWARKADHISH-TEMPLE.png",
+  "validation_report": "Validation_Reports/Batch_002/V21-MINT-DWARKADHISH-TEMPLE.json",
+  "github_verification_status": "PENDING_BATCH_002_REMOTE_COMMIT",
+  "production_approval_status": "NOT_APPROVED",
+  "muse_compatibility_status": "MUSE_TEST_PENDING",
+  "batch": 2,
+  "description": "A cream-colored stone temple model with a tall conical spire topped by a small finial, tiered pyramidal roofs, an open pillared hall and a stepped, multi-lobed base.",
+  "validation_notes": "Static AI-generated mesh. Blender import, embedded texture decode, geometry and diagnostic preview passed. Real-world scale, anatomy or architecture accuracy, functional details and close-up quality remain unapproved."
+}

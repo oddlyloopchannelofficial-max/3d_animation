@@ -1,0 +1,64 @@
+{
+  "asset_id": "V21-MINT-JAGANNATH-TEMPLE-PURI",
+  "asset_name": "Jagannath Temple Puri",
+  "category": "07_Buildings",
+  "subcategory": "buildings",
+  "classification": "Indian",
+  "classification_evidence": "Listed in the pinned Mint India collection; cultural or landmark accuracy remains unapproved.",
+  "original_source_url": "https://mint.gg/free-3d-models/jagannath-temple-puri",
+  "original_creator": "Mint AI 3D Modeler (provider-reported)",
+  "license": "CC0-1.0",
+  "license_evidence": "https://github.com/mintdotgg/free-3d-models/blob/208079d7a393d4f6efa4050d7856588e21d88efa/README.md#license",
+  "attribution_required": false,
+  "files": [
+    {
+      "path": "07_Buildings/Indian/jagannath-temple-puri.glb",
+      "sha256": "c3bab77cf137de647884bd1bb9434a9a463e03bf1f5c9be9b9aef410f51c9235",
+      "bytes": 3642788
+    }
+  ],
+  "primary_repository_path": "07_Buildings/Indian/jagannath-temple-puri.glb",
+  "file_format": "GLB",
+  "file_size_bytes": 3642788,
+  "sha256": "c3bab77cf137de647884bd1bb9434a9a463e03bf1f5c9be9b9aef410f51c9235",
+  "geometry_validation_status": "TECHNICAL_PASS",
+  "texture_validation_status": "PASS",
+  "scale_validation_status": "REVIEW_REQUIRED",
+  "orientation_validation_status": "REVIEW_REQUIRED",
+  "geometry_fingerprint": "c46ef4d06a10d00aab07c342f1e5eed178658e190709a5bc0bd9819cd36c849a",
+  "geometry_statistics": {
+    "mesh_count": 1,
+    "vertices": 26654,
+    "triangles": 18950,
+    "materials": 1,
+    "uv_meshes": 1,
+    "bounds_m": [
+      [
+        -0.831467866897583,
+        -0.8300749659538269,
+        -0.9465542435646057
+      ],
+      [
+        0.8309866189956665,
+        0.8300502896308899,
+        0.898159921169281
+      ]
+    ],
+    "dimensions_m": [
+      1.6624544858932495,
+      1.6601252555847168,
+      1.8447141647338867
+    ]
+  },
+  "rigging_available": false,
+  "animation_available": false,
+  "animation_clips": [],
+  "preview_path": "Previews/Batch_002/V21-MINT-JAGANNATH-TEMPLE-PURI.png",
+  "validation_report": "Validation_Reports/Batch_002/V21-MINT-JAGANNATH-TEMPLE-PURI.json",
+  "github_verification_status": "PENDING_BATCH_002_REMOTE_COMMIT",
+  "production_approval_status": "NOT_APPROVED",
+  "muse_compatibility_status": "MUSE_TEST_PENDING",
+  "batch": 2,
+  "description": "A cream-white stone temple with a tall, tapering curved tower rising from a cross-shaped base, topped by a small bronze finial.",
+  "validation_notes": "Static AI-generated mesh. Blender import, embedded texture decode, geometry and diagnostic preview passed. Real-world scale, anatomy or architecture accuracy, functional details and close-up quality remain unapproved."
+}

@@ -1,0 +1,67 @@
+{
+  "asset_id": "V21-MINT-BEDSIDE-TABLE-LAMP",
+  "source_path": "11_Furniture/International/bedside-table-lamp.glb",
+  "file_readable": true,
+  "checksum_pass": true,
+  "blender_import": true,
+  "geometry_status": "TECHNICAL_PASS",
+  "texture_status": "PASS",
+  "scale_status": "REVIEW_REQUIRED",
+  "orientation_status": "REVIEW_REQUIRED",
+  "preview_status": "RENDERED",
+  "production_approval_status": "NOT_APPROVED",
+  "muse_compatibility_status": "MUSE_TEST_PENDING",
+  "actual_sha256": "d69161fb24b999d8f434a8062bf2ca4024a9b2a3574816db9718ed05010f6230",
+  "mesh_count": 1,
+  "vertices": 13142,
+  "triangles": 18500,
+  "materials": 1,
+  "uv_meshes": 1,
+  "textures": [
+    {
+      "name": "diffuse",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "normal",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "orm",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    }
+  ],
+  "bounds_m": [
+    [
+      -0.6161821484565735,
+      -0.6187467575073242,
+      -0.9506067037582397
+    ],
+    [
+      0.6172493100166321,
+      0.618644118309021,
+      0.9503823518753052
+    ]
+  ],
+  "dimensions_m": [
+    1.2334314584732056,
+    1.2373908758163452,
+    1.900989055633545
+  ],
+  "geometry_fingerprint": "54210a17bef64ac46b44832214dadee355c001179729b397936a5a31a31063bf",
+  "armatures": 0,
+  "animation_clips": [],
+  "preview_path": "Previews/Batch_002/V21-MINT-BEDSIDE-TABLE-LAMP.png"
+}

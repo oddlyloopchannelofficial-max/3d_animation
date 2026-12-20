@@ -1,0 +1,67 @@
+{
+  "asset_id": "V21-MINT-BLACK-LEATHER-SOFA",
+  "source_path": "11_Furniture/International/black-leather-sofa.glb",
+  "file_readable": true,
+  "checksum_pass": true,
+  "blender_import": true,
+  "geometry_status": "TECHNICAL_PASS",
+  "texture_status": "PASS",
+  "scale_status": "REVIEW_REQUIRED",
+  "orientation_status": "REVIEW_REQUIRED",
+  "preview_status": "RENDERED",
+  "production_approval_status": "NOT_APPROVED",
+  "muse_compatibility_status": "MUSE_TEST_PENDING",
+  "actual_sha256": "186cc98c1993fe8a037cbd7abd8719ae04fd2391849d98aa1006949cc5bc169d",
+  "mesh_count": 1,
+  "vertices": 12886,
+  "triangles": 19134,
+  "materials": 1,
+  "uv_meshes": 1,
+  "textures": [
+    {
+      "name": "diffuse",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "normal",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "orm",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    }
+  ],
+  "bounds_m": [
+    [
+      -0.9401403069496155,
+      -0.43273550271987915,
+      -0.3836918771266937
+    ],
+    [
+      0.9401938319206238,
+      0.4439547061920166,
+      0.3952886164188385
+    ]
+  ],
+  "dimensions_m": [
+    1.8803341388702393,
+    0.8766902089118958,
+    0.7789804935455322
+  ],
+  "geometry_fingerprint": "c737468b26f918e85185a4a19325b33a0cbdbe5493bd0c9f6a4d20315cab492e",
+  "armatures": 0,
+  "animation_clips": [],
+  "preview_path": "Previews/Batch_002/V21-MINT-BLACK-LEATHER-SOFA.png"
+}

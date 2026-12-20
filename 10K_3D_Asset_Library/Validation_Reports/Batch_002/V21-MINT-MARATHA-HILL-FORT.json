@@ -1,0 +1,67 @@
+{
+  "asset_id": "V21-MINT-MARATHA-HILL-FORT",
+  "source_path": "07_Buildings/Indian/maratha-hill-fort.glb",
+  "file_readable": true,
+  "checksum_pass": true,
+  "blender_import": true,
+  "geometry_status": "TECHNICAL_PASS",
+  "texture_status": "PASS",
+  "scale_status": "REVIEW_REQUIRED",
+  "orientation_status": "REVIEW_REQUIRED",
+  "preview_status": "RENDERED",
+  "production_approval_status": "NOT_APPROVED",
+  "muse_compatibility_status": "MUSE_TEST_PENDING",
+  "actual_sha256": "ea1fbefb3e7ce4c66df61074ffce7755e13f8adcfd8400550e1496d8b6904575",
+  "mesh_count": 1,
+  "vertices": 19362,
+  "triangles": 19186,
+  "materials": 1,
+  "uv_meshes": 1,
+  "textures": [
+    {
+      "name": "diffuse",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "normal",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "orm",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    }
+  ],
+  "bounds_m": [
+    [
+      -0.9226280450820923,
+      -0.9528769254684448,
+      -0.35455211997032166
+    ],
+    [
+      0.9219073057174683,
+      0.9416776895523071,
+      0.4314832389354706
+    ]
+  ],
+  "dimensions_m": [
+    1.8445353507995605,
+    1.894554615020752,
+    0.7860353589057922
+  ],
+  "geometry_fingerprint": "450c1f193638b9026251397b4e03e0f4bec4ff7dd4b8c7f142f8aed3b0efd198",
+  "armatures": 0,
+  "animation_clips": [],
+  "preview_path": "Previews/Batch_002/V21-MINT-MARATHA-HILL-FORT.png"
+}

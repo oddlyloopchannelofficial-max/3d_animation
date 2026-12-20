@@ -1,0 +1,67 @@
+{
+  "asset_id": "V21-MINT-HINDU-PRIEST-CHARACTER",
+  "source_path": "01_Humans/Indian/hindu-priest-character.glb",
+  "file_readable": true,
+  "checksum_pass": true,
+  "blender_import": true,
+  "geometry_status": "TECHNICAL_PASS",
+  "texture_status": "PASS",
+  "scale_status": "REVIEW_REQUIRED",
+  "orientation_status": "REVIEW_REQUIRED",
+  "preview_status": "RENDERED",
+  "production_approval_status": "NOT_APPROVED",
+  "muse_compatibility_status": "MUSE_TEST_PENDING",
+  "actual_sha256": "da1d9ca04fd1aed901e5e8f1b0698b683fad6b1059911ad899dfaa720b5c07fb",
+  "mesh_count": 1,
+  "vertices": 13792,
+  "triangles": 18936,
+  "materials": 1,
+  "uv_meshes": 1,
+  "textures": [
+    {
+      "name": "diffuse",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "normal",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "orm",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    }
+  ],
+  "bounds_m": [
+    [
+      -0.3423301577568054,
+      -0.2805365324020386,
+      -0.9485729932785034
+    ],
+    [
+      0.3422701954841614,
+      0.27649539709091187,
+      0.9450379610061646
+    ]
+  ],
+  "dimensions_m": [
+    0.6846003532409668,
+    0.5570319294929504,
+    1.893610954284668
+  ],
+  "geometry_fingerprint": "453e2633393557d44919ba1dec0fbbc97a328e00de5382e21496fc36f568c50a",
+  "armatures": 0,
+  "animation_clips": [],
+  "preview_path": "Previews/Batch_002/V21-MINT-HINDU-PRIEST-CHARACTER.png"
+}

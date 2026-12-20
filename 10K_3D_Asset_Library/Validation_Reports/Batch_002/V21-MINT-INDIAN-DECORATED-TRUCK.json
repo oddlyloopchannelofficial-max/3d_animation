@@ -1,0 +1,67 @@
+{
+  "asset_id": "V21-MINT-INDIAN-DECORATED-TRUCK",
+  "source_path": "10_Vehicles/Indian/indian-decorated-truck.glb",
+  "file_readable": true,
+  "checksum_pass": true,
+  "blender_import": true,
+  "geometry_status": "TECHNICAL_PASS",
+  "texture_status": "PASS",
+  "scale_status": "REVIEW_REQUIRED",
+  "orientation_status": "REVIEW_REQUIRED",
+  "preview_status": "RENDERED",
+  "production_approval_status": "NOT_APPROVED",
+  "muse_compatibility_status": "MUSE_TEST_PENDING",
+  "actual_sha256": "c1159bf67f996e60f12734c6e8d5f14ae80d16b3630eab89c3207534212592be",
+  "mesh_count": 1,
+  "vertices": 24123,
+  "triangles": 19076,
+  "materials": 1,
+  "uv_meshes": 1,
+  "textures": [
+    {
+      "name": "diffuse",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "normal",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "orm",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    }
+  ],
+  "bounds_m": [
+    [
+      -0.5768882632255554,
+      -0.958808422088623,
+      -0.8283901214599609
+    ],
+    [
+      0.5772444605827332,
+      0.9509744644165039,
+      0.8314423561096191
+    ]
+  ],
+  "dimensions_m": [
+    1.1541327238082886,
+    1.909782886505127,
+    1.65983247756958
+  ],
+  "geometry_fingerprint": "4421e06961ac30bd3ae209e8b54783f84deaaedb9e7bc19cad838fc6c36218e7",
+  "armatures": 0,
+  "animation_clips": [],
+  "preview_path": "Previews/Batch_002/V21-MINT-INDIAN-DECORATED-TRUCK.png"
+}

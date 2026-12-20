@@ -1,0 +1,67 @@
+{
+  "asset_id": "V21-MINT-INDIAN-MAHARANI-QUEEN",
+  "source_path": "01_Humans/Indian/indian-maharani-queen.glb",
+  "file_readable": true,
+  "checksum_pass": true,
+  "blender_import": true,
+  "geometry_status": "TECHNICAL_PASS",
+  "texture_status": "PASS",
+  "scale_status": "REVIEW_REQUIRED",
+  "orientation_status": "REVIEW_REQUIRED",
+  "preview_status": "RENDERED",
+  "production_approval_status": "NOT_APPROVED",
+  "muse_compatibility_status": "MUSE_TEST_PENDING",
+  "actual_sha256": "961b06e07f187fe37a7dbcb29f6e075b987fe4217f467496f247d395882b3399",
+  "mesh_count": 1,
+  "vertices": 13999,
+  "triangles": 19048,
+  "materials": 1,
+  "uv_meshes": 1,
+  "textures": [
+    {
+      "name": "diffuse",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "normal",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "orm",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    }
+  ],
+  "bounds_m": [
+    [
+      -0.42073333263397217,
+      -0.375009149312973,
+      -0.9535331726074219
+    ],
+    [
+      0.41661059856414795,
+      0.376216858625412,
+      0.9502626657485962
+    ]
+  ],
+  "dimensions_m": [
+    0.8373439311981201,
+    0.751226007938385,
+    1.903795838356018
+  ],
+  "geometry_fingerprint": "2580907fe2406482d74745540d1f61e5ccdce90f705753dabd6b7a298119f265",
+  "armatures": 0,
+  "animation_clips": [],
+  "preview_path": "Previews/Batch_002/V21-MINT-INDIAN-MAHARANI-QUEEN.png"
+}

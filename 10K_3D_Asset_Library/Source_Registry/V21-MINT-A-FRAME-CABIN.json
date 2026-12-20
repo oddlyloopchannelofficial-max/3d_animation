@@ -1,0 +1,64 @@
+{
+  "asset_id": "V21-MINT-A-FRAME-CABIN",
+  "asset_name": "A-Frame Cabin",
+  "category": "07_Buildings",
+  "subcategory": "buildings",
+  "classification": "International",
+  "classification_evidence": "General international catalog asset; no Indian classification asserted.",
+  "original_source_url": "https://mint.gg/free-3d-models/a-frame-cabin",
+  "original_creator": "Mint AI 3D Modeler (provider-reported)",
+  "license": "CC0-1.0",
+  "license_evidence": "https://github.com/mintdotgg/free-3d-models/blob/208079d7a393d4f6efa4050d7856588e21d88efa/README.md#license",
+  "attribution_required": false,
+  "files": [
+    {
+      "path": "07_Buildings/International/a-frame-cabin.glb",
+      "sha256": "0761306cbe621481a96e560693b332feb9da76811a6288219a3798e82a316965",
+      "bytes": 2445088
+    }
+  ],
+  "primary_repository_path": "07_Buildings/International/a-frame-cabin.glb",
+  "file_format": "GLB",
+  "file_size_bytes": 2445088,
+  "sha256": "0761306cbe621481a96e560693b332feb9da76811a6288219a3798e82a316965",
+  "geometry_validation_status": "TECHNICAL_PASS",
+  "texture_validation_status": "PASS",
+  "scale_validation_status": "REVIEW_REQUIRED",
+  "orientation_validation_status": "REVIEW_REQUIRED",
+  "geometry_fingerprint": "0a084990e8030e910ad7388e795583a0967c533e45aae6a853b69fe7767707aa",
+  "geometry_statistics": {
+    "mesh_count": 1,
+    "vertices": 20179,
+    "triangles": 19732,
+    "materials": 1,
+    "uv_meshes": 1,
+    "bounds_m": [
+      [
+        -0.7984088063240051,
+        -0.7080247402191162,
+        -0.9475752115249634
+      ],
+      [
+        0.7956772446632385,
+        0.7126369476318359,
+        0.9661296606063843
+      ]
+    ],
+    "dimensions_m": [
+      1.5940860509872437,
+      1.4206616878509521,
+      1.9137048721313477
+    ]
+  },
+  "rigging_available": false,
+  "animation_available": false,
+  "animation_clips": [],
+  "preview_path": "Previews/Batch_002/V21-MINT-A-FRAME-CABIN.png",
+  "validation_report": "Validation_Reports/Batch_002/V21-MINT-A-FRAME-CABIN.json",
+  "github_verification_status": "PENDING_BATCH_002_REMOTE_COMMIT",
+  "production_approval_status": "NOT_APPROVED",
+  "muse_compatibility_status": "MUSE_TEST_PENDING",
+  "batch": 2,
+  "description": "This A-frame cabin has a steep dark shingled roof that reaches down to the base, a light timber front frame and a tall triangular window wall divided by wooden beams.",
+  "validation_notes": "Static AI-generated mesh. Blender import, embedded texture decode, geometry and diagnostic preview passed. Real-world scale, anatomy or architecture accuracy, functional details and close-up quality remain unapproved."
+}

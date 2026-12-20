@@ -1,0 +1,64 @@
+{
+  "asset_id": "V21-MINT-MAHABODHI-TEMPLE",
+  "asset_name": "Mahabodhi Temple",
+  "category": "07_Buildings",
+  "subcategory": "buildings",
+  "classification": "Indian",
+  "classification_evidence": "Listed in the pinned Mint India collection; cultural or landmark accuracy remains unapproved.",
+  "original_source_url": "https://mint.gg/free-3d-models/mahabodhi-temple",
+  "original_creator": "Mint AI 3D Modeler (provider-reported)",
+  "license": "CC0-1.0",
+  "license_evidence": "https://github.com/mintdotgg/free-3d-models/blob/208079d7a393d4f6efa4050d7856588e21d88efa/README.md#license",
+  "attribution_required": false,
+  "files": [
+    {
+      "path": "07_Buildings/Indian/mahabodhi-temple.glb",
+      "sha256": "2c7791b892f018de4cbf73efbba42ae75435166cfeda0d51b04cc4f60369c486",
+      "bytes": 4013128
+    }
+  ],
+  "primary_repository_path": "07_Buildings/Indian/mahabodhi-temple.glb",
+  "file_format": "GLB",
+  "file_size_bytes": 4013128,
+  "sha256": "2c7791b892f018de4cbf73efbba42ae75435166cfeda0d51b04cc4f60369c486",
+  "geometry_validation_status": "TECHNICAL_PASS",
+  "texture_validation_status": "PASS",
+  "scale_validation_status": "REVIEW_REQUIRED",
+  "orientation_validation_status": "REVIEW_REQUIRED",
+  "geometry_fingerprint": "d3a4a1fd6f2e650d58f8060801ebacf7db8b8339c77d55d57d1e7fbcd64915f0",
+  "geometry_statistics": {
+    "mesh_count": 1,
+    "vertices": 23398,
+    "triangles": 18932,
+    "materials": 1,
+    "uv_meshes": 1,
+    "bounds_m": [
+      [
+        -0.5781009197235107,
+        -0.576410710811615,
+        -0.9635848999023438
+      ],
+      [
+        0.5786477327346802,
+        0.5779382586479187,
+        0.9601686000823975
+      ]
+    ],
+    "dimensions_m": [
+      1.156748652458191,
+      1.1543489694595337,
+      1.9237534999847412
+    ]
+  },
+  "rigging_available": false,
+  "animation_available": false,
+  "animation_clips": [],
+  "preview_path": "Previews/Batch_002/V21-MINT-MAHABODHI-TEMPLE.png",
+  "validation_report": "Validation_Reports/Batch_002/V21-MINT-MAHABODHI-TEMPLE.json",
+  "github_verification_status": "PENDING_BATCH_002_REMOTE_COMMIT",
+  "production_approval_status": "NOT_APPROVED",
+  "muse_compatibility_status": "MUSE_TEST_PENDING",
+  "batch": 2,
+  "description": "A tall, tapering temple tower in orange-red brick with finely patterned walls, topped by a dark tiered finial.",
+  "validation_notes": "Static AI-generated mesh. Blender import, embedded texture decode, geometry and diagnostic preview passed. Real-world scale, anatomy or architecture accuracy, functional details and close-up quality remain unapproved."
+}

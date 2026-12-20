@@ -1,0 +1,64 @@
+{
+  "asset_id": "V21-MINT-WOMAN-IN-TRADITIONAL-SARI",
+  "asset_name": "Woman in Traditional Sari",
+  "category": "01_Humans",
+  "subcategory": "characters",
+  "classification": "Indian",
+  "classification_evidence": "Listed in the pinned Mint India collection; cultural or landmark accuracy remains unapproved.",
+  "original_source_url": "https://mint.gg/free-3d-models/woman-in-traditional-sari",
+  "original_creator": "Mint AI 3D Modeler (provider-reported)",
+  "license": "CC0-1.0",
+  "license_evidence": "https://github.com/mintdotgg/free-3d-models/blob/208079d7a393d4f6efa4050d7856588e21d88efa/README.md#license",
+  "attribution_required": false,
+  "files": [
+    {
+      "path": "01_Humans/Indian/woman-in-traditional-sari.glb",
+      "sha256": "642f6921aa38bd7755ec98e9d67d816d2382478239cc34116b3b6f9261ed8aa5",
+      "bytes": 1815780
+    }
+  ],
+  "primary_repository_path": "01_Humans/Indian/woman-in-traditional-sari.glb",
+  "file_format": "GLB",
+  "file_size_bytes": 1815780,
+  "sha256": "642f6921aa38bd7755ec98e9d67d816d2382478239cc34116b3b6f9261ed8aa5",
+  "geometry_validation_status": "TECHNICAL_PASS",
+  "texture_validation_status": "PASS",
+  "scale_validation_status": "REVIEW_REQUIRED",
+  "orientation_validation_status": "REVIEW_REQUIRED",
+  "geometry_fingerprint": "30925e5b6e594242b58401bc2c83ce559069bfb0af20c24aad5c7c62a2af5b0e",
+  "geometry_statistics": {
+    "mesh_count": 1,
+    "vertices": 14211,
+    "triangles": 18896,
+    "materials": 1,
+    "uv_meshes": 1,
+    "bounds_m": [
+      [
+        -0.3167579770088196,
+        -0.18852879106998444,
+        -0.9540209174156189
+      ],
+      [
+        0.32413023710250854,
+        0.18782128393650055,
+        0.9486547112464905
+      ]
+    ],
+    "dimensions_m": [
+      0.6408882141113281,
+      0.376350075006485,
+      1.9026756286621094
+    ]
+  },
+  "rigging_available": false,
+  "animation_available": false,
+  "animation_clips": [],
+  "preview_path": "Previews/Batch_002/V21-MINT-WOMAN-IN-TRADITIONAL-SARI.png",
+  "validation_report": "Validation_Reports/Batch_002/V21-MINT-WOMAN-IN-TRADITIONAL-SARI.json",
+  "github_verification_status": "PENDING_BATCH_002_REMOTE_COMMIT",
+  "production_approval_status": "NOT_APPROVED",
+  "muse_compatibility_status": "MUSE_TEST_PENDING",
+  "batch": 2,
+  "description": "Shown standing upright, this realistic woman wears a deep red sari with wide gold borders draped over one shoulder, a matching short-sleeved blouse and a gold bangle.",
+  "validation_notes": "Static AI-generated mesh. Blender import, embedded texture decode, geometry and diagnostic preview passed. Real-world scale, anatomy or architecture accuracy, functional details and close-up quality remain unapproved."
+}

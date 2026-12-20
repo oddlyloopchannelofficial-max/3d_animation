@@ -1,0 +1,64 @@
+{
+  "asset_id": "V21-MINT-INDIAN-MAN-IN-KURTA",
+  "asset_name": "Indian Man in Kurta",
+  "category": "01_Humans",
+  "subcategory": "characters",
+  "classification": "Indian",
+  "classification_evidence": "Listed in the pinned Mint India collection; cultural or landmark accuracy remains unapproved.",
+  "original_source_url": "https://mint.gg/free-3d-models/indian-man-in-kurta",
+  "original_creator": "Mint AI 3D Modeler (provider-reported)",
+  "license": "CC0-1.0",
+  "license_evidence": "https://github.com/mintdotgg/free-3d-models/blob/208079d7a393d4f6efa4050d7856588e21d88efa/README.md#license",
+  "attribution_required": false,
+  "files": [
+    {
+      "path": "01_Humans/Indian/indian-man-in-kurta.glb",
+      "sha256": "0365be22be719ddaf14fe9c299b0499eccdd2aefe497724bad394ae1a5c9fd66",
+      "bytes": 1423652
+    }
+  ],
+  "primary_repository_path": "01_Humans/Indian/indian-man-in-kurta.glb",
+  "file_format": "GLB",
+  "file_size_bytes": 1423652,
+  "sha256": "0365be22be719ddaf14fe9c299b0499eccdd2aefe497724bad394ae1a5c9fd66",
+  "geometry_validation_status": "TECHNICAL_PASS",
+  "texture_validation_status": "PASS",
+  "scale_validation_status": "REVIEW_REQUIRED",
+  "orientation_validation_status": "REVIEW_REQUIRED",
+  "geometry_fingerprint": "d7f81734b88e4e749af26e6921eaea872b57fa71193ad9221b6bea4c59cf3431",
+  "geometry_statistics": {
+    "mesh_count": 1,
+    "vertices": 13501,
+    "triangles": 19700,
+    "materials": 1,
+    "uv_meshes": 1,
+    "bounds_m": [
+      [
+        -0.34850722551345825,
+        -0.18787987530231476,
+        -0.956575870513916
+      ],
+      [
+        0.34852445125579834,
+        0.18848173320293427,
+        0.9503138065338135
+      ]
+    ],
+    "dimensions_m": [
+      0.6970316767692566,
+      0.376361608505249,
+      1.9068896770477295
+    ]
+  },
+  "rigging_available": false,
+  "animation_available": false,
+  "animation_clips": [],
+  "preview_path": "Previews/Batch_002/V21-MINT-INDIAN-MAN-IN-KURTA.png",
+  "validation_report": "Validation_Reports/Batch_002/V21-MINT-INDIAN-MAN-IN-KURTA.json",
+  "github_verification_status": "PENDING_BATCH_002_REMOTE_COMMIT",
+  "production_approval_status": "NOT_APPROVED",
+  "muse_compatibility_status": "MUSE_TEST_PENDING",
+  "batch": 2,
+  "description": "A standing man with short black hair and a mustache, dressed in a long cream kurta with a mandarin collar, white churidar-style trousers and brown leather sandals.",
+  "validation_notes": "Static AI-generated mesh. Blender import, embedded texture decode, geometry and diagnostic preview passed. Real-world scale, anatomy or architecture accuracy, functional details and close-up quality remain unapproved."
+}

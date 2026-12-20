@@ -1,0 +1,67 @@
+{
+  "asset_id": "V21-MINT-5-MARLA-HOUSE",
+  "source_path": "07_Buildings/International/5-marla-house.glb",
+  "file_readable": true,
+  "checksum_pass": true,
+  "blender_import": true,
+  "geometry_status": "TECHNICAL_PASS",
+  "texture_status": "PASS",
+  "scale_status": "REVIEW_REQUIRED",
+  "orientation_status": "REVIEW_REQUIRED",
+  "preview_status": "RENDERED",
+  "production_approval_status": "NOT_APPROVED",
+  "muse_compatibility_status": "MUSE_TEST_PENDING",
+  "actual_sha256": "7351a3e0b01dca49d4c26497406da6a8b244124cb6372e2f5c02c5921f15ea86",
+  "mesh_count": 1,
+  "vertices": 16794,
+  "triangles": 19046,
+  "materials": 1,
+  "uv_meshes": 1,
+  "textures": [
+    {
+      "name": "diffuse",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "normal",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "orm",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    }
+  ],
+  "bounds_m": [
+    [
+      -0.7664220929145813,
+      -0.8919508457183838,
+      -0.9636567234992981
+    ],
+    [
+      0.7673562169075012,
+      0.9023846387863159,
+      0.9490641951560974
+    ]
+  ],
+  "dimensions_m": [
+    1.5337783098220825,
+    1.7943354845046997,
+    1.9127209186553955
+  ],
+  "geometry_fingerprint": "9658c28c41aead2f0d66b5b3afec8494d31c3f4cfbd91d8a175b5c5c2b5af175",
+  "armatures": 0,
+  "animation_clips": [],
+  "preview_path": "Previews/Batch_002/V21-MINT-5-MARLA-HOUSE.png"
+}

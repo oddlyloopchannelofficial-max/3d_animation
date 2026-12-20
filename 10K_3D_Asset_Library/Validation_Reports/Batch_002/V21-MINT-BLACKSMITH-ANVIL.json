@@ -1,0 +1,67 @@
+{
+  "asset_id": "V21-MINT-BLACKSMITH-ANVIL",
+  "source_path": "13_Mechanical_Components/International/blacksmith-anvil.glb",
+  "file_readable": true,
+  "checksum_pass": true,
+  "blender_import": true,
+  "geometry_status": "TECHNICAL_PASS",
+  "texture_status": "PASS",
+  "scale_status": "REVIEW_REQUIRED",
+  "orientation_status": "REVIEW_REQUIRED",
+  "preview_status": "RENDERED",
+  "production_approval_status": "NOT_APPROVED",
+  "muse_compatibility_status": "MUSE_TEST_PENDING",
+  "actual_sha256": "23c64a896c2f0238e65aac668d89a2b229a5798d37dcaf9522e9f63668870e7b",
+  "mesh_count": 1,
+  "vertices": 11778,
+  "triangles": 18858,
+  "materials": 1,
+  "uv_meshes": 1,
+  "textures": [
+    {
+      "name": "diffuse",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "normal",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "orm",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    }
+  ],
+  "bounds_m": [
+    [
+      -0.40708988904953003,
+      -0.9481642842292786,
+      -0.41031885147094727
+    ],
+    [
+      0.40528732538223267,
+      0.953493058681488,
+      0.39885199069976807
+    ]
+  ],
+  "dimensions_m": [
+    0.8123772144317627,
+    1.9016573429107666,
+    0.8091708421707153
+  ],
+  "geometry_fingerprint": "ce38464592f44cfa15e787451891b4e1956e16c6b95a452f718a3866727559e5",
+  "armatures": 0,
+  "animation_clips": [],
+  "preview_path": "Previews/Batch_002/V21-MINT-BLACKSMITH-ANVIL.png"
+}

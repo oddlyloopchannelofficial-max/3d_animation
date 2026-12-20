@@ -1,0 +1,64 @@
+{
+  "asset_id": "V21-MINT-CAFE-BISTRO-TABLE",
+  "asset_name": "Cafe Bistro Table",
+  "category": "11_Furniture",
+  "subcategory": "furniture",
+  "classification": "International",
+  "classification_evidence": "General international catalog asset; no Indian classification asserted.",
+  "original_source_url": "https://mint.gg/free-3d-models/cafe-bistro-table",
+  "original_creator": "Mint AI 3D Modeler (provider-reported)",
+  "license": "CC0-1.0",
+  "license_evidence": "https://github.com/mintdotgg/free-3d-models/blob/208079d7a393d4f6efa4050d7856588e21d88efa/README.md#license",
+  "attribution_required": false,
+  "files": [
+    {
+      "path": "11_Furniture/International/cafe-bistro-table.glb",
+      "sha256": "8d2def616db472f929ce4c74220c93a77f6b62b4f26b9183e70e72726e7d6152",
+      "bytes": 1232812
+    }
+  ],
+  "primary_repository_path": "11_Furniture/International/cafe-bistro-table.glb",
+  "file_format": "GLB",
+  "file_size_bytes": 1232812,
+  "sha256": "8d2def616db472f929ce4c74220c93a77f6b62b4f26b9183e70e72726e7d6152",
+  "geometry_validation_status": "TECHNICAL_PASS",
+  "texture_validation_status": "PASS",
+  "scale_validation_status": "REVIEW_REQUIRED",
+  "orientation_validation_status": "REVIEW_REQUIRED",
+  "geometry_fingerprint": "5e1fe114d8d5307044254a1d32ce7d1412296c7df2e220e95abb5ffc11248fe7",
+  "geometry_statistics": {
+    "mesh_count": 1,
+    "vertices": 12575,
+    "triangles": 18966,
+    "materials": 1,
+    "uv_meshes": 1,
+    "bounds_m": [
+      [
+        -0.8982550501823425,
+        -0.8959685564041138,
+        -0.9592829346656799
+      ],
+      [
+        0.8978188633918762,
+        0.8969060182571411,
+        0.9468501210212708
+      ]
+    ],
+    "dimensions_m": [
+      1.7960739135742188,
+      1.7928745746612549,
+      1.9061330556869507
+    ]
+  },
+  "rigging_available": false,
+  "animation_available": false,
+  "animation_clips": [],
+  "preview_path": "Previews/Batch_002/V21-MINT-CAFE-BISTRO-TABLE.png",
+  "validation_report": "Validation_Reports/Batch_002/V21-MINT-CAFE-BISTRO-TABLE.json",
+  "github_verification_status": "PENDING_BATCH_002_REMOTE_COMMIT",
+  "production_approval_status": "NOT_APPROVED",
+  "muse_compatibility_status": "MUSE_TEST_PENDING",
+  "batch": 2,
+  "description": "Round cafe bistro table with a smooth white tabletop on a black cast-iron style pedestal.",
+  "validation_notes": "Static AI-generated mesh. Blender import, embedded texture decode, geometry and diagnostic preview passed. Real-world scale, anatomy or architecture accuracy, functional details and close-up quality remain unapproved."
+}

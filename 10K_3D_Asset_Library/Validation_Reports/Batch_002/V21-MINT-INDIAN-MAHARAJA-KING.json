@@ -1,0 +1,67 @@
+{
+  "asset_id": "V21-MINT-INDIAN-MAHARAJA-KING",
+  "source_path": "01_Humans/Indian/indian-maharaja-king.glb",
+  "file_readable": true,
+  "checksum_pass": true,
+  "blender_import": true,
+  "geometry_status": "TECHNICAL_PASS",
+  "texture_status": "PASS",
+  "scale_status": "REVIEW_REQUIRED",
+  "orientation_status": "REVIEW_REQUIRED",
+  "preview_status": "RENDERED",
+  "production_approval_status": "NOT_APPROVED",
+  "muse_compatibility_status": "MUSE_TEST_PENDING",
+  "actual_sha256": "6c9e81cf20c8d86036359a35c53a7b76dac7efb99d7fc396000bd91366ddbb72",
+  "mesh_count": 1,
+  "vertices": 13188,
+  "triangles": 19310,
+  "materials": 1,
+  "uv_meshes": 1,
+  "textures": [
+    {
+      "name": "diffuse",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "normal",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "orm",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    }
+  ],
+  "bounds_m": [
+    [
+      -0.3960319757461548,
+      -0.2525063157081604,
+      -0.9495073556900024
+    ],
+    [
+      0.39626795053482056,
+      0.2512039542198181,
+      0.9541605710983276
+    ]
+  ],
+  "dimensions_m": [
+    0.7922999262809753,
+    0.5037102699279785,
+    1.90366792678833
+  ],
+  "geometry_fingerprint": "89a93d4f0e76edcdc3b3dba8f54cf984b677e9e976f210f943adebeed455e158",
+  "armatures": 0,
+  "animation_clips": [],
+  "preview_path": "Previews/Batch_002/V21-MINT-INDIAN-MAHARAJA-KING.png"
+}

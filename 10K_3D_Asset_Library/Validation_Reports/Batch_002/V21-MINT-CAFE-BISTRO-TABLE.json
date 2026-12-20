@@ -1,0 +1,67 @@
+{
+  "asset_id": "V21-MINT-CAFE-BISTRO-TABLE",
+  "source_path": "11_Furniture/International/cafe-bistro-table.glb",
+  "file_readable": true,
+  "checksum_pass": true,
+  "blender_import": true,
+  "geometry_status": "TECHNICAL_PASS",
+  "texture_status": "PASS",
+  "scale_status": "REVIEW_REQUIRED",
+  "orientation_status": "REVIEW_REQUIRED",
+  "preview_status": "RENDERED",
+  "production_approval_status": "NOT_APPROVED",
+  "muse_compatibility_status": "MUSE_TEST_PENDING",
+  "actual_sha256": "8d2def616db472f929ce4c74220c93a77f6b62b4f26b9183e70e72726e7d6152",
+  "mesh_count": 1,
+  "vertices": 12575,
+  "triangles": 18966,
+  "materials": 1,
+  "uv_meshes": 1,
+  "textures": [
+    {
+      "name": "diffuse",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "normal",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "orm",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    }
+  ],
+  "bounds_m": [
+    [
+      -0.8982550501823425,
+      -0.8959685564041138,
+      -0.9592829346656799
+    ],
+    [
+      0.8978188633918762,
+      0.8969060182571411,
+      0.9468501210212708
+    ]
+  ],
+  "dimensions_m": [
+    1.7960739135742188,
+    1.7928745746612549,
+    1.9061330556869507
+  ],
+  "geometry_fingerprint": "5e1fe114d8d5307044254a1d32ce7d1412296c7df2e220e95abb5ffc11248fe7",
+  "armatures": 0,
+  "animation_clips": [],
+  "preview_path": "Previews/Batch_002/V21-MINT-CAFE-BISTRO-TABLE.png"
+}

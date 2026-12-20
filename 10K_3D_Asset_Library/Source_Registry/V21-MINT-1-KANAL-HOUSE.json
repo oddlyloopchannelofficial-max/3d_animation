@@ -1,0 +1,64 @@
+{
+  "asset_id": "V21-MINT-1-KANAL-HOUSE",
+  "asset_name": "1 Kanal House",
+  "category": "07_Buildings",
+  "subcategory": "buildings",
+  "classification": "International",
+  "classification_evidence": "General international catalog asset; no Indian classification asserted.",
+  "original_source_url": "https://mint.gg/free-3d-models/1-kanal-house",
+  "original_creator": "Mint AI 3D Modeler (provider-reported)",
+  "license": "CC0-1.0",
+  "license_evidence": "https://github.com/mintdotgg/free-3d-models/blob/208079d7a393d4f6efa4050d7856588e21d88efa/README.md#license",
+  "attribution_required": false,
+  "files": [
+    {
+      "path": "07_Buildings/International/1-kanal-house.glb",
+      "sha256": "6269813bca4953fd16aed34b42516be27ed0076bb1e90146ab54f4bcbc8037db",
+      "bytes": 3018400
+    }
+  ],
+  "primary_repository_path": "07_Buildings/International/1-kanal-house.glb",
+  "file_format": "GLB",
+  "file_size_bytes": 3018400,
+  "sha256": "6269813bca4953fd16aed34b42516be27ed0076bb1e90146ab54f4bcbc8037db",
+  "geometry_validation_status": "TECHNICAL_PASS",
+  "texture_validation_status": "PASS",
+  "scale_validation_status": "REVIEW_REQUIRED",
+  "orientation_validation_status": "REVIEW_REQUIRED",
+  "geometry_fingerprint": "5a827e8ed91286956f09b7452ea039784a8ceb96689ba5136d4bf9cfe6cf0bb7",
+  "geometry_statistics": {
+    "mesh_count": 1,
+    "vertices": 16887,
+    "triangles": 19370,
+    "materials": 1,
+    "uv_meshes": 1,
+    "bounds_m": [
+      [
+        -0.9428173303604126,
+        -0.9587723612785339,
+        -0.6023478507995605
+      ],
+      [
+        0.9441648721694946,
+        0.952658474445343,
+        0.613038182258606
+      ]
+    ],
+    "dimensions_m": [
+      1.8869822025299072,
+      1.911430835723877,
+      1.2153860330581665
+    ]
+  },
+  "rigging_available": false,
+  "animation_available": false,
+  "animation_clips": [],
+  "preview_path": "Previews/Batch_002/V21-MINT-1-KANAL-HOUSE.png",
+  "validation_report": "Validation_Reports/Batch_002/V21-MINT-1-KANAL-HOUSE.json",
+  "github_verification_status": "PENDING_BATCH_002_REMOTE_COMMIT",
+  "production_approval_status": "NOT_APPROVED",
+  "muse_compatibility_status": "MUSE_TEST_PENDING",
+  "batch": 2,
+  "description": "Modern two-story house with white walls, dark overhanging canopies, and wood-toned accent panels around the windows.",
+  "validation_notes": "Static AI-generated mesh. Blender import, embedded texture decode, geometry and diagnostic preview passed. Real-world scale, anatomy or architecture accuracy, functional details and close-up quality remain unapproved."
+}

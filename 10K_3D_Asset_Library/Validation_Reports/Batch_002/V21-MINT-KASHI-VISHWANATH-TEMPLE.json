@@ -1,0 +1,67 @@
+{
+  "asset_id": "V21-MINT-KASHI-VISHWANATH-TEMPLE",
+  "source_path": "07_Buildings/Indian/kashi-vishwanath-temple.glb",
+  "file_readable": true,
+  "checksum_pass": true,
+  "blender_import": true,
+  "geometry_status": "TECHNICAL_PASS",
+  "texture_status": "PASS",
+  "scale_status": "REVIEW_REQUIRED",
+  "orientation_status": "REVIEW_REQUIRED",
+  "preview_status": "RENDERED",
+  "production_approval_status": "NOT_APPROVED",
+  "muse_compatibility_status": "MUSE_TEST_PENDING",
+  "actual_sha256": "fda7c19f0410373302b955be411978665aae6036bec60ba0fc9a082907a6fe62",
+  "mesh_count": 1,
+  "vertices": 20938,
+  "triangles": 19068,
+  "materials": 1,
+  "uv_meshes": 1,
+  "textures": [
+    {
+      "name": "diffuse",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "normal",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "orm",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    }
+  ],
+  "bounds_m": [
+    [
+      -0.6256294846534729,
+      -0.699941873550415,
+      -0.9445379972457886
+    ],
+    [
+      0.6282431483268738,
+      0.6910221576690674,
+      0.9441277980804443
+    ]
+  ],
+  "dimensions_m": [
+    1.2538726329803467,
+    1.3909640312194824,
+    1.888665795326233
+  ],
+  "geometry_fingerprint": "4731bb14da68b3f03c8e6f61bbd49efccf929035474ef02f17bbd0e7fbbb5420",
+  "armatures": 0,
+  "animation_clips": [],
+  "preview_path": "Previews/Batch_002/V21-MINT-KASHI-VISHWANATH-TEMPLE.png"
+}

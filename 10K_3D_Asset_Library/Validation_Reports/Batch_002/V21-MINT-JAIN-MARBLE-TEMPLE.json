@@ -1,0 +1,67 @@
+{
+  "asset_id": "V21-MINT-JAIN-MARBLE-TEMPLE",
+  "source_path": "07_Buildings/Indian/jain-marble-temple.glb",
+  "file_readable": true,
+  "checksum_pass": true,
+  "blender_import": true,
+  "geometry_status": "TECHNICAL_PASS",
+  "texture_status": "PASS",
+  "scale_status": "REVIEW_REQUIRED",
+  "orientation_status": "REVIEW_REQUIRED",
+  "preview_status": "RENDERED",
+  "production_approval_status": "NOT_APPROVED",
+  "muse_compatibility_status": "MUSE_TEST_PENDING",
+  "actual_sha256": "9e14c3fc507321b425b035045e18dbcb20355ddc6b5d4bcc43bba542ced5de99",
+  "mesh_count": 1,
+  "vertices": 26861,
+  "triangles": 19532,
+  "materials": 1,
+  "uv_meshes": 1,
+  "textures": [
+    {
+      "name": "diffuse",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "normal",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "orm",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    }
+  ],
+  "bounds_m": [
+    [
+      -0.8452727794647217,
+      -0.8309885859489441,
+      -0.9392591714859009
+    ],
+    [
+      0.8397464752197266,
+      0.8320042490959167,
+      0.940935492515564
+    ]
+  ],
+  "dimensions_m": [
+    1.6850192546844482,
+    1.6629928350448608,
+    1.8801946640014648
+  ],
+  "geometry_fingerprint": "c5794eb4c9aa0c01dc5b1f64f185c9813c5a8b5d6db87b10c34f343793167283",
+  "armatures": 0,
+  "animation_clips": [],
+  "preview_path": "Previews/Batch_002/V21-MINT-JAIN-MARBLE-TEMPLE.png"
+}

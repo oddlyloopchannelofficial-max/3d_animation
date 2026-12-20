@@ -1,0 +1,64 @@
+{
+  "asset_id": "V21-MINT-INDIAN-CITY-STREET-DIORAMA",
+  "asset_name": "Indian City Street Diorama",
+  "category": "12_Everyday_Objects",
+  "subcategory": "street-props",
+  "classification": "Indian",
+  "classification_evidence": "Listed in the pinned Mint India collection; cultural or landmark accuracy remains unapproved.",
+  "original_source_url": "https://mint.gg/free-3d-models/indian-city-street-diorama",
+  "original_creator": "Mint AI 3D Modeler (provider-reported)",
+  "license": "CC0-1.0",
+  "license_evidence": "https://github.com/mintdotgg/free-3d-models/blob/208079d7a393d4f6efa4050d7856588e21d88efa/README.md#license",
+  "attribution_required": false,
+  "files": [
+    {
+      "path": "12_Everyday_Objects/Indian/indian-city-street-diorama.glb",
+      "sha256": "ee7993dd9bbc0e97c7bc63dd5d63cb6d08617a99f1218ab8e0434ada61e01169",
+      "bytes": 2713372
+    }
+  ],
+  "primary_repository_path": "12_Everyday_Objects/Indian/indian-city-street-diorama.glb",
+  "file_format": "GLB",
+  "file_size_bytes": 2713372,
+  "sha256": "ee7993dd9bbc0e97c7bc63dd5d63cb6d08617a99f1218ab8e0434ada61e01169",
+  "geometry_validation_status": "TECHNICAL_PASS",
+  "texture_validation_status": "PASS",
+  "scale_validation_status": "REVIEW_REQUIRED",
+  "orientation_validation_status": "REVIEW_REQUIRED",
+  "geometry_fingerprint": "43ac34fc3e1abfdc3eb88e31e0b3cd32bcc295b98780cdf30a63c5e1e5162579",
+  "geometry_statistics": {
+    "mesh_count": 1,
+    "vertices": 22676,
+    "triangles": 19292,
+    "materials": 1,
+    "uv_meshes": 1,
+    "bounds_m": [
+      [
+        -0.9413284659385681,
+        -0.8459075689315796,
+        -0.7815154194831848
+      ],
+      [
+        0.9417350888252258,
+        0.84852135181427,
+        0.7936987280845642
+      ]
+    ],
+    "dimensions_m": [
+      1.883063554763794,
+      1.6944289207458496,
+      1.575214147567749
+    ]
+  },
+  "rigging_available": false,
+  "animation_available": false,
+  "animation_clips": [],
+  "preview_path": "Previews/Batch_002/V21-MINT-INDIAN-CITY-STREET-DIORAMA.png",
+  "validation_report": "Validation_Reports/Batch_002/V21-MINT-INDIAN-CITY-STREET-DIORAMA.json",
+  "github_verification_status": "PENDING_BATCH_002_REMOTE_COMMIT",
+  "production_approval_status": "NOT_APPROVED",
+  "muse_compatibility_status": "MUSE_TEST_PENDING",
+  "batch": 2,
+  "description": "A small street diorama on a gray square base, with a row of three narrow buildings painted in bright pink, teal and lime green.",
+  "validation_notes": "Static AI-generated mesh. Blender import, embedded texture decode, geometry and diagnostic preview passed. Real-world scale, anatomy or architecture accuracy, functional details and close-up quality remain unapproved."
+}

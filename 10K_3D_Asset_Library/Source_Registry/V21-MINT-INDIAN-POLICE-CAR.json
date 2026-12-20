@@ -1,0 +1,64 @@
+{
+  "asset_id": "V21-MINT-INDIAN-POLICE-CAR",
+  "asset_name": "Indian Police Car",
+  "category": "10_Vehicles",
+  "subcategory": "cars",
+  "classification": "Indian",
+  "classification_evidence": "Listed in the pinned Mint India collection; cultural or landmark accuracy remains unapproved.",
+  "original_source_url": "https://mint.gg/free-3d-models/indian-police-car",
+  "original_creator": "Mint AI 3D Modeler (provider-reported)",
+  "license": "CC0-1.0",
+  "license_evidence": "https://github.com/mintdotgg/free-3d-models/blob/208079d7a393d4f6efa4050d7856588e21d88efa/README.md#license",
+  "attribution_required": false,
+  "files": [
+    {
+      "path": "10_Vehicles/Indian/indian-police-car.glb",
+      "sha256": "e71a903579fe3236824911961b1afa9da5a0dc31acc64def04c111adf1c357ac",
+      "bytes": 1910148
+    }
+  ],
+  "primary_repository_path": "10_Vehicles/Indian/indian-police-car.glb",
+  "file_format": "GLB",
+  "file_size_bytes": 1910148,
+  "sha256": "e71a903579fe3236824911961b1afa9da5a0dc31acc64def04c111adf1c357ac",
+  "geometry_validation_status": "TECHNICAL_PASS",
+  "texture_validation_status": "PASS",
+  "scale_validation_status": "REVIEW_REQUIRED",
+  "orientation_validation_status": "REVIEW_REQUIRED",
+  "geometry_fingerprint": "6b6a8d449e825fca04caf48c6b092e798c07af474d4fe388c044484ddb4e043e",
+  "geometry_statistics": {
+    "mesh_count": 1,
+    "vertices": 18314,
+    "triangles": 19846,
+    "materials": 1,
+    "uv_meshes": 1,
+    "bounds_m": [
+      [
+        -0.48417240381240845,
+        -0.9480357766151428,
+        -0.44896137714385986
+      ],
+      [
+        0.48425185680389404,
+        0.9468091130256653,
+        0.43651825189590454
+      ]
+    ],
+    "dimensions_m": [
+      0.9684242606163025,
+      1.894844889640808,
+      0.8854796290397644
+    ]
+  },
+  "rigging_available": false,
+  "animation_available": false,
+  "animation_clips": [],
+  "preview_path": "Previews/Batch_002/V21-MINT-INDIAN-POLICE-CAR.png",
+  "validation_report": "Validation_Reports/Batch_002/V21-MINT-INDIAN-POLICE-CAR.json",
+  "github_verification_status": "PENDING_BATCH_002_REMOTE_COMMIT",
+  "production_approval_status": "NOT_APPROVED",
+  "muse_compatibility_status": "MUSE_TEST_PENDING",
+  "batch": 2,
+  "description": "White SUV police car with a front bull bar, a roof light bar with blue and red sections, dark tinted windows, black wheels and a blue and red stripe along the side.",
+  "validation_notes": "Static AI-generated mesh. Blender import, embedded texture decode, geometry and diagnostic preview passed. Real-world scale, anatomy or architecture accuracy, functional details and close-up quality remain unapproved."
+}

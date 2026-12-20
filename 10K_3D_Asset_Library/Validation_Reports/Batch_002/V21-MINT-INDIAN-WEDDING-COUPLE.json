@@ -1,0 +1,67 @@
+{
+  "asset_id": "V21-MINT-INDIAN-WEDDING-COUPLE",
+  "source_path": "01_Humans/Indian/indian-wedding-couple.glb",
+  "file_readable": true,
+  "checksum_pass": true,
+  "blender_import": true,
+  "geometry_status": "TECHNICAL_PASS",
+  "texture_status": "PASS",
+  "scale_status": "REVIEW_REQUIRED",
+  "orientation_status": "REVIEW_REQUIRED",
+  "preview_status": "RENDERED",
+  "production_approval_status": "NOT_APPROVED",
+  "muse_compatibility_status": "MUSE_TEST_PENDING",
+  "actual_sha256": "4ed7614d77806ca36b61514c92917f1f2133a0a144954078fad98fad86f0e543",
+  "mesh_count": 1,
+  "vertices": 15653,
+  "triangles": 19818,
+  "materials": 1,
+  "uv_meshes": 1,
+  "textures": [
+    {
+      "name": "diffuse",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "normal",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "orm",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    }
+  ],
+  "bounds_m": [
+    [
+      -0.6476248502731323,
+      -0.3449583649635315,
+      -0.9554108381271362
+    ],
+    [
+      0.6423963308334351,
+      0.34087318181991577,
+      0.9590590000152588
+    ]
+  ],
+  "dimensions_m": [
+    1.2900211811065674,
+    0.6858315467834473,
+    1.914469838142395
+  ],
+  "geometry_fingerprint": "7878024c2ac961ba94670cf79094f1fb562b25bcef78e7bf2629778e11644fc5",
+  "armatures": 0,
+  "animation_clips": [],
+  "preview_path": "Previews/Batch_002/V21-MINT-INDIAN-WEDDING-COUPLE.png"
+}

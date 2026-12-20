@@ -1,0 +1,67 @@
+{
+  "asset_id": "V21-MINT-INDIAN-POOJA-ROOM-INTERIOR",
+  "source_path": "07_Buildings/Indian/indian-pooja-room-interior.glb",
+  "file_readable": true,
+  "checksum_pass": true,
+  "blender_import": true,
+  "geometry_status": "TECHNICAL_PASS",
+  "texture_status": "PASS",
+  "scale_status": "REVIEW_REQUIRED",
+  "orientation_status": "REVIEW_REQUIRED",
+  "preview_status": "RENDERED",
+  "production_approval_status": "NOT_APPROVED",
+  "muse_compatibility_status": "MUSE_TEST_PENDING",
+  "actual_sha256": "3ca1399e10c1350c6719d8bdc72e3a2f627c9b908b506fe1c265a12a2d788803",
+  "mesh_count": 1,
+  "vertices": 19081,
+  "triangles": 19350,
+  "materials": 1,
+  "uv_meshes": 1,
+  "textures": [
+    {
+      "name": "diffuse",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "normal",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "orm",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    }
+  ],
+  "bounds_m": [
+    [
+      -0.7481330037117004,
+      -0.3135306239128113,
+      -0.9483760595321655
+    ],
+    [
+      0.5489163994789124,
+      0.31530940532684326,
+      0.8580962419509888
+    ]
+  ],
+  "dimensions_m": [
+    1.2970494031906128,
+    0.6288400292396545,
+    1.8064723014831543
+  ],
+  "geometry_fingerprint": "4f525fc2176f2c075d40f4ea9abcc2418b2190823d27c0e9126c5068877104b3",
+  "armatures": 0,
+  "animation_clips": [],
+  "preview_path": "Previews/Batch_002/V21-MINT-INDIAN-POOJA-ROOM-INTERIOR.png"
+}

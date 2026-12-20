@@ -1,0 +1,67 @@
+{
+  "asset_id": "V21-MINT-INDIAN-SADHU-HOLY-MAN",
+  "source_path": "01_Humans/Indian/indian-sadhu-holy-man.glb",
+  "file_readable": true,
+  "checksum_pass": true,
+  "blender_import": true,
+  "geometry_status": "TECHNICAL_PASS",
+  "texture_status": "PASS",
+  "scale_status": "REVIEW_REQUIRED",
+  "orientation_status": "REVIEW_REQUIRED",
+  "preview_status": "RENDERED",
+  "production_approval_status": "NOT_APPROVED",
+  "muse_compatibility_status": "MUSE_TEST_PENDING",
+  "actual_sha256": "a634918637f02335c5a907cbea37d53862fe94df9f4f24801ed59611881c8e8e",
+  "mesh_count": 1,
+  "vertices": 13698,
+  "triangles": 19202,
+  "materials": 1,
+  "uv_meshes": 1,
+  "textures": [
+    {
+      "name": "diffuse",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "normal",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "orm",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    }
+  ],
+  "bounds_m": [
+    [
+      -0.4243781566619873,
+      -0.33337271213531494,
+      -0.9430272579193115
+    ],
+    [
+      0.41966915130615234,
+      0.3346661925315857,
+      0.9566497802734375
+    ]
+  ],
+  "dimensions_m": [
+    0.8440473079681396,
+    0.6680389046669006,
+    1.899677038192749
+  ],
+  "geometry_fingerprint": "81fda3eec9e5ccc9be3b171bdd3087d861c58a936952411f5744cb37a1dda434",
+  "armatures": 0,
+  "animation_clips": [],
+  "preview_path": "Previews/Batch_002/V21-MINT-INDIAN-SADHU-HOLY-MAN.png"
+}

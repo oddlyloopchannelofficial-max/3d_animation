@@ -1,0 +1,67 @@
+{
+  "asset_id": "V21-MINT-REALISTIC-YOUNG-INDIAN-WOMAN",
+  "source_path": "01_Humans/Indian/realistic-young-indian-woman.glb",
+  "file_readable": true,
+  "checksum_pass": true,
+  "blender_import": true,
+  "geometry_status": "TECHNICAL_PASS",
+  "texture_status": "PASS",
+  "scale_status": "REVIEW_REQUIRED",
+  "orientation_status": "REVIEW_REQUIRED",
+  "preview_status": "RENDERED",
+  "production_approval_status": "NOT_APPROVED",
+  "muse_compatibility_status": "MUSE_TEST_PENDING",
+  "actual_sha256": "81ffd14852ba5aa9b86ed8e12b11929e2cf5c99b02be6c99a3df9363e5cb5e66",
+  "mesh_count": 1,
+  "vertices": 13637,
+  "triangles": 19320,
+  "materials": 1,
+  "uv_meshes": 1,
+  "textures": [
+    {
+      "name": "diffuse",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "normal",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "orm",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    }
+  ],
+  "bounds_m": [
+    [
+      -0.3269039988517761,
+      -0.19000104069709778,
+      -0.9478700160980225
+    ],
+    [
+      0.3290005922317505,
+      0.19232529401779175,
+      0.9535200595855713
+    ]
+  ],
+  "dimensions_m": [
+    0.6559045910835266,
+    0.3823263347148895,
+    1.9013900756835938
+  ],
+  "geometry_fingerprint": "9dffa0aac474b3de060574a5e3437de321da5a66f6badff19c314c1ebb955461",
+  "armatures": 0,
+  "animation_clips": [],
+  "preview_path": "Previews/Batch_002/V21-MINT-REALISTIC-YOUNG-INDIAN-WOMAN.png"
+}

@@ -1,0 +1,64 @@
+{
+  "asset_id": "V21-MINT-BARREL-CHAIR",
+  "asset_name": "Barrel Chair",
+  "category": "11_Furniture",
+  "subcategory": "furniture",
+  "classification": "International",
+  "classification_evidence": "General international catalog asset; no Indian classification asserted.",
+  "original_source_url": "https://mint.gg/free-3d-models/barrel-chair",
+  "original_creator": "Mint AI 3D Modeler (provider-reported)",
+  "license": "CC0-1.0",
+  "license_evidence": "https://github.com/mintdotgg/free-3d-models/blob/208079d7a393d4f6efa4050d7856588e21d88efa/README.md#license",
+  "attribution_required": false,
+  "files": [
+    {
+      "path": "11_Furniture/International/barrel-chair.glb",
+      "sha256": "3b4bd3af815525c730e01bd5b89ec71e511a124a10ac10f9b9b3eacf8ba80a6a",
+      "bytes": 1537668
+    }
+  ],
+  "primary_repository_path": "11_Furniture/International/barrel-chair.glb",
+  "file_format": "GLB",
+  "file_size_bytes": 1537668,
+  "sha256": "3b4bd3af815525c730e01bd5b89ec71e511a124a10ac10f9b9b3eacf8ba80a6a",
+  "geometry_validation_status": "TECHNICAL_PASS",
+  "texture_validation_status": "PASS",
+  "scale_validation_status": "REVIEW_REQUIRED",
+  "orientation_validation_status": "REVIEW_REQUIRED",
+  "geometry_fingerprint": "5f7fa6243a28080cbc3feb311625b804d3d0dd31a7d14e15b7ee834e777930fd",
+  "geometry_statistics": {
+    "mesh_count": 1,
+    "vertices": 12343,
+    "triangles": 18578,
+    "materials": 1,
+    "uv_meshes": 1,
+    "bounds_m": [
+      [
+        -0.9063743948936462,
+        -0.915563702583313,
+        -0.9590812921524048
+      ],
+      [
+        0.907370388507843,
+        0.9167999029159546,
+        0.9489656686782837
+      ]
+    ],
+    "dimensions_m": [
+      1.8137447834014893,
+      1.8323636054992676,
+      1.9080469608306885
+    ]
+  },
+  "rigging_available": false,
+  "animation_available": false,
+  "animation_clips": [],
+  "preview_path": "Previews/Batch_002/V21-MINT-BARREL-CHAIR.png",
+  "validation_report": "Validation_Reports/Batch_002/V21-MINT-BARREL-CHAIR.json",
+  "github_verification_status": "PENDING_BATCH_002_REMOTE_COMMIT",
+  "production_approval_status": "NOT_APPROVED",
+  "muse_compatibility_status": "MUSE_TEST_PENDING",
+  "batch": 2,
+  "description": "A rounded barrel-style armchair upholstered in cream white fabric, with a curved high back that wraps around a thick round seat cushion.",
+  "validation_notes": "Static AI-generated mesh. Blender import, embedded texture decode, geometry and diagnostic preview passed. Real-world scale, anatomy or architecture accuracy, functional details and close-up quality remain unapproved."
+}

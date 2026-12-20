@@ -1,0 +1,67 @@
+{
+  "asset_id": "V21-MINT-AJANTA-CAVE-TEMPLE",
+  "source_path": "07_Buildings/Indian/ajanta-cave-temple.glb",
+  "file_readable": true,
+  "checksum_pass": true,
+  "blender_import": true,
+  "geometry_status": "TECHNICAL_PASS",
+  "texture_status": "PASS",
+  "scale_status": "REVIEW_REQUIRED",
+  "orientation_status": "REVIEW_REQUIRED",
+  "preview_status": "RENDERED",
+  "production_approval_status": "NOT_APPROVED",
+  "muse_compatibility_status": "MUSE_TEST_PENDING",
+  "actual_sha256": "a36027790c5784f8c088d3251926cc0b5da1705b6e6384f2853b25814c98db7e",
+  "mesh_count": 1,
+  "vertices": 16379,
+  "triangles": 19854,
+  "materials": 1,
+  "uv_meshes": 1,
+  "textures": [
+    {
+      "name": "diffuse",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "normal",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "orm",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    }
+  ],
+  "bounds_m": [
+    [
+      -0.8573019504547119,
+      -0.7525461912155151,
+      -0.9548532962799072
+    ],
+    [
+      0.8560569286346436,
+      0.7697880268096924,
+      0.9495301246643066
+    ]
+  ],
+  "dimensions_m": [
+    1.7133588790893555,
+    1.5223342180252075,
+    1.9043834209442139
+  ],
+  "geometry_fingerprint": "36017b64bbb82dfd7622c5b6af4921a9d90a7aa1b803f22afe28650ae81c8fa3",
+  "armatures": 0,
+  "animation_clips": [],
+  "preview_path": "Previews/Batch_002/V21-MINT-AJANTA-CAVE-TEMPLE.png"
+}

@@ -1,0 +1,64 @@
+{
+  "asset_id": "V21-MINT-INDIAN-MAN-IN-NAMASTE-POSE",
+  "asset_name": "Indian Man in Namaste Pose",
+  "category": "01_Humans",
+  "subcategory": "characters",
+  "classification": "Indian",
+  "classification_evidence": "Listed in the pinned Mint India collection; cultural or landmark accuracy remains unapproved.",
+  "original_source_url": "https://mint.gg/free-3d-models/indian-man-in-namaste-pose",
+  "original_creator": "Mint AI 3D Modeler (provider-reported)",
+  "license": "CC0-1.0",
+  "license_evidence": "https://github.com/mintdotgg/free-3d-models/blob/208079d7a393d4f6efa4050d7856588e21d88efa/README.md#license",
+  "attribution_required": false,
+  "files": [
+    {
+      "path": "01_Humans/Indian/indian-man-in-namaste-pose.glb",
+      "sha256": "940aa9010adf9f4bdf36acb0fda1f069942cc89926704b8300f0635be323f0a9",
+      "bytes": 1617928
+    }
+  ],
+  "primary_repository_path": "01_Humans/Indian/indian-man-in-namaste-pose.glb",
+  "file_format": "GLB",
+  "file_size_bytes": 1617928,
+  "sha256": "940aa9010adf9f4bdf36acb0fda1f069942cc89926704b8300f0635be323f0a9",
+  "geometry_validation_status": "TECHNICAL_PASS",
+  "texture_validation_status": "PASS",
+  "scale_validation_status": "REVIEW_REQUIRED",
+  "orientation_validation_status": "REVIEW_REQUIRED",
+  "geometry_fingerprint": "d774aa75667cf0e0eb19c55c2a804c3fd845372f05b4efd1e121d8eb8801bbf3",
+  "geometry_statistics": {
+    "mesh_count": 1,
+    "vertices": 14490,
+    "triangles": 19652,
+    "materials": 1,
+    "uv_meshes": 1,
+    "bounds_m": [
+      [
+        -0.33832427859306335,
+        -0.2582746744155884,
+        -0.9580132961273193
+      ],
+      [
+        0.3378232419490814,
+        0.26443326473236084,
+        0.9557329416275024
+      ]
+    ],
+    "dimensions_m": [
+      0.6761475205421448,
+      0.5227079391479492,
+      1.9137462377548218
+    ]
+  },
+  "rigging_available": false,
+  "animation_available": false,
+  "animation_clips": [],
+  "preview_path": "Previews/Batch_002/V21-MINT-INDIAN-MAN-IN-NAMASTE-POSE.png",
+  "validation_report": "Validation_Reports/Batch_002/V21-MINT-INDIAN-MAN-IN-NAMASTE-POSE.json",
+  "github_verification_status": "PENDING_BATCH_002_REMOTE_COMMIT",
+  "production_approval_status": "NOT_APPROVED",
+  "muse_compatibility_status": "MUSE_TEST_PENDING",
+  "batch": 2,
+  "description": "Realistic standing man with gray hair and glasses, hands pressed together in a namaste greeting.",
+  "validation_notes": "Static AI-generated mesh. Blender import, embedded texture decode, geometry and diagnostic preview passed. Real-world scale, anatomy or architecture accuracy, functional details and close-up quality remain unapproved."
+}

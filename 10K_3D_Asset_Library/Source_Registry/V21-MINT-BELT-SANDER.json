@@ -1,0 +1,64 @@
+{
+  "asset_id": "V21-MINT-BELT-SANDER",
+  "asset_name": "Belt Sander",
+  "category": "13_Mechanical_Components",
+  "subcategory": "tools",
+  "classification": "International",
+  "classification_evidence": "General international catalog asset; no Indian classification asserted.",
+  "original_source_url": "https://mint.gg/free-3d-models/belt-sander",
+  "original_creator": "Mint AI 3D Modeler (provider-reported)",
+  "license": "CC0-1.0",
+  "license_evidence": "https://github.com/mintdotgg/free-3d-models/blob/208079d7a393d4f6efa4050d7856588e21d88efa/README.md#license",
+  "attribution_required": false,
+  "files": [
+    {
+      "path": "13_Mechanical_Components/International/belt-sander.glb",
+      "sha256": "200135e69acaf43e04d4ba93fef863c09de4facd3a09279b44a4698677d505f8",
+      "bytes": 1550192
+    }
+  ],
+  "primary_repository_path": "13_Mechanical_Components/International/belt-sander.glb",
+  "file_format": "GLB",
+  "file_size_bytes": 1550192,
+  "sha256": "200135e69acaf43e04d4ba93fef863c09de4facd3a09279b44a4698677d505f8",
+  "geometry_validation_status": "TECHNICAL_PASS",
+  "texture_validation_status": "PASS",
+  "scale_validation_status": "REVIEW_REQUIRED",
+  "orientation_validation_status": "REVIEW_REQUIRED",
+  "geometry_fingerprint": "e590854bbe12eb62f261bfc0d53a173a631f26a69539de875867899c9339e5f2",
+  "geometry_statistics": {
+    "mesh_count": 1,
+    "vertices": 14773,
+    "triangles": 18588,
+    "materials": 1,
+    "uv_meshes": 1,
+    "bounds_m": [
+      [
+        -0.3883557617664337,
+        -0.9605906009674072,
+        -0.6629830598831177
+      ],
+      [
+        0.38805463910102844,
+        0.9539459943771362,
+        0.6577209234237671
+      ]
+    ],
+    "dimensions_m": [
+      0.7764104008674622,
+      1.9145365953445435,
+      1.3207039833068848
+    ]
+  },
+  "rigging_available": false,
+  "animation_available": false,
+  "animation_clips": [],
+  "preview_path": "Previews/Batch_002/V21-MINT-BELT-SANDER.png",
+  "validation_report": "Validation_Reports/Batch_002/V21-MINT-BELT-SANDER.json",
+  "github_verification_status": "PENDING_BATCH_002_REMOTE_COMMIT",
+  "production_approval_status": "NOT_APPROVED",
+  "muse_compatibility_status": "MUSE_TEST_PENDING",
+  "batch": 2,
+  "description": "Handheld belt sander with a matte green housing, a black rubberized top handle and a round black front knob.",
+  "validation_notes": "Static AI-generated mesh. Blender import, embedded texture decode, geometry and diagnostic preview passed. Real-world scale, anatomy or architecture accuracy, functional details and close-up quality remain unapproved."
+}

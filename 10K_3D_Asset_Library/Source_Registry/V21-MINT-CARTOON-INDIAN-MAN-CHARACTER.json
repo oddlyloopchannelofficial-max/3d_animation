@@ -1,0 +1,64 @@
+{
+  "asset_id": "V21-MINT-CARTOON-INDIAN-MAN-CHARACTER",
+  "asset_name": "Cartoon Indian Man Character",
+  "category": "01_Humans",
+  "subcategory": "characters",
+  "classification": "Indian",
+  "classification_evidence": "Listed in the pinned Mint India collection; cultural or landmark accuracy remains unapproved.",
+  "original_source_url": "https://mint.gg/free-3d-models/cartoon-indian-man-character",
+  "original_creator": "Mint AI 3D Modeler (provider-reported)",
+  "license": "CC0-1.0",
+  "license_evidence": "https://github.com/mintdotgg/free-3d-models/blob/208079d7a393d4f6efa4050d7856588e21d88efa/README.md#license",
+  "attribution_required": false,
+  "files": [
+    {
+      "path": "01_Humans/Indian/cartoon-indian-man-character.glb",
+      "sha256": "9ec10174e16600dbcb89cb0ca0385347c51a200830f9c94bbafb16e1acaf41d8",
+      "bytes": 1443796
+    }
+  ],
+  "primary_repository_path": "01_Humans/Indian/cartoon-indian-man-character.glb",
+  "file_format": "GLB",
+  "file_size_bytes": 1443796,
+  "sha256": "9ec10174e16600dbcb89cb0ca0385347c51a200830f9c94bbafb16e1acaf41d8",
+  "geometry_validation_status": "TECHNICAL_PASS",
+  "texture_validation_status": "PASS",
+  "scale_validation_status": "REVIEW_REQUIRED",
+  "orientation_validation_status": "REVIEW_REQUIRED",
+  "geometry_fingerprint": "e4b62c8153190ebc7eddfa029206dea3b5ab96468fb6b8be615958e95c224fc3",
+  "geometry_statistics": {
+    "mesh_count": 1,
+    "vertices": 13675,
+    "triangles": 19134,
+    "materials": 1,
+    "uv_meshes": 1,
+    "bounds_m": [
+      [
+        -0.3467389941215515,
+        -0.3488866686820984,
+        -0.956483006477356
+      ],
+      [
+        0.34403038024902344,
+        0.33797669410705566,
+        0.9467411041259766
+      ]
+    ],
+    "dimensions_m": [
+      0.690769374370575,
+      0.686863362789154,
+      1.9032241106033325
+    ]
+  },
+  "rigging_available": false,
+  "animation_available": false,
+  "animation_clips": [],
+  "preview_path": "Previews/Batch_002/V21-MINT-CARTOON-INDIAN-MAN-CHARACTER.png",
+  "validation_report": "Validation_Reports/Batch_002/V21-MINT-CARTOON-INDIAN-MAN-CHARACTER.json",
+  "github_verification_status": "PENDING_BATCH_002_REMOTE_COMMIT",
+  "production_approval_status": "NOT_APPROVED",
+  "muse_compatibility_status": "MUSE_TEST_PENDING",
+  "batch": 2,
+  "description": "A stylized cartoon man with oversized head, black swept hair and a thick curled mustache, standing with palms pressed together in a greeting.",
+  "validation_notes": "Static AI-generated mesh. Blender import, embedded texture decode, geometry and diagnostic preview passed. Real-world scale, anatomy or architecture accuracy, functional details and close-up quality remain unapproved."
+}

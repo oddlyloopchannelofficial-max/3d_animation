@@ -1,0 +1,51 @@
+{
+  "total_target": 10000,
+  "actual_downloaded": 200,
+  "Indian": 140,
+  "International": 60,
+  "license_verified": 200,
+  "technical_validated": 200,
+  "github_stored_verified": 100,
+  "github_stored_pending_current_batch": 100,
+  "exact_duplicates": 0,
+  "geometry_duplicates": 0,
+  "suspected_visual_pairs": 0,
+  "rejected_or_excluded_before_download": 3,
+  "production_approved": 0,
+  "Muse_compatible": 0,
+  "total_asset_bytes": 455081726,
+  "latest_completed_batch": 2,
+  "next_batch": 3,
+  "latest_verified_commit_sha": "PENDING_BATCH_002_COMMIT",
+  "category_distribution": {
+    "01_Humans": 42,
+    "02_Clothing": 8,
+    "03_Animals": 20,
+    "04_Birds": 5,
+    "05_Modern_Houses": 4,
+    "06_Historical_Houses": 2,
+    "07_Buildings": 55,
+    "08_Trees_Plants": 9,
+    "09_Natural_Environments": 2,
+    "10_Vehicles": 12,
+    "11_Furniture": 12,
+    "12_Everyday_Objects": 11,
+    "13_Mechanical_Components": 11,
+    "14_Materials_Textures": 7
+  },
+  "contact_sheets": [
+    "Previews/Batch_002_Contact_Sheets/batch_002_01.jpg",
+    "Previews/Batch_002_Contact_Sheets/batch_002_02.jpg",
+    "Previews/Batch_002_Contact_Sheets/batch_002_03.jpg",
+    "Previews/Batch_002_Contact_Sheets/batch_002_04.jpg",
+    "Previews/Batch_002_Contact_Sheets/batch_002_05.jpg"
+  ],
+  "blockers": [
+    "All 200 models require production visual review; Batch 002 models are static and unrigged.",
+    "Indian catalog models are AI-generated approximations and require cultural/architectural reference validation.",
+    "GitHub free-storage feasibility must be reassessed after Batch 002 remote commit before further bulk scaling.",
+    "Muse runtime is unavailable, so Muse compatibility remains untested."
+  ],
+  "manual_visual_pairs_reviewed": 11,
+  "confirmed_visual_duplicates": 0
+}

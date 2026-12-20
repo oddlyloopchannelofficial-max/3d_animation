@@ -1,0 +1,67 @@
+{
+  "asset_id": "V21-MINT-INDIAN-WEDDING-MANDAP",
+  "source_path": "07_Buildings/Indian/indian-wedding-mandap.glb",
+  "file_readable": true,
+  "checksum_pass": true,
+  "blender_import": true,
+  "geometry_status": "TECHNICAL_PASS",
+  "texture_status": "PASS",
+  "scale_status": "REVIEW_REQUIRED",
+  "orientation_status": "REVIEW_REQUIRED",
+  "preview_status": "RENDERED",
+  "production_approval_status": "NOT_APPROVED",
+  "muse_compatibility_status": "MUSE_TEST_PENDING",
+  "actual_sha256": "c51e5251695d0dbcc6acd07a33f3d53be488d6a3012f2a69876dc9b7abc6f41d",
+  "mesh_count": 1,
+  "vertices": 19382,
+  "triangles": 19272,
+  "materials": 1,
+  "uv_meshes": 1,
+  "textures": [
+    {
+      "name": "diffuse",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "normal",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "orm",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    }
+  ],
+  "bounds_m": [
+    [
+      -0.8005179166793823,
+      -0.8015316724777222,
+      -0.9401369690895081
+    ],
+    [
+      0.8022195100784302,
+      0.793316125869751,
+      0.9520904421806335
+    ]
+  ],
+  "dimensions_m": [
+    1.6027374267578125,
+    1.5948477983474731,
+    1.8922274112701416
+  ],
+  "geometry_fingerprint": "ab83fdd2e7d512ec016fc198d61ae0a0b7ff73209c957982acfd7e8f5f29a463",
+  "armatures": 0,
+  "animation_clips": [],
+  "preview_path": "Previews/Batch_002/V21-MINT-INDIAN-WEDDING-MANDAP.png"
+}

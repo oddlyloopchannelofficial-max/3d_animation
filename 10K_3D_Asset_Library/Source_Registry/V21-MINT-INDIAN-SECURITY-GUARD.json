@@ -1,0 +1,64 @@
+{
+  "asset_id": "V21-MINT-INDIAN-SECURITY-GUARD",
+  "asset_name": "Indian Security Guard",
+  "category": "01_Humans",
+  "subcategory": "characters",
+  "classification": "Indian",
+  "classification_evidence": "Listed in the pinned Mint India collection; cultural or landmark accuracy remains unapproved.",
+  "original_source_url": "https://mint.gg/free-3d-models/indian-security-guard",
+  "original_creator": "Mint AI 3D Modeler (provider-reported)",
+  "license": "CC0-1.0",
+  "license_evidence": "https://github.com/mintdotgg/free-3d-models/blob/208079d7a393d4f6efa4050d7856588e21d88efa/README.md#license",
+  "attribution_required": false,
+  "files": [
+    {
+      "path": "01_Humans/Indian/indian-security-guard.glb",
+      "sha256": "ae50b58e53549c1d4a75327e90939291164d0bb82196937c645bd1316c0c7de4",
+      "bytes": 1241496
+    }
+  ],
+  "primary_repository_path": "01_Humans/Indian/indian-security-guard.glb",
+  "file_format": "GLB",
+  "file_size_bytes": 1241496,
+  "sha256": "ae50b58e53549c1d4a75327e90939291164d0bb82196937c645bd1316c0c7de4",
+  "geometry_validation_status": "TECHNICAL_PASS",
+  "texture_validation_status": "PASS",
+  "scale_validation_status": "REVIEW_REQUIRED",
+  "orientation_validation_status": "REVIEW_REQUIRED",
+  "geometry_fingerprint": "19b32f820c05db4267503b02cc40ded343b0faa4669cf2b21c50f644c79f21d4",
+  "geometry_statistics": {
+    "mesh_count": 1,
+    "vertices": 13340,
+    "triangles": 19322,
+    "materials": 1,
+    "uv_meshes": 1,
+    "bounds_m": [
+      [
+        -0.36327028274536133,
+        -0.1858305037021637,
+        -0.9532298445701599
+      ],
+      [
+        0.3635636568069458,
+        0.18230852484703064,
+        0.9496977925300598
+      ]
+    ],
+    "dimensions_m": [
+      0.7268339395523071,
+      0.36813902854919434,
+      1.9029276371002197
+    ]
+  },
+  "rigging_available": false,
+  "animation_available": false,
+  "animation_clips": [],
+  "preview_path": "Previews/Batch_002/V21-MINT-INDIAN-SECURITY-GUARD.png",
+  "validation_report": "Validation_Reports/Batch_002/V21-MINT-INDIAN-SECURITY-GUARD.json",
+  "github_verification_status": "PENDING_BATCH_002_REMOTE_COMMIT",
+  "production_approval_status": "NOT_APPROVED",
+  "muse_compatibility_status": "MUSE_TEST_PENDING",
+  "batch": 2,
+  "description": "A standing male security guard in a navy uniform with a matching beret, dark belt, black boots and a red shoulder cord.",
+  "validation_notes": "Static AI-generated mesh. Blender import, embedded texture decode, geometry and diagnostic preview passed. Real-world scale, anatomy or architecture accuracy, functional details and close-up quality remain unapproved."
+}

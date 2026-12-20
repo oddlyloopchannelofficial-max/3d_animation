@@ -1,0 +1,67 @@
+{
+  "asset_id": "V21-MINT-GANESHA-IDOL-STATUE",
+  "source_path": "07_Buildings/Indian/ganesha-idol-statue.glb",
+  "file_readable": true,
+  "checksum_pass": true,
+  "blender_import": true,
+  "geometry_status": "TECHNICAL_PASS",
+  "texture_status": "PASS",
+  "scale_status": "REVIEW_REQUIRED",
+  "orientation_status": "REVIEW_REQUIRED",
+  "preview_status": "RENDERED",
+  "production_approval_status": "NOT_APPROVED",
+  "muse_compatibility_status": "MUSE_TEST_PENDING",
+  "actual_sha256": "148b02849f453f0cbc515d7d843869d2aa11a0a7a885055ca859c5f07f4c775e",
+  "mesh_count": 1,
+  "vertices": 16089,
+  "triangles": 18852,
+  "materials": 1,
+  "uv_meshes": 1,
+  "textures": [
+    {
+      "name": "diffuse",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "normal",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "orm",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    }
+  ],
+  "bounds_m": [
+    [
+      -0.7600536346435547,
+      -0.7673361301422119,
+      -0.9289866089820862
+    ],
+    [
+      0.7536382675170898,
+      0.7659406661987305,
+      0.9359028935432434
+    ]
+  ],
+  "dimensions_m": [
+    1.5136919021606445,
+    1.5332767963409424,
+    1.8648895025253296
+  ],
+  "geometry_fingerprint": "7ec5ebe24c9cda1a8fe8fcbc79fb3ed4ff091c64fa07e1c4325b6c019ea71520",
+  "armatures": 0,
+  "animation_clips": [],
+  "preview_path": "Previews/Batch_002/V21-MINT-GANESHA-IDOL-STATUE.png"
+}

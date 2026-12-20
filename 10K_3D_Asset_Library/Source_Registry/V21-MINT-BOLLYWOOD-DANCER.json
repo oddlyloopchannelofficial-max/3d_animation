@@ -1,0 +1,64 @@
+{
+  "asset_id": "V21-MINT-BOLLYWOOD-DANCER",
+  "asset_name": "Bollywood Dancer",
+  "category": "01_Humans",
+  "subcategory": "characters",
+  "classification": "Indian",
+  "classification_evidence": "Listed in the pinned Mint India collection; cultural or landmark accuracy remains unapproved.",
+  "original_source_url": "https://mint.gg/free-3d-models/bollywood-dancer",
+  "original_creator": "Mint AI 3D Modeler (provider-reported)",
+  "license": "CC0-1.0",
+  "license_evidence": "https://github.com/mintdotgg/free-3d-models/blob/208079d7a393d4f6efa4050d7856588e21d88efa/README.md#license",
+  "attribution_required": false,
+  "files": [
+    {
+      "path": "01_Humans/Indian/bollywood-dancer.glb",
+      "sha256": "da18483d1689056e48e499e811d2c74bb65b5ac00cbc19a41ea39135615e12e8",
+      "bytes": 2343704
+    }
+  ],
+  "primary_repository_path": "01_Humans/Indian/bollywood-dancer.glb",
+  "file_format": "GLB",
+  "file_size_bytes": 2343704,
+  "sha256": "da18483d1689056e48e499e811d2c74bb65b5ac00cbc19a41ea39135615e12e8",
+  "geometry_validation_status": "TECHNICAL_PASS",
+  "texture_validation_status": "PASS",
+  "scale_validation_status": "REVIEW_REQUIRED",
+  "orientation_validation_status": "REVIEW_REQUIRED",
+  "geometry_fingerprint": "77c4af6e6b19ebe213f834b5ef7b4703b0af7574d32041ce5e60e3d2ecd12a01",
+  "geometry_statistics": {
+    "mesh_count": 1,
+    "vertices": 14299,
+    "triangles": 19120,
+    "materials": 1,
+    "uv_meshes": 1,
+    "bounds_m": [
+      [
+        -0.6913777589797974,
+        -0.584707498550415,
+        -0.9546001553535461
+      ],
+      [
+        0.6933145523071289,
+        0.5834923982620239,
+        0.9404796957969666
+      ]
+    ],
+    "dimensions_m": [
+      1.3846923112869263,
+      1.168199896812439,
+      1.8950798511505127
+    ]
+  },
+  "rigging_available": false,
+  "animation_available": false,
+  "animation_clips": [],
+  "preview_path": "Previews/Batch_002/V21-MINT-BOLLYWOOD-DANCER.png",
+  "validation_report": "Validation_Reports/Batch_002/V21-MINT-BOLLYWOOD-DANCER.json",
+  "github_verification_status": "PENDING_BATCH_002_REMOTE_COMMIT",
+  "production_approval_status": "NOT_APPROVED",
+  "muse_compatibility_status": "MUSE_TEST_PENDING",
+  "batch": 2,
+  "description": "A dancer in a deep pink lehenga with wide gold borders, a cropped embroidered blouse and a flowing pink dupatta, caught mid-spin with both arms raised.",
+  "validation_notes": "Static AI-generated mesh. Blender import, embedded texture decode, geometry and diagnostic preview passed. Real-world scale, anatomy or architecture accuracy, functional details and close-up quality remain unapproved."
+}

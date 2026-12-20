@@ -1,0 +1,67 @@
+{
+  "asset_id": "V21-MINT-BOLT-CUTTERS",
+  "source_path": "13_Mechanical_Components/International/bolt-cutters.glb",
+  "file_readable": true,
+  "checksum_pass": true,
+  "blender_import": true,
+  "geometry_status": "TECHNICAL_PASS",
+  "texture_status": "PASS",
+  "scale_status": "REVIEW_REQUIRED",
+  "orientation_status": "REVIEW_REQUIRED",
+  "preview_status": "RENDERED",
+  "production_approval_status": "NOT_APPROVED",
+  "muse_compatibility_status": "MUSE_TEST_PENDING",
+  "actual_sha256": "0e5790f2898512db0476b8488836df6a7716cfd0c60ca660f33b1fd1fc7b0f57",
+  "mesh_count": 1,
+  "vertices": 12481,
+  "triangles": 19116,
+  "materials": 1,
+  "uv_meshes": 1,
+  "textures": [
+    {
+      "name": "diffuse",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "normal",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "orm",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    }
+  ],
+  "bounds_m": [
+    [
+      -0.2937169671058655,
+      -0.0763230100274086,
+      -0.9452082514762878
+    ],
+    [
+      0.29322367906570435,
+      0.08123544603586197,
+      0.957710325717926
+    ]
+  ],
+  "dimensions_m": [
+    0.5869406461715698,
+    0.15755845606327057,
+    1.9029185771942139
+  ],
+  "geometry_fingerprint": "89af9f1aeacaa5c542cb8b4f03ca4a4daf427c5ef4d90021186856da0be8b83c",
+  "armatures": 0,
+  "animation_clips": [],
+  "preview_path": "Previews/Batch_002/V21-MINT-BOLT-CUTTERS.png"
+}

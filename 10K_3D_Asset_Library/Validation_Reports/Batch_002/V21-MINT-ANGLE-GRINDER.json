@@ -1,0 +1,67 @@
+{
+  "asset_id": "V21-MINT-ANGLE-GRINDER",
+  "source_path": "13_Mechanical_Components/International/angle-grinder.glb",
+  "file_readable": true,
+  "checksum_pass": true,
+  "blender_import": true,
+  "geometry_status": "TECHNICAL_PASS",
+  "texture_status": "PASS",
+  "scale_status": "REVIEW_REQUIRED",
+  "orientation_status": "REVIEW_REQUIRED",
+  "preview_status": "RENDERED",
+  "production_approval_status": "NOT_APPROVED",
+  "muse_compatibility_status": "MUSE_TEST_PENDING",
+  "actual_sha256": "28e15e695752604ef49fddacabd3495531395b500e5ab0485a1dbcff489186d9",
+  "mesh_count": 1,
+  "vertices": 14235,
+  "triangles": 19226,
+  "materials": 1,
+  "uv_meshes": 1,
+  "textures": [
+    {
+      "name": "diffuse",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "normal",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "orm",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    }
+  ],
+  "bounds_m": [
+    [
+      -0.9456067681312561,
+      -0.9505298137664795,
+      -0.4010636806488037
+    ],
+    [
+      0.9441671967506409,
+      0.943601131439209,
+      0.3939867615699768
+    ]
+  ],
+  "dimensions_m": [
+    1.889773964881897,
+    1.8941309452056885,
+    0.7950504422187805
+  ],
+  "geometry_fingerprint": "ca74cd3818718bf59a58258da1ada849c73acd3698d3cbe49bfb36584e702df3",
+  "armatures": 0,
+  "animation_clips": [],
+  "preview_path": "Previews/Batch_002/V21-MINT-ANGLE-GRINDER.png"
+}

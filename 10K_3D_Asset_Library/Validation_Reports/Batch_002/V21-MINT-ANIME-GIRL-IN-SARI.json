@@ -1,0 +1,67 @@
+{
+  "asset_id": "V21-MINT-ANIME-GIRL-IN-SARI",
+  "source_path": "01_Humans/Indian/anime-girl-in-sari.glb",
+  "file_readable": true,
+  "checksum_pass": true,
+  "blender_import": true,
+  "geometry_status": "TECHNICAL_PASS",
+  "texture_status": "PASS",
+  "scale_status": "REVIEW_REQUIRED",
+  "orientation_status": "REVIEW_REQUIRED",
+  "preview_status": "RENDERED",
+  "production_approval_status": "NOT_APPROVED",
+  "muse_compatibility_status": "MUSE_TEST_PENDING",
+  "actual_sha256": "ed24b465d9b8a561f46443e365dc34dba58698034d98401057a5b6a68f2857e4",
+  "mesh_count": 1,
+  "vertices": 13719,
+  "triangles": 19058,
+  "materials": 1,
+  "uv_meshes": 1,
+  "textures": [
+    {
+      "name": "diffuse",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "normal",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "orm",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    }
+  ],
+  "bounds_m": [
+    [
+      -0.47953906655311584,
+      -0.19397011399269104,
+      -0.9518437385559082
+    ],
+    [
+      0.4777362048625946,
+      0.19368907809257507,
+      0.94941246509552
+    ]
+  ],
+  "dimensions_m": [
+    0.9572752714157104,
+    0.3876591920852661,
+    1.9012562036514282
+  ],
+  "geometry_fingerprint": "20f6b6c8aca16688d0ada7768ca10b32d12aa6d292b2f552e9bfba0a6ab25fd9",
+  "armatures": 0,
+  "animation_clips": [],
+  "preview_path": "Previews/Batch_002/V21-MINT-ANIME-GIRL-IN-SARI.png"
+}

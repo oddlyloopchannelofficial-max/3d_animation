@@ -1,0 +1,67 @@
+{
+  "asset_id": "V21-MINT-SIKH-GURDWARA",
+  "source_path": "07_Buildings/Indian/sikh-gurdwara.glb",
+  "file_readable": true,
+  "checksum_pass": true,
+  "blender_import": true,
+  "geometry_status": "TECHNICAL_PASS",
+  "texture_status": "PASS",
+  "scale_status": "REVIEW_REQUIRED",
+  "orientation_status": "REVIEW_REQUIRED",
+  "preview_status": "RENDERED",
+  "production_approval_status": "NOT_APPROVED",
+  "muse_compatibility_status": "MUSE_TEST_PENDING",
+  "actual_sha256": "8c5421a96e543a3582a9a9f3a36d14bb4dbbdf104a7373f92b4b02156d289c04",
+  "mesh_count": 1,
+  "vertices": 18815,
+  "triangles": 18896,
+  "materials": 1,
+  "uv_meshes": 1,
+  "textures": [
+    {
+      "name": "diffuse",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "normal",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "orm",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    }
+  ],
+  "bounds_m": [
+    [
+      -0.8486083745956421,
+      -0.6877156496047974,
+      -0.9432233572006226
+    ],
+    [
+      0.8525103330612183,
+      0.6885520219802856,
+      0.9657508134841919
+    ]
+  ],
+  "dimensions_m": [
+    1.7011187076568604,
+    1.376267671585083,
+    1.9089741706848145
+  ],
+  "geometry_fingerprint": "8092af6253260a181b37525d8fafadf12c7b71c37d14143b331ba4d7eb629f03",
+  "armatures": 0,
+  "animation_clips": [],
+  "preview_path": "Previews/Batch_002/V21-MINT-SIKH-GURDWARA.png"
+}

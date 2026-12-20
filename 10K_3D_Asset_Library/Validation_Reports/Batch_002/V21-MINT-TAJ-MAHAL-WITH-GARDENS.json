@@ -1,0 +1,67 @@
+{
+  "asset_id": "V21-MINT-TAJ-MAHAL-WITH-GARDENS",
+  "source_path": "07_Buildings/Indian/taj-mahal-with-gardens.glb",
+  "file_readable": true,
+  "checksum_pass": true,
+  "blender_import": true,
+  "geometry_status": "TECHNICAL_PASS",
+  "texture_status": "PASS",
+  "scale_status": "REVIEW_REQUIRED",
+  "orientation_status": "REVIEW_REQUIRED",
+  "preview_status": "RENDERED",
+  "production_approval_status": "NOT_APPROVED",
+  "muse_compatibility_status": "MUSE_TEST_PENDING",
+  "actual_sha256": "6f5f3762d24d4ea2a974c93260ed5d1bc1f063e757c7684f41a5701856918d61",
+  "mesh_count": 1,
+  "vertices": 19585,
+  "triangles": 19634,
+  "materials": 1,
+  "uv_meshes": 1,
+  "textures": [
+    {
+      "name": "diffuse",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "normal",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "orm",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    }
+  ],
+  "bounds_m": [
+    [
+      -0.9399770498275757,
+      -0.938987135887146,
+      -0.7520501613616943
+    ],
+    [
+      0.9403854608535767,
+      0.940234899520874,
+      0.8414266109466553
+    ]
+  ],
+  "dimensions_m": [
+    1.8803625106811523,
+    1.87922203540802,
+    1.5934767723083496
+  ],
+  "geometry_fingerprint": "36564681d75e04d7e4006801cd43a8e5616811d0e0d71a3e0f2033350e03fee6",
+  "armatures": 0,
+  "animation_clips": [],
+  "preview_path": "Previews/Batch_002/V21-MINT-TAJ-MAHAL-WITH-GARDENS.png"
+}

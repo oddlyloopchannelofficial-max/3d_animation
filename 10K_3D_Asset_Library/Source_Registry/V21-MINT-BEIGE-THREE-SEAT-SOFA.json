@@ -1,0 +1,64 @@
+{
+  "asset_id": "V21-MINT-BEIGE-THREE-SEAT-SOFA",
+  "asset_name": "Beige Three-Seat Sofa",
+  "category": "11_Furniture",
+  "subcategory": "furniture",
+  "classification": "International",
+  "classification_evidence": "General international catalog asset; no Indian classification asserted.",
+  "original_source_url": "https://mint.gg/free-3d-models/beige-three-seat-sofa",
+  "original_creator": "Mint AI 3D Modeler (provider-reported)",
+  "license": "CC0-1.0",
+  "license_evidence": "https://github.com/mintdotgg/free-3d-models/blob/208079d7a393d4f6efa4050d7856588e21d88efa/README.md#license",
+  "attribution_required": false,
+  "files": [
+    {
+      "path": "11_Furniture/International/beige-three-seat-sofa.glb",
+      "sha256": "77df46955e5615387c8715153bf55710ee00a9de081c9cc93f8b1333ba83de8d",
+      "bytes": 1796676
+    }
+  ],
+  "primary_repository_path": "11_Furniture/International/beige-three-seat-sofa.glb",
+  "file_format": "GLB",
+  "file_size_bytes": 1796676,
+  "sha256": "77df46955e5615387c8715153bf55710ee00a9de081c9cc93f8b1333ba83de8d",
+  "geometry_validation_status": "TECHNICAL_PASS",
+  "texture_validation_status": "PASS",
+  "scale_validation_status": "REVIEW_REQUIRED",
+  "orientation_validation_status": "REVIEW_REQUIRED",
+  "geometry_fingerprint": "3c2a05579b144ec60474303c4b3b17b749a1ab503da047a388eef9f59a875677",
+  "geometry_statistics": {
+    "mesh_count": 1,
+    "vertices": 14252,
+    "triangles": 19572,
+    "materials": 1,
+    "uv_meshes": 1,
+    "bounds_m": [
+      [
+        -0.9514901041984558,
+        -0.4294554889202118,
+        -0.42911607027053833
+      ],
+      [
+        0.9509273171424866,
+        0.42979392409324646,
+        0.4312872290611267
+      ]
+    ],
+    "dimensions_m": [
+      1.9024174213409424,
+      0.8592494130134583,
+      0.860403299331665
+    ]
+  },
+  "rigging_available": false,
+  "animation_available": false,
+  "animation_clips": [],
+  "preview_path": "Previews/Batch_002/V21-MINT-BEIGE-THREE-SEAT-SOFA.png",
+  "validation_report": "Validation_Reports/Batch_002/V21-MINT-BEIGE-THREE-SEAT-SOFA.json",
+  "github_verification_status": "PENDING_BATCH_002_REMOTE_COMMIT",
+  "production_approval_status": "NOT_APPROVED",
+  "muse_compatibility_status": "MUSE_TEST_PENDING",
+  "batch": 2,
+  "description": "A traditional three-seat sofa upholstered in a light beige fabric, with rolled arms, three loose back cushions and three plump seat cushions.",
+  "validation_notes": "Static AI-generated mesh. Blender import, embedded texture decode, geometry and diagnostic preview passed. Real-world scale, anatomy or architecture accuracy, functional details and close-up quality remain unapproved."
+}

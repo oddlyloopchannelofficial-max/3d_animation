@@ -1,0 +1,64 @@
+{
+  "asset_id": "V21-MINT-INDIAN-ARMY-SOLDIER",
+  "asset_name": "Indian Army Soldier",
+  "category": "01_Humans",
+  "subcategory": "characters",
+  "classification": "Indian",
+  "classification_evidence": "Listed in the pinned Mint India collection; cultural or landmark accuracy remains unapproved.",
+  "original_source_url": "https://mint.gg/free-3d-models/indian-army-soldier",
+  "original_creator": "Mint AI 3D Modeler (provider-reported)",
+  "license": "CC0-1.0",
+  "license_evidence": "https://github.com/mintdotgg/free-3d-models/blob/208079d7a393d4f6efa4050d7856588e21d88efa/README.md#license",
+  "attribution_required": false,
+  "files": [
+    {
+      "path": "01_Humans/Indian/indian-army-soldier.glb",
+      "sha256": "027d101af81ed95f20f9e20510a0c6ebb777d7a8df5e8ac5e8878606f4c730e1",
+      "bytes": 1545264
+    }
+  ],
+  "primary_repository_path": "01_Humans/Indian/indian-army-soldier.glb",
+  "file_format": "GLB",
+  "file_size_bytes": 1545264,
+  "sha256": "027d101af81ed95f20f9e20510a0c6ebb777d7a8df5e8ac5e8878606f4c730e1",
+  "geometry_validation_status": "TECHNICAL_PASS",
+  "texture_validation_status": "PASS",
+  "scale_validation_status": "REVIEW_REQUIRED",
+  "orientation_validation_status": "REVIEW_REQUIRED",
+  "geometry_fingerprint": "13d1b93f25c948ac1f4b70faa1f714e4acf452dcb4b2e3b0a01d59e929ea8017",
+  "geometry_statistics": {
+    "mesh_count": 1,
+    "vertices": 12576,
+    "triangles": 18702,
+    "materials": 1,
+    "uv_meshes": 1,
+    "bounds_m": [
+      [
+        -0.372273713350296,
+        -0.18939164280891418,
+        -0.9542381167411804
+      ],
+      [
+        0.37295499444007874,
+        0.18854224681854248,
+        0.9481895565986633
+      ]
+    ],
+    "dimensions_m": [
+      0.7452287077903748,
+      0.37793388962745667,
+      1.9024276733398438
+    ]
+  },
+  "rigging_available": false,
+  "animation_available": false,
+  "animation_clips": [],
+  "preview_path": "Previews/Batch_002/V21-MINT-INDIAN-ARMY-SOLDIER.png",
+  "validation_report": "Validation_Reports/Batch_002/V21-MINT-INDIAN-ARMY-SOLDIER.json",
+  "github_verification_status": "PENDING_BATCH_002_REMOTE_COMMIT",
+  "production_approval_status": "NOT_APPROVED",
+  "muse_compatibility_status": "MUSE_TEST_PENDING",
+  "batch": 2,
+  "description": "Realistic standing male soldier in a green camouflage jacket and trousers, a dark green beret with a small badge, black boots and a trimmed mustache.",
+  "validation_notes": "Static AI-generated mesh. Blender import, embedded texture decode, geometry and diagnostic preview passed. Real-world scale, anatomy or architecture accuracy, functional details and close-up quality remain unapproved."
+}

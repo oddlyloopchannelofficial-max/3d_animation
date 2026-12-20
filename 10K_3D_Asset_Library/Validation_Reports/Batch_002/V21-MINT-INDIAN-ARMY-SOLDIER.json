@@ -1,0 +1,67 @@
+{
+  "asset_id": "V21-MINT-INDIAN-ARMY-SOLDIER",
+  "source_path": "01_Humans/Indian/indian-army-soldier.glb",
+  "file_readable": true,
+  "checksum_pass": true,
+  "blender_import": true,
+  "geometry_status": "TECHNICAL_PASS",
+  "texture_status": "PASS",
+  "scale_status": "REVIEW_REQUIRED",
+  "orientation_status": "REVIEW_REQUIRED",
+  "preview_status": "RENDERED",
+  "production_approval_status": "NOT_APPROVED",
+  "muse_compatibility_status": "MUSE_TEST_PENDING",
+  "actual_sha256": "027d101af81ed95f20f9e20510a0c6ebb777d7a8df5e8ac5e8878606f4c730e1",
+  "mesh_count": 1,
+  "vertices": 12576,
+  "triangles": 18702,
+  "materials": 1,
+  "uv_meshes": 1,
+  "textures": [
+    {
+      "name": "diffuse",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "normal",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "orm",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    }
+  ],
+  "bounds_m": [
+    [
+      -0.372273713350296,
+      -0.18939164280891418,
+      -0.9542381167411804
+    ],
+    [
+      0.37295499444007874,
+      0.18854224681854248,
+      0.9481895565986633
+    ]
+  ],
+  "dimensions_m": [
+    0.7452287077903748,
+    0.37793388962745667,
+    1.9024276733398438
+  ],
+  "geometry_fingerprint": "13d1b93f25c948ac1f4b70faa1f714e4acf452dcb4b2e3b0a01d59e929ea8017",
+  "armatures": 0,
+  "animation_clips": [],
+  "preview_path": "Previews/Batch_002/V21-MINT-INDIAN-ARMY-SOLDIER.png"
+}

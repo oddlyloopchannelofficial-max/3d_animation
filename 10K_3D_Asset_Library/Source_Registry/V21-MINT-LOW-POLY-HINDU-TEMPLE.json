@@ -1,0 +1,64 @@
+{
+  "asset_id": "V21-MINT-LOW-POLY-HINDU-TEMPLE",
+  "asset_name": "Low Poly Hindu Temple",
+  "category": "07_Buildings",
+  "subcategory": "buildings",
+  "classification": "Indian",
+  "classification_evidence": "Listed in the pinned Mint India collection; cultural or landmark accuracy remains unapproved.",
+  "original_source_url": "https://mint.gg/free-3d-models/low-poly-hindu-temple",
+  "original_creator": "Mint AI 3D Modeler (provider-reported)",
+  "license": "CC0-1.0",
+  "license_evidence": "https://github.com/mintdotgg/free-3d-models/blob/208079d7a393d4f6efa4050d7856588e21d88efa/README.md#license",
+  "attribution_required": false,
+  "files": [
+    {
+      "path": "07_Buildings/Indian/low-poly-hindu-temple.glb",
+      "sha256": "4bbc2a66c47a90a75754f8652a04fb0f080de61b4d7e3c8cd9bceb4af78ad32f",
+      "bytes": 1502992
+    }
+  ],
+  "primary_repository_path": "07_Buildings/Indian/low-poly-hindu-temple.glb",
+  "file_format": "GLB",
+  "file_size_bytes": 1502992,
+  "sha256": "4bbc2a66c47a90a75754f8652a04fb0f080de61b4d7e3c8cd9bceb4af78ad32f",
+  "geometry_validation_status": "TECHNICAL_PASS",
+  "texture_validation_status": "PASS",
+  "scale_validation_status": "REVIEW_REQUIRED",
+  "orientation_validation_status": "REVIEW_REQUIRED",
+  "geometry_fingerprint": "87f2e16ca42f87994088213d601f962ee447eb30abbb77609ed28d435fb4ae17",
+  "geometry_statistics": {
+    "mesh_count": 1,
+    "vertices": 16924,
+    "triangles": 18748,
+    "materials": 1,
+    "uv_meshes": 1,
+    "bounds_m": [
+      [
+        -0.3940100073814392,
+        -0.5875096321105957,
+        -0.9467986226081848
+      ],
+      [
+        0.39281177520751953,
+        0.5951197147369385,
+        0.9455974698066711
+      ]
+    ],
+    "dimensions_m": [
+      0.7868217825889587,
+      1.1826293468475342,
+      1.892396092414856
+    ]
+  },
+  "rigging_available": false,
+  "animation_available": false,
+  "animation_clips": [],
+  "preview_path": "Previews/Batch_002/V21-MINT-LOW-POLY-HINDU-TEMPLE.png",
+  "validation_report": "Validation_Reports/Batch_002/V21-MINT-LOW-POLY-HINDU-TEMPLE.json",
+  "github_verification_status": "PENDING_BATCH_002_REMOTE_COMMIT",
+  "production_approval_status": "NOT_APPROVED",
+  "muse_compatibility_status": "MUSE_TEST_PENDING",
+  "batch": 2,
+  "description": "Low-poly Hindu temple in cream white with a tall tapering spire, small carved niches, a pillared entrance porch with steps and a pyramid-shaped roof.",
+  "validation_notes": "Static AI-generated mesh. Blender import, embedded texture decode, geometry and diagnostic preview passed. Real-world scale, anatomy or architecture accuracy, functional details and close-up quality remain unapproved."
+}

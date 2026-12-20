@@ -1,0 +1,67 @@
+{
+  "asset_id": "V21-MINT-AMER-FORT-JAIPUR",
+  "source_path": "07_Buildings/Indian/amer-fort-jaipur.glb",
+  "file_readable": true,
+  "checksum_pass": true,
+  "blender_import": true,
+  "geometry_status": "TECHNICAL_PASS",
+  "texture_status": "PASS",
+  "scale_status": "REVIEW_REQUIRED",
+  "orientation_status": "REVIEW_REQUIRED",
+  "preview_status": "RENDERED",
+  "production_approval_status": "NOT_APPROVED",
+  "muse_compatibility_status": "MUSE_TEST_PENDING",
+  "actual_sha256": "8195f61969376b617237d323a720de4a6abcab0df656973ca0ca990d7bc8f1e7",
+  "mesh_count": 1,
+  "vertices": 23561,
+  "triangles": 19140,
+  "materials": 1,
+  "uv_meshes": 1,
+  "textures": [
+    {
+      "name": "diffuse",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "normal",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "orm",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    }
+  ],
+  "bounds_m": [
+    [
+      -0.9469591975212097,
+      -0.8534769415855408,
+      -0.41507014632225037
+    ],
+    [
+      0.9460504651069641,
+      0.8551732897758484,
+      0.3941255509853363
+    ]
+  ],
+  "dimensions_m": [
+    1.8930096626281738,
+    1.7086502313613892,
+    0.8091956973075867
+  ],
+  "geometry_fingerprint": "889c98b9ce7f59ad1255280e87080052c6396683580b900a50a3b5fae8a67027",
+  "armatures": 0,
+  "animation_clips": [],
+  "preview_path": "Previews/Batch_002/V21-MINT-AMER-FORT-JAIPUR.png"
+}

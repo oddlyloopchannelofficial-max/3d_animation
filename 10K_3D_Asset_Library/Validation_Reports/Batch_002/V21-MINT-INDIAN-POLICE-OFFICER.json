@@ -1,0 +1,67 @@
+{
+  "asset_id": "V21-MINT-INDIAN-POLICE-OFFICER",
+  "source_path": "01_Humans/Indian/indian-police-officer.glb",
+  "file_readable": true,
+  "checksum_pass": true,
+  "blender_import": true,
+  "geometry_status": "TECHNICAL_PASS",
+  "texture_status": "PASS",
+  "scale_status": "REVIEW_REQUIRED",
+  "orientation_status": "REVIEW_REQUIRED",
+  "preview_status": "RENDERED",
+  "production_approval_status": "NOT_APPROVED",
+  "muse_compatibility_status": "MUSE_TEST_PENDING",
+  "actual_sha256": "1882f8e8419eb954e70a1db7ccccdf1ea681de8c4190bc4f638010eb40af1ab1",
+  "mesh_count": 1,
+  "vertices": 13061,
+  "triangles": 19214,
+  "materials": 1,
+  "uv_meshes": 1,
+  "textures": [
+    {
+      "name": "diffuse",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "normal",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "orm",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    }
+  ],
+  "bounds_m": [
+    [
+      -0.3375815749168396,
+      -0.18894582986831665,
+      -0.9474539756774902
+    ],
+    [
+      0.3376936912536621,
+      0.19348618388175964,
+      0.9524792432785034
+    ]
+  ],
+  "dimensions_m": [
+    0.6752752661705017,
+    0.3824320137500763,
+    1.8999332189559937
+  ],
+  "geometry_fingerprint": "29a62487211a5e43ac663e9dbb126ffcef342bf5a616b8e84b1f2dffaf056b1a",
+  "armatures": 0,
+  "animation_clips": [],
+  "preview_path": "Previews/Batch_002/V21-MINT-INDIAN-POLICE-OFFICER.png"
+}

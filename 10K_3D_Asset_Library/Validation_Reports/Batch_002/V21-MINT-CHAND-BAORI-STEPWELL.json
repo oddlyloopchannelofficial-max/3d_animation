@@ -1,0 +1,67 @@
+{
+  "asset_id": "V21-MINT-CHAND-BAORI-STEPWELL",
+  "source_path": "07_Buildings/Indian/chand-baori-stepwell.glb",
+  "file_readable": true,
+  "checksum_pass": true,
+  "blender_import": true,
+  "geometry_status": "TECHNICAL_PASS",
+  "texture_status": "PASS",
+  "scale_status": "REVIEW_REQUIRED",
+  "orientation_status": "REVIEW_REQUIRED",
+  "preview_status": "RENDERED",
+  "production_approval_status": "NOT_APPROVED",
+  "muse_compatibility_status": "MUSE_TEST_PENDING",
+  "actual_sha256": "4b787ed5cccbc2af98020619fd8ed70d9938d67f629b03f315a43578993c3cd9",
+  "mesh_count": 1,
+  "vertices": 17704,
+  "triangles": 18894,
+  "materials": 1,
+  "uv_meshes": 1,
+  "textures": [
+    {
+      "name": "diffuse",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "normal",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "orm",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    }
+  ],
+  "bounds_m": [
+    [
+      -0.9459587931632996,
+      -0.9502152800559998,
+      -0.6427865028381348
+    ],
+    [
+      0.9539206624031067,
+      0.9511510729789734,
+      0.6269162893295288
+    ]
+  ],
+  "dimensions_m": [
+    1.8998794555664062,
+    1.9013663530349731,
+    1.2697027921676636
+  ],
+  "geometry_fingerprint": "23cd69f386ad82aeb459334eee40b0d76b8042b000fd92f6f71e8f2d7fa51f54",
+  "armatures": 0,
+  "animation_clips": [],
+  "preview_path": "Previews/Batch_002/V21-MINT-CHAND-BAORI-STEPWELL.png"
+}

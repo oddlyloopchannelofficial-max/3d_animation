@@ -1,0 +1,67 @@
+{
+  "asset_id": "V21-MINT-INDIAN-WOMAN-IN-SAREE",
+  "source_path": "01_Humans/Indian/indian-woman-in-saree.glb",
+  "file_readable": true,
+  "checksum_pass": true,
+  "blender_import": true,
+  "geometry_status": "TECHNICAL_PASS",
+  "texture_status": "PASS",
+  "scale_status": "REVIEW_REQUIRED",
+  "orientation_status": "REVIEW_REQUIRED",
+  "preview_status": "RENDERED",
+  "production_approval_status": "NOT_APPROVED",
+  "muse_compatibility_status": "MUSE_TEST_PENDING",
+  "actual_sha256": "ce2791150c9eb3dd3e83b4316768febe49e0a3ea5931a0231b32ea8a309781f9",
+  "mesh_count": 1,
+  "vertices": 13064,
+  "triangles": 19042,
+  "materials": 1,
+  "uv_meshes": 1,
+  "textures": [
+    {
+      "name": "diffuse",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "normal",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "orm",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    }
+  ],
+  "bounds_m": [
+    [
+      -0.2808210253715515,
+      -0.17521893978118896,
+      -0.9490524530410767
+    ],
+    [
+      0.2802879214286804,
+      0.17313963174819946,
+      0.9470826387405396
+    ]
+  ],
+  "dimensions_m": [
+    0.5611089468002319,
+    0.3483585715293884,
+    1.8961350917816162
+  ],
+  "geometry_fingerprint": "c8f27992d6704d9500e62bbf89d8b7ad35f6570dca13823245afe1d2e4902462",
+  "armatures": 0,
+  "animation_clips": [],
+  "preview_path": "Previews/Batch_002/V21-MINT-INDIAN-WOMAN-IN-SAREE.png"
+}

@@ -1,0 +1,67 @@
+{
+  "asset_id": "V21-MINT-INDIAN-GROOM-IN-SHERWANI",
+  "source_path": "01_Humans/Indian/indian-groom-in-sherwani.glb",
+  "file_readable": true,
+  "checksum_pass": true,
+  "blender_import": true,
+  "geometry_status": "TECHNICAL_PASS",
+  "texture_status": "PASS",
+  "scale_status": "REVIEW_REQUIRED",
+  "orientation_status": "REVIEW_REQUIRED",
+  "preview_status": "RENDERED",
+  "production_approval_status": "NOT_APPROVED",
+  "muse_compatibility_status": "MUSE_TEST_PENDING",
+  "actual_sha256": "d56cec4e174f976d93d3edcd10af942c36a030e3e5a6be9fe68f818e08df5e72",
+  "mesh_count": 1,
+  "vertices": 14098,
+  "triangles": 18666,
+  "materials": 1,
+  "uv_meshes": 1,
+  "textures": [
+    {
+      "name": "diffuse",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "normal",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "orm",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    }
+  ],
+  "bounds_m": [
+    [
+      -0.30354204773902893,
+      -0.1774425506591797,
+      -0.9530796408653259
+    ],
+    [
+      0.303573340177536,
+      0.1750795841217041,
+      0.952738344669342
+    ]
+  ],
+  "dimensions_m": [
+    0.6071153879165649,
+    0.3525221347808838,
+    1.905817985534668
+  ],
+  "geometry_fingerprint": "011f4fdee41c563cb8b0be97352a57052205ff059cd58543548f8207e1c59719",
+  "armatures": 0,
+  "animation_clips": [],
+  "preview_path": "Previews/Batch_002/V21-MINT-INDIAN-GROOM-IN-SHERWANI.png"
+}

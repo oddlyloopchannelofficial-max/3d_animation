@@ -1,0 +1,64 @@
+{
+  "asset_id": "V21-MINT-BLACKSMITH-ANVIL",
+  "asset_name": "Blacksmith Anvil",
+  "category": "13_Mechanical_Components",
+  "subcategory": "tools",
+  "classification": "International",
+  "classification_evidence": "General international catalog asset; no Indian classification asserted.",
+  "original_source_url": "https://mint.gg/free-3d-models/blacksmith-anvil",
+  "original_creator": "Mint AI 3D Modeler (provider-reported)",
+  "license": "CC0-1.0",
+  "license_evidence": "https://github.com/mintdotgg/free-3d-models/blob/208079d7a393d4f6efa4050d7856588e21d88efa/README.md#license",
+  "attribution_required": false,
+  "files": [
+    {
+      "path": "13_Mechanical_Components/International/blacksmith-anvil.glb",
+      "sha256": "23c64a896c2f0238e65aac668d89a2b229a5798d37dcaf9522e9f63668870e7b",
+      "bytes": 1620512
+    }
+  ],
+  "primary_repository_path": "13_Mechanical_Components/International/blacksmith-anvil.glb",
+  "file_format": "GLB",
+  "file_size_bytes": 1620512,
+  "sha256": "23c64a896c2f0238e65aac668d89a2b229a5798d37dcaf9522e9f63668870e7b",
+  "geometry_validation_status": "TECHNICAL_PASS",
+  "texture_validation_status": "PASS",
+  "scale_validation_status": "REVIEW_REQUIRED",
+  "orientation_validation_status": "REVIEW_REQUIRED",
+  "geometry_fingerprint": "ce38464592f44cfa15e787451891b4e1956e16c6b95a452f718a3866727559e5",
+  "geometry_statistics": {
+    "mesh_count": 1,
+    "vertices": 11778,
+    "triangles": 18858,
+    "materials": 1,
+    "uv_meshes": 1,
+    "bounds_m": [
+      [
+        -0.40708988904953003,
+        -0.9481642842292786,
+        -0.41031885147094727
+      ],
+      [
+        0.40528732538223267,
+        0.953493058681488,
+        0.39885199069976807
+      ]
+    ],
+    "dimensions_m": [
+      0.8123772144317627,
+      1.9016573429107666,
+      0.8091708421707153
+    ]
+  },
+  "rigging_available": false,
+  "animation_available": false,
+  "animation_clips": [],
+  "preview_path": "Previews/Batch_002/V21-MINT-BLACKSMITH-ANVIL.png",
+  "validation_report": "Validation_Reports/Batch_002/V21-MINT-BLACKSMITH-ANVIL.json",
+  "github_verification_status": "PENDING_BATCH_002_REMOTE_COMMIT",
+  "production_approval_status": "NOT_APPROVED",
+  "muse_compatibility_status": "MUSE_TEST_PENDING",
+  "batch": 2,
+  "description": "A classic blacksmith anvil in dark gray iron, with a rounded horn, a flat stepped face with a square hardy hole, and a flared base with four mounting holes.",
+  "validation_notes": "Static AI-generated mesh. Blender import, embedded texture decode, geometry and diagnostic preview passed. Real-world scale, anatomy or architecture accuracy, functional details and close-up quality remain unapproved."
+}

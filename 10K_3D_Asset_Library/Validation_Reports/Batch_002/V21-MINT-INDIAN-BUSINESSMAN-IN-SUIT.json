@@ -1,0 +1,67 @@
+{
+  "asset_id": "V21-MINT-INDIAN-BUSINESSMAN-IN-SUIT",
+  "source_path": "01_Humans/Indian/indian-businessman-in-suit.glb",
+  "file_readable": true,
+  "checksum_pass": true,
+  "blender_import": true,
+  "geometry_status": "TECHNICAL_PASS",
+  "texture_status": "PASS",
+  "scale_status": "REVIEW_REQUIRED",
+  "orientation_status": "REVIEW_REQUIRED",
+  "preview_status": "RENDERED",
+  "production_approval_status": "NOT_APPROVED",
+  "muse_compatibility_status": "MUSE_TEST_PENDING",
+  "actual_sha256": "0dfffc6058a925f5cd17b75119c02623662a121cc9ece27ba5a4c4186161e49a",
+  "mesh_count": 1,
+  "vertices": 12926,
+  "triangles": 19514,
+  "materials": 1,
+  "uv_meshes": 1,
+  "textures": [
+    {
+      "name": "diffuse",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "normal",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "orm",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    }
+  ],
+  "bounds_m": [
+    [
+      -0.26511430740356445,
+      -0.1985684484243393,
+      -0.9574477076530457
+    ],
+    [
+      0.2670801877975464,
+      0.19514606893062592,
+      0.9568882584571838
+    ]
+  ],
+  "dimensions_m": [
+    0.5321944952011108,
+    0.3937145173549652,
+    1.9143359661102295
+  ],
+  "geometry_fingerprint": "9b2aec0d09615158f7f72e0f1592ad1eb614717e25d289441a4822d28012e0a8",
+  "armatures": 0,
+  "animation_clips": [],
+  "preview_path": "Previews/Batch_002/V21-MINT-INDIAN-BUSINESSMAN-IN-SUIT.png"
+}

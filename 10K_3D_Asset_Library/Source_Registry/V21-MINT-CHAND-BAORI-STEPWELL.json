@@ -1,0 +1,64 @@
+{
+  "asset_id": "V21-MINT-CHAND-BAORI-STEPWELL",
+  "asset_name": "Chand Baori Stepwell",
+  "category": "07_Buildings",
+  "subcategory": "buildings",
+  "classification": "Indian",
+  "classification_evidence": "Listed in the pinned Mint India collection; cultural or landmark accuracy remains unapproved.",
+  "original_source_url": "https://mint.gg/free-3d-models/chand-baori-stepwell",
+  "original_creator": "Mint AI 3D Modeler (provider-reported)",
+  "license": "CC0-1.0",
+  "license_evidence": "https://github.com/mintdotgg/free-3d-models/blob/208079d7a393d4f6efa4050d7856588e21d88efa/README.md#license",
+  "attribution_required": false,
+  "files": [
+    {
+      "path": "07_Buildings/Indian/chand-baori-stepwell.glb",
+      "sha256": "4b787ed5cccbc2af98020619fd8ed70d9938d67f629b03f315a43578993c3cd9",
+      "bytes": 2888136
+    }
+  ],
+  "primary_repository_path": "07_Buildings/Indian/chand-baori-stepwell.glb",
+  "file_format": "GLB",
+  "file_size_bytes": 2888136,
+  "sha256": "4b787ed5cccbc2af98020619fd8ed70d9938d67f629b03f315a43578993c3cd9",
+  "geometry_validation_status": "TECHNICAL_PASS",
+  "texture_validation_status": "PASS",
+  "scale_validation_status": "REVIEW_REQUIRED",
+  "orientation_validation_status": "REVIEW_REQUIRED",
+  "geometry_fingerprint": "23cd69f386ad82aeb459334eee40b0d76b8042b000fd92f6f71e8f2d7fa51f54",
+  "geometry_statistics": {
+    "mesh_count": 1,
+    "vertices": 17704,
+    "triangles": 18894,
+    "materials": 1,
+    "uv_meshes": 1,
+    "bounds_m": [
+      [
+        -0.9459587931632996,
+        -0.9502152800559998,
+        -0.6427865028381348
+      ],
+      [
+        0.9539206624031067,
+        0.9511510729789734,
+        0.6269162893295288
+      ]
+    ],
+    "dimensions_m": [
+      1.8998794555664062,
+      1.9013663530349731,
+      1.2697027921676636
+    ]
+  },
+  "rigging_available": false,
+  "animation_available": false,
+  "animation_clips": [],
+  "preview_path": "Previews/Batch_002/V21-MINT-CHAND-BAORI-STEPWELL.png",
+  "validation_report": "Validation_Reports/Batch_002/V21-MINT-CHAND-BAORI-STEPWELL.json",
+  "github_verification_status": "PENDING_BATCH_002_REMOTE_COMMIT",
+  "production_approval_status": "NOT_APPROVED",
+  "muse_compatibility_status": "MUSE_TEST_PENDING",
+  "batch": 2,
+  "description": "A square sandstone stepwell with high walls, arched alcoves along the outer face and pillared pavilions rising at the corners.",
+  "validation_notes": "Static AI-generated mesh. Blender import, embedded texture decode, geometry and diagnostic preview passed. Real-world scale, anatomy or architecture accuracy, functional details and close-up quality remain unapproved."
+}

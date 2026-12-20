@@ -1,0 +1,64 @@
+{
+  "asset_id": "V21-MINT-INDIAN-TOURIST-BUS",
+  "asset_name": "Indian Tourist Bus",
+  "category": "10_Vehicles",
+  "subcategory": "cars",
+  "classification": "Indian",
+  "classification_evidence": "Listed in the pinned Mint India collection; cultural or landmark accuracy remains unapproved.",
+  "original_source_url": "https://mint.gg/free-3d-models/indian-tourist-bus",
+  "original_creator": "Mint AI 3D Modeler (provider-reported)",
+  "license": "CC0-1.0",
+  "license_evidence": "https://github.com/mintdotgg/free-3d-models/blob/208079d7a393d4f6efa4050d7856588e21d88efa/README.md#license",
+  "attribution_required": false,
+  "files": [
+    {
+      "path": "10_Vehicles/Indian/indian-tourist-bus.glb",
+      "sha256": "ba8eec3daf561ea257ec986d22e81ad8e20ab4d88c7984f2f86f2c687cc8799b",
+      "bytes": 1854588
+    }
+  ],
+  "primary_repository_path": "10_Vehicles/Indian/indian-tourist-bus.glb",
+  "file_format": "GLB",
+  "file_size_bytes": 1854588,
+  "sha256": "ba8eec3daf561ea257ec986d22e81ad8e20ab4d88c7984f2f86f2c687cc8799b",
+  "geometry_validation_status": "TECHNICAL_PASS",
+  "texture_validation_status": "PASS",
+  "scale_validation_status": "REVIEW_REQUIRED",
+  "orientation_validation_status": "REVIEW_REQUIRED",
+  "geometry_fingerprint": "00bd97dc1120c3baf6ede875189b9a3007976bba50f88bdf9dbcb3f44a91caad",
+  "geometry_statistics": {
+    "mesh_count": 1,
+    "vertices": 14785,
+    "triangles": 19432,
+    "materials": 1,
+    "uv_meshes": 1,
+    "bounds_m": [
+      [
+        -0.31804585456848145,
+        -0.9462195038795471,
+        -0.4122774004936218
+      ],
+      [
+        0.31947213411331177,
+        0.9470723271369934,
+        0.40648579597473145
+      ]
+    ],
+    "dimensions_m": [
+      0.6375179886817932,
+      1.8932918310165405,
+      0.8187631964683533
+    ]
+  },
+  "rigging_available": false,
+  "animation_available": false,
+  "animation_clips": [],
+  "preview_path": "Previews/Batch_002/V21-MINT-INDIAN-TOURIST-BUS.png",
+  "validation_report": "Validation_Reports/Batch_002/V21-MINT-INDIAN-TOURIST-BUS.json",
+  "github_verification_status": "PENDING_BATCH_002_REMOTE_COMMIT",
+  "production_approval_status": "NOT_APPROVED",
+  "muse_compatibility_status": "MUSE_TEST_PENDING",
+  "batch": 2,
+  "description": "A modern coach-style tourist bus with a blue body painted in colorful swirling streaks of pink, orange, green and white along the sides and front.",
+  "validation_notes": "Static AI-generated mesh. Blender import, embedded texture decode, geometry and diagnostic preview passed. Real-world scale, anatomy or architecture accuracy, functional details and close-up quality remain unapproved."
+}

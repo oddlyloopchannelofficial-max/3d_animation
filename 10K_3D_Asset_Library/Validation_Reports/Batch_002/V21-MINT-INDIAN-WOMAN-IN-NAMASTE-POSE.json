@@ -1,0 +1,67 @@
+{
+  "asset_id": "V21-MINT-INDIAN-WOMAN-IN-NAMASTE-POSE",
+  "source_path": "01_Humans/Indian/indian-woman-in-namaste-pose.glb",
+  "file_readable": true,
+  "checksum_pass": true,
+  "blender_import": true,
+  "geometry_status": "TECHNICAL_PASS",
+  "texture_status": "PASS",
+  "scale_status": "REVIEW_REQUIRED",
+  "orientation_status": "REVIEW_REQUIRED",
+  "preview_status": "RENDERED",
+  "production_approval_status": "NOT_APPROVED",
+  "muse_compatibility_status": "MUSE_TEST_PENDING",
+  "actual_sha256": "fbf5450874b3c72285301dbe99e6ac4e2d11e68974114bbb915c706682767300",
+  "mesh_count": 1,
+  "vertices": 13871,
+  "triangles": 19438,
+  "materials": 1,
+  "uv_meshes": 1,
+  "textures": [
+    {
+      "name": "diffuse",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "normal",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "orm",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    }
+  ],
+  "bounds_m": [
+    [
+      -0.333257257938385,
+      -0.22635164856910706,
+      -0.94483482837677
+    ],
+    [
+      0.3340314030647278,
+      0.2269083857536316,
+      0.9503854513168335
+    ]
+  ],
+  "dimensions_m": [
+    0.6672886610031128,
+    0.45326003432273865,
+    1.8952202796936035
+  ],
+  "geometry_fingerprint": "cfe41cae8f5c7688ab51086709d2a5d80a4d217ceed6aec28b528fee838ea6d4",
+  "armatures": 0,
+  "animation_clips": [],
+  "preview_path": "Previews/Batch_002/V21-MINT-INDIAN-WOMAN-IN-NAMASTE-POSE.png"
+}

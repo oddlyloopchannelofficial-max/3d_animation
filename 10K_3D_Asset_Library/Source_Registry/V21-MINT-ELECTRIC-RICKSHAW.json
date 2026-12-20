@@ -1,0 +1,64 @@
+{
+  "asset_id": "V21-MINT-ELECTRIC-RICKSHAW",
+  "asset_name": "Electric Rickshaw",
+  "category": "10_Vehicles",
+  "subcategory": "cars",
+  "classification": "Indian",
+  "classification_evidence": "Listed in the pinned Mint India collection; cultural or landmark accuracy remains unapproved.",
+  "original_source_url": "https://mint.gg/free-3d-models/electric-rickshaw",
+  "original_creator": "Mint AI 3D Modeler (provider-reported)",
+  "license": "CC0-1.0",
+  "license_evidence": "https://github.com/mintdotgg/free-3d-models/blob/208079d7a393d4f6efa4050d7856588e21d88efa/README.md#license",
+  "attribution_required": false,
+  "files": [
+    {
+      "path": "10_Vehicles/Indian/electric-rickshaw.glb",
+      "sha256": "b69e7fd82dad612e8210f09252267d0c01daa4e92eb9addf790fe9cfdbf7c285",
+      "bytes": 2015956
+    }
+  ],
+  "primary_repository_path": "10_Vehicles/Indian/electric-rickshaw.glb",
+  "file_format": "GLB",
+  "file_size_bytes": 2015956,
+  "sha256": "b69e7fd82dad612e8210f09252267d0c01daa4e92eb9addf790fe9cfdbf7c285",
+  "geometry_validation_status": "TECHNICAL_PASS",
+  "texture_validation_status": "PASS",
+  "scale_validation_status": "REVIEW_REQUIRED",
+  "orientation_validation_status": "REVIEW_REQUIRED",
+  "geometry_fingerprint": "e089ddd69cf880cb2371ec634ce4a9aa9ad8ba386969a09452a5d16355fa29f7",
+  "geometry_statistics": {
+    "mesh_count": 1,
+    "vertices": 17956,
+    "triangles": 19692,
+    "materials": 1,
+    "uv_meshes": 1,
+    "bounds_m": [
+      [
+        -0.43092089891433716,
+        -0.9431003332138062,
+        -0.7169536352157593
+      ],
+      [
+        0.429665744304657,
+        0.9502841234207153,
+        0.7268601655960083
+      ]
+    ],
+    "dimensions_m": [
+      0.8605866432189941,
+      1.8933844566345215,
+      1.4438138008117676
+    ]
+  },
+  "rigging_available": false,
+  "animation_available": false,
+  "animation_clips": [],
+  "preview_path": "Previews/Batch_002/V21-MINT-ELECTRIC-RICKSHAW.png",
+  "validation_report": "Validation_Reports/Batch_002/V21-MINT-ELECTRIC-RICKSHAW.json",
+  "github_verification_status": "PENDING_BATCH_002_REMOTE_COMMIT",
+  "production_approval_status": "NOT_APPROVED",
+  "muse_compatibility_status": "MUSE_TEST_PENDING",
+  "batch": 2,
+  "description": "A three-wheeled rickshaw with a glossy red roof and body, white front panel, round headlight and a large gray windshield.",
+  "validation_notes": "Static AI-generated mesh. Blender import, embedded texture decode, geometry and diagnostic preview passed. Real-world scale, anatomy or architecture accuracy, functional details and close-up quality remain unapproved."
+}

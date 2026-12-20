@@ -1,0 +1,67 @@
+{
+  "asset_id": "V21-MINT-BOLLYWOOD-DANCER",
+  "source_path": "01_Humans/Indian/bollywood-dancer.glb",
+  "file_readable": true,
+  "checksum_pass": true,
+  "blender_import": true,
+  "geometry_status": "TECHNICAL_PASS",
+  "texture_status": "PASS",
+  "scale_status": "REVIEW_REQUIRED",
+  "orientation_status": "REVIEW_REQUIRED",
+  "preview_status": "RENDERED",
+  "production_approval_status": "NOT_APPROVED",
+  "muse_compatibility_status": "MUSE_TEST_PENDING",
+  "actual_sha256": "da18483d1689056e48e499e811d2c74bb65b5ac00cbc19a41ea39135615e12e8",
+  "mesh_count": 1,
+  "vertices": 14299,
+  "triangles": 19120,
+  "materials": 1,
+  "uv_meshes": 1,
+  "textures": [
+    {
+      "name": "diffuse",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "normal",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "orm",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    }
+  ],
+  "bounds_m": [
+    [
+      -0.6913777589797974,
+      -0.584707498550415,
+      -0.9546001553535461
+    ],
+    [
+      0.6933145523071289,
+      0.5834923982620239,
+      0.9404796957969666
+    ]
+  ],
+  "dimensions_m": [
+    1.3846923112869263,
+    1.168199896812439,
+    1.8950798511505127
+  ],
+  "geometry_fingerprint": "77c4af6e6b19ebe213f834b5ef7b4703b0af7574d32041ce5e60e3d2ecd12a01",
+  "armatures": 0,
+  "animation_clips": [],
+  "preview_path": "Previews/Batch_002/V21-MINT-BOLLYWOOD-DANCER.png"
+}

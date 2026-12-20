@@ -1,0 +1,64 @@
+{
+  "asset_id": "V21-MINT-INDIAN-WEDDING-MANDAP",
+  "asset_name": "Indian Wedding Mandap",
+  "category": "07_Buildings",
+  "subcategory": "buildings",
+  "classification": "Indian",
+  "classification_evidence": "Listed in the pinned Mint India collection; cultural or landmark accuracy remains unapproved.",
+  "original_source_url": "https://mint.gg/free-3d-models/indian-wedding-mandap",
+  "original_creator": "Mint AI 3D Modeler (provider-reported)",
+  "license": "CC0-1.0",
+  "license_evidence": "https://github.com/mintdotgg/free-3d-models/blob/208079d7a393d4f6efa4050d7856588e21d88efa/README.md#license",
+  "attribution_required": false,
+  "files": [
+    {
+      "path": "07_Buildings/Indian/indian-wedding-mandap.glb",
+      "sha256": "c51e5251695d0dbcc6acd07a33f3d53be488d6a3012f2a69876dc9b7abc6f41d",
+      "bytes": 3507204
+    }
+  ],
+  "primary_repository_path": "07_Buildings/Indian/indian-wedding-mandap.glb",
+  "file_format": "GLB",
+  "file_size_bytes": 3507204,
+  "sha256": "c51e5251695d0dbcc6acd07a33f3d53be488d6a3012f2a69876dc9b7abc6f41d",
+  "geometry_validation_status": "TECHNICAL_PASS",
+  "texture_validation_status": "PASS",
+  "scale_validation_status": "REVIEW_REQUIRED",
+  "orientation_validation_status": "REVIEW_REQUIRED",
+  "geometry_fingerprint": "ab83fdd2e7d512ec016fc198d61ae0a0b7ff73209c957982acfd7e8f5f29a463",
+  "geometry_statistics": {
+    "mesh_count": 1,
+    "vertices": 19382,
+    "triangles": 19272,
+    "materials": 1,
+    "uv_meshes": 1,
+    "bounds_m": [
+      [
+        -0.8005179166793823,
+        -0.8015316724777222,
+        -0.9401369690895081
+      ],
+      [
+        0.8022195100784302,
+        0.793316125869751,
+        0.9520904421806335
+      ]
+    ],
+    "dimensions_m": [
+      1.6027374267578125,
+      1.5948477983474731,
+      1.8922274112701416
+    ]
+  },
+  "rigging_available": false,
+  "animation_available": false,
+  "animation_clips": [],
+  "preview_path": "Previews/Batch_002/V21-MINT-INDIAN-WEDDING-MANDAP.png",
+  "validation_report": "Validation_Reports/Batch_002/V21-MINT-INDIAN-WEDDING-MANDAP.json",
+  "github_verification_status": "PENDING_BATCH_002_REMOTE_COMMIT",
+  "production_approval_status": "NOT_APPROVED",
+  "muse_compatibility_status": "MUSE_TEST_PENDING",
+  "batch": 2,
+  "description": "A four-pillar wedding mandap with dark brown columns, red draped fabric at the bases and orange marigold-style garlands hanging below a green and red canopy.",
+  "validation_notes": "Static AI-generated mesh. Blender import, embedded texture decode, geometry and diagnostic preview passed. Real-world scale, anatomy or architecture accuracy, functional details and close-up quality remain unapproved."
+}

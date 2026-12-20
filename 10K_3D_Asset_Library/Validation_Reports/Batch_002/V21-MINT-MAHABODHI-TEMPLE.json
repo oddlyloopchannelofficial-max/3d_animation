@@ -1,0 +1,67 @@
+{
+  "asset_id": "V21-MINT-MAHABODHI-TEMPLE",
+  "source_path": "07_Buildings/Indian/mahabodhi-temple.glb",
+  "file_readable": true,
+  "checksum_pass": true,
+  "blender_import": true,
+  "geometry_status": "TECHNICAL_PASS",
+  "texture_status": "PASS",
+  "scale_status": "REVIEW_REQUIRED",
+  "orientation_status": "REVIEW_REQUIRED",
+  "preview_status": "RENDERED",
+  "production_approval_status": "NOT_APPROVED",
+  "muse_compatibility_status": "MUSE_TEST_PENDING",
+  "actual_sha256": "2c7791b892f018de4cbf73efbba42ae75435166cfeda0d51b04cc4f60369c486",
+  "mesh_count": 1,
+  "vertices": 23398,
+  "triangles": 18932,
+  "materials": 1,
+  "uv_meshes": 1,
+  "textures": [
+    {
+      "name": "diffuse",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "normal",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "orm",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    }
+  ],
+  "bounds_m": [
+    [
+      -0.5781009197235107,
+      -0.576410710811615,
+      -0.9635848999023438
+    ],
+    [
+      0.5786477327346802,
+      0.5779382586479187,
+      0.9601686000823975
+    ]
+  ],
+  "dimensions_m": [
+    1.156748652458191,
+    1.1543489694595337,
+    1.9237534999847412
+  ],
+  "geometry_fingerprint": "d3a4a1fd6f2e650d58f8060801ebacf7db8b8339c77d55d57d1e7fbcd64915f0",
+  "armatures": 0,
+  "animation_clips": [],
+  "preview_path": "Previews/Batch_002/V21-MINT-MAHABODHI-TEMPLE.png"
+}

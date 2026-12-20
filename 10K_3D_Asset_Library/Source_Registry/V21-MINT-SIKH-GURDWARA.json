@@ -1,0 +1,64 @@
+{
+  "asset_id": "V21-MINT-SIKH-GURDWARA",
+  "asset_name": "Sikh Gurdwara",
+  "category": "07_Buildings",
+  "subcategory": "buildings",
+  "classification": "Indian",
+  "classification_evidence": "Listed in the pinned Mint India collection; cultural or landmark accuracy remains unapproved.",
+  "original_source_url": "https://mint.gg/free-3d-models/sikh-gurdwara",
+  "original_creator": "Mint AI 3D Modeler (provider-reported)",
+  "license": "CC0-1.0",
+  "license_evidence": "https://github.com/mintdotgg/free-3d-models/blob/208079d7a393d4f6efa4050d7856588e21d88efa/README.md#license",
+  "attribution_required": false,
+  "files": [
+    {
+      "path": "07_Buildings/Indian/sikh-gurdwara.glb",
+      "sha256": "8c5421a96e543a3582a9a9f3a36d14bb4dbbdf104a7373f92b4b02156d289c04",
+      "bytes": 1736580
+    }
+  ],
+  "primary_repository_path": "07_Buildings/Indian/sikh-gurdwara.glb",
+  "file_format": "GLB",
+  "file_size_bytes": 1736580,
+  "sha256": "8c5421a96e543a3582a9a9f3a36d14bb4dbbdf104a7373f92b4b02156d289c04",
+  "geometry_validation_status": "TECHNICAL_PASS",
+  "texture_validation_status": "PASS",
+  "scale_validation_status": "REVIEW_REQUIRED",
+  "orientation_validation_status": "REVIEW_REQUIRED",
+  "geometry_fingerprint": "8092af6253260a181b37525d8fafadf12c7b71c37d14143b331ba4d7eb629f03",
+  "geometry_statistics": {
+    "mesh_count": 1,
+    "vertices": 18815,
+    "triangles": 18896,
+    "materials": 1,
+    "uv_meshes": 1,
+    "bounds_m": [
+      [
+        -0.8486083745956421,
+        -0.6877156496047974,
+        -0.9432233572006226
+      ],
+      [
+        0.8525103330612183,
+        0.6885520219802856,
+        0.9657508134841919
+      ]
+    ],
+    "dimensions_m": [
+      1.7011187076568604,
+      1.376267671585083,
+      1.9089741706848145
+    ]
+  },
+  "rigging_available": false,
+  "animation_available": false,
+  "animation_clips": [],
+  "preview_path": "Previews/Batch_002/V21-MINT-SIKH-GURDWARA.png",
+  "validation_report": "Validation_Reports/Batch_002/V21-MINT-SIKH-GURDWARA.json",
+  "github_verification_status": "PENDING_BATCH_002_REMOTE_COMMIT",
+  "production_approval_status": "NOT_APPROVED",
+  "muse_compatibility_status": "MUSE_TEST_PENDING",
+  "batch": 2,
+  "description": "A white gurdwara with a central fluted dome, smaller domed kiosks at the corners and an arched entrance with a short flight of steps.",
+  "validation_notes": "Static AI-generated mesh. Blender import, embedded texture decode, geometry and diagnostic preview passed. Real-world scale, anatomy or architecture accuracy, functional details and close-up quality remain unapproved."
+}

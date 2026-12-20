@@ -1,0 +1,67 @@
+{
+  "asset_id": "V21-MINT-KAILASA-TEMPLE-ELLORA",
+  "source_path": "07_Buildings/Indian/kailasa-temple-ellora.glb",
+  "file_readable": true,
+  "checksum_pass": true,
+  "blender_import": true,
+  "geometry_status": "TECHNICAL_PASS",
+  "texture_status": "PASS",
+  "scale_status": "REVIEW_REQUIRED",
+  "orientation_status": "REVIEW_REQUIRED",
+  "preview_status": "RENDERED",
+  "production_approval_status": "NOT_APPROVED",
+  "muse_compatibility_status": "MUSE_TEST_PENDING",
+  "actual_sha256": "4a4b8ac89299dd7d9c00649c52fdcedaa206d903fd112393a6e50525c27e0dad",
+  "mesh_count": 1,
+  "vertices": 19045,
+  "triangles": 19148,
+  "materials": 1,
+  "uv_meshes": 1,
+  "textures": [
+    {
+      "name": "diffuse",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "normal",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "orm",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    }
+  ],
+  "bounds_m": [
+    [
+      -0.9478879570960999,
+      -0.9555169343948364,
+      -0.6627295613288879
+    ],
+    [
+      0.9462009072303772,
+      0.9527010917663574,
+      0.6658449769020081
+    ]
+  ],
+  "dimensions_m": [
+    1.894088864326477,
+    1.9082180261611938,
+    1.328574538230896
+  ],
+  "geometry_fingerprint": "8db9dafba7fed84b8423410373aca979e42377d2ba7ab8ce11d7de340427037d",
+  "armatures": 0,
+  "animation_clips": [],
+  "preview_path": "Previews/Batch_002/V21-MINT-KAILASA-TEMPLE-ELLORA.png"
+}

@@ -1,0 +1,67 @@
+{
+  "asset_id": "V21-MINT-DWARKADHISH-TEMPLE",
+  "source_path": "07_Buildings/Indian/dwarkadhish-temple.glb",
+  "file_readable": true,
+  "checksum_pass": true,
+  "blender_import": true,
+  "geometry_status": "TECHNICAL_PASS",
+  "texture_status": "PASS",
+  "scale_status": "REVIEW_REQUIRED",
+  "orientation_status": "REVIEW_REQUIRED",
+  "preview_status": "RENDERED",
+  "production_approval_status": "NOT_APPROVED",
+  "muse_compatibility_status": "MUSE_TEST_PENDING",
+  "actual_sha256": "3f923328205c6b7d7b4741817313c50d9e58b2b2b3b1e8acf133a0d04e3b1f89",
+  "mesh_count": 1,
+  "vertices": 24654,
+  "triangles": 19598,
+  "materials": 1,
+  "uv_meshes": 1,
+  "textures": [
+    {
+      "name": "diffuse",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "normal",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "orm",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    }
+  ],
+  "bounds_m": [
+    [
+      -0.7934622168540955,
+      -0.7885223627090454,
+      -0.9558106660842896
+    ],
+    [
+      0.7935498356819153,
+      0.7916285991668701,
+      0.7819820642471313
+    ]
+  ],
+  "dimensions_m": [
+    1.5870120525360107,
+    1.5801509618759155,
+    1.737792730331421
+  ],
+  "geometry_fingerprint": "8c87916937dffd9fed0e89bbcc047f27a3c64b483d66e4484f17bc515e662c6a",
+  "armatures": 0,
+  "animation_clips": [],
+  "preview_path": "Previews/Batch_002/V21-MINT-DWARKADHISH-TEMPLE.png"
+}

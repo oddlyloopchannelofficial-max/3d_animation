@@ -1,0 +1,64 @@
+{
+  "asset_id": "V21-MINT-BENCH-GRINDER",
+  "asset_name": "Bench Grinder",
+  "category": "13_Mechanical_Components",
+  "subcategory": "tools",
+  "classification": "International",
+  "classification_evidence": "General international catalog asset; no Indian classification asserted.",
+  "original_source_url": "https://mint.gg/free-3d-models/bench-grinder",
+  "original_creator": "Mint AI 3D Modeler (provider-reported)",
+  "license": "CC0-1.0",
+  "license_evidence": "https://github.com/mintdotgg/free-3d-models/blob/208079d7a393d4f6efa4050d7856588e21d88efa/README.md#license",
+  "attribution_required": false,
+  "files": [
+    {
+      "path": "13_Mechanical_Components/International/bench-grinder.glb",
+      "sha256": "7c27f68779f2cd94a942f62bf20e218e95e2483087e0100cc0e1481932341d3a",
+      "bytes": 1899012
+    }
+  ],
+  "primary_repository_path": "13_Mechanical_Components/International/bench-grinder.glb",
+  "file_format": "GLB",
+  "file_size_bytes": 1899012,
+  "sha256": "7c27f68779f2cd94a942f62bf20e218e95e2483087e0100cc0e1481932341d3a",
+  "geometry_validation_status": "TECHNICAL_PASS",
+  "texture_validation_status": "PASS",
+  "scale_validation_status": "REVIEW_REQUIRED",
+  "orientation_validation_status": "REVIEW_REQUIRED",
+  "geometry_fingerprint": "1b62b05adc9fc5e423e08098deac0e0990b33eb2d29e2f078a134dfcae9ac754",
+  "geometry_statistics": {
+    "mesh_count": 1,
+    "vertices": 16066,
+    "triangles": 18642,
+    "materials": 1,
+    "uv_meshes": 1,
+    "bounds_m": [
+      [
+        -0.9628394246101379,
+        -0.441582053899765,
+        -0.6690989136695862
+      ],
+      [
+        0.9635912775993347,
+        0.4222888648509979,
+        0.6538501381874084
+      ]
+    ],
+    "dimensions_m": [
+      1.9264307022094727,
+      0.8638709187507629,
+      1.3229490518569946
+    ]
+  },
+  "rigging_available": false,
+  "animation_available": false,
+  "animation_clips": [],
+  "preview_path": "Previews/Batch_002/V21-MINT-BENCH-GRINDER.png",
+  "validation_report": "Validation_Reports/Batch_002/V21-MINT-BENCH-GRINDER.json",
+  "github_verification_status": "PENDING_BATCH_002_REMOTE_COMMIT",
+  "production_approval_status": "NOT_APPROVED",
+  "muse_compatibility_status": "MUSE_TEST_PENDING",
+  "batch": 2,
+  "description": "A realistic bench grinder with a dark gray motor housing, a black base plate with four mounting holes, and two gray grinding wheels on either side.",
+  "validation_notes": "Static AI-generated mesh. Blender import, embedded texture decode, geometry and diagnostic preview passed. Real-world scale, anatomy or architecture accuracy, functional details and close-up quality remain unapproved."
+}

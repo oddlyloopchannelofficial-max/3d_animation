@@ -1,0 +1,64 @@
+{
+  "asset_id": "V21-MINT-ALLEN-KEY-SET",
+  "asset_name": "Allen Key Set",
+  "category": "13_Mechanical_Components",
+  "subcategory": "tools",
+  "classification": "International",
+  "classification_evidence": "General international catalog asset; no Indian classification asserted.",
+  "original_source_url": "https://mint.gg/free-3d-models/allen-key-set",
+  "original_creator": "Mint AI 3D Modeler (provider-reported)",
+  "license": "CC0-1.0",
+  "license_evidence": "https://github.com/mintdotgg/free-3d-models/blob/208079d7a393d4f6efa4050d7856588e21d88efa/README.md#license",
+  "attribution_required": false,
+  "files": [
+    {
+      "path": "13_Mechanical_Components/International/allen-key-set.glb",
+      "sha256": "e4e89dd63a9ee7e315e00b642bceb29c381cda076bd7dd4ec97cbef6b2acec93",
+      "bytes": 1720624
+    }
+  ],
+  "primary_repository_path": "13_Mechanical_Components/International/allen-key-set.glb",
+  "file_format": "GLB",
+  "file_size_bytes": 1720624,
+  "sha256": "e4e89dd63a9ee7e315e00b642bceb29c381cda076bd7dd4ec97cbef6b2acec93",
+  "geometry_validation_status": "TECHNICAL_PASS",
+  "texture_validation_status": "PASS",
+  "scale_validation_status": "REVIEW_REQUIRED",
+  "orientation_validation_status": "REVIEW_REQUIRED",
+  "geometry_fingerprint": "b43b73fb59dad31e2167fa98f6ab6d376e8dbc38317cd8f616f38c2612263759",
+  "geometry_statistics": {
+    "mesh_count": 1,
+    "vertices": 13095,
+    "triangles": 19006,
+    "materials": 1,
+    "uv_meshes": 1,
+    "bounds_m": [
+      [
+        -0.9474486708641052,
+        -0.6456443071365356,
+        -0.16522333025932312
+      ],
+      [
+        0.9519644379615784,
+        0.6394989490509033,
+        0.16728246212005615
+      ]
+    ],
+    "dimensions_m": [
+      1.8994131088256836,
+      1.285143256187439,
+      0.3325057923793793
+    ]
+  },
+  "rigging_available": false,
+  "animation_available": false,
+  "animation_clips": [],
+  "preview_path": "Previews/Batch_002/V21-MINT-ALLEN-KEY-SET.png",
+  "validation_report": "Validation_Reports/Batch_002/V21-MINT-ALLEN-KEY-SET.json",
+  "github_verification_status": "PENDING_BATCH_002_REMOTE_COMMIT",
+  "production_approval_status": "NOT_APPROVED",
+  "muse_compatibility_status": "MUSE_TEST_PENDING",
+  "batch": 2,
+  "description": "Folding Allen key set with a rounded red plastic holder and several black hexagonal keys of different lengths fanned out from one side.",
+  "validation_notes": "Static AI-generated mesh. Blender import, embedded texture decode, geometry and diagnostic preview passed. Real-world scale, anatomy or architecture accuracy, functional details and close-up quality remain unapproved."
+}

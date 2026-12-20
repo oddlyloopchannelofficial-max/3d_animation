@@ -1,0 +1,101 @@
+{
+  "scope": "Batches 001\u2013002",
+  "exact_sha256_duplicates": [],
+  "normalized_geometry_duplicates": [],
+  "suspected_visual_equivalents": [
+    {
+      "left": "V20-MINT-ADJUSTABLE-WRENCH",
+      "right": "V20-MINT-COCONUT-PALM-TREE",
+      "dhash_distance": 3,
+      "status": "FALSE_POSITIVE_DISTINCT_RETAINED",
+      "manual_review_note": "Different object classes and geometry; silhouette hash collision."
+    },
+    {
+      "left": "V20-MINT-INDIAN-BRIDE-IN-RED-LEHENGA",
+      "right": "V21-MINT-INDIAN-WOMAN-IN-SAREE",
+      "dhash_distance": 2,
+      "status": "FALSE_POSITIVE_DISTINCT_RETAINED",
+      "manual_review_note": "Distinct characters, garments, colors and geometry."
+    },
+    {
+      "left": "V20-MINT-RED-SILK-SAREE",
+      "right": "V20-MINT-WOMENS-SALWAR-KAMEEZ",
+      "dhash_distance": 3,
+      "status": "FALSE_POSITIVE_DISTINCT_RETAINED",
+      "manual_review_note": "Distinct garment types and meshes."
+    },
+    {
+      "left": "V20-MINT-SOUTH-INDIAN-MAN-IN-DHOTI",
+      "right": "V21-MINT-INDIAN-MAN-IN-KURTA",
+      "dhash_distance": 3,
+      "status": "FALSE_POSITIVE_DISTINCT_RETAINED",
+      "manual_review_note": "Distinct clothing, proportions and geometry."
+    },
+    {
+      "left": "V20-MINT-WOMENS-SALWAR-KAMEEZ",
+      "right": "V21-MINT-INDIAN-BUSINESSMAN-IN-SUIT",
+      "dhash_distance": 3,
+      "status": "FALSE_POSITIVE_DISTINCT_RETAINED",
+      "manual_review_note": "Distinct character presentation and clothing."
+    },
+    {
+      "left": "V20-PH-AMERICAN_WALNUT_VENEER",
+      "right": "V20-PH-ANTI_SKID_TILES",
+      "dhash_distance": 0,
+      "status": "FALSE_POSITIVE_DISTINCT_RETAINED",
+      "manual_review_note": "Distinct PBR materials; neutral sphere previews caused the collision."
+    },
+    {
+      "left": "V21-MINT-ANIME-GIRL-IN-SARI",
+      "right": "V21-MINT-INDIAN-BUSINESSMAN-IN-SUIT",
+      "dhash_distance": 2,
+      "status": "FALSE_POSITIVE_DISTINCT_RETAINED",
+      "manual_review_note": "Distinct characters and garments."
+    },
+    {
+      "left": "V21-MINT-ANIME-GIRL-IN-SARI",
+      "right": "V21-MINT-INDIAN-WOMAN-IN-SAREE",
+      "dhash_distance": 2,
+      "status": "FALSE_POSITIVE_DISTINCT_RETAINED",
+      "manual_review_note": "Distinct stylization, character mesh and saree design."
+    },
+    {
+      "left": "V21-MINT-INDIAN-ARMY-SOLDIER",
+      "right": "V21-MINT-INDIAN-SECURITY-GUARD",
+      "dhash_distance": 2,
+      "status": "FALSE_POSITIVE_DISTINCT_RETAINED",
+      "manual_review_note": "Distinct uniforms, colors, headgear and character geometry."
+    },
+    {
+      "left": "V21-MINT-INDIAN-BUSINESSMAN-IN-SUIT",
+      "right": "V21-MINT-INDIAN-SECURITY-GUARD",
+      "dhash_distance": 2,
+      "status": "FALSE_POSITIVE_DISTINCT_RETAINED",
+      "manual_review_note": "Distinct clothing, role and geometry."
+    },
+    {
+      "left": "V21-MINT-INDIAN-GROOM-IN-SHERWANI",
+      "right": "V21-MINT-INDIAN-MAN-IN-KURTA",
+      "dhash_distance": 3,
+      "status": "FALSE_POSITIVE_DISTINCT_RETAINED",
+      "manual_review_note": "Distinct formal garment, headgear, materials and mesh details."
+    }
+  ],
+  "method": "Exact SHA-256, normalized sorted-vertex fingerprint where available, and 64-bit preview dHash distance <=3.",
+  "limitation": "Preview hashes are a screening signal, not proof. Suspected pairs are not removed automatically without mesh/source/visual confirmation.",
+  "manual_visual_review": {
+    "status": "COMPLETE",
+    "reviewed_pairs": 11,
+    "confirmed_visual_duplicates": 0,
+    "retained_distinct_assets": 11,
+    "evidence": "Batch 002 contact sheets plus individual diagnostic previews and normalized geometry signatures."
+  },
+  "summary": {
+    "assets_screened": 200,
+    "exact_duplicates": 0,
+    "normalized_geometry_duplicates": 0,
+    "suspected_pairs_reviewed": 11,
+    "confirmed_visual_duplicates": 0,
+    "duplicates_removed": 0
+  }
+}

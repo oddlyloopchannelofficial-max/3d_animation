@@ -1,0 +1,64 @@
+{
+  "asset_id": "V21-MINT-AJANTA-CAVE-TEMPLE",
+  "asset_name": "Ajanta Cave Temple",
+  "category": "07_Buildings",
+  "subcategory": "buildings",
+  "classification": "Indian",
+  "classification_evidence": "Listed in the pinned Mint India collection; cultural or landmark accuracy remains unapproved.",
+  "original_source_url": "https://mint.gg/free-3d-models/ajanta-cave-temple",
+  "original_creator": "Mint AI 3D Modeler (provider-reported)",
+  "license": "CC0-1.0",
+  "license_evidence": "https://github.com/mintdotgg/free-3d-models/blob/208079d7a393d4f6efa4050d7856588e21d88efa/README.md#license",
+  "attribution_required": false,
+  "files": [
+    {
+      "path": "07_Buildings/Indian/ajanta-cave-temple.glb",
+      "sha256": "a36027790c5784f8c088d3251926cc0b5da1705b6e6384f2853b25814c98db7e",
+      "bytes": 2086404
+    }
+  ],
+  "primary_repository_path": "07_Buildings/Indian/ajanta-cave-temple.glb",
+  "file_format": "GLB",
+  "file_size_bytes": 2086404,
+  "sha256": "a36027790c5784f8c088d3251926cc0b5da1705b6e6384f2853b25814c98db7e",
+  "geometry_validation_status": "TECHNICAL_PASS",
+  "texture_validation_status": "PASS",
+  "scale_validation_status": "REVIEW_REQUIRED",
+  "orientation_validation_status": "REVIEW_REQUIRED",
+  "geometry_fingerprint": "36017b64bbb82dfd7622c5b6af4921a9d90a7aa1b803f22afe28650ae81c8fa3",
+  "geometry_statistics": {
+    "mesh_count": 1,
+    "vertices": 16379,
+    "triangles": 19854,
+    "materials": 1,
+    "uv_meshes": 1,
+    "bounds_m": [
+      [
+        -0.8573019504547119,
+        -0.7525461912155151,
+        -0.9548532962799072
+      ],
+      [
+        0.8560569286346436,
+        0.7697880268096924,
+        0.9495301246643066
+      ]
+    ],
+    "dimensions_m": [
+      1.7133588790893555,
+      1.5223342180252075,
+      1.9043834209442139
+    ]
+  },
+  "rigging_available": false,
+  "animation_available": false,
+  "animation_clips": [],
+  "preview_path": "Previews/Batch_002/V21-MINT-AJANTA-CAVE-TEMPLE.png",
+  "validation_report": "Validation_Reports/Batch_002/V21-MINT-AJANTA-CAVE-TEMPLE.json",
+  "github_verification_status": "PENDING_BATCH_002_REMOTE_COMMIT",
+  "production_approval_status": "NOT_APPROVED",
+  "muse_compatibility_status": "MUSE_TEST_PENDING",
+  "batch": 2,
+  "description": "A weathered stone block carved into a rock-cut temple facade, with a large horseshoe-shaped arch, a flat-roofed entrance porch on pillars and a curved staircase leading up.",
+  "validation_notes": "Static AI-generated mesh. Blender import, embedded texture decode, geometry and diagnostic preview passed. Real-world scale, anatomy or architecture accuracy, functional details and close-up quality remain unapproved."
+}

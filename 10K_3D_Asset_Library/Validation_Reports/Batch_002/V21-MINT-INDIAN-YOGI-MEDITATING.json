@@ -1,0 +1,67 @@
+{
+  "asset_id": "V21-MINT-INDIAN-YOGI-MEDITATING",
+  "source_path": "01_Humans/Indian/indian-yogi-meditating.glb",
+  "file_readable": true,
+  "checksum_pass": true,
+  "blender_import": true,
+  "geometry_status": "TECHNICAL_PASS",
+  "texture_status": "PASS",
+  "scale_status": "REVIEW_REQUIRED",
+  "orientation_status": "REVIEW_REQUIRED",
+  "preview_status": "RENDERED",
+  "production_approval_status": "NOT_APPROVED",
+  "muse_compatibility_status": "MUSE_TEST_PENDING",
+  "actual_sha256": "64f438e77442472afb22465b993eaafddf6ae1b53cb0398bdde452854f8532ec",
+  "mesh_count": 1,
+  "vertices": 14524,
+  "triangles": 18990,
+  "materials": 1,
+  "uv_meshes": 1,
+  "textures": [
+    {
+      "name": "diffuse",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "normal",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "orm",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    }
+  ],
+  "bounds_m": [
+    [
+      -0.9273184537887573,
+      -0.6627063751220703,
+      -0.9462723731994629
+    ],
+    [
+      0.9288578033447266,
+      0.6591782569885254,
+      0.9439380168914795
+    ]
+  ],
+  "dimensions_m": [
+    1.8561762571334839,
+    1.3218846321105957,
+    1.8902103900909424
+  ],
+  "geometry_fingerprint": "f93c170ad9dafc8473a49545338651cb3400c81936d479072286522b33685743",
+  "armatures": 0,
+  "animation_clips": [],
+  "preview_path": "Previews/Batch_002/V21-MINT-INDIAN-YOGI-MEDITATING.png"
+}

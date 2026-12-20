@@ -1,0 +1,64 @@
+{
+  "asset_id": "V21-MINT-KONARK-SUN-TEMPLE-WHEEL",
+  "asset_name": "Konark Sun Temple Wheel",
+  "category": "07_Buildings",
+  "subcategory": "buildings",
+  "classification": "Indian",
+  "classification_evidence": "Listed in the pinned Mint India collection; cultural or landmark accuracy remains unapproved.",
+  "original_source_url": "https://mint.gg/free-3d-models/konark-sun-temple-wheel",
+  "original_creator": "Mint AI 3D Modeler (provider-reported)",
+  "license": "CC0-1.0",
+  "license_evidence": "https://github.com/mintdotgg/free-3d-models/blob/208079d7a393d4f6efa4050d7856588e21d88efa/README.md#license",
+  "attribution_required": false,
+  "files": [
+    {
+      "path": "07_Buildings/Indian/konark-sun-temple-wheel.glb",
+      "sha256": "71c42882a054510b14352cb041e5fda354062c78dd72ad564d33ccddbe31f80e",
+      "bytes": 3914852
+    }
+  ],
+  "primary_repository_path": "07_Buildings/Indian/konark-sun-temple-wheel.glb",
+  "file_format": "GLB",
+  "file_size_bytes": 3914852,
+  "sha256": "71c42882a054510b14352cb041e5fda354062c78dd72ad564d33ccddbe31f80e",
+  "geometry_validation_status": "TECHNICAL_PASS",
+  "texture_validation_status": "PASS",
+  "scale_validation_status": "REVIEW_REQUIRED",
+  "orientation_validation_status": "REVIEW_REQUIRED",
+  "geometry_fingerprint": "a69fd878b6b1a2318b65d689de667c84780bd14de637c2baaa39fd0898cf0fb3",
+  "geometry_statistics": {
+    "mesh_count": 1,
+    "vertices": 18836,
+    "triangles": 18940,
+    "materials": 1,
+    "uv_meshes": 1,
+    "bounds_m": [
+      [
+        -0.9482803344726562,
+        -0.17761369049549103,
+        -0.9484003782272339
+      ],
+      [
+        0.9496521949768066,
+        0.16950686275959015,
+        0.9651534557342529
+      ]
+    ],
+    "dimensions_m": [
+      1.897932529449463,
+      0.3471205532550812,
+      1.9135538339614868
+    ]
+  },
+  "rigging_available": false,
+  "animation_available": false,
+  "animation_clips": [],
+  "preview_path": "Previews/Batch_002/V21-MINT-KONARK-SUN-TEMPLE-WHEEL.png",
+  "validation_report": "Validation_Reports/Batch_002/V21-MINT-KONARK-SUN-TEMPLE-WHEEL.json",
+  "github_verification_status": "PENDING_BATCH_002_REMOTE_COMMIT",
+  "production_approval_status": "NOT_APPROVED",
+  "muse_compatibility_status": "MUSE_TEST_PENDING",
+  "batch": 2,
+  "description": "A carved stone chariot wheel with eight thick decorated spokes, a central hub and a rim covered in relief patterns.",
+  "validation_notes": "Static AI-generated mesh. Blender import, embedded texture decode, geometry and diagnostic preview passed. Real-world scale, anatomy or architecture accuracy, functional details and close-up quality remain unapproved."
+}

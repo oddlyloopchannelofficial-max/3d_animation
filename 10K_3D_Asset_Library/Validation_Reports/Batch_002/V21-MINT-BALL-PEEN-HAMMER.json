@@ -1,0 +1,67 @@
+{
+  "asset_id": "V21-MINT-BALL-PEEN-HAMMER",
+  "source_path": "13_Mechanical_Components/International/ball-peen-hammer.glb",
+  "file_readable": true,
+  "checksum_pass": true,
+  "blender_import": true,
+  "geometry_status": "TECHNICAL_PASS",
+  "texture_status": "PASS",
+  "scale_status": "REVIEW_REQUIRED",
+  "orientation_status": "REVIEW_REQUIRED",
+  "preview_status": "RENDERED",
+  "production_approval_status": "NOT_APPROVED",
+  "muse_compatibility_status": "MUSE_TEST_PENDING",
+  "actual_sha256": "6841236c4142b291ab57a7409e9f1542a275d0d84fed199d333deaece676bafd",
+  "mesh_count": 1,
+  "vertices": 11614,
+  "triangles": 19640,
+  "materials": 1,
+  "uv_meshes": 1,
+  "textures": [
+    {
+      "name": "diffuse",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "normal",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "orm",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    }
+  ],
+  "bounds_m": [
+    [
+      -0.13624100387096405,
+      -0.3971192240715027,
+      -0.9416477084159851
+    ],
+    [
+      0.1371755450963974,
+      0.3966560959815979,
+      0.9545462727546692
+    ]
+  ],
+  "dimensions_m": [
+    0.27341654896736145,
+    0.7937753200531006,
+    1.8961939811706543
+  ],
+  "geometry_fingerprint": "8821a8a9192c0c1448de7a51e875db2c663eb62c15a9d9136258f92e66f91acc",
+  "armatures": 0,
+  "animation_clips": [],
+  "preview_path": "Previews/Batch_002/V21-MINT-BALL-PEEN-HAMMER.png"
+}

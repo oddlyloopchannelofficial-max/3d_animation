@@ -1,0 +1,67 @@
+{
+  "asset_id": "V21-MINT-INDIAN-SECURITY-GUARD",
+  "source_path": "01_Humans/Indian/indian-security-guard.glb",
+  "file_readable": true,
+  "checksum_pass": true,
+  "blender_import": true,
+  "geometry_status": "TECHNICAL_PASS",
+  "texture_status": "PASS",
+  "scale_status": "REVIEW_REQUIRED",
+  "orientation_status": "REVIEW_REQUIRED",
+  "preview_status": "RENDERED",
+  "production_approval_status": "NOT_APPROVED",
+  "muse_compatibility_status": "MUSE_TEST_PENDING",
+  "actual_sha256": "ae50b58e53549c1d4a75327e90939291164d0bb82196937c645bd1316c0c7de4",
+  "mesh_count": 1,
+  "vertices": 13340,
+  "triangles": 19322,
+  "materials": 1,
+  "uv_meshes": 1,
+  "textures": [
+    {
+      "name": "diffuse",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "normal",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "orm",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    }
+  ],
+  "bounds_m": [
+    [
+      -0.36327028274536133,
+      -0.1858305037021637,
+      -0.9532298445701599
+    ],
+    [
+      0.3635636568069458,
+      0.18230852484703064,
+      0.9496977925300598
+    ]
+  ],
+  "dimensions_m": [
+    0.7268339395523071,
+    0.36813902854919434,
+    1.9029276371002197
+  ],
+  "geometry_fingerprint": "19b32f820c05db4267503b02cc40ded343b0faa4669cf2b21c50f644c79f21d4",
+  "armatures": 0,
+  "animation_clips": [],
+  "preview_path": "Previews/Batch_002/V21-MINT-INDIAN-SECURITY-GUARD.png"
+}

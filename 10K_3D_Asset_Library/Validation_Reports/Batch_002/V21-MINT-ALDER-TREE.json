@@ -1,0 +1,67 @@
+{
+  "asset_id": "V21-MINT-ALDER-TREE",
+  "source_path": "08_Trees_Plants/International/alder-tree.glb",
+  "file_readable": true,
+  "checksum_pass": true,
+  "blender_import": true,
+  "geometry_status": "TECHNICAL_PASS",
+  "texture_status": "PASS",
+  "scale_status": "REVIEW_REQUIRED",
+  "orientation_status": "REVIEW_REQUIRED",
+  "preview_status": "RENDERED",
+  "production_approval_status": "NOT_APPROVED",
+  "muse_compatibility_status": "MUSE_TEST_PENDING",
+  "actual_sha256": "b040952117d698447544e7f927e77d46d83e3a8f3ecd1225467c8b71091900a4",
+  "mesh_count": 1,
+  "vertices": 18577,
+  "triangles": 18636,
+  "materials": 1,
+  "uv_meshes": 1,
+  "textures": [
+    {
+      "name": "diffuse",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "normal",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "orm",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    }
+  ],
+  "bounds_m": [
+    [
+      -0.6400474309921265,
+      -0.6499776840209961,
+      -0.950448751449585
+    ],
+    [
+      0.6381176710128784,
+      0.6465141773223877,
+      0.9357795715332031
+    ]
+  ],
+  "dimensions_m": [
+    1.2781651020050049,
+    1.2964918613433838,
+    1.886228322982788
+  ],
+  "geometry_fingerprint": "b048d65c6edf117e1279ec3b1251abc79c0fa87f48fbc425d36cb29a4dc683d8",
+  "armatures": 0,
+  "animation_clips": [],
+  "preview_path": "Previews/Batch_002/V21-MINT-ALDER-TREE.png"
+}

@@ -1,0 +1,64 @@
+{
+  "asset_id": "V21-MINT-BEDROOM-WARDROBE",
+  "asset_name": "Bedroom Wardrobe",
+  "category": "11_Furniture",
+  "subcategory": "furniture",
+  "classification": "International",
+  "classification_evidence": "General international catalog asset; no Indian classification asserted.",
+  "original_source_url": "https://mint.gg/free-3d-models/bedroom-wardrobe",
+  "original_creator": "Mint AI 3D Modeler (provider-reported)",
+  "license": "CC0-1.0",
+  "license_evidence": "https://github.com/mintdotgg/free-3d-models/blob/208079d7a393d4f6efa4050d7856588e21d88efa/README.md#license",
+  "attribution_required": false,
+  "files": [
+    {
+      "path": "11_Furniture/International/bedroom-wardrobe.glb",
+      "sha256": "bcd1a71b26e5109d1ef180342f8f40a5ac2a13d4f7f8ebf743c486c25ad8aa3a",
+      "bytes": 1335652
+    }
+  ],
+  "primary_repository_path": "11_Furniture/International/bedroom-wardrobe.glb",
+  "file_format": "GLB",
+  "file_size_bytes": 1335652,
+  "sha256": "bcd1a71b26e5109d1ef180342f8f40a5ac2a13d4f7f8ebf743c486c25ad8aa3a",
+  "geometry_validation_status": "TECHNICAL_PASS",
+  "texture_validation_status": "PASS",
+  "scale_validation_status": "REVIEW_REQUIRED",
+  "orientation_validation_status": "REVIEW_REQUIRED",
+  "geometry_fingerprint": "2411f6141d8099bb8d000125e5d4c11e0365e7266edcab70c49c657fadcad229",
+  "geometry_statistics": {
+    "mesh_count": 1,
+    "vertices": 14832,
+    "triangles": 19492,
+    "materials": 1,
+    "uv_meshes": 1,
+    "bounds_m": [
+      [
+        -0.5663926601409912,
+        -0.257163941860199,
+        -0.9501752853393555
+      ],
+      [
+        0.5658392906188965,
+        0.254984974861145,
+        0.9493995904922485
+      ]
+    ],
+    "dimensions_m": [
+      1.1322319507598877,
+      0.512148916721344,
+      1.899574875831604
+    ]
+  },
+  "rigging_available": false,
+  "animation_available": false,
+  "animation_clips": [],
+  "preview_path": "Previews/Batch_002/V21-MINT-BEDROOM-WARDROBE.png",
+  "validation_report": "Validation_Reports/Batch_002/V21-MINT-BEDROOM-WARDROBE.json",
+  "github_verification_status": "PENDING_BATCH_002_REMOTE_COMMIT",
+  "production_approval_status": "NOT_APPROVED",
+  "muse_compatibility_status": "MUSE_TEST_PENDING",
+  "batch": 2,
+  "description": "A tall white two-door wardrobe with raised rectangular panels on each door and small round brass knobs.",
+  "validation_notes": "Static AI-generated mesh. Blender import, embedded texture decode, geometry and diagnostic preview passed. Real-world scale, anatomy or architecture accuracy, functional details and close-up quality remain unapproved."
+}

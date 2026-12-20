@@ -1,0 +1,67 @@
+{
+  "asset_id": "V21-MINT-BLUE-VELVET-SOFA",
+  "source_path": "11_Furniture/International/blue-velvet-sofa.glb",
+  "file_readable": true,
+  "checksum_pass": true,
+  "blender_import": true,
+  "geometry_status": "TECHNICAL_PASS",
+  "texture_status": "PASS",
+  "scale_status": "REVIEW_REQUIRED",
+  "orientation_status": "REVIEW_REQUIRED",
+  "preview_status": "RENDERED",
+  "production_approval_status": "NOT_APPROVED",
+  "muse_compatibility_status": "MUSE_TEST_PENDING",
+  "actual_sha256": "c274b3a7a83c682556fd844f1de030c4fc1986aea9b097712519527f4be6e3e2",
+  "mesh_count": 1,
+  "vertices": 13255,
+  "triangles": 19058,
+  "materials": 1,
+  "uv_meshes": 1,
+  "textures": [
+    {
+      "name": "diffuse",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "normal",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "orm",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    }
+  ],
+  "bounds_m": [
+    [
+      -0.9500502347946167,
+      -0.4299038052558899,
+      -0.45756757259368896
+    ],
+    [
+      0.9497543573379517,
+      0.44391369819641113,
+      0.4433327317237854
+    ]
+  ],
+  "dimensions_m": [
+    1.8998045921325684,
+    0.873817503452301,
+    0.9009003043174744
+  ],
+  "geometry_fingerprint": "c6f655703d1dba6a97e354c2fcaaa15811cdad1f9b1e0ed18f33acca757e8dfc",
+  "armatures": 0,
+  "animation_clips": [],
+  "preview_path": "Previews/Batch_002/V21-MINT-BLUE-VELVET-SOFA.png"
+}

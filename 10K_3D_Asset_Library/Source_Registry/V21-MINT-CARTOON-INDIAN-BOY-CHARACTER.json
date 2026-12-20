@@ -1,0 +1,64 @@
+{
+  "asset_id": "V21-MINT-CARTOON-INDIAN-BOY-CHARACTER",
+  "asset_name": "Cartoon Indian Boy Character",
+  "category": "01_Humans",
+  "subcategory": "characters",
+  "classification": "Indian",
+  "classification_evidence": "Listed in the pinned Mint India collection; cultural or landmark accuracy remains unapproved.",
+  "original_source_url": "https://mint.gg/free-3d-models/cartoon-indian-boy-character",
+  "original_creator": "Mint AI 3D Modeler (provider-reported)",
+  "license": "CC0-1.0",
+  "license_evidence": "https://github.com/mintdotgg/free-3d-models/blob/208079d7a393d4f6efa4050d7856588e21d88efa/README.md#license",
+  "attribution_required": false,
+  "files": [
+    {
+      "path": "01_Humans/Indian/cartoon-indian-boy-character.glb",
+      "sha256": "3659498a7705ba0c3628f8f2b6584e532f9412305c6c1c675b55db80b2f9c09d",
+      "bytes": 1461364
+    }
+  ],
+  "primary_repository_path": "01_Humans/Indian/cartoon-indian-boy-character.glb",
+  "file_format": "GLB",
+  "file_size_bytes": 1461364,
+  "sha256": "3659498a7705ba0c3628f8f2b6584e532f9412305c6c1c675b55db80b2f9c09d",
+  "geometry_validation_status": "TECHNICAL_PASS",
+  "texture_validation_status": "PASS",
+  "scale_validation_status": "REVIEW_REQUIRED",
+  "orientation_validation_status": "REVIEW_REQUIRED",
+  "geometry_fingerprint": "5de9db4ab5dee412320e223f5b1f65169c4aa5d20bcaae80c8468eef7e247ee9",
+  "geometry_statistics": {
+    "mesh_count": 1,
+    "vertices": 13716,
+    "triangles": 19398,
+    "materials": 1,
+    "uv_meshes": 1,
+    "bounds_m": [
+      [
+        -0.5344135761260986,
+        -0.39772284030914307,
+        -0.9520138502120972
+      ],
+      [
+        0.5271267890930176,
+        0.4018038511276245,
+        0.951725959777832
+      ]
+    ],
+    "dimensions_m": [
+      1.0615403652191162,
+      0.7995266914367676,
+      1.9037398099899292
+    ]
+  },
+  "rigging_available": false,
+  "animation_available": false,
+  "animation_clips": [],
+  "preview_path": "Previews/Batch_002/V21-MINT-CARTOON-INDIAN-BOY-CHARACTER.png",
+  "validation_report": "Validation_Reports/Batch_002/V21-MINT-CARTOON-INDIAN-BOY-CHARACTER.json",
+  "github_verification_status": "PENDING_BATCH_002_REMOTE_COMMIT",
+  "production_approval_status": "NOT_APPROVED",
+  "muse_compatibility_status": "MUSE_TEST_PENDING",
+  "batch": 2,
+  "description": "A cartoon boy with a large head, black swept hair, big expressive eyes and an open smiling mouth, raising one hand in a wave.",
+  "validation_notes": "Static AI-generated mesh. Blender import, embedded texture decode, geometry and diagnostic preview passed. Real-world scale, anatomy or architecture accuracy, functional details and close-up quality remain unapproved."
+}

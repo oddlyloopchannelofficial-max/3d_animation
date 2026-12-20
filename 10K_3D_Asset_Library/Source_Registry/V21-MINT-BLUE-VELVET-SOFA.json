@@ -1,0 +1,64 @@
+{
+  "asset_id": "V21-MINT-BLUE-VELVET-SOFA",
+  "asset_name": "Blue Velvet Sofa",
+  "category": "11_Furniture",
+  "subcategory": "furniture",
+  "classification": "International",
+  "classification_evidence": "General international catalog asset; no Indian classification asserted.",
+  "original_source_url": "https://mint.gg/free-3d-models/blue-velvet-sofa",
+  "original_creator": "Mint AI 3D Modeler (provider-reported)",
+  "license": "CC0-1.0",
+  "license_evidence": "https://github.com/mintdotgg/free-3d-models/blob/208079d7a393d4f6efa4050d7856588e21d88efa/README.md#license",
+  "attribution_required": false,
+  "files": [
+    {
+      "path": "11_Furniture/International/blue-velvet-sofa.glb",
+      "sha256": "c274b3a7a83c682556fd844f1de030c4fc1986aea9b097712519527f4be6e3e2",
+      "bytes": 1150684
+    }
+  ],
+  "primary_repository_path": "11_Furniture/International/blue-velvet-sofa.glb",
+  "file_format": "GLB",
+  "file_size_bytes": 1150684,
+  "sha256": "c274b3a7a83c682556fd844f1de030c4fc1986aea9b097712519527f4be6e3e2",
+  "geometry_validation_status": "TECHNICAL_PASS",
+  "texture_validation_status": "PASS",
+  "scale_validation_status": "REVIEW_REQUIRED",
+  "orientation_validation_status": "REVIEW_REQUIRED",
+  "geometry_fingerprint": "c6f655703d1dba6a97e354c2fcaaa15811cdad1f9b1e0ed18f33acca757e8dfc",
+  "geometry_statistics": {
+    "mesh_count": 1,
+    "vertices": 13255,
+    "triangles": 19058,
+    "materials": 1,
+    "uv_meshes": 1,
+    "bounds_m": [
+      [
+        -0.9500502347946167,
+        -0.4299038052558899,
+        -0.45756757259368896
+      ],
+      [
+        0.9497543573379517,
+        0.44391369819641113,
+        0.4433327317237854
+      ]
+    ],
+    "dimensions_m": [
+      1.8998045921325684,
+      0.873817503452301,
+      0.9009003043174744
+    ]
+  },
+  "rigging_available": false,
+  "animation_available": false,
+  "animation_clips": [],
+  "preview_path": "Previews/Batch_002/V21-MINT-BLUE-VELVET-SOFA.png",
+  "validation_report": "Validation_Reports/Batch_002/V21-MINT-BLUE-VELVET-SOFA.json",
+  "github_verification_status": "PENDING_BATCH_002_REMOTE_COMMIT",
+  "production_approval_status": "NOT_APPROVED",
+  "muse_compatibility_status": "MUSE_TEST_PENDING",
+  "batch": 2,
+  "description": "Three-seat sofa upholstered in soft blue velvet, with plump back cushions, three loose seat cushions and gently flared rounded arms.",
+  "validation_notes": "Static AI-generated mesh. Blender import, embedded texture decode, geometry and diagnostic preview passed. Real-world scale, anatomy or architecture accuracy, functional details and close-up quality remain unapproved."
+}

@@ -1,0 +1,67 @@
+{
+  "asset_id": "V21-MINT-INDIAN-WARRIOR-WITH-SWORD",
+  "source_path": "01_Humans/Indian/indian-warrior-with-sword.glb",
+  "file_readable": true,
+  "checksum_pass": true,
+  "blender_import": true,
+  "geometry_status": "TECHNICAL_PASS",
+  "texture_status": "PASS",
+  "scale_status": "REVIEW_REQUIRED",
+  "orientation_status": "REVIEW_REQUIRED",
+  "preview_status": "RENDERED",
+  "production_approval_status": "NOT_APPROVED",
+  "muse_compatibility_status": "MUSE_TEST_PENDING",
+  "actual_sha256": "41538efd9edc21edcb897d87721dd79c3a227acce1f60045822ee69750311a3c",
+  "mesh_count": 1,
+  "vertices": 17882,
+  "triangles": 19608,
+  "materials": 1,
+  "uv_meshes": 1,
+  "textures": [
+    {
+      "name": "diffuse",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "normal",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "orm",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    }
+  ],
+  "bounds_m": [
+    [
+      -0.4987083673477173,
+      -0.599700927734375,
+      -0.9531301856040955
+    ],
+    [
+      0.4991869330406189,
+      0.5886971950531006,
+      0.9693737626075745
+    ]
+  ],
+  "dimensions_m": [
+    0.9978953003883362,
+    1.1883981227874756,
+    1.92250394821167
+  ],
+  "geometry_fingerprint": "f320e4bbe3cf7615bde68a2352a9ef4e45ca36733d705fe2bdc6427a45ebdcd5",
+  "armatures": 0,
+  "animation_clips": [],
+  "preview_path": "Previews/Batch_002/V21-MINT-INDIAN-WARRIOR-WITH-SWORD.png"
+}

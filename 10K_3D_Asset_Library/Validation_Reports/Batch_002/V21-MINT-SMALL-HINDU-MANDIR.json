@@ -1,0 +1,67 @@
+{
+  "asset_id": "V21-MINT-SMALL-HINDU-MANDIR",
+  "source_path": "07_Buildings/Indian/small-hindu-mandir.glb",
+  "file_readable": true,
+  "checksum_pass": true,
+  "blender_import": true,
+  "geometry_status": "TECHNICAL_PASS",
+  "texture_status": "PASS",
+  "scale_status": "REVIEW_REQUIRED",
+  "orientation_status": "REVIEW_REQUIRED",
+  "preview_status": "RENDERED",
+  "production_approval_status": "NOT_APPROVED",
+  "muse_compatibility_status": "MUSE_TEST_PENDING",
+  "actual_sha256": "b521aeb6c39316be11c53d77ebc8d714e50dae272405a19515d43d52a041fc7b",
+  "mesh_count": 1,
+  "vertices": 18250,
+  "triangles": 19004,
+  "materials": 1,
+  "uv_meshes": 1,
+  "textures": [
+    {
+      "name": "diffuse",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "normal",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "orm",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    }
+  ],
+  "bounds_m": [
+    [
+      -0.7193126678466797,
+      -0.7244387865066528,
+      -0.9475370645523071
+    ],
+    [
+      0.7187241315841675,
+      0.7192870378494263,
+      0.9450315237045288
+    ]
+  ],
+  "dimensions_m": [
+    1.4380367994308472,
+    1.443725824356079,
+    1.892568588256836
+  ],
+  "geometry_fingerprint": "b5f93c8e66dbdd9d44c6d49145ae7c46fdce4eb77bc915a6a745072367edc651",
+  "armatures": 0,
+  "animation_clips": [],
+  "preview_path": "Previews/Batch_002/V21-MINT-SMALL-HINDU-MANDIR.png"
+}

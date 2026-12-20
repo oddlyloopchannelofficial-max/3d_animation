@@ -1,0 +1,67 @@
+{
+  "asset_id": "V21-MINT-CARTOON-INDIAN-FARMER",
+  "source_path": "01_Humans/Indian/cartoon-indian-farmer.glb",
+  "file_readable": true,
+  "checksum_pass": true,
+  "blender_import": true,
+  "geometry_status": "TECHNICAL_PASS",
+  "texture_status": "PASS",
+  "scale_status": "REVIEW_REQUIRED",
+  "orientation_status": "REVIEW_REQUIRED",
+  "preview_status": "RENDERED",
+  "production_approval_status": "NOT_APPROVED",
+  "muse_compatibility_status": "MUSE_TEST_PENDING",
+  "actual_sha256": "83d9eb10d7a30aeea4e9590484727c8e6a2f059a0edae33474314da21d14804f",
+  "mesh_count": 1,
+  "vertices": 14398,
+  "triangles": 19850,
+  "materials": 1,
+  "uv_meshes": 1,
+  "textures": [
+    {
+      "name": "diffuse",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "normal",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "orm",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    }
+  ],
+  "bounds_m": [
+    [
+      -0.4798690676689148,
+      -0.49780839681625366,
+      -0.9546524286270142
+    ],
+    [
+      0.48635226488113403,
+      0.498251736164093,
+      0.9503713846206665
+    ]
+  ],
+  "dimensions_m": [
+    0.9662213325500488,
+    0.9960601329803467,
+    1.9050238132476807
+  ],
+  "geometry_fingerprint": "ea4e1caf3f82976ef3601102ee1e456538359915ed522d5eb4122ac53d760831",
+  "armatures": 0,
+  "animation_clips": [],
+  "preview_path": "Previews/Batch_002/V21-MINT-CARTOON-INDIAN-FARMER.png"
+}

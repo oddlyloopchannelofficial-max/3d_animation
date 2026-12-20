@@ -1,0 +1,64 @@
+{
+  "asset_id": "V21-MINT-INDIAN-BUSINESSMAN-IN-SUIT",
+  "asset_name": "Indian Businessman in Suit",
+  "category": "01_Humans",
+  "subcategory": "characters",
+  "classification": "Indian",
+  "classification_evidence": "Listed in the pinned Mint India collection; cultural or landmark accuracy remains unapproved.",
+  "original_source_url": "https://mint.gg/free-3d-models/indian-businessman-in-suit",
+  "original_creator": "Mint AI 3D Modeler (provider-reported)",
+  "license": "CC0-1.0",
+  "license_evidence": "https://github.com/mintdotgg/free-3d-models/blob/208079d7a393d4f6efa4050d7856588e21d88efa/README.md#license",
+  "attribution_required": false,
+  "files": [
+    {
+      "path": "01_Humans/Indian/indian-businessman-in-suit.glb",
+      "sha256": "0dfffc6058a925f5cd17b75119c02623662a121cc9ece27ba5a4c4186161e49a",
+      "bytes": 1179124
+    }
+  ],
+  "primary_repository_path": "01_Humans/Indian/indian-businessman-in-suit.glb",
+  "file_format": "GLB",
+  "file_size_bytes": 1179124,
+  "sha256": "0dfffc6058a925f5cd17b75119c02623662a121cc9ece27ba5a4c4186161e49a",
+  "geometry_validation_status": "TECHNICAL_PASS",
+  "texture_validation_status": "PASS",
+  "scale_validation_status": "REVIEW_REQUIRED",
+  "orientation_validation_status": "REVIEW_REQUIRED",
+  "geometry_fingerprint": "9b2aec0d09615158f7f72e0f1592ad1eb614717e25d289441a4822d28012e0a8",
+  "geometry_statistics": {
+    "mesh_count": 1,
+    "vertices": 12926,
+    "triangles": 19514,
+    "materials": 1,
+    "uv_meshes": 1,
+    "bounds_m": [
+      [
+        -0.26511430740356445,
+        -0.1985684484243393,
+        -0.9574477076530457
+      ],
+      [
+        0.2670801877975464,
+        0.19514606893062592,
+        0.9568882584571838
+      ]
+    ],
+    "dimensions_m": [
+      0.5321944952011108,
+      0.3937145173549652,
+      1.9143359661102295
+    ]
+  },
+  "rigging_available": false,
+  "animation_available": false,
+  "animation_clips": [],
+  "preview_path": "Previews/Batch_002/V21-MINT-INDIAN-BUSINESSMAN-IN-SUIT.png",
+  "validation_report": "Validation_Reports/Batch_002/V21-MINT-INDIAN-BUSINESSMAN-IN-SUIT.json",
+  "github_verification_status": "PENDING_BATCH_002_REMOTE_COMMIT",
+  "production_approval_status": "NOT_APPROVED",
+  "muse_compatibility_status": "MUSE_TEST_PENDING",
+  "batch": 2,
+  "description": "Realistic bearded man in a charcoal gray suit, white shirt and burgundy tie, standing with his arms crossed.",
+  "validation_notes": "Static AI-generated mesh. Blender import, embedded texture decode, geometry and diagnostic preview passed. Real-world scale, anatomy or architecture accuracy, functional details and close-up quality remain unapproved."
+}

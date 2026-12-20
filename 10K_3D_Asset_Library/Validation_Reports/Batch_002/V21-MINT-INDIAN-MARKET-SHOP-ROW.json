@@ -1,0 +1,67 @@
+{
+  "asset_id": "V21-MINT-INDIAN-MARKET-SHOP-ROW",
+  "source_path": "07_Buildings/Indian/indian-market-shop-row.glb",
+  "file_readable": true,
+  "checksum_pass": true,
+  "blender_import": true,
+  "geometry_status": "TECHNICAL_PASS",
+  "texture_status": "PASS",
+  "scale_status": "REVIEW_REQUIRED",
+  "orientation_status": "REVIEW_REQUIRED",
+  "preview_status": "RENDERED",
+  "production_approval_status": "NOT_APPROVED",
+  "muse_compatibility_status": "MUSE_TEST_PENDING",
+  "actual_sha256": "c97de1c9d96e3bbcd375232216d7a869cc4c47d97e02edc6d0f0992f284ef86f",
+  "mesh_count": 1,
+  "vertices": 18478,
+  "triangles": 19538,
+  "materials": 1,
+  "uv_meshes": 1,
+  "textures": [
+    {
+      "name": "diffuse",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "normal",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "orm",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    }
+  ],
+  "bounds_m": [
+    [
+      -0.8478270769119263,
+      -0.925113320350647,
+      -0.7314335107803345
+    ],
+    [
+      0.8540306091308594,
+      0.9510698318481445,
+      0.6804758310317993
+    ]
+  ],
+  "dimensions_m": [
+    1.7018576860427856,
+    1.8761831521987915,
+    1.4119093418121338
+  ],
+  "geometry_fingerprint": "e7b80114b78be78b4b3e0e0659b4f3204fb3ec461cd022e2ce9c12726785856a",
+  "armatures": 0,
+  "animation_clips": [],
+  "preview_path": "Previews/Batch_002/V21-MINT-INDIAN-MARKET-SHOP-ROW.png"
+}

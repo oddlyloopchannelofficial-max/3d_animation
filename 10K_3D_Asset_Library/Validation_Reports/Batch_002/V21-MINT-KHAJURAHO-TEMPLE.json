@@ -1,0 +1,67 @@
+{
+  "asset_id": "V21-MINT-KHAJURAHO-TEMPLE",
+  "source_path": "07_Buildings/Indian/khajuraho-temple.glb",
+  "file_readable": true,
+  "checksum_pass": true,
+  "blender_import": true,
+  "geometry_status": "TECHNICAL_PASS",
+  "texture_status": "PASS",
+  "scale_status": "REVIEW_REQUIRED",
+  "orientation_status": "REVIEW_REQUIRED",
+  "preview_status": "RENDERED",
+  "production_approval_status": "NOT_APPROVED",
+  "muse_compatibility_status": "MUSE_TEST_PENDING",
+  "actual_sha256": "5930a2c1172a57cf018dd326b711825425e87fbe4d2b236e6aa6e9d5fb3b10bc",
+  "mesh_count": 1,
+  "vertices": 25393,
+  "triangles": 19738,
+  "materials": 1,
+  "uv_meshes": 1,
+  "textures": [
+    {
+      "name": "diffuse",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "normal",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "orm",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    }
+  ],
+  "bounds_m": [
+    [
+      -0.8914573788642883,
+      -0.8970615863800049,
+      -0.9363776445388794
+    ],
+    [
+      0.893010675907135,
+      0.898013710975647,
+      0.9564880132675171
+    ]
+  ],
+  "dimensions_m": [
+    1.7844680547714233,
+    1.7950752973556519,
+    1.8928656578063965
+  ],
+  "geometry_fingerprint": "de0cf339a8cd01857f699469b74d7b359b34b9921f29e8d71f29eee941f93d64",
+  "armatures": 0,
+  "animation_clips": [],
+  "preview_path": "Previews/Batch_002/V21-MINT-KHAJURAHO-TEMPLE.png"
+}

@@ -1,0 +1,64 @@
+{
+  "asset_id": "V21-MINT-BALL-PEEN-HAMMER",
+  "asset_name": "Ball Peen Hammer",
+  "category": "13_Mechanical_Components",
+  "subcategory": "tools",
+  "classification": "International",
+  "classification_evidence": "General international catalog asset; no Indian classification asserted.",
+  "original_source_url": "https://mint.gg/free-3d-models/ball-peen-hammer",
+  "original_creator": "Mint AI 3D Modeler (provider-reported)",
+  "license": "CC0-1.0",
+  "license_evidence": "https://github.com/mintdotgg/free-3d-models/blob/208079d7a393d4f6efa4050d7856588e21d88efa/README.md#license",
+  "attribution_required": false,
+  "files": [
+    {
+      "path": "13_Mechanical_Components/International/ball-peen-hammer.glb",
+      "sha256": "6841236c4142b291ab57a7409e9f1542a275d0d84fed199d333deaece676bafd",
+      "bytes": 1675356
+    }
+  ],
+  "primary_repository_path": "13_Mechanical_Components/International/ball-peen-hammer.glb",
+  "file_format": "GLB",
+  "file_size_bytes": 1675356,
+  "sha256": "6841236c4142b291ab57a7409e9f1542a275d0d84fed199d333deaece676bafd",
+  "geometry_validation_status": "TECHNICAL_PASS",
+  "texture_validation_status": "PASS",
+  "scale_validation_status": "REVIEW_REQUIRED",
+  "orientation_validation_status": "REVIEW_REQUIRED",
+  "geometry_fingerprint": "8821a8a9192c0c1448de7a51e875db2c663eb62c15a9d9136258f92e66f91acc",
+  "geometry_statistics": {
+    "mesh_count": 1,
+    "vertices": 11614,
+    "triangles": 19640,
+    "materials": 1,
+    "uv_meshes": 1,
+    "bounds_m": [
+      [
+        -0.13624100387096405,
+        -0.3971192240715027,
+        -0.9416477084159851
+      ],
+      [
+        0.1371755450963974,
+        0.3966560959815979,
+        0.9545462727546692
+      ]
+    ],
+    "dimensions_m": [
+      0.27341654896736145,
+      0.7937753200531006,
+      1.8961939811706543
+    ]
+  },
+  "rigging_available": false,
+  "animation_available": false,
+  "animation_clips": [],
+  "preview_path": "Previews/Batch_002/V21-MINT-BALL-PEEN-HAMMER.png",
+  "validation_report": "Validation_Reports/Batch_002/V21-MINT-BALL-PEEN-HAMMER.json",
+  "github_verification_status": "PENDING_BATCH_002_REMOTE_COMMIT",
+  "production_approval_status": "NOT_APPROVED",
+  "muse_compatibility_status": "MUSE_TEST_PENDING",
+  "batch": 2,
+  "description": "A ball peen hammer with a polished gray steel head, one rounded ball end and one flat striking face, mounted on a straight wooden handle in warm orange tones.",
+  "validation_notes": "Static AI-generated mesh. Blender import, embedded texture decode, geometry and diagnostic preview passed. Real-world scale, anatomy or architecture accuracy, functional details and close-up quality remain unapproved."
+}

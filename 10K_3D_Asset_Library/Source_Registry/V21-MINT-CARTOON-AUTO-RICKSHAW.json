@@ -1,0 +1,64 @@
+{
+  "asset_id": "V21-MINT-CARTOON-AUTO-RICKSHAW",
+  "asset_name": "Cartoon Auto Rickshaw",
+  "category": "10_Vehicles",
+  "subcategory": "cars",
+  "classification": "Indian",
+  "classification_evidence": "Listed in the pinned Mint India collection; cultural or landmark accuracy remains unapproved.",
+  "original_source_url": "https://mint.gg/free-3d-models/cartoon-auto-rickshaw",
+  "original_creator": "Mint AI 3D Modeler (provider-reported)",
+  "license": "CC0-1.0",
+  "license_evidence": "https://github.com/mintdotgg/free-3d-models/blob/208079d7a393d4f6efa4050d7856588e21d88efa/README.md#license",
+  "attribution_required": false,
+  "files": [
+    {
+      "path": "10_Vehicles/Indian/cartoon-auto-rickshaw.glb",
+      "sha256": "f9b47c330516351a1d356399b8a52decb8cb75b094331d1ee226840907a6a8d0",
+      "bytes": 1383344
+    }
+  ],
+  "primary_repository_path": "10_Vehicles/Indian/cartoon-auto-rickshaw.glb",
+  "file_format": "GLB",
+  "file_size_bytes": 1383344,
+  "sha256": "f9b47c330516351a1d356399b8a52decb8cb75b094331d1ee226840907a6a8d0",
+  "geometry_validation_status": "TECHNICAL_PASS",
+  "texture_validation_status": "PASS",
+  "scale_validation_status": "REVIEW_REQUIRED",
+  "orientation_validation_status": "REVIEW_REQUIRED",
+  "geometry_fingerprint": "809ea347c959f6148b0c838a463a209ba21afa6a37e52da9b09f21f275bd06d5",
+  "geometry_statistics": {
+    "mesh_count": 1,
+    "vertices": 14858,
+    "triangles": 19356,
+    "materials": 1,
+    "uv_meshes": 1,
+    "bounds_m": [
+      [
+        -0.5261367559432983,
+        -0.9453727602958679,
+        -0.7085408568382263
+      ],
+      [
+        0.5262264013290405,
+        0.9463350176811218,
+        0.700207531452179
+      ]
+    ],
+    "dimensions_m": [
+      1.0523631572723389,
+      1.8917077779769897,
+      1.4087483882904053
+    ]
+  },
+  "rigging_available": false,
+  "animation_available": false,
+  "animation_clips": [],
+  "preview_path": "Previews/Batch_002/V21-MINT-CARTOON-AUTO-RICKSHAW.png",
+  "validation_report": "Validation_Reports/Batch_002/V21-MINT-CARTOON-AUTO-RICKSHAW.json",
+  "github_verification_status": "PENDING_BATCH_002_REMOTE_COMMIT",
+  "production_approval_status": "NOT_APPROVED",
+  "muse_compatibility_status": "MUSE_TEST_PENDING",
+  "batch": 2,
+  "description": "A cartoon auto rickshaw with three wheels, painted in yellow and green horizontal bands under a black rounded roof.",
+  "validation_notes": "Static AI-generated mesh. Blender import, embedded texture decode, geometry and diagnostic preview passed. Real-world scale, anatomy or architecture accuracy, functional details and close-up quality remain unapproved."
+}

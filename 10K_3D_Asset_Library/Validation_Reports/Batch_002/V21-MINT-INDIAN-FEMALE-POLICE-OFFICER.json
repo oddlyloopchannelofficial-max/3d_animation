@@ -1,0 +1,67 @@
+{
+  "asset_id": "V21-MINT-INDIAN-FEMALE-POLICE-OFFICER",
+  "source_path": "01_Humans/Indian/indian-female-police-officer.glb",
+  "file_readable": true,
+  "checksum_pass": true,
+  "blender_import": true,
+  "geometry_status": "TECHNICAL_PASS",
+  "texture_status": "PASS",
+  "scale_status": "REVIEW_REQUIRED",
+  "orientation_status": "REVIEW_REQUIRED",
+  "preview_status": "RENDERED",
+  "production_approval_status": "NOT_APPROVED",
+  "muse_compatibility_status": "MUSE_TEST_PENDING",
+  "actual_sha256": "f1b0b03b92aa44d7a8f21f0fd1b2eb0a560391932cf94706af19d647ccaf61c5",
+  "mesh_count": 1,
+  "vertices": 13332,
+  "triangles": 19290,
+  "materials": 1,
+  "uv_meshes": 1,
+  "textures": [
+    {
+      "name": "diffuse",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "normal",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "orm",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    }
+  ],
+  "bounds_m": [
+    [
+      -0.2812501788139343,
+      -0.1617950201034546,
+      -0.9511252641677856
+    ],
+    [
+      0.28174638748168945,
+      0.1644345223903656,
+      0.948743462562561
+    ]
+  ],
+  "dimensions_m": [
+    0.5629965662956238,
+    0.3262295424938202,
+    1.8998687267303467
+  ],
+  "geometry_fingerprint": "6e623eed971e0832c8bc722e9f47b9b8d2109d2a333e56a394ec8e6fa2f11526",
+  "armatures": 0,
+  "animation_clips": [],
+  "preview_path": "Previews/Batch_002/V21-MINT-INDIAN-FEMALE-POLICE-OFFICER.png"
+}

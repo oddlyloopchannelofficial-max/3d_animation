@@ -1,0 +1,67 @@
+{
+  "asset_id": "V21-MINT-BLACK-METAL-BOOKSHELF",
+  "source_path": "11_Furniture/International/black-metal-bookshelf.glb",
+  "file_readable": true,
+  "checksum_pass": true,
+  "blender_import": true,
+  "geometry_status": "TECHNICAL_PASS",
+  "texture_status": "PASS",
+  "scale_status": "REVIEW_REQUIRED",
+  "orientation_status": "REVIEW_REQUIRED",
+  "preview_status": "RENDERED",
+  "production_approval_status": "NOT_APPROVED",
+  "muse_compatibility_status": "MUSE_TEST_PENDING",
+  "actual_sha256": "1c81dae5a23b9696d458696ba2d89e08fc41f1f10e0ae931ee47bae9cc000556",
+  "mesh_count": 1,
+  "vertices": 15888,
+  "triangles": 18916,
+  "materials": 1,
+  "uv_meshes": 1,
+  "textures": [
+    {
+      "name": "diffuse",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "normal",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "orm",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    }
+  ],
+  "bounds_m": [
+    [
+      -0.684531569480896,
+      -0.21563228964805603,
+      -0.951662540435791
+    ],
+    [
+      0.6825885772705078,
+      0.22363007068634033,
+      0.937645673751831
+    ]
+  ],
+  "dimensions_m": [
+    1.3671201467514038,
+    0.43926236033439636,
+    1.889308214187622
+  ],
+  "geometry_fingerprint": "59ca8173dd4e195382eae0ff5004c1375b365088d57caa5b85311479938bda28",
+  "armatures": 0,
+  "animation_clips": [],
+  "preview_path": "Previews/Batch_002/V21-MINT-BLACK-METAL-BOOKSHELF.png"
+}

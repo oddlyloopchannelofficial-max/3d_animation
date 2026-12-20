@@ -1,0 +1,64 @@
+{
+  "asset_id": "V21-MINT-AMER-FORT-JAIPUR",
+  "asset_name": "Amer Fort Jaipur",
+  "category": "07_Buildings",
+  "subcategory": "buildings",
+  "classification": "Indian",
+  "classification_evidence": "Listed in the pinned Mint India collection; cultural or landmark accuracy remains unapproved.",
+  "original_source_url": "https://mint.gg/free-3d-models/amer-fort-jaipur",
+  "original_creator": "Mint AI 3D Modeler (provider-reported)",
+  "license": "CC0-1.0",
+  "license_evidence": "https://github.com/mintdotgg/free-3d-models/blob/208079d7a393d4f6efa4050d7856588e21d88efa/README.md#license",
+  "attribution_required": false,
+  "files": [
+    {
+      "path": "07_Buildings/Indian/amer-fort-jaipur.glb",
+      "sha256": "8195f61969376b617237d323a720de4a6abcab0df656973ca0ca990d7bc8f1e7",
+      "bytes": 2849472
+    }
+  ],
+  "primary_repository_path": "07_Buildings/Indian/amer-fort-jaipur.glb",
+  "file_format": "GLB",
+  "file_size_bytes": 2849472,
+  "sha256": "8195f61969376b617237d323a720de4a6abcab0df656973ca0ca990d7bc8f1e7",
+  "geometry_validation_status": "TECHNICAL_PASS",
+  "texture_validation_status": "PASS",
+  "scale_validation_status": "REVIEW_REQUIRED",
+  "orientation_validation_status": "REVIEW_REQUIRED",
+  "geometry_fingerprint": "889c98b9ce7f59ad1255280e87080052c6396683580b900a50a3b5fae8a67027",
+  "geometry_statistics": {
+    "mesh_count": 1,
+    "vertices": 23561,
+    "triangles": 19140,
+    "materials": 1,
+    "uv_meshes": 1,
+    "bounds_m": [
+      [
+        -0.9469591975212097,
+        -0.8534769415855408,
+        -0.41507014632225037
+      ],
+      [
+        0.9460504651069641,
+        0.8551732897758484,
+        0.3941255509853363
+      ]
+    ],
+    "dimensions_m": [
+      1.8930096626281738,
+      1.7086502313613892,
+      0.8091956973075867
+    ]
+  },
+  "rigging_available": false,
+  "animation_available": false,
+  "animation_clips": [],
+  "preview_path": "Previews/Batch_002/V21-MINT-AMER-FORT-JAIPUR.png",
+  "validation_report": "Validation_Reports/Batch_002/V21-MINT-AMER-FORT-JAIPUR.json",
+  "github_verification_status": "PENDING_BATCH_002_REMOTE_COMMIT",
+  "production_approval_status": "NOT_APPROVED",
+  "muse_compatibility_status": "MUSE_TEST_PENDING",
+  "batch": 2,
+  "description": "A sandstone-toned model of a hilltop fort with a square walled palace at the top, a small arched gate, and about ten domed pavilion towers around the roofline.",
+  "validation_notes": "Static AI-generated mesh. Blender import, embedded texture decode, geometry and diagnostic preview passed. Real-world scale, anatomy or architecture accuracy, functional details and close-up quality remain unapproved."
+}

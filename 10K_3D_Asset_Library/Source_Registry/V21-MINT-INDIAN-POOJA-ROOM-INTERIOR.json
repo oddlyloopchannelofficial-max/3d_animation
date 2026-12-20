@@ -1,0 +1,64 @@
+{
+  "asset_id": "V21-MINT-INDIAN-POOJA-ROOM-INTERIOR",
+  "asset_name": "Indian Pooja Room Interior",
+  "category": "07_Buildings",
+  "subcategory": "buildings",
+  "classification": "Indian",
+  "classification_evidence": "Listed in the pinned Mint India collection; cultural or landmark accuracy remains unapproved.",
+  "original_source_url": "https://mint.gg/free-3d-models/indian-pooja-room-interior",
+  "original_creator": "Mint AI 3D Modeler (provider-reported)",
+  "license": "CC0-1.0",
+  "license_evidence": "https://github.com/mintdotgg/free-3d-models/blob/208079d7a393d4f6efa4050d7856588e21d88efa/README.md#license",
+  "attribution_required": false,
+  "files": [
+    {
+      "path": "07_Buildings/Indian/indian-pooja-room-interior.glb",
+      "sha256": "3ca1399e10c1350c6719d8bdc72e3a2f627c9b908b506fe1c265a12a2d788803",
+      "bytes": 1891884
+    }
+  ],
+  "primary_repository_path": "07_Buildings/Indian/indian-pooja-room-interior.glb",
+  "file_format": "GLB",
+  "file_size_bytes": 1891884,
+  "sha256": "3ca1399e10c1350c6719d8bdc72e3a2f627c9b908b506fe1c265a12a2d788803",
+  "geometry_validation_status": "TECHNICAL_PASS",
+  "texture_validation_status": "PASS",
+  "scale_validation_status": "REVIEW_REQUIRED",
+  "orientation_validation_status": "REVIEW_REQUIRED",
+  "geometry_fingerprint": "4f525fc2176f2c075d40f4ea9abcc2418b2190823d27c0e9126c5068877104b3",
+  "geometry_statistics": {
+    "mesh_count": 1,
+    "vertices": 19081,
+    "triangles": 19350,
+    "materials": 1,
+    "uv_meshes": 1,
+    "bounds_m": [
+      [
+        -0.7481330037117004,
+        -0.3135306239128113,
+        -0.9483760595321655
+      ],
+      [
+        0.5489163994789124,
+        0.31530940532684326,
+        0.8580962419509888
+      ]
+    ],
+    "dimensions_m": [
+      1.2970494031906128,
+      0.6288400292396545,
+      1.8064723014831543
+    ]
+  },
+  "rigging_available": false,
+  "animation_available": false,
+  "animation_clips": [],
+  "preview_path": "Previews/Batch_002/V21-MINT-INDIAN-POOJA-ROOM-INTERIOR.png",
+  "validation_report": "Validation_Reports/Batch_002/V21-MINT-INDIAN-POOJA-ROOM-INTERIOR.json",
+  "github_verification_status": "PENDING_BATCH_002_REMOTE_COMMIT",
+  "production_approval_status": "NOT_APPROVED",
+  "muse_compatibility_status": "MUSE_TEST_PENDING",
+  "batch": 2,
+  "description": "A freestanding wooden home shrine in reddish brown with a ribbed dome roof, carved cabinet doors opened to show a small oil lamp, an idol and an orange flower garland.",
+  "validation_notes": "Static AI-generated mesh. Blender import, embedded texture decode, geometry and diagnostic preview passed. Real-world scale, anatomy or architecture accuracy, functional details and close-up quality remain unapproved."
+}

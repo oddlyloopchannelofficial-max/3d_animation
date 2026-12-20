@@ -1,0 +1,67 @@
+{
+  "asset_id": "V21-MINT-MEHRANGARH-FORT",
+  "source_path": "07_Buildings/Indian/mehrangarh-fort.glb",
+  "file_readable": true,
+  "checksum_pass": true,
+  "blender_import": true,
+  "geometry_status": "TECHNICAL_PASS",
+  "texture_status": "PASS",
+  "scale_status": "REVIEW_REQUIRED",
+  "orientation_status": "REVIEW_REQUIRED",
+  "preview_status": "RENDERED",
+  "production_approval_status": "NOT_APPROVED",
+  "muse_compatibility_status": "MUSE_TEST_PENDING",
+  "actual_sha256": "84097e3a6faebf1725619248c54ab0de932c92bb5ec5d87be6ad1c6d1866359d",
+  "mesh_count": 1,
+  "vertices": 21534,
+  "triangles": 19918,
+  "materials": 1,
+  "uv_meshes": 1,
+  "textures": [
+    {
+      "name": "diffuse",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "normal",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "orm",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    }
+  ],
+  "bounds_m": [
+    [
+      -0.9249603152275085,
+      -0.960495114326477,
+      -0.8743884563446045
+    ],
+    [
+      0.9279413819313049,
+      0.9505223035812378,
+      0.8962531089782715
+    ]
+  ],
+  "dimensions_m": [
+    1.8529016971588135,
+    1.9110174179077148,
+    1.770641565322876
+  ],
+  "geometry_fingerprint": "ab510e089768e05328ad34f0045b3586e7dd19388a83ae488491c105ecf960eb",
+  "armatures": 0,
+  "animation_clips": [],
+  "preview_path": "Previews/Batch_002/V21-MINT-MEHRANGARH-FORT.png"
+}

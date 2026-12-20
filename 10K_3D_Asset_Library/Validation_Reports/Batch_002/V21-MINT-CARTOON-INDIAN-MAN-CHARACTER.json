@@ -1,0 +1,67 @@
+{
+  "asset_id": "V21-MINT-CARTOON-INDIAN-MAN-CHARACTER",
+  "source_path": "01_Humans/Indian/cartoon-indian-man-character.glb",
+  "file_readable": true,
+  "checksum_pass": true,
+  "blender_import": true,
+  "geometry_status": "TECHNICAL_PASS",
+  "texture_status": "PASS",
+  "scale_status": "REVIEW_REQUIRED",
+  "orientation_status": "REVIEW_REQUIRED",
+  "preview_status": "RENDERED",
+  "production_approval_status": "NOT_APPROVED",
+  "muse_compatibility_status": "MUSE_TEST_PENDING",
+  "actual_sha256": "9ec10174e16600dbcb89cb0ca0385347c51a200830f9c94bbafb16e1acaf41d8",
+  "mesh_count": 1,
+  "vertices": 13675,
+  "triangles": 19134,
+  "materials": 1,
+  "uv_meshes": 1,
+  "textures": [
+    {
+      "name": "diffuse",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "normal",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "orm",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    }
+  ],
+  "bounds_m": [
+    [
+      -0.3467389941215515,
+      -0.3488866686820984,
+      -0.956483006477356
+    ],
+    [
+      0.34403038024902344,
+      0.33797669410705566,
+      0.9467411041259766
+    ]
+  ],
+  "dimensions_m": [
+    0.690769374370575,
+    0.686863362789154,
+    1.9032241106033325
+  ],
+  "geometry_fingerprint": "e4b62c8153190ebc7eddfa029206dea3b5ab96468fb6b8be615958e95c224fc3",
+  "armatures": 0,
+  "animation_clips": [],
+  "preview_path": "Previews/Batch_002/V21-MINT-CARTOON-INDIAN-MAN-CHARACTER.png"
+}

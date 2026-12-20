@@ -1,0 +1,64 @@
+{
+  "asset_id": "V21-MINT-CLASSIC-INDIAN-SEDAN-CAR",
+  "asset_name": "Classic Indian Sedan Car",
+  "category": "10_Vehicles",
+  "subcategory": "cars",
+  "classification": "Indian",
+  "classification_evidence": "Listed in the pinned Mint India collection; cultural or landmark accuracy remains unapproved.",
+  "original_source_url": "https://mint.gg/free-3d-models/classic-indian-sedan-car",
+  "original_creator": "Mint AI 3D Modeler (provider-reported)",
+  "license": "CC0-1.0",
+  "license_evidence": "https://github.com/mintdotgg/free-3d-models/blob/208079d7a393d4f6efa4050d7856588e21d88efa/README.md#license",
+  "attribution_required": false,
+  "files": [
+    {
+      "path": "10_Vehicles/Indian/classic-indian-sedan-car.glb",
+      "sha256": "9ebe01d0b4a2b403eb3247b6aa4cf8070e2241cd83339c17e76f6600a69b6058",
+      "bytes": 1788520
+    }
+  ],
+  "primary_repository_path": "10_Vehicles/Indian/classic-indian-sedan-car.glb",
+  "file_format": "GLB",
+  "file_size_bytes": 1788520,
+  "sha256": "9ebe01d0b4a2b403eb3247b6aa4cf8070e2241cd83339c17e76f6600a69b6058",
+  "geometry_validation_status": "TECHNICAL_PASS",
+  "texture_validation_status": "PASS",
+  "scale_validation_status": "REVIEW_REQUIRED",
+  "orientation_validation_status": "REVIEW_REQUIRED",
+  "geometry_fingerprint": "3107d3873fefca58681ce8433e55fab54f994fd49d5301acdcd2593a8a1c823d",
+  "geometry_statistics": {
+    "mesh_count": 1,
+    "vertices": 16133,
+    "triangles": 19774,
+    "materials": 1,
+    "uv_meshes": 1,
+    "bounds_m": [
+      [
+        -0.43038493394851685,
+        -0.9524554014205933,
+        -0.4273286461830139
+      ],
+      [
+        0.4298397898674011,
+        0.9527167081832886,
+        0.4279249906539917
+      ]
+    ],
+    "dimensions_m": [
+      0.860224723815918,
+      1.9051721096038818,
+      0.8552536368370056
+    ]
+  },
+  "rigging_available": false,
+  "animation_available": false,
+  "animation_clips": [],
+  "preview_path": "Previews/Batch_002/V21-MINT-CLASSIC-INDIAN-SEDAN-CAR.png",
+  "validation_report": "Validation_Reports/Batch_002/V21-MINT-CLASSIC-INDIAN-SEDAN-CAR.json",
+  "github_verification_status": "PENDING_BATCH_002_REMOTE_COMMIT",
+  "production_approval_status": "NOT_APPROVED",
+  "muse_compatibility_status": "MUSE_TEST_PENDING",
+  "batch": 2,
+  "description": "A white classic four-door sedan with rounded fenders, a chrome grille and bumper, round headlights and a smooth domed roof.",
+  "validation_notes": "Static AI-generated mesh. Blender import, embedded texture decode, geometry and diagnostic preview passed. Real-world scale, anatomy or architecture accuracy, functional details and close-up quality remain unapproved."
+}

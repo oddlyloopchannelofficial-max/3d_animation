@@ -1,0 +1,67 @@
+{
+  "asset_id": "V21-MINT-BADRINATH-TEMPLE",
+  "source_path": "07_Buildings/Indian/badrinath-temple.glb",
+  "file_readable": true,
+  "checksum_pass": true,
+  "blender_import": true,
+  "geometry_status": "TECHNICAL_PASS",
+  "texture_status": "PASS",
+  "scale_status": "REVIEW_REQUIRED",
+  "orientation_status": "REVIEW_REQUIRED",
+  "preview_status": "RENDERED",
+  "production_approval_status": "NOT_APPROVED",
+  "muse_compatibility_status": "MUSE_TEST_PENDING",
+  "actual_sha256": "7c636ebbb1abc6938a5919994e145f6a9940aa451f052e8ced7b25709f487be0",
+  "mesh_count": 1,
+  "vertices": 20915,
+  "triangles": 18910,
+  "materials": 1,
+  "uv_meshes": 1,
+  "textures": [
+    {
+      "name": "diffuse",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "normal",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "orm",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    }
+  ],
+  "bounds_m": [
+    [
+      -0.5888931751251221,
+      -0.7796705961227417,
+      -0.949356734752655
+    ],
+    [
+      0.5901401042938232,
+      0.7830771207809448,
+      0.9373887181282043
+    ]
+  ],
+  "dimensions_m": [
+    1.1790332794189453,
+    1.5627477169036865,
+    1.8867454528808594
+  ],
+  "geometry_fingerprint": "f9dd2b56f85f577e42a18682b796b34ce86349826036b5ed368027de1d542139",
+  "armatures": 0,
+  "animation_clips": [],
+  "preview_path": "Previews/Batch_002/V21-MINT-BADRINATH-TEMPLE.png"
+}

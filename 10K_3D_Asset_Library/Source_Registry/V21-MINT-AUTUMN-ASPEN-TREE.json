@@ -1,0 +1,64 @@
+{
+  "asset_id": "V21-MINT-AUTUMN-ASPEN-TREE",
+  "asset_name": "Autumn Aspen Tree",
+  "category": "08_Trees_Plants",
+  "subcategory": "trees",
+  "classification": "International",
+  "classification_evidence": "General international catalog asset; no Indian classification asserted.",
+  "original_source_url": "https://mint.gg/free-3d-models/autumn-aspen-tree",
+  "original_creator": "Mint AI 3D Modeler (provider-reported)",
+  "license": "CC0-1.0",
+  "license_evidence": "https://github.com/mintdotgg/free-3d-models/blob/208079d7a393d4f6efa4050d7856588e21d88efa/README.md#license",
+  "attribution_required": false,
+  "files": [
+    {
+      "path": "08_Trees_Plants/International/autumn-aspen-tree.glb",
+      "sha256": "ff3120da1f978b96a6ff99b901adcef49decffd3fb4c3cd0107683c28db4c9ac",
+      "bytes": 3669700
+    }
+  ],
+  "primary_repository_path": "08_Trees_Plants/International/autumn-aspen-tree.glb",
+  "file_format": "GLB",
+  "file_size_bytes": 3669700,
+  "sha256": "ff3120da1f978b96a6ff99b901adcef49decffd3fb4c3cd0107683c28db4c9ac",
+  "geometry_validation_status": "TECHNICAL_PASS",
+  "texture_validation_status": "PASS",
+  "scale_validation_status": "REVIEW_REQUIRED",
+  "orientation_validation_status": "REVIEW_REQUIRED",
+  "geometry_fingerprint": "d843722580b7e8e46f5f298028242c939c6bbd2a6f6d68f5cf2fc50252f38f74",
+  "geometry_statistics": {
+    "mesh_count": 1,
+    "vertices": 23897,
+    "triangles": 19194,
+    "materials": 1,
+    "uv_meshes": 1,
+    "bounds_m": [
+      [
+        -0.39894431829452515,
+        -0.39426952600479126,
+        -0.9477445483207703
+      ],
+      [
+        0.39957618713378906,
+        0.3960726261138916,
+        0.9478314518928528
+      ]
+    ],
+    "dimensions_m": [
+      0.7985205054283142,
+      0.7903421521186829,
+      1.895576000213623
+    ]
+  },
+  "rigging_available": false,
+  "animation_available": false,
+  "animation_clips": [],
+  "preview_path": "Previews/Batch_002/V21-MINT-AUTUMN-ASPEN-TREE.png",
+  "validation_report": "Validation_Reports/Batch_002/V21-MINT-AUTUMN-ASPEN-TREE.json",
+  "github_verification_status": "PENDING_BATCH_002_REMOTE_COMMIT",
+  "production_approval_status": "NOT_APPROVED",
+  "muse_compatibility_status": "MUSE_TEST_PENDING",
+  "batch": 2,
+  "description": "Clusters of golden leaves hang from thin branches along the upper half of this autumn aspen.",
+  "validation_notes": "Static AI-generated mesh. Blender import, embedded texture decode, geometry and diagnostic preview passed. Real-world scale, anatomy or architecture accuracy, functional details and close-up quality remain unapproved."
+}

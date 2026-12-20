@@ -1,0 +1,64 @@
+{
+  "asset_id": "V21-MINT-REALISTIC-YOUNG-INDIAN-MAN",
+  "asset_name": "Realistic Young Indian Man",
+  "category": "01_Humans",
+  "subcategory": "characters",
+  "classification": "Indian",
+  "classification_evidence": "Listed in the pinned Mint India collection; cultural or landmark accuracy remains unapproved.",
+  "original_source_url": "https://mint.gg/free-3d-models/realistic-young-indian-man",
+  "original_creator": "Mint AI 3D Modeler (provider-reported)",
+  "license": "CC0-1.0",
+  "license_evidence": "https://github.com/mintdotgg/free-3d-models/blob/208079d7a393d4f6efa4050d7856588e21d88efa/README.md#license",
+  "attribution_required": false,
+  "files": [
+    {
+      "path": "01_Humans/Indian/realistic-young-indian-man.glb",
+      "sha256": "e0574a9a7080f70b8b1f149efa9c18691344df473cd6c7aef93fedf12c5b85a2",
+      "bytes": 1399260
+    }
+  ],
+  "primary_repository_path": "01_Humans/Indian/realistic-young-indian-man.glb",
+  "file_format": "GLB",
+  "file_size_bytes": 1399260,
+  "sha256": "e0574a9a7080f70b8b1f149efa9c18691344df473cd6c7aef93fedf12c5b85a2",
+  "geometry_validation_status": "TECHNICAL_PASS",
+  "texture_validation_status": "PASS",
+  "scale_validation_status": "REVIEW_REQUIRED",
+  "orientation_validation_status": "REVIEW_REQUIRED",
+  "geometry_fingerprint": "5af39a73e74f49bda8791a26a93d6b4a048aca79db6cbd422abd7f4f7a48221e",
+  "geometry_statistics": {
+    "mesh_count": 1,
+    "vertices": 12828,
+    "triangles": 19896,
+    "materials": 1,
+    "uv_meshes": 1,
+    "bounds_m": [
+      [
+        -0.3193478584289551,
+        -0.2022809237241745,
+        -0.9574345350265503
+      ],
+      [
+        0.3220183253288269,
+        0.20194058120250702,
+        0.9503114223480225
+      ]
+    ],
+    "dimensions_m": [
+      0.641366183757782,
+      0.4042215049266815,
+      1.9077459573745728
+    ]
+  },
+  "rigging_available": false,
+  "animation_available": false,
+  "animation_clips": [],
+  "preview_path": "Previews/Batch_002/V21-MINT-REALISTIC-YOUNG-INDIAN-MAN.png",
+  "validation_report": "Validation_Reports/Batch_002/V21-MINT-REALISTIC-YOUNG-INDIAN-MAN.json",
+  "github_verification_status": "PENDING_BATCH_002_REMOTE_COMMIT",
+  "production_approval_status": "NOT_APPROVED",
+  "muse_compatibility_status": "MUSE_TEST_PENDING",
+  "batch": 2,
+  "description": "Standing young man with short black hair and a trimmed beard, dressed in a light blue short-sleeved button-up shirt, dark gray trousers and brown sandals.",
+  "validation_notes": "Static AI-generated mesh. Blender import, embedded texture decode, geometry and diagnostic preview passed. Real-world scale, anatomy or architecture accuracy, functional details and close-up quality remain unapproved."
+}

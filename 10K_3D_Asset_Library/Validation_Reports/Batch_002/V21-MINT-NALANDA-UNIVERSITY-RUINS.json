@@ -1,0 +1,67 @@
+{
+  "asset_id": "V21-MINT-NALANDA-UNIVERSITY-RUINS",
+  "source_path": "07_Buildings/Indian/nalanda-university-ruins.glb",
+  "file_readable": true,
+  "checksum_pass": true,
+  "blender_import": true,
+  "geometry_status": "TECHNICAL_PASS",
+  "texture_status": "PASS",
+  "scale_status": "REVIEW_REQUIRED",
+  "orientation_status": "REVIEW_REQUIRED",
+  "preview_status": "RENDERED",
+  "production_approval_status": "NOT_APPROVED",
+  "muse_compatibility_status": "MUSE_TEST_PENDING",
+  "actual_sha256": "3386d5d2b6b80c79ded3d8e6e9a469024f84d08ca8474285054c75d644d0c7cb",
+  "mesh_count": 1,
+  "vertices": 19281,
+  "triangles": 19544,
+  "materials": 1,
+  "uv_meshes": 1,
+  "textures": [
+    {
+      "name": "diffuse",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "normal",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "orm",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    }
+  ],
+  "bounds_m": [
+    [
+      -0.7049688696861267,
+      -0.5914561748504639,
+      -0.8655840158462524
+    ],
+    [
+      0.709967315196991,
+      0.9446508884429932,
+      0.8582899570465088
+    ]
+  ],
+  "dimensions_m": [
+    1.4149361848831177,
+    1.536107063293457,
+    1.7238739728927612
+  ],
+  "geometry_fingerprint": "e3183336b0562e6cdeaf7a2e05a4206cdba570b376b6ac31f2c28e5cca5ccbfc",
+  "armatures": 0,
+  "animation_clips": [],
+  "preview_path": "Previews/Batch_002/V21-MINT-NALANDA-UNIVERSITY-RUINS.png"
+}

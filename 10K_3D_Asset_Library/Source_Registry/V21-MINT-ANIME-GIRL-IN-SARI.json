@@ -1,0 +1,64 @@
+{
+  "asset_id": "V21-MINT-ANIME-GIRL-IN-SARI",
+  "asset_name": "Anime Girl in Sari",
+  "category": "01_Humans",
+  "subcategory": "characters",
+  "classification": "Indian",
+  "classification_evidence": "Listed in the pinned Mint India collection; cultural or landmark accuracy remains unapproved.",
+  "original_source_url": "https://mint.gg/free-3d-models/anime-girl-in-sari",
+  "original_creator": "Mint AI 3D Modeler (provider-reported)",
+  "license": "CC0-1.0",
+  "license_evidence": "https://github.com/mintdotgg/free-3d-models/blob/208079d7a393d4f6efa4050d7856588e21d88efa/README.md#license",
+  "attribution_required": false,
+  "files": [
+    {
+      "path": "01_Humans/Indian/anime-girl-in-sari.glb",
+      "sha256": "ed24b465d9b8a561f46443e365dc34dba58698034d98401057a5b6a68f2857e4",
+      "bytes": 1720864
+    }
+  ],
+  "primary_repository_path": "01_Humans/Indian/anime-girl-in-sari.glb",
+  "file_format": "GLB",
+  "file_size_bytes": 1720864,
+  "sha256": "ed24b465d9b8a561f46443e365dc34dba58698034d98401057a5b6a68f2857e4",
+  "geometry_validation_status": "TECHNICAL_PASS",
+  "texture_validation_status": "PASS",
+  "scale_validation_status": "REVIEW_REQUIRED",
+  "orientation_validation_status": "REVIEW_REQUIRED",
+  "geometry_fingerprint": "20f6b6c8aca16688d0ada7768ca10b32d12aa6d292b2f552e9bfba0a6ab25fd9",
+  "geometry_statistics": {
+    "mesh_count": 1,
+    "vertices": 13719,
+    "triangles": 19058,
+    "materials": 1,
+    "uv_meshes": 1,
+    "bounds_m": [
+      [
+        -0.47953906655311584,
+        -0.19397011399269104,
+        -0.9518437385559082
+      ],
+      [
+        0.4777362048625946,
+        0.19368907809257507,
+        0.94941246509552
+      ]
+    ],
+    "dimensions_m": [
+      0.9572752714157104,
+      0.3876591920852661,
+      1.9012562036514282
+    ]
+  },
+  "rigging_available": false,
+  "animation_available": false,
+  "animation_clips": [],
+  "preview_path": "Previews/Batch_002/V21-MINT-ANIME-GIRL-IN-SARI.png",
+  "validation_report": "Validation_Reports/Batch_002/V21-MINT-ANIME-GIRL-IN-SARI.json",
+  "github_verification_status": "PENDING_BATCH_002_REMOTE_COMMIT",
+  "production_approval_status": "NOT_APPROVED",
+  "muse_compatibility_status": "MUSE_TEST_PENDING",
+  "batch": 2,
+  "description": "Stylized anime girl standing in a red sari with orange-gold borders and small gold motifs.",
+  "validation_notes": "Static AI-generated mesh. Blender import, embedded texture decode, geometry and diagnostic preview passed. Real-world scale, anatomy or architecture accuracy, functional details and close-up quality remain unapproved."
+}

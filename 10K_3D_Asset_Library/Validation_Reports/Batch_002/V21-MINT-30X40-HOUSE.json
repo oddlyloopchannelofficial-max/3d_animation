@@ -1,0 +1,67 @@
+{
+  "asset_id": "V21-MINT-30X40-HOUSE",
+  "source_path": "07_Buildings/International/30x40-house.glb",
+  "file_readable": true,
+  "checksum_pass": true,
+  "blender_import": true,
+  "geometry_status": "TECHNICAL_PASS",
+  "texture_status": "PASS",
+  "scale_status": "REVIEW_REQUIRED",
+  "orientation_status": "REVIEW_REQUIRED",
+  "preview_status": "RENDERED",
+  "production_approval_status": "NOT_APPROVED",
+  "muse_compatibility_status": "MUSE_TEST_PENDING",
+  "actual_sha256": "6de581a577ba2e5925faf964ef9bc6e305b0bc7b75e29dc847833f220cb415cd",
+  "mesh_count": 1,
+  "vertices": 17875,
+  "triangles": 18956,
+  "materials": 1,
+  "uv_meshes": 1,
+  "textures": [
+    {
+      "name": "diffuse",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "normal",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "orm",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    }
+  ],
+  "bounds_m": [
+    [
+      -0.7311025857925415,
+      -0.5610158443450928,
+      -0.9637212753295898
+    ],
+    [
+      0.7302415370941162,
+      0.5677086114883423,
+      0.9623644351959229
+    ]
+  ],
+  "dimensions_m": [
+    1.4613441228866577,
+    1.128724455833435,
+    1.9260857105255127
+  ],
+  "geometry_fingerprint": "3c5198097541b7f4530f445e5ae928e97d1e1e0d3b6844cdfa57fa2e80619b71",
+  "armatures": 0,
+  "animation_clips": [],
+  "preview_path": "Previews/Batch_002/V21-MINT-30X40-HOUSE.png"
+}

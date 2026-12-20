@@ -1,0 +1,67 @@
+{
+  "asset_id": "V21-MINT-VICTORIA-MEMORIAL-KOLKATA",
+  "source_path": "07_Buildings/Indian/victoria-memorial-kolkata.glb",
+  "file_readable": true,
+  "checksum_pass": true,
+  "blender_import": true,
+  "geometry_status": "TECHNICAL_PASS",
+  "texture_status": "PASS",
+  "scale_status": "REVIEW_REQUIRED",
+  "orientation_status": "REVIEW_REQUIRED",
+  "preview_status": "RENDERED",
+  "production_approval_status": "NOT_APPROVED",
+  "muse_compatibility_status": "MUSE_TEST_PENDING",
+  "actual_sha256": "1c49fafa47006dc10cf9267a2827bcdfd173da4b2d47c7aedc7c9b56e7a41819",
+  "mesh_count": 1,
+  "vertices": 28082,
+  "triangles": 19826,
+  "materials": 1,
+  "uv_meshes": 1,
+  "textures": [
+    {
+      "name": "diffuse",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "normal",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "orm",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    }
+  ],
+  "bounds_m": [
+    [
+      -0.964938759803772,
+      -0.952306866645813,
+      -0.7538793087005615
+    ],
+    [
+      0.9666134119033813,
+      0.9535077810287476,
+      0.7507674694061279
+    ]
+  ],
+  "dimensions_m": [
+    1.9315521717071533,
+    1.9058146476745605,
+    1.5046467781066895
+  ],
+  "geometry_fingerprint": "39de71439d175bf0d07e9f0a9c8b1bc55d4fe53836a8ffa0a73a6d2d0896baff",
+  "armatures": 0,
+  "animation_clips": [],
+  "preview_path": "Previews/Batch_002/V21-MINT-VICTORIA-MEMORIAL-KOLKATA.png"
+}

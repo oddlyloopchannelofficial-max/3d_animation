@@ -1,0 +1,64 @@
+{
+  "asset_id": "V21-MINT-NALANDA-UNIVERSITY-RUINS",
+  "asset_name": "Nalanda University Ruins",
+  "category": "07_Buildings",
+  "subcategory": "buildings",
+  "classification": "Indian",
+  "classification_evidence": "Listed in the pinned Mint India collection; cultural or landmark accuracy remains unapproved.",
+  "original_source_url": "https://mint.gg/free-3d-models/nalanda-university-ruins",
+  "original_creator": "Mint AI 3D Modeler (provider-reported)",
+  "license": "CC0-1.0",
+  "license_evidence": "https://github.com/mintdotgg/free-3d-models/blob/208079d7a393d4f6efa4050d7856588e21d88efa/README.md#license",
+  "attribution_required": false,
+  "files": [
+    {
+      "path": "07_Buildings/Indian/nalanda-university-ruins.glb",
+      "sha256": "3386d5d2b6b80c79ded3d8e6e9a469024f84d08ca8474285054c75d644d0c7cb",
+      "bytes": 3626256
+    }
+  ],
+  "primary_repository_path": "07_Buildings/Indian/nalanda-university-ruins.glb",
+  "file_format": "GLB",
+  "file_size_bytes": 3626256,
+  "sha256": "3386d5d2b6b80c79ded3d8e6e9a469024f84d08ca8474285054c75d644d0c7cb",
+  "geometry_validation_status": "TECHNICAL_PASS",
+  "texture_validation_status": "PASS",
+  "scale_validation_status": "REVIEW_REQUIRED",
+  "orientation_validation_status": "REVIEW_REQUIRED",
+  "geometry_fingerprint": "e3183336b0562e6cdeaf7a2e05a4206cdba570b376b6ac31f2c28e5cca5ccbfc",
+  "geometry_statistics": {
+    "mesh_count": 1,
+    "vertices": 19281,
+    "triangles": 19544,
+    "materials": 1,
+    "uv_meshes": 1,
+    "bounds_m": [
+      [
+        -0.7049688696861267,
+        -0.5914561748504639,
+        -0.8655840158462524
+      ],
+      [
+        0.709967315196991,
+        0.9446508884429932,
+        0.8582899570465088
+      ]
+    ],
+    "dimensions_m": [
+      1.4149361848831177,
+      1.536107063293457,
+      1.7238739728927612
+    ]
+  },
+  "rigging_available": false,
+  "animation_available": false,
+  "animation_clips": [],
+  "preview_path": "Previews/Batch_002/V21-MINT-NALANDA-UNIVERSITY-RUINS.png",
+  "validation_report": "Validation_Reports/Batch_002/V21-MINT-NALANDA-UNIVERSITY-RUINS.json",
+  "github_verification_status": "PENDING_BATCH_002_REMOTE_COMMIT",
+  "production_approval_status": "NOT_APPROVED",
+  "muse_compatibility_status": "MUSE_TEST_PENDING",
+  "batch": 2,
+  "description": "A tiered tower on a cross-shaped stepped stone platform, with a staircase at the front and a small doorway at the base.",
+  "validation_notes": "Static AI-generated mesh. Blender import, embedded texture decode, geometry and diagnostic preview passed. Real-world scale, anatomy or architecture accuracy, functional details and close-up quality remain unapproved."
+}

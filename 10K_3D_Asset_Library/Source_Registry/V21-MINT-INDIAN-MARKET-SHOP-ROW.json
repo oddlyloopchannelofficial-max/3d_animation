@@ -1,0 +1,64 @@
+{
+  "asset_id": "V21-MINT-INDIAN-MARKET-SHOP-ROW",
+  "asset_name": "Indian Market Shop Row",
+  "category": "07_Buildings",
+  "subcategory": "buildings",
+  "classification": "Indian",
+  "classification_evidence": "Listed in the pinned Mint India collection; cultural or landmark accuracy remains unapproved.",
+  "original_source_url": "https://mint.gg/free-3d-models/indian-market-shop-row",
+  "original_creator": "Mint AI 3D Modeler (provider-reported)",
+  "license": "CC0-1.0",
+  "license_evidence": "https://github.com/mintdotgg/free-3d-models/blob/208079d7a393d4f6efa4050d7856588e21d88efa/README.md#license",
+  "attribution_required": false,
+  "files": [
+    {
+      "path": "07_Buildings/Indian/indian-market-shop-row.glb",
+      "sha256": "c97de1c9d96e3bbcd375232216d7a869cc4c47d97e02edc6d0f0992f284ef86f",
+      "bytes": 2324620
+    }
+  ],
+  "primary_repository_path": "07_Buildings/Indian/indian-market-shop-row.glb",
+  "file_format": "GLB",
+  "file_size_bytes": 2324620,
+  "sha256": "c97de1c9d96e3bbcd375232216d7a869cc4c47d97e02edc6d0f0992f284ef86f",
+  "geometry_validation_status": "TECHNICAL_PASS",
+  "texture_validation_status": "PASS",
+  "scale_validation_status": "REVIEW_REQUIRED",
+  "orientation_validation_status": "REVIEW_REQUIRED",
+  "geometry_fingerprint": "e7b80114b78be78b4b3e0e0659b4f3204fb3ec461cd022e2ce9c12726785856a",
+  "geometry_statistics": {
+    "mesh_count": 1,
+    "vertices": 18478,
+    "triangles": 19538,
+    "materials": 1,
+    "uv_meshes": 1,
+    "bounds_m": [
+      [
+        -0.8478270769119263,
+        -0.925113320350647,
+        -0.7314335107803345
+      ],
+      [
+        0.8540306091308594,
+        0.9510698318481445,
+        0.6804758310317993
+      ]
+    ],
+    "dimensions_m": [
+      1.7018576860427856,
+      1.8761831521987915,
+      1.4119093418121338
+    ]
+  },
+  "rigging_available": false,
+  "animation_available": false,
+  "animation_clips": [],
+  "preview_path": "Previews/Batch_002/V21-MINT-INDIAN-MARKET-SHOP-ROW.png",
+  "validation_report": "Validation_Reports/Batch_002/V21-MINT-INDIAN-MARKET-SHOP-ROW.json",
+  "github_verification_status": "PENDING_BATCH_002_REMOTE_COMMIT",
+  "production_approval_status": "NOT_APPROVED",
+  "muse_compatibility_status": "MUSE_TEST_PENDING",
+  "batch": 2,
+  "description": "A weathered two-story shop block with a flat roof, pale plaster walls with stains, and a row of dark upper windows.",
+  "validation_notes": "Static AI-generated mesh. Blender import, embedded texture decode, geometry and diagnostic preview passed. Real-world scale, anatomy or architecture accuracy, functional details and close-up quality remain unapproved."
+}

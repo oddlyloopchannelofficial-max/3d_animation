@@ -1,0 +1,64 @@
+{
+  "asset_id": "V21-MINT-BAR-HEIGHT-PUB-TABLE",
+  "asset_name": "Bar Height Pub Table",
+  "category": "11_Furniture",
+  "subcategory": "furniture",
+  "classification": "International",
+  "classification_evidence": "General international catalog asset; no Indian classification asserted.",
+  "original_source_url": "https://mint.gg/free-3d-models/bar-height-pub-table",
+  "original_creator": "Mint AI 3D Modeler (provider-reported)",
+  "license": "CC0-1.0",
+  "license_evidence": "https://github.com/mintdotgg/free-3d-models/blob/208079d7a393d4f6efa4050d7856588e21d88efa/README.md#license",
+  "attribution_required": false,
+  "files": [
+    {
+      "path": "11_Furniture/International/bar-height-pub-table.glb",
+      "sha256": "51cdfc792a26b828412323d9518ade5c29a4c7fd593616e3ea08a915109d3a37",
+      "bytes": 1016240
+    }
+  ],
+  "primary_repository_path": "11_Furniture/International/bar-height-pub-table.glb",
+  "file_format": "GLB",
+  "file_size_bytes": 1016240,
+  "sha256": "51cdfc792a26b828412323d9518ade5c29a4c7fd593616e3ea08a915109d3a37",
+  "geometry_validation_status": "TECHNICAL_PASS",
+  "texture_validation_status": "PASS",
+  "scale_validation_status": "REVIEW_REQUIRED",
+  "orientation_validation_status": "REVIEW_REQUIRED",
+  "geometry_fingerprint": "9f396fe486a70029fd84fd8b2c80e26d592cb9d89537cd5d33c38d8efa66408e",
+  "geometry_statistics": {
+    "mesh_count": 1,
+    "vertices": 12332,
+    "triangles": 19374,
+    "materials": 1,
+    "uv_meshes": 1,
+    "bounds_m": [
+      [
+        -0.6108541488647461,
+        -0.6112077236175537,
+        -0.9499591588973999
+      ],
+      [
+        0.6107313632965088,
+        0.6115012168884277,
+        0.9502003192901611
+      ]
+    ],
+    "dimensions_m": [
+      1.2215855121612549,
+      1.2227089405059814,
+      1.900159478187561
+    ]
+  },
+  "rigging_available": false,
+  "animation_available": false,
+  "animation_clips": [],
+  "preview_path": "Previews/Batch_002/V21-MINT-BAR-HEIGHT-PUB-TABLE.png",
+  "validation_report": "Validation_Reports/Batch_002/V21-MINT-BAR-HEIGHT-PUB-TABLE.json",
+  "github_verification_status": "PENDING_BATCH_002_REMOTE_COMMIT",
+  "production_approval_status": "NOT_APPROVED",
+  "muse_compatibility_status": "MUSE_TEST_PENDING",
+  "batch": 2,
+  "description": "Tall round pub table with a warm brown wooden top set on a single black metal column.",
+  "validation_notes": "Static AI-generated mesh. Blender import, embedded texture decode, geometry and diagnostic preview passed. Real-world scale, anatomy or architecture accuracy, functional details and close-up quality remain unapproved."
+}

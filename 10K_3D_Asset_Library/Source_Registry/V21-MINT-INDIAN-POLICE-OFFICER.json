@@ -1,0 +1,64 @@
+{
+  "asset_id": "V21-MINT-INDIAN-POLICE-OFFICER",
+  "asset_name": "Indian Police Officer",
+  "category": "01_Humans",
+  "subcategory": "characters",
+  "classification": "Indian",
+  "classification_evidence": "Listed in the pinned Mint India collection; cultural or landmark accuracy remains unapproved.",
+  "original_source_url": "https://mint.gg/free-3d-models/indian-police-officer",
+  "original_creator": "Mint AI 3D Modeler (provider-reported)",
+  "license": "CC0-1.0",
+  "license_evidence": "https://github.com/mintdotgg/free-3d-models/blob/208079d7a393d4f6efa4050d7856588e21d88efa/README.md#license",
+  "attribution_required": false,
+  "files": [
+    {
+      "path": "01_Humans/Indian/indian-police-officer.glb",
+      "sha256": "1882f8e8419eb954e70a1db7ccccdf1ea681de8c4190bc4f638010eb40af1ab1",
+      "bytes": 1480488
+    }
+  ],
+  "primary_repository_path": "01_Humans/Indian/indian-police-officer.glb",
+  "file_format": "GLB",
+  "file_size_bytes": 1480488,
+  "sha256": "1882f8e8419eb954e70a1db7ccccdf1ea681de8c4190bc4f638010eb40af1ab1",
+  "geometry_validation_status": "TECHNICAL_PASS",
+  "texture_validation_status": "PASS",
+  "scale_validation_status": "REVIEW_REQUIRED",
+  "orientation_validation_status": "REVIEW_REQUIRED",
+  "geometry_fingerprint": "29a62487211a5e43ac663e9dbb126ffcef342bf5a616b8e84b1f2dffaf056b1a",
+  "geometry_statistics": {
+    "mesh_count": 1,
+    "vertices": 13061,
+    "triangles": 19214,
+    "materials": 1,
+    "uv_meshes": 1,
+    "bounds_m": [
+      [
+        -0.3375815749168396,
+        -0.18894582986831665,
+        -0.9474539756774902
+      ],
+      [
+        0.3376936912536621,
+        0.19348618388175964,
+        0.9524792432785034
+      ]
+    ],
+    "dimensions_m": [
+      0.6752752661705017,
+      0.3824320137500763,
+      1.8999332189559937
+    ]
+  },
+  "rigging_available": false,
+  "animation_available": false,
+  "animation_clips": [],
+  "preview_path": "Previews/Batch_002/V21-MINT-INDIAN-POLICE-OFFICER.png",
+  "validation_report": "Validation_Reports/Batch_002/V21-MINT-INDIAN-POLICE-OFFICER.json",
+  "github_verification_status": "PENDING_BATCH_002_REMOTE_COMMIT",
+  "production_approval_status": "NOT_APPROVED",
+  "muse_compatibility_status": "MUSE_TEST_PENDING",
+  "batch": 2,
+  "description": "Standing male police officer in a khaki uniform with a peaked cap, mustache, shoulder epaulettes, a red-brown belt and cross strap, and brown shoes.",
+  "validation_notes": "Static AI-generated mesh. Blender import, embedded texture decode, geometry and diagnostic preview passed. Real-world scale, anatomy or architecture accuracy, functional details and close-up quality remain unapproved."
+}

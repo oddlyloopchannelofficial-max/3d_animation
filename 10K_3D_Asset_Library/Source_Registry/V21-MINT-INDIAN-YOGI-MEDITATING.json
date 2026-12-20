@@ -1,0 +1,64 @@
+{
+  "asset_id": "V21-MINT-INDIAN-YOGI-MEDITATING",
+  "asset_name": "Indian Yogi Meditating",
+  "category": "01_Humans",
+  "subcategory": "characters",
+  "classification": "Indian",
+  "classification_evidence": "Listed in the pinned Mint India collection; cultural or landmark accuracy remains unapproved.",
+  "original_source_url": "https://mint.gg/free-3d-models/indian-yogi-meditating",
+  "original_creator": "Mint AI 3D Modeler (provider-reported)",
+  "license": "CC0-1.0",
+  "license_evidence": "https://github.com/mintdotgg/free-3d-models/blob/208079d7a393d4f6efa4050d7856588e21d88efa/README.md#license",
+  "attribution_required": false,
+  "files": [
+    {
+      "path": "01_Humans/Indian/indian-yogi-meditating.glb",
+      "sha256": "64f438e77442472afb22465b993eaafddf6ae1b53cb0398bdde452854f8532ec",
+      "bytes": 2086316
+    }
+  ],
+  "primary_repository_path": "01_Humans/Indian/indian-yogi-meditating.glb",
+  "file_format": "GLB",
+  "file_size_bytes": 2086316,
+  "sha256": "64f438e77442472afb22465b993eaafddf6ae1b53cb0398bdde452854f8532ec",
+  "geometry_validation_status": "TECHNICAL_PASS",
+  "texture_validation_status": "PASS",
+  "scale_validation_status": "REVIEW_REQUIRED",
+  "orientation_validation_status": "REVIEW_REQUIRED",
+  "geometry_fingerprint": "f93c170ad9dafc8473a49545338651cb3400c81936d479072286522b33685743",
+  "geometry_statistics": {
+    "mesh_count": 1,
+    "vertices": 14524,
+    "triangles": 18990,
+    "materials": 1,
+    "uv_meshes": 1,
+    "bounds_m": [
+      [
+        -0.9273184537887573,
+        -0.6627063751220703,
+        -0.9462723731994629
+      ],
+      [
+        0.9288578033447266,
+        0.6591782569885254,
+        0.9439380168914795
+      ]
+    ],
+    "dimensions_m": [
+      1.8561762571334839,
+      1.3218846321105957,
+      1.8902103900909424
+    ]
+  },
+  "rigging_available": false,
+  "animation_available": false,
+  "animation_clips": [],
+  "preview_path": "Previews/Batch_002/V21-MINT-INDIAN-YOGI-MEDITATING.png",
+  "validation_report": "Validation_Reports/Batch_002/V21-MINT-INDIAN-YOGI-MEDITATING.json",
+  "github_verification_status": "PENDING_BATCH_002_REMOTE_COMMIT",
+  "production_approval_status": "NOT_APPROVED",
+  "muse_compatibility_status": "MUSE_TEST_PENDING",
+  "batch": 2,
+  "description": "A realistic elderly yogi seated in a cross-legged lotus pose with eyes closed and hands resting open on his knees.",
+  "validation_notes": "Static AI-generated mesh. Blender import, embedded texture decode, geometry and diagnostic preview passed. Real-world scale, anatomy or architecture accuracy, functional details and close-up quality remain unapproved."
+}

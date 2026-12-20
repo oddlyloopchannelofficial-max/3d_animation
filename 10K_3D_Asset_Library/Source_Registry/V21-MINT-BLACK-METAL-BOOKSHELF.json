@@ -1,0 +1,64 @@
+{
+  "asset_id": "V21-MINT-BLACK-METAL-BOOKSHELF",
+  "asset_name": "Black Metal Bookshelf",
+  "category": "11_Furniture",
+  "subcategory": "furniture",
+  "classification": "International",
+  "classification_evidence": "General international catalog asset; no Indian classification asserted.",
+  "original_source_url": "https://mint.gg/free-3d-models/black-metal-bookshelf",
+  "original_creator": "Mint AI 3D Modeler (provider-reported)",
+  "license": "CC0-1.0",
+  "license_evidence": "https://github.com/mintdotgg/free-3d-models/blob/208079d7a393d4f6efa4050d7856588e21d88efa/README.md#license",
+  "attribution_required": false,
+  "files": [
+    {
+      "path": "11_Furniture/International/black-metal-bookshelf.glb",
+      "sha256": "1c81dae5a23b9696d458696ba2d89e08fc41f1f10e0ae931ee47bae9cc000556",
+      "bytes": 1850384
+    }
+  ],
+  "primary_repository_path": "11_Furniture/International/black-metal-bookshelf.glb",
+  "file_format": "GLB",
+  "file_size_bytes": 1850384,
+  "sha256": "1c81dae5a23b9696d458696ba2d89e08fc41f1f10e0ae931ee47bae9cc000556",
+  "geometry_validation_status": "TECHNICAL_PASS",
+  "texture_validation_status": "PASS",
+  "scale_validation_status": "REVIEW_REQUIRED",
+  "orientation_validation_status": "REVIEW_REQUIRED",
+  "geometry_fingerprint": "59ca8173dd4e195382eae0ff5004c1375b365088d57caa5b85311479938bda28",
+  "geometry_statistics": {
+    "mesh_count": 1,
+    "vertices": 15888,
+    "triangles": 18916,
+    "materials": 1,
+    "uv_meshes": 1,
+    "bounds_m": [
+      [
+        -0.684531569480896,
+        -0.21563228964805603,
+        -0.951662540435791
+      ],
+      [
+        0.6825885772705078,
+        0.22363007068634033,
+        0.937645673751831
+      ]
+    ],
+    "dimensions_m": [
+      1.3671201467514038,
+      0.43926236033439636,
+      1.889308214187622
+    ]
+  },
+  "rigging_available": false,
+  "animation_available": false,
+  "animation_clips": [],
+  "preview_path": "Previews/Batch_002/V21-MINT-BLACK-METAL-BOOKSHELF.png",
+  "validation_report": "Validation_Reports/Batch_002/V21-MINT-BLACK-METAL-BOOKSHELF.json",
+  "github_verification_status": "PENDING_BATCH_002_REMOTE_COMMIT",
+  "production_approval_status": "NOT_APPROVED",
+  "muse_compatibility_status": "MUSE_TEST_PENDING",
+  "batch": 2,
+  "description": "An industrial-style open bookshelf with six weathered wooden plank shelves held by black pipe-like metal uprights and fittings.",
+  "validation_notes": "Static AI-generated mesh. Blender import, embedded texture decode, geometry and diagnostic preview passed. Real-world scale, anatomy or architecture accuracy, functional details and close-up quality remain unapproved."
+}

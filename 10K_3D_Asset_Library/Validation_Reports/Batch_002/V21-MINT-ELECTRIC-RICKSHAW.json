@@ -1,0 +1,67 @@
+{
+  "asset_id": "V21-MINT-ELECTRIC-RICKSHAW",
+  "source_path": "10_Vehicles/Indian/electric-rickshaw.glb",
+  "file_readable": true,
+  "checksum_pass": true,
+  "blender_import": true,
+  "geometry_status": "TECHNICAL_PASS",
+  "texture_status": "PASS",
+  "scale_status": "REVIEW_REQUIRED",
+  "orientation_status": "REVIEW_REQUIRED",
+  "preview_status": "RENDERED",
+  "production_approval_status": "NOT_APPROVED",
+  "muse_compatibility_status": "MUSE_TEST_PENDING",
+  "actual_sha256": "b69e7fd82dad612e8210f09252267d0c01daa4e92eb9addf790fe9cfdbf7c285",
+  "mesh_count": 1,
+  "vertices": 17956,
+  "triangles": 19692,
+  "materials": 1,
+  "uv_meshes": 1,
+  "textures": [
+    {
+      "name": "diffuse",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "normal",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "orm",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    }
+  ],
+  "bounds_m": [
+    [
+      -0.43092089891433716,
+      -0.9431003332138062,
+      -0.7169536352157593
+    ],
+    [
+      0.429665744304657,
+      0.9502841234207153,
+      0.7268601655960083
+    ]
+  ],
+  "dimensions_m": [
+    0.8605866432189941,
+    1.8933844566345215,
+    1.4438138008117676
+  ],
+  "geometry_fingerprint": "e089ddd69cf880cb2371ec634ce4a9aa9ad8ba386969a09452a5d16355fa29f7",
+  "armatures": 0,
+  "animation_clips": [],
+  "preview_path": "Previews/Batch_002/V21-MINT-ELECTRIC-RICKSHAW.png"
+}

@@ -1,0 +1,67 @@
+{
+  "asset_id": "V21-MINT-MUGHAL-GARDEN-DIORAMA",
+  "source_path": "12_Everyday_Objects/Indian/mughal-garden-diorama.glb",
+  "file_readable": true,
+  "checksum_pass": true,
+  "blender_import": true,
+  "geometry_status": "TECHNICAL_PASS",
+  "texture_status": "PASS",
+  "scale_status": "REVIEW_REQUIRED",
+  "orientation_status": "REVIEW_REQUIRED",
+  "preview_status": "RENDERED",
+  "production_approval_status": "NOT_APPROVED",
+  "muse_compatibility_status": "MUSE_TEST_PENDING",
+  "actual_sha256": "178390c3163a769cc207e779be1a519559b5c42f3f5a2aca106975293fd812ff",
+  "mesh_count": 1,
+  "vertices": 18683,
+  "triangles": 19954,
+  "materials": 1,
+  "uv_meshes": 1,
+  "textures": [
+    {
+      "name": "diffuse",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "normal",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "orm",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    }
+  ],
+  "bounds_m": [
+    [
+      -0.9472935199737549,
+      -0.8507771492004395,
+      -0.2905503511428833
+    ],
+    [
+      0.949191689491272,
+      0.85308837890625,
+      0.3196256160736084
+    ]
+  ],
+  "dimensions_m": [
+    1.8964852094650269,
+    1.7038655281066895,
+    0.6101759672164917
+  ],
+  "geometry_fingerprint": "acb9aeec0c7e8380fd8b32701912ed1bddf5650f6ab0117a1fe23d9b26c1fa81",
+  "armatures": 0,
+  "animation_clips": [],
+  "preview_path": "Previews/Batch_002/V21-MINT-MUGHAL-GARDEN-DIORAMA.png"
+}

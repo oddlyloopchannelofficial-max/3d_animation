@@ -1,0 +1,67 @@
+{
+  "asset_id": "V21-MINT-KONARK-SUN-TEMPLE-WHEEL",
+  "source_path": "07_Buildings/Indian/konark-sun-temple-wheel.glb",
+  "file_readable": true,
+  "checksum_pass": true,
+  "blender_import": true,
+  "geometry_status": "TECHNICAL_PASS",
+  "texture_status": "PASS",
+  "scale_status": "REVIEW_REQUIRED",
+  "orientation_status": "REVIEW_REQUIRED",
+  "preview_status": "RENDERED",
+  "production_approval_status": "NOT_APPROVED",
+  "muse_compatibility_status": "MUSE_TEST_PENDING",
+  "actual_sha256": "71c42882a054510b14352cb041e5fda354062c78dd72ad564d33ccddbe31f80e",
+  "mesh_count": 1,
+  "vertices": 18836,
+  "triangles": 18940,
+  "materials": 1,
+  "uv_meshes": 1,
+  "textures": [
+    {
+      "name": "diffuse",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "normal",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "orm",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    }
+  ],
+  "bounds_m": [
+    [
+      -0.9482803344726562,
+      -0.17761369049549103,
+      -0.9484003782272339
+    ],
+    [
+      0.9496521949768066,
+      0.16950686275959015,
+      0.9651534557342529
+    ]
+  ],
+  "dimensions_m": [
+    1.897932529449463,
+    0.3471205532550812,
+    1.9135538339614868
+  ],
+  "geometry_fingerprint": "a69fd878b6b1a2318b65d689de667c84780bd14de637c2baaa39fd0898cf0fb3",
+  "armatures": 0,
+  "animation_clips": [],
+  "preview_path": "Previews/Batch_002/V21-MINT-KONARK-SUN-TEMPLE-WHEEL.png"
+}

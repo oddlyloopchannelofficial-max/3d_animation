@@ -1,0 +1,67 @@
+{
+  "asset_id": "V21-MINT-AUTUMN-LARCH-TREE",
+  "source_path": "08_Trees_Plants/International/autumn-larch-tree.glb",
+  "file_readable": true,
+  "checksum_pass": true,
+  "blender_import": true,
+  "geometry_status": "TECHNICAL_PASS",
+  "texture_status": "PASS",
+  "scale_status": "REVIEW_REQUIRED",
+  "orientation_status": "REVIEW_REQUIRED",
+  "preview_status": "RENDERED",
+  "production_approval_status": "NOT_APPROVED",
+  "muse_compatibility_status": "MUSE_TEST_PENDING",
+  "actual_sha256": "92a66a320804493859a80a9b07bc9ea1cd0e2cfe09f3a960e904472b57c9796c",
+  "mesh_count": 1,
+  "vertices": 22149,
+  "triangles": 18974,
+  "materials": 1,
+  "uv_meshes": 1,
+  "textures": [
+    {
+      "name": "diffuse",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "normal",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "orm",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    }
+  ],
+  "bounds_m": [
+    [
+      -0.5518448352813721,
+      -0.5773487687110901,
+      -0.9441018104553223
+    ],
+    [
+      0.554246187210083,
+      0.5785509943962097,
+      0.8103988170623779
+    ]
+  ],
+  "dimensions_m": [
+    1.106091022491455,
+    1.1558997631072998,
+    1.7545006275177002
+  ],
+  "geometry_fingerprint": "a2d59ff57a276af96079c0c2b967fba662251b0022eeada0f2ee76b0ce20592a",
+  "armatures": 0,
+  "animation_clips": [],
+  "preview_path": "Previews/Batch_002/V21-MINT-AUTUMN-LARCH-TREE.png"
+}

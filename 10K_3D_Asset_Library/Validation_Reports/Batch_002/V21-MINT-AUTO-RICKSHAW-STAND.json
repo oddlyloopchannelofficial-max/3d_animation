@@ -1,0 +1,67 @@
+{
+  "asset_id": "V21-MINT-AUTO-RICKSHAW-STAND",
+  "source_path": "12_Everyday_Objects/Indian/auto-rickshaw-stand.glb",
+  "file_readable": true,
+  "checksum_pass": true,
+  "blender_import": true,
+  "geometry_status": "TECHNICAL_PASS",
+  "texture_status": "PASS",
+  "scale_status": "REVIEW_REQUIRED",
+  "orientation_status": "REVIEW_REQUIRED",
+  "preview_status": "RENDERED",
+  "production_approval_status": "NOT_APPROVED",
+  "muse_compatibility_status": "MUSE_TEST_PENDING",
+  "actual_sha256": "eba2800c825c77a6cea280078687304e1fefea6134ea25b06f046f06132f43a9",
+  "mesh_count": 1,
+  "vertices": 28635,
+  "triangles": 19674,
+  "materials": 1,
+  "uv_meshes": 1,
+  "textures": [
+    {
+      "name": "diffuse",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "normal",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "orm",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    }
+  ],
+  "bounds_m": [
+    [
+      -0.9659960269927979,
+      -0.6619704961776733,
+      -0.5625523328781128
+    ],
+    [
+      0.966343879699707,
+      0.6632896661758423,
+      0.5640138387680054
+    ]
+  ],
+  "dimensions_m": [
+    1.9323399066925049,
+    1.3252601623535156,
+    1.1265661716461182
+  ],
+  "geometry_fingerprint": "dec126c6335809bb4824ed928715e79f672a01b1c967a132e6649106d5955a8c",
+  "armatures": 0,
+  "animation_clips": [],
+  "preview_path": "Previews/Batch_002/V21-MINT-AUTO-RICKSHAW-STAND.png"
+}

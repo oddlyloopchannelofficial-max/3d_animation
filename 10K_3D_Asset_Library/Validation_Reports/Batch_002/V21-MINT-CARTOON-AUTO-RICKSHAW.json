@@ -1,0 +1,67 @@
+{
+  "asset_id": "V21-MINT-CARTOON-AUTO-RICKSHAW",
+  "source_path": "10_Vehicles/Indian/cartoon-auto-rickshaw.glb",
+  "file_readable": true,
+  "checksum_pass": true,
+  "blender_import": true,
+  "geometry_status": "TECHNICAL_PASS",
+  "texture_status": "PASS",
+  "scale_status": "REVIEW_REQUIRED",
+  "orientation_status": "REVIEW_REQUIRED",
+  "preview_status": "RENDERED",
+  "production_approval_status": "NOT_APPROVED",
+  "muse_compatibility_status": "MUSE_TEST_PENDING",
+  "actual_sha256": "f9b47c330516351a1d356399b8a52decb8cb75b094331d1ee226840907a6a8d0",
+  "mesh_count": 1,
+  "vertices": 14858,
+  "triangles": 19356,
+  "materials": 1,
+  "uv_meshes": 1,
+  "textures": [
+    {
+      "name": "diffuse",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "normal",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "orm",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    }
+  ],
+  "bounds_m": [
+    [
+      -0.5261367559432983,
+      -0.9453727602958679,
+      -0.7085408568382263
+    ],
+    [
+      0.5262264013290405,
+      0.9463350176811218,
+      0.700207531452179
+    ]
+  ],
+  "dimensions_m": [
+    1.0523631572723389,
+    1.8917077779769897,
+    1.4087483882904053
+  ],
+  "geometry_fingerprint": "809ea347c959f6148b0c838a463a209ba21afa6a37e52da9b09f21f275bd06d5",
+  "armatures": 0,
+  "animation_clips": [],
+  "preview_path": "Previews/Batch_002/V21-MINT-CARTOON-AUTO-RICKSHAW.png"
+}

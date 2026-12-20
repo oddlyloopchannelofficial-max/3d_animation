@@ -1,0 +1,64 @@
+{
+  "asset_id": "V21-MINT-10-MARLA-HOUSE",
+  "asset_name": "10 Marla House",
+  "category": "07_Buildings",
+  "subcategory": "buildings",
+  "classification": "International",
+  "classification_evidence": "General international catalog asset; no Indian classification asserted.",
+  "original_source_url": "https://mint.gg/free-3d-models/10-marla-house",
+  "original_creator": "Mint AI 3D Modeler (provider-reported)",
+  "license": "CC0-1.0",
+  "license_evidence": "https://github.com/mintdotgg/free-3d-models/blob/208079d7a393d4f6efa4050d7856588e21d88efa/README.md#license",
+  "attribution_required": false,
+  "files": [
+    {
+      "path": "07_Buildings/International/10-marla-house.glb",
+      "sha256": "ce75ec70f87e55cc77bae452a2c3c2f82195d1b5acf2882728e1dcdb2d5d2e36",
+      "bytes": 2017124
+    }
+  ],
+  "primary_repository_path": "07_Buildings/International/10-marla-house.glb",
+  "file_format": "GLB",
+  "file_size_bytes": 2017124,
+  "sha256": "ce75ec70f87e55cc77bae452a2c3c2f82195d1b5acf2882728e1dcdb2d5d2e36",
+  "geometry_validation_status": "TECHNICAL_PASS",
+  "texture_validation_status": "PASS",
+  "scale_validation_status": "REVIEW_REQUIRED",
+  "orientation_validation_status": "REVIEW_REQUIRED",
+  "geometry_fingerprint": "3d934f42aeac8c3a178a18658d6f0509dc673eb4dc068084c68fdbb9a4574584",
+  "geometry_statistics": {
+    "mesh_count": 1,
+    "vertices": 19689,
+    "triangles": 18764,
+    "materials": 1,
+    "uv_meshes": 1,
+    "bounds_m": [
+      [
+        -0.936529278755188,
+        -0.959489107131958,
+        -0.7385914325714111
+      ],
+      [
+        0.9606441259384155,
+        0.9538071155548096,
+        0.7375872135162354
+      ]
+    ],
+    "dimensions_m": [
+      1.8971734046936035,
+      1.9132962226867676,
+      1.4761786460876465
+    ]
+  },
+  "rigging_available": false,
+  "animation_available": false,
+  "animation_clips": [],
+  "preview_path": "Previews/Batch_002/V21-MINT-10-MARLA-HOUSE.png",
+  "validation_report": "Validation_Reports/Batch_002/V21-MINT-10-MARLA-HOUSE.json",
+  "github_verification_status": "PENDING_BATCH_002_REMOTE_COMMIT",
+  "production_approval_status": "NOT_APPROVED",
+  "muse_compatibility_status": "MUSE_TEST_PENDING",
+  "batch": 2,
+  "description": "A modern two-storey house with white rendered walls, grey brick-textured panels, a flat roof with dark edging and large framed windows.",
+  "validation_notes": "Static AI-generated mesh. Blender import, embedded texture decode, geometry and diagnostic preview passed. Real-world scale, anatomy or architecture accuracy, functional details and close-up quality remain unapproved."
+}

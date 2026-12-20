@@ -1,0 +1,67 @@
+{
+  "asset_id": "V21-MINT-BENCH-VISE",
+  "source_path": "13_Mechanical_Components/International/bench-vise.glb",
+  "file_readable": true,
+  "checksum_pass": true,
+  "blender_import": true,
+  "geometry_status": "TECHNICAL_PASS",
+  "texture_status": "PASS",
+  "scale_status": "REVIEW_REQUIRED",
+  "orientation_status": "REVIEW_REQUIRED",
+  "preview_status": "RENDERED",
+  "production_approval_status": "NOT_APPROVED",
+  "muse_compatibility_status": "MUSE_TEST_PENDING",
+  "actual_sha256": "977c258d103834c7900b070453111c0310c577d5bda3760844db6ad5044f6508",
+  "mesh_count": 1,
+  "vertices": 15134,
+  "triangles": 18962,
+  "materials": 1,
+  "uv_meshes": 1,
+  "textures": [
+    {
+      "name": "diffuse",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "normal",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "orm",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    }
+  ],
+  "bounds_m": [
+    [
+      -0.9503287672996521,
+      -0.5125535130500793,
+      -0.6111372709274292
+    ],
+    [
+      0.9504287838935852,
+      0.5302988886833191,
+      0.6104556322097778
+    ]
+  ],
+  "dimensions_m": [
+    1.9007575511932373,
+    1.0428524017333984,
+    1.221592903137207
+  ],
+  "geometry_fingerprint": "d0ebc8250469656660c5d708fa3b7c0961caa36a2fc171001b0d16c2b60270c5",
+  "armatures": 0,
+  "animation_clips": [],
+  "preview_path": "Previews/Batch_002/V21-MINT-BENCH-VISE.png"
+}

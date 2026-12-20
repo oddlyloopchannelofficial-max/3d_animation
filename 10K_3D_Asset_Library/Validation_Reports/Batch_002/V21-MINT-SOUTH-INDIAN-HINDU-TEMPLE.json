@@ -1,0 +1,67 @@
+{
+  "asset_id": "V21-MINT-SOUTH-INDIAN-HINDU-TEMPLE",
+  "source_path": "07_Buildings/Indian/south-indian-hindu-temple.glb",
+  "file_readable": true,
+  "checksum_pass": true,
+  "blender_import": true,
+  "geometry_status": "TECHNICAL_PASS",
+  "texture_status": "PASS",
+  "scale_status": "REVIEW_REQUIRED",
+  "orientation_status": "REVIEW_REQUIRED",
+  "preview_status": "RENDERED",
+  "production_approval_status": "NOT_APPROVED",
+  "muse_compatibility_status": "MUSE_TEST_PENDING",
+  "actual_sha256": "edf957656ce2863c44f01d1cc41ea38bc611b8128e161c5bb354aaf7e0ac8910",
+  "mesh_count": 1,
+  "vertices": 18756,
+  "triangles": 19164,
+  "materials": 1,
+  "uv_meshes": 1,
+  "textures": [
+    {
+      "name": "diffuse",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "normal",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "orm",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    }
+  ],
+  "bounds_m": [
+    [
+      -0.9533262252807617,
+      -0.9623324871063232,
+      -0.6910359263420105
+    ],
+    [
+      0.9559553861618042,
+      0.9528303146362305,
+      0.6896641850471497
+    ]
+  ],
+  "dimensions_m": [
+    1.909281611442566,
+    1.9151628017425537,
+    1.3807001113891602
+  ],
+  "geometry_fingerprint": "e171ff8dbe43a5a889f08b1dbf0f5bbf39eb43429139024ae5af68f4a2e55d80",
+  "armatures": 0,
+  "animation_clips": [],
+  "preview_path": "Previews/Batch_002/V21-MINT-SOUTH-INDIAN-HINDU-TEMPLE.png"
+}
