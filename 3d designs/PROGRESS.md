@@ -155,3 +155,23 @@ Repaired ten zero-area shirt UV triangles. Blender imported all six actions. 624
 No new approvals. No connected Muse service or local Muse executable. All runtime checks pending. Final film pending qualified assets. Cost ₹0. Checkpoint saved, no unattended worker scheduled.
 
 Next MAT_028 — differentiate steel and aluminium and replace cell motifs on MAT_030, MAT_031, MAT_048 in nonproduction trials.
+
+
+## Batch 165 · V17 production review
+
+| Metric | Completed | Target | Remaining | Percentage |
+|---|---:|---:|---:|---:|
+| Asset inventory |750|750|0|100%|
+| Initial geometry upgrades |700|700|0|100%|
+| APPROVED_HERO |0|700|700|0%|
+| APPROVED_MATERIAL |0|50|50|0%|
+| Muse compatibility |0|750|750|0%|
+| Production-ready assets |0|750|750|0%|
+
+Latest completed batch 165. Current queue 166. Verified parent 9fceab0c41ccc56a14ced00f3c705274434cddb9. Resolve this commit SHA with git log -1 --format=%H -- "3d designs/Quality Reports/V17/metal165.json".
+
+Five nonproduction metal trials under Quality Reports/V17/metal165. Run Tools/metal165.py beside scratch copies named by ID and Tools/surface163.py in the new metal directory. Compared in ascending ID order in Preview Renders/V17/metal165.jpg. Steel and aluminium grain now differ, copper has finer brush marks, iron is pitted and bronze mottled. No leather-like cells remain in these views. Grain is still coarse and studio noise limits specular review. Validate true tile size and grazing light before promotion. All five map sets wrap at both borders and passed Blender round trips.
+
+No new approvals. No connected Muse service or local Muse executable. All runtime checks pending. Final film pending qualified assets. Cost ₹0. Checkpoint saved, no unattended worker scheduled.
+
+Next ANM_007_Dog — compare articulated motion with BRD_009_Eagle, ANM_003_Butterflyfish, ANM_046_Shark and ANM_047_Dolphin.
