@@ -1,0 +1,139 @@
+{
+ "pin": "15ea0f23854aa5605146839fe3f756904d659089",
+ "branch": "codex-v8-studio-01",
+ "assets": [
+  {
+   "id": "PLT_001_Palm",
+   "path": "Trees and Plants/PLT_001_Palm.glb",
+   "version": 10,
+   "status": "VISUAL_REVIEW_PENDING",
+   "license": "original",
+   "size": 534244,
+   "sha256": "9890190a4252e0c2256ea7f0dc434bc26f887fdbd81f40f5b2cfac83d35172ed",
+   "triangles": 7808,
+   "clips": [],
+   "bounds": [
+    [
+     -1.705851674079895,
+     -0.0338827520608902,
+     -1.9373027086257935
+    ],
+    [
+     2.495751142501831,
+     5.869020462036133,
+     1.7297719717025757
+    ]
+   ],
+   "limitations": "Static landscape silhouettes. No wind rig. Leaf webs use reverse faces for Muse.",
+   "verified": true
+  },
+  {
+   "id": "PLT_003_Palm",
+   "path": "Trees and Plants/PLT_003_Palm.glb",
+   "version": 10,
+   "status": "VISUAL_REVIEW_PENDING",
+   "license": "original",
+   "size": 617328,
+   "sha256": "d0aff12c3cebfa20b7beb1a8847a8f1381d73d758c746825ec7747992705b2a0",
+   "triangles": 9104,
+   "clips": [],
+   "bounds": [
+    [
+     -3.3349764347076416,
+     -0.049351148307323456,
+     -2.4719645977020264
+    ],
+    [
+     2.3717103004455566,
+     10.575460433959961,
+     3.2090210914611816
+    ]
+   ],
+   "limitations": "Static landscape silhouettes. No wind rig. Leaf webs use reverse faces for Muse.",
+   "verified": true
+  },
+  {
+   "id": "TER_002_Alpine",
+   "path": "Mountains and Terrain/TER_002_Alpine.glb",
+   "version": 10,
+   "status": "VISUAL_REVIEW_PENDING",
+   "license": "original",
+   "size": 616508,
+   "sha256": "acf94e0fee28a5b82ab5c9c2b077dee571c3689a929de6a9fcec6547c1c340a3",
+   "triangles": 12800,
+   "clips": [],
+   "bounds": [
+    [
+     -75,
+     0,
+     -75
+    ],
+    [
+     75,
+     63.386348724365234,
+     75
+    ]
+   ],
+   "limitations": "Open heightfield. Water and foliage are surface cues only. Use at landscape scale.",
+   "verified": true
+  },
+  {
+   "id": "HUM_IND_001",
+   "path": "Humans/Indian/HUM_IND_001.glb",
+   "version": 9,
+   "status": "REQUIRES_VISUAL_REVIEW",
+   "license": "CC0 inputs, original additions",
+   "size": 2265992,
+   "sha256": "8e28487c39fe0ca55c768bd3c03010f5db29974b34bfc7088d1a30ab6e57ac69",
+   "triangles": 50444,
+   "clips": [
+    "Observe",
+    "Walk",
+    "Greet",
+    "Inspect",
+    "Bend"
+   ],
+   "bounds": [
+    [
+     -0.5494978427886963,
+     0,
+     -0.13818104565143585
+    ],
+    [
+     0.5494978427886963,
+     1.7365264892578125,
+     0.35751456022262573
+    ]
+   ],
+   "limitations": "Inspect hair, neck, cuffs and joint weighting before use.",
+   "verified": true
+  },
+  {
+   "id": "BRD_001_Gull",
+   "path": "Birds/BRD_001_Gull.glb",
+   "version": 9,
+   "status": "REQUIRES_VISUAL_REVIEW",
+   "license": "original",
+   "size": 1380484,
+   "sha256": "b443f753879eb5bb480b63824c563850529f2a7b3aa6f4f28b3473ac370ad9b2",
+   "triangles": 28464,
+   "clips": [
+    "Flight"
+   ],
+   "bounds": [
+    [
+     -0.6052239537239075,
+     -0.08555324375629425,
+     -0.3403399884700775
+    ],
+    [
+     0.6052239537239075,
+     0.10423986613750458,
+     0.2976680099964142
+    ]
+   ],
+   "limitations": "Flight only. Tucked feet omitted. Add world travel, use at distance. Study. Motion, close-up and Muse checks pending final sign-off.",
+   "verified": true
+  }
+ ]
+}
