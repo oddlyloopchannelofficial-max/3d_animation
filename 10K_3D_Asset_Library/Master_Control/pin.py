@@ -24,18 +24,22 @@ for repo,r in R.items():
   A.append(a)
  sizes=[a['bytes'] for a in group]
  r.update(v);r.update(local_commit=v['remote_commit'],bytes=sum(sizes),deficit=r['target']-len(group),average=round(statistics.mean(sizes)),median=statistics.median(sizes),largest=max(sizes),forecast=round(statistics.mean(sizes)*r['target']),remaining_to_warning=3000000000-v['tracked_bytes'],git_reported_kib=int(subprocess.check_output(['gh','api','repos/oddlyloopchannelofficial-max/'+repo,'--jq','.size'])),planning_ceiling_bytes=4000000000)
-assert len(A)==len({a['id'] for a in A})==382
+assert len(A)==len({a['id'] for a in A})==len(load(D/"MASTER_ASSET_INDEX.json"))
 order={a['id']:n for n,a in enumerate(load(D/'MASTER_ASSET_INDEX.json'))}
 A.sort(key=lambda a:order[a['id']])
 save('MASTER_ASSET_INDEX',A);save('REPOSITORY_REGISTRY',R)
 save('MASTER_MANIFEST',{a['id']:dict(repo=a['repo'],commit=a['remote_commit'],files=a['files'],review=a.get('review_files',[]),portrait=a.get('study_file'),preview=a['preview_file']) for a in A})
 save('SOURCE_REGISTRY',{a['id']:{k:a.get(k) for k in ['creator','source','download','evidence']} for a in A})
-save('LICENSE_REGISTRY',dict(records={a['id']:[a['license'],a['evidence']] for a in A},attribution_required=False,commercial_use=True,modification=True,redistribution=True,scope='380 CC0 source assets and two original studies using CC0 imagery. Other rights and cultural accuracy require review. Powered by Poly Haven.'))
+save('LICENSE_REGISTRY',dict(records={a['id']:[a['license'],a['evidence']] for a in A},attribution_required=False,commercial_use=True,modification=True,redistribution=True,scope='CC0 source assets and two original studies using CC0 imagery. Other rights and cultural accuracy require review. Powered by Poly Haven.'))
 save('STORAGE_TRACKER',dict(categories=R,payload=sum(x['bytes'] for x in A),tracked_bytes=sum(r['tracked_bytes'] for r in R.values()),forecast=sum(x['forecast'] for x in R.values()),warning=3000000000,planning_limit=4000000000,combined_ceiling=40000000000))
 save('MUSE_COMPATIBILITY',dict(live_runtime='No connected live session',studio_revision='2497d9c6576c9e38886c062264936d3c5d14d70c',offline_search_load=sum('items' in a['studio_test'] for a in A),offline_renders=sum(a['studio_test'].get('rendered',False) for a in A),approved=0,selectable=False))
 save('MATERIAL_REGISTRY',{k:dict(material_slots=q.get('materials'),images=q['images'],approved=False) for k,q in load(D/'QUALITY_TRACKER.json').items()})
 state=load(D/'RESUME_CHECKPOINT.json')
-state.update(phase='005 remote verification complete',completed_batch=5,unfinished_batch=6,last_local=A[-1]['id'],next='Check the ten remote heads. Select independently documented Indian period references and complementary assets for 006.',acquired=380,generated_studies=3,generated_counted=2,catalog_count=len(A),review_copies=87,removed_degenerate_triangles=272,local_staged=len(A),basic_checks=len(A),category_remotes_verified=10,category_assets_verified=len(A),Indian_focus=191,International_focus=191,targets_and_storage=R,total_bytes=sum(a['bytes'] for a in A),permissions='GitHub push verified for ten private repositories',blockers=['Live Muse AI session unavailable','Historical accuracy and professional approval pending'],commits={k:r['remote_commit'] for k,r in R.items()},recovery='Read NEXT_ACTION.md and recheck remote SHAs.')
+batch=max(a['batch'] for a in A)
+counts=collections.Counter(a['region'] for a in A)
+assert counts['Indian']==counts['International']
+edits=load(D/'edits.json')
+state.update(phase=f'{batch:03d} remote verification complete',completed_batch=batch,unfinished_batch=batch+1,last_local=A[-1]['id'],next='Check the ten remote heads. Select independently documented Indian period references and complementary assets for next batch.',acquired=len(A)-2,generated_studies=3,generated_counted=2,catalog_count=len(A),review_copies=len(edits),removed_degenerate_triangles=sum(x["removed"] for x in edits),local_staged=len(A),basic_checks=len(A),category_remotes_verified=10,category_assets_verified=len(A),Indian_focus=counts["Indian"],International_focus=counts["International"],targets_and_storage=R,total_bytes=sum(a['bytes'] for a in A),permissions='GitHub push verified for ten private repositories',blockers=['Live Muse AI session unavailable','Historical accuracy and professional approval pending'],commits={k:r['remote_commit'] for k,r in R.items()},recovery='Read NEXT_ACTION.md and recheck remote SHAs.')
 state['legacy_master_payload_commit']=state.pop('verified_payload_commit',state.get('legacy_master_payload_commit'))
 for k in ['EXECUTION_STATE','RESUME_CHECKPOINT']:save(k,state)
 print(len(A),sum(r['files_verified'] for r in R.values()),sum(r['tracked_bytes'] for r in R.values()))

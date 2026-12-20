@@ -4,7 +4,10 @@ D=Path(__file__).resolve().parent
 def read(n):return json.loads((D/(n+'.json')).read_text())
 R=read('REPOSITORY_REGISTRY')
 def save(n,o):(D/(n+'.json')).write_text(json.dumps(o,indent=2)+'\n')
-save('DUPLICATE_REGISTRY',dict(distinct_primary_hashes=382,distinct_normalized_vertex_sets=375,preview_pairs_screened=72771,judgment='12 nearest pairs inspected. No clear match. Single-view and orientation-sensitive checks cannot exclude visually equivalent content.'))
+a=read('MASTER_ASSET_INDEX');n=len(a);q=read('QUALITY_TRACKER');b=read('RESUME_CHECKPOINT')
+g=len({x['geometry'] for x in q.values() if 'geometry' in x});pairs=n*(n-1)//2
+assert len({x['primary_sha256'] for x in a})==n and read('visual_pairs')['comparisons']==pairs
+save('DUPLICATE_REGISTRY',dict(distinct_primary_hashes=n,distinct_normalized_vertex_sets=g,preview_pairs_screened=pairs,judgment='Single-view and orientation-sensitive checks cannot exclude visually equivalent content.'))
 h=read('HISTORICAL_REFERENCE_REGISTRY');h['artistic_approximations']=[a['id'] for a in read('MASTER_ASSET_INDEX') if a['repo'].endswith('historical-humans')];save('HISTORICAL_REFERENCE_REGISTRY',h)
 s='''# Muse V24 · Batch 005
 
@@ -56,4 +59,6 @@ At the current category means, source payloads alone project to FORECAST GB. Arc
 | Y Yield | Review reel meets technical format. Final cinematic demonstrations incomplete. |
 | Z Cost | ₹0 additional expenditure. |
 '''
+for old,new in [('Batch 005','Batch %03d'%b['completed_batch']),('382',str(n)),('3.06%',f'{n/125:.2f}%'),('12,118',f'{12500-n:,}'),('191 ',str(n//2)+' '),('417 ',str(sum(len(x['files']) for x in a))+' '),('370 Mint',str(n-12)+' Mint'),('87 ',str(b['review_copies'])+' '),('375 ',str(g)+' '),('72,771',f'{pairs:,}'),('272 zero',str(b['removed_degenerate_triangles'])+' zero'),('380 acquisitions',str(n-2)+' acquisitions'),('GitHub reported zero KiB for the new repositories at polling time, so actual compressed history and billable usage remain unconfirmed.','GitHub size reporting may lag. Compressed history and billable usage are separate from logical file sizes.')]:
+ s=s.replace(old,new)
 (D/'PROGRESS.md').write_text(s.replace('TOTALFILES',str(sum(r['files_verified'] for r in R.values()))).replace('TRACKED',format(sum(r['tracked_bytes'] for r in R.values()),',')).replace('PAYLOAD',format(sum(r['bytes'] for r in R.values()),',')).replace('FORECAST',format(sum(r['forecast'] for r in R.values())/1e9,'.2f')))
