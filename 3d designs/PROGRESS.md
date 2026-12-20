@@ -301,3 +301,14 @@ Four non-production trials on indexed hosts. Tested Observe, Walk, Greet, Inspec
 Inventory 750/750, initial upgrades 700/700. Manifest 22 REWORK_REQUIRED and 728 VISUAL_REVIEW_PENDING. APPROVED_HERO 0/700, APPROVED_MATERIAL 0/50, production 0/750, Muse 0/750. No connected runtime. No final film. ₹0 additional cost.
 
 Next batch 175. HUM_AME_001 — update production tracker, expose unresolved V18 issues and record recovery instructions.
+
+
+## V18 Batch 175 · Record V18 quality gates and verified recovery state
+
+Verified parent d18afa9ae27a7158f539990004d5b70434980e29. Resolve commit with git log -1 --format=%H -- "3d designs/Quality Reports/V18/tracker175.md".
+
+See Quality Reports/V18/tracker175.md for all V18 gates, unresolved checks, sources and checkpoint history. Rechecked 63 primary files against indexed bytes in the available workspace including all material packs. Zero mismatches among those tested, 687 not rehashed here. Stage A rendered, quality gate remains open. No active production replacements or new approvals.
+
+Inventory 750/750, initial upgrades 700/700. Manifest 22 REWORK_REQUIRED and 728 VISUAL_REVIEW_PENDING. APPROVED_HERO 0/700, APPROVED_MATERIAL 0/50, production 0/750, Muse 0/750. No connected runtime. No final film. ₹0 additional cost.
+
+Next batch 176. HUM_AME_001 — continue from human169.glb. Correct underarm flare and Walk compression, check heel roll and preserve collision improvements before Stage B.
