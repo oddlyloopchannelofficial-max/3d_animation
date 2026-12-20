@@ -1,0 +1,89 @@
+{
+  "host": "HUM_IND_013",
+  "actions_imported": [
+    "Observe_Armature",
+    "Walk_Armature"
+  ],
+  "Observe": {
+    "keys": 49,
+    "frames_with_crossings": [
+      49,
+      49,
+      0,
+      49
+    ],
+    "pairs_total": [
+      35819,
+      7105,
+      0,
+      9359
+    ]
+  },
+  "Walk": {
+    "keys": 73,
+    "frames_with_crossings": [
+      73,
+      73,
+      0,
+      73
+    ],
+    "pairs_total": [
+      56900,
+      9845,
+      0,
+      17024
+    ]
+  },
+  "Greet": {
+    "keys": 127,
+    "frames_with_crossings": [
+      127,
+      127,
+      0,
+      127
+    ],
+    "pairs_total": [
+      92536,
+      18415,
+      0,
+      23813
+    ]
+  },
+  "Inspect": {
+    "keys": 127,
+    "frames_with_crossings": [
+      127,
+      127,
+      0,
+      127
+    ],
+    "pairs_total": [
+      92758,
+      18415,
+      0,
+      24372
+    ]
+  },
+  "Bend": {
+    "keys": 127,
+    "frames_with_crossings": [
+      127,
+      127,
+      0,
+      127
+    ],
+    "pairs_total": [
+      101185,
+      17675,
+      0,
+      32943
+    ]
+  },
+  "column_order": [
+    "full original",
+    "masked original",
+    "masked trial",
+    "full trial"
+  ],
+  "scope": "Lower coat and edging versus host trousers only. Mask excludes faces with all rest vertices at Y >= 0.69 m. Native coat clips Observe and Walk. Greet, Inspect and Bend use compatible host transforms."
+}

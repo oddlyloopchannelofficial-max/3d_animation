@@ -246,3 +246,14 @@ Smoothed sleeve rims and corrected central trouser skinning. 105 to zero detecte
 Inventory 750/750, initial upgrades 700/700. Manifest 22 REWORK_REQUIRED and 728 VISUAL_REVIEW_PENDING. APPROVED_HERO 0/700, APPROVED_MATERIAL 0/50, production 0/750, Muse 0/750. No connected runtime. No final film. ₹0 additional cost.
 
 Next batch 170. CLO_028_Laboratory_coat — inspect on HUM_IND_013, with covered default layers removed.
+
+
+## V18 Batch 170 · Adjust lab coat fit on the indexed HUM_IND_013 host
+
+Verified parent 3232e6c83072b1e2e08baa0f548c9ce8f104f376. Resolve commit with git log -1 --format=%H -- "3d designs/Quality Reports/V18/crossing170.json".
+
+Verified matching joint hierarchy and inverse binds. Widened lower panels and hem with a smooth taper. The reviewed host configuration removes the default shirt and hides trousers fully covered above 690 mm. With the identical trouser mask, lower panel crossings fell from 503 to zero in 503 sampled poses, including two native and three additional host clips. Full unmasked trousers still intersect every sample. Shoulder and hand clearance, sleeve edges and a stiff skirt-like hem remain unresolved. Keep the mask specific to this outfit. Run coat170.py, fit170.py, fitted170.py, coat_test170.py then Blender -b -P crossing170.py in scratch with the two indexed GLBs named by ID.
+
+Inventory 750/750, initial upgrades 700/700. Manifest 22 REWORK_REQUIRED and 728 VISUAL_REVIEW_PENDING. APPROVED_HERO 0/700, APPROVED_MATERIAL 0/50, production 0/750, Muse 0/750. No connected runtime. No final film. ₹0 additional cost.
+
+Next batch 171. ANM_007_Dog — verify reshaped muzzle, torso, paws and scene travel.
