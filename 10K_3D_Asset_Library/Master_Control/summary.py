@@ -4,13 +4,13 @@ D=Path(__file__).resolve().parent
 def read(n):return json.loads((D/(n+'.json')).read_text())
 R=read('REPOSITORY_REGISTRY')
 def save(n,o):(D/(n+'.json')).write_text(json.dumps(o,indent=2)+'\n')
-save('DUPLICATE_REGISTRY',dict(distinct_primary_hashes=380,distinct_normalized_vertex_sets=373,preview_pairs_screened=72010,judgment='12 nearest pairs inspected. No clear match. Single-view and orientation-sensitive checks cannot exclude visually equivalent content.'))
+save('DUPLICATE_REGISTRY',dict(distinct_primary_hashes=382,distinct_normalized_vertex_sets=375,preview_pairs_screened=72771,judgment='12 nearest pairs inspected. No clear match. Single-view and orientation-sensitive checks cannot exclude visually equivalent content.'))
 h=read('HISTORICAL_REFERENCE_REGISTRY');h['artistic_approximations']=[a['id'] for a in read('MASTER_ASSET_INDEX') if a['repo'].endswith('historical-humans')];save('HISTORICAL_REFERENCE_REGISTRY',h)
-s='''# Muse V24 · Batch 004
+s='''# Muse V24 · Batch 005
 
-**380 acquired candidates out of 12,500 (3.04%).** 12,120 remain. No surplus. 190 Indian-focused and 190 international. Scene use is provisional. Three Indian historical characters are artistic approximations. None is a documented period reconstruction.
+**382 candidates out of 12,500 (3.06%).** 12,118 remain. No surplus. 191 Indian-focused and 191 international. Scene use is provisional. Three Indian historical characters are artistic approximations. None is a documented period reconstruction.
 
-Ten private repositories received the assets. Independent clones verified 975 files including 415 primary and dependency files. There are 370 Mint and 10 Poly Haven records licensed CC0. Four upper-body motion studies, 87 repair sets and a procedural wrap study are excluded from acquisition counts. Additional spending was ₹0.
+Ten private repositories received the assets. Independent clones verified TOTALFILES files including 417 primary and dependency files. Two generated shields use CC0 photographs and documented diameters from The Met. Depth and rear fittings are estimates. There are 370 Mint and 10 Poly Haven records licensed CC0. Four upper-body motion studies, 87 repair sets and a procedural wrap study are excluded from acquisition counts. Additional spending was ₹0.
 
 **No professional or live Muse approvals.** The acquisition percentage does not measure overall production readiness. The review film was decoded successfully and measured 2,700 frames at 1080 × 1920, 60 fps, 45 seconds. It is silent and uses three portrait animations with camera studies of seven other subjects.
 
@@ -21,23 +21,23 @@ for key,r in R.items():
  sha=r['remote_commit']
  s+=f"| [{key[8:]}]({r['url']}) · [{sha[:8]}]({r['url']}/commit/{sha}) | {r['count']} | {r['target']} | {r['deficit']} | {r['bytes']/1e6:.2f} | {r['tracked_bytes']/1e6:.2f} | {r['forecast']/1e9:.2f} |\n"
 s+='''
-Tracked files sum to 1,080,558,238 bytes including 818,304,965 bytes of primary bundles. These are logical file sizes. GitHub reported zero KiB for the new repositories at polling time, so actual compressed history and billable usage remain unconfirmed. See [receipts](Verified) and [full SHAs](REPOSITORY_REGISTRY.json).
+Tracked files sum to TRACKED bytes including PAYLOAD bytes of primary bundles. These are logical file sizes. GitHub reported zero KiB for the new repositories at polling time, so actual compressed history and billable usage remain unconfirmed. See [receipts](Verified) and [full SHAs](REPOSITORY_REGISTRY.json).
 
-At the current category means, source payloads alone project to 27.38 GB. Architecture and environments exceed 4 GB each at target. Reassess at 3 GB per repository. The 40 GB aggregate is a planning ceiling. [GitHub limits](https://docs.github.com/en/repositories/creating-and-managing-repositories/repository-limits) do not establish a storage entitlement. No paid LFS or compute was enabled.
+At the current category means, source payloads alone project to FORECAST GB. Architecture and environments exceed 4 GB each at target. Reassess at 3 GB per repository. The 40 GB aggregate is a planning ceiling. [GitHub limits](https://docs.github.com/en/repositories/creating-and-managing-repositories/repository-limits) do not establish a storage entitlement. No paid LFS or compute was enabled.
 
 ## A–Z audit
 
 | Gate | Evidence and outstanding work |
 |---|---|
-| A Acquisition | 380 candidates. Original 750 excluded. |
-| B Integrity | 415 source bundle files and all release files verified. |
+| A Acquisition | 380 acquisitions plus 2 generated studies. Original 750 excluded. |
+| B Integrity | 417 source bundle files and all release files verified. |
 | C Culture | No confirmed period reconstruction. No era assigned from dress alone. |
-| D Duplicates | 380 distinct hashes, 373 distinct normalized vertex sets. 72,010 preview comparisons. Multi-view equivalence pending. |
+| D Duplicates | 382 distinct hashes, 375 distinct normalized vertex sets. 72,771 preview comparisons. Multi-view equivalence pending. |
 | E Environments | 31 candidates. Scene-scale review pending. |
 | F Organization | Ten private repositories verified. |
 | G Geometry | 272 zero-area triangles removed in 87 separate copies. Blender reimport passed. Topology and silhouette QA pending. |
 | H Anatomy | Portrait deformation tested. Full anatomy pending. |
-| I Integration | 373 mesh records searched and loaded offline. No live Muse test. |
+| I Integration | 375 mesh records searched and loaded offline. No live Muse test. |
 | J Joints | Four three-bone studies. No full-body approval. |
 | K Keyframes | 241 frames per study. Zero measured foot drift. Highest relative edge strain 7.14%. |
 | L Licensing | CC0 evidence retained. Other rights and source accuracy require review. |
@@ -56,4 +56,4 @@ At the current category means, source payloads alone project to 27.38 GB. Archit
 | Y Yield | Review reel meets technical format. Final cinematic demonstrations incomplete. |
 | Z Cost | ₹0 additional expenditure. |
 '''
-(D/'PROGRESS.md').write_text(s)
+(D/'PROGRESS.md').write_text(s.replace('TOTALFILES',str(sum(r['files_verified'] for r in R.values()))).replace('TRACKED',format(sum(r['tracked_bytes'] for r in R.values()),',')).replace('PAYLOAD',format(sum(r['bytes'] for r in R.values()),',')).replace('FORECAST',format(sum(r['forecast'] for r in R.values())/1e9,'.2f')))

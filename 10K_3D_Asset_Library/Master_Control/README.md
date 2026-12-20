@@ -43,3 +43,15 @@ The silent 45-second review is generated in /tmp/v24. The custom EGL shader uses
 ## Maintenance
 
 Use verify.py for local file checks, remote_check.py for fresh primary payload checks and retrieval_test.py for on-demand samples. Verified contains release receipts. Run similar.py with the parent library path to rank preview pairs. clean_faces.py creates isolated derivative copies. Preserve original glTFs and source licenses. Scripts under legacy represent the superseded batch 003 workflow. Do not use them on current releases.
+
+## Batch 005 and the visual catalog
+
+The two shield studies use the original Met Open Access front and rear images through UV projection. Their documented diameters were verified after export. Projection retains lighting from the source photographs. Relief depth, rear fittings and physical material response are inferred and need further review. Both GLBs were generated twice with matching hashes in Blender 4.3.2 using one thread. No dedicated scans or professional approvals are claimed.
+
+```sh
+python museum_sources.py /tmp/refs
+blender -b -t 1 --python-exit-code 1 -P shields.py -- /tmp/refs /tmp/studies
+python catalog.py /tmp/v24/categories /tmp/V24-Catalog.html
+```
+
+Open the resulting HTML offline to filter all records and inspect retrieval commands. Studio render checks cover 12 models. The initial 373 loader checks are in studio_results.jsonl and the two additional checks are stored in their respective central index entries. The private repository downloads need a logged-in GitHub CLI. SHA-256 verification and cache checks passed for one sample per repository after retrying a transient HTTP 503.
