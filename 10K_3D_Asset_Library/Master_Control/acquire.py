@@ -26,3 +26,7 @@ with concurrent.futures.ThreadPoolExecutor(4) as pool:
   except Exception as e: print(j,repr(e))
 print(len(results),len(set(x['sha256'] for x in results)))
 (root/'003.json').write_text(json.dumps(results,indent=2))
+if len(results)!=len(jobs):raise SystemExit('Incomplete downloads. Rerun before staging.')
+if (D/'MASTER_ASSET_INDEX.json').exists():
+ expected={x['id']:x['primary_sha256'] for x in json.loads((D/'MASTER_ASSET_INDEX.json').read_text()) if x['batch']==3}
+ if expected!={x['id']:x['sha256'] for x in results}:raise SystemExit('Stop: source hashes differ from checkpoint.')
