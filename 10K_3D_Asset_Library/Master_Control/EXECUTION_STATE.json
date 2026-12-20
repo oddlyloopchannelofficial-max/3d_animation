@@ -1,13 +1,13 @@
 {
   "version": 24,
-  "phase": "003 awaiting category remotes",
+  "phase": "004 validation and publication",
   "repository": "oddlyloopchannelofficial-max/3d_animation",
   "branch": "v21-10k-real-acquisition",
   "verified_payload_commit": "3e7f3beff1473aa2f5ce17ec7a8963d2f29efad8",
-  "completed_batch": 2,
-  "unfinished_batch": 3,
+  "completed_batch": 3,
+  "unfinished_batch": 4,
   "last_local": "V24-MINT-PLUMB-BOB",
-  "next": "Verify category access, compare existing branches, upload eligible staged assets and independently verify 003 before assigning 004 IDs.",
+  "next": "Finish batch 004. Preserve private remotes.",
   "review_copies": 71,
   "removed_degenerate_triangles": 234,
   "acquired": 280,
@@ -17,7 +17,7 @@
   "full_validation": 0,
   "master_stored": 200,
   "local_staged": 280,
-  "category_remotes_verified": 0,
+  "category_remotes_verified": 10,
   "Indian_focus": 140,
   "International_focus": 140,
   "Indian_historical_candidates": 3,
@@ -163,7 +163,7 @@
     "material": 0,
     "Muse": 0
   },
-  "permissions": "Private GitHub repository creation and category write access",
+  "permissions": "Push verified by fresh clones",
   "failed": [
     "GraphQL createRepository denied",
     "POST user/repos returned 403",
@@ -171,10 +171,22 @@
     "Three source glTF relative texture paths broken, repaired copies verified"
   ],
   "blockers": [
-    "Category remote access",
-    "Muse runtime",
-    "Historical and professional validation"
+    "Muse live integration",
+    "Production review"
   ],
   "recovery": "Read NEXT_ACTION.md. Run git ls-remote origin refs/heads/v21-10k-real-acquisition before resuming.",
-  "additional_expenditure_INR": 0
+  "additional_expenditure_INR": 0,
+  "category_assets_verified": 280,
+  "commits": {
+    "muse-3d-historical-humans": "c9f3ff2f673517391e4dcf3e71b0e474db005fa0",
+    "muse-3d-modern-humans": "1dd373bcbf155057494b653fd732ee65dbcfea01",
+    "muse-3d-clothing": "c82a2e711033d9a843538ac585f858ffcd3bc2e2",
+    "muse-3d-animals": "131aac8766d29f7df0d5a1cbd6db95e1af976a80",
+    "muse-3d-birds-aquatic": "f54f8fae072b5f13a558160ad5b2157ff43c352f",
+    "muse-3d-architecture": "9a3e322964b0883dac285df572e97e5080e8edb0",
+    "muse-3d-environments": "54caf7202ebeda4477d2bd1ce7b3baba084b0faa",
+    "muse-3d-vehicles-machinery": "9593f830b6b0ba2e155d2efc311a922e570a4d54",
+    "muse-3d-objects": "7d134a4739a0b719104cdfbfa64048e2c3eccbc2",
+    "muse-3d-materials": "a487ef928207049a664634599ccc54a83fcb2a80"
+  }
 }
