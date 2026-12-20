@@ -6,6 +6,40 @@
     "V21-MINT-INDIAN-MAHARANI-QUEEN"
   ],
   "samples": "[frame, max vertex displacement in scene units]. Lower body displacement checked under 1e-5. No full-body, cloth or retarget approval.",
+  "continuous_tests": {
+    "V20-MINT-INDIAN-FARMER-CHARACTER": {
+      "frames": 241,
+      "weight_error": 2.9802322387695312e-08,
+      "max_foot_drift": 0.0,
+      "max_frame_step": 0.001529744709841907,
+      "max_edge_strain": 0.07140368223190308,
+      "loop_error": 0.0
+    },
+    "V20-MINT-SOUTH-INDIAN-MAN-IN-DHOTI": {
+      "frames": 241,
+      "weight_error": 2.9802322387695312e-08,
+      "max_foot_drift": 0.0,
+      "max_frame_step": 0.0019858560990542173,
+      "max_edge_strain": 0.05974733829498291,
+      "loop_error": 0.0
+    },
+    "V21-MINT-INDIAN-MAHARAJA-KING": {
+      "frames": 241,
+      "weight_error": 2.9802322387695312e-08,
+      "max_foot_drift": 0.0,
+      "max_frame_step": 0.002512085484340787,
+      "max_edge_strain": 0.06607675552368164,
+      "loop_error": 0.0
+    },
+    "V21-MINT-INDIAN-MAHARANI-QUEEN": {
+      "frames": 241,
+      "weight_error": 2.9802322387695312e-08,
+      "max_foot_drift": 0.0,
+      "max_frame_step": 0.002102042781189084,
+      "max_edge_strain": 0.06680917739868164,
+      "loop_error": 0.0
+    }
+  },
   "fps": 60,
   "frames": 240,
   "approved": 0

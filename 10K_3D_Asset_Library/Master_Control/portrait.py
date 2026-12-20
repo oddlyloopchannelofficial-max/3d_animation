@@ -25,12 +25,17 @@ for a in json.loads((lib/'asset_index.json').read_text()):
  bpy.ops.object.mode_set(mode='OBJECT')
  def ramp(t):
   u=np.clip(t,0,1);return u*u*(3-2*u)
- upper=ramp((z-.42)/.23);head=ramp((z-split+.035)/.07)*ramp((.165-np.abs(v[:,0]-cx)/height)/.075)
+ upper=ramp((z-.42)/.23);head=ramp((z-split+.062)/.124)*ramp((.176-np.abs(v[:,0]-cx)/height)/.119)
+ farmer='FARMER' in key
+ if farmer:
+  head=ramp((z-split+.035)/.07)*ramp((.165-np.abs(v[:,0]-cx)/height)/.075)
  for name,weights in [('Base',1-upper),('Spine',upper-head),('Head',head)]:
   group=obj.vertex_groups.new(name=name)
   for i in np.flatnonzero(weights>0):group.add([int(i)],float(weights[i]),'REPLACE')
  mod=obj.modifiers.new('Portrait weights','ARMATURE');mod.object=rig;mod.use_deform_preserve_volume=True
  for frame,turn,nod,lean in [(1,0,0,0),(45,-3,1,.6),(88,5,0,0),(113,5,3,1),(139,4,0,.3),(185,-2,-1,.7),(241,0,0,0)]:
+  if farmer:
+   turn*=.43;nod*=.43
   for name,angles in [('Spine',(lean,turn*.18,0)),('Head',(nod,turn,0))]:
    p=rig.pose.bones[name];p.rotation_mode='XYZ';p.rotation_euler=tuple(map(math.radians,angles));p.keyframe_insert('rotation_euler',frame=frame)
  evidence=[]

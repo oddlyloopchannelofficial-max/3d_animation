@@ -42,14 +42,14 @@ Sample means project 27.87 GB before overhead. Historical people exceed the 3 GB
 | A Acquisition | 280 candidates. Original 750 excluded. |
 | B Binary integrity | All 315 staged dependencies checked by size and SHA-256. |
 | C Cultural accuracy | Period evidence insufficient. No Chola attribution made. |
-| D Duplicates | 280 primary hashes and 273 normalized point sets distinct. Visual equivalence pending. |
+| D Duplicates | 280 primary hashes and 273 normalized point sets distinct. 39,060 preview pairs screened. Multi-view review pending. |
 | E Environments | 22 candidates. Scene-scale review pending. |
 | F Organization | Ten local Git repositories. Remote creation blocked. |
-| G Geometry | 71 meshes with faces at or below 1e-12 local area need review. |
+| G Geometry | Removed 234 zero-area triangles in 71 review copies. Reimports passed. Originals preserved. |
 | H Human anatomy | Head and torso studies only. No anatomy approval. |
 | I Integration | Offline adapter tested. No live runtime. |
 | J Joints | Four three-bone rigs. Limb, hand and facial controls missing. |
-| K Keyframes | Checked 49 sampled frames per rig including loop endpoint. No motion approval. |
+| K Keyframes | Checked 241 frames per rig, including loop endpoint. Worst edge strain reduced from 16.4% to 7.1%. No motion approval. |
 | L License | CC0 sources documented. Other rights and AI accuracy remain open. |
 | M Materials | Basic image loading checked. Corrected three glTF files. PBR fidelity pending. |
 | N Naming | Unique asset IDs retained. |

@@ -37,3 +37,5 @@ python report.py
 ```
 
 Recovery is checkpoint-based. No unattended reset job is running.
+
+After access is confirmed, check private empty destinations with `python publish.py /workspace/categories`. Run with `--push` to populate eligible empty repositories only. Run `python remote_check.py` independently before changing the records. No credentials are saved by these scripts.
