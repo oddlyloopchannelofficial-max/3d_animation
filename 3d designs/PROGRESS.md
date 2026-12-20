@@ -235,3 +235,14 @@ Metadata audit across 750 records and 15 groups. 750 distinct recorded digests, 
 No new approvals. No connected Muse service or local Muse executable. All runtime checks pending. Final film pending qualified assets. Cost ₹0. Checkpoint saved, no unattended worker scheduled.
 
 Next HUM_AME_001 — inspect uv164.glb sleeve borders and hip self-collisions through SitStand and Walk. Then test CLO_028_Laboratory_coat on its indexed host.
+
+
+## V18 Batch 169 · Correct sleeve rims and seated trouser intersections
+
+Verified parent 38d1d5a938176229b7987611cdc680df21a5673c. Resolve commit with git log -1 --format=%H -- "3d designs/Quality Reports/V18/review169.json".
+
+Smoothed sleeve rims and corrected central trouser skinning. 105 to zero detected self-crossing samples in SitStand. Walk compression and cuff flare require further work. See notes169.md and review169.json. Active GLB unchanged.
+
+Inventory 750/750, initial upgrades 700/700. Manifest 22 REWORK_REQUIRED and 728 VISUAL_REVIEW_PENDING. APPROVED_HERO 0/700, APPROVED_MATERIAL 0/50, production 0/750, Muse 0/750. No connected runtime. No final film. ₹0 additional cost.
+
+Next batch 170. CLO_028_Laboratory_coat — inspect on HUM_IND_013, with covered default layers removed.
