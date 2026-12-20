@@ -616,3 +616,23 @@ Dog walk calibration 0.312578 m/s. Across four sampled stances peak forward sole
 No new approvals. No connected Muse service or local Muse executable. All runtime checks pending. Final film pending qualified assets. Cost ₹0. Checkpoint saved, no unattended worker scheduled.
 
 Next HUM_AME_001 — reconcile the 750 selection records with trial evidence and prepare runtime validation inputs.
+
+
+## Batch 168 · V17 production review
+
+| Metric | Completed | Target | Remaining | Percentage |
+|---|---:|---:|---:|---:|
+| Asset inventory |750|750|0|100%|
+| Initial geometry upgrades |700|700|0|100%|
+| APPROVED_HERO |0|700|700|0%|
+| APPROVED_MATERIAL |0|50|50|0%|
+| Muse compatibility |0|750|750|0%|
+| Production-ready assets |0|750|750|0%|
+
+Latest completed batch 168. Current queue 169. Verified parent 1e26d53a0a7fff40591aff9cd481d0888803f8db. Resolve this commit SHA with git log -1 --format=%H -- "3d designs/Quality Reports/V17/audit168.json".
+
+Metadata audit across 750 records and 15 groups. 750 distinct recorded digests, 22 REWORK_REQUIRED and 728 VISUAL_REVIEW_PENDING in the manifest. Six offline tests passed including dog file and clip verification. Review metadata does not supersede original statuses. See Muse Integration/review168.md. No runtime or final film validation.
+
+No new approvals. No connected Muse service or local Muse executable. All runtime checks pending. Final film pending qualified assets. Cost ₹0. Checkpoint saved, no unattended worker scheduled.
+
+Next HUM_AME_001 — inspect uv164.glb sleeve borders and hip self-collisions through SitStand and Walk. Then test CLO_028_Laboratory_coat on its indexed host.
