@@ -669,3 +669,14 @@ Dog trial reshapes torso, legs, muzzle, eyes, ear tips and tail base. Run dog171
 Inventory 750/750, initial upgrades 700/700. Manifest 22 REWORK_REQUIRED and 728 VISUAL_REVIEW_PENDING. APPROVED_HERO 0/700, APPROVED_MATERIAL 0/50, production 0/750, Muse 0/750. No connected runtime. No final film. ₹0 additional cost.
 
 Next batch 172. HUM_AME_001 and ANM_007_Dog — validate actual Stage A calibrated travel, compare all frames against walk167 and gate Stage B.
+
+
+## V18 Batch 172 · Render and assess five-second human and dog benchmark
+
+Verified parent d22f649e99d55faa9047da188bf522decea445f0. Resolve commit with git log -1 --format=%H -- "3d designs/Quality Reports/V18/benchmark172.md".
+
+Stage A 540 x 960, 300 native frames at 60 fps. Render time 395.35 seconds before encoding. Peak stance centroid drift 3.047 mm human, 0.7773 mm dog. Reviewed all frames. Facial detail, fur, shoulder motion, foliage and noise keep the benchmark below target. Stage B built and reopened, no video render. Both scenes in Source Files/V18. See Quality Reports/V18/benchmark172.md.
+
+Inventory 750/750, initial upgrades 700/700. Manifest 22 REWORK_REQUIRED and 728 VISUAL_REVIEW_PENDING. APPROVED_HERO 0/700, APPROVED_MATERIAL 0/50, production 0/750, Muse 0/750. No connected runtime. No final film. ₹0 additional cost.
+
+Next batch 173. HUM_AME_001 — reconcile animation metadata and update outstanding asset checks.
