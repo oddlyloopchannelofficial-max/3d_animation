@@ -1,0 +1,57 @@
+{
+  "acquisition_commit": "e362b456127dfda145e7939292e3e04e2e0ec8f2",
+  "acquisition_tree": "67f64b5d4cd04bf90f9a18165a196e793268c41d",
+  "master_subtree": "8623bd993c855aec8d510fabd6dcefe67a36a61a",
+  "branch": "v20-master-library-acquisition",
+  "base_commit": "15ea0f23854aa5605146839fe3f756904d659089",
+  "binary_blob_count": 248,
+  "master_file_count": 518,
+  "remote_tree_matches_local": true,
+  "actual_readbacks": [
+    {
+      "path": "01_Humans/Indian/indian-farmer-character.glb",
+      "bytes": 1642980,
+      "sha256": "c590001622a89df60e16933462bc7a0bb9b72d08a2a7340254719eb7a10f7c74",
+      "remote_url": "https://raw.githubusercontent.com/oddlyloopchannelofficial-max/3d_animation/e362b456127dfda145e7939292e3e04e2e0ec8f2/3D_MASTER_LIBRARY_10000/01_Humans/Indian/indian-farmer-character.glb",
+      "status": "PASS"
+    },
+    {
+      "path": "03_Animals/International/Motion_Trials/quaternius-cow.glb",
+      "bytes": 1951992,
+      "sha256": "c0e5e150d0beb67c825e42afd652e1a73c8fc984cb9b2b889b136287efa17095",
+      "remote_url": "https://raw.githubusercontent.com/oddlyloopchannelofficial-max/3d_animation/e362b456127dfda145e7939292e3e04e2e0ec8f2/3D_MASTER_LIBRARY_10000/03_Animals/International/Motion_Trials/quaternius-cow.glb",
+      "status": "PASS"
+    },
+    {
+      "path": "25_Muse_Integration/find_assets.py",
+      "bytes": 4961,
+      "sha256": "288bebddaadd7d057670863d90dc96457d0981da3533c5725382fa83528435e1",
+      "remote_url": "https://raw.githubusercontent.com/oddlyloopchannelofficial-max/3d_animation/e362b456127dfda145e7939292e3e04e2e0ec8f2/3D_MASTER_LIBRARY_10000/25_Muse_Integration/find_assets.py",
+      "status": "PASS"
+    },
+    {
+      "path": "asset_index.json",
+      "bytes": 512007,
+      "sha256": "44851170315dc830c4def9392b166299666cb390432660b0805efed68f3dd3d2",
+      "remote_url": "https://raw.githubusercontent.com/oddlyloopchannelofficial-max/3d_animation/e362b456127dfda145e7939292e3e04e2e0ec8f2/3D_MASTER_LIBRARY_10000/asset_index.json",
+      "status": "PASS"
+    },
+    {
+      "path": "21_Preview_Renders/contact_sheets/pilot_01.jpg",
+      "bytes": 167117,
+      "sha256": "ce02aa3129a1b4436a885b6dfda14ea91e9a95cd4cc2164232c7b782723e3ff1",
+      "remote_url": "https://raw.githubusercontent.com/oddlyloopchannelofficial-max/3d_animation/e362b456127dfda145e7939292e3e04e2e0ec8f2/3D_MASTER_LIBRARY_10000/21_Preview_Renders/contact_sheets/pilot_01.jpg",
+      "status": "PASS"
+    },
+    {
+      "path": "17_Materials_Textures/International/anti_skid_tiles/anti_skid_tiles_diff_1k.jpg",
+      "bytes": 575833,
+      "sha256": "c46ec19caf6c82d70b96603de7ff5ad7c244cf6df3bc178f320ed493e61ee752",
+      "remote_url": "https://raw.githubusercontent.com/oddlyloopchannelofficial-max/3d_animation/e362b456127dfda145e7939292e3e04e2e0ec8f2/3D_MASTER_LIBRARY_10000/17_Materials_Textures/International/anti_skid_tiles/anti_skid_tiles_diff_1k.jpg",
+      "status": "PASS"
+    }
+  ],
+  "original_files_modified": 0,
+  "git_push_method": "Authorized GitHub object API: created each blob, tree in bounded groups, committed and fast-forwarded ref with expected base. No force-push.",
+  "limitations": "All files reachable via matching whole-tree hash; six representative remote payloads read back directly and byte-matched, not all 518 individually downloaded. No production or Muse approval."
+}

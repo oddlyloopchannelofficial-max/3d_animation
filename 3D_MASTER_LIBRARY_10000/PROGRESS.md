@@ -15,3 +15,7 @@ Contact sheets inspected across all pilot assets. The AI-generated characters an
 
 ## Gap and resume
 Keep 7,000/3,000 as approved quotas. No pilot entries count toward approved totals until gates pass. See category_targets.json. Resume with source-specific adaptation and rigorous reference review, original-format motion assets, and storage feasibility. Do not scale to 500 until the pilot quality gate passes.
+
+## Remote verification
+
+All 104 acquired candidate assets are physically present in the GitHub V20 tree, acquisition commit e362b456127dfda145e7939292e3e04e2e0ec8f2. Git tree 67f64b5d4cd04bf90f9a18165a196e793268c41d exactly matches the local commit tree. 248 binary blobs matched local Git object SHA-1, and all 518 master files were present. Six representative raw remote files were downloaded and byte-matched independently. Original V18 files are unmodified. The asset index now records the introducing commit for every candidate. See 24_Quality_Reports/remote_verification.json.
