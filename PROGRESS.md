@@ -680,3 +680,14 @@ Stage A 540 x 960, 300 native frames at 60 fps. Render time 395.35 seconds befor
 Inventory 750/750, initial upgrades 700/700. Manifest 22 REWORK_REQUIRED and 728 VISUAL_REVIEW_PENDING. APPROVED_HERO 0/700, APPROVED_MATERIAL 0/50, production 0/750, Muse 0/750. No connected runtime. No final film. ₹0 additional cost.
 
 Next batch 173. HUM_AME_001 — reconcile animation metadata and update outstanding asset checks.
+
+
+## V18 Batch 173 · Index reusable primary clips with rig and travel references
+
+Verified parent 374ec1c1c3758692052e548905b3572cd759202c. Resolve commit with git log -1 --format=%H -- "3d designs/Quality Reports/V18/actions173.json".
+
+Indexed 889 embedded action bindings across 315 primary assets and 21 distinct action names. Run Tools/actions173.py at master root. Match asset hash, skeleton and contact conditions before use. This offline review-only table excludes trial Idle from primary counts. Parent travel belongs to named trials only. No runtime result.
+
+Inventory 750/750, initial upgrades 700/700. Manifest 22 REWORK_REQUIRED and 728 VISUAL_REVIEW_PENDING. APPROVED_HERO 0/700, APPROVED_MATERIAL 0/50, production 0/750, Muse 0/750. No connected runtime. No final film. ₹0 additional cost.
+
+Next batch 174. CLO_029_Scrubs — test the four outstanding professional outfits on their indexed human rigs.
