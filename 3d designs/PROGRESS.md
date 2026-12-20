@@ -290,3 +290,14 @@ Indexed 889 embedded action bindings across 315 primary assets and 21 distinct a
 Inventory 750/750, initial upgrades 700/700. Manifest 22 REWORK_REQUIRED and 728 VISUAL_REVIEW_PENDING. APPROVED_HERO 0/700, APPROVED_MATERIAL 0/50, production 0/750, Muse 0/750. No connected runtime. No final film. ₹0 additional cost.
 
 Next batch 174. CLO_029_Scrubs — test the four outstanding professional outfits on their indexed human rigs.
+
+
+## V18 Batch 174 · Fit four occupational garments and reduce torso stretching
+
+Verified parent db938524afd95d8cfecbc71e9a5afcff1bf24118. Resolve commit with git log -1 --format=%H -- "3d designs/Quality Reports/V18/validation174.json".
+
+Four non-production trials on indexed hosts. Tested Observe, Walk, Greet, Inspect and Bend at 503 keys per outfit. Blender reimported two native actions each. Reduced arm influence on the lower torso and removed covered trouser faces in the outfit trials only. Greet maximum regional stretch fell from 3.249–3.450 to 1.958–1.992. See validation174.json for sample count, min and max edge ratios within the selected region per clip. Each pair of sheet rows is original then trial, in numerical ID order. Chest pulling, skirt-like hems and possible gaps still need review. Run outfits174.py then validation174.py with actors and clothing named by ID.
+
+Inventory 750/750, initial upgrades 700/700. Manifest 22 REWORK_REQUIRED and 728 VISUAL_REVIEW_PENDING. APPROVED_HERO 0/700, APPROVED_MATERIAL 0/50, production 0/750, Muse 0/750. No connected runtime. No final film. ₹0 additional cost.
+
+Next batch 175. HUM_AME_001 — update production tracker, expose unresolved V18 issues and record recovery instructions.
