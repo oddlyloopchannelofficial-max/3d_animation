@@ -115,3 +115,23 @@ HUM_AME_001 trial only. Rebuilt lower shirt as a tucked seam with 82 triangles a
 No new approvals. No connected Muse service or local Muse executable. All runtime checks pending. Final film pending qualified assets. Cost ₹0. Checkpoint saved, no unattended worker scheduled.
 
 Next MAT_001 through MAT_050 — finish solid-host export and render review. Return to HUM_AME_001 for interpolated pose checks and UV review.
+
+
+## Batch 163 · V17 production review
+
+| Metric | Completed | Target | Remaining | Percentage |
+|---|---:|---:|---:|---:|
+| Asset inventory |750|750|0|100%|
+| Initial geometry upgrades |700|700|0|100%|
+| APPROVED_HERO |0|700|700|0%|
+| APPROVED_MATERIAL |0|50|50|0%|
+| Muse compatibility |0|750|750|0%|
+| Production-ready assets |0|750|750|0%|
+
+Latest completed batch 163. Current queue 164. Verified parent 5a22b73873c6b2c9156e619a8e1411b4135dab84. Resolve this commit SHA with git log -1 --format=%H -- "3d designs/Quality Reports/V17/review163.md".
+
+All 50 material ZIPs matched their index hashes. All 50 solid-host glTF tests reimported three maps or more. Reviewed two contact sheets. Strong tiling and inappropriate cell patterns on copper, iron and bronze require work. No primary pack changes.
+
+No new approvals. No connected Muse service or local Muse executable. All runtime checks pending. Final film pending qualified assets. Cost ₹0. Checkpoint saved, no unattended worker scheduled.
+
+Next HUM_AME_001 — repair collapsed shirt UV triangles on seam162.glb and test interpolated poses.

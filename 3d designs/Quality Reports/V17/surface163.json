@@ -1,0 +1,3663 @@
+{
+  "MAT_001": {
+    "sha256": "ebc9507be2c46dfb6480a4e8455c1a450be451a77ed06c338feaad5b278f0a3b",
+    "surface": {
+      "tile_metres": 0.085,
+      "base_color": "sRGB",
+      "normal": "linear OpenGL +Y",
+      "orm": "linear R cavity proxy, G roughness, B metallic",
+      "muse_fallback": {
+        "roughness": 0.5804,
+        "metallic": 0
+      }
+    },
+    "BaseColor": {
+      "mean_RGB": [
+        0.6923,
+        0.4772,
+        0.3481
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0.0,
+          0.001699
+        ],
+        [
+          0.0,
+          0.001699
+        ]
+      ]
+    },
+    "Normal": {
+      "mean_RGB": [
+        0.5,
+        0.5,
+        1.0
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0.0,
+          0.001217
+        ],
+        [
+          0.0,
+          0.001224
+        ]
+      ]
+    },
+    "ORM": {
+      "mean_RGB": [
+        0.9995,
+        0.5804,
+        0.0
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0.0,
+          0.000213
+        ],
+        [
+          0.0,
+          0.000213
+        ]
+      ]
+    },
+    "reimported_images": 3,
+    "glb_sha256": "93143d91b940ea14c97e900e52ce5f3d507b1b263a566642aeae04fbbfbf72fe",
+    "extensions": {},
+    "volumes_m3": [
+      4.171994451686861,
+      0.5878705921463009
+    ],
+    "transmission": 0.0,
+    "ior": 1.5
+  },
+  "MAT_002": {
+    "sha256": "3d00d606cca005221c4a71960311e36c8aed1f1ac4b4ac5780cd5797a87f32e3",
+    "surface": {
+      "tile_metres": 0.12,
+      "base_color": "sRGB",
+      "normal": "linear OpenGL +Y",
+      "orm": "linear R cavity proxy, G roughness, B metallic",
+      "muse_fallback": {
+        "roughness": 0.4802,
+        "metallic": 0
+      }
+    },
+    "BaseColor": {
+      "mean_RGB": [
+        0.2143,
+        0.1508,
+        0.123
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0.0,
+          0.002763
+        ],
+        [
+          0.0,
+          0.004996
+        ]
+      ]
+    },
+    "Normal": {
+      "mean_RGB": [
+        0.5,
+        0.5,
+        0.9983
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0.0,
+          0.010682
+        ],
+        [
+          0.0,
+          0.014681
+        ]
+      ]
+    },
+    "ORM": {
+      "mean_RGB": [
+        0.9883,
+        0.4802,
+        0.0
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0.0,
+          0.001097
+        ],
+        [
+          0.0,
+          0.002137
+        ]
+      ]
+    },
+    "reimported_images": 3,
+    "glb_sha256": "bbf9039d9b7917ac69c1cd60237c58d39121b3961729ff1cdb258986093c8cec",
+    "extensions": {},
+    "volumes_m3": [
+      4.171994451686862,
+      0.5878705921463009
+    ],
+    "transmission": 0.0,
+    "ior": 1.5
+  },
+  "MAT_003": {
+    "sha256": "99fb3b97e0c46cf482ad0c04f4ab6dfd058a7c023a590769ccc6eb398c2ae2ca",
+    "surface": {
+      "tile_metres": 0.075,
+      "base_color": "sRGB",
+      "normal": "linear OpenGL +Y",
+      "orm": "linear R cavity proxy, G roughness, B metallic",
+      "muse_fallback": {
+        "roughness": 0.85,
+        "metallic": 0
+      }
+    },
+    "BaseColor": {
+      "mean_RGB": [
+        0.8826,
+        0.8562,
+        0.7853
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0.0,
+          0.044825
+        ],
+        [
+          0.0,
+          0.045034
+        ]
+      ]
+    },
+    "Normal": {
+      "mean_RGB": [
+        0.5001,
+        0.4999,
+        0.989
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0.0,
+          0.021369
+        ],
+        [
+          0.0,
+          0.021315
+        ]
+      ]
+    },
+    "ORM": {
+      "mean_RGB": [
+        0.9705,
+        0.85,
+        0.0
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0.0,
+          0.003333
+        ],
+        [
+          0.0,
+          0.003325
+        ]
+      ]
+    },
+    "reimported_images": 3,
+    "glb_sha256": "2bbb297ba6c68cea1088619b83d47f07917b47bb54fe41c51097223dbb428f22",
+    "extensions": {},
+    "volumes_m3": [
+      4.171994451686863,
+      0.5878705921463009
+    ],
+    "transmission": 0.0,
+    "ior": 1.5
+  },
+  "MAT_004": {
+    "sha256": "e229e1b57a8ca42c5b901721031f27863b2652a3812756b47ce3469d676507d7",
+    "surface": {
+      "tile_metres": 0.09,
+      "base_color": "sRGB",
+      "normal": "linear OpenGL +Y",
+      "orm": "linear R cavity proxy, G roughness, B metallic",
+      "muse_fallback": {
+        "roughness": 0.81,
+        "metallic": 0
+      }
+    },
+    "BaseColor": {
+      "mean_RGB": [
+        0.7746,
+        0.6769,
+        0.5204
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0.0,
+          0.035848
+        ],
+        [
+          0.0,
+          0.036003
+        ]
+      ]
+    },
+    "Normal": {
+      "mean_RGB": [
+        0.5001,
+        0.4999,
+        0.9928
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0.0,
+          0.015707
+        ],
+        [
+          0.0,
+          0.015734
+        ]
+      ]
+    },
+    "ORM": {
+      "mean_RGB": [
+        0.976,
+        0.81,
+        0.0
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0.0,
+          0.002818
+        ],
+        [
+          0.0,
+          0.002819
+        ]
+      ]
+    },
+    "reimported_images": 3,
+    "glb_sha256": "d87026af11e3266e167d516494d21d7ff10124382b1fd1a4a43260413b1df296",
+    "extensions": {},
+    "volumes_m3": [
+      4.17199445168686,
+      0.5878705921463009
+    ],
+    "transmission": 0.0,
+    "ior": 1.5
+  },
+  "MAT_005": {
+    "sha256": "6bc6a9b7006caf78a27b16302535d77747387e3086c5e125add0f948123cb389",
+    "surface": {
+      "tile_metres": 0.11,
+      "base_color": "sRGB",
+      "normal": "linear OpenGL +Y",
+      "orm": "linear R cavity proxy, G roughness, B metallic",
+      "muse_fallback": {
+        "roughness": 0.7799,
+        "metallic": 0
+      }
+    },
+    "BaseColor": {
+      "mean_RGB": [
+        0.212,
+        0.3337,
+        0.4711
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0.0,
+          0.021201
+        ],
+        [
+          0.0,
+          0.020184
+        ]
+      ]
+    },
+    "Normal": {
+      "mean_RGB": [
+        0.5,
+        0.5,
+        0.9855
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0.0,
+          0.025947
+        ],
+        [
+          0.0,
+          0.024026
+        ]
+      ]
+    },
+    "ORM": {
+      "mean_RGB": [
+        0.9661,
+        0.7799,
+        0.0
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0.0,
+          0.00385
+        ],
+        [
+          0.0,
+          0.00345
+        ]
+      ]
+    },
+    "reimported_images": 3,
+    "glb_sha256": "85b5808e6a1a6e99426105ba753063929a8ba6a7fdcc5919452d25f82e05ee2b",
+    "extensions": {},
+    "volumes_m3": [
+      4.171994451686861,
+      0.5878705921463009
+    ],
+    "transmission": 0.0,
+    "ior": 1.5
+  },
+  "MAT_006": {
+    "sha256": "fb0cb55631bdfee4fa2f6c41f345217a5df6a00d159b1716f08f1922cef14e5f",
+    "surface": {
+      "tile_metres": 0.23,
+      "base_color": "sRGB",
+      "normal": "linear OpenGL +Y",
+      "orm": "linear R cavity proxy, G roughness, B metallic",
+      "muse_fallback": {
+        "roughness": 0.89,
+        "metallic": 0
+      }
+    },
+    "BaseColor": {
+      "mean_RGB": [
+        0.7124,
+        0.6419,
+        0.4932
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0.0,
+          0.032383
+        ],
+        [
+          0.0,
+          0.03403
+        ]
+      ]
+    },
+    "Normal": {
+      "mean_RGB": [
+        0.5,
+        0.5,
+        0.9939
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0.0,
+          0.014501
+        ],
+        [
+          0.0,
+          0.016843
+        ]
+      ]
+    },
+    "ORM": {
+      "mean_RGB": [
+        0.979,
+        0.89,
+        0.0
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0.0,
+          0.002378
+        ],
+        [
+          0.0,
+          0.002856
+        ]
+      ]
+    },
+    "reimported_images": 3,
+    "glb_sha256": "2d5d29e4dc46938ffbb08841d21b39a1e76281030f8858f23c17678bd2cebca5",
+    "extensions": {},
+    "volumes_m3": [
+      4.171994451686861,
+      0.5878705921463009
+    ],
+    "transmission": 0.0,
+    "ior": 1.5
+  },
+  "MAT_007": {
+    "sha256": "f59c104ddecab90e8dfc3c59f8c18d48daca3e0adb28029097f610b48196afb9",
+    "surface": {
+      "tile_metres": 0.26,
+      "base_color": "sRGB",
+      "normal": "linear OpenGL +Y",
+      "orm": "linear R cavity proxy, G roughness, B metallic",
+      "muse_fallback": {
+        "roughness": 0.4334,
+        "metallic": 0
+      }
+    },
+    "BaseColor": {
+      "mean_RGB": [
+        0.46,
+        0.2651,
+        0.1637
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0.0,
+          0.007423
+        ],
+        [
+          0.0,
+          0.007258
+        ]
+      ]
+    },
+    "Normal": {
+      "mean_RGB": [
+        0.5,
+        0.5,
+        0.9981
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0.0,
+          0.010808
+        ],
+        [
+          0.0,
+          0.010682
+        ]
+      ]
+    },
+    "ORM": {
+      "mean_RGB": [
+        0.9893,
+        0.4334,
+        0.0
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0.0,
+          0.001591
+        ],
+        [
+          0.0,
+          0.001565
+        ]
+      ]
+    },
+    "reimported_images": 3,
+    "glb_sha256": "57ca6055e204d95f16ff10db186f3447d27222df959da3ccbf07410ca6a2d3e5",
+    "extensions": {},
+    "volumes_m3": [
+      4.171994451686859,
+      0.5878705921463009
+    ],
+    "transmission": 0.0,
+    "ior": 1.5
+  },
+  "MAT_008": {
+    "sha256": "c13b3f670c78fedb4d3f1dcf1b441bdd0b003d73b844016bd6cf24e34d5bc3a5",
+    "surface": {
+      "tile_metres": 0.23,
+      "base_color": "sRGB",
+      "normal": "linear OpenGL +Y",
+      "orm": "linear R cavity proxy, G roughness, B metallic",
+      "muse_fallback": {
+        "roughness": 0.92,
+        "metallic": 0
+      }
+    },
+    "BaseColor": {
+      "mean_RGB": [
+        0.5733,
+        0.5382,
+        0.4953
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0.0,
+          0.028423
+        ],
+        [
+          0.0,
+          0.02798
+        ]
+      ]
+    },
+    "Normal": {
+      "mean_RGB": [
+        0.5,
+        0.5,
+        0.9952
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0.0,
+          0.012732
+        ],
+        [
+          0.0,
+          0.012382
+        ]
+      ]
+    },
+    "ORM": {
+      "mean_RGB": [
+        0.9803,
+        0.92,
+        0.0
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0.0,
+          0.002532
+        ],
+        [
+          0.0,
+          0.002261
+        ]
+      ]
+    },
+    "reimported_images": 3,
+    "glb_sha256": "6d61f89e4efe28e22998f1807d420716b3eef9f002c486273b4a39e8dab42463",
+    "extensions": {},
+    "volumes_m3": [
+      4.17199445168686,
+      0.5878705921463009
+    ],
+    "transmission": 0.0,
+    "ior": 1.5
+  },
+  "MAT_009": {
+    "sha256": "6ff9904fb9ed6c33018260331f73913e78fd772f6141be85b281f5db0b9d2911",
+    "surface": {
+      "tile_metres": 0.19,
+      "base_color": "sRGB",
+      "normal": "linear OpenGL +Y",
+      "orm": "linear R cavity proxy, G roughness, B metallic",
+      "muse_fallback": {
+        "roughness": 0.8706,
+        "metallic": 0
+      }
+    },
+    "BaseColor": {
+      "mean_RGB": [
+        0.5763,
+        0.4042,
+        0.2922
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0.0,
+          0.007166
+        ],
+        [
+          0.0,
+          0.012615
+        ]
+      ]
+    },
+    "Normal": {
+      "mean_RGB": [
+        0.5,
+        0.5,
+        0.9984
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0.0,
+          0.010685
+        ],
+        [
+          0.0,
+          0.014363
+        ]
+      ]
+    },
+    "ORM": {
+      "mean_RGB": [
+        0.9886,
+        0.8706,
+        0.0
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0.0,
+          0.001099
+        ],
+        [
+          0.0,
+          0.002085
+        ]
+      ]
+    },
+    "reimported_images": 3,
+    "glb_sha256": "d76be7239580264c92c0a58119ba52fa317fe3ab5d493b5bf808c19d0129bb8a",
+    "extensions": {},
+    "volumes_m3": [
+      4.17199445168686,
+      0.5878705921463009
+    ],
+    "transmission": 0.0,
+    "ior": 1.5
+  },
+  "MAT_010": {
+    "sha256": "a9f069724893ebd96721ce89568c85ece0f3733f2839ef531fbbba2f82f6e008",
+    "surface": {
+      "tile_metres": 1.0,
+      "base_color": "sRGB",
+      "normal": "linear OpenGL +Y",
+      "orm": "linear R cavity proxy, G roughness, B metallic",
+      "muse_fallback": {
+        "roughness": 0.34,
+        "metallic": 0
+      }
+    },
+    "BaseColor": {
+      "mean_RGB": [
+        0.3172,
+        0.4895,
+        0.4621
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0.0,
+          0.003185
+        ],
+        [
+          0.0,
+          0.004546
+        ]
+      ]
+    },
+    "Normal": {
+      "mean_RGB": [
+        0.5,
+        0.5,
+        0.9991
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0.0,
+          0.001628
+        ],
+        [
+          0.0,
+          0.002702
+        ]
+      ]
+    },
+    "ORM": {
+      "mean_RGB": [
+        0.9902,
+        0.34,
+        0.0
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0.0,
+          0.000995
+        ],
+        [
+          0.0,
+          0.001434
+        ]
+      ]
+    },
+    "reimported_images": 3,
+    "glb_sha256": "0f9ee3a228044c3cd5db8f33f7ed6ff93b6786af55061d7e0d733d22e60a206b",
+    "extensions": {},
+    "volumes_m3": [
+      4.171994451686859,
+      0.5878705921463009
+    ],
+    "transmission": 0.0,
+    "ior": 1.5
+  },
+  "MAT_011": {
+    "sha256": "38178feaef0333e39ec31feb69be7b5e4d708f47b5f1446ffc55a589e1609f06",
+    "surface": {
+      "tile_metres": 0.23,
+      "base_color": "sRGB",
+      "normal": "linear OpenGL +Y",
+      "orm": "linear R cavity proxy, G roughness, B metallic",
+      "muse_fallback": {
+        "roughness": 0.5241,
+        "metallic": 0
+      }
+    },
+    "BaseColor": {
+      "mean_RGB": [
+        0.179,
+        0.3461,
+        0.3779
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0.0,
+          0.001968
+        ],
+        [
+          0.0,
+          0.00128
+        ]
+      ]
+    },
+    "Normal": {
+      "mean_RGB": [
+        0.5,
+        0.5,
+        1.0
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0.0,
+          0.001174
+        ],
+        [
+          0.0,
+          0.000824
+        ]
+      ]
+    },
+    "ORM": {
+      "mean_RGB": [
+        0.994,
+        0.5241,
+        0.0
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0.0,
+          0.000842
+        ],
+        [
+          0.0,
+          0.000525
+        ]
+      ]
+    },
+    "reimported_images": 3,
+    "glb_sha256": "84f06e84d44b6674afdf68e6e1ae094e91a148f9ff96e0325ec65f708a149499",
+    "extensions": {},
+    "volumes_m3": [
+      4.171994451686861,
+      0.5878705921463009
+    ],
+    "transmission": 0.0,
+    "ior": 1.5
+  },
+  "MAT_012": {
+    "sha256": "3a9db6cb6639c922657a3e73b5abb5394c763c62bcfe39eddb9a82f74be8744b",
+    "surface": {
+      "tile_metres": 1.0,
+      "base_color": "sRGB",
+      "normal": "linear OpenGL +Y",
+      "orm": "linear R cavity proxy, G roughness, B metallic",
+      "muse_fallback": {
+        "roughness": 0.571,
+        "metallic": 0
+      }
+    },
+    "BaseColor": {
+      "mean_RGB": [
+        0.7186,
+        0.5272,
+        0.3202
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0.0,
+          0.003238
+        ],
+        [
+          0.0,
+          0.012027
+        ]
+      ]
+    },
+    "Normal": {
+      "mean_RGB": [
+        0.5,
+        0.5,
+        0.9989
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0.0,
+          0.00104
+        ],
+        [
+          0.0,
+          0.003843
+        ]
+      ]
+    },
+    "ORM": {
+      "mean_RGB": [
+        0.9901,
+        0.571,
+        0.0
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0.0,
+          0.000472
+        ],
+        [
+          0.0,
+          0.001723
+        ]
+      ]
+    },
+    "reimported_images": 3,
+    "glb_sha256": "5d4a79e358d48ae05643283f10a8875124be29a2770c9cc11e35c8b5f09d4693",
+    "extensions": {},
+    "volumes_m3": [
+      4.171994451686862,
+      0.5878705921463009
+    ],
+    "transmission": 0.0,
+    "ior": 1.5
+  },
+  "MAT_013": {
+    "sha256": "5d79143927345fa79cb07c83c7be39fdef170a8ce9108ec5be59275a49b17370",
+    "surface": {
+      "tile_metres": 1.0,
+      "base_color": "sRGB",
+      "normal": "linear OpenGL +Y",
+      "orm": "linear R cavity proxy, G roughness, B metallic",
+      "muse_fallback": {
+        "roughness": 0.9188,
+        "metallic": 0
+      }
+    },
+    "BaseColor": {
+      "mean_RGB": [
+        0.3812,
+        0.2712,
+        0.2004
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0.0,
+          0.001538
+        ],
+        [
+          0.0,
+          0.005921
+        ]
+      ]
+    },
+    "Normal": {
+      "mean_RGB": [
+        0.5,
+        0.5,
+        0.9991
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0.0,
+          0.000826
+        ],
+        [
+          0.0,
+          0.003316
+        ]
+      ]
+    },
+    "ORM": {
+      "mean_RGB": [
+        0.991,
+        0.9188,
+        0.0
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0.0,
+          0.000406
+        ],
+        [
+          0.0,
+          0.001568
+        ]
+      ]
+    },
+    "reimported_images": 3,
+    "glb_sha256": "9dfb587b52ed4d3f6b3672f5121a6dbddd0fbdf8c31cad8dda71df38faa8af71",
+    "extensions": {},
+    "volumes_m3": [
+      4.17199445168686,
+      0.5878705921463009
+    ],
+    "transmission": 0.0,
+    "ior": 1.5
+  },
+  "MAT_014": {
+    "sha256": "158675512b73e206d208115e32f0a201f5e7cda9d491061a4324e1ad64b808b3",
+    "surface": {
+      "tile_metres": 0.23,
+      "base_color": "sRGB",
+      "normal": "linear OpenGL +Y",
+      "orm": "linear R cavity proxy, G roughness, B metallic",
+      "muse_fallback": {
+        "roughness": 0.5242,
+        "metallic": 0
+      }
+    },
+    "BaseColor": {
+      "mean_RGB": [
+        0.3331,
+        0.5077,
+        0.234
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0.0,
+          0.002361
+        ],
+        [
+          0.0,
+          0.001542
+        ]
+      ]
+    },
+    "Normal": {
+      "mean_RGB": [
+        0.5,
+        0.5,
+        1.0
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0.0,
+          0.001176
+        ],
+        [
+          0.0,
+          0.000823
+        ]
+      ]
+    },
+    "ORM": {
+      "mean_RGB": [
+        0.9939,
+        0.5242,
+        0.0
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0.0,
+          0.000844
+        ],
+        [
+          0.0,
+          0.000526
+        ]
+      ]
+    },
+    "reimported_images": 3,
+    "glb_sha256": "1fd16880794a2bffd1a22cbb5ec6e2b6e2fbf662ce5893efab7b8dbf926e6387",
+    "extensions": {},
+    "volumes_m3": [
+      4.17199445168686,
+      0.5878705921463009
+    ],
+    "transmission": 0.0,
+    "ior": 1.5
+  },
+  "MAT_015": {
+    "sha256": "796a973e074e90ff27a813a0ddf6773a9e41385f73f74df4b9eb9ac240e53179",
+    "surface": {
+      "tile_metres": 0.23,
+      "base_color": "sRGB",
+      "normal": "linear OpenGL +Y",
+      "orm": "linear R cavity proxy, G roughness, B metallic",
+      "muse_fallback": {
+        "roughness": 0.8909,
+        "metallic": 0
+      }
+    },
+    "BaseColor": {
+      "mean_RGB": [
+        0.3804,
+        0.451,
+        0.2392
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0.0,
+          0.006161
+        ],
+        [
+          0.0,
+          0.01112
+        ]
+      ]
+    },
+    "Normal": {
+      "mean_RGB": [
+        0.5,
+        0.5,
+        0.9983
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0.0,
+          0.010691
+        ],
+        [
+          0.0,
+          0.01468
+        ]
+      ]
+    },
+    "ORM": {
+      "mean_RGB": [
+        0.9883,
+        0.8909,
+        0.0
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0.0,
+          0.001102
+        ],
+        [
+          0.0,
+          0.002147
+        ]
+      ]
+    },
+    "reimported_images": 3,
+    "glb_sha256": "2c571027e20c40cf4cae7e653317ce42abf90f55454271a4b03837049b9bff3e",
+    "extensions": {},
+    "volumes_m3": [
+      4.171994451686861,
+      0.5878705921463009
+    ],
+    "transmission": 0.0,
+    "ior": 1.5
+  },
+  "MAT_016": {
+    "sha256": "7378f6f01918d91ac519847106b323cd14ea15c16b62aef8f0d8dd9f5e8eb12e",
+    "surface": {
+      "tile_metres": 1.0,
+      "base_color": "sRGB",
+      "normal": "linear OpenGL +Y",
+      "orm": "linear R cavity proxy, G roughness, B metallic",
+      "muse_fallback": {
+        "roughness": 0.6816,
+        "metallic": 0
+      }
+    },
+    "BaseColor": {
+      "mean_RGB": [
+        0.5208,
+        0.4975,
+        0.482
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0.0,
+          0.025632
+        ],
+        [
+          0.0,
+          0.025561
+        ]
+      ]
+    },
+    "Normal": {
+      "mean_RGB": [
+        0.5,
+        0.5,
+        0.9973
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0.0,
+          0.029287
+        ],
+        [
+          0.0,
+          0.029275
+        ]
+      ]
+    },
+    "ORM": {
+      "mean_RGB": [
+        0.9851,
+        0.6816,
+        0.0
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0.0,
+          0.002946
+        ],
+        [
+          0.0,
+          0.002939
+        ]
+      ]
+    },
+    "reimported_images": 3,
+    "glb_sha256": "d11f8c551c706ea720d01e40702195de52b4ade806953d6fff740302410042f3",
+    "extensions": {},
+    "volumes_m3": [
+      4.171994451686861,
+      0.5878705921463009
+    ],
+    "transmission": 0.0,
+    "ior": 1.5
+  },
+  "MAT_017": {
+    "sha256": "8781f38a978193b6f6b478437af35dc263ccacf142d1ecefa3ba9fa40f75b2d6",
+    "surface": {
+      "tile_metres": 1.04,
+      "base_color": "sRGB",
+      "normal": "linear OpenGL +Y",
+      "orm": "linear R cavity proxy, G roughness, B metallic",
+      "muse_fallback": {
+        "roughness": 0.8304,
+        "metallic": 0
+      }
+    },
+    "BaseColor": {
+      "mean_RGB": [
+        0.667,
+        0.3377,
+        0.2491
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0.0,
+          0.004781
+        ],
+        [
+          0.0,
+          0.002986
+        ]
+      ]
+    },
+    "Normal": {
+      "mean_RGB": [
+        0.5,
+        0.5,
+        0.9994
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0.0,
+          0.005791
+        ],
+        [
+          0.0,
+          0.005143
+        ]
+      ]
+    },
+    "ORM": {
+      "mean_RGB": [
+        0.9939,
+        0.8304,
+        0.0
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0.0,
+          0.0009
+        ],
+        [
+          0.0,
+          0.000685
+        ]
+      ]
+    },
+    "reimported_images": 3,
+    "glb_sha256": "eca040472ff5ff5090361211f234bbd119d290599d496cbaa41f560df16dcaa0",
+    "extensions": {},
+    "volumes_m3": [
+      4.171994451686862,
+      0.5878705921463009
+    ],
+    "transmission": 0.0,
+    "ior": 1.5
+  },
+  "MAT_018": {
+    "sha256": "78fadbb33e3c7850a38cc1dc7a6757f1b32c27aca0da1f50a709d1cfbd6162eb",
+    "surface": {
+      "tile_metres": 1.0,
+      "base_color": "sRGB",
+      "normal": "linear OpenGL +Y",
+      "orm": "linear R cavity proxy, G roughness, B metallic",
+      "muse_fallback": {
+        "roughness": 0.8818,
+        "metallic": 0
+      }
+    },
+    "BaseColor": {
+      "mean_RGB": [
+        0.7591,
+        0.5851,
+        0.4315
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0.0,
+          0.005875
+        ],
+        [
+          0.0,
+          0.003496
+        ]
+      ]
+    },
+    "Normal": {
+      "mean_RGB": [
+        0.5,
+        0.5,
+        0.9996
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0.0,
+          0.00547
+        ],
+        [
+          0.0,
+          0.004897
+        ]
+      ]
+    },
+    "ORM": {
+      "mean_RGB": [
+        0.9942,
+        0.8818,
+        0.0
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0.0,
+          0.000837
+        ],
+        [
+          0.0,
+          0.000628
+        ]
+      ]
+    },
+    "reimported_images": 3,
+    "glb_sha256": "86922bca4944a7d3b13b3c70a5e94a6d7a3185695408a1aec62a35c46b04f14b",
+    "extensions": {},
+    "volumes_m3": [
+      4.17199445168686,
+      0.5878705921463009
+    ],
+    "transmission": 0.0,
+    "ior": 1.5
+  },
+  "MAT_019": {
+    "sha256": "20f1f16977490cb617003e4b8aa5901bd9951dcc872b3884cf2a710b719be4f8",
+    "surface": {
+      "tile_metres": 1.0,
+      "base_color": "sRGB",
+      "normal": "linear OpenGL +Y",
+      "orm": "linear R cavity proxy, G roughness, B metallic",
+      "muse_fallback": {
+        "roughness": 0.8603,
+        "metallic": 0
+      }
+    },
+    "BaseColor": {
+      "mean_RGB": [
+        0.5954,
+        0.5915,
+        0.5445
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0.0,
+          0.004021
+        ],
+        [
+          0.0,
+          0.004044
+        ]
+      ]
+    },
+    "Normal": {
+      "mean_RGB": [
+        0.5,
+        0.5,
+        0.9999
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0.0,
+          0.005314
+        ],
+        [
+          0.0,
+          0.005337
+        ]
+      ]
+    },
+    "ORM": {
+      "mean_RGB": [
+        0.9937,
+        0.8603,
+        0.0
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0.0,
+          0.000794
+        ],
+        [
+          0.0,
+          0.000801
+        ]
+      ]
+    },
+    "reimported_images": 3,
+    "glb_sha256": "8c8e26cf53cf9368676bf3e026c758efe0e8a8a45b632bf0569894372c40b435",
+    "extensions": {},
+    "volumes_m3": [
+      4.171994451686862,
+      0.5878705921463009
+    ],
+    "transmission": 0.0,
+    "ior": 1.5
+  },
+  "MAT_020": {
+    "sha256": "c3e9d93c64ccbe5cf37625672e605e93a75c396bda4aa85c110fbb844fd359a2",
+    "surface": {
+      "tile_metres": 1.0,
+      "base_color": "sRGB",
+      "normal": "linear OpenGL +Y",
+      "orm": "linear R cavity proxy, G roughness, B metallic",
+      "muse_fallback": {
+        "roughness": 0.8888,
+        "metallic": 0
+      }
+    },
+    "BaseColor": {
+      "mean_RGB": [
+        0.9176,
+        0.8782,
+        0.8073
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0.0,
+          0.006028
+        ],
+        [
+          0.0,
+          0.006011
+        ]
+      ]
+    },
+    "Normal": {
+      "mean_RGB": [
+        0.5,
+        0.5,
+        0.9999
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0.0,
+          0.005342
+        ],
+        [
+          0.0,
+          0.005337
+        ]
+      ]
+    },
+    "ORM": {
+      "mean_RGB": [
+        0.9938,
+        0.8888,
+        0.0
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0.0,
+          0.000798
+        ],
+        [
+          0.0,
+          0.000797
+        ]
+      ]
+    },
+    "reimported_images": 3,
+    "glb_sha256": "b9e5f79b412b35742872124ec52f4a482090dddb97a4493111fb8a907862f099",
+    "extensions": {},
+    "volumes_m3": [
+      4.171994451686861,
+      0.5878705921463009
+    ],
+    "transmission": 0.0,
+    "ior": 1.5
+  },
+  "MAT_021": {
+    "sha256": "42291654e452c969210416302070caa85fab1e83c4e89e10dec619e04ce76760",
+    "surface": {
+      "tile_metres": 1.0,
+      "base_color": "sRGB",
+      "normal": "linear OpenGL +Y",
+      "orm": "linear R cavity proxy, G roughness, B metallic",
+      "muse_fallback": {
+        "roughness": 0.9377,
+        "metallic": 0
+      }
+    },
+    "BaseColor": {
+      "mean_RGB": [
+        0.4634,
+        0.3287,
+        0.2218
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0.0,
+          0.016979
+        ],
+        [
+          0.0,
+          0.016988
+        ]
+      ]
+    },
+    "Normal": {
+      "mean_RGB": [
+        0.5,
+        0.5,
+        0.9973
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0.0,
+          0.029278
+        ],
+        [
+          0.0,
+          0.02927
+        ]
+      ]
+    },
+    "ORM": {
+      "mean_RGB": [
+        0.9851,
+        0.9377,
+        0.0
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0.0,
+          0.002939
+        ],
+        [
+          0.0,
+          0.00294
+        ]
+      ]
+    },
+    "reimported_images": 3,
+    "glb_sha256": "f853c82d15fbe41019dbb8a3e428f8a42ac1867cd49963b705aa442708fa283e",
+    "extensions": {},
+    "volumes_m3": [
+      4.17199445168686,
+      0.5878705921463009
+    ],
+    "transmission": 0.0,
+    "ior": 1.5
+  },
+  "MAT_022": {
+    "sha256": "1f60359db5e01ea8935b036a29e75517f22b4b3a5e4c661597c0a70c1c94dd08",
+    "surface": {
+      "tile_metres": 1.0,
+      "base_color": "sRGB",
+      "normal": "linear OpenGL +Y",
+      "orm": "linear R cavity proxy, G roughness, B metallic",
+      "muse_fallback": {
+        "roughness": 0.8401,
+        "metallic": 0
+      }
+    },
+    "BaseColor": {
+      "mean_RGB": [
+        0.8627,
+        0.7568,
+        0.5686
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0.0,
+          0.002131
+        ],
+        [
+          0.0,
+          0.000887
+        ]
+      ]
+    },
+    "Normal": {
+      "mean_RGB": [
+        0.5,
+        0.5,
+        1.0
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0.0,
+          0.000986
+        ],
+        [
+          0.0,
+          0.000568
+        ]
+      ]
+    },
+    "ORM": {
+      "mean_RGB": [
+        0.9953,
+        0.8401,
+        0.0
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0.0,
+          0.000713
+        ],
+        [
+          0.0,
+          0.000304
+        ]
+      ]
+    },
+    "reimported_images": 3,
+    "glb_sha256": "46f1e64a212c3e74c1171222ea34013d866fb845ac5b5111b7f131d97d6525a7",
+    "extensions": {},
+    "volumes_m3": [
+      4.171994451686863,
+      0.5878705921463009
+    ],
+    "transmission": 0.0,
+    "ior": 1.5
+  },
+  "MAT_023": {
+    "sha256": "24bb05db4cb3e9680ba83d21e52ebce51e4d947cfb10403b0d668068636be324",
+    "surface": {
+      "tile_metres": 1.0,
+      "base_color": "sRGB",
+      "normal": "linear OpenGL +Y",
+      "orm": "linear R cavity proxy, G roughness, B metallic",
+      "muse_fallback": {
+        "roughness": 0.8238,
+        "metallic": 0
+      }
+    },
+    "BaseColor": {
+      "mean_RGB": [
+        0.5339,
+        0.5105,
+        0.4715
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0.0,
+          0.01368
+        ],
+        [
+          0.0,
+          0.013936
+        ]
+      ]
+    },
+    "Normal": {
+      "mean_RGB": [
+        0.5,
+        0.5,
+        0.9977
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0.0,
+          0.012531
+        ],
+        [
+          0.0,
+          0.012594
+        ]
+      ]
+    },
+    "ORM": {
+      "mean_RGB": [
+        0.9884,
+        0.8238,
+        0.0
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0.0,
+          0.001721
+        ],
+        [
+          0.0,
+          0.001737
+        ]
+      ]
+    },
+    "reimported_images": 3,
+    "glb_sha256": "d32779fe95ab0694b22151df66816de5adf8324f91cf8f407398c51d9c27a2be",
+    "extensions": {},
+    "volumes_m3": [
+      4.17199445168686,
+      0.5878705921463009
+    ],
+    "transmission": 0.0,
+    "ior": 1.5
+  },
+  "MAT_024": {
+    "sha256": "8b8a09f6856016743b29dddf78466d8b13b7670de61b292067f294e770249bb4",
+    "surface": {
+      "tile_metres": 1.0,
+      "base_color": "sRGB",
+      "normal": "linear OpenGL +Y",
+      "orm": "linear R cavity proxy, G roughness, B metallic",
+      "muse_fallback": {
+        "roughness": 0.8415,
+        "metallic": 0
+      }
+    },
+    "BaseColor": {
+      "mean_RGB": [
+        0.2568,
+        0.2607,
+        0.288
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0.0,
+          0.013743
+        ],
+        [
+          0.0,
+          0.013714
+        ]
+      ]
+    },
+    "Normal": {
+      "mean_RGB": [
+        0.5,
+        0.5,
+        0.9973
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0.0,
+          0.029296
+        ],
+        [
+          0.0,
+          0.029262
+        ]
+      ]
+    },
+    "ORM": {
+      "mean_RGB": [
+        0.9851,
+        0.8415,
+        0.0
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0.0,
+          0.002937
+        ],
+        [
+          0.0,
+          0.002936
+        ]
+      ]
+    },
+    "reimported_images": 3,
+    "glb_sha256": "441f6c7f02ff9b6952d368f06bf84ff2196ab8d679a453c5f98b70667831934e",
+    "extensions": {},
+    "volumes_m3": [
+      4.171994451686861,
+      0.5878705921463009
+    ],
+    "transmission": 0.0,
+    "ior": 1.5
+  },
+  "MAT_025": {
+    "sha256": "0bdfa00ea9800153b647db948ad2deb1c6268c5cabf16f3c0b12f34c2a33e014",
+    "surface": {
+      "tile_metres": 1.0,
+      "base_color": "sRGB",
+      "normal": "linear OpenGL +Y",
+      "orm": "linear R cavity proxy, G roughness, B metallic",
+      "muse_fallback": {
+        "roughness": 0.6757,
+        "metallic": 0
+      }
+    },
+    "BaseColor": {
+      "mean_RGB": [
+        0.8021,
+        0.4174,
+        0.2742
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0.0,
+          0.001242
+        ],
+        [
+          0.0,
+          0.003985
+        ]
+      ]
+    },
+    "Normal": {
+      "mean_RGB": [
+        0.5,
+        0.5,
+        0.9997
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0.0,
+          0.001087
+        ],
+        [
+          0.0,
+          0.000795
+        ]
+      ]
+    },
+    "ORM": {
+      "mean_RGB": [
+        0.9933,
+        0.6757,
+        0.0
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0.0,
+          0.000329
+        ],
+        [
+          0.0,
+          0.001042
+        ]
+      ]
+    },
+    "reimported_images": 3,
+    "glb_sha256": "824be168de0f1805b2395f646d1ca83b557a87df4da63a679c82627f4c0bd33f",
+    "extensions": {},
+    "volumes_m3": [
+      4.171994451686861,
+      0.5878705921463009
+    ],
+    "transmission": 0.0,
+    "ior": 1.5
+  },
+  "MAT_026": {
+    "sha256": "487ca47bca981c5d4a139924c46efbb15a91f4133c90114e276fa029c406b098",
+    "surface": {
+      "tile_metres": 2.5,
+      "base_color": "sRGB",
+      "normal": "linear OpenGL +Y",
+      "orm": "linear R cavity proxy, G roughness, B metallic",
+      "muse_fallback": {
+        "roughness": 0.1201,
+        "metallic": 0
+      }
+    },
+    "BaseColor": {
+      "mean_RGB": [
+        0.2156,
+        0.4587,
+        0.545
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0.0,
+          0.001183
+        ],
+        [
+          0.0,
+          0.000481
+        ]
+      ]
+    },
+    "Normal": {
+      "mean_RGB": [
+        0.5,
+        0.5,
+        1.0
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0.0,
+          0.000983
+        ],
+        [
+          0.0,
+          0.000566
+        ]
+      ]
+    },
+    "ORM": {
+      "mean_RGB": [
+        0.9954,
+        0.1201,
+        0.0
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0.0,
+          0.000712
+        ],
+        [
+          0.0,
+          0.000298
+        ]
+      ]
+    },
+    "reimported_images": 3,
+    "glb_sha256": "d5aca0e2762543b9dfeba33784bc8514b3db14a4039bb5782c9414ad5968e90b",
+    "extensions": {
+      "KHR_materials_transmission": {
+        "transmissionFactor": 1
+      },
+      "KHR_materials_ior": {
+        "ior": 1.3329999446868896
+      }
+    },
+    "volumes_m3": [
+      4.17199445168686,
+      0.5878705921463009
+    ],
+    "transmission": 1.0,
+    "ior": 1.3329999446868896
+  },
+  "MAT_027": {
+    "sha256": "825da84646373cb0307b78237abb9f4ae4b7e9b879e15b6ee1bd93f1956d759c",
+    "surface": {
+      "tile_metres": 1.0,
+      "base_color": "sRGB",
+      "normal": "linear OpenGL +Y",
+      "orm": "linear R cavity proxy, G roughness, B metallic",
+      "muse_fallback": {
+        "roughness": 0.3902,
+        "metallic": 0
+      }
+    },
+    "BaseColor": {
+      "mean_RGB": [
+        0.7046,
+        0.8103,
+        0.8064
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0.0,
+          0.002617
+        ],
+        [
+          0.0,
+          0.002595
+        ]
+      ]
+    },
+    "Normal": {
+      "mean_RGB": [
+        0.5,
+        0.5,
+        1.0
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0.0,
+          0.001232
+        ],
+        [
+          0.0,
+          0.001226
+        ]
+      ]
+    },
+    "ORM": {
+      "mean_RGB": [
+        0.9995,
+        0.3902,
+        0.0
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0.0,
+          0.000218
+        ],
+        [
+          0.0,
+          0.000219
+        ]
+      ]
+    },
+    "reimported_images": 3,
+    "glb_sha256": "1dfb026dbccf2d65a31787b56c4aa3d2fef2206d5123d308e3a598f21e55a78f",
+    "extensions": {
+      "KHR_materials_transmission": {
+        "transmissionFactor": 1
+      }
+    },
+    "volumes_m3": [
+      4.171994451686862,
+      0.5878705921463009
+    ],
+    "transmission": 1.0,
+    "ior": 1.5
+  },
+  "MAT_028": {
+    "sha256": "bc4e1feccf6341609748b5c2c1b779405417bcb398d7bd36d18ad6a9dfcf483d",
+    "surface": {
+      "tile_metres": 1.0,
+      "base_color": "sRGB",
+      "normal": "linear OpenGL +Y",
+      "orm": "linear R cavity proxy, G roughness, B metallic",
+      "muse_fallback": {
+        "roughness": 0.32,
+        "metallic": 1
+      }
+    },
+    "BaseColor": {
+      "mean_RGB": [
+        0.6432,
+        0.6588,
+        0.6705
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0.0,
+          0.002937
+        ],
+        [
+          0.0,
+          0.005678
+        ]
+      ]
+    },
+    "Normal": {
+      "mean_RGB": [
+        0.5,
+        0.5,
+        0.9999
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0.0,
+          0.004861
+        ],
+        [
+          0.0,
+          0.00756
+        ]
+      ]
+    },
+    "ORM": {
+      "mean_RGB": [
+        0.9945,
+        0.32,
+        1.0
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0.0,
+          0.000497
+        ],
+        [
+          0.0,
+          0.001036
+        ]
+      ]
+    },
+    "reimported_images": 3,
+    "glb_sha256": "2ade3c64f95b482bbc750b822f5f3d3349b986e46e44dcfa9d780e132c4735b6",
+    "extensions": {},
+    "volumes_m3": [
+      4.171994451686859,
+      0.5878705921463009
+    ],
+    "transmission": 0.0,
+    "ior": 1.5
+  },
+  "MAT_029": {
+    "sha256": "d2af6432f89cb1fea8976936c6000d0aafa31c908571a9f43b0661dc8c907c30",
+    "surface": {
+      "tile_metres": 1.0,
+      "base_color": "sRGB",
+      "normal": "linear OpenGL +Y",
+      "orm": "linear R cavity proxy, G roughness, B metallic",
+      "muse_fallback": {
+        "roughness": 0.2598,
+        "metallic": 1
+      }
+    },
+    "BaseColor": {
+      "mean_RGB": [
+        0.7763,
+        0.7842,
+        0.7959
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0.0,
+          0.003503
+        ],
+        [
+          0.0,
+          0.006551
+        ]
+      ]
+    },
+    "Normal": {
+      "mean_RGB": [
+        0.5,
+        0.5,
+        0.9999
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0.0,
+          0.004874
+        ],
+        [
+          0.0,
+          0.007317
+        ]
+      ]
+    },
+    "ORM": {
+      "mean_RGB": [
+        0.9947,
+        0.2598,
+        1.0
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0.0,
+          0.000501
+        ],
+        [
+          0.0,
+          0.001011
+        ]
+      ]
+    },
+    "reimported_images": 3,
+    "glb_sha256": "48f7deaaeaba1ddcc349434160832bf14d8cd87575ed0f78721b568b69bae23b",
+    "extensions": {},
+    "volumes_m3": [
+      4.171994451686861,
+      0.5878705921463009
+    ],
+    "transmission": 0.0,
+    "ior": 1.5
+  },
+  "MAT_030": {
+    "sha256": "816c23e5136f20b6009da97762e5ed5ac15d4bb63b33796f0a0ccd04081913c1",
+    "surface": {
+      "tile_metres": 1.0,
+      "base_color": "sRGB",
+      "normal": "linear OpenGL +Y",
+      "orm": "linear R cavity proxy, G roughness, B metallic",
+      "muse_fallback": {
+        "roughness": 0.3206,
+        "metallic": 1
+      }
+    },
+    "BaseColor": {
+      "mean_RGB": [
+        0.7923,
+        0.4932,
+        0.3234
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0.0,
+          0.007136
+        ],
+        [
+          0.0,
+          0.007075
+        ]
+      ]
+    },
+    "Normal": {
+      "mean_RGB": [
+        0.5,
+        0.5,
+        1.0
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0.0,
+          0.003027
+        ],
+        [
+          0.0,
+          0.003021
+        ]
+      ]
+    },
+    "ORM": {
+      "mean_RGB": [
+        0.9932,
+        0.3206,
+        1.0
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0.0,
+          0.00072
+        ],
+        [
+          0.0,
+          0.000732
+        ]
+      ]
+    },
+    "reimported_images": 3,
+    "glb_sha256": "e14d4c7bb47839cbcf6cf1adb28d28a4bd6c2e2e643eade15d89e26c997960b6",
+    "extensions": {},
+    "volumes_m3": [
+      4.171994451686861,
+      0.5878705921463009
+    ],
+    "transmission": 0.0,
+    "ior": 1.5
+  },
+  "MAT_031": {
+    "sha256": "0d8350c9d3dd9ba1132fa57115042b16f1cb2566d2acb7d004105b319cd04e88",
+    "surface": {
+      "tile_metres": 1.0,
+      "base_color": "sRGB",
+      "normal": "linear OpenGL +Y",
+      "orm": "linear R cavity proxy, G roughness, B metallic",
+      "muse_fallback": {
+        "roughness": 0.5514,
+        "metallic": 1
+      }
+    },
+    "BaseColor": {
+      "mean_RGB": [
+        0.4095,
+        0.3854,
+        0.3854
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0.0,
+          0.005364
+        ],
+        [
+          0.0,
+          0.005174
+        ]
+      ]
+    },
+    "Normal": {
+      "mean_RGB": [
+        0.5,
+        0.5,
+        1.0
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0.0,
+          0.003021
+        ],
+        [
+          0.0,
+          0.003017
+        ]
+      ]
+    },
+    "ORM": {
+      "mean_RGB": [
+        0.9933,
+        0.5514,
+        1.0
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0.0,
+          0.000714
+        ],
+        [
+          0.0,
+          0.000733
+        ]
+      ]
+    },
+    "reimported_images": 3,
+    "glb_sha256": "5997f2dc27a4bf89b6bd9b535535ef14490e0b85bae3117f9995394743a1066e",
+    "extensions": {},
+    "volumes_m3": [
+      4.171994451686859,
+      0.5878705921463009
+    ],
+    "transmission": 0.0,
+    "ior": 1.5
+  },
+  "MAT_032": {
+    "sha256": "977afd8104fbf5e9ffbf97ed13eafd787c966f300773d148071d37c99e35e1f3",
+    "surface": {
+      "tile_metres": 1.0,
+      "base_color": "sRGB",
+      "normal": "linear OpenGL +Y",
+      "orm": "linear R cavity proxy, G roughness, B metallic",
+      "muse_fallback": {
+        "roughness": 0.72,
+        "metallic": 0
+      }
+    },
+    "BaseColor": {
+      "mean_RGB": [
+        0.2073,
+        0.2034,
+        0.2034
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0.0,
+          0.002225
+        ],
+        [
+          0.0,
+          0.000671
+        ]
+      ]
+    },
+    "Normal": {
+      "mean_RGB": [
+        0.5,
+        0.5,
+        0.9973
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0.0,
+          0.007326
+        ],
+        [
+          0.0,
+          0.001908
+        ]
+      ]
+    },
+    "ORM": {
+      "mean_RGB": [
+        0.9925,
+        0.72,
+        0.0
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0.0,
+          0.001942
+        ],
+        [
+          0.0,
+          0.000489
+        ]
+      ]
+    },
+    "reimported_images": 3,
+    "glb_sha256": "914f07c18a937fb89b525b09208f97399a00722426bb25afc42a419840f692a0",
+    "extensions": {},
+    "volumes_m3": [
+      4.171994451686862,
+      0.5878705921463009
+    ],
+    "transmission": 0.0,
+    "ior": 1.5
+  },
+  "MAT_033": {
+    "sha256": "40bde18e549ed077153909448279c1c9680f46c0c8f04675ce8f5294900c5d7d",
+    "surface": {
+      "tile_metres": 1.0,
+      "base_color": "sRGB",
+      "normal": "linear OpenGL +Y",
+      "orm": "linear R cavity proxy, G roughness, B metallic",
+      "muse_fallback": {
+        "roughness": 0.4201,
+        "metallic": 0
+      }
+    },
+    "BaseColor": {
+      "mean_RGB": [
+        0.1645,
+        0.3997,
+        0.4467
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0.0,
+          0.001127
+        ],
+        [
+          0.0,
+          0.00113
+        ]
+      ]
+    },
+    "Normal": {
+      "mean_RGB": [
+        0.5,
+        0.5,
+        1.0
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0.0,
+          0.00122
+        ],
+        [
+          0.0,
+          0.001224
+        ]
+      ]
+    },
+    "ORM": {
+      "mean_RGB": [
+        0.9995,
+        0.4201,
+        0.0
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0.0,
+          0.000203
+        ],
+        [
+          0.0,
+          0.000202
+        ]
+      ]
+    },
+    "reimported_images": 3,
+    "glb_sha256": "4b4e0b9c7d83916d7431bf96d68c91d73f17ecaaf93633abe1967f7078bc31d8",
+    "extensions": {},
+    "volumes_m3": [
+      4.171994451686862,
+      0.5878705921463009
+    ],
+    "transmission": 0.0,
+    "ior": 1.5
+  },
+  "MAT_034": {
+    "sha256": "a8b03f85811c7e1f26aff94524f44c7a23a86a0880805e49723ba1afea42ec1e",
+    "surface": {
+      "tile_metres": 1.0,
+      "base_color": "sRGB",
+      "normal": "linear OpenGL +Y",
+      "orm": "linear R cavity proxy, G roughness, B metallic",
+      "muse_fallback": {
+        "roughness": 0.2799,
+        "metallic": 0
+      }
+    },
+    "BaseColor": {
+      "mean_RGB": [
+        0.6662,
+        0.772,
+        0.7367
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0.0,
+          0.015325
+        ],
+        [
+          0.0,
+          0.015354
+        ]
+      ]
+    },
+    "Normal": {
+      "mean_RGB": [
+        0.5,
+        0.5,
+        1.0
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0.0,
+          0.003406
+        ],
+        [
+          0.0,
+          0.00341
+        ]
+      ]
+    },
+    "ORM": {
+      "mean_RGB": [
+        0.9989,
+        0.2799,
+        0.0
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0.0,
+          0.000583
+        ],
+        [
+          0.0,
+          0.000584
+        ]
+      ]
+    },
+    "reimported_images": 3,
+    "glb_sha256": "5f6488592a33193c04cd43ceaad1cb351e1efb633b567496f23215dee614fa92",
+    "extensions": {},
+    "volumes_m3": [
+      4.171994451686862,
+      0.5878705921463009
+    ],
+    "transmission": 0.0,
+    "ior": 1.5
+  },
+  "MAT_035": {
+    "sha256": "5fd659aff258cba1cdf819b0f8b0e8405c299de4072f6382c04e78f1fe4930b6",
+    "surface": {
+      "tile_metres": 1.0,
+      "base_color": "sRGB",
+      "normal": "linear OpenGL +Y",
+      "orm": "linear R cavity proxy, G roughness, B metallic",
+      "muse_fallback": {
+        "roughness": 0.2198,
+        "metallic": 0
+      }
+    },
+    "BaseColor": {
+      "mean_RGB": [
+        0.5968,
+        0.2238,
+        0.161
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0.0,
+          0.006984
+        ],
+        [
+          0.0,
+          0.006978
+        ]
+      ]
+    },
+    "Normal": {
+      "mean_RGB": [
+        0.5,
+        0.5,
+        1.0
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0.0,
+          0.003408
+        ],
+        [
+          0.0,
+          0.003407
+        ]
+      ]
+    },
+    "ORM": {
+      "mean_RGB": [
+        0.9989,
+        0.2198,
+        0.0
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0.0,
+          0.000297
+        ],
+        [
+          0.0,
+          0.000298
+        ]
+      ]
+    },
+    "reimported_images": 3,
+    "glb_sha256": "e2a2b9421844698f5b548968c24b21e781d6e724ce9ef6131c36d418263ee906",
+    "extensions": {},
+    "volumes_m3": [
+      4.171994451686861,
+      0.5878705921463009
+    ],
+    "transmission": 0.0,
+    "ior": 1.5
+  },
+  "MAT_036": {
+    "sha256": "c01ca4e4a5e44fdcd344d8b2e7d26f6a0aef1a7a7e9c54506ae6f0f694953502",
+    "surface": {
+      "tile_metres": 0.23,
+      "base_color": "sRGB",
+      "normal": "linear OpenGL +Y",
+      "orm": "linear R cavity proxy, G roughness, B metallic",
+      "muse_fallback": {
+        "roughness": 0.88,
+        "metallic": 0
+      }
+    },
+    "BaseColor": {
+      "mean_RGB": [
+        0.6423,
+        0.5516,
+        0.394
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0.0,
+          0.026884
+        ],
+        [
+          0.0,
+          0.027849
+        ]
+      ]
+    },
+    "Normal": {
+      "mean_RGB": [
+        0.5,
+        0.5,
+        0.9958
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0.0,
+          0.012169
+        ],
+        [
+          0.0,
+          0.01377
+        ]
+      ]
+    },
+    "ORM": {
+      "mean_RGB": [
+        0.9826,
+        0.88,
+        0.0
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0.0,
+          0.002015
+        ],
+        [
+          0.0,
+          0.002404
+        ]
+      ]
+    },
+    "reimported_images": 3,
+    "glb_sha256": "dcd745c92a1d86515652be91b9ba8fef4b436ed386560ec73a62230928385f70",
+    "extensions": {},
+    "volumes_m3": [
+      4.171994451686861,
+      0.5878705921463009
+    ],
+    "transmission": 0.0,
+    "ior": 1.5
+  },
+  "MAT_037": {
+    "sha256": "3e82598a8274b8869f82aa77a0a879bc6c63df93dd404e9b469485bf7a64714f",
+    "surface": {
+      "tile_metres": 1.0,
+      "base_color": "sRGB",
+      "normal": "linear OpenGL +Y",
+      "orm": "linear R cavity proxy, G roughness, B metallic",
+      "muse_fallback": {
+        "roughness": 0.7504,
+        "metallic": 0
+      }
+    },
+    "BaseColor": {
+      "mean_RGB": [
+        0.437,
+        0.2731,
+        0.1795
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0.0,
+          0.001671
+        ],
+        [
+          0.0,
+          0.00678
+        ]
+      ]
+    },
+    "Normal": {
+      "mean_RGB": [
+        0.5,
+        0.5,
+        0.9989
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0.0,
+          0.000829
+        ],
+        [
+          0.0,
+          0.003597
+        ]
+      ]
+    },
+    "ORM": {
+      "mean_RGB": [
+        0.9903,
+        0.7504,
+        0.0
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0.0,
+          0.000419
+        ],
+        [
+          0.0,
+          0.001714
+        ]
+      ]
+    },
+    "reimported_images": 3,
+    "glb_sha256": "b0311dd67e0645b2c1f62e7f57548d2ebfa5600f6320f7be6706ce5af9cee7c6",
+    "extensions": {},
+    "volumes_m3": [
+      4.17199445168686,
+      0.5878705921463009
+    ],
+    "transmission": 0.0,
+    "ior": 1.5
+  },
+  "MAT_038": {
+    "sha256": "dac5f1207624ebe7012d6a2cff6b9cf22fd6340ccf08cf018a9fb8c206172118",
+    "surface": {
+      "tile_metres": 1.0,
+      "base_color": "sRGB",
+      "normal": "linear OpenGL +Y",
+      "orm": "linear R cavity proxy, G roughness, B metallic",
+      "muse_fallback": {
+        "roughness": 0.6096,
+        "metallic": 0
+      }
+    },
+    "BaseColor": {
+      "mean_RGB": [
+        0.7936,
+        0.6961,
+        0.586
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0.0,
+          0.004
+        ],
+        [
+          0.0,
+          0.0149
+        ]
+      ]
+    },
+    "Normal": {
+      "mean_RGB": [
+        0.5,
+        0.5,
+        0.999
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0.0,
+          0.000889
+        ],
+        [
+          0.0,
+          0.003544
+        ]
+      ]
+    },
+    "ORM": {
+      "mean_RGB": [
+        0.9906,
+        0.6096,
+        0.0
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0.0,
+          0.000437
+        ],
+        [
+          0.0,
+          0.001631
+        ]
+      ]
+    },
+    "reimported_images": 3,
+    "glb_sha256": "02f755297f121b17b5a9d19a25cb1262c125d6ea32d01d016eb8e28e6aceb37c",
+    "extensions": {},
+    "volumes_m3": [
+      4.171994451686861,
+      0.5878705921463009
+    ],
+    "transmission": 0.0,
+    "ior": 1.5
+  },
+  "MAT_039": {
+    "sha256": "4fa90f2bf0f2707bcd2d284a548e515cbb83c80fd964b0285a5fff14302174a2",
+    "surface": {
+      "tile_metres": 1.0,
+      "base_color": "sRGB",
+      "normal": "linear OpenGL +Y",
+      "orm": "linear R cavity proxy, G roughness, B metallic",
+      "muse_fallback": {
+        "roughness": 0.2411,
+        "metallic": 0
+      }
+    },
+    "BaseColor": {
+      "mean_RGB": [
+        0.8174,
+        0.8174,
+        0.7802
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0.0,
+          0.007211
+        ],
+        [
+          0.0,
+          0.007698
+        ]
+      ]
+    },
+    "Normal": {
+      "mean_RGB": [
+        0.5,
+        0.5,
+        1.0
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0.0,
+          0.001095
+        ],
+        [
+          0.0,
+          0.001104
+        ]
+      ]
+    },
+    "ORM": {
+      "mean_RGB": [
+        0.9998,
+        0.2411,
+        0.0
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0.0,
+          0.000156
+        ],
+        [
+          0.0,
+          0.000161
+        ]
+      ]
+    },
+    "reimported_images": 3,
+    "glb_sha256": "e98a47e02a0ab146a3087a8ba44df404ce4e7fa37889e94277e63bdbdcecea6e",
+    "extensions": {},
+    "volumes_m3": [
+      4.171994451686862,
+      0.5878705921463009
+    ],
+    "transmission": 0.0,
+    "ior": 1.5
+  },
+  "MAT_040": {
+    "sha256": "cba82dc7387bda293d92be0cb58477093f11fd419066cbef7a156b8e323b747a",
+    "surface": {
+      "tile_metres": 1.0,
+      "base_color": "sRGB",
+      "normal": "linear OpenGL +Y",
+      "orm": "linear R cavity proxy, G roughness, B metallic",
+      "muse_fallback": {
+        "roughness": 0.6307,
+        "metallic": 0
+      }
+    },
+    "BaseColor": {
+      "mean_RGB": [
+        0.3077,
+        0.3603,
+        0.4091
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0.0,
+          0.002448
+        ],
+        [
+          0.0,
+          0.002383
+        ]
+      ]
+    },
+    "Normal": {
+      "mean_RGB": [
+        0.5,
+        0.5,
+        1.0
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0.0,
+          0.00105
+        ],
+        [
+          0.0,
+          0.001051
+        ]
+      ]
+    },
+    "ORM": {
+      "mean_RGB": [
+        0.9999,
+        0.6307,
+        0.0
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0.0,
+          9.6e-05
+        ],
+        [
+          0.0,
+          9.6e-05
+        ]
+      ]
+    },
+    "reimported_images": 3,
+    "glb_sha256": "a8372bd429940563b73fb862552c31051c65d87c931d9bb0395fbf33ade734aa",
+    "extensions": {},
+    "volumes_m3": [
+      4.17199445168686,
+      0.5878705921463009
+    ],
+    "transmission": 0.0,
+    "ior": 1.5
+  },
+  "MAT_041": {
+    "sha256": "2c6c15109796e827ec9080d6b706169bfe798b250349ca16c369bf5be9b6123a",
+    "surface": {
+      "tile_metres": 1.2,
+      "base_color": "sRGB",
+      "normal": "linear OpenGL +Y",
+      "orm": "linear R cavity proxy, G roughness, B metallic",
+      "muse_fallback": {
+        "roughness": 0.5114,
+        "metallic": 0
+      }
+    },
+    "BaseColor": {
+      "mean_RGB": [
+        0.6103,
+        0.4147,
+        0.2699
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0.0,
+          0.003439
+        ],
+        [
+          0.0,
+          0.012417
+        ]
+      ]
+    },
+    "Normal": {
+      "mean_RGB": [
+        0.5001,
+        0.5,
+        0.9969
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0.0,
+          0.002029
+        ],
+        [
+          0.0,
+          0.006925
+        ]
+      ]
+    },
+    "ORM": {
+      "mean_RGB": [
+        0.9873,
+        0.5114,
+        0.0
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0.0,
+          0.000615
+        ],
+        [
+          0.0,
+          0.002206
+        ]
+      ]
+    },
+    "reimported_images": 3,
+    "glb_sha256": "7cd3611ad6b2a17c05e330d4627931e1e97962acbd25b2a2e37882f9940931a5",
+    "extensions": {},
+    "volumes_m3": [
+      4.17199445168686,
+      0.5878705921463009
+    ],
+    "transmission": 0.0,
+    "ior": 1.5
+  },
+  "MAT_042": {
+    "sha256": "e849be1773d8c8f0f1ee906d8fa58651e97f933f2b64b0400d333ae8555527bd",
+    "surface": {
+      "tile_metres": 1.8,
+      "base_color": "sRGB",
+      "normal": "linear OpenGL +Y",
+      "orm": "linear R cavity proxy, G roughness, B metallic",
+      "muse_fallback": {
+        "roughness": 0.8531,
+        "metallic": 0
+      }
+    },
+    "BaseColor": {
+      "mean_RGB": [
+        0.4731,
+        0.4061,
+        0.3272
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0.0,
+          0.004301
+        ],
+        [
+          0.0,
+          0.004214
+        ]
+      ]
+    },
+    "Normal": {
+      "mean_RGB": [
+        0.5,
+        0.5,
+        0.9997
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0.0,
+          0.003841
+        ],
+        [
+          0.0,
+          0.003824
+        ]
+      ]
+    },
+    "ORM": {
+      "mean_RGB": [
+        0.9945,
+        0.8531,
+        0.0
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0.0,
+          0.000755
+        ],
+        [
+          0.0,
+          0.000746
+        ]
+      ]
+    },
+    "reimported_images": 3,
+    "glb_sha256": "3cb6b9442901c42f5d1f0677287c9babf00045967ef3bef35574069487db7a0f",
+    "extensions": {},
+    "volumes_m3": [
+      4.171994451686862,
+      0.5878705921463009
+    ],
+    "transmission": 0.0,
+    "ior": 1.5
+  },
+  "MAT_043": {
+    "sha256": "24b8d70c7faa63dc002ef8141ef5c59a2828766cdbaccb93eb49c530287890e8",
+    "surface": {
+      "tile_metres": 1.0,
+      "base_color": "sRGB",
+      "normal": "linear OpenGL +Y",
+      "orm": "linear R cavity proxy, G roughness, B metallic",
+      "muse_fallback": {
+        "roughness": 0.7904,
+        "metallic": 0
+      }
+    },
+    "BaseColor": {
+      "mean_RGB": [
+        0.7366,
+        0.5114,
+        0.3664
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0.0,
+          0.004102
+        ],
+        [
+          0.0,
+          0.003798
+        ]
+      ]
+    },
+    "Normal": {
+      "mean_RGB": [
+        0.5,
+        0.5,
+        1.0
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0.0,
+          0.00107
+        ],
+        [
+          0.0,
+          0.001058
+        ]
+      ]
+    },
+    "ORM": {
+      "mean_RGB": [
+        0.9999,
+        0.7904,
+        0.0
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0.0,
+          0.000109
+        ],
+        [
+          0.0,
+          0.000103
+        ]
+      ]
+    },
+    "reimported_images": 3,
+    "glb_sha256": "6245a05b2693f551cabba9f6c53f43de29be1368f22b9fbbbf9a71de20782afa",
+    "extensions": {},
+    "volumes_m3": [
+      4.17199445168686,
+      0.5878705921463009
+    ],
+    "transmission": 0.0,
+    "ior": 1.5
+  },
+  "MAT_044": {
+    "sha256": "9fe59286c7987752b53c22bb2dcfd9c981a3f6d62a8ed5e6d67421c8916e3631",
+    "surface": {
+      "tile_metres": 0.23,
+      "base_color": "sRGB",
+      "normal": "linear OpenGL +Y",
+      "orm": "linear R cavity proxy, G roughness, B metallic",
+      "muse_fallback": {
+        "roughness": 0.71,
+        "metallic": 0
+      }
+    },
+    "BaseColor": {
+      "mean_RGB": [
+        0.7098,
+        0.549,
+        0.3333
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0.0,
+          0.026403
+        ],
+        [
+          0.0,
+          0.026807
+        ]
+      ]
+    },
+    "Normal": {
+      "mean_RGB": [
+        0.5,
+        0.5,
+        0.9982
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0.0,
+          0.010308
+        ],
+        [
+          0.0,
+          0.010866
+        ]
+      ]
+    },
+    "ORM": {
+      "mean_RGB": [
+        0.9878,
+        0.71,
+        0.0
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0.0,
+          0.001516
+        ],
+        [
+          0.0,
+          0.001754
+        ]
+      ]
+    },
+    "reimported_images": 3,
+    "glb_sha256": "60c081a31a7d4d5c30207480d69970dfa965e43a3c3dea5119b82abbd0902a1e",
+    "extensions": {},
+    "volumes_m3": [
+      4.17199445168686,
+      0.5878705921463009
+    ],
+    "transmission": 0.0,
+    "ior": 1.5
+  },
+  "MAT_045": {
+    "sha256": "3dcd97676d8b4917d31e328a7437fb9c8fdb6e7c49eaf989952fba478e00ad6c",
+    "surface": {
+      "tile_metres": 0.23,
+      "base_color": "sRGB",
+      "normal": "linear OpenGL +Y",
+      "orm": "linear R cavity proxy, G roughness, B metallic",
+      "muse_fallback": {
+        "roughness": 0.8201,
+        "metallic": 0
+      }
+    },
+    "BaseColor": {
+      "mean_RGB": [
+        0.5676,
+        0.3421,
+        0.1866
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0.0,
+          0.014721
+        ],
+        [
+          0.0,
+          0.01628
+        ]
+      ]
+    },
+    "Normal": {
+      "mean_RGB": [
+        0.5,
+        0.5,
+        0.9976
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0.0,
+          0.003664
+        ],
+        [
+          0.0,
+          0.005801
+        ]
+      ]
+    },
+    "ORM": {
+      "mean_RGB": [
+        0.9857,
+        0.8201,
+        0.0
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0.0,
+          0.000672
+        ],
+        [
+          0.0,
+          0.002517
+        ]
+      ]
+    },
+    "reimported_images": 3,
+    "glb_sha256": "f36b75aa7b06145a92b10d1382bc21c1b8d1bc9e88f7f9278b0cff5ad4f28af2",
+    "extensions": {},
+    "volumes_m3": [
+      4.171994451686862,
+      0.5878705921463009
+    ],
+    "transmission": 0.0,
+    "ior": 1.5
+  },
+  "MAT_046": {
+    "sha256": "f6eee7a69daec45680b9bfb7444cedcceb92537c0b0f409cc30c944b720b9041",
+    "surface": {
+      "tile_metres": 0.23,
+      "base_color": "sRGB",
+      "normal": "linear OpenGL +Y",
+      "orm": "linear R cavity proxy, G roughness, B metallic",
+      "muse_fallback": {
+        "roughness": 0.9297,
+        "metallic": 0
+      }
+    },
+    "BaseColor": {
+      "mean_RGB": [
+        0.433,
+        0.1614,
+        0.2362
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0.0,
+          0.004772
+        ],
+        [
+          0.0,
+          0.008467
+        ]
+      ]
+    },
+    "Normal": {
+      "mean_RGB": [
+        0.5,
+        0.5,
+        0.9984
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0.0,
+          0.010694
+        ],
+        [
+          0.0,
+          0.014496
+        ]
+      ]
+    },
+    "ORM": {
+      "mean_RGB": [
+        0.9884,
+        0.9297,
+        0.0
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0.0,
+          0.001106
+        ],
+        [
+          0.0,
+          0.002118
+        ]
+      ]
+    },
+    "reimported_images": 3,
+    "glb_sha256": "a5b4d31b81d0257ba855c852055764695da02049e9d9ce1b931d011d7d31e848",
+    "extensions": {},
+    "volumes_m3": [
+      4.17199445168686,
+      0.5878705921463009
+    ],
+    "transmission": 0.0,
+    "ior": 1.5
+  },
+  "MAT_047": {
+    "sha256": "d9309bb47763a5eb00f4b82502098c18a1cd4e03bce8786f8c4b28fe817d7b93",
+    "surface": {
+      "tile_metres": 1.0,
+      "base_color": "sRGB",
+      "normal": "linear OpenGL +Y",
+      "orm": "linear R cavity proxy, G roughness, B metallic",
+      "muse_fallback": {
+        "roughness": 0.3498,
+        "metallic": 1
+      }
+    },
+    "BaseColor": {
+      "mean_RGB": [
+        0.7892,
+        0.64,
+        0.3691
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0.0,
+          0.00266
+        ],
+        [
+          0.0,
+          0.005219
+        ]
+      ]
+    },
+    "Normal": {
+      "mean_RGB": [
+        0.5,
+        0.5,
+        0.9998
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0.0,
+          0.004866
+        ],
+        [
+          0.0,
+          0.007513
+        ]
+      ]
+    },
+    "ORM": {
+      "mean_RGB": [
+        0.9943,
+        0.3498,
+        1.0
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0.0,
+          0.000496
+        ],
+        [
+          0.0,
+          0.001061
+        ]
+      ]
+    },
+    "reimported_images": 3,
+    "glb_sha256": "63dcbb5caa5c55ce2ca162f4200bc2e853872e546f3904e7176240e7f57ad6b5",
+    "extensions": {},
+    "volumes_m3": [
+      4.17199445168686,
+      0.5878705921463009
+    ],
+    "transmission": 0.0,
+    "ior": 1.5
+  },
+  "MAT_048": {
+    "sha256": "65f5da9e0aeb61ccd4c376620890ee1daa0f4e4d4e243ea043b7877a96f49d16",
+    "surface": {
+      "tile_metres": 1.0,
+      "base_color": "sRGB",
+      "normal": "linear OpenGL +Y",
+      "orm": "linear R cavity proxy, G roughness, B metallic",
+      "muse_fallback": {
+        "roughness": 0.4128,
+        "metallic": 1
+      }
+    },
+    "BaseColor": {
+      "mean_RGB": [
+        0.6108,
+        0.4471,
+        0.2355
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0.0,
+          0.005592
+        ],
+        [
+          0.0,
+          0.005823
+        ]
+      ]
+    },
+    "Normal": {
+      "mean_RGB": [
+        0.5,
+        0.5,
+        1.0
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0.0,
+          0.00302
+        ],
+        [
+          0.0,
+          0.003025
+        ]
+      ]
+    },
+    "ORM": {
+      "mean_RGB": [
+        0.9932,
+        0.4128,
+        1.0
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0.0,
+          0.000733
+        ],
+        [
+          0.0,
+          0.000718
+        ]
+      ]
+    },
+    "reimported_images": 3,
+    "glb_sha256": "12bc8a016433141721470543864ec9d892f56e3d1364e64f517931c93f6d0451",
+    "extensions": {},
+    "volumes_m3": [
+      4.171994451686861,
+      0.5878705921463009
+    ],
+    "transmission": 0.0,
+    "ior": 1.5
+  },
+  "MAT_049": {
+    "sha256": "cf7ded4f74fa30a1b2940a75fd10110de1f926ba9d049406ed70888facd8ef8a",
+    "surface": {
+      "tile_metres": 1.0,
+      "base_color": "sRGB",
+      "normal": "linear OpenGL +Y",
+      "orm": "linear R cavity proxy, G roughness, B metallic",
+      "muse_fallback": {
+        "roughness": 0.1798,
+        "metallic": 0
+      }
+    },
+    "BaseColor": {
+      "mean_RGB": [
+        0.9624,
+        0.9389,
+        0.8996
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0.0,
+          0.003114
+        ],
+        [
+          0.0,
+          0.003114
+        ]
+      ]
+    },
+    "Normal": {
+      "mean_RGB": [
+        0.5,
+        0.5,
+        1.0
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0.0,
+          0.001215
+        ],
+        [
+          0.0,
+          0.001219
+        ]
+      ]
+    },
+    "ORM": {
+      "mean_RGB": [
+        0.9995,
+        0.1798,
+        0.0
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0.0,
+          0.000208
+        ],
+        [
+          0.0,
+          0.000207
+        ]
+      ]
+    },
+    "reimported_images": 3,
+    "glb_sha256": "3193bb3815f9fb9beb51de667371676f7d53df8d19928703e1ae0c20ed74b612",
+    "extensions": {},
+    "volumes_m3": [
+      4.17199445168686,
+      0.5878705921463009
+    ],
+    "transmission": 0.0,
+    "ior": 1.5
+  },
+  "MAT_050": {
+    "sha256": "52bdc9d0f59f37becaf8e01dc58932cb6cdc273aaccdab0da9df43b1ed18d9b6",
+    "surface": {
+      "tile_metres": 0.6,
+      "base_color": "sRGB",
+      "normal": "linear OpenGL +Y",
+      "orm": "linear R cavity proxy, G roughness, B metallic",
+      "muse_fallback": {
+        "roughness": 0.3421,
+        "metallic": 0
+      }
+    },
+    "BaseColor": {
+      "mean_RGB": [
+        0.2957,
+        0.529,
+        0.5498
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0.0,
+          0.006847
+        ],
+        [
+          0.0,
+          0.006674
+        ]
+      ]
+    },
+    "Normal": {
+      "mean_RGB": [
+        0.5,
+        0.5,
+        0.9987
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0.0,
+          0.007159
+        ],
+        [
+          0.0,
+          0.007216
+        ]
+      ]
+    },
+    "ORM": {
+      "mean_RGB": [
+        0.9919,
+        0.3421,
+        0.0
+      ],
+      "wrap_vs_interior_MAE": [
+        [
+          0.0,
+          0.001111
+        ],
+        [
+          0.0,
+          0.001109
+        ]
+      ]
+    },
+    "reimported_images": 3,
+    "glb_sha256": "98c8f9293fd89d3969050f4eb4c410c659c00be6b01d2dc0bd1d518494f5cae8",
+    "extensions": {},
+    "volumes_m3": [
+      4.171994451686862,
+      0.5878705921463009
+    ],
+    "transmission": 0.0,
+    "ior": 1.5
+  }
+}
