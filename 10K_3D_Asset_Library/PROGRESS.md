@@ -37,3 +37,10 @@
 - Indian catalog models are AI-generated approximations and require cultural/architectural reference validation.
 - GitHub free-storage feasibility must be reassessed after Batch 002 remote commit before further bulk scaling.
 - Muse runtime is unavailable, so Muse compatibility remains untested.
+
+## Storage gate after Batch 002
+
+- GitHub-reported repository size: 937,661 KiB (915.68 MiB).
+- Current asset payload: 455,081,726 bytes.
+- Linear 10,000-asset projection: 22,754,086,300 bytes (22.75 GB), excluding Git history and future previews/reports.
+- Batch 003 push is paused because the same-repository ₹0 design is not safely scalable.
