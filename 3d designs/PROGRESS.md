@@ -257,3 +257,14 @@ Verified matching joint hierarchy and inverse binds. Widened lower panels and he
 Inventory 750/750, initial upgrades 700/700. Manifest 22 REWORK_REQUIRED and 728 VISUAL_REVIEW_PENDING. APPROVED_HERO 0/700, APPROVED_MATERIAL 0/50, production 0/750, Muse 0/750. No connected runtime. No final film. ₹0 additional cost.
 
 Next batch 171. ANM_007_Dog — verify reshaped muzzle, torso, paws and scene travel.
+
+
+## V18 Batch 171 · Reshape dog anatomy and add a four-second idle trial
+
+Verified parent 0213e465f2438fb7a85abfb88be5ef1e6bde6e58. Resolve commit with git log -1 --format=%H -- "3d designs/Quality Reports/V18/idle171.json".
+
+Dog trial reshapes torso, legs, muzzle, eyes, ear tips and tail base. Run dog171.py beside the indexed GLB, then paws171.py and idle171.py. Reuse Tools/fauna166.py on the idle directory. The separate four-second Idle trial adds neck, head and tail rotation. Paw topology and the original walk are preserved. Rest-sole estimate remains 0.312578 m/s. The face, fur, shoulder transition and lack of spine articulation keep both trials below hero quality. No new approvals.
+
+Inventory 750/750, initial upgrades 700/700. Manifest 22 REWORK_REQUIRED and 728 VISUAL_REVIEW_PENDING. APPROVED_HERO 0/700, APPROVED_MATERIAL 0/50, production 0/750, Muse 0/750. No connected runtime. No final film. ₹0 additional cost.
+
+Next batch 172. HUM_AME_001 and ANM_007_Dog — validate actual Stage A calibrated travel, compare all frames against walk167 and gate Stage B.
