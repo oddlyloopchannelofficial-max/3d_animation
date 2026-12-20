@@ -1,0 +1,102 @@
+{
+  "collapsed_before": 10,
+  "collapsed_after": 0,
+  "max_uv_shift": 0.0015000199200585485,
+  "changed_vertices": 10,
+  "sha256": "193b69fe347f80a1f69c7135c4573e8b4af66ef5451bf49923b7ea180748f4d3",
+  "actions": {
+    "Observe": {
+      "keys": 48,
+      "gap_m": 0.0,
+      "hand_knee_vertex_mm": 333.06,
+      "hip_edge_range": [
+        0.999,
+        1.0
+      ],
+      "worst_frame_p05_p95": [
+        1.0,
+        1.0
+      ],
+      "nonadjacent_crossings_by_key": {}
+    },
+    "Walk": {
+      "keys": 72,
+      "gap_m": 0.0,
+      "hand_knee_vertex_mm": 145.51,
+      "hip_edge_range": [
+        0.479,
+        1.605
+      ],
+      "worst_frame_p05_p95": [
+        0.763,
+        1.3
+      ],
+      "nonadjacent_crossings_by_key": {}
+    },
+    "Greet": {
+      "keys": 126,
+      "gap_m": 0.0,
+      "hand_knee_vertex_mm": 270.9,
+      "hip_edge_range": [
+        0.965,
+        1.029
+      ],
+      "worst_frame_p05_p95": [
+        0.993,
+        1.006
+      ],
+      "nonadjacent_crossings_by_key": {}
+    },
+    "Inspect": {
+      "keys": 126,
+      "gap_m": 0.0,
+      "hand_knee_vertex_mm": 295.24,
+      "hip_edge_range": [
+        0.833,
+        1.11
+      ],
+      "worst_frame_p05_p95": [
+        0.977,
+        1.049
+      ],
+      "nonadjacent_crossings_by_key": {}
+    },
+    "Bend": {
+      "keys": 126,
+      "gap_m": 0.0,
+      "hand_knee_vertex_mm": 301.13,
+      "hip_edge_range": [
+        0.544,
+        1.606
+      ],
+      "worst_frame_p05_p95": [
+        0.715,
+        1.443
+      ],
+      "nonadjacent_crossings_by_key": {}
+    },
+    "SitStand": {
+      "keys": 126,
+      "gap_m": 0.0,
+      "hand_knee_vertex_mm": 45.74,
+      "hip_edge_range": [
+        0.326,
+        1.943
+      ],
+      "worst_frame_p05_p95": [
+        0.494,
+        1.833
+      ],
+      "nonadjacent_crossings_by_key": {}
+    }
+  },
+  "blender": "4.3.2",
+  "actions_imported": [
+    "Bend_Armature",
+    "Greet_Armature",
+    "Inspect_Armature",
+    "Observe_Armature",
+    "SitStand_Armature",
+    "Walk_Armature"
+  ]
+}

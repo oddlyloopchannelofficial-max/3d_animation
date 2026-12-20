@@ -536,3 +536,23 @@ All 50 material ZIPs matched their index hashes. All 50 solid-host glTF tests re
 No new approvals. No connected Muse service or local Muse executable. All runtime checks pending. Final film pending qualified assets. Cost ₹0. Checkpoint saved, no unattended worker scheduled.
 
 Next HUM_AME_001 — repair collapsed shirt UV triangles on seam162.glb and test interpolated poses.
+
+
+## Batch 164 · V17 production review
+
+| Metric | Completed | Target | Remaining | Percentage |
+|---|---:|---:|---:|---:|
+| Asset inventory |750|750|0|100%|
+| Initial geometry upgrades |700|700|0|100%|
+| APPROVED_HERO |0|700|700|0%|
+| APPROVED_MATERIAL |0|50|50|0%|
+| Muse compatibility |0|750|750|0%|
+| Production-ready assets |0|750|750|0%|
+
+Latest completed batch 164. Current queue 165. Verified parent 62e1600792df1af922b19238d87046272d97cd4c. Resolve this commit SHA with git log -1 --format=%H -- "3d designs/Quality Reports/V17/uv164.json".
+
+Repaired ten zero-area shirt UV triangles. Blender imported all six actions. 624 midpoint samples showed no seam gaps or nonadjacent shirt-to-trouser intersections. Combined with 630 original key samples, coverage is discrete only. Crossings between faces that share a seam vertex were excluded. Cycles closeups show a continuous seated seam, uneven front waistband and pointed sleeve edges. Hip compression persists. REWORK_REQUIRED. In scratch use seam162.glb and run Tools/uv164.py, Blender -b -P Tools/overlap164.py and Blender -b -P Tools/studio164.py -- wide. Keep production GLB intact.
+
+No new approvals. No connected Muse service or local Muse executable. All runtime checks pending. Final film pending qualified assets. Cost ₹0. Checkpoint saved, no unattended worker scheduled.
+
+Next MAT_028 — differentiate steel and aluminium and replace cell motifs on MAT_030, MAT_031, MAT_048 in nonproduction trials.
