@@ -195,3 +195,23 @@ Verified five primary hashes. Tools/fauna166.py samples 17 poses and renders fiv
 No new approvals. No connected Muse service or local Muse executable. All runtime checks pending. Final film pending qualified assets. Cost ₹0. Checkpoint saved, no unattended worker scheduled.
 
 Next ANM_007_Dog — measure planted paw slip against scene travel.
+
+
+## Batch 167 · V17 production review
+
+| Metric | Completed | Target | Remaining | Percentage |
+|---|---:|---:|---:|---:|
+| Asset inventory |750|750|0|100%|
+| Initial geometry upgrades |700|700|0|100%|
+| APPROVED_HERO |0|700|700|0%|
+| APPROVED_MATERIAL |0|50|50|0%|
+| Muse compatibility |0|750|750|0%|
+| Production-ready assets |0|750|750|0%|
+
+Latest completed batch 167. Current queue 168. Verified parent a493c91a8e2cfcd1e64838cfd5ba16215d2d43a4. Resolve this commit SHA with git log -1 --format=%H -- "3d designs/Quality Reports/V17/dog167.json".
+
+Dog walk calibration 0.312578 m/s. Across four sampled stances peak forward sole-centroid drift decreased from 135.52 to 0.191 mm or less with parent travel. Built and reopened both 60 fps studio formats. Verified a 144-frame 270x480 preview and inspected twelve extracted frames. Trial human and dog remain unapproved. See Muse Integration/playback167.md.
+
+No new approvals. No connected Muse service or local Muse executable. All runtime checks pending. Final film pending qualified assets. Cost ₹0. Checkpoint saved, no unattended worker scheduled.
+
+Next HUM_AME_001 — reconcile the 750 selection records with trial evidence and prepare runtime validation inputs.

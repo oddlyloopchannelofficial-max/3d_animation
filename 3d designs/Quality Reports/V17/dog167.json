@@ -1,0 +1,44 @@
+{
+  "speed_m_s": 0.31257795440303643,
+  "cycle_s": 0.7034316062927246,
+  "forward": "+Z glTF",
+  "distance_m": 0.21987721255742196,
+  "stance": [
+    {
+      "joint": "Foot0",
+      "samples": 38,
+      "stationary_drift_mm": 135.4218185241256,
+      "travel_drift_mm": 0.19000787379974682,
+      "lateral_mm": 1.3877787807814457e-14,
+      "min_y_mm": 5.5547474235297986e-05,
+      "max_y_mm": 0.11996054707668101
+    },
+    {
+      "joint": "Foot1",
+      "samples": 38,
+      "stationary_drift_mm": 135.4218185241256,
+      "travel_drift_mm": 0.1900032160252474,
+      "lateral_mm": 1.3877787807814457e-14,
+      "min_y_mm": 5.5547474235297986e-05,
+      "max_y_mm": 0.11996054707668101
+    },
+    {
+      "joint": "Foot2",
+      "samples": 38,
+      "stationary_drift_mm": 135.5165605294277,
+      "travel_drift_mm": 0.07438938794392808,
+      "lateral_mm": 1.3877787807814457e-14,
+      "min_y_mm": 5.528554650897582e-05,
+      "max_y_mm": 0.030053977325694165
+    },
+    {
+      "joint": "Foot3",
+      "samples": 38,
+      "stationary_drift_mm": 135.5165605294277,
+      "travel_drift_mm": 0.07438473016946334,
+      "lateral_mm": 1.3877787807814457e-14,
+      "min_y_mm": 5.528554650897582e-05,
+      "max_y_mm": 0.030053977325694165
+    }
+  ]
+}
