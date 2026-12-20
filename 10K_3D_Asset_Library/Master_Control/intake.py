@@ -2,6 +2,7 @@ import json,hashlib,subprocess,sys,concurrent.futures
 from pathlib import Path
 D=Path(__file__).resolve().parent
 root=Path(sys.argv[1]).resolve();batch=int(sys.argv[2]);code=f'{batch:03d}'
+if batch!=json.loads((D/'RESUME_CHECKPOINT.json').read_text())['unfinished_batch']:raise ValueError('Only the next batch may be staged')
 repos=(D/'repos').read_text().split()
 rev='208079d7a393d4f6efa4050d7856588e21d88efa'
 def fetch(url):
@@ -25,6 +26,10 @@ assert sum(r=='Indian' for _,r,_,_ in jobs)*2==len(jobs)
 used={a['source'] for a in json.loads((D/'MASTER_ASSET_INDEX.json').read_text()) if a['batch']!=batch}
 print('New selections',len(jobs),'source overlap or missing',[s for _,_,_,s in jobs if not s in catalog or catalog[s]['url'] in used],flush=True)
 assert all(catalog[s]['url'] not in used for _,_,_,s in jobs)
+from plan_space import estimate
+root.mkdir(parents=True,exist_ok=True)
+plan=estimate(jobs,catalog,root)
+print('Storage estimate',plan,flush=True)
 with concurrent.futures.ThreadPoolExecutor(4) as pool:
  results=[]
  for j,f in [(j,pool.submit(get,j)) for j in jobs]:

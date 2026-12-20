@@ -46,7 +46,7 @@ At the current category means, source payloads alone project to FORECAST GB. Arc
 | L Licensing | CC0 evidence retained. Other rights and source accuracy require review. |
 | M Materials | 12 offline Studio renders. Image loading checked. Physical fidelity pending. |
 | N Naming | Unique stable IDs preserved. |
-| O Optimization | 105 compact copies tested. See [development review](DEVELOPMENT_007.md). LOD pending. |
+| O Optimization | 111 compact copies tested. See [development review](DEVELOPMENT_008.md). LOD pending. |
 | P Production | No approvals. |
 | Q Quality evidence | Diagnostic previews, offline renders, motion checks and review reel. |
 | R Remote | Fresh category clones, pinned commits and checksums. |

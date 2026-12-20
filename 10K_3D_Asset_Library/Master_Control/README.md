@@ -59,3 +59,7 @@ Open the resulting HTML offline to filter all records and inspect retrieval comm
 ## Batches 006 and 007
 
 [Development evidence and commands](DEVELOPMENT_007.md) cover the full-body gesture, historical headwear and compact delivery. The offline catalog supports batch, region, category, file size sorting, face count sorting and checksum search. Pass --delivery with the extracted delivery folder to resolve compact copies. The resolver checks the source fingerprint and the derivative hash.
+
+## Batch 008
+
+[Architecture checks and batch automation](DEVELOPMENT_008.md) cover the additional six assets, measured tower orientation, storage and next staging commands.

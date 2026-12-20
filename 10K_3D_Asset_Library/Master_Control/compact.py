@@ -26,12 +26,18 @@ def compact(b,limit=1024):
  return result if len(result)<len(b) else b
 if __name__=='__main__':
  root,out=map(Path,sys.argv[1:]);assert out.resolve()!=root.resolve()
+ prior={r['id']:r for r in json.loads((D/'compact.json').read_text())} if (D/'compact.json').exists() else {}
  records=[]
  for a in json.loads((D/'MASTER_ASSET_INDEX.json').read_text()):
   if a['category'] not in ('architecture','environments') or not a['path'].endswith('.glb'):continue
   p=root/a['repo']/a['path'];dest=out/a['repo']/a['path'];dest.parent.mkdir(exist_ok=True,parents=True)
   b=p.read_bytes();assert sha(b)==a['primary_sha256']
-  if dest.exists():c=dest.read_bytes()
+  if dest.exists():
+   c=dest.read_bytes()
+   r=prior.get(a['id'])
+   if r:
+    assert r['source_sha256']==sha(b) and r['sha256']==sha(c)
+   else:assert compact(b)==c
   else:c=compact(b);dest.write_bytes(c)
   records.append(dict(id=a['id'],repo=a['repo'],path=a['path'],source_sha256=sha(b),original=len(b),bytes=len(c),sha256=sha(c)))
  (D/'compact.json').write_text(json.dumps(records,indent=2))

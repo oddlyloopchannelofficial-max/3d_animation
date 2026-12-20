@@ -2,7 +2,8 @@ from pathlib import Path
 import json,sys,hashlib
 D=Path(__file__).resolve().parent;out=Path(sys.argv[1]);src=json.loads((D/'QUALITY_TRACKER.json').read_text())
 profiles=json.loads((D/'compact.json').read_text());checks={x['id']:x for x in map(json.loads,(D/'compact.jsonl').read_text().splitlines())}
-assert len(checks)==len(profiles)==105
+expected={a['id'] for a in json.loads((D/'MASTER_ASSET_INDEX.json').read_text()) if a['category'] in ('architecture','environments') and a['path'].endswith('.glb')}
+assert len(checks)==len(profiles) and set(checks)=={r['id'] for r in profiles}==expected
 totals={}
 for a in profiles:
  q=checks[a['id']];old=src[a['id']]
