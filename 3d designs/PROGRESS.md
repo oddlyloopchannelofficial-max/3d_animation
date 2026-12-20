@@ -175,3 +175,23 @@ Five nonproduction metal trials under Quality Reports/V17/metal165. Run Tools/me
 No new approvals. No connected Muse service or local Muse executable. All runtime checks pending. Final film pending qualified assets. Cost ₹0. Checkpoint saved, no unattended worker scheduled.
 
 Next ANM_007_Dog — compare articulated motion with BRD_009_Eagle, ANM_003_Butterflyfish, ANM_046_Shark and ANM_047_Dolphin.
+
+
+## Batch 166 · V17 production review
+
+| Metric | Completed | Target | Remaining | Percentage |
+|---|---:|---:|---:|---:|
+| Asset inventory |750|750|0|100%|
+| Initial geometry upgrades |700|700|0|100%|
+| APPROVED_HERO |0|700|700|0%|
+| APPROVED_MATERIAL |0|50|50|0%|
+| Muse compatibility |0|750|750|0%|
+| Production-ready assets |0|750|750|0%|
+
+Latest completed batch 166. Current queue 167. Verified parent 6f6d402708b74e1ab5812942eea50ddb0848e153. Resolve this commit SHA with git log -1 --format=%H -- "3d designs/Quality Reports/V17/fauna166.json".
+
+Verified five primary hashes. Tools/fauna166.py samples 17 poses and renders five per action using Blender Cycles. Sheet rows show butterflyfish Swim, dog Look/Scent/Walk, shark Swim, dolphin Swim and eagle Flight/Glide/Look. All nine show deformation after subtracting centroid translation. Dog paws need travel checks, eagle feather layers and shark fin roots need closeups. Dolphin flukes had thick upright cross sections. Tools/fluke166.py remodels four fins and adjusts UVs in a trial while preserving rig and Swim. Reran fauna166.py inside trial166. New side view is thinner but fluke highlights are bright and dorsal profile and attachment need further work. No animal approval.
+
+No new approvals. No connected Muse service or local Muse executable. All runtime checks pending. Final film pending qualified assets. Cost ₹0. Checkpoint saved, no unattended worker scheduled.
+
+Next ANM_007_Dog — measure planted paw slip against scene travel.
