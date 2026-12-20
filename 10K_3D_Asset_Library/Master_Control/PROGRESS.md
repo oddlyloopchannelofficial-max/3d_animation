@@ -2,7 +2,7 @@
 
 **582 candidates out of 12,500 (4.66%).** 11,918 remain. No surplus. 291 Indian-focused and 291 international. Scene use is provisional. Three Indian historical characters are artistic approximations. None is a documented period reconstruction.
 
-Ten private repositories received the assets. Independent clones verified 1406 files including 617 primary and dependency files. Two generated shields use CC0 photographs and documented diameters from The Met. Depth and rear fittings are estimates. There are 570 Mint and 10 Poly Haven records licensed CC0. Four upper-body motion studies, 110 repair sets and a procedural wrap study are excluded from acquisition counts. Additional spending was ₹0.
+Ten private repositories received the assets. Independent clones verified 1406 files including 617 primary and dependency files. Two generated shields use CC0 photographs and documented diameters from The Met. Depth and rear fittings are estimates. There are 570 Mint and 10 Poly Haven records licensed CC0. Four upper-body motion studies, 110 repair sets and two procedural costume studies and a legacy rig motion test are excluded from acquisition counts. Additional spending was ₹0.
 
 **No professional or live Muse approvals.** The acquisition percentage does not measure overall production readiness. The review film was decoded successfully and measured 2,700 frames at 1080 × 1920, 60 fps, 45 seconds. It is silent and uses three portrait animations with camera studies of seven other subjects.
 
@@ -36,12 +36,12 @@ At the current category means, source payloads alone project to 27.99 GB. Archit
 | G Geometry | 339 zero-area triangles removed in 110 separate copies. Blender reimport passed. Topology and silhouette QA pending. |
 | H Anatomy | Portrait deformation tested. Full anatomy pending. |
 | I Integration | 575 mesh records searched and loaded offline. No live Muse test. |
-| J Joints | Four three-bone studies. No full-body approval. |
-| K Keyframes | 241 frames per study. Zero measured foot drift. Highest relative edge strain 7.14%. |
+| J Joints | Four three-bone studies and one legacy 20-bone motion test. No full-body approval. |
+| K Keyframes | Portrait checks cover 241 samples per study. Zero measured foot drift. Highest relative edge strain 7.14%. |
 | L Licensing | CC0 evidence retained. Other rights and source accuracy require review. |
 | M Materials | 12 offline Studio renders. Image loading checked. Physical fidelity pending. |
 | N Naming | Unique stable IDs preserved. |
-| O Optimization | LOD and full storage optimization pending. |
+| O Optimization | 105 compact copies tested. See [development review](DEVELOPMENT_007.md). LOD pending. |
 | P Production | No approvals. |
 | Q Quality evidence | Diagnostic previews, offline renders, motion checks and review reel. |
 | R Remote | Fresh category clones, pinned commits and checksums. |

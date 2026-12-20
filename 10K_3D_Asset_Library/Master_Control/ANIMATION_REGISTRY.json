@@ -42,5 +42,13 @@
   },
   "fps": 60,
   "frames": 240,
-  "approved": 0
+  "approved": 0,
+  "legacy_full_body_study": {
+    "source": "HUM_IND_001",
+    "action": "Acknowledge",
+    "bones": 20,
+    "metrics": "gesture_selected.json",
+    "approved": false,
+    "counted": false
+  }
 }

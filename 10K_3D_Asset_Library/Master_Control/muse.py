@@ -5,12 +5,21 @@ D=Path(__file__).resolve().parent
 def parse():
  p=argparse.ArgumentParser()
  p.add_argument('query');p.add_argument('--categories',type=Path);p.add_argument('--cache',type=Path,default=Path('muse-cache'))
+ p.add_argument('--delivery',type=Path,help='Require a verified compact GLB from this delivery folder')
  p.add_argument('--review',action='store_true',help='Fetch the repaired copy when available')
  p.add_argument('--study',action='store_true',help='Fetch the portrait blend file')
  p.add_argument('--id',action='store_true');p.add_argument('--load',action='store_true')
  return p.parse_args(sys.argv[sys.argv.index('--')+1:] if '--' in sys.argv else None)
 def words(text):return set(re.findall('[a-z0-9]+',text.lower()))-set('a an the find realistic create in wearing generate retrieve and of for'.split())
 def resolve(a,args):
+ if getattr(args,'delivery',None):
+  if args.review or args.study:raise ValueError('Select one derivative')
+  match=next((r for r in json.loads((D/'compact.json').read_text()) if r['id']==a['id']),None)
+  if not match or (match['repo'],match['path'],match['source_sha256'])!=(a['repo'],a['path'],a['primary_sha256']):raise ValueError('Missing or stale compact profile')
+  root=args.delivery.resolve()
+  path=(root/match['repo']/match['path']).resolve()
+  if root not in path.parents or hashlib.sha256(path.read_bytes()).hexdigest()!=match['sha256']:raise ValueError('Invalid compact file')
+  return path
  files=a['files'];primary=a['path']
  if args.review and a.get('review_files'):
   files=a['review_files'];primary='Review/'+primary

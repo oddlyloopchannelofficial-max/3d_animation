@@ -13,7 +13,7 @@ s='''# Muse V24 · Batch 005
 
 **382 candidates out of 12,500 (3.06%).** 12,118 remain. No surplus. 191 Indian-focused and 191 international. Scene use is provisional. Three Indian historical characters are artistic approximations. None is a documented period reconstruction.
 
-Ten private repositories received the assets. Independent clones verified TOTALFILES files including 417 primary and dependency files. Two generated shields use CC0 photographs and documented diameters from The Met. Depth and rear fittings are estimates. There are 370 Mint and 10 Poly Haven records licensed CC0. Four upper-body motion studies, 87 repair sets and a procedural wrap study are excluded from acquisition counts. Additional spending was ₹0.
+Ten private repositories received the assets. Independent clones verified TOTALFILES files including 417 primary and dependency files. Two generated shields use CC0 photographs and documented diameters from The Met. Depth and rear fittings are estimates. There are 370 Mint and 10 Poly Haven records licensed CC0. Four upper-body motion studies, 87 repair sets and two procedural costume studies and a legacy rig motion test are excluded from acquisition counts. Additional spending was ₹0.
 
 **No professional or live Muse approvals.** The acquisition percentage does not measure overall production readiness. The review film was decoded successfully and measured 2,700 frames at 1080 × 1920, 60 fps, 45 seconds. It is silent and uses three portrait animations with camera studies of seven other subjects.
 
@@ -41,12 +41,12 @@ At the current category means, source payloads alone project to FORECAST GB. Arc
 | G Geometry | 272 zero-area triangles removed in 87 separate copies. Blender reimport passed. Topology and silhouette QA pending. |
 | H Anatomy | Portrait deformation tested. Full anatomy pending. |
 | I Integration | 375 mesh records searched and loaded offline. No live Muse test. |
-| J Joints | Four three-bone studies. No full-body approval. |
-| K Keyframes | 241 frames per study. Zero measured foot drift. Highest relative edge strain 7.14%. |
+| J Joints | Four three-bone studies and one legacy 20-bone motion test. No full-body approval. |
+| K Keyframes | Portrait checks cover 241 samples per study. Zero measured foot drift. Highest relative edge strain 7.14%. |
 | L Licensing | CC0 evidence retained. Other rights and source accuracy require review. |
 | M Materials | 12 offline Studio renders. Image loading checked. Physical fidelity pending. |
 | N Naming | Unique stable IDs preserved. |
-| O Optimization | LOD and full storage optimization pending. |
+| O Optimization | 105 compact copies tested. See [development review](DEVELOPMENT_007.md). LOD pending. |
 | P Production | No approvals. |
 | Q Quality evidence | Diagnostic previews, offline renders, motion checks and review reel. |
 | R Remote | Fresh category clones, pinned commits and checksums. |
@@ -60,5 +60,5 @@ At the current category means, source payloads alone project to FORECAST GB. Arc
 | Z Cost | ₹0 additional expenditure. |
 '''
 for old,new in [('Batch 005','Batch %03d'%b['completed_batch']),('382',str(n)),('3.06%',f'{n/125:.2f}%'),('12,118',f'{12500-n:,}'),('191 ',str(n//2)+' '),('417 ',str(sum(len(x['files']) for x in a))+' '),('370 Mint',str(n-12)+' Mint'),('87 ',str(b['review_copies'])+' '),('375 ',str(g)+' '),('72,771',f'{pairs:,}'),('272 zero',str(b['removed_degenerate_triangles'])+' zero'),('380 acquisitions',str(n-2)+' acquisitions'),('GitHub reported zero KiB for the new repositories at polling time, so actual compressed history and billable usage remain unconfirmed.','GitHub size reporting may lag. Compressed history and billable usage are separate from logical file sizes.')]:
- s=s.replace(old,new)
+ s='\n'.join(line if line.startswith('| [') else line.replace(old,new) for line in s.split('\n'))
 (D/'PROGRESS.md').write_text(s.replace('TOTALFILES',str(sum(r['files_verified'] for r in R.values()))).replace('TRACKED',format(sum(r['tracked_bytes'] for r in R.values()),',')).replace('PAYLOAD',format(sum(r['bytes'] for r in R.values()),',')).replace('FORECAST',format(sum(r['forecast'] for r in R.values())/1e9,'.2f')))

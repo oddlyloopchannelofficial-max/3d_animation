@@ -40,14 +40,14 @@ for frame in range(1,242,2):
   thigh=(K-H).rotation_difference(goal-T);shin=(A-K).rotation_difference(A-goal)
   rotate(u,thigh);rotate(k,thigh.inverted()@shin);rotate(a,shin.inverted())
   active=hand if sign<0 else .19*hand
-  euler(side+'shoulder',-10*active-4*bow,sign*(6+7*active),-sign*(2+7*active))
-  euler(side+'elbow',-21*active,sign*6*active,-sign*10*active)
-  euler(side+'hand',-4*active,-sign*6*active,sign*6*active)
+  euler(side+'shoulder',-6*active-3*bow,sign*(23+3*active),-sign*(2+7*active))
+  euler(side+'elbow',-23*active,sign*(9+2*active),-sign*10*active)
+  euler(side+'hand',-4*active,-sign*(9+2*active),sign*(9+2*active))
 rig.animation_data.action.name='Acknowledge'
 def coords():
  v=mesh.evaluated_get(bpy.context.evaluated_depsgraph_get()).data.vertices
  a=np.empty(3*len(v),'f');v.foreach_get('co',a);return a.reshape(-1,3)
-s.frame_set(1);base=prev=coords();feet=base[:,2]<.07
+rig.data.pose_position='REST';s.frame_set(1);base=prev=coords();feet=base[:,2]<.07
 assert feet.any()
 edges=np.empty(2*len(mesh.data.edges),'i');mesh.data.edges.foreach_get('vertices',edges);edges=edges.reshape(-1,2)
 groups={}
@@ -58,8 +58,8 @@ for mat in ('Cotton','Veshti','Woven border'):
  groups[mat]=(i[mask],j[mask],ref[mask])
 vg=mesh.vertex_groups.new(name='Fabric')
 for i,j,ref in groups.values():vg.add(np.unique(np.r_[i,j]).tolist(),1.0,'REPLACE')
-mod=mesh.modifiers.new('Preserve garment volume','CORRECTIVE_SMOOTH');mod.vertex_group=vg.name;mod.smooth_type='LENGTH_WEIGHTED';mod.factor=.65;mod.iterations=7
-s.frame_set(1);base=prev=coords()
+mod=mesh.modifiers.new('Preserve garment volume','CORRECTIVE_SMOOTH');mod.vertex_group=vg.name;mod.smooth_type='LENGTH_WEIGHTED';mod.factor=.65;mod.iterations=13
+rig.data.pose_position='POSE';s.frame_set(1);base=prev=coords()
 worst={k:0 for k in groups};peak={k:0 for k in groups};slip=jump=ankle=0;frames=[]
 for frame in range(1,242):
  s.frame_set(frame);v=coords();assert np.isfinite(v).all()

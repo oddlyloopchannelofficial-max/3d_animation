@@ -55,3 +55,7 @@ python catalog.py /tmp/v24/categories /tmp/V24-Catalog.html
 ```
 
 Open the resulting HTML offline to filter all records and inspect retrieval commands. Studio render checks cover 12 models. The initial 373 loader checks are in studio_results.jsonl and the two additional checks are stored in their respective central index entries. The private repository downloads need a logged-in GitHub CLI. SHA-256 verification and cache checks passed for one sample per repository after retrying a transient HTTP 503.
+
+## Batches 006 and 007
+
+[Development evidence and commands](DEVELOPMENT_007.md) cover the full-body gesture, historical headwear and compact delivery. The offline catalog supports batch, region, category, file size sorting, face count sorting and checksum search. Pass --delivery with the extracted delivery folder to resolve compact copies. The resolver checks the source fingerprint and the derivative hash.
