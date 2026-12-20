@@ -1,0 +1,115 @@
+{
+  "actions": {
+    "Observe": {
+      "keys": 49,
+      "gap_m": 0.0,
+      "hand_knee_vertex_mm": 333.05,
+      "hip_edge_range": [
+        0.999,
+        1.0
+      ],
+      "worst_frame_p05_p95": [
+        1.0,
+        1.0
+      ],
+      "nonadjacent_crossings_by_key": {}
+    },
+    "Walk": {
+      "keys": 73,
+      "gap_m": 0.0,
+      "hand_knee_vertex_mm": 145.16,
+      "hip_edge_range": [
+        0.481,
+        1.61
+      ],
+      "worst_frame_p05_p95": [
+        0.763,
+        1.3
+      ],
+      "nonadjacent_crossings_by_key": {}
+    },
+    "Greet": {
+      "keys": 127,
+      "gap_m": 0.0,
+      "hand_knee_vertex_mm": 270.89,
+      "hip_edge_range": [
+        0.965,
+        1.029
+      ],
+      "worst_frame_p05_p95": [
+        0.993,
+        1.006
+      ],
+      "nonadjacent_crossings_by_key": {}
+    },
+    "Inspect": {
+      "keys": 127,
+      "gap_m": 0.0,
+      "hand_knee_vertex_mm": 295.24,
+      "hip_edge_range": [
+        0.833,
+        1.11
+      ],
+      "worst_frame_p05_p95": [
+        0.977,
+        1.049
+      ],
+      "nonadjacent_crossings_by_key": {}
+    },
+    "Bend": {
+      "keys": 127,
+      "gap_m": 0.0,
+      "hand_knee_vertex_mm": 301.13,
+      "hip_edge_range": [
+        0.544,
+        1.606
+      ],
+      "worst_frame_p05_p95": [
+        0.715,
+        1.443
+      ],
+      "nonadjacent_crossings_by_key": {}
+    },
+    "SitStand": {
+      "keys": 127,
+      "gap_m": 0.0,
+      "hand_knee_vertex_mm": 45.74,
+      "hip_edge_range": [
+        0.326,
+        1.943
+      ],
+      "worst_frame_p05_p95": [
+        0.494,
+        1.833
+      ],
+      "nonadjacent_crossings_by_key": {}
+    }
+  },
+  "sha256": "5aebe3a542396e8ab1fd7779b672f6f56c70e1e2c14b6b1c2a77497d41465b46",
+  "seat": [
+    {
+      "min_mm": 226.596,
+      "penetrating_keys": 0,
+      "within_mm": 0
+    },
+    {
+      "min_mm": 181.309,
+      "penetrating_keys": 0,
+      "within_mm": 0
+    },
+    {
+      "min_mm": 0.157,
+      "penetrating_keys": 0,
+      "within_mm": 25
+    }
+  ],
+  "blender": "4.3.2",
+  "actions_imported": [
+    "Bend_Armature",
+    "Greet_Armature",
+    "Inspect_Armature",
+    "Observe_Armature",
+    "SitStand_Armature",
+    "Walk_Armature"
+  ]
+}

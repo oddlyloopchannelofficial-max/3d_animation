@@ -496,3 +496,23 @@ Parent 525035cf77872c0fcf97f976db1b98a61063c051. Resolve checkpoint via git log 
 REWORK_REQUIRED. Inspect minimum hip edge ratio improved from 0.685 to 0.783 and SitStand from 0.230 to 0.361 vs batch 159. Walk maximum worsened from 1.580 to 1.593. Rear and side views show shirt penetration at the seated waist. Additional hem reweight and flare trial still clips. See Quality Reports/V16/fit161.json and Preview Renders/V16/waist161.jpg and hem161.jpg.
 
 Next batch 162. HUM_AME_001 — reconstruct a continuous shirt hem with a fitted seated corrective, then check both sides and all transitions for intersections. Use fit161.glb as trial only. Reject hem161.py output.
+
+
+## Batch 162 · V17 production review
+
+| Metric | Completed | Target | Remaining | Percentage |
+|---|---:|---:|---:|---:|
+| Asset inventory |750|750|0|100%|
+| Initial geometry upgrades |700|700|0|100%|
+| APPROVED_HERO |0|700|700|0%|
+| APPROVED_MATERIAL |0|50|50|0%|
+| Muse compatibility |0|750|750|0%|
+| Production-ready assets |0|750|750|0%|
+
+Latest completed batch 162. Current queue 163. Verified parent 44fc82e7a1d3eee8f9b3a27a9f78ca81e531e74e. Resolve this commit SHA with git log -1 --format=%H -- "3d designs/Quality Reports/V17/seam162.json".
+
+HUM_AME_001 trial only. Rebuilt lower shirt as a tucked seam with 82 triangles and 46 matched pairs. Rebalanced hip weights. Blender imported six actions. No nonadjacent shirt-trouser crossings or seam gaps detected at 630 authored samples. Adjacent triangles, self-collision and subframes still need review. SitStand peak hip ratio improved from 2.101 to 1.943 but minimum declined to 0.326 and Walk peak reached 1.610. REWORK_REQUIRED. See Quality Reports/V17/seam162.json. Copy Quality Reports/V16/fit161.glb to scratch and run Tools/seam162.py, Blender -b -P Tools/overlap162.py and Tools/poses162.py with absolute script paths and PROOF_SO per V14.
+
+No new approvals. No connected Muse service or local Muse executable. All runtime checks pending. Final film pending qualified assets. Cost ₹0. Checkpoint saved, no unattended worker scheduled.
+
+Next MAT_001 through MAT_050 — finish solid-host export and render review. Return to HUM_AME_001 for interpolated pose checks and UV review.
