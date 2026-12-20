@@ -7,10 +7,10 @@
 - Indian: 140; International: 60.
 - License records: 200/200.
 - Blender technical validation: 200/200.
-- GitHub remote verification: Batch 001 100/100; Batch 002 pending commit.
+- GitHub remote verification: 200/200 through Batch 002.
 - Production-approved: 0. Muse-compatible: 0.
 - Asset bytes: 455,081,726.
-- Latest completed local batch: 002. Next: 003 after remote verification and storage gate.
+- Latest completed and remotely verified batch: 002. Next: 003 after storage gate. Introducing commit: `d33103a6c5362c2117e054e2fda8c5b517d85b19`.
 
 ## Category distribution
 
