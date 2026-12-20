@@ -1,0 +1,58 @@
+{
+  "asset_id": "V20-MINT-CORDLESS-DRILL",
+  "file_integrity": true,
+  "blender_import": true,
+  "technical_status": "TECHNICAL_PASS",
+  "preview_status": "RENDERED",
+  "muse_status": "MUSE_TEST_PENDING",
+  "vertices": 16216,
+  "triangles": 19568,
+  "mesh_count": 1,
+  "materials": 1,
+  "images": [
+    {
+      "name": "diffuse",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "normal",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "orm",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    }
+  ],
+  "uv_meshes": 1,
+  "bounds_m": [
+    [
+      -0.29921844601631165,
+      -0.9416899681091309,
+      -0.8687187433242798
+    ],
+    [
+      0.29902538657188416,
+      0.9472497701644897,
+      0.8728559017181396
+    ]
+  ],
+  "geometry_fingerprint": "c5b85ac273fda3bb25062783a5a9b43b49c7473d42955e317fce8e12673d8188",
+  "geometry_method": "world-space vertices normalized by largest axis; lexicographic sort; rounded to 5 decimals; little-endian float32 SHA256",
+  "rigs": 0,
+  "animation_clips": [],
+  "old_asset_exact_match": null,
+  "scale_status": "REVIEW_REQUIRED",
+  "preview_path": "21_Preview_Renders/pilot/V20-MINT-CORDLESS-DRILL.png"
+}

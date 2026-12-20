@@ -1,0 +1,47 @@
+{
+  "asset_id": "V20-QUAT-COW",
+  "file_integrity": true,
+  "blender_import": true,
+  "technical_status": "TECHNICAL_PASS",
+  "preview_status": "RENDERED",
+  "muse_status": "MUSE_TEST_PENDING",
+  "vertices": 5012,
+  "triangles": 2530,
+  "mesh_count": 2,
+  "materials": 7,
+  "images": [],
+  "uv_meshes": 1,
+  "bounds_m": [
+    [
+      -1.156093955039978,
+      -5.087368488311768,
+      -1.0
+    ],
+    [
+      1.1560941934585571,
+      2.9796030521392822,
+      4.531167030334473
+    ]
+  ],
+  "geometry_fingerprint": "154bd4747e0f007d53a7dfc46f1e7b79ad4fbfb97abcb5e89d712462a102b332",
+  "geometry_method": "world-space vertices normalized by largest axis; lexicographic sort; rounded to 5 decimals; little-endian float32 SHA256",
+  "rigs": 1,
+  "animation_clips": [
+    "Attack_Headbutt_AnimalArmature",
+    "Attack_Kick_AnimalArmature",
+    "Death_AnimalArmature",
+    "Eating_AnimalArmature",
+    "Gallop_AnimalArmature",
+    "Gallop_Jump_AnimalArmature",
+    "Idle_2_AnimalArmature",
+    "Idle_AnimalArmature",
+    "Idle_Headlow_AnimalArmature",
+    "Idle_HitReact1_AnimalArmature",
+    "Idle_HitReact2_AnimalArmature",
+    "Jump_toIdle_AnimalArmature",
+    "Walk_AnimalArmature"
+  ],
+  "old_asset_exact_match": null,
+  "scale_status": "REVIEW_REQUIRED",
+  "preview_path": "21_Preview_Renders/pilot/V20-QUAT-COW.png"
+}

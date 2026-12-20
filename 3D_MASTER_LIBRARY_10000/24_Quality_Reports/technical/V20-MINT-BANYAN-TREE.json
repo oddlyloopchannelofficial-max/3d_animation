@@ -1,0 +1,58 @@
+{
+  "asset_id": "V20-MINT-BANYAN-TREE",
+  "file_integrity": true,
+  "blender_import": true,
+  "technical_status": "TECHNICAL_PASS",
+  "preview_status": "RENDERED",
+  "muse_status": "MUSE_TEST_PENDING",
+  "vertices": 19276,
+  "triangles": 19024,
+  "mesh_count": 1,
+  "materials": 1,
+  "images": [
+    {
+      "name": "diffuse",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "normal",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "orm",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    }
+  ],
+  "uv_meshes": 1,
+  "bounds_m": [
+    [
+      -0.9439532160758972,
+      -0.9430910348892212,
+      -0.6886434555053711
+    ],
+    [
+      0.9409281611442566,
+      0.9427615404129028,
+      0.6723072528839111
+    ]
+  ],
+  "geometry_fingerprint": "1a46146825a0a3845e11ef6810b1b89d154447e77db580d124207bb6c57c8cb5",
+  "geometry_method": "world-space vertices normalized by largest axis; lexicographic sort; rounded to 5 decimals; little-endian float32 SHA256",
+  "rigs": 0,
+  "animation_clips": [],
+  "old_asset_exact_match": null,
+  "scale_status": "REVIEW_REQUIRED",
+  "preview_path": "21_Preview_Renders/pilot/V20-MINT-BANYAN-TREE.png"
+}

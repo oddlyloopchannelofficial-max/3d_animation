@@ -1,0 +1,58 @@
+{
+  "asset_id": "V20-MINT-DIGITAL-MULTIMETER",
+  "file_integrity": true,
+  "blender_import": true,
+  "technical_status": "TECHNICAL_PASS",
+  "preview_status": "RENDERED",
+  "muse_status": "MUSE_TEST_PENDING",
+  "vertices": 16397,
+  "triangles": 19048,
+  "mesh_count": 1,
+  "materials": 1,
+  "images": [
+    {
+      "name": "diffuse",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "normal",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "orm",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    }
+  ],
+  "uv_meshes": 1,
+  "bounds_m": [
+    [
+      -0.57650226354599,
+      -0.24388203024864197,
+      -0.9495890140533447
+    ],
+    [
+      0.5817238688468933,
+      0.2467479407787323,
+      0.9534533023834229
+    ]
+  ],
+  "geometry_fingerprint": "b40f271e8d47dee1b4a26acf04271098e253dad253c920571677c755cf0d97bf",
+  "geometry_method": "world-space vertices normalized by largest axis; lexicographic sort; rounded to 5 decimals; little-endian float32 SHA256",
+  "rigs": 0,
+  "animation_clips": [],
+  "old_asset_exact_match": null,
+  "scale_status": "REVIEW_REQUIRED",
+  "preview_path": "21_Preview_Renders/pilot/V20-MINT-DIGITAL-MULTIMETER.png"
+}

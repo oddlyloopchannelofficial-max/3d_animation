@@ -1,0 +1,58 @@
+{
+  "asset_id": "V20-MINT-INDIAN-KIRANA-GROCERY-SHOP",
+  "file_integrity": true,
+  "blender_import": true,
+  "technical_status": "TECHNICAL_PASS",
+  "preview_status": "RENDERED",
+  "muse_status": "MUSE_TEST_PENDING",
+  "vertices": 17676,
+  "triangles": 19834,
+  "mesh_count": 1,
+  "materials": 1,
+  "images": [
+    {
+      "name": "diffuse",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "normal",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "orm",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    }
+  ],
+  "uv_meshes": 1,
+  "bounds_m": [
+    [
+      -0.9468846917152405,
+      -0.8602402210235596,
+      -0.9221794605255127
+    ],
+    [
+      0.9490067362785339,
+      0.8631613254547119,
+      0.9255739450454712
+    ]
+  ],
+  "geometry_fingerprint": "9ab6e3f3dc702576314f2c6f66617d81d657e86c3a5eb38706bc6d567a9a95b1",
+  "geometry_method": "world-space vertices normalized by largest axis; lexicographic sort; rounded to 5 decimals; little-endian float32 SHA256",
+  "rigs": 0,
+  "animation_clips": [],
+  "old_asset_exact_match": null,
+  "scale_status": "REVIEW_REQUIRED",
+  "preview_path": "21_Preview_Renders/pilot/V20-MINT-INDIAN-KIRANA-GROCERY-SHOP.png"
+}

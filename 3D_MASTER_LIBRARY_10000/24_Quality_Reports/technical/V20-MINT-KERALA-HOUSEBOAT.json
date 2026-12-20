@@ -1,0 +1,58 @@
+{
+  "asset_id": "V20-MINT-KERALA-HOUSEBOAT",
+  "file_integrity": true,
+  "blender_import": true,
+  "technical_status": "TECHNICAL_PASS",
+  "preview_status": "RENDERED",
+  "muse_status": "MUSE_TEST_PENDING",
+  "vertices": 22498,
+  "triangles": 18720,
+  "mesh_count": 1,
+  "materials": 1,
+  "images": [
+    {
+      "name": "diffuse",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "normal",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "orm",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    }
+  ],
+  "uv_meshes": 1,
+  "bounds_m": [
+    [
+      -0.5298715829849243,
+      -0.9512386322021484,
+      -0.5618553161621094
+    ],
+    [
+      0.5296164751052856,
+      0.9538122415542603,
+      0.5581831932067871
+    ]
+  ],
+  "geometry_fingerprint": "61e8bd574335e2b65b2eff70257952f5adc4c9245c5775c661c602a93304abd8",
+  "geometry_method": "world-space vertices normalized by largest axis; lexicographic sort; rounded to 5 decimals; little-endian float32 SHA256",
+  "rigs": 0,
+  "animation_clips": [],
+  "old_asset_exact_match": null,
+  "scale_status": "REVIEW_REQUIRED",
+  "preview_path": "21_Preview_Renders/pilot/V20-MINT-KERALA-HOUSEBOAT.png"
+}

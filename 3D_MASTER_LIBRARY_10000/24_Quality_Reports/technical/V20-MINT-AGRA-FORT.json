@@ -1,0 +1,58 @@
+{
+  "asset_id": "V20-MINT-AGRA-FORT",
+  "file_integrity": true,
+  "blender_import": true,
+  "technical_status": "TECHNICAL_PASS",
+  "preview_status": "RENDERED",
+  "muse_status": "MUSE_TEST_PENDING",
+  "vertices": 21086,
+  "triangles": 19332,
+  "mesh_count": 1,
+  "materials": 1,
+  "images": [
+    {
+      "name": "diffuse",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "normal",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "orm",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    }
+  ],
+  "uv_meshes": 1,
+  "bounds_m": [
+    [
+      -0.9480403661727905,
+      -0.8661184310913086,
+      -0.6047472953796387
+    ],
+    [
+      0.947219729423523,
+      0.867720365524292,
+      0.5232210159301758
+    ]
+  ],
+  "geometry_fingerprint": "ecc38ddf5c6cf3a206ac70b2f156b3476daf220ec8fe4be7d943dc363ee40127",
+  "geometry_method": "world-space vertices normalized by largest axis; lexicographic sort; rounded to 5 decimals; little-endian float32 SHA256",
+  "rigs": 0,
+  "animation_clips": [],
+  "old_asset_exact_match": null,
+  "scale_status": "REVIEW_REQUIRED",
+  "preview_path": "21_Preview_Renders/pilot/V20-MINT-AGRA-FORT.png"
+}

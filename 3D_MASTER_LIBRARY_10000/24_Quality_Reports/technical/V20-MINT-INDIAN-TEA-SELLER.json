@@ -1,0 +1,58 @@
+{
+  "asset_id": "V20-MINT-INDIAN-TEA-SELLER",
+  "file_integrity": true,
+  "blender_import": true,
+  "technical_status": "TECHNICAL_PASS",
+  "preview_status": "RENDERED",
+  "muse_status": "MUSE_TEST_PENDING",
+  "vertices": 15592,
+  "triangles": 19288,
+  "mesh_count": 1,
+  "materials": 1,
+  "images": [
+    {
+      "name": "diffuse",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "normal",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "orm",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    }
+  ],
+  "uv_meshes": 1,
+  "bounds_m": [
+    [
+      -0.5127898454666138,
+      -0.27923721075057983,
+      -0.9568978548049927
+    ],
+    [
+      0.5144894123077393,
+      0.2844977378845215,
+      0.9494873285293579
+    ]
+  ],
+  "geometry_fingerprint": "63a37a4b32b659f1cf7a977ac5d981d7e069987b2c97d6188f3d2168194c2bfb",
+  "geometry_method": "world-space vertices normalized by largest axis; lexicographic sort; rounded to 5 decimals; little-endian float32 SHA256",
+  "rigs": 0,
+  "animation_clips": [],
+  "old_asset_exact_match": null,
+  "scale_status": "REVIEW_REQUIRED",
+  "preview_path": "21_Preview_Renders/pilot/V20-MINT-INDIAN-TEA-SELLER.png"
+}

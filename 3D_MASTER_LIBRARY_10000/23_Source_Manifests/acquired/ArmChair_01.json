@@ -1,0 +1,67 @@
+{
+  "asset_id": "V20-PH-ARMCHAIR_01",
+  "asset_name": "Arm Chair 01",
+  "source": "Poly Haven",
+  "source_slug": "ArmChair_01",
+  "category": "13_Furniture",
+  "classification": "International",
+  "classification_evidence": "General-use material/model or non-Indian location; no India claim.",
+  "license": "CC0-1.0",
+  "license_evidence": "https://polyhaven.com/license",
+  "api_terms": "https://github.com/Poly-Haven/Public-API/blob/master/ToS.md",
+  "commercial_use": true,
+  "modification": true,
+  "redistribution": true,
+  "attribution_required": false,
+  "original_asset_url": "https://polyhaven.com/a/ArmChair_01",
+  "original_creator": "Kirill Sannikov",
+  "description": "Free (CC0) vintage Victorian armchair 3D model - varnished carved wood frame, upholstered seat; gothic/classic styling ideal for interiors, period scenes, and renders.",
+  "source_version": "8a04a102d4a1e1a480bc4288384d4a2dfd649608",
+  "files": [
+    {
+      "path": "13_Furniture/International/ArmChair_01/ArmChair_01_1k.gltf",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/ArmChair_01/ArmChair_01_1k.gltf",
+      "bytes": 2643,
+      "sha256": "91e39d5b35f36c8074b7b6432f6fd77f5f1a257c4d6af3924c0b263eb674286b",
+      "provider_md5": "39d1e4b0ffdde688c98335c9621e3aae"
+    },
+    {
+      "path": "13_Furniture/International/ArmChair_01/textures/Armchair_01_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/ArmChair_01/Armchair_01_diff_1k.jpg",
+      "bytes": 184246,
+      "sha256": "db30fc9ab61ac50c91ab7573583d2855a2910df1ecade02b89e3e8ab8d4e4c2d",
+      "provider_md5": "9166f2c24f2114a5fa5513950ed9b9ae"
+    },
+    {
+      "path": "13_Furniture/International/ArmChair_01/ArmChair_01.bin",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/ArmChair_01/ArmChair_01.bin",
+      "bytes": 154012,
+      "sha256": "42a4206ea8bb3f7c3c1500ca3e408e084e8687cd3cc9cbf095b3344e215e0db6",
+      "provider_md5": "fbd842795fdec75d94f1335c28acfc0e"
+    },
+    {
+      "path": "13_Furniture/International/ArmChair_01/textures/Armchair_01_nor_gl_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/ArmChair_01/Armchair_01_nor_gl_1k.jpg",
+      "bytes": 289916,
+      "sha256": "f5e4a43a12e79537e53e27c2bd4c5296b3e191cd6b301afce9fafd9d38238dde",
+      "provider_md5": "8541821edd6dcb319b7f9841d849fbbe"
+    },
+    {
+      "path": "13_Furniture/International/ArmChair_01/textures/Armchair_01_arm_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/ArmChair_01/Armchair_01_arm_1k.jpg",
+      "bytes": 138327,
+      "sha256": "d272c68e8180f2a381314ac0cef5a9165d15d951a0558cb40a17af71cf6a51c6",
+      "provider_md5": "2ea528244dd6fc0deb2af1a555c0a312"
+    }
+  ],
+  "quality_status": "DOWNLOADED",
+  "muse_status": "MUSE_TEST_PENDING",
+  "downloaded": true,
+  "download_manifest_url": "https://api.polyhaven.com/files/ArmChair_01",
+  "storage_path": "13_Furniture/International/ArmChair_01",
+  "entry_file": "ArmChair_01_1k.gltf",
+  "file_format": "glTF+BIN+textures",
+  "file_size_bytes": 769144,
+  "sha256": "5f775336a00f55c93a99b515228fcea7302e1fbdd8a2307c7a45935d0b939914",
+  "hash_type": "SHA-256 of sorted constituent SHA-256 strings"
+}

@@ -1,0 +1,58 @@
+{
+  "asset_id": "V20-MINT-SIKH-TURBAN",
+  "file_integrity": true,
+  "blender_import": true,
+  "technical_status": "TECHNICAL_PASS",
+  "preview_status": "RENDERED",
+  "muse_status": "MUSE_TEST_PENDING",
+  "vertices": 13045,
+  "triangles": 19252,
+  "mesh_count": 1,
+  "materials": 1,
+  "images": [
+    {
+      "name": "diffuse",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "normal",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "orm",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    }
+  ],
+  "uv_meshes": 1,
+  "bounds_m": [
+    [
+      -0.5891118049621582,
+      -0.6451904773712158,
+      -0.9514322280883789
+    ],
+    [
+      0.5893923044204712,
+      0.6443586349487305,
+      0.9529036283493042
+    ]
+  ],
+  "geometry_fingerprint": "25f3daa5d10c22567da621b6652e608062a44b5c2281665faf9b792bf2c37bec",
+  "geometry_method": "world-space vertices normalized by largest axis; lexicographic sort; rounded to 5 decimals; little-endian float32 SHA256",
+  "rigs": 0,
+  "animation_clips": [],
+  "old_asset_exact_match": null,
+  "scale_status": "REVIEW_REQUIRED",
+  "preview_path": "21_Preview_Renders/pilot/V20-MINT-SIKH-TURBAN.png"
+}

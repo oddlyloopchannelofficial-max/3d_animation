@@ -1,0 +1,61 @@
+{
+  "asset_id": "V20-PH-ARMCHAIR_01",
+  "file_integrity": true,
+  "blender_import": true,
+  "technical_status": "TECHNICAL_PASS",
+  "preview_status": "RENDERED",
+  "muse_status": "MUSE_TEST_PENDING",
+  "vertices": 3758,
+  "triangles": 5626,
+  "mesh_count": 1,
+  "materials": 1,
+  "images": [
+    {
+      "name": "Armchair_01_arm",
+      "size": [
+        1024,
+        1024
+      ],
+      "decoded": true
+    },
+    {
+      "name": "Armchair_01_diff",
+      "size": [
+        1024,
+        1024
+      ],
+      "decoded": true
+    },
+    {
+      "name": "Armchair_01_nor_gl",
+      "size": [
+        1024,
+        1024
+      ],
+      "decoded": true
+    }
+  ],
+  "uv_meshes": 1,
+  "bounds_m": [
+    [
+      -0.4242154359817505,
+      -0.34845367074012756,
+      -0.0004314967372920364
+    ],
+    [
+      0.4242154657840729,
+      0.4173066020011902,
+      1.064656138420105
+    ]
+  ],
+  "geometry_fingerprint": "aa42b18825c1a6742eb94164f96bb6185baaf804556bfddb7fe98ba42ab6122f",
+  "geometry_method": "world-space vertices normalized by largest axis; lexicographic sort; rounded to 5 decimals; little-endian float32 SHA256",
+  "rigs": 0,
+  "animation_clips": [],
+  "old_asset_exact_match": null,
+  "scale_status": "REVIEW_REQUIRED",
+  "normalized_glb": "13_Furniture/International/ArmChair_01/ArmChair_01.glb",
+  "normalized_sha256": "374fc100104a9de65e6eff0ad1d4914041e5fd4c1972a4839f114b54b69022e9",
+  "roundtrip": "PASS",
+  "preview_path": "21_Preview_Renders/pilot/V20-PH-ARMCHAIR_01.png"
+}

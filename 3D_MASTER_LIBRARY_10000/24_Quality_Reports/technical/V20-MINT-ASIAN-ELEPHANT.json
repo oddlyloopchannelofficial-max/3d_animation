@@ -1,0 +1,58 @@
+{
+  "asset_id": "V20-MINT-ASIAN-ELEPHANT",
+  "file_integrity": true,
+  "blender_import": true,
+  "technical_status": "TECHNICAL_PASS",
+  "preview_status": "RENDERED",
+  "muse_status": "MUSE_TEST_PENDING",
+  "vertices": 12653,
+  "triangles": 18418,
+  "mesh_count": 1,
+  "materials": 1,
+  "images": [
+    {
+      "name": "diffuse",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "normal",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "orm",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    }
+  ],
+  "uv_meshes": 1,
+  "bounds_m": [
+    [
+      -0.4535377025604248,
+      -0.9545606374740601,
+      -0.7737975120544434
+    ],
+    [
+      0.4620271325111389,
+      0.9399722814559937,
+      0.7644612789154053
+    ]
+  ],
+  "geometry_fingerprint": "e97ba70a712c08c49d4d8b54c684f362df1ea22c9e37714102030c1ba3540a3f",
+  "geometry_method": "world-space vertices normalized by largest axis; lexicographic sort; rounded to 5 decimals; little-endian float32 SHA256",
+  "rigs": 0,
+  "animation_clips": [],
+  "old_asset_exact_match": null,
+  "scale_status": "REVIEW_REQUIRED",
+  "preview_path": "21_Preview_Renders/pilot/V20-MINT-ASIAN-ELEPHANT.png"
+}

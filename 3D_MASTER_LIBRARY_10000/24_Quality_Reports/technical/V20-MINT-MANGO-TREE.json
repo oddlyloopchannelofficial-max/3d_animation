@@ -1,0 +1,58 @@
+{
+  "asset_id": "V20-MINT-MANGO-TREE",
+  "file_integrity": true,
+  "blender_import": true,
+  "technical_status": "TECHNICAL_PASS",
+  "preview_status": "RENDERED",
+  "muse_status": "MUSE_TEST_PENDING",
+  "vertices": 18561,
+  "triangles": 19430,
+  "mesh_count": 1,
+  "materials": 1,
+  "images": [
+    {
+      "name": "diffuse",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "normal",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "orm",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    }
+  ],
+  "uv_meshes": 1,
+  "bounds_m": [
+    [
+      -0.916279137134552,
+      -0.9489392638206482,
+      -0.9076802134513855
+    ],
+    [
+      0.9059364199638367,
+      0.9488344788551331,
+      0.9065936207771301
+    ]
+  ],
+  "geometry_fingerprint": "7d6e69b66e53ef789582ece83984e27010adabb2a4e12b41c0f673ef5a54c9fc",
+  "geometry_method": "world-space vertices normalized by largest axis; lexicographic sort; rounded to 5 decimals; little-endian float32 SHA256",
+  "rigs": 0,
+  "animation_clips": [],
+  "old_asset_exact_match": null,
+  "scale_status": "REVIEW_REQUIRED",
+  "preview_path": "21_Preview_Renders/pilot/V20-MINT-MANGO-TREE.png"
+}

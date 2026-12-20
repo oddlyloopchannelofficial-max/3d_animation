@@ -1,0 +1,58 @@
+{
+  "asset_id": "V20-MINT-ATLANTIC-COD",
+  "file_integrity": true,
+  "blender_import": true,
+  "technical_status": "TECHNICAL_PASS",
+  "preview_status": "RENDERED",
+  "muse_status": "MUSE_TEST_PENDING",
+  "vertices": 12820,
+  "triangles": 19070,
+  "mesh_count": 1,
+  "materials": 1,
+  "images": [
+    {
+      "name": "diffuse",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "normal",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "orm",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    }
+  ],
+  "uv_meshes": 1,
+  "bounds_m": [
+    [
+      -0.29330289363861084,
+      -0.942916989326477,
+      -0.45221519470214844
+    ],
+    [
+      0.2929176092147827,
+      0.9425793886184692,
+      0.4539908170700073
+    ]
+  ],
+  "geometry_fingerprint": "2ae96d96efcfec8590560f13a90fd7452e6e2e774ee7621b78dc6d5039914fcf",
+  "geometry_method": "world-space vertices normalized by largest axis; lexicographic sort; rounded to 5 decimals; little-endian float32 SHA256",
+  "rigs": 0,
+  "animation_clips": [],
+  "old_asset_exact_match": null,
+  "scale_status": "REVIEW_REQUIRED",
+  "preview_path": "21_Preview_Renders/pilot/V20-MINT-ATLANTIC-COD.png"
+}

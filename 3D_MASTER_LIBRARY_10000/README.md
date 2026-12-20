@@ -1,0 +1,3 @@
+# 3D Master Library 10000
+
+V20 acquisition and validation checkpoint. Start with PROGRESS.md, asset_index.json and source_registry.json. The 18 asset categories each contain Indian and International directories. The first 100 are acquisition candidates, not production approvals; additional motion trials are separate. Original 750 records are preserved on the base branch and mapped in 23_Source_Manifests/legacy_mapping.json. Use 25_Muse_Integration/find_assets.py to search and validate local asset bytes; default search excludes all unapproved records. No runtime training or Muse integration approval is asserted.

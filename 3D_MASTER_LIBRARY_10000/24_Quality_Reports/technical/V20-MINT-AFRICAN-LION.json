@@ -1,0 +1,58 @@
+{
+  "asset_id": "V20-MINT-AFRICAN-LION",
+  "file_integrity": true,
+  "blender_import": true,
+  "technical_status": "TECHNICAL_PASS",
+  "preview_status": "RENDERED",
+  "muse_status": "MUSE_TEST_PENDING",
+  "vertices": 13025,
+  "triangles": 19282,
+  "mesh_count": 1,
+  "materials": 1,
+  "images": [
+    {
+      "name": "diffuse",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "normal",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "orm",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    }
+  ],
+  "uv_meshes": 1,
+  "bounds_m": [
+    [
+      -0.32386672496795654,
+      -0.9610430002212524,
+      -0.782926619052887
+    ],
+    [
+      0.32446783781051636,
+      0.9520183801651001,
+      0.7779731154441833
+    ]
+  ],
+  "geometry_fingerprint": "6a8742cf2aa8ed4a2d1fa210a2240daca9774f2c59212987918c8b1fb5bdd78f",
+  "geometry_method": "world-space vertices normalized by largest axis; lexicographic sort; rounded to 5 decimals; little-endian float32 SHA256",
+  "rigs": 0,
+  "animation_clips": [],
+  "old_asset_exact_match": null,
+  "scale_status": "REVIEW_REQUIRED",
+  "preview_path": "21_Preview_Renders/pilot/V20-MINT-AFRICAN-LION.png"
+}

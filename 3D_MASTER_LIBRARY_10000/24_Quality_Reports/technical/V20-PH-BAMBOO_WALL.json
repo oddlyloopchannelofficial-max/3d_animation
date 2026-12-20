@@ -1,0 +1,53 @@
+{
+  "asset_id": "V20-PH-BAMBOO_WALL",
+  "file_integrity": true,
+  "blender_import": false,
+  "technical_status": "TECHNICAL_PASS",
+  "preview_status": "RENDERED",
+  "muse_status": "MUSE_TEST_PENDING",
+  "blender_image_decode": true,
+  "images": [
+    {
+      "path": "17_Materials_Textures/International/bamboo_wall/bamboo_wall_diff_1k.jpg",
+      "width": 1024,
+      "height": 1024,
+      "float": false
+    },
+    {
+      "path": "17_Materials_Textures/International/bamboo_wall/bamboo_wall_nor_gl_1k.jpg",
+      "width": 1024,
+      "height": 1024,
+      "float": false
+    },
+    {
+      "path": "17_Materials_Textures/International/bamboo_wall/bamboo_wall_rough_1k.jpg",
+      "width": 1024,
+      "height": 1024,
+      "float": false
+    },
+    {
+      "path": "17_Materials_Textures/International/bamboo_wall/bamboo_wall_disp_1k.jpg",
+      "width": 1024,
+      "height": 1024,
+      "float": false
+    },
+    {
+      "path": "17_Materials_Textures/International/bamboo_wall/bamboo_wall_ao_1k.jpg",
+      "width": 1024,
+      "height": 1024,
+      "float": false
+    },
+    {
+      "path": "17_Materials_Textures/International/bamboo_wall/bamboo_wall_arm_1k.jpg",
+      "width": 1024,
+      "height": 1024,
+      "float": false
+    }
+  ],
+  "preview_channels": [
+    "Base Color",
+    "Normal",
+    "Roughness"
+  ],
+  "preview_path": "21_Preview_Renders/pilot/V20-PH-BAMBOO_WALL.png"
+}

@@ -1,0 +1,58 @@
+{
+  "asset_id": "V20-MINT-SITAR",
+  "file_integrity": true,
+  "blender_import": true,
+  "technical_status": "TECHNICAL_PASS",
+  "preview_status": "RENDERED",
+  "muse_status": "MUSE_TEST_PENDING",
+  "vertices": 14702,
+  "triangles": 18816,
+  "mesh_count": 1,
+  "materials": 1,
+  "images": [
+    {
+      "name": "diffuse",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "normal",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "orm",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    }
+  ],
+  "uv_meshes": 1,
+  "bounds_m": [
+    [
+      -0.3141952157020569,
+      -0.18824025988578796,
+      -0.9526522755622864
+    ],
+    [
+      0.31395798921585083,
+      0.18812555074691772,
+      0.9470254778862
+    ]
+  ],
+  "geometry_fingerprint": "09f37217b68d90891b10d5d0eba58fffc8bfbef17e965882a873e927b08cd3e8",
+  "geometry_method": "world-space vertices normalized by largest axis; lexicographic sort; rounded to 5 decimals; little-endian float32 SHA256",
+  "rigs": 0,
+  "animation_clips": [],
+  "old_asset_exact_match": null,
+  "scale_status": "REVIEW_REQUIRED",
+  "preview_path": "21_Preview_Renders/pilot/V20-MINT-SITAR.png"
+}

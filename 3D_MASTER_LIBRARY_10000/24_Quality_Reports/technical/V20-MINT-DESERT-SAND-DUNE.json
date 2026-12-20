@@ -1,0 +1,58 @@
+{
+  "asset_id": "V20-MINT-DESERT-SAND-DUNE",
+  "file_integrity": true,
+  "blender_import": true,
+  "technical_status": "TECHNICAL_PASS",
+  "preview_status": "RENDERED",
+  "muse_status": "MUSE_TEST_PENDING",
+  "vertices": 11365,
+  "triangles": 19364,
+  "mesh_count": 1,
+  "materials": 1,
+  "images": [
+    {
+      "name": "diffuse",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "normal",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "orm",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    }
+  ],
+  "uv_meshes": 1,
+  "bounds_m": [
+    [
+      -0.947881817817688,
+      -0.9269957542419434,
+      -0.24415044486522675
+    ],
+    [
+      0.9526079893112183,
+      0.9247970581054688,
+      0.2395503669977188
+    ]
+  ],
+  "geometry_fingerprint": "e5a2102a62ab0dc996c00de8f3bf90210e94e179c07c6b3b5e973eeb88fabbfc",
+  "geometry_method": "world-space vertices normalized by largest axis; lexicographic sort; rounded to 5 decimals; little-endian float32 SHA256",
+  "rigs": 0,
+  "animation_clips": [],
+  "old_asset_exact_match": null,
+  "scale_status": "REVIEW_REQUIRED",
+  "preview_path": "21_Preview_Renders/pilot/V20-MINT-DESERT-SAND-DUNE.png"
+}

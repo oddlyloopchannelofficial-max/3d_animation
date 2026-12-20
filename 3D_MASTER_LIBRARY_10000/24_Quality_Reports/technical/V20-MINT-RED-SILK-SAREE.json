@@ -1,0 +1,58 @@
+{
+  "asset_id": "V20-MINT-RED-SILK-SAREE",
+  "file_integrity": true,
+  "blender_import": true,
+  "technical_status": "TECHNICAL_PASS",
+  "preview_status": "RENDERED",
+  "muse_status": "MUSE_TEST_PENDING",
+  "vertices": 12818,
+  "triangles": 19126,
+  "mesh_count": 1,
+  "materials": 1,
+  "images": [
+    {
+      "name": "diffuse",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "normal",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "orm",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    }
+  ],
+  "uv_meshes": 1,
+  "bounds_m": [
+    [
+      -0.3208107650279999,
+      -0.19877728819847107,
+      -0.9448745846748352
+    ],
+    [
+      0.31919875741004944,
+      0.2002580165863037,
+      0.9522275328636169
+    ]
+  ],
+  "geometry_fingerprint": "3c8269546d591c2c0bb719037c58520b3fb262c156417a7954fa5cc5c12acf81",
+  "geometry_method": "world-space vertices normalized by largest axis; lexicographic sort; rounded to 5 decimals; little-endian float32 SHA256",
+  "rigs": 0,
+  "animation_clips": [],
+  "old_asset_exact_match": null,
+  "scale_status": "REVIEW_REQUIRED",
+  "preview_path": "21_Preview_Renders/pilot/V20-MINT-RED-SILK-SAREE.png"
+}

@@ -1,0 +1,58 @@
+{
+  "asset_id": "V20-MINT-SOUTH-INDIAN-MAN-IN-DHOTI",
+  "file_integrity": true,
+  "blender_import": true,
+  "technical_status": "TECHNICAL_PASS",
+  "preview_status": "RENDERED",
+  "muse_status": "MUSE_TEST_PENDING",
+  "vertices": 13531,
+  "triangles": 19330,
+  "mesh_count": 1,
+  "materials": 1,
+  "images": [
+    {
+      "name": "diffuse",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "normal",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "orm",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    }
+  ],
+  "uv_meshes": 1,
+  "bounds_m": [
+    [
+      -0.3365560472011566,
+      -0.1865672469139099,
+      -0.9579447507858276
+    ],
+    [
+      0.33549514412879944,
+      0.18684300780296326,
+      0.9486949443817139
+    ]
+  ],
+  "geometry_fingerprint": "ab05351bee8f5557d574f79fe6421b1f6cfc09dd827538fa6ea92c939618a1db",
+  "geometry_method": "world-space vertices normalized by largest axis; lexicographic sort; rounded to 5 decimals; little-endian float32 SHA256",
+  "rigs": 0,
+  "animation_clips": [],
+  "old_asset_exact_match": null,
+  "scale_status": "REVIEW_REQUIRED",
+  "preview_path": "21_Preview_Renders/pilot/V20-MINT-SOUTH-INDIAN-MAN-IN-DHOTI.png"
+}

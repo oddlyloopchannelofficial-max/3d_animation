@@ -1,0 +1,58 @@
+{
+  "asset_id": "V20-MINT-INDIAN-BOY-CHARACTER",
+  "file_integrity": true,
+  "blender_import": true,
+  "technical_status": "TECHNICAL_PASS",
+  "preview_status": "RENDERED",
+  "muse_status": "MUSE_TEST_PENDING",
+  "vertices": 14613,
+  "triangles": 19732,
+  "mesh_count": 1,
+  "materials": 1,
+  "images": [
+    {
+      "name": "diffuse",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "normal",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "orm",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    }
+  ],
+  "uv_meshes": 1,
+  "bounds_m": [
+    [
+      -0.34552738070487976,
+      -0.17809194326400757,
+      -0.9572011232376099
+    ],
+    [
+      0.3458186089992523,
+      0.17737889289855957,
+      0.9488738775253296
+    ]
+  ],
+  "geometry_fingerprint": "145f9d4c21cef2a62a58949bf310ba5f765fc5d4f358fc0ae6d5e62d2b1d4913",
+  "geometry_method": "world-space vertices normalized by largest axis; lexicographic sort; rounded to 5 decimals; little-endian float32 SHA256",
+  "rigs": 0,
+  "animation_clips": [],
+  "old_asset_exact_match": null,
+  "scale_status": "REVIEW_REQUIRED",
+  "preview_path": "21_Preview_Renders/pilot/V20-MINT-INDIAN-BOY-CHARACTER.png"
+}

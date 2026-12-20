@@ -1,0 +1,51 @@
+{
+  "asset_id": "V20-QUAT-WORKER_MALE",
+  "file_integrity": true,
+  "blender_import": true,
+  "technical_status": "TECHNICAL_PASS",
+  "preview_status": "RENDERED",
+  "muse_status": "MUSE_TEST_PENDING",
+  "vertices": 4662,
+  "triangles": 2604,
+  "mesh_count": 2,
+  "materials": 6,
+  "images": [],
+  "uv_meshes": 1,
+  "bounds_m": [
+    [
+      -1.6198339462280273,
+      -0.9999999403953552,
+      -1.0
+    ],
+    [
+      1.6198344230651855,
+      0.9999999403953552,
+      3.3169453144073486
+    ]
+  ],
+  "geometry_fingerprint": "719fe67b9f2594f4ac70e94403296291acea2c4fdaea22589c173c8c29f9a3f0",
+  "geometry_method": "world-space vertices normalized by largest axis; lexicographic sort; rounded to 5 decimals; little-endian float32 SHA256",
+  "rigs": 1,
+  "animation_clips": [
+    "Death_CharacterArmature",
+    "Defeat_CharacterArmature",
+    "Idle_CharacterArmature",
+    "Jump_CharacterArmature",
+    "PickUp_CharacterArmature",
+    "Punch_CharacterArmature",
+    "RecieveHit_CharacterArmature",
+    "Roll_CharacterArmature",
+    "Run_Carry_CharacterArmature",
+    "Run_CharacterArmature",
+    "Shoot_OneHanded_CharacterArmature",
+    "SitDown_CharacterArmature",
+    "StandUp_CharacterArmature",
+    "SwordSlash_CharacterArmature",
+    "Victory_CharacterArmature",
+    "Walk_Carry_CharacterArmature",
+    "Walk_CharacterArmature"
+  ],
+  "old_asset_exact_match": null,
+  "scale_status": "REVIEW_REQUIRED",
+  "preview_path": "21_Preview_Renders/pilot/V20-QUAT-WORKER_MALE.png"
+}

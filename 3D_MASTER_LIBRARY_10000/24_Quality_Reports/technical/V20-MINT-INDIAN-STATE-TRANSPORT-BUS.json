@@ -1,0 +1,58 @@
+{
+  "asset_id": "V20-MINT-INDIAN-STATE-TRANSPORT-BUS",
+  "file_integrity": true,
+  "blender_import": true,
+  "technical_status": "TECHNICAL_PASS",
+  "preview_status": "RENDERED",
+  "muse_status": "MUSE_TEST_PENDING",
+  "vertices": 23321,
+  "triangles": 19140,
+  "mesh_count": 1,
+  "materials": 1,
+  "images": [
+    {
+      "name": "diffuse",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "normal",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "orm",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    }
+  ],
+  "uv_meshes": 1,
+  "bounds_m": [
+    [
+      -0.502964973449707,
+      -0.9370113611221313,
+      -0.6710492372512817
+    ],
+    [
+      0.505323052406311,
+      0.9414578676223755,
+      0.6588335037231445
+    ]
+  ],
+  "geometry_fingerprint": "cbbe2135efcaeb51591c1428f9d43baadfe8d94223a3332d8dd9bf5bcc86affc",
+  "geometry_method": "world-space vertices normalized by largest axis; lexicographic sort; rounded to 5 decimals; little-endian float32 SHA256",
+  "rigs": 0,
+  "animation_clips": [],
+  "old_asset_exact_match": null,
+  "scale_status": "REVIEW_REQUIRED",
+  "preview_path": "21_Preview_Renders/pilot/V20-MINT-INDIAN-STATE-TRANSPORT-BUS.png"
+}

@@ -1,0 +1,58 @@
+{
+  "asset_id": "V20-MINT-AFRICAN-GREY-PARROT",
+  "file_integrity": true,
+  "blender_import": true,
+  "technical_status": "TECHNICAL_PASS",
+  "preview_status": "RENDERED",
+  "muse_status": "MUSE_TEST_PENDING",
+  "vertices": 16061,
+  "triangles": 19214,
+  "mesh_count": 1,
+  "materials": 1,
+  "images": [
+    {
+      "name": "diffuse",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "normal",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "orm",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    }
+  ],
+  "uv_meshes": 1,
+  "bounds_m": [
+    [
+      -0.42195484042167664,
+      -0.9508841633796692,
+      -0.8998548984527588
+    ],
+    [
+      0.4214297831058502,
+      0.9378637671470642,
+      0.90057373046875
+    ]
+  ],
+  "geometry_fingerprint": "23cbb20c08569f5aa8f438ab7beebc3100a98d0d1a7ca88a108fd245d06945ac",
+  "geometry_method": "world-space vertices normalized by largest axis; lexicographic sort; rounded to 5 decimals; little-endian float32 SHA256",
+  "rigs": 0,
+  "animation_clips": [],
+  "old_asset_exact_match": null,
+  "scale_status": "REVIEW_REQUIRED",
+  "preview_path": "21_Preview_Renders/pilot/V20-MINT-AFRICAN-GREY-PARROT.png"
+}

@@ -1,0 +1,58 @@
+{
+  "asset_id": "V20-MINT-CHARMINAR-MONUMENT",
+  "file_integrity": true,
+  "blender_import": true,
+  "technical_status": "TECHNICAL_PASS",
+  "preview_status": "RENDERED",
+  "muse_status": "MUSE_TEST_PENDING",
+  "vertices": 23941,
+  "triangles": 19074,
+  "mesh_count": 1,
+  "materials": 1,
+  "images": [
+    {
+      "name": "diffuse",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "normal",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "orm",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    }
+  ],
+  "uv_meshes": 1,
+  "bounds_m": [
+    [
+      -0.6438537240028381,
+      -0.6487057209014893,
+      -0.9442824125289917
+    ],
+    [
+      0.6450967192649841,
+      0.6460177898406982,
+      0.9148982763290405
+    ]
+  ],
+  "geometry_fingerprint": "82ed6520642c17b400415e68c392576217f84874520e38e24261cff90841751b",
+  "geometry_method": "world-space vertices normalized by largest axis; lexicographic sort; rounded to 5 decimals; little-endian float32 SHA256",
+  "rigs": 0,
+  "animation_clips": [],
+  "old_asset_exact_match": null,
+  "scale_status": "REVIEW_REQUIRED",
+  "preview_path": "21_Preview_Renders/pilot/V20-MINT-CHARMINAR-MONUMENT.png"
+}

@@ -1,0 +1,58 @@
+{
+  "asset_id": "V20-MINT-AC-GENERATOR-MODEL",
+  "file_integrity": true,
+  "blender_import": true,
+  "technical_status": "TECHNICAL_PASS",
+  "preview_status": "RENDERED",
+  "muse_status": "MUSE_TEST_PENDING",
+  "vertices": 16658,
+  "triangles": 19710,
+  "mesh_count": 1,
+  "materials": 1,
+  "images": [
+    {
+      "name": "diffuse",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "normal",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "orm",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    }
+  ],
+  "uv_meshes": 1,
+  "bounds_m": [
+    [
+      -0.9471898078918457,
+      -0.4875721335411072,
+      -0.6823995113372803
+    ],
+    [
+      0.9585397243499756,
+      0.4792470335960388,
+      0.6943060159683228
+    ]
+  ],
+  "geometry_fingerprint": "b3782713b9356b5969765ad67a6c6b5e8e0710cfaee5844138aaa25b51e1bb40",
+  "geometry_method": "world-space vertices normalized by largest axis; lexicographic sort; rounded to 5 decimals; little-endian float32 SHA256",
+  "rigs": 0,
+  "animation_clips": [],
+  "old_asset_exact_match": null,
+  "scale_status": "REVIEW_REQUIRED",
+  "preview_path": "21_Preview_Renders/pilot/V20-MINT-AC-GENERATOR-MODEL.png"
+}

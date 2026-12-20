@@ -1,0 +1,58 @@
+{
+  "asset_id": "V20-MINT-SIKH-MAN-IN-TURBAN",
+  "file_integrity": true,
+  "blender_import": true,
+  "technical_status": "TECHNICAL_PASS",
+  "preview_status": "RENDERED",
+  "muse_status": "MUSE_TEST_PENDING",
+  "vertices": 13819,
+  "triangles": 19588,
+  "mesh_count": 1,
+  "materials": 1,
+  "images": [
+    {
+      "name": "diffuse",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "normal",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "orm",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    }
+  ],
+  "uv_meshes": 1,
+  "bounds_m": [
+    [
+      -0.4305298328399658,
+      -0.2064816951751709,
+      -0.9575419425964355
+    ],
+    [
+      0.4306965470314026,
+      0.2070615291595459,
+      0.9572091102600098
+    ]
+  ],
+  "geometry_fingerprint": "0390ddd04b59ea986c3c0e763d0a932638a46f2c5f00fcc8163f0d02d8859a32",
+  "geometry_method": "world-space vertices normalized by largest axis; lexicographic sort; rounded to 5 decimals; little-endian float32 SHA256",
+  "rigs": 0,
+  "animation_clips": [],
+  "old_asset_exact_match": null,
+  "scale_status": "REVIEW_REQUIRED",
+  "preview_path": "21_Preview_Renders/pilot/V20-MINT-SIKH-MAN-IN-TURBAN.png"
+}

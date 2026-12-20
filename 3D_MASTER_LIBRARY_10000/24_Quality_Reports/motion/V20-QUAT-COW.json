@@ -1,0 +1,98 @@
+{
+  "asset_id": "V20-QUAT-COW",
+  "status": "POSE_PLAYBACK_PASS_VISUAL_REVIEW_PENDING",
+  "clips": [
+    {
+      "action": "Gallop_AnimalArmature",
+      "frame_range": [
+        0.0,
+        14.40000057220459
+      ],
+      "sample_count": 7,
+      "max_head_displacement_m": 3.2744258560791275,
+      "pose_changes": true
+    },
+    {
+      "action": "Gallop_Jump_AnimalArmature",
+      "frame_range": [
+        0.0,
+        35.20000076293945
+      ],
+      "sample_count": 7,
+      "max_head_displacement_m": 5.5068566692894105,
+      "pose_changes": true
+    },
+    {
+      "action": "Idle_2_AnimalArmature",
+      "frame_range": [
+        0.0,
+        80.0
+      ],
+      "sample_count": 7,
+      "max_head_displacement_m": 0.8905207097662463,
+      "pose_changes": true
+    },
+    {
+      "action": "Idle_AnimalArmature",
+      "frame_range": [
+        0.0,
+        80.0
+      ],
+      "sample_count": 7,
+      "max_head_displacement_m": 1.1379849486563476,
+      "pose_changes": true
+    },
+    {
+      "action": "Idle_Headlow_AnimalArmature",
+      "frame_range": [
+        0.0,
+        80.0
+      ],
+      "sample_count": 7,
+      "max_head_displacement_m": 1.1470482891693847,
+      "pose_changes": true
+    },
+    {
+      "action": "Idle_HitReact1_AnimalArmature",
+      "frame_range": [
+        0.0,
+        16.0
+      ],
+      "sample_count": 7,
+      "max_head_displacement_m": 1.3194600184825278,
+      "pose_changes": true
+    },
+    {
+      "action": "Idle_HitReact2_AnimalArmature",
+      "frame_range": [
+        0.0,
+        16.0
+      ],
+      "sample_count": 7,
+      "max_head_displacement_m": 1.3194651299072462,
+      "pose_changes": true
+    },
+    {
+      "action": "Jump_toIdle_AnimalArmature",
+      "frame_range": [
+        0.0,
+        41.599998474121094
+      ],
+      "sample_count": 7,
+      "max_head_displacement_m": 5.708947454778071,
+      "pose_changes": true
+    },
+    {
+      "action": "Walk_AnimalArmature",
+      "frame_range": [
+        0.0,
+        28.0
+      ],
+      "sample_count": 7,
+      "max_head_displacement_m": 1.5209912296492702,
+      "pose_changes": true
+    }
+  ],
+  "rig_count": 1,
+  "clip_count": 13
+}

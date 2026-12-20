@@ -1,0 +1,58 @@
+{
+  "asset_id": "V20-MINT-AMERICAN-BISON",
+  "file_integrity": true,
+  "blender_import": true,
+  "technical_status": "TECHNICAL_PASS",
+  "preview_status": "RENDERED",
+  "muse_status": "MUSE_TEST_PENDING",
+  "vertices": 14606,
+  "triangles": 19524,
+  "mesh_count": 1,
+  "materials": 1,
+  "images": [
+    {
+      "name": "diffuse",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "normal",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "orm",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    }
+  ],
+  "uv_meshes": 1,
+  "bounds_m": [
+    [
+      -0.31942832469940186,
+      -0.9474657773971558,
+      -0.7360022068023682
+    ],
+    [
+      0.32060182094573975,
+      0.951178789138794,
+      0.7354413270950317
+    ]
+  ],
+  "geometry_fingerprint": "88396ff727c17cef1b32a2fe9a3c7d80a5188c014935afbef7de9cf0ac744de9",
+  "geometry_method": "world-space vertices normalized by largest axis; lexicographic sort; rounded to 5 decimals; little-endian float32 SHA256",
+  "rigs": 0,
+  "animation_clips": [],
+  "old_asset_exact_match": null,
+  "scale_status": "REVIEW_REQUIRED",
+  "preview_path": "21_Preview_Renders/pilot/V20-MINT-AMERICAN-BISON.png"
+}

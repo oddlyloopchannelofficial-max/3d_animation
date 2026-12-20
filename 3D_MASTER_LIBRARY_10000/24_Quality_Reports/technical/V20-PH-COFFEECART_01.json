@@ -1,0 +1,85 @@
+{
+  "asset_id": "V20-PH-COFFEECART_01",
+  "file_integrity": true,
+  "blender_import": true,
+  "technical_status": "TECHNICAL_PASS",
+  "preview_status": "RENDERED",
+  "muse_status": "MUSE_TEST_PENDING",
+  "vertices": 21867,
+  "triangles": 27659,
+  "mesh_count": 3,
+  "materials": 3,
+  "images": [
+    {
+      "name": "CoffeeCart_01_cart_diff",
+      "size": [
+        1024,
+        1024
+      ],
+      "decoded": true
+    },
+    {
+      "name": "CoffeeCart_01_cart_metallic-CoffeeCart_01_cart_roughness",
+      "size": [
+        1024,
+        1024
+      ],
+      "decoded": true
+    },
+    {
+      "name": "CoffeeCart_01_cart_nor_gl",
+      "size": [
+        1024,
+        1024
+      ],
+      "decoded": true
+    },
+    {
+      "name": "CoffeeCart_01_props_diff",
+      "size": [
+        1024,
+        1024
+      ],
+      "decoded": true
+    },
+    {
+      "name": "CoffeeCart_01_props_metallic-CoffeeCart_01_props_roughness",
+      "size": [
+        1024,
+        1024
+      ],
+      "decoded": true
+    },
+    {
+      "name": "CoffeeCart_01_props_nor_gl",
+      "size": [
+        1024,
+        1024
+      ],
+      "decoded": true
+    }
+  ],
+  "uv_meshes": 3,
+  "bounds_m": [
+    [
+      -1.397074580192566,
+      -0.5157865881919861,
+      0.004307919647544622
+    ],
+    [
+      0.7705622315406799,
+      0.5575034618377686,
+      1.721980333328247
+    ]
+  ],
+  "geometry_fingerprint": "14178c79cf7d9f3f17f535ee7ab230f54485df18d138bc0ea2d0d195f031abd3",
+  "geometry_method": "world-space vertices normalized by largest axis; lexicographic sort; rounded to 5 decimals; little-endian float32 SHA256",
+  "rigs": 0,
+  "animation_clips": [],
+  "old_asset_exact_match": null,
+  "scale_status": "REVIEW_REQUIRED",
+  "normalized_glb": "14_Everyday_Objects/International/CoffeeCart_01/CoffeeCart_01.glb",
+  "normalized_sha256": "acd4ff7917494c8d9d75e23fdb25ec2d65811ce0f2e1b3aac35bce098b156490",
+  "roundtrip": "PASS",
+  "preview_path": "21_Preview_Renders/pilot/V20-PH-COFFEECART_01.png"
+}

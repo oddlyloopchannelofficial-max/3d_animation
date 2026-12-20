@@ -1,0 +1,58 @@
+{
+  "asset_id": "V20-MINT-INDIAN-AUTO-RICKSHAW",
+  "file_integrity": true,
+  "blender_import": true,
+  "technical_status": "TECHNICAL_PASS",
+  "preview_status": "RENDERED",
+  "muse_status": "MUSE_TEST_PENDING",
+  "vertices": 17717,
+  "triangles": 19616,
+  "mesh_count": 1,
+  "materials": 1,
+  "images": [
+    {
+      "name": "diffuse",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "normal",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "orm",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    }
+  ],
+  "uv_meshes": 1,
+  "bounds_m": [
+    [
+      -0.5758743286132812,
+      -0.9515677094459534,
+      -0.8819506168365479
+    ],
+    [
+      0.5766233205795288,
+      0.9515932202339172,
+      0.8837202787399292
+    ]
+  ],
+  "geometry_fingerprint": "ca4823e2ffedf25cd1c281d8b52e6b766e3afc39d844d9da2be45142c730c182",
+  "geometry_method": "world-space vertices normalized by largest axis; lexicographic sort; rounded to 5 decimals; little-endian float32 SHA256",
+  "rigs": 0,
+  "animation_clips": [],
+  "old_asset_exact_match": null,
+  "scale_status": "REVIEW_REQUIRED",
+  "preview_path": "21_Preview_Renders/pilot/V20-MINT-INDIAN-AUTO-RICKSHAW.png"
+}

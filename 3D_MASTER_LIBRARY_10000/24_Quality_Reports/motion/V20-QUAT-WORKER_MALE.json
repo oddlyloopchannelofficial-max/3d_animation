@@ -1,0 +1,58 @@
+{
+  "asset_id": "V20-QUAT-WORKER_MALE",
+  "status": "POSE_PLAYBACK_PASS_VISUAL_REVIEW_PENDING",
+  "clips": [
+    {
+      "action": "Idle_CharacterArmature",
+      "frame_range": [
+        0.0,
+        100.0
+      ],
+      "sample_count": 7,
+      "max_head_displacement_m": 0.1061923532821703,
+      "pose_changes": true
+    },
+    {
+      "action": "Run_Carry_CharacterArmature",
+      "frame_range": [
+        0.0,
+        21.0
+      ],
+      "sample_count": 7,
+      "max_head_displacement_m": 1.3416228191751856,
+      "pose_changes": true
+    },
+    {
+      "action": "Run_CharacterArmature",
+      "frame_range": [
+        0.0,
+        21.0
+      ],
+      "sample_count": 7,
+      "max_head_displacement_m": 1.5194515186534245,
+      "pose_changes": true
+    },
+    {
+      "action": "Walk_Carry_CharacterArmature",
+      "frame_range": [
+        0.0,
+        30.0
+      ],
+      "sample_count": 7,
+      "max_head_displacement_m": 1.0798257806211513,
+      "pose_changes": true
+    },
+    {
+      "action": "Walk_CharacterArmature",
+      "frame_range": [
+        0.0,
+        30.0
+      ],
+      "sample_count": 7,
+      "max_head_displacement_m": 1.1860415633919168,
+      "pose_changes": true
+    }
+  ],
+  "rig_count": 1,
+  "clip_count": 17
+}

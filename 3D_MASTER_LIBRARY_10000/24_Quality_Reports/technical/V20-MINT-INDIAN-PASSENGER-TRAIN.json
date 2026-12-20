@@ -1,0 +1,58 @@
+{
+  "asset_id": "V20-MINT-INDIAN-PASSENGER-TRAIN",
+  "file_integrity": true,
+  "blender_import": true,
+  "technical_status": "TECHNICAL_PASS",
+  "preview_status": "RENDERED",
+  "muse_status": "MUSE_TEST_PENDING",
+  "vertices": 22337,
+  "triangles": 19762,
+  "mesh_count": 1,
+  "materials": 1,
+  "images": [
+    {
+      "name": "diffuse",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "normal",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "orm",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    }
+  ],
+  "uv_meshes": 1,
+  "bounds_m": [
+    [
+      -0.13376304507255554,
+      -0.9543373584747314,
+      -0.2441578209400177
+    ],
+    [
+      0.13330551981925964,
+      0.9463564157485962,
+      0.24325644969940186
+    ]
+  ],
+  "geometry_fingerprint": "2475210935edbedef435cde1df66701cfc17468c2d01d6d1a0723a0a7951b0bb",
+  "geometry_method": "world-space vertices normalized by largest axis; lexicographic sort; rounded to 5 decimals; little-endian float32 SHA256",
+  "rigs": 0,
+  "animation_clips": [],
+  "old_asset_exact_match": null,
+  "scale_status": "REVIEW_REQUIRED",
+  "preview_path": "21_Preview_Renders/pilot/V20-MINT-INDIAN-PASSENGER-TRAIN.png"
+}

@@ -1,0 +1,58 @@
+{
+  "asset_id": "V20-MINT-CLAY-DIWALI-DIYA-LAMP",
+  "file_integrity": true,
+  "blender_import": true,
+  "technical_status": "TECHNICAL_PASS",
+  "preview_status": "RENDERED",
+  "muse_status": "MUSE_TEST_PENDING",
+  "vertices": 11121,
+  "triangles": 19034,
+  "mesh_count": 1,
+  "materials": 1,
+  "images": [
+    {
+      "name": "diffuse",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "normal",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "orm",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    }
+  ],
+  "uv_meshes": 1,
+  "bounds_m": [
+    [
+      -0.8262609243392944,
+      -0.9518738985061646,
+      -0.6518570184707642
+    ],
+    [
+      0.8245764970779419,
+      0.9489609003067017,
+      0.662636399269104
+    ]
+  ],
+  "geometry_fingerprint": "953a9f74d583aab785e7822a692455536c089ef9e586e40f5cbd07ef2bda195c",
+  "geometry_method": "world-space vertices normalized by largest axis; lexicographic sort; rounded to 5 decimals; little-endian float32 SHA256",
+  "rigs": 0,
+  "animation_clips": [],
+  "old_asset_exact_match": null,
+  "scale_status": "REVIEW_REQUIRED",
+  "preview_path": "21_Preview_Renders/pilot/V20-MINT-CLAY-DIWALI-DIYA-LAMP.png"
+}

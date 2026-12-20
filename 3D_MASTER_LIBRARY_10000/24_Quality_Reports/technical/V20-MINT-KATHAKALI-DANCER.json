@@ -1,0 +1,58 @@
+{
+  "asset_id": "V20-MINT-KATHAKALI-DANCER",
+  "file_integrity": true,
+  "blender_import": true,
+  "technical_status": "TECHNICAL_PASS",
+  "preview_status": "RENDERED",
+  "muse_status": "MUSE_TEST_PENDING",
+  "vertices": 18748,
+  "triangles": 19850,
+  "mesh_count": 1,
+  "materials": 1,
+  "images": [
+    {
+      "name": "diffuse",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "normal",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "orm",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    }
+  ],
+  "uv_meshes": 1,
+  "bounds_m": [
+    [
+      -0.822770893573761,
+      -0.8123441934585571,
+      -0.9492152333259583
+    ],
+    [
+      0.8224905133247375,
+      0.8154375553131104,
+      0.9450244307518005
+    ]
+  ],
+  "geometry_fingerprint": "0a3ef1f1617e3d3e2744e5cbe656ac34b1e3c4f00245125916517d1493ee0038",
+  "geometry_method": "world-space vertices normalized by largest axis; lexicographic sort; rounded to 5 decimals; little-endian float32 SHA256",
+  "rigs": 0,
+  "animation_clips": [],
+  "old_asset_exact_match": null,
+  "scale_status": "REVIEW_REQUIRED",
+  "preview_path": "21_Preview_Renders/pilot/V20-MINT-KATHAKALI-DANCER.png"
+}

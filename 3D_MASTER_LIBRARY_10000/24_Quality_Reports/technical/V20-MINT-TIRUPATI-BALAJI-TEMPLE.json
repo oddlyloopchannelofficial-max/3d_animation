@@ -1,0 +1,58 @@
+{
+  "asset_id": "V20-MINT-TIRUPATI-BALAJI-TEMPLE",
+  "file_integrity": true,
+  "blender_import": true,
+  "technical_status": "TECHNICAL_PASS",
+  "preview_status": "RENDERED",
+  "muse_status": "MUSE_TEST_PENDING",
+  "vertices": 18374,
+  "triangles": 18550,
+  "mesh_count": 1,
+  "materials": 1,
+  "images": [
+    {
+      "name": "diffuse",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "normal",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "orm",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    }
+  ],
+  "uv_meshes": 1,
+  "bounds_m": [
+    [
+      -0.9457886815071106,
+      -0.8237112164497375,
+      -0.44981974363327026
+    ],
+    [
+      0.9449998736381531,
+      0.8288885951042175,
+      0.4550926685333252
+    ]
+  ],
+  "geometry_fingerprint": "55c51d851b4defa22fdf7fb9fa6ae346de956fe7f7d61e144ba3b7bfd8eedce2",
+  "geometry_method": "world-space vertices normalized by largest axis; lexicographic sort; rounded to 5 decimals; little-endian float32 SHA256",
+  "rigs": 0,
+  "animation_clips": [],
+  "old_asset_exact_match": null,
+  "scale_status": "REVIEW_REQUIRED",
+  "preview_path": "21_Preview_Renders/pilot/V20-MINT-TIRUPATI-BALAJI-TEMPLE.png"
+}

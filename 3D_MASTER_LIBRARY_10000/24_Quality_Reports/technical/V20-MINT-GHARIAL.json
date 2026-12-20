@@ -1,0 +1,58 @@
+{
+  "asset_id": "V20-MINT-GHARIAL",
+  "file_integrity": true,
+  "blender_import": true,
+  "technical_status": "TECHNICAL_PASS",
+  "preview_status": "RENDERED",
+  "muse_status": "MUSE_TEST_PENDING",
+  "vertices": 13482,
+  "triangles": 19660,
+  "mesh_count": 1,
+  "materials": 1,
+  "images": [
+    {
+      "name": "diffuse",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "normal",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "orm",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    }
+  ],
+  "uv_meshes": 1,
+  "bounds_m": [
+    [
+      -0.9456389546394348,
+      -0.9500771164894104,
+      -0.4460514485836029
+    ],
+    [
+      0.9562584757804871,
+      0.9554621577262878,
+      0.44071128964424133
+    ]
+  ],
+  "geometry_fingerprint": "8629bce5797cafa131b7a37c908686e730e5b25b7c3d9e9eaeb5c2ae18ae1d87",
+  "geometry_method": "world-space vertices normalized by largest axis; lexicographic sort; rounded to 5 decimals; little-endian float32 SHA256",
+  "rigs": 0,
+  "animation_clips": [],
+  "old_asset_exact_match": null,
+  "scale_status": "REVIEW_REQUIRED",
+  "preview_path": "21_Preview_Renders/pilot/V20-MINT-GHARIAL.png"
+}

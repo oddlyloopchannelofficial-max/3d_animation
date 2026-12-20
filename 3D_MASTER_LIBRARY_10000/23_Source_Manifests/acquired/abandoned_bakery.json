@@ -1,0 +1,39 @@
+{
+  "asset_id": "V20-PH-ABANDONED_BAKERY",
+  "asset_name": "Abandoned Bakery",
+  "source": "Poly Haven",
+  "source_slug": "abandoned_bakery",
+  "category": "18_HDRI_Environments",
+  "classification": "International",
+  "classification_evidence": "General-use material/model or non-Indian location; no India claim.",
+  "license": "CC0-1.0",
+  "license_evidence": "https://polyhaven.com/license",
+  "api_terms": "https://github.com/Poly-Haven/Public-API/blob/master/ToS.md",
+  "commercial_use": true,
+  "modification": true,
+  "redistribution": true,
+  "attribution_required": false,
+  "original_asset_url": "https://polyhaven.com/a/abandoned_bakery",
+  "original_creator": "Sergej Majboroda",
+  "description": "Unclipped, free 16K HDRI of an abandoned bakery: high-contrast indoor lighting with strong window daylight, faint ceiling lamps, cold brick and concrete rubble.",
+  "source_version": "d81af70dd51ebb704af086506e0a9b92bb5d7b84",
+  "files": [
+    {
+      "path": "18_HDRI_Environments/International/abandoned_bakery/abandoned_bakery_1k.hdr",
+      "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/abandoned_bakery_1k.hdr",
+      "bytes": 1730263,
+      "sha256": "e4cbde5721d3d4d6d76de5444a430f3bfaaa08a48044ce30e7c50d8cd1200d5b",
+      "provider_md5": "9a835b2f0e7a42e2b98fefd19c4a3b9d"
+    }
+  ],
+  "quality_status": "DOWNLOADED",
+  "muse_status": "MUSE_TEST_PENDING",
+  "downloaded": true,
+  "download_manifest_url": "https://api.polyhaven.com/files/abandoned_bakery",
+  "storage_path": "18_HDRI_Environments/International/abandoned_bakery",
+  "entry_file": "abandoned_bakery_1k.hdr",
+  "file_format": "HDRI",
+  "file_size_bytes": 1730263,
+  "sha256": "70d110297887fca4f0e59e77f15b21414dcdcd8e056d6ac11f8136831dc48704",
+  "hash_type": "SHA-256 of sorted constituent SHA-256 strings"
+}

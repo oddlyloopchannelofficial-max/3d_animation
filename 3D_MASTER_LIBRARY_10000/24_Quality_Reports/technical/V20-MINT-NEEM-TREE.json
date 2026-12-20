@@ -1,0 +1,58 @@
+{
+  "asset_id": "V20-MINT-NEEM-TREE",
+  "file_integrity": true,
+  "blender_import": true,
+  "technical_status": "TECHNICAL_PASS",
+  "preview_status": "RENDERED",
+  "muse_status": "MUSE_TEST_PENDING",
+  "vertices": 19177,
+  "triangles": 19562,
+  "mesh_count": 1,
+  "materials": 1,
+  "images": [
+    {
+      "name": "diffuse",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "normal",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "orm",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    }
+  ],
+  "uv_meshes": 1,
+  "bounds_m": [
+    [
+      -0.9338330030441284,
+      -0.9286531805992126,
+      -0.9155706167221069
+    ],
+    [
+      0.934576153755188,
+      0.9267199635505676,
+      0.9039157629013062
+    ]
+  ],
+  "geometry_fingerprint": "b1a8de21fa2dc2b3111d307a4303d313c0dffd577afc0d3d94fa2ab80d4d6b63",
+  "geometry_method": "world-space vertices normalized by largest axis; lexicographic sort; rounded to 5 decimals; little-endian float32 SHA256",
+  "rigs": 0,
+  "animation_clips": [],
+  "old_asset_exact_match": null,
+  "scale_status": "REVIEW_REQUIRED",
+  "preview_path": "21_Preview_Renders/pilot/V20-MINT-NEEM-TREE.png"
+}

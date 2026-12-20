@@ -1,0 +1,61 @@
+{
+  "asset_id": "V20-PH-SCHOOLDESK_01",
+  "file_integrity": true,
+  "blender_import": true,
+  "technical_status": "TECHNICAL_PASS",
+  "preview_status": "RENDERED",
+  "muse_status": "MUSE_TEST_PENDING",
+  "vertices": 3206,
+  "triangles": 4162,
+  "mesh_count": 1,
+  "materials": 1,
+  "images": [
+    {
+      "name": "SchoolDesk_01_diff",
+      "size": [
+        1024,
+        1024
+      ],
+      "decoded": true
+    },
+    {
+      "name": "SchoolDesk_01_metallic-SchoolDesk_01_roughness",
+      "size": [
+        1024,
+        1024
+      ],
+      "decoded": true
+    },
+    {
+      "name": "SchoolDesk_01_nor_gl",
+      "size": [
+        1024,
+        1024
+      ],
+      "decoded": true
+    }
+  ],
+  "uv_meshes": 1,
+  "bounds_m": [
+    [
+      -0.35588786005973816,
+      -0.2683405578136444,
+      -0.00047916985931806266
+    ],
+    [
+      0.35588815808296204,
+      0.27762702107429504,
+      0.8821507096290588
+    ]
+  ],
+  "geometry_fingerprint": "f4ac1bbe427f378b80686fe92402eaf3d695973d3c8372addb00165ec936e19c",
+  "geometry_method": "world-space vertices normalized by largest axis; lexicographic sort; rounded to 5 decimals; little-endian float32 SHA256",
+  "rigs": 0,
+  "animation_clips": [],
+  "old_asset_exact_match": null,
+  "scale_status": "REVIEW_REQUIRED",
+  "normalized_glb": "13_Furniture/International/SchoolDesk_01/SchoolDesk_01.glb",
+  "normalized_sha256": "78e768e81f4e60d257d58f72eed7c92b3e9f38b326cab9d149842d56f52fcbba",
+  "roundtrip": "PASS",
+  "preview_path": "21_Preview_Renders/pilot/V20-PH-SCHOOLDESK_01.png"
+}

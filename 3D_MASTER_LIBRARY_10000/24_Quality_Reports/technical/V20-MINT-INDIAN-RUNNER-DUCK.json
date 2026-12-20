@@ -1,0 +1,58 @@
+{
+  "asset_id": "V20-MINT-INDIAN-RUNNER-DUCK",
+  "file_integrity": true,
+  "blender_import": true,
+  "technical_status": "TECHNICAL_PASS",
+  "preview_status": "RENDERED",
+  "muse_status": "MUSE_TEST_PENDING",
+  "vertices": 14383,
+  "triangles": 18920,
+  "mesh_count": 1,
+  "materials": 1,
+  "images": [
+    {
+      "name": "diffuse",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "normal",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "orm",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    }
+  ],
+  "uv_meshes": 1,
+  "bounds_m": [
+    [
+      -0.3894827961921692,
+      -0.8092067241668701,
+      -0.9492210149765015
+    ],
+    [
+      0.388308584690094,
+      0.7986958026885986,
+      0.9538270235061646
+    ]
+  ],
+  "geometry_fingerprint": "599ac76322e09a968be5618188080986008e0fc5477b8cc7a5cc3f2cf2f08c30",
+  "geometry_method": "world-space vertices normalized by largest axis; lexicographic sort; rounded to 5 decimals; little-endian float32 SHA256",
+  "rigs": 0,
+  "animation_clips": [],
+  "old_asset_exact_match": null,
+  "scale_status": "REVIEW_REQUIRED",
+  "preview_path": "21_Preview_Renders/pilot/V20-MINT-INDIAN-RUNNER-DUCK.png"
+}

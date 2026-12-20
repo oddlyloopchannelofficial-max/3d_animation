@@ -1,0 +1,58 @@
+{
+  "asset_id": "V20-MINT-WOMENS-COTTON-KURTI",
+  "file_integrity": true,
+  "blender_import": true,
+  "technical_status": "TECHNICAL_PASS",
+  "preview_status": "RENDERED",
+  "muse_status": "MUSE_TEST_PENDING",
+  "vertices": 12711,
+  "triangles": 19488,
+  "mesh_count": 1,
+  "materials": 1,
+  "images": [
+    {
+      "name": "diffuse",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "normal",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "orm",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    }
+  ],
+  "uv_meshes": 1,
+  "bounds_m": [
+    [
+      -0.5105493664741516,
+      -0.23507434129714966,
+      -0.9484162330627441
+    ],
+    [
+      0.5118705630302429,
+      0.23128974437713623,
+      0.9518569707870483
+    ]
+  ],
+  "geometry_fingerprint": "6d39ba622285f0870647cc74c83b1e728e1259b0b7af66fd6f56aebc86316696",
+  "geometry_method": "world-space vertices normalized by largest axis; lexicographic sort; rounded to 5 decimals; little-endian float32 SHA256",
+  "rigs": 0,
+  "animation_clips": [],
+  "old_asset_exact_match": null,
+  "scale_status": "REVIEW_REQUIRED",
+  "preview_path": "21_Preview_Renders/pilot/V20-MINT-WOMENS-COTTON-KURTI.png"
+}

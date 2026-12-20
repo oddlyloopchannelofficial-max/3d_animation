@@ -1,0 +1,58 @@
+{
+  "asset_id": "V20-MINT-INDIAN-VILLAGE-WOMAN",
+  "file_integrity": true,
+  "blender_import": true,
+  "technical_status": "TECHNICAL_PASS",
+  "preview_status": "RENDERED",
+  "muse_status": "MUSE_TEST_PENDING",
+  "vertices": 13530,
+  "triangles": 19524,
+  "mesh_count": 1,
+  "materials": 1,
+  "images": [
+    {
+      "name": "diffuse",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "normal",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "orm",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    }
+  ],
+  "uv_meshes": 1,
+  "bounds_m": [
+    [
+      -0.4054800271987915,
+      -0.2661643624305725,
+      -0.9385770559310913
+    ],
+    [
+      0.40302181243896484,
+      0.26145100593566895,
+      0.9508873224258423
+    ]
+  ],
+  "geometry_fingerprint": "54e9061948e639052067c5fea036dea6a1ab0d84c7f8cd4dc82c3d10e7bbd785",
+  "geometry_method": "world-space vertices normalized by largest axis; lexicographic sort; rounded to 5 decimals; little-endian float32 SHA256",
+  "rigs": 0,
+  "animation_clips": [],
+  "old_asset_exact_match": null,
+  "scale_status": "REVIEW_REQUIRED",
+  "preview_path": "21_Preview_Renders/pilot/V20-MINT-INDIAN-VILLAGE-WOMAN.png"
+}

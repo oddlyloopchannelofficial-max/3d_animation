@@ -1,0 +1,58 @@
+{
+  "asset_id": "V20-MINT-GOLDEN-TEMPLE",
+  "file_integrity": true,
+  "blender_import": true,
+  "technical_status": "TECHNICAL_PASS",
+  "preview_status": "RENDERED",
+  "muse_status": "MUSE_TEST_PENDING",
+  "vertices": 21374,
+  "triangles": 18974,
+  "mesh_count": 1,
+  "materials": 1,
+  "images": [
+    {
+      "name": "diffuse",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "normal",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "orm",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    }
+  ],
+  "uv_meshes": 1,
+  "bounds_m": [
+    [
+      -0.8787655830383301,
+      -0.9594235420227051,
+      -0.7554012537002563
+    ],
+    [
+      0.87736976146698,
+      0.9423738718032837,
+      0.8249573707580566
+    ]
+  ],
+  "geometry_fingerprint": "66ca50735b943cd1326f616a7791e6d5c06f86df4b3f99b0c2dcee531d06c231",
+  "geometry_method": "world-space vertices normalized by largest axis; lexicographic sort; rounded to 5 decimals; little-endian float32 SHA256",
+  "rigs": 0,
+  "animation_clips": [],
+  "old_asset_exact_match": null,
+  "scale_status": "REVIEW_REQUIRED",
+  "preview_path": "21_Preview_Renders/pilot/V20-MINT-GOLDEN-TEMPLE.png"
+}

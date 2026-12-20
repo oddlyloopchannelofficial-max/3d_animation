@@ -1,0 +1,67 @@
+{
+  "asset_id": "V20-PH-SCHOOLDESK_01",
+  "asset_name": "School Desk 01",
+  "source": "Poly Haven",
+  "source_slug": "SchoolDesk_01",
+  "category": "13_Furniture",
+  "classification": "International",
+  "classification_evidence": "General-use material/model or non-Indian location; no India claim.",
+  "license": "CC0-1.0",
+  "license_evidence": "https://polyhaven.com/license",
+  "api_terms": "https://github.com/Poly-Haven/Public-API/blob/master/ToS.md",
+  "commercial_use": true,
+  "modification": true,
+  "redistribution": true,
+  "attribution_required": false,
+  "original_asset_url": "https://polyhaven.com/a/SchoolDesk_01",
+  "original_creator": "Ethan Place",
+  "description": "Free 4K model of a classic single-seat school desk with a wood top, gray metal storage shelf and adjustable tubular metal legs with worn finish.",
+  "source_version": "6de377a9a619e91fff0b2b89a601e99e408b29a0",
+  "files": [
+    {
+      "path": "13_Furniture/International/SchoolDesk_01/SchoolDesk_01_1k.gltf",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/SchoolDesk_01/SchoolDesk_01_1k.gltf",
+      "bytes": 2686,
+      "sha256": "9d840b58a9e66ce9dc3d8d5396fb97cf954b12dc27adaf41b8cc78ae1a6404eb",
+      "provider_md5": "f327b010a117ab6af3dec7538cdf23ee"
+    },
+    {
+      "path": "13_Furniture/International/SchoolDesk_01/textures/SchoolDesk_01_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/SchoolDesk_01/SchoolDesk_01_diff_1k.jpg",
+      "bytes": 71566,
+      "sha256": "4fed6d98265c6be27b9e6c9b010a5bba55a9aca4edfcc3fae9a12309ca6a5b94",
+      "provider_md5": "f6be3e2428c88c86c1a328798b592e5e"
+    },
+    {
+      "path": "13_Furniture/International/SchoolDesk_01/textures/SchoolDesk_01_nor_gl_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/SchoolDesk_01/SchoolDesk_01_nor_gl_1k.jpg",
+      "bytes": 85765,
+      "sha256": "64de8791fec46894945136190504127d194c1fc8d999e15c639dc94d053581be",
+      "provider_md5": "b79a0c557ecea2c7d79433ac70547a43"
+    },
+    {
+      "path": "13_Furniture/International/SchoolDesk_01/textures/SchoolDesk_01_arm_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/SchoolDesk_01/SchoolDesk_01_arm_1k.jpg",
+      "bytes": 134042,
+      "sha256": "ee1e2ea17ca21471b8a4822400ddc6bd3a4d441822a7eb429bef8cb1ab6dd43d",
+      "provider_md5": "34b3a4444d2a2b0266e3bf3a6dfc9b2c"
+    },
+    {
+      "path": "13_Furniture/International/SchoolDesk_01/SchoolDesk_01.bin",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/SchoolDesk_01/SchoolDesk_01.bin",
+      "bytes": 127564,
+      "sha256": "80d0ece097fde9b1efe15a9babfb6bb1573d228bab6e02e3806cb5eca39c2c0c",
+      "provider_md5": "af08b1337236d6b951ea9805032abd32"
+    }
+  ],
+  "quality_status": "DOWNLOADED",
+  "muse_status": "MUSE_TEST_PENDING",
+  "downloaded": true,
+  "download_manifest_url": "https://api.polyhaven.com/files/SchoolDesk_01",
+  "storage_path": "13_Furniture/International/SchoolDesk_01",
+  "entry_file": "SchoolDesk_01_1k.gltf",
+  "file_format": "glTF+BIN+textures",
+  "file_size_bytes": 421623,
+  "sha256": "4acf57ed1c101a9bd6b60cad05124188a7568557f67906602daa9b5bfcca6322",
+  "hash_type": "SHA-256 of sorted constituent SHA-256 strings"
+}

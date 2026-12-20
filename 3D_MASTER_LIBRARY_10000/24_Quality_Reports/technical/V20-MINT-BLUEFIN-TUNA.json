@@ -1,0 +1,58 @@
+{
+  "asset_id": "V20-MINT-BLUEFIN-TUNA",
+  "file_integrity": true,
+  "blender_import": true,
+  "technical_status": "TECHNICAL_PASS",
+  "preview_status": "RENDERED",
+  "muse_status": "MUSE_TEST_PENDING",
+  "vertices": 15353,
+  "triangles": 19466,
+  "mesh_count": 1,
+  "materials": 1,
+  "images": [
+    {
+      "name": "diffuse",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "normal",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "orm",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    }
+  ],
+  "uv_meshes": 1,
+  "bounds_m": [
+    [
+      -0.2116898000240326,
+      -0.9515286684036255,
+      -0.3780005872249603
+    ],
+    [
+      0.21102458238601685,
+      0.9457355737686157,
+      0.38570937514305115
+    ]
+  ],
+  "geometry_fingerprint": "da49e417e0d66b1c1b758f4934ea847abb3fc17c8652f1e17b72244ffa6b2ab4",
+  "geometry_method": "world-space vertices normalized by largest axis; lexicographic sort; rounded to 5 decimals; little-endian float32 SHA256",
+  "rigs": 0,
+  "animation_clips": [],
+  "old_asset_exact_match": null,
+  "scale_status": "REVIEW_REQUIRED",
+  "preview_path": "21_Preview_Renders/pilot/V20-MINT-BLUEFIN-TUNA.png"
+}

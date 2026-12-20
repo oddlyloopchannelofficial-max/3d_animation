@@ -1,0 +1,58 @@
+{
+  "asset_id": "V20-MINT-GRANITE-CLIFF-ROCK",
+  "file_integrity": true,
+  "blender_import": true,
+  "technical_status": "TECHNICAL_PASS",
+  "preview_status": "RENDERED",
+  "muse_status": "MUSE_TEST_PENDING",
+  "vertices": 15702,
+  "triangles": 19614,
+  "mesh_count": 1,
+  "materials": 1,
+  "images": [
+    {
+      "name": "diffuse",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "normal",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "orm",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    }
+  ],
+  "uv_meshes": 1,
+  "bounds_m": [
+    [
+      -0.6527085304260254,
+      -0.6640186309814453,
+      -0.9611507654190063
+    ],
+    [
+      0.6504502296447754,
+      0.6596342325210571,
+      0.9520955085754395
+    ]
+  ],
+  "geometry_fingerprint": "63d8d68fc63b68bbccf3aa47ba84dd17c3160d09e9bdde3afbc8c752c2f4b0b9",
+  "geometry_method": "world-space vertices normalized by largest axis; lexicographic sort; rounded to 5 decimals; little-endian float32 SHA256",
+  "rigs": 0,
+  "animation_clips": [],
+  "old_asset_exact_match": null,
+  "scale_status": "REVIEW_REQUIRED",
+  "preview_path": "21_Preview_Renders/pilot/V20-MINT-GRANITE-CLIFF-ROCK.png"
+}

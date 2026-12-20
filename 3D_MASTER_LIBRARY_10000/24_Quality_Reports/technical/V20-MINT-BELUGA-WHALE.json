@@ -1,0 +1,58 @@
+{
+  "asset_id": "V20-MINT-BELUGA-WHALE",
+  "file_integrity": true,
+  "blender_import": true,
+  "technical_status": "TECHNICAL_PASS",
+  "preview_status": "RENDERED",
+  "muse_status": "MUSE_TEST_PENDING",
+  "vertices": 11359,
+  "triangles": 19018,
+  "mesh_count": 1,
+  "materials": 1,
+  "images": [
+    {
+      "name": "diffuse",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "normal",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "orm",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    }
+  ],
+  "uv_meshes": 1,
+  "bounds_m": [
+    [
+      -0.7622314691543579,
+      -0.9493064880371094,
+      -0.8569691181182861
+    ],
+    [
+      0.7595940828323364,
+      0.9481114149093628,
+      0.8598871231079102
+    ]
+  ],
+  "geometry_fingerprint": "f0d7da97eef8ce1e042b212b4a8bbb1c36b2b706211095cb02461af4740d1515",
+  "geometry_method": "world-space vertices normalized by largest axis; lexicographic sort; rounded to 5 decimals; little-endian float32 SHA256",
+  "rigs": 0,
+  "animation_clips": [],
+  "old_asset_exact_match": null,
+  "scale_status": "REVIEW_REQUIRED",
+  "preview_path": "21_Preview_Renders/pilot/V20-MINT-BELUGA-WHALE.png"
+}

@@ -1,0 +1,58 @@
+{
+  "asset_id": "V20-MINT-ZEBU-CATTLE",
+  "file_integrity": true,
+  "blender_import": true,
+  "technical_status": "TECHNICAL_PASS",
+  "preview_status": "RENDERED",
+  "muse_status": "MUSE_TEST_PENDING",
+  "vertices": 12746,
+  "triangles": 19082,
+  "mesh_count": 1,
+  "materials": 1,
+  "images": [
+    {
+      "name": "diffuse",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "normal",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "orm",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    }
+  ],
+  "uv_meshes": 1,
+  "bounds_m": [
+    [
+      -0.3445947766304016,
+      -0.9546338319778442,
+      -0.8058459758758545
+    ],
+    [
+      0.34393584728240967,
+      0.9491652250289917,
+      0.7961839437484741
+    ]
+  ],
+  "geometry_fingerprint": "29746f79390ee1f300e080f81257496f0bffd8b949094c62ad4b601a354b769b",
+  "geometry_method": "world-space vertices normalized by largest axis; lexicographic sort; rounded to 5 decimals; little-endian float32 SHA256",
+  "rigs": 0,
+  "animation_clips": [],
+  "old_asset_exact_match": null,
+  "scale_status": "REVIEW_REQUIRED",
+  "preview_path": "21_Preview_Renders/pilot/V20-MINT-ZEBU-CATTLE.png"
+}

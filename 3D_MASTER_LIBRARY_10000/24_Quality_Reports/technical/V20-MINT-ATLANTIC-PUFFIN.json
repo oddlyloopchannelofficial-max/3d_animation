@@ -1,0 +1,58 @@
+{
+  "asset_id": "V20-MINT-ATLANTIC-PUFFIN",
+  "file_integrity": true,
+  "blender_import": true,
+  "technical_status": "TECHNICAL_PASS",
+  "preview_status": "RENDERED",
+  "muse_status": "MUSE_TEST_PENDING",
+  "vertices": 12513,
+  "triangles": 19746,
+  "mesh_count": 1,
+  "materials": 1,
+  "images": [
+    {
+      "name": "diffuse",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "normal",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "orm",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    }
+  ],
+  "uv_meshes": 1,
+  "bounds_m": [
+    [
+      -0.4803890585899353,
+      -0.9395073652267456,
+      -0.9299441576004028
+    ],
+    [
+      0.4805678725242615,
+      0.9560637474060059,
+      0.9349167346954346
+    ]
+  ],
+  "geometry_fingerprint": "6a738e56c2442a19ba76c249ae639e9a559d10d039eda3e71482e3c4802cdec7",
+  "geometry_method": "world-space vertices normalized by largest axis; lexicographic sort; rounded to 5 decimals; little-endian float32 SHA256",
+  "rigs": 0,
+  "animation_clips": [],
+  "old_asset_exact_match": null,
+  "scale_status": "REVIEW_REQUIRED",
+  "preview_path": "21_Preview_Renders/pilot/V20-MINT-ATLANTIC-PUFFIN.png"
+}

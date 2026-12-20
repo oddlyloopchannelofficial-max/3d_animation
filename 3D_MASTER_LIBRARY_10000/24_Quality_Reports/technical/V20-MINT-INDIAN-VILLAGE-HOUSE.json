@@ -1,0 +1,58 @@
+{
+  "asset_id": "V20-MINT-INDIAN-VILLAGE-HOUSE",
+  "file_integrity": true,
+  "blender_import": true,
+  "technical_status": "TECHNICAL_PASS",
+  "preview_status": "RENDERED",
+  "muse_status": "MUSE_TEST_PENDING",
+  "vertices": 20659,
+  "triangles": 19620,
+  "mesh_count": 1,
+  "materials": 1,
+  "images": [
+    {
+      "name": "diffuse",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "normal",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "orm",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    }
+  ],
+  "uv_meshes": 1,
+  "bounds_m": [
+    [
+      -0.8923239707946777,
+      -0.9615223407745361,
+      -0.654784619808197
+    ],
+    [
+      0.8913496732711792,
+      0.963544487953186,
+      0.65562504529953
+    ]
+  ],
+  "geometry_fingerprint": "5f235c9bc05d207d9f21c9cb0e7d721dfc926737ffe745fa879a2e11d3468aa7",
+  "geometry_method": "world-space vertices normalized by largest axis; lexicographic sort; rounded to 5 decimals; little-endian float32 SHA256",
+  "rigs": 0,
+  "animation_clips": [],
+  "old_asset_exact_match": null,
+  "scale_status": "REVIEW_REQUIRED",
+  "preview_path": "21_Preview_Renders/pilot/V20-MINT-INDIAN-VILLAGE-HOUSE.png"
+}

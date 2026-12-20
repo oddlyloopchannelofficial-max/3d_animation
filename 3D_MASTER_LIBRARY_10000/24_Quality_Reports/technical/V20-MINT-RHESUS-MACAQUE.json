@@ -1,0 +1,58 @@
+{
+  "asset_id": "V20-MINT-RHESUS-MACAQUE",
+  "file_integrity": true,
+  "blender_import": true,
+  "technical_status": "TECHNICAL_PASS",
+  "preview_status": "RENDERED",
+  "muse_status": "MUSE_TEST_PENDING",
+  "vertices": 14388,
+  "triangles": 19806,
+  "mesh_count": 1,
+  "materials": 1,
+  "images": [
+    {
+      "name": "diffuse",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "normal",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "orm",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    }
+  ],
+  "uv_meshes": 1,
+  "bounds_m": [
+    [
+      -0.5512179136276245,
+      -0.88364177942276,
+      -0.9490782022476196
+    ],
+    [
+      0.5569329261779785,
+      0.8838953375816345,
+      0.9489922523498535
+    ]
+  ],
+  "geometry_fingerprint": "b1d59189733b3b56d67542cfb552ee5bb42e66a0f6a9b98f93abbb384939a23a",
+  "geometry_method": "world-space vertices normalized by largest axis; lexicographic sort; rounded to 5 decimals; little-endian float32 SHA256",
+  "rigs": 0,
+  "animation_clips": [],
+  "old_asset_exact_match": null,
+  "scale_status": "REVIEW_REQUIRED",
+  "preview_path": "21_Preview_Renders/pilot/V20-MINT-RHESUS-MACAQUE.png"
+}

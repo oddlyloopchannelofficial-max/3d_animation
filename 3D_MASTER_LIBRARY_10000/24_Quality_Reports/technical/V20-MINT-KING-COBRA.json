@@ -1,0 +1,58 @@
+{
+  "asset_id": "V20-MINT-KING-COBRA",
+  "file_integrity": true,
+  "blender_import": true,
+  "technical_status": "TECHNICAL_PASS",
+  "preview_status": "RENDERED",
+  "muse_status": "MUSE_TEST_PENDING",
+  "vertices": 12086,
+  "triangles": 19600,
+  "mesh_count": 1,
+  "materials": 1,
+  "images": [
+    {
+      "name": "diffuse",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "normal",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    },
+    {
+      "name": "orm",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded": true
+    }
+  ],
+  "uv_meshes": 1,
+  "bounds_m": [
+    [
+      -0.8102844953536987,
+      -0.9632531404495239,
+      -0.8740012645721436
+    ],
+    [
+      0.8121522665023804,
+      0.9505510330200195,
+      0.8712171316146851
+    ]
+  ],
+  "geometry_fingerprint": "5f4995354c68578ebdd6c809d4f4fac1ebecc81697a10a8f391b9bee26a9b57f",
+  "geometry_method": "world-space vertices normalized by largest axis; lexicographic sort; rounded to 5 decimals; little-endian float32 SHA256",
+  "rigs": 0,
+  "animation_clips": [],
+  "old_asset_exact_match": null,
+  "scale_status": "REVIEW_REQUIRED",
+  "preview_path": "21_Preview_Renders/pilot/V20-MINT-KING-COBRA.png"
+}
