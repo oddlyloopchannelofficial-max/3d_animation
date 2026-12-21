@@ -1,0 +1,119 @@
+{
+  "staging": {
+    "available": 3632058368,
+    "peak_estimate": 158523904,
+    "original_sizes": {
+      "bread-roll": 2215592,
+      "bowl-of-tomato-soup": 1194656,
+      "brown-chicken-egg": 1177636,
+      "butter-stick": 953788,
+      "butter-croissant": 1690904
+    }
+  },
+  "candidate_review": {
+    "scene": "International kitchen ingredients and baked goods",
+    "omit": [],
+    "refs": []
+  },
+  "catalog": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/catalog.json",
+  "catalog_sha256": "45e4af15bede7713cbb137a92f662bd89a8cd03af2746068dcaafd7abe909a55",
+  "license_sha256": "c4153609b71ed09ed2d813b7d842375f86e5e3b9644f03d63b91f837d401fa2c",
+  "previous_master": "2abc3b184a665bb09e4494c7e7bf89f03abfc3d0",
+  "receipts": [
+    {
+      "sha": "9519c069bfb3215898cc813c40f0c1685d662b35",
+      "repo": "oddlyloopchannelofficial-max/muse-3d-objects",
+      "entries": [
+        {
+          "path": "Delivery/V25/V31-MINT-BOWL-OF-TOMATO-SOUP.glb.gz",
+          "sha": "7ca1f24c51d9ef2ee6c212c6d987c5e00e0e8b57",
+          "verified": true,
+          "source": "https://mint.gg/free-3d-models/bowl-of-tomato-soup",
+          "license": "CC0-1.0",
+          "evidence": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/README.md#license",
+          "packed_sha256": "7b2de9582ef7ecfd7242ebfd6cc5db52ab6caacca09d76051bf02bb50837d061",
+          "slug": "bowl-of-tomato-soup",
+          "sha256": "9f5bfbc246e99ca535b862102eb18bf3ee3a0ab3ae02be9e60e1a9de7bca95fc",
+          "ref": null,
+          "url": "https://mint.gg/free-3d-models/bowl-of-tomato-soup",
+          "download": "https://cdn.mint.gg/owned-artifacts/d159d28dca2ecc02d6a8c0e7a42b285854295f59e92340154414ef772bb8daad",
+          "name": "Bowl of Tomato Soup",
+          "geometry": "8c11d1e3a6e2478d5d05f0652f0edbab1c0e0450821ab2ff1510b65d869927ef",
+          "scene": "International kitchen ingredients and baked goods"
+        },
+        {
+          "path": "Delivery/V25/V31-MINT-BREAD-ROLL.glb.gz",
+          "sha": "45d5fa0af2b1e8597dcd7e56a3643a2d8fd63bfc",
+          "verified": true,
+          "source": "https://mint.gg/free-3d-models/bread-roll",
+          "license": "CC0-1.0",
+          "evidence": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/README.md#license",
+          "packed_sha256": "02d0eb35a22110cc742d06448dc3516e2606dcfb7abb7469366ad5c430826622",
+          "slug": "bread-roll",
+          "sha256": "e9452b65866a29b58242d509fb2e20851862afd82b46b283977b19ee763cea21",
+          "ref": null,
+          "url": "https://mint.gg/free-3d-models/bread-roll",
+          "download": "https://cdn.mint.gg/owned-artifacts/d7139714f1be209e8497b2aba05dc6337d5cb44ef785e06b221b38bb67330c2a",
+          "name": "Bread Roll",
+          "geometry": "3473f0ab6c3b7c17bdf771c7d019681ea618df017b87811751c1df2cffb614b0",
+          "scene": "International kitchen ingredients and baked goods"
+        },
+        {
+          "path": "Delivery/V25/V31-MINT-BROWN-CHICKEN-EGG.glb.gz",
+          "sha": "7b22abb7a42f94c01346984fef14a0b997651281",
+          "verified": true,
+          "source": "https://mint.gg/free-3d-models/brown-chicken-egg",
+          "license": "CC0-1.0",
+          "evidence": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/README.md#license",
+          "packed_sha256": "5e77844d04b6a43ec68d2b31075fd70fdf1a8598d7f953876c9faa46303b7d29",
+          "slug": "brown-chicken-egg",
+          "sha256": "d946ee1a84130257fccad0eba85e3ed1668bf37425b36b0ca7009349ecc87c29",
+          "ref": null,
+          "url": "https://mint.gg/free-3d-models/brown-chicken-egg",
+          "download": "https://cdn.mint.gg/owned-artifacts/d2e91c5ae29d01ea8bc59a32633cbfad6f1abb85d6f239c7dd890c2c2389e026",
+          "name": "Brown Chicken Egg",
+          "geometry": "f2a25ced4b16ab3a0dd60339f8e101a4042b01a796bcc6d09ed2540d35bd7d09",
+          "scene": "International kitchen ingredients and baked goods"
+        },
+        {
+          "path": "Delivery/V25/V31-MINT-BUTTER-CROISSANT.glb.gz",
+          "sha": "7bc16f4273da4c730f8fdabf7f5ccd834d40795d",
+          "verified": true,
+          "source": "https://mint.gg/free-3d-models/butter-croissant",
+          "license": "CC0-1.0",
+          "evidence": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/README.md#license",
+          "packed_sha256": "ab41337f490a111bad95c386622c8d8cc35c4c2fd18d559a569cc5610e936d27",
+          "slug": "butter-croissant",
+          "sha256": "633d7d511a4c2360e54bc0171b5b44faeaba480098650e945bfd27ae53b620a6",
+          "ref": null,
+          "url": "https://mint.gg/free-3d-models/butter-croissant",
+          "download": "https://cdn.mint.gg/owned-artifacts/9d86e747cb3f55572a8a9b9bad9b36031288666af0e14518eee9533f6ce22123",
+          "name": "Butter Croissant",
+          "geometry": "50345cc93ca418f0f84d50c7ce7c693474e3fa3a96393d4b0bf6991a08ef0edb",
+          "scene": "International kitchen ingredients and baked goods"
+        },
+        {
+          "path": "Delivery/V25/V31-MINT-BUTTER-STICK.glb.gz",
+          "sha": "4bb688b357ad4d2d840f1114b951dfa4f1444304",
+          "verified": true,
+          "source": "https://mint.gg/free-3d-models/butter-stick",
+          "license": "CC0-1.0",
+          "evidence": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/README.md#license",
+          "packed_sha256": "c9ed0da4de240d3442ef3def617367c4cde3d6361d374ad9d3881665d9c6ab31",
+          "slug": "butter-stick",
+          "sha256": "4c4e8f4a0a0ec424972fbc712004c47b86d75765fd3a3f6bfbb99d92fbcacab5",
+          "ref": null,
+          "url": "https://mint.gg/free-3d-models/butter-stick",
+          "download": "https://cdn.mint.gg/owned-artifacts/a1687c5bf81d2d47cb43ef2355dda206720e83ed00dcac4f4095ce24e55b1aa1",
+          "name": "Butter Stick",
+          "geometry": "17fffde8f336b9f0975e1c88866976ae06e038a67d9c0b7a4007b420e4301ad4",
+          "scene": "International kitchen ingredients and baked goods"
+        }
+      ]
+    }
+  ],
+  "original_bytes": 7232576,
+  "packed_bytes": 5808296,
+  "excluded": {},
+  "verification": "Remote Git checkout, blob ID, gzip CRC and catalog byte count and original SHA256, normalized vertices compared against available fingerprints. Blender mesh and image checks. Single view screened."
+}
