@@ -1,0 +1,55 @@
+{
+  "staging": {
+    "available": 3331661824,
+    "peak_estimate": 1006632960
+  },
+  "candidate_review": {
+    "refs": [],
+    "omit": [],
+    "contexts": {
+      "0": "British Museum sandstone Ganesha from Uttar Pradesh, India, circa 750. Creator cites museum object 246697"
+    }
+  },
+  "previous_master": "64b7788284a9bf7e895b91777a19b9c95314ed28",
+  "receipts": [
+    {
+      "sha": "3f2660dd96e28897f9009051c1e8adff31d4492e",
+      "repo": "oddlyloopchannelofficial-max/muse-3d-objects",
+      "entries": [
+        {
+          "path": "Delivery/V25/V32-SK-408AC4696CDF4A4D9AEC6257F568872B.glb.gz",
+          "sha": "a911638738824333bce7ddbac6143d727b58f136",
+          "verified": true,
+          "source": "https://sketchfab.com/3d-models/none-408ac4696cdf4a4d9aec6257f568872b",
+          "license": "CC-BY-4.0",
+          "evidence": "https://sketchfab.com/3d-models/none-408ac4696cdf4a4d9aec6257f568872b",
+          "packed_sha256": "0a9615f893aac6fefd67fee26a5ae079108fab591b50eb1dff9e18501530f436",
+          "slug": "0",
+          "sha256": "9a2a752325ac54e24b9e8ac321ad29ba195e0e2716cee400bf5720ad90df75d2",
+          "ref": "https://sketchfab.com/3d-models/dancing-ganesha-brit-mus-north-india-408ac4696cdf4a4d9aec6257f568872b",
+          "url": "https://sketchfab.com/3d-models/none-408ac4696cdf4a4d9aec6257f568872b",
+          "download": "https://images.artheonmuseum.org/ugc/sketchfab/408ac4696cdf4a4d9aec6257f568872b.glb",
+          "name": "Dancing Ganesha, Brit. Mus. / North India",
+          "geometry": "5c7cc81a8fa457911e97338ad0d276ac8262767acef16830ec3d3f8de8d153eb",
+          "scene": "British Museum sandstone Ganesha from Uttar Pradesh, India, circa 750. Creator cites museum object 246697",
+          "creator": "Thomas Flynn (https://sketchfab.com/nebulousflynn)",
+          "credit": "Dancing Ganesha, Brit. Mus. / North India by Thomas Flynn (https://sketchfab.com/nebulousflynn) — https://sketchfab.com/3d-models/dancing-ganesha-brit-mus-north-india-408ac4696cdf4a4d9aec6257f568872b — CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ — ArtHéon GLB preserved unchanged. Preview rendered in Blender. Retain this attribution on redistribution.",
+          "license_record": {
+            "uid": "322a749bcfa841b29dff1e8a1bb74b0b",
+            "label": "CC Attribution"
+          },
+          "provider_metadata": {
+            "author": "Thomas Flynn (https://sketchfab.com/nebulousflynn)",
+            "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+            "source": "https://sketchfab.com/3d-models/dancing-ganesha-brit-mus-north-india-408ac4696cdf4a4d9aec6257f568872b",
+            "title": "Dancing Ganesha, Brit. Mus. / North India"
+          }
+        }
+      ]
+    }
+  ],
+  "original_bytes": 18533988,
+  "packed_bytes": 13367566,
+  "excluded": {},
+  "verification": "Remote Git checkout, blob ID, gzip CRC and catalog byte count and original SHA256, normalized vertices compared against available fingerprints. Blender mesh and image checks. Single view screened."
+}
