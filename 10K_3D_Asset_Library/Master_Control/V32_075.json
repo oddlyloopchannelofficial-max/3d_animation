@@ -1,0 +1,93 @@
+{
+  "staging": {
+    "available": 3276480512,
+    "peak_estimate": 1006632960
+  },
+  "candidate_review": {
+    "refs": [],
+    "omit": [],
+    "contexts": {
+      "2": "11th-century stone temple column base from Gujarat, western India. British Museum, provenance per creator",
+      "13": "11th-century Pala Vishnu from Bengal, India, Herbert F Johnson Museum of Art, Cornell University, per creator"
+    }
+  },
+  "previous_master": "52e312a99f1e6062e741d68f048a7197555483f5",
+  "receipts": [
+    {
+      "sha": "11888f35583a61ed8238d15a9965f3d2ca15fe34",
+      "repo": "oddlyloopchannelofficial-max/muse-3d-objects",
+      "entries": [
+        {
+          "path": "Delivery/V25/V32-SK-8D61F9C8A7B14AB893EDECAF835CE485.glb.gz",
+          "sha": "d8c11aa12ead8459d8a1fa79c3fab44978a4315d",
+          "verified": true,
+          "source": "https://sketchfab.com/3d-models/none-8d61f9c8a7b14ab893edecaf835ce485",
+          "license": "CC-BY-4.0",
+          "evidence": "https://sketchfab.com/3d-models/none-8d61f9c8a7b14ab893edecaf835ce485",
+          "packed_sha256": "c5c33473ffed39109f32ce32aa1bad413ecbf851f190a77daf144e53fd44b96f",
+          "slug": "13",
+          "sha256": "9a2e31b106256e372a62951678fc54dc294edd1f251f90371c294ae701d1543e",
+          "ref": "https://sketchfab.com/3d-models/statue-of-vishnu-art2907-8d61f9c8a7b14ab893edecaf835ce485",
+          "url": "https://sketchfab.com/3d-models/none-8d61f9c8a7b14ab893edecaf835ce485",
+          "download": "https://images.artheonmuseum.org/ugc/sketchfab/8d61f9c8a7b14ab893edecaf835ce485.glb",
+          "name": "Statue of Vishnu - Art2907",
+          "geometry": "507c5fc279d609570c920e176bc4e9999f5dd4f43d96c4955e01850197610704",
+          "scene": "11th-century Pala Vishnu from Bengal, India, Herbert F Johnson Museum of Art, Cornell University, per creator",
+          "creator": "TerryVallery (https://sketchfab.com/TerryVallery)",
+          "credit": "Statue of Vishnu - Art2907 by TerryVallery (https://sketchfab.com/TerryVallery) — https://sketchfab.com/3d-models/statue-of-vishnu-art2907-8d61f9c8a7b14ab893edecaf835ce485 — CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ — ArtHéon GLB preserved unchanged. Preview rendered in Blender. Retain this attribution on redistribution.",
+          "license_record": {
+            "uid": "322a749bcfa841b29dff1e8a1bb74b0b",
+            "label": "CC Attribution"
+          },
+          "provider_metadata": {
+            "author": "TerryVallery (https://sketchfab.com/TerryVallery)",
+            "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+            "source": "https://sketchfab.com/3d-models/statue-of-vishnu-art2907-8d61f9c8a7b14ab893edecaf835ce485",
+            "title": "Statue of Vishnu - Art2907"
+          }
+        },
+        {
+          "path": "Delivery/V25/V32-SK-937A401D910B43F99D906C37661AC42F.glb.gz",
+          "sha": "3ebf21604d388d8c841a16daa1f50f447719de1a",
+          "verified": true,
+          "source": "https://sketchfab.com/3d-models/none-937a401d910b43f99d906c37661ac42f",
+          "license": "CC-BY-4.0",
+          "evidence": "https://sketchfab.com/3d-models/none-937a401d910b43f99d906c37661ac42f",
+          "packed_sha256": "bdf20b666d6104530772c9c7ff36de3107228a2edc88251c8fdbb32a98bc4bb2",
+          "slug": "2",
+          "sha256": "1aa3dc792d4e5fe3c6b1863cdf414aa41b140e3b016cc762501ed82aaefd1d36",
+          "ref": "https://sketchfab.com/3d-models/column-base-gujurat-western-india-937a401d910b43f99d906c37661ac42f",
+          "url": "https://sketchfab.com/3d-models/none-937a401d910b43f99d906c37661ac42f",
+          "download": "https://images.artheonmuseum.org/ugc/sketchfab/937a401d910b43f99d906c37661ac42f.glb",
+          "name": "Column base, Gujurat, Western India",
+          "geometry": "5b2b0430c73b0d50c55a13ca4a670d4c884f2031cadaa89e5c3059f3fe97c75f",
+          "scene": "11th-century stone temple column base from Gujarat, western India. British Museum, provenance per creator",
+          "creator": "Thomas Flynn (https://sketchfab.com/nebulousflynn)",
+          "credit": "Column base, Gujurat, Western India by Thomas Flynn (https://sketchfab.com/nebulousflynn) — https://sketchfab.com/3d-models/column-base-gujurat-western-india-937a401d910b43f99d906c37661ac42f — CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ — ArtHéon GLB preserved unchanged. Preview rendered in Blender. Retain this attribution on redistribution.",
+          "license_record": {
+            "uid": "322a749bcfa841b29dff1e8a1bb74b0b",
+            "label": "CC Attribution"
+          },
+          "provider_metadata": {
+            "author": "Thomas Flynn (https://sketchfab.com/nebulousflynn)",
+            "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+            "source": "https://sketchfab.com/3d-models/column-base-gujurat-western-india-937a401d910b43f99d906c37661ac42f",
+            "title": "Column base, Gujurat, Western India"
+          }
+        }
+      ]
+    }
+  ],
+  "original_bytes": 9326512,
+  "packed_bytes": 7662384,
+  "excluded": {
+    "22": {
+      "source": "https://sketchfab.com/3d-models/none-294bbedb343144f2bf59497a8db049fd",
+      "download": "https://images.artheonmuseum.org/ugc/sketchfab/294bbedb343144f2bf59497a8db049fd.glb",
+      "sha256": "b4d059e4b5f780b6c049f81b1bdef80c92e14e0f119245e5650aeb08e886647b",
+      "reason": "Import, texture or tiny triangle hold",
+      "status": "excluded from count"
+    }
+  },
+  "verification": "Remote Git checkout, blob ID, gzip CRC and catalog byte count and original SHA256, normalized vertices compared against available fingerprints. Blender mesh and image checks. Single view screened."
+}
