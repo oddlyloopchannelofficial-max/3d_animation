@@ -1,0 +1,45 @@
+{
+  "previous_master": "fb6cddac4270bcbedb5d84a1d9906f0c72660777",
+  "receipts": [
+    {
+      "sha": "5fe2e2c176d267fce15fe31ec1c68a5bb4d59c5f",
+      "repo": "oddlyloopchannelofficial-max/muse-3d-objects",
+      "entries": [
+        {
+          "path": "Delivery/V25/V27-MIA-95313632.stl.gz",
+          "sha": "3ecf6d44aa16ed99c952d982b0a8e555b7b9be87",
+          "verified": true,
+          "source": "https://commons.wikimedia.org/?curid=95313632",
+          "model": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Ganesha%2C_10th_-_11th_C_CE_-_3D_model_by_Minneapolis_Institute_of_Art_-_Sketchfab.stl",
+            "sha256": "5758dab5acda32bd928b0920c4fdb79ffc6c2211a141760a7ea6f15c261412b4",
+            "published_sha1": "eb4cbf9168fc852c1296eaedf1b6584501b7ee3f",
+            "museum_model": "https://sketchfab.com/3d-models/ganesha-10th-11th-c-ce-375c670515684977b6ec05be115366ac"
+          },
+          "license": "CC0",
+          "accession": "2003.198",
+          "packed_sha256": "449317d4538c5371a6d3b9ccc21713b54c63d37c7f8757d27b2d9cb0630f6f42"
+        },
+        {
+          "path": "Delivery/V25/V27-MIA-95314739.stl.gz",
+          "sha": "9a94f65f5db1e401b07f8c3e4edac0ec4d33e053",
+          "verified": true,
+          "source": "https://commons.wikimedia.org/?curid=95314739",
+          "model": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Uma-Maheshvara%2C_10th_-_11th_C_CE_-_3D_model_by_Minneapolis_Institute_of_Art_-_Sketchfab.stl",
+            "sha256": "db055654560c508fd97249b0c88c33663aceebd9d293091136e99fd259b86702",
+            "published_sha1": "af683f958db0d404287e791dbb237121661d9fef",
+            "museum_model": "https://sketchfab.com/3d-models/uma-maheshvara-10th-11th-c-ce-892b7917f41346ceb4cf9bc0bb7d9c33"
+          },
+          "license": "CC0",
+          "accession": "97.36",
+          "packed_sha256": "5c15835c459b22f76ad4fe9c420784d7795aab8946da79fec21e8ae8a99298f0"
+        }
+      ]
+    }
+  ],
+  "original_bytes": 8197368,
+  "packed_bytes": 3868530,
+  "excluded": {},
+  "verification": "Remote Git checkout, blob ID, gzip CRC and Wikimedia SHA1, computed SHA256. Blender mesh checks, untextured STL. Single view screened."
+}

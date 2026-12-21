@@ -38,7 +38,7 @@ def resolve(a,args):
   if src:b=src.read_bytes()
   elif 'package' in f:
    pkg=f['package']
-   if not re.fullmatch(r'Delivery/V25/[A-Z0-9-]+\.glb\.gz',pkg['path']):raise ValueError('Package path')
+   if not re.fullmatch(r'Delivery/V25/[A-Z0-9-]+\.(?:glb|stl)\.gz',pkg['path']):raise ValueError('Package path')
    local=args.categories/a['repo']/pkg['path'] if args.categories else None
    if local and local.is_file():packed=local.read_bytes()
    else:
@@ -80,6 +80,8 @@ if __name__=='__main__':
   if args.load:
    import bpy
    if path.suffix=='.blend':bpy.ops.wm.open_mainfile(filepath=str(path),use_scripts=False)
+   elif path.suffix=='.stl':
+    if bpy.ops.wm.stl_import(filepath=str(path))!={'FINISHED'}:raise RuntimeError(path)
    elif path.suffix in ('.gltf','.glb'):
     if bpy.ops.import_scene.gltf(filepath=str(path))!={'FINISHED'}:raise RuntimeError(path)
    else:
