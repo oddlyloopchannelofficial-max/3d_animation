@@ -15,7 +15,7 @@
     "muse-3d-objects": "95d54b80cd9248f7d8f73ba78c9bc60ec39c081a",
     "muse-3d-materials": "3057cd6f7a894acaf9c90cd65fdad25691ce1fde"
   },
-  "latest_verified_commit_sha": "652e11ef5dc83d53c01601dfcf8b441c498c580d",
+  "latest_verified_commit_sha": "0c8d99f0e0bf405be652721b8a448504e89d2363",
   "latest_verified_commit_repository": "3d_animation",
   "completed_batch": 44,
   "unfinished_batch": 45,
@@ -46,7 +46,7 @@
     "Verify botanical identity, cultural context, physical scale, topology and multiview duplicates",
     "No connected Muse runtime"
   ],
-  "next": "Verify current master head and category pins. Keep component and checksum exclusions. Continue Indian discovery.",
+  "next": "Batch 045. Compare central and category heads. Recover any unindexed package by pinned blob before new uploads. Respect V27 and V28 holds. Prioritize Indian documentation.",
   "batch_012_held": 2,
   "review_report": "Master_Control/Review_012/results.json",
   "pending_uploads": [],
@@ -88,7 +88,8 @@
     "Master_Control/V31_040.json": "2d2e0a78838f9d13adb9551bbb4b9253b07686dd",
     "Master_Control/V31_041.json": "55c855328a91083ce9a83e37e38150c01d477c41",
     "Master_Control/V31_042.json": "42f8d507d53c7bd46a8464c27e3d2212e7c4b128",
-    "Master_Control/V31_043.json": "099446c71054fa77b44ad51c9e1a4b15809652b4"
+    "Master_Control/V31_043.json": "099446c71054fa77b44ad51c9e1a4b15809652b4",
+    "Master_Control/V31_044.json": "0c8d99f0e0bf405be652721b8a448504e89d2363"
   },
   "review_pending": [
     "97713",
@@ -488,7 +489,7 @@
     "muse-3d-animals_tracked_bytes": 243870577,
     "muse-3d-vehicles-machinery_tracked_bytes": 186544526,
     "muse-3d-clothing_tracked_bytes": 119165660,
-    "muse-3d-modern-humans_tracked_bytes": 127926172,
+    "muse-3d-modern-humans_tracked_bytes": 131539225,
     "muse-3d-historical-humans_tracked_bytes": 79698914,
     "muse-3d-architecture_tracked_bytes": 375699440,
     "muse-3d-materials_tracked_bytes": 13141615
