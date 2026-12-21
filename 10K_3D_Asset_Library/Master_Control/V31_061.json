@@ -1,0 +1,100 @@
+{
+  "staging": {
+    "available": 3467218944,
+    "peak_estimate": 188464320,
+    "original_sizes": {
+      "asphalt-paver": 2275200,
+      "backhoe-loader": 2280132,
+      "motor-grader": 2160424,
+      "road-roller": 2108292,
+      "mobile-crane": 2151080
+    }
+  },
+  "candidate_review": {
+    "scene": "International road construction equipment",
+    "omit": [],
+    "refs": []
+  },
+  "catalog": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/catalog.json",
+  "catalog_sha256": "45e4af15bede7713cbb137a92f662bd89a8cd03af2746068dcaafd7abe909a55",
+  "license_sha256": "c4153609b71ed09ed2d813b7d842375f86e5e3b9644f03d63b91f837d401fa2c",
+  "previous_master": "a58c31a33d2b59ff31509cc1f2c8f66a9b938d6d",
+  "receipts": [
+    {
+      "sha": "757241b51221424df4a485e1cfbb907a403ba0c9",
+      "repo": "oddlyloopchannelofficial-max/muse-3d-vehicles-machinery",
+      "entries": [
+        {
+          "path": "Delivery/V25/V31-MINT-ASPHALT-PAVER.glb.gz",
+          "sha": "2ce6e53f22e04328adb7c43a8fcfa15e01fe4407",
+          "verified": true,
+          "source": "https://mint.gg/free-3d-models/asphalt-paver",
+          "license": "CC0-1.0",
+          "evidence": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/README.md#license",
+          "packed_sha256": "4f362172aa8c79b8ce24da65717b4f3e1f3c4e58bfe8bf487078effb86e5b2a6",
+          "slug": "asphalt-paver",
+          "sha256": "cfe8b67f7c65435cde2da59a16d9e2fbc9e43181dfa3473b5fad7f8f03f1f1b4",
+          "ref": null,
+          "url": "https://mint.gg/free-3d-models/asphalt-paver",
+          "download": "https://cdn.mint.gg/owned-artifacts/3f36d208ef4d97ebc9c37dfb8ae1cf0b00f855f040806c502a21372891592649",
+          "name": "Asphalt Paver",
+          "geometry": "bcb6103311648cc9a8cf0afbc6bae22c3ee1df9ae431658d107d8b4b1a2a2b14",
+          "scene": "International road construction equipment"
+        },
+        {
+          "path": "Delivery/V25/V31-MINT-BACKHOE-LOADER.glb.gz",
+          "sha": "6dd497b1b92747326d24e8b9bd059b0bbdb57a6f",
+          "verified": true,
+          "source": "https://mint.gg/free-3d-models/backhoe-loader",
+          "license": "CC0-1.0",
+          "evidence": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/README.md#license",
+          "packed_sha256": "fdbb27bbd170f084a299f3267738808258e715b8af55549f9ba467a70df78975",
+          "slug": "backhoe-loader",
+          "sha256": "12e597db55e9c949a400e89988a28544ba7795c735c1388a4bfba588d282e8bd",
+          "ref": null,
+          "url": "https://mint.gg/free-3d-models/backhoe-loader",
+          "download": "https://cdn.mint.gg/owned-artifacts/0f2a0d544b10aa3daa2b79fbbaf4a105e0718ff9ef6adbc60997a80dc941b21c",
+          "name": "Backhoe Loader",
+          "geometry": "576c9ecc90e12deb645c528566f566afdb419637148905a656842b50b377e3f5",
+          "scene": "International road construction equipment"
+        },
+        {
+          "path": "Delivery/V25/V31-MINT-ROAD-ROLLER.glb.gz",
+          "sha": "ba24f3e0ad3fe71478df7a205e691bde87cacd98",
+          "verified": true,
+          "source": "https://mint.gg/free-3d-models/road-roller",
+          "license": "CC0-1.0",
+          "evidence": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/README.md#license",
+          "packed_sha256": "60fd6e4d2b32414725f0ef93c3589c8113c1b9785001d382218ec67d3b7ec656",
+          "slug": "road-roller",
+          "sha256": "be17677ef5ef045ffe0b443e59f6d0828adac6b6107a363d5c55ccb9ff09df03",
+          "ref": null,
+          "url": "https://mint.gg/free-3d-models/road-roller",
+          "download": "https://cdn.mint.gg/owned-artifacts/7ca28a3faea1dd6ee5fcaf645f8732f4186076b180e83eb346b7524e436dade0",
+          "name": "Road Roller",
+          "geometry": "fe694de93a72a955fd9239d9e1e7718e335f5cd6cff2220bc39ba0cca7b742b6",
+          "scene": "International road construction equipment"
+        }
+      ]
+    }
+  ],
+  "original_bytes": 6663624,
+  "packed_bytes": 5607751,
+  "excluded": {
+    "motor-grader": {
+      "source": "https://mint.gg/free-3d-models/motor-grader",
+      "download": "https://cdn.mint.gg/owned-artifacts/b26bbf563c2a29ee0a76734feae5933844ca310c8898e71df1dc8defba82e500",
+      "sha256": "f2217680e9c0b7a44215befb52379fb6f9c51d6771ed6d47ab341f473f0989eb",
+      "reason": "Import, texture or tiny triangle hold",
+      "status": "excluded from count"
+    },
+    "mobile-crane": {
+      "source": "https://mint.gg/free-3d-models/mobile-crane",
+      "download": "https://cdn.mint.gg/owned-artifacts/683f04876952b0157b52d4d9026e6e0758a3512bebd735bbbb4d41c4448e1267",
+      "sha256": "caea53362e8c81db7233c40ac75a51a4a0811a4e2b984d02735ca735915eacc4",
+      "reason": "Import, texture or tiny triangle hold",
+      "status": "excluded from count"
+    }
+  },
+  "verification": "Remote Git checkout, blob ID, gzip CRC and catalog byte count and original SHA256, normalized vertices compared against available fingerprints. Blender mesh and image checks. Single view screened."
+}
