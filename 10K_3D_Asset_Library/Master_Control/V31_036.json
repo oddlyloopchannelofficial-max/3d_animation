@@ -1,0 +1,135 @@
+{
+  "staging": {
+    "available": 3735003136,
+    "peak_estimate": 151916640,
+    "original_sizes": {
+      "cricket-jersey": 1248896,
+      "hijab-headscarf": 1284852,
+      "womens-blouse": 1286792,
+      "pleated-skirt": 1328020,
+      "brown-leather-belt": 1258108
+    }
+  },
+  "candidate_review": {
+    "scene": "International clothing and accessories",
+    "omit": [],
+    "refs": [
+      {
+        "numbers": [
+          1
+        ],
+        "url": "https://www.bcci.tv/",
+        "label": "Indian cricket practice, generic kit"
+      },
+      {
+        "numbers": [
+          3,
+          4
+        ],
+        "url": "https://bharatskills.gov.in/pdf/Curriculum/CTS/English/Dress%20Making.pdf",
+        "label": "India dressmaking curriculum, blouse and skirt exercises"
+      }
+    ]
+  },
+  "catalog": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/catalog.json",
+  "catalog_sha256": "45e4af15bede7713cbb137a92f662bd89a8cd03af2746068dcaafd7abe909a55",
+  "license_sha256": "c4153609b71ed09ed2d813b7d842375f86e5e3b9644f03d63b91f837d401fa2c",
+  "previous_master": "f132a2c28fc05bd15810db7c1b3eb017a7585385",
+  "receipts": [
+    {
+      "sha": "aee76ee8cce32c58e41e12f89e1a187318187c30",
+      "repo": "oddlyloopchannelofficial-max/muse-3d-clothing",
+      "entries": [
+        {
+          "path": "Delivery/V25/V31-MINT-BROWN-LEATHER-BELT.glb.gz",
+          "sha": "a568e342db453d2b89e93bdbe696a9335ea9d2b6",
+          "verified": true,
+          "source": "https://mint.gg/free-3d-models/brown-leather-belt",
+          "license": "CC0-1.0",
+          "evidence": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/README.md#license",
+          "packed_sha256": "efa96a3d7b9b01057100e5be0446d5271bc26d85bcf9adc9be9e99ad18fd429b",
+          "slug": "brown-leather-belt",
+          "sha256": "276de391a267ab18211efca134080d24d30f4d9f527415b794d7c3d74b414894",
+          "ref": null,
+          "url": "https://mint.gg/free-3d-models/brown-leather-belt",
+          "download": "https://cdn.mint.gg/owned-artifacts/02161f910243ace2da983be6da7a0b3f7329095a856a6b0d43aa14f828b4406a",
+          "name": "Brown Leather Belt",
+          "geometry": "36df473f5f2a1554658ed0369e4ad98288520ee3abbf4150dd1d8ebd6c9a3c04",
+          "scene": "International clothing and accessories"
+        },
+        {
+          "path": "Delivery/V25/V31-MINT-CRICKET-JERSEY.glb.gz",
+          "sha": "584a089b39c528c04496cb37f87bcc48f0a285da",
+          "verified": true,
+          "source": "https://mint.gg/free-3d-models/cricket-jersey",
+          "license": "CC0-1.0",
+          "evidence": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/README.md#license",
+          "packed_sha256": "c64a518bfe3c8142db12384cea89ae5352d48cdfff84a180f4a57c48532a6e59",
+          "slug": "cricket-jersey",
+          "sha256": "689ecdcf6e90591e913e127eed192674fe6b98a702facc2a80512c0d9a210956",
+          "ref": "https://www.bcci.tv/",
+          "url": "https://mint.gg/free-3d-models/cricket-jersey",
+          "download": "https://cdn.mint.gg/owned-artifacts/5362216ff7d70132fde25851bf6e64604b88517ef8ece2d10296830b2aa88f57",
+          "name": "Cricket Jersey",
+          "geometry": "50de1ae25e1186f54d5e2c581692864a9565b57ba0774e2ed70c6cf0bba5ba79",
+          "scene": "Indian cricket practice, generic kit"
+        },
+        {
+          "path": "Delivery/V25/V31-MINT-HIJAB-HEADSCARF.glb.gz",
+          "sha": "7bb40c8c7c43f0d9191125d186281ef43b893a2a",
+          "verified": true,
+          "source": "https://mint.gg/free-3d-models/hijab-headscarf",
+          "license": "CC0-1.0",
+          "evidence": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/README.md#license",
+          "packed_sha256": "fc3beae14b1bff7d7ed7e95c4046cf27952d3c412a91e287275c2cb206ba88bd",
+          "slug": "hijab-headscarf",
+          "sha256": "e0755b3008577b00a6271438b221af5f57e71cc3bbd93d9601923c6c81e1561c",
+          "ref": null,
+          "url": "https://mint.gg/free-3d-models/hijab-headscarf",
+          "download": "https://cdn.mint.gg/owned-artifacts/73dd1c4255916bf16d90063248dd644d175dbda7be87f25e4be9f2ba6c2b1136",
+          "name": "Hijab Headscarf",
+          "geometry": "e69a30a615216eb4b16372e6f422bef23f6f16797a9fdc9d306819257c4f26d9",
+          "scene": "International clothing and accessories"
+        },
+        {
+          "path": "Delivery/V25/V31-MINT-PLEATED-SKIRT.glb.gz",
+          "sha": "a6c0013c54038389ea4609bf67d883a05da139ae",
+          "verified": true,
+          "source": "https://mint.gg/free-3d-models/pleated-skirt",
+          "license": "CC0-1.0",
+          "evidence": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/README.md#license",
+          "packed_sha256": "8ca28851ba7fd42eec186fb1265956f7d8b04c2e5d76f29f305707a55d89762a",
+          "slug": "pleated-skirt",
+          "sha256": "7fbec77efbd227b1dcd140a7e3b5d23964e362bdbddaae20d8d3042e8223b994",
+          "ref": "https://bharatskills.gov.in/pdf/Curriculum/CTS/English/Dress%20Making.pdf",
+          "url": "https://mint.gg/free-3d-models/pleated-skirt",
+          "download": "https://cdn.mint.gg/owned-artifacts/60b8160929c6273fc7ceceba1d9ebb47fe1ee4821dc460237f5fa9fd9bb2354b",
+          "name": "Pleated Skirt",
+          "geometry": "9938a5e6bbd53f55a9338fe0dde8ea62ff8fda552bfaffb747c8abd222ecf01d",
+          "scene": "India dressmaking curriculum, blouse and skirt exercises"
+        },
+        {
+          "path": "Delivery/V25/V31-MINT-WOMENS-BLOUSE.glb.gz",
+          "sha": "5d9ca6bb344e757d80e39371c492283cca59c6eb",
+          "verified": true,
+          "source": "https://mint.gg/free-3d-models/womens-blouse",
+          "license": "CC0-1.0",
+          "evidence": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/README.md#license",
+          "packed_sha256": "0f531c4115cadbc8375ced962c01ea5dd24b2bc21adff2e37bc7cf062bd0909f",
+          "slug": "womens-blouse",
+          "sha256": "a5eb35a5ead2e715ed2cdacc8ff56d2edb94aa9c4838b09203017492229b7315",
+          "ref": "https://bharatskills.gov.in/pdf/Curriculum/CTS/English/Dress%20Making.pdf",
+          "url": "https://mint.gg/free-3d-models/womens-blouse",
+          "download": "https://cdn.mint.gg/owned-artifacts/08adbb63261e5da972bb4d80a8b4e3c5a09572d97620c2d49d456126c7ce78b0",
+          "name": "Women's Blouse",
+          "geometry": "5b6212903286302e206349abf895fd0c7f54e1177eea31b65a714a0f4a8d248d",
+          "scene": "India dressmaking curriculum, blouse and skirt exercises"
+        }
+      ]
+    }
+  ],
+  "original_bytes": 6406668,
+  "packed_bytes": 4885329,
+  "excluded": {},
+  "verification": "Remote Git checkout, blob ID, gzip CRC and catalog byte count and original SHA256, normalized vertices compared against available fingerprints. Blender mesh and image checks. Single view screened."
+}
