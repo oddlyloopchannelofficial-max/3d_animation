@@ -1,0 +1,90 @@
+{
+  "staging": {
+    "available": 3416170496,
+    "peak_estimate": 212658880,
+    "original_sizes": {
+      "bus-station": 2176188,
+      "elevated-metro-station": 2752124,
+      "stone-railway-viaduct": 3668264,
+      "cement-factory": 2778344,
+      "brick-train-station": 2624528
+    }
+  },
+  "candidate_review": {
+    "scene": "International transport infrastructure",
+    "omit": [],
+    "refs": []
+  },
+  "catalog": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/catalog.json",
+  "catalog_sha256": "45e4af15bede7713cbb137a92f662bd89a8cd03af2746068dcaafd7abe909a55",
+  "license_sha256": "c4153609b71ed09ed2d813b7d842375f86e5e3b9644f03d63b91f837d401fa2c",
+  "previous_master": "d6dfb0e1ecc5081e943cef6b475ca9215f9cec94",
+  "receipts": [
+    {
+      "sha": "b6b9cee625dd093d9fc284855f65c0a0ddf330a8",
+      "repo": "oddlyloopchannelofficial-max/muse-3d-architecture",
+      "entries": [
+        {
+          "path": "Delivery/V25/V31-MINT-BUS-STATION.glb.gz",
+          "sha": "e4795e6459facd4f1a7fcaef107f001d2948e0b1",
+          "verified": true,
+          "source": "https://mint.gg/free-3d-models/bus-station",
+          "license": "CC0-1.0",
+          "evidence": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/README.md#license",
+          "packed_sha256": "9b7d3f5b2e55eb43e438002266caa10e0f3b015f8c034b4ae6c3223152f544aa",
+          "slug": "bus-station",
+          "sha256": "22866564a8df63f5e5f9288f6c93bf97c979ff7a43c5d424724e9aca61cd1fe8",
+          "ref": null,
+          "url": "https://mint.gg/free-3d-models/bus-station",
+          "download": "https://cdn.mint.gg/owned-artifacts/b163212d4108ba09094049bd12cd78169c0315556f31919602b27fa6b60b91ed",
+          "name": "Bus Station",
+          "geometry": "f8586706671e993928cc5643848dd16db7130a1c6a385ff16c82e8843847339f",
+          "scene": "International transport infrastructure"
+        },
+        {
+          "path": "Delivery/V25/V31-MINT-STONE-RAILWAY-VIADUCT.glb.gz",
+          "sha": "aa1dd6dc5726c51da0f58b6fb095988b0933fc12",
+          "verified": true,
+          "source": "https://mint.gg/free-3d-models/stone-railway-viaduct",
+          "license": "CC0-1.0",
+          "evidence": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/README.md#license",
+          "packed_sha256": "42a60007784e8d2efaaf128e070fd7758af078c914cb904c54253b02bd1844b9",
+          "slug": "stone-railway-viaduct",
+          "sha256": "811346655b7f4d9d9a4d5f56590a492c9f47b7ac70fbfa0a4bc1a58ef6787585",
+          "ref": null,
+          "url": "https://mint.gg/free-3d-models/stone-railway-viaduct",
+          "download": "https://cdn.mint.gg/owned-artifacts/ec6b0a93940e659d48faa731faf9fbee1ae5800adaf99d7837fb185d33e78fd6",
+          "name": "Stone Railway Viaduct",
+          "geometry": "85ff235cb5863fc4c0a5e53b23cc3fac52c3ee43ad3ff34632ba1038e67c0f02",
+          "scene": "International transport infrastructure"
+        }
+      ]
+    }
+  ],
+  "original_bytes": 5844452,
+  "packed_bytes": 5132416,
+  "excluded": {
+    "elevated-metro-station": {
+      "source": "https://mint.gg/free-3d-models/elevated-metro-station",
+      "download": "https://cdn.mint.gg/owned-artifacts/a7f4a0c78693d2724d6109565bba4190a10eff5ea92a005ff88e93dbc0cf20ec",
+      "sha256": "8821e48b179ba48efa117af9f247f301006ea0e64a0d1fa3615861a0b4900e1a",
+      "reason": "Import, texture or tiny triangle hold",
+      "status": "excluded from count"
+    },
+    "cement-factory": {
+      "source": "https://mint.gg/free-3d-models/cement-factory",
+      "download": "https://cdn.mint.gg/owned-artifacts/f761ff7b403c10d5990f0c6a74c10dfbf2cb43a7ec4369630ccb7d39be07e2d5",
+      "sha256": "bed315138a2369c018d34b311144a7270655bed712d3ba23f85ee231dcb9250a",
+      "reason": "Import, texture or tiny triangle hold",
+      "status": "excluded from count"
+    },
+    "brick-train-station": {
+      "source": "https://mint.gg/free-3d-models/brick-train-station",
+      "download": "https://cdn.mint.gg/owned-artifacts/60a6fa986ad502b599a176424c7a9dc33696545f1e7cf51752f780c4b0f33685",
+      "sha256": "887f22c36f02e2e6e95b138974c87bfe46414acc1bf8c833f65869a773b13a12",
+      "reason": "Import, texture or tiny triangle hold",
+      "status": "excluded from count"
+    }
+  },
+  "verification": "Remote Git checkout, blob ID, gzip CRC and catalog byte count and original SHA256, normalized vertices compared against available fingerprints. Blender mesh and image checks. Single view screened."
+}
