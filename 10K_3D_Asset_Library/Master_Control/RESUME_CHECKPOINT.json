@@ -1,5 +1,5 @@
 {
-  "version": 29,
+  "version": 30,
   "repository": "oddlyloopchannelofficial-max/3d_animation",
   "branch": "v21-10k-real-acquisition",
   "verified_prior_master": "af2494e68dec1274522921598b709756d150d599",
@@ -15,7 +15,7 @@
     "muse-3d-objects": "180b2270d55d668fe89189ba696ea77e27864809",
     "muse-3d-materials": "3057cd6f7a894acaf9c90cd65fdad25691ce1fde"
   },
-  "latest_verified_commit_sha": "ac814699c1936a6d6ba1e478cb541b4b9fe7d18a",
+  "latest_verified_commit_sha": "0ad7cc9a474dd01fef2c67d068e7edbb7558d21d",
   "latest_verified_commit_repository": "3d_animation",
   "completed_batch": 34,
   "unfinished_batch": 35,
@@ -44,9 +44,10 @@
   "blockers": [
     "Full capacity not guaranteed",
     "Verify botanical identity, cultural context, physical scale, topology and multiview duplicates",
-    "No connected Muse runtime"
+    "No connected Muse runtime",
+    "Cloud staging disk 99% used, 133 MiB available after batch 034. Full 50–100 model staging and independent verification exceed remaining local space at recent sizes. Reassess on next run."
   ],
-  "next": "Batch 035. Compare central and category heads. Recover any unindexed package by pinned blob before new uploads. Respect V27 and V28 holds. Prioritize Indian documentation.",
+  "next": "Batch 035. Recheck cloud disk and repository heads. Use bounded staging, a sparse checkout and independent retrieval. Prioritize documented Indian origin. Preserve original files and all category histories. Resume only within free capacity.",
   "batch_012_held": 2,
   "review_report": "Master_Control/Review_012/results.json",
   "pending_uploads": [],

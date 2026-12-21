@@ -7,3 +7,5 @@ Mint supplied 7 CC0 models in this batch. Original size 9,054,696 bytes, packed 
 Regional counts describe scene use. Generic models are not authenticated local objects. 5 candidates remain excluded. Next batch 035.
 
 Blender 4.3.2 imported the new models. Geometry, textures and single views were checked. Scale, cultural context, production approval, rigging, animation and live Muse support require separate review. Additional spend ₹0.
+
+V30 recovery point after batch 034. Batches 020–034 added 431 models to 838. The last eight added 169 to 1,100. All ten remote heads matched. 1,269 distinct primary hashes and 1,262 distinct mesh fingerprints. The other seven records are non-mesh assets. Indian focus is provisional scene use. Additional spending ₹0. No uploads pending. The cloud staging volume is 99% full. Reassess free storage before batch 035.
