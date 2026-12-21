@@ -1,0 +1,110 @@
+{
+  "staging": {
+    "available": 3514376192,
+    "peak_estimate": 172526368,
+    "original_sizes": {
+      "car-mechanic-workshop": 1865368,
+      "doctor-consultation-room": 1729976,
+      "tailor-shop-storefront": 1830916,
+      "bakery-shop-interior": 1510864,
+      "barber-shop-interior": 2045760
+    }
+  },
+  "candidate_review": {
+    "scene": "International shops and consulting rooms",
+    "omit": [],
+    "refs": []
+  },
+  "catalog": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/catalog.json",
+  "catalog_sha256": "45e4af15bede7713cbb137a92f662bd89a8cd03af2746068dcaafd7abe909a55",
+  "license_sha256": "c4153609b71ed09ed2d813b7d842375f86e5e3b9644f03d63b91f837d401fa2c",
+  "previous_master": "8fef293f6a7e693dce82de6f4b059c6b2d09f2fa",
+  "receipts": [
+    {
+      "sha": "775220ca2fd7207aa26d955649b235458518d289",
+      "repo": "oddlyloopchannelofficial-max/muse-3d-architecture",
+      "entries": [
+        {
+          "path": "Delivery/V25/V31-MINT-BAKERY-SHOP-INTERIOR.glb.gz",
+          "sha": "81c2d4dafc2586bd85eb72b62a62d1be980a117b",
+          "verified": true,
+          "source": "https://mint.gg/free-3d-models/bakery-shop-interior",
+          "license": "CC0-1.0",
+          "evidence": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/README.md#license",
+          "packed_sha256": "67bd08d4f08dd535812c28e998ec97a667ec2f974f6559843420da59e45a6e22",
+          "slug": "bakery-shop-interior",
+          "sha256": "45498fdda6fb5c3da64f032f6899ef9c01580ddf32edbf8c2fcd3a311af325eb",
+          "ref": null,
+          "url": "https://mint.gg/free-3d-models/bakery-shop-interior",
+          "download": "https://cdn.mint.gg/owned-artifacts/9662bf8f8197df6fc095e1fb68f024eb9f167854f6daf30e471e6c75f136449b",
+          "name": "Bakery Shop Interior",
+          "geometry": "d614c679977c2f71c1eab502010a6c3215baffb7c812a601a03d5eb1f0f8a34c",
+          "scene": "International shops and consulting rooms"
+        },
+        {
+          "path": "Delivery/V25/V31-MINT-BARBER-SHOP-INTERIOR.glb.gz",
+          "sha": "c228e977b84fda640fc979b2575dda4fdfc73721",
+          "verified": true,
+          "source": "https://mint.gg/free-3d-models/barber-shop-interior",
+          "license": "CC0-1.0",
+          "evidence": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/README.md#license",
+          "packed_sha256": "89fed03c5f30eeab94eee58740c7b3dc78f281d5c5673051a5ef0feac3aa702b",
+          "slug": "barber-shop-interior",
+          "sha256": "c949b69ecf5b5bcaba1eadf52001e2406e0e878f87c99d957382c58c180677b4",
+          "ref": null,
+          "url": "https://mint.gg/free-3d-models/barber-shop-interior",
+          "download": "https://cdn.mint.gg/owned-artifacts/2acf2b6929d606eec02b6ae519f5f561ef968694cb01d121814bbac2469de02f",
+          "name": "Barber Shop Interior",
+          "geometry": "3ba8e7a92b2d4c7a992e82e85d6cdccfc6e9e6a26cd707219b4ec684f8176fe3",
+          "scene": "International shops and consulting rooms"
+        },
+        {
+          "path": "Delivery/V25/V31-MINT-DOCTOR-CONSULTATION-ROOM.glb.gz",
+          "sha": "840d65c21ce5063c4453c96b65824216ec394d8d",
+          "verified": true,
+          "source": "https://mint.gg/free-3d-models/doctor-consultation-room",
+          "license": "CC0-1.0",
+          "evidence": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/README.md#license",
+          "packed_sha256": "f79d76fcb6f5baa132aa5b408f8db280f1f3178a5bc3e7872e548d16a23be7cd",
+          "slug": "doctor-consultation-room",
+          "sha256": "e8832743e99142151d01d1e077412cf9e05137fda8e29858baf74dcddc0a33ae",
+          "ref": null,
+          "url": "https://mint.gg/free-3d-models/doctor-consultation-room",
+          "download": "https://cdn.mint.gg/owned-artifacts/bf47119596e7eec82c8498e5d10567dc9c1919952f98392697acf384d66c8694",
+          "name": "Doctor Consultation Room",
+          "geometry": "0a7cc31e6c5932fb6a8f2ec2ce102bd8f8d1a39baf2f34ae4b784732d7d80f82",
+          "scene": "International shops and consulting rooms"
+        },
+        {
+          "path": "Delivery/V25/V31-MINT-TAILOR-SHOP-STOREFRONT.glb.gz",
+          "sha": "3056e4facf12f598ec93b69e00a98aa81f1be00c",
+          "verified": true,
+          "source": "https://mint.gg/free-3d-models/tailor-shop-storefront",
+          "license": "CC0-1.0",
+          "evidence": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/README.md#license",
+          "packed_sha256": "3720b6ab66087ab491c83f51b73598cf7cfd4d8e11bdca5d5c56b672ad0d8544",
+          "slug": "tailor-shop-storefront",
+          "sha256": "62f6c06baf2d694dd0788cfbd481ff0b6fdff8d96ecb4246260b57757eb93686",
+          "ref": null,
+          "url": "https://mint.gg/free-3d-models/tailor-shop-storefront",
+          "download": "https://cdn.mint.gg/owned-artifacts/f32d963925f741eb156783a344281e99ad40e832e89e94f8a591d50a4b7d036a",
+          "name": "Tailor Shop Storefront",
+          "geometry": "1ffbec175eaa8e8d508389eda4d5fc8e1099aaeeb80c7cd639e1b1797fa4be55",
+          "scene": "International shops and consulting rooms"
+        }
+      ]
+    }
+  ],
+  "original_bytes": 7117516,
+  "packed_bytes": 5700296,
+  "excluded": {
+    "car-mechanic-workshop": {
+      "source": "https://mint.gg/free-3d-models/car-mechanic-workshop",
+      "download": "https://cdn.mint.gg/owned-artifacts/cf371a39b96b386cdb5b1bb626813e7f1f040e3c0b714d07cca9c98291b5ca4d",
+      "sha256": "162c4ff8e5032248e6195b010df8ebcd0322d66c51047ea3343285b3336f1300",
+      "reason": "Import, texture or tiny triangle hold",
+      "status": "excluded from count"
+    }
+  },
+  "verification": "Remote Git checkout, blob ID, gzip CRC and catalog byte count and original SHA256, normalized vertices compared against available fingerprints. Blender mesh and image checks. Single view screened."
+}
