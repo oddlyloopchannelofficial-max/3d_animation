@@ -50463,5 +50463,124 @@
     "remote_verification": "Six package parts independently fetched at pinned commit; byte-for-byte comparison, recombination SHA-256 and original decompressed SHA-256 matched.",
     "production_approval_status": "PENDING",
     "muse_compatibility_status": "PENDING"
+  },
+  "V32-VMM-BANJARA-HAMPI": {
+    "sha256": "63d27d1cf69a57ffb8604238967e5d4023d4d48e0bbd1bce68598d3cfce16b44",
+    "bytes": 46665548,
+    "vertices": 598040,
+    "faces": 760802,
+    "edges": 1342793,
+    "small_faces": 0,
+    "uv": true,
+    "uv_checks": [
+      {
+        "mesh": "Object_2",
+        "textured_material": true,
+        "uv": true
+      },
+      {
+        "mesh": "Object_3",
+        "textured_material": true,
+        "uv": true
+      },
+      {
+        "mesh": "Object_4",
+        "textured_material": true,
+        "uv": true
+      },
+      {
+        "mesh": "Object_5",
+        "textured_material": true,
+        "uv": true
+      },
+      {
+        "mesh": "Object_6",
+        "textured_material": true,
+        "uv": true
+      },
+      {
+        "mesh": "Object_7",
+        "textured_material": true,
+        "uv": true
+      },
+      {
+        "mesh": "Object_8",
+        "textured_material": true,
+        "uv": true
+      },
+      {
+        "mesh": "Object_9",
+        "textured_material": true,
+        "uv": true
+      },
+      {
+        "mesh": "Object_10",
+        "textured_material": true,
+        "uv": true
+      },
+      {
+        "mesh": "Object_11",
+        "textured_material": true,
+        "uv": true
+      }
+    ],
+    "materials": 1,
+    "images": [
+      {
+        "name": "Image_0",
+        "size": [
+          4096,
+          4096
+        ],
+        "loaded": true,
+        "packed": true
+      },
+      {
+        "name": "Image_1",
+        "size": [
+          4096,
+          4096
+        ],
+        "loaded": true,
+        "packed": true
+      },
+      {
+        "name": "Image_2",
+        "size": [
+          4096,
+          4096
+        ],
+        "loaded": true,
+        "packed": true
+      }
+    ],
+    "bounds": [
+      608.2990112304688,
+      667.0979919433594,
+      1663.3480834960938
+    ],
+    "geometry": "9da55962ae571f5717de88a4f280017001388a518e3e19d8aa5ca808110f90d6",
+    "finite_vertices": true,
+    "armatures": 0,
+    "actions": 0,
+    "blender": "4.3.2",
+    "exact_duplicate_matches": 0,
+    "normalized_geometry_matches": 0,
+    "reference_fingerprints": 1379,
+    "non_geometry_reference_count": 7,
+    "scale_status": "Museum costume from Hampi, Karnataka, India, in the District Museum in Tarnów. Museum creator identifies Banjara costume with multiple inventory numbers and 2001 acquisition. Static mannequin scan, not rigged or simulation-ready clothing. Imported height 1663.35 scene units; likely millimeter-unit mismatch; scale correction requires review.",
+    "full_validation": "PENDING",
+    "production_approval": "PENDING",
+    "muse_runtime_compatibility": "PENDING",
+    "visual_review": "Clipping-adjusted textured render screened; distinctive clothing recognizable on static mannequin.",
+    "basic_status": "PASS_GEOMETRY_TEXTURE_INTEGRITY",
+    "preview_rendered": true,
+    "geometry_reference_count": 1379,
+    "texture_check": "Three embedded 4096x4096 images decoded; UV present.",
+    "topology_status": "Basic triangle integrity pass; production topology review pending",
+    "rig_animation_status": "Static mannequin scan; no rig or animation; garment separation and retopology required for animation.",
+    "remote_verification": "Sixteen package parts independently fetched at pinned commit; byte-for-byte comparison, recombination SHA-256 and original decompressed SHA-256 matched.",
+    "production_approval_status": "PENDING",
+    "muse_compatibility_status": "PENDING"
   }
 }
