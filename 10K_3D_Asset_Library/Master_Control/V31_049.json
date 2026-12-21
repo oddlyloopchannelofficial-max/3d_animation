@@ -1,0 +1,110 @@
+{
+  "staging": {
+    "available": 3594616832,
+    "peak_estimate": 191470048,
+    "original_sizes": {
+      "fishing-trawler": 2590308,
+      "cargo-container-ship": 2161260,
+      "coastal-rescue-boat": 2132900,
+      "floating-crane-barge": 2651288,
+      "enclosed-ship-lifeboat": 1815088
+    }
+  },
+  "candidate_review": {
+    "scene": "International maritime equipment",
+    "omit": [],
+    "refs": []
+  },
+  "catalog": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/catalog.json",
+  "catalog_sha256": "45e4af15bede7713cbb137a92f662bd89a8cd03af2746068dcaafd7abe909a55",
+  "license_sha256": "c4153609b71ed09ed2d813b7d842375f86e5e3b9644f03d63b91f837d401fa2c",
+  "previous_master": "e025f83dac09ef4e12d1ec8a3d3f856edb8a8c06",
+  "receipts": [
+    {
+      "sha": "98a49ec11574fa0c6495484323df444b59c4187f",
+      "repo": "oddlyloopchannelofficial-max/muse-3d-vehicles-machinery",
+      "entries": [
+        {
+          "path": "Delivery/V25/V31-MINT-CARGO-CONTAINER-SHIP.glb.gz",
+          "sha": "7ad54c02778369e2365938a559469a558c707d61",
+          "verified": true,
+          "source": "https://mint.gg/free-3d-models/cargo-container-ship",
+          "license": "CC0-1.0",
+          "evidence": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/README.md#license",
+          "packed_sha256": "7108832686088b38d1507fdeeefa3d1e89e3715bc11b083cfedacbf6f7a2e245",
+          "slug": "cargo-container-ship",
+          "sha256": "5543fa583fe7bfe991359d1359554e914e88c65612c6122e3b068f40a41c934b",
+          "ref": null,
+          "url": "https://mint.gg/free-3d-models/cargo-container-ship",
+          "download": "https://cdn.mint.gg/owned-artifacts/3572a8f8d944bcf60e0d98565f82ffc74d74f00a09a6038cdefb0f9bd18b4b5f",
+          "name": "Cargo Container Ship",
+          "geometry": "908d91321683977a18a432e4aea761ccebe6173c8992f8ac75071b4dd92673ba",
+          "scene": "International maritime equipment"
+        },
+        {
+          "path": "Delivery/V25/V31-MINT-COASTAL-RESCUE-BOAT.glb.gz",
+          "sha": "7d3577c42f3c97eff97eac9a9061c7acb369bcc4",
+          "verified": true,
+          "source": "https://mint.gg/free-3d-models/coastal-rescue-boat",
+          "license": "CC0-1.0",
+          "evidence": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/README.md#license",
+          "packed_sha256": "d5ef283141defc669443d093c697f264c8893f5e8aba0c4dd37961393cb7fa0f",
+          "slug": "coastal-rescue-boat",
+          "sha256": "c1240ea106caf9993e826518872c145865793e71a4a9d6be25dff76676b980ff",
+          "ref": null,
+          "url": "https://mint.gg/free-3d-models/coastal-rescue-boat",
+          "download": "https://cdn.mint.gg/owned-artifacts/60c52dcd2e989714c18c6f2ee5c42d42d743725521964d4820b48b5a2eb78945",
+          "name": "Coastal Rescue Boat",
+          "geometry": "6b272a765d353974027d0a4548217ec6360087d76a520636fea791cd4a559934",
+          "scene": "International maritime equipment"
+        },
+        {
+          "path": "Delivery/V25/V31-MINT-ENCLOSED-SHIP-LIFEBOAT.glb.gz",
+          "sha": "2ec8c6ff0b79fa9021a31a176b737ea5acfb3bab",
+          "verified": true,
+          "source": "https://mint.gg/free-3d-models/enclosed-ship-lifeboat",
+          "license": "CC0-1.0",
+          "evidence": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/README.md#license",
+          "packed_sha256": "6921e1cb252b922c4f0e31c2a21c489daf3ce274c45f248ba3cc88d2947154e6",
+          "slug": "enclosed-ship-lifeboat",
+          "sha256": "3c40311291f46f94c902f9f46dc1e51615065b153d94f6cfc9a3216c4571d0b1",
+          "ref": null,
+          "url": "https://mint.gg/free-3d-models/enclosed-ship-lifeboat",
+          "download": "https://cdn.mint.gg/owned-artifacts/56e1c1d49238781f618b9d9e1c530ad26b961dee35269ca197e435ee54467ead",
+          "name": "Enclosed Ship Lifeboat",
+          "geometry": "bf7b3c76e62a6cff26e918ecf5c9e1afe28f7f63a50603d3c950cdbeba38fd39",
+          "scene": "International maritime equipment"
+        },
+        {
+          "path": "Delivery/V25/V31-MINT-FLOATING-CRANE-BARGE.glb.gz",
+          "sha": "af927ec73a4c2c1ec88d7e39cbef95f0ea76da05",
+          "verified": true,
+          "source": "https://mint.gg/free-3d-models/floating-crane-barge",
+          "license": "CC0-1.0",
+          "evidence": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/README.md#license",
+          "packed_sha256": "e5770dff430efc1f53cced92a9b76468b7913eb698c04e66a2449bce08f45a16",
+          "slug": "floating-crane-barge",
+          "sha256": "10c64ad9b53af8b03817adb2e40c8eb8f6545d41c272fc54231d9a4da1bd8fdb",
+          "ref": null,
+          "url": "https://mint.gg/free-3d-models/floating-crane-barge",
+          "download": "https://cdn.mint.gg/owned-artifacts/4fbd8c881cd4f82d7443acc6fb23b29c859d29a80e1e7fde4d4535774c632a53",
+          "name": "Floating Crane Barge",
+          "geometry": "f79f81cb01a54d7ba14cc2c516d40e05f52654ac3e8ea5234ab2b42bfcbf0a11",
+          "scene": "International maritime equipment"
+        }
+      ]
+    }
+  ],
+  "original_bytes": 8760536,
+  "packed_bytes": 7287534,
+  "excluded": {
+    "fishing-trawler": {
+      "source": "https://mint.gg/free-3d-models/fishing-trawler",
+      "download": "https://cdn.mint.gg/owned-artifacts/3528955f1e38cd69b8a07bb0469c6302eb0140d29baef27674f09bc81ccf3e5f",
+      "sha256": "c45aa1c82eae4ea6e94c01c364406da899cab530f621a467aa6be50d0670cb9b",
+      "reason": "Import, texture or tiny triangle hold",
+      "status": "excluded from count"
+    }
+  },
+  "verification": "Remote Git checkout, blob ID, gzip CRC and catalog byte count and original SHA256, normalized vertices compared against available fingerprints. Blender mesh and image checks. Single view screened."
+}
