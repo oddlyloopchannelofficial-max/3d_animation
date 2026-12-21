@@ -15,7 +15,7 @@
     "muse-3d-objects": "0c6d2ff3079b862c106a1e9a4337fb7e4ad8e1d0",
     "muse-3d-materials": "fbaeb7cf69f82a6bca17693c0299d8c18d7acda9"
   },
-  "latest_verified_commit_sha": "90ea6cdcfa89b70ef7866a57005af2ddffb3b0ee",
+  "latest_verified_commit_sha": "80e91d655c7d506d5ecd822bd4a6502ccb03baab",
   "latest_verified_commit_repository": "muse-3d-architecture",
   "completed_batch": 82,
   "unfinished_batch": 83,
@@ -46,7 +46,7 @@
     "Verify botanical identity, cultural context, physical scale, topology and multiview duplicates",
     "No connected Muse runtime"
   ],
-  "next": "Verify current master head and category pins. Keep component and checksum exclusions. Continue Indian discovery.",
+  "next": "Batch 083. Compare central and category heads. Recover any unindexed package by pinned blob before new uploads. Respect V27 and V28 holds. Prioritize Indian documentation.",
   "batch_012_held": 2,
   "review_report": "Master_Control/Review_012/results.json",
   "pending_uploads": [],
@@ -126,7 +126,8 @@
     "Master_Control/V32_078.json": "4e0dbd528bf2e6219c125c41198e234d45afe80d",
     "Master_Control/V32_079.json": "17bbb48611aa56b13bc62a4f652b6c342ce87e13",
     "Master_Control/V32_080.json": "6bc7f815a1dfbbd3d3c4ec87ef2aae1b196b2101",
-    "Master_Control/V32_081.json": "c4fb0e0662a0cc2f132e79661345886161744bf7"
+    "Master_Control/V32_081.json": "c4fb0e0662a0cc2f132e79661345886161744bf7",
+    "Master_Control/V32_082.json": "80e91d655c7d506d5ecd822bd4a6502ccb03baab"
   },
   "review_pending": [
     "97713",
@@ -573,7 +574,7 @@
     "muse-3d-modern-humans_tracked_bytes": 137023792,
     "muse-3d-historical-humans_tracked_bytes": 79698914,
     "muse-3d-architecture_tracked_bytes": 438925709,
-    "muse-3d-materials_tracked_bytes": 13141615
+    "muse-3d-materials_tracked_bytes": 37619564
   },
   "scheduled_automation": "Continue 10K asset acquisition, hourly cloud task active, created after two empty lookups; runs are scheduled, not proof of constant background execution."
 }
