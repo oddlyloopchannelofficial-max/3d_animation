@@ -1,0 +1,110 @@
+{
+  "staging": {
+    "available": 3455336448,
+    "peak_estimate": 207705408,
+    "original_sizes": {
+      "orange-dump-truck": 2339372,
+      "bulldozer": 2891256,
+      "bucket-wheel-excavator": 3758196,
+      "mini-excavator": 2141732,
+      "front-loader-garbage-truck": 2249708
+    }
+  },
+  "candidate_review": {
+    "scene": "International construction and municipal equipment",
+    "omit": [],
+    "refs": []
+  },
+  "catalog": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/catalog.json",
+  "catalog_sha256": "45e4af15bede7713cbb137a92f662bd89a8cd03af2746068dcaafd7abe909a55",
+  "license_sha256": "c4153609b71ed09ed2d813b7d842375f86e5e3b9644f03d63b91f837d401fa2c",
+  "previous_master": "36211e14c82e6ab0c6109e3215f1ebf9db111d57",
+  "receipts": [
+    {
+      "sha": "62ac0668f2eb533648a50d1748dc25426dc95a82",
+      "repo": "oddlyloopchannelofficial-max/muse-3d-vehicles-machinery",
+      "entries": [
+        {
+          "path": "Delivery/V25/V31-MINT-BULLDOZER.glb.gz",
+          "sha": "9a012f996c289e04161b8b6acb4661dbfaf1b312",
+          "verified": true,
+          "source": "https://mint.gg/free-3d-models/bulldozer",
+          "license": "CC0-1.0",
+          "evidence": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/README.md#license",
+          "packed_sha256": "14ee74ca6d97415de602bbc739426e26a2648d1fcb9c988288389bdd905f4951",
+          "slug": "bulldozer",
+          "sha256": "0418d8114555a67c642ef06bcecc54ed182b82a0aec4c50ed00ac670b2d44e45",
+          "ref": null,
+          "url": "https://mint.gg/free-3d-models/bulldozer",
+          "download": "https://cdn.mint.gg/owned-artifacts/2f08bce29d7aafcdca7997b6a3cecbef4cd48400a62e93c0d430a3e78d7436f3",
+          "name": "Bulldozer",
+          "geometry": "63fdb21fcd6a6b4c3d83369531819c3b2639b06d98c1597ae18fc15a70f0c618",
+          "scene": "International construction and municipal equipment"
+        },
+        {
+          "path": "Delivery/V25/V31-MINT-FRONT-LOADER-GARBAGE-TRUCK.glb.gz",
+          "sha": "482e1bde11a75a1421ac1283f1f7d6ff9caf2e8d",
+          "verified": true,
+          "source": "https://mint.gg/free-3d-models/front-loader-garbage-truck",
+          "license": "CC0-1.0",
+          "evidence": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/README.md#license",
+          "packed_sha256": "87a3e4a7f5905f18f023960ac42eeb24320e84971897197b862fa96fd8e43bba",
+          "slug": "front-loader-garbage-truck",
+          "sha256": "66f912fbccf2527278532f75edda75fce24727afd9b49ce6eb346ba1de3b3744",
+          "ref": null,
+          "url": "https://mint.gg/free-3d-models/front-loader-garbage-truck",
+          "download": "https://cdn.mint.gg/owned-artifacts/75c51a6e3139c5616bd10336290866d928ec4872fba728d7d0e01febbc033126",
+          "name": "Front Loader Garbage Truck",
+          "geometry": "e5094c9677a2f68f738e426c30c78d36b6b31e9012b72f0ff32405317ee09520",
+          "scene": "International construction and municipal equipment"
+        },
+        {
+          "path": "Delivery/V25/V31-MINT-MINI-EXCAVATOR.glb.gz",
+          "sha": "7a40c99af3b3c4a22dbb930457b6df09cf6cd62f",
+          "verified": true,
+          "source": "https://mint.gg/free-3d-models/mini-excavator",
+          "license": "CC0-1.0",
+          "evidence": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/README.md#license",
+          "packed_sha256": "cc45a527a16762ab25382095a40395d36f2537a68bb35f69241321b49dce836b",
+          "slug": "mini-excavator",
+          "sha256": "87add159ba35f21dab22aa2c099ddb4d23cfb45cb3e684948a8a0c52567404a1",
+          "ref": null,
+          "url": "https://mint.gg/free-3d-models/mini-excavator",
+          "download": "https://cdn.mint.gg/owned-artifacts/7353cf0cd643141d771ed51d6fb1047a4324f3f40599bbc2a81fabbe366ab62f",
+          "name": "Mini Excavator",
+          "geometry": "0070ad0dc77909446b370dc7169bd8a4635f6a2f6af79efb831741c921751b02",
+          "scene": "International construction and municipal equipment"
+        },
+        {
+          "path": "Delivery/V25/V31-MINT-ORANGE-DUMP-TRUCK.glb.gz",
+          "sha": "980298847c3124111ab920c1d434c575211b4272",
+          "verified": true,
+          "source": "https://mint.gg/free-3d-models/orange-dump-truck",
+          "license": "CC0-1.0",
+          "evidence": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/README.md#license",
+          "packed_sha256": "504375d7369e223a3851e95758441d383505bc21c9954495bb8822f35f6cd991",
+          "slug": "orange-dump-truck",
+          "sha256": "8e043308d6dcdaa38eb12a84d9346ea630fcb8d5f9c99799f6b8cab1966a8f18",
+          "ref": null,
+          "url": "https://mint.gg/free-3d-models/orange-dump-truck",
+          "download": "https://cdn.mint.gg/owned-artifacts/0667dfc99c05d653723a64ae0b560914029fb49806adb3f54fb82ce63fb79a26",
+          "name": "Orange Dump Truck",
+          "geometry": "73d78f1524b691d1cfef76a04b055f43694ceb629173c9a511d181d99327661d",
+          "scene": "International construction and municipal equipment"
+        }
+      ]
+    }
+  ],
+  "original_bytes": 9622068,
+  "packed_bytes": 8178341,
+  "excluded": {
+    "bucket-wheel-excavator": {
+      "source": "https://mint.gg/free-3d-models/bucket-wheel-excavator",
+      "download": "https://cdn.mint.gg/owned-artifacts/5a4ec3fc169d2b7438bfa4d1e43709f471727526a9421c714e94d1192c188e2b",
+      "sha256": "bdc162401d2ee5bb54164577ca72453d98c2023a5184d3161d22ea734e03606c",
+      "reason": "Import, texture or tiny triangle hold",
+      "status": "excluded from count"
+    }
+  },
+  "verification": "Remote Git checkout, blob ID, gzip CRC and catalog byte count and original SHA256, normalized vertices compared against available fingerprints. Blender mesh and image checks. Single view screened."
+}
