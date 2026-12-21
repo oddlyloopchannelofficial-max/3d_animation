@@ -15,7 +15,7 @@
     "muse-3d-objects": "5fe2e2c176d267fce15fe31ec1c68a5bb4d59c5f",
     "muse-3d-materials": "3057cd6f7a894acaf9c90cd65fdad25691ce1fde"
   },
-  "latest_verified_commit_sha": "fb6cddac4270bcbedb5d84a1d9906f0c72660777",
+  "latest_verified_commit_sha": "e7e3e15940061f2b21a702b6af43f3ee6ce6fac0",
   "latest_verified_commit_repository": "3d_animation",
   "completed_batch": 17,
   "unfinished_batch": 18,
@@ -46,10 +46,35 @@
     "Verify botanical identity, cultural context, physical scale, topology and multiview duplicates",
     "No connected Muse runtime"
   ],
-  "next": "Verify current master head and category pins. Keep component and checksum exclusions. Continue Indian discovery.",
+  "next": "Batch 018. Prioritize Indian provenance. Respect checksum exclusions and pending visual reviews in V27 receipts. See STORAGE_TRACKER for current heads.",
   "batch_012_held": 2,
   "review_report": "Master_Control/Review_012/results.json",
   "pending_uploads": [],
   "batch_receipt": "Master_Control/V27_017.json",
-  "rejected_candidates": []
+  "rejected_candidates": [
+    "399504",
+    "399505",
+    "147041",
+    "152836",
+    "82525"
+  ],
+  "verified_batches": {
+    "Master_Control/V27_014.json": "4478edf20f860f88b8d39500484881926ba8c8c5",
+    "Master_Control/V27_015.json": "8b828e217cdfe2b8d86e766de6cb8db5ee84f8a0",
+    "Master_Control/V27_016.json": "fb6cddac4270bcbedb5d84a1d9906f0c72660777",
+    "Master_Control/V27_017.json": "e7e3e15940061f2b21a702b6af43f3ee6ce6fac0"
+  },
+  "review_pending": [
+    "97713",
+    "93149",
+    "103681",
+    "130204"
+  ],
+  "storage_limits": {
+    "source": "https://docs.github.com/en/repositories/creating-and-managing-repositories/repository-limits",
+    "push_limit_GB": 2,
+    "file_limit_MB": 100,
+    "recommended_repo_GB": 10,
+    "objects_tracked_bytes": 1357943806
+  }
 }
