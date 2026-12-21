@@ -1,0 +1,66 @@
+{
+  "staging": {
+    "available": 3331661824,
+    "peak_estimate": 1006632960
+  },
+  "candidate_review": {
+    "refs": [],
+    "omit": [],
+    "contexts": {
+      "2": "Ellora caves in Maharashtra, India, as identified by the creator. Capture fidelity pending review",
+      "9": "Indian marble pillar, British Museum 1994,1215.1. Jain affiliation uncertain"
+    }
+  },
+  "previous_master": "68e164974085a3e521fb29892a32c695b66bf8b8",
+  "receipts": [
+    {
+      "sha": "ddf71dbc85f4a490a708b0b35c08ede253bbe5c6",
+      "repo": "oddlyloopchannelofficial-max/muse-3d-architecture",
+      "entries": [
+        {
+          "path": "Delivery/V25/V32-SK-FF71713F803D4FA68D2AA6D0F5B6E4B9.glb.gz",
+          "sha": "bd8d369bb3a348ba9c028a9ee7321ce8b7e71f8e",
+          "verified": true,
+          "source": "https://sketchfab.com/3d-models/none-ff71713f803d4fa68d2aa6d0f5b6e4b9",
+          "license": "CC-BY-4.0",
+          "evidence": "https://sketchfab.com/3d-models/none-ff71713f803d4fa68d2aa6d0f5b6e4b9",
+          "packed_sha256": "a6661b6bce493fc52d19b9b0faac2b80645f45309150614d713712c9820ed9e8",
+          "slug": "9",
+          "sha256": "16ef137ddf9e9a272284b0c85d269aef5d625a68657ee7daeced2821e50d7630",
+          "ref": "https://sketchfab.com/3d-models/india-marble-temple-pillar-ff71713f803d4fa68d2aa6d0f5b6e4b9",
+          "url": "https://sketchfab.com/3d-models/none-ff71713f803d4fa68d2aa6d0f5b6e4b9",
+          "download": "https://images.artheonmuseum.org/ugc/sketchfab/ff71713f803d4fa68d2aa6d0f5b6e4b9.glb",
+          "name": "India Marble Temple Pillar",
+          "geometry": "f23f8ec8fdc430f453121e1603c25ee11e00370809ad0f642a152982ab974b09",
+          "scene": "Indian marble pillar, British Museum 1994,1215.1. Jain affiliation uncertain",
+          "creator": "artfletch (https://sketchfab.com/artfletch)",
+          "credit": "India Marble Temple Pillar by artfletch (https://sketchfab.com/artfletch) — https://sketchfab.com/3d-models/india-marble-temple-pillar-ff71713f803d4fa68d2aa6d0f5b6e4b9 — CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ — ArtHéon GLB preserved unchanged. Preview rendered in Blender. Retain this attribution on redistribution.",
+          "license_record": {
+            "uid": "322a749bcfa841b29dff1e8a1bb74b0b",
+            "label": "CC Attribution"
+          },
+          "provider_metadata": {
+            "author": "artfletch (https://sketchfab.com/artfletch)",
+            "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+            "source": "https://sketchfab.com/3d-models/india-marble-temple-pillar-ff71713f803d4fa68d2aa6d0f5b6e4b9",
+            "title": "India Marble Temple Pillar"
+          }
+        }
+      ]
+    }
+  ],
+  "original_bytes": 18589580,
+  "packed_bytes": 13139342,
+  "excluded": {
+    "2": {
+      "source": "https://sketchfab.com/3d-models/none-1a5ec1e212f9451e80dc051e97164d17",
+      "download": "https://images.artheonmuseum.org/ugc/sketchfab/1a5ec1e212f9451e80dc051e97164d17.glb",
+      "sha256": "a393f677237f9077e5db38106cdcbcbbd3e0f8185bb359176d20edf1e119528b",
+      "reason": "Identity, license or face count requires review",
+      "catalog_faces": 136512,
+      "import_faces": 136498,
+      "status": "excluded from count"
+    }
+  },
+  "verification": "Remote Git checkout, blob ID, gzip CRC and catalog byte count and original SHA256, normalized vertices compared against available fingerprints. Blender mesh and image checks. Single view screened."
+}
