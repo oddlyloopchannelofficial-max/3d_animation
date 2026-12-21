@@ -1,0 +1,130 @@
+{
+  "staging": {
+    "available": 3700047872,
+    "peak_estimate": 153421760,
+    "original_sizes": {
+      "man-doing-yoga": 1390012,
+      "woman-in-lotus-yoga-pose": 1353400,
+      "yoga-instructor-woman": 1257908,
+      "female-swimmer-character": 1205980,
+      "swimmer-character": 1387508
+    }
+  },
+  "candidate_review": {
+    "scene": "Sports",
+    "omit": [
+      5
+    ],
+    "refs": [
+      {
+        "numbers": [
+          1,
+          2,
+          3
+        ],
+        "url": "https://en.wikipedia.org/wiki/Yoga",
+        "label": "Indian-origin yoga practice study, no claim of performer nationality"
+      },
+      {
+        "numbers": [
+          4
+        ],
+        "url": "https://kheloindia.gov.in/",
+        "label": "Khelo India swimming training scene"
+      }
+    ]
+  },
+  "catalog": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/catalog.json",
+  "catalog_sha256": "45e4af15bede7713cbb137a92f662bd89a8cd03af2746068dcaafd7abe909a55",
+  "license_sha256": "c4153609b71ed09ed2d813b7d842375f86e5e3b9644f03d63b91f837d401fa2c",
+  "previous_master": "a4cdd694be23acf16e91e5a62fc2cd5e5c5c8281",
+  "receipts": [
+    {
+      "sha": "6ee3a7f416e1b56909ce9579142f6ef3187ee6b4",
+      "repo": "oddlyloopchannelofficial-max/muse-3d-modern-humans",
+      "entries": [
+        {
+          "path": "Delivery/V25/V31-MINT-FEMALE-SWIMMER-CHARACTER.glb.gz",
+          "sha": "e3a81cf85bca8eaf131e3909ab10e92fca2718a6",
+          "verified": true,
+          "source": "https://mint.gg/free-3d-models/female-swimmer-character",
+          "license": "CC0-1.0",
+          "evidence": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/README.md#license",
+          "packed_sha256": "ba2cd11cdc59dac6f391266488c62e4d9b8b3eec3aca240533a08755429e4ec9",
+          "slug": "female-swimmer-character",
+          "sha256": "d0acb8527d0975c537e82d71454850b981d1d752ca63c437fc29f8a59d9a4f47",
+          "ref": "https://kheloindia.gov.in/",
+          "url": "https://mint.gg/free-3d-models/female-swimmer-character",
+          "download": "https://cdn.mint.gg/owned-artifacts/87cee41f3b1fcc4a7519f50c9f94cb8e2c8b0911b87fca2f4e82a6699a1b5007",
+          "name": "Female Swimmer Character",
+          "geometry": "e98219ebe9e4e22260aae8240d43d064206230f251492971a119817d0494559e",
+          "scene": "Khelo India swimming training scene"
+        },
+        {
+          "path": "Delivery/V25/V31-MINT-MAN-DOING-YOGA.glb.gz",
+          "sha": "8d8cbb67bc9d71c45fecd5cdcb3b65287018f77e",
+          "verified": true,
+          "source": "https://mint.gg/free-3d-models/man-doing-yoga",
+          "license": "CC0-1.0",
+          "evidence": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/README.md#license",
+          "packed_sha256": "ccd4f625af9122de366d1bcc6ff36636eec4ea6b61414e1d6c69e75a27be75a3",
+          "slug": "man-doing-yoga",
+          "sha256": "19d16c109a613af69883e8acc39edb81bb7026734e60e46783d9e3a07f9da012",
+          "ref": "https://en.wikipedia.org/wiki/Yoga",
+          "url": "https://mint.gg/free-3d-models/man-doing-yoga",
+          "download": "https://cdn.mint.gg/owned-artifacts/61ab60c6ca95be8d1644ddbcd6bfe979867e6f0ac99c507f2339b57e2f7593f4",
+          "name": "Man Doing Yoga",
+          "geometry": "7e07cb395fe57e06fcab85641d5fa69678a0989b8d9e7084687996674fe4e38a",
+          "scene": "Indian-origin yoga practice study, no claim of performer nationality"
+        },
+        {
+          "path": "Delivery/V25/V31-MINT-WOMAN-IN-LOTUS-YOGA-POSE.glb.gz",
+          "sha": "58271890f406b9f5f512b1736f6a746b1bc097cf",
+          "verified": true,
+          "source": "https://mint.gg/free-3d-models/woman-in-lotus-yoga-pose",
+          "license": "CC0-1.0",
+          "evidence": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/README.md#license",
+          "packed_sha256": "d9eb8747bba015077f996c31fb1faec218ed31f51dcdfc201a6548ef9a2b5c99",
+          "slug": "woman-in-lotus-yoga-pose",
+          "sha256": "5e15f9ec14d6cfba32112ee1c0c0678d7140ba6d53de7d243f09de0242e17961",
+          "ref": "https://en.wikipedia.org/wiki/Yoga",
+          "url": "https://mint.gg/free-3d-models/woman-in-lotus-yoga-pose",
+          "download": "https://cdn.mint.gg/owned-artifacts/a053021fa1e2fae5f6d7537b7e1012c1e5ea57655254628247bc70f1f1cb02d4",
+          "name": "Woman in Lotus Yoga Pose",
+          "geometry": "03f39caecc0b031f0de83e4c810ba98eadde7e30aaaa0d521f41ef7d8941c29a",
+          "scene": "Indian-origin yoga practice study, no claim of performer nationality"
+        },
+        {
+          "path": "Delivery/V25/V31-MINT-YOGA-INSTRUCTOR-WOMAN.glb.gz",
+          "sha": "8015ef886e7c9b102b8f3130746125717e59cf0b",
+          "verified": true,
+          "source": "https://mint.gg/free-3d-models/yoga-instructor-woman",
+          "license": "CC0-1.0",
+          "evidence": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/README.md#license",
+          "packed_sha256": "68531e9b2aa43d3682ab214dfd62f5ef86ede34ac55bc110023605d81fb9d002",
+          "slug": "yoga-instructor-woman",
+          "sha256": "8257ebaace3c905185e8dac1d8a46e7702828efddda8c730cb4d45bca14a79ab",
+          "ref": "https://en.wikipedia.org/wiki/Yoga",
+          "url": "https://mint.gg/free-3d-models/yoga-instructor-woman",
+          "download": "https://cdn.mint.gg/owned-artifacts/1951dfc67091525c16681d67d7b5fb390e54a2609c878c52b45f2b8043130976",
+          "name": "Yoga Instructor Woman",
+          "geometry": "d53eac455f83101524cd11ccf8709981fe0e61facb30c532094ac9ffdc00d4c3",
+          "scene": "Indian-origin yoga practice study, no claim of performer nationality"
+        }
+      ]
+    }
+  ],
+  "original_bytes": 5207300,
+  "packed_bytes": 3970947,
+  "excluded": {
+    "swimmer-character": {
+      "source": "https://mint.gg/free-3d-models/swimmer-character",
+      "download": "https://cdn.mint.gg/owned-artifacts/d43f8021ab240177c6dc120f2439d3ed9007fedee1057845b715010d0e2c3ec5",
+      "sha256": "d2abce02662161aedf959ff813cb2cdd53ad23edf40be18fc2b818cdaf5fcfec",
+      "geometry": "1314b23ef216e972bfe3b02528bb46f2e8258c328cb03cd4bc3cb3cf56a3df81",
+      "reason": "Visual or variant review",
+      "status": "excluded from count"
+    }
+  },
+  "verification": "Remote Git checkout, blob ID, gzip CRC and catalog byte count and original SHA256, normalized vertices compared against available fingerprints. Blender mesh and image checks. Single view screened."
+}

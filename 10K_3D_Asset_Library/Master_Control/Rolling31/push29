@@ -1,0 +1,12 @@
+set -e
+cd central
+git add 10K_3D_Asset_Library
+git commit -qm "V29 | Batch $1 verified models and acquisition records"
+git push origin HEAD
+git rev-parse HEAD
+cd ..
+git clone -q --depth 1 -b v21-10k-real-acquisition --filter=blob:none --sparse https://github.com/oddlyloopchannelofficial-max/3d_animation.git read$1
+git -C read$1 sparse-checkout set --no-cone $(git -C central diff-tree --no-commit-id --name-only -r HEAD |sed 's|^|/|')
+test "$(git -C central rev-parse HEAD)" = "$(git -C read$1 rev-parse HEAD)"
+git -C central diff-tree --no-commit-id --name-only -r HEAD |while read p;do cmp "central/$p" "read$1/$p" || exit 1;done
+echo verified

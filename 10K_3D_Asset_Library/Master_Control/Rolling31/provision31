@@ -1,0 +1,16 @@
+from pathlib import Path as P
+import json
+m=P('central/10K_3D_Asset_Library/Master_Control')
+d= m/'Rolling31';d.mkdir(exist_ok=True)
+for name in 'stage31 provision31 capacity31.py gather29 template29 screen render28.py r28 roll31 prep29.py publish29.py seal28.py heads.py audit.py push29 ck29'.split():
+ (d/name).write_bytes(P(name).read_bytes())
+(d/'README.md').write_text("""# V31 rolling acquisition
+
+Use a cloud sandbox with Bash, Git HTTPS access, Blender 4.3.2 with Draco, Python and ImageMagick. These scripts reuse the existing master schema and the pinned Mint CC0 catalog. Copy the scripts to the workspace root. Use a sparse master clone called central on v21-10k-real-acquisition including the library root files and Master_Control. Use a shallow sparse main clone of the intended category at the alias in roll31. Use a dedicated local clone without other work. Check the live checkpoint, all ten heads and pending uploads before starting.
+
+Fetch catalog.json as c28 and README.md as lic28 from https://github.com/mintdotgg/free-3d-models/tree/a028d38f220534dfbc9f1ec486f6d2a4f0470c64 . stage31 checks both against V28_018. Keep the official Draco library in the extracted Blender directory. Unsigned catalog downloads are checked against listed byte counts and locally recorded SHA-256 values.
+
+For decimal batch N create selN containing one through five reviewed, new slugs. Run `flock v29.lock bash stage31 N`. Read passN and inspect /tmp/N.jpg in order. If none qualify, retain records and review alternate sources. Create notesN JSON with scene, omit (one-based indices from passN), and refs (each with numbers, label, url). Use independently checked sources. No regional reference means international. A scene reference never proves local manufacture or geographic capture.
+
+Run `python roll31 N objects` for everyday objects or substitute the category clone alias. It acquires the same lock and aborts on changed pins. Budget includes eight times the listed input plus 96 MiB for Git, rendering and metadata, retaining 256 MiB of free space. Verify actual free space every cycle. On interruption compare the central receipt with the category commit message and pinned files. Complete missing readback or central records before a new intake. Never repush a successfully stored package or force a branch. Redundant staging copies are removed only after category retrieval and master verification. Retain rejected inputs and evidence. Git object history still consumes storage. Avoid full clones. Physical scale and production readiness require separate approval.
+""")

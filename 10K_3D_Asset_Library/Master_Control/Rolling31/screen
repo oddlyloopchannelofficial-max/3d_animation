@@ -1,0 +1,12 @@
+n=$1
+python - "$n" <<'PY'
+import glob,sys,json,os
+n=sys.argv[1]
+paths=[]
+for i in open('sel'+n).read().split():
+ p='b'+n+'/'+i+'.glb'
+ if os.path.exists(p+'.json') and not json.load(open(p+'.json'))['small_faces']:paths.append(p+'.jpg')
+print(len(paths));open('pass'+n,'w').write(' '.join(p.split('/')[1].split('.')[0] for p in paths))
+import subprocess
+subprocess.check_call(['montage',*paths,'-tile','8x','-geometry','84x84+1+1','/tmp/'+n+'.jpg'])
+PY

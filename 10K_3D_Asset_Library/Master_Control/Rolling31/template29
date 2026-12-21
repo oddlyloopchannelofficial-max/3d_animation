@@ -1,0 +1,14 @@
+import json,hashlib,subprocess,concurrent.futures,pathlib,glob
+d={x['slug']:x for x in json.load(open('c28'))}
+old=json.load(open(glob.glob('central/10*/Master_Control/MASTER_ASSET_INDEX.json')[0]))
+def fetch(i):
+ if i not in d:return print('absent',i)
+ x=d[i]
+ if any(y.get('download')==x['glbUrl'] or y['source']==x['url'] for y in old):return print('old',i)
+ p=pathlib.Path('b18/'+i+'.glb')
+ try:
+  b=p.read_bytes() if p.exists() else subprocess.check_output(['curl','-fsSL','--max-time','40','--retry','1',x['glbUrl']])
+  assert len(b)==x['glbBytes'] and b[:4]==b'glTF'
+  p.write_bytes(b)
+ except:print('fail',i)
+list(concurrent.futures.ThreadPoolExecutor(6).map(fetch,open('sel').read().split()))

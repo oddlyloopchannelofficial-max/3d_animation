@@ -1,0 +1,2 @@
+export BLENDER_EXTERN_DRACO_LIBRARY_PATH=$(find "$PWD"/blender*/ -name libextern_draco.so|head -1)
+ls b18/*.glb|xargs -n 5 -P 3 blender -b -t 1 -P render28.py -- >log28 2>&1

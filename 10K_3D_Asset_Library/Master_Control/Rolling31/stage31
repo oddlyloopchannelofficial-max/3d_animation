@@ -1,0 +1,20 @@
+set -eu
+n=$1
+python - "$n" <<'PY'
+from pathlib import Path as P
+import json,shutil,sys,hashlib,glob
+n=sys.argv[1];d={x['slug']:x for x in json.load(open('c28'))}
+sel=open('sel'+n).read().split();assert 1<=len(sel)<=5
+old={x['original_source_url'] for x in json.load(open(glob.glob('central/10*/asset_index.json')[0]))}
+assert all(d[i]['url'] not in old for i in sel)
+r=json.load(open(glob.glob('central/10*/Master_Control/V28_018.json')[0]))
+assert 'CC0 1.0 Universal' in P('lic28').read_text()
+for file,key in [('lic28','license_sha256'),('c28','catalog_sha256')]:assert hashlib.sha256(P(file).read_bytes()).hexdigest()==r[key]
+space=shutil.disk_usage('.').free
+peak=sum(d[i]['glbBytes'] for i in sel)*8+96*1024**2
+assert space>peak+256*1024**2
+P('budget'+n).write_text(json.dumps(dict(available=space,peak_estimate=peak,original_sizes={i:d[i]['glbBytes'] for i in sel})))
+PY
+bash gather29 $n
+bash screen $n
+cat pass$n

@@ -1,0 +1,52 @@
+import json,sys,shutil,subprocess,hashlib,gzip,tempfile,fcntl
+from pathlib import Path as P
+lock=open('/workspace/v29.lock','a');fcntl.flock(lock,fcntl.LOCK_EX)
+n=sys.argv[1];B=int(n);wd=sys.argv[2];repo={'humans31':'modern-humans','objects':'objects','cloth30':'clothing','animals29':'animals','aqua':'birds-aquatic','env28':'environments','rail29':'vehicles-machinery'}[wd]
+def run(*a):subprocess.run(a,check=True)
+def get(*a):return subprocess.check_output(a,text=True).strip()
+def git(d,*a):return get('git','-C',d,*a)
+def read(f):return json.loads(P(f).read_text())
+def code(f):return P(f).read_text().replace('V29','V31').replace('version=29','version=31')
+def execute(c):
+ with tempfile.NamedTemporaryFile('w',suffix='.py') as t:
+  t.write(c);t.flush();run('python',t.name,n)
+D=P('central/10K_3D_Asset_Library');M=D/'Master_Control';s=read(D/'resume_checkpoint.json')
+def check(d,branch):
+ assert git(d,'rev-parse','HEAD')==git(d,'ls-remote','origin','refs/heads/'+branch).split()[0]
+assert s['next_batch']==B and not git('central','status','--porcelain') and not git(wd,'status','--porcelain')
+check('central',s['branch']);check(wd,'main')
+assert git(wd,'rev-parse','HEAD')==s['commits']['muse-3d-'+repo]
+assert all('True' in l for l in get('python','heads.py').splitlines())
+budget=read('budget'+n);assert shutil.disk_usage('.').free>budget['peak_estimate']+256*1024**2
+folder=P(wd)/'Delivery/V25';folder.mkdir(exist_ok=True,parents=True)
+execute(code('prep29.py').replace('objects/Delivery',wd+'/Delivery'))
+plan=read('plans'+n);items=plan['eligible'];assert 0<len(items)<=5
+for i,x in items.items():
+ v=read('b'+n+'/'+x['slug']+'.glb.json')
+ assert v['materials'] and v['uv'] and max(v['bounds'])>0 and not v['small_faces'] and not v['armatures'] and not v['actions']
+paths=['Delivery/V25/'+i+'.glb.gz' for i in items]
+run('git','-C',wd,'add','--sparse',*paths)
+run('git','-C',wd,'commit','-qm','V31 batch '+n+' | Verified source packages','-m',json.dumps(plan))
+check('central',s['branch']);run('git','-C',wd,'push','origin','main')
+with tempfile.TemporaryDirectory(dir='/workspace') as tmp:
+ run('git','clone','-q','--depth','1','--filter=blob:none','--sparse',git(wd,'remote','get-url','origin'),tmp)
+ run('git','-C',tmp,'sparse-checkout','set','--no-cone',*['/'+p for p in paths])
+ assert git(tmp,'rev-parse','HEAD')==git(wd,'rev-parse','HEAD')
+ p=code('publish29.py').replace('muse-3d-objects','muse-3d-'+repo).replace("'objects'","'"+wd+"'").replace('objects/Delivery',wd+'/Delivery').replace("category='"+wd+"'","category='"+repo.replace('-',' ')+"'").replace("['categories']['"+wd+"']","['categories']['"+repo.replace('-',' ')+"']").replace("P('verify')","P('"+tmp+"')").replace('candidate_review=',"staging=read(P('budget'+str(B))),candidate_review=").replace("s['commits'][repo]=rev","s['blockers']=[x for x in s['blockers'] if not x.startswith('Cloud staging disk')];s['commits'][repo]=rev")
+ p=p.replace("o['tracked_bytes']+packed","o.get('tracked_bytes',106432234)+packed")
+ check('central',s['branch']);execute(p)
+ execute(code('audit.py').split('pins={};')[0].replace('==17','=='+n))
+ run('python','capacity31.py')
+ if B==40:run('python','provision31')
+ if B==35:shutil.copy('storage31.json',M/'V31_RECOVERY.json')
+ for f,suffix in [('push29',''),('ck29','a')]:
+  if suffix:execute(code('seal28.py'))
+  check('central',s['branch'])
+  run('bash','-c',code(f),'batch','0'+n+suffix)
+  r=P('read0'+n+suffix);assert git(r,'rev-parse','HEAD')==git('central','rev-parse','HEAD')
+  shutil.rmtree(r)
+ for i,path in zip(items,paths):
+  x=items[i];raw=P('b'+n)/(x['slug']+'.glb');z=(P(tmp)/path).read_bytes()
+  assert z==(P(wd)/path).read_bytes() and gzip.decompress(z)==raw.read_bytes() and hashlib.sha256(raw.read_bytes()).hexdigest()==x['sha256']
+  raw.unlink()
+run('git','-C',wd,'sparse-checkout','set','--no-cone','/Delivery/V25/V31-NEXT-*')

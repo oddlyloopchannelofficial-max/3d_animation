@@ -1,0 +1,8 @@
+set -e
+for n in "$@";do
+mkdir -p b$n
+sed "s/b18/b$n/g;s/open('sel')/open('sel$n')/" template29 >get$n.py
+python get$n.py >fetch$n
+sed "s/b18/b$n/g;s/log28/log$n/g" r28 |bash
+touch done$n
+done
