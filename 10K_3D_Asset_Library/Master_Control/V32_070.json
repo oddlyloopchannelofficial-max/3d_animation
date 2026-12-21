@@ -1,0 +1,74 @@
+{
+  "version": 32,
+  "batch": 70,
+  "previous_master": "19fc12b4ae52885e581b3b5a4b812cb9994cb1cc",
+  "category_commit": "283789427e8558498653a367c6d117e5cd2233da",
+  "verified_assets": [
+    {
+      "asset_id": "V32-TEMPLEWALL-KARNATAKA",
+      "name": "Free - 3D Scan of 9th Century Temple Outer Wall",
+      "creator": "gputhige (Akhanda Setu)",
+      "source": "https://sketchfab.com/3d-models/free-3d-scan-of-9th-century-temple-outer-wall-7ad2f66af45544deaa9465b678bc9f56",
+      "regional_reference": "https://karnatakatourism.org/en/experiences/nandi-hills-bengaluru/",
+      "acquisition_mirror": "https://www.artheonmuseum.org/artwork/free-3d-scan-of-9th-century-temple-outer-wall-7ad2f6",
+      "download": "https://images.artheonmuseum.org/ugc/sketchfab/7ad2f66af45544deaa9465b678bc9f56.glb",
+      "license": "CC-BY-4.0",
+      "attribution_required": true,
+      "attribution_notice": "Free - 3D Scan of 9th Century Temple Outer Wall by gputhige (Akhanda Setu). Source: https://sketchfab.com/3d-models/free-3d-scan-of-9th-century-temple-outer-wall-7ad2f66af45544deaa9465b678bc9f56 ; licensed CC BY 4.0, https://creativecommons.org/licenses/by/4.0/ . Original GLB obtained via Artheon Museum mirror, unchanged; lossless gzip packaging only. Preserve attribution and license notice on redistribution; indicate any changes. No endorsement implied.\n",
+      "license_evidence": "https://sketchfab.com/3d-models/free-3d-scan-of-9th-century-temple-outer-wall-7ad2f66af45544deaa9465b678bc9f56",
+      "license_legalcode": "https://creativecommons.org/licenses/by/4.0/",
+      "classification": "Indian",
+      "classification_basis": "Creator identifies scanned outer wall of Bhoga Nandeeshwara temple, Karnataka, India. Karnataka Tourism corroborates the site; exact scan provenance is creator-reported. Static architectural photogrammetry; physical scale pending review.",
+      "sha256": "265b0e75d86981bedb89e1dfd171151cc36a7903a8fc5e6f58ad3db9d23090ac",
+      "bytes": 8174592,
+      "geometry_fingerprint": "807bae028ad9a46044a4bf44a3628fb97fc8f9a5aa8cf17cd9578850c2fb541d",
+      "package": {
+        "path": "Delivery/V32/V32-TEMPLEWALL-KARNATAKA.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "4e3cb039f6b02710168ff850cdc0079f74220b601c5599be96a7664736f3b839",
+        "bytes": 6386512,
+        "parts": [
+          {
+            "path": "Delivery/V32/V32-TEMPLEWALL-KARNATAKA.glb.gz.part000",
+            "git_blob": "543c064353ed302a85dcfbc24b6bd005e8ce9527",
+            "bytes": 2400000,
+            "sha256": "65d9bca7442e938f55920690d19a0c5024a56257be47237d2486c3d0624f7ba4",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/543c064353ed302a85dcfbc24b6bd005e8ce9527"
+          },
+          {
+            "path": "Delivery/V32/V32-TEMPLEWALL-KARNATAKA.glb.gz.part001",
+            "git_blob": "f055dc8247b51e5e4684ea8266a5587e0a4ce52d",
+            "bytes": 2400000,
+            "sha256": "b8ffb5def312793ebfd9bb3f5791dcc14994a0354fffd417678101737d831a67",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/f055dc8247b51e5e4684ea8266a5587e0a4ce52d"
+          },
+          {
+            "path": "Delivery/V32/V32-TEMPLEWALL-KARNATAKA.glb.gz.part002",
+            "git_blob": "178c5822ce2457d00455bc90dade2b3da2d190bb",
+            "bytes": 1586512,
+            "sha256": "2a2c29109dad5ba877e68f72fd110c56d55c166e4e791c91acf82254a51c8b77",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/178c5822ce2457d00455bc90dade2b3da2d190bb"
+          }
+        ]
+      },
+      "remote_commit": "283789427e8558498653a367c6d117e5cd2233da",
+      "remote_verified": true
+    }
+  ],
+  "verified_count_before": 1385,
+  "verified_count_after": 1386,
+  "Indian_focus_after": 502,
+  "international_after": 884,
+  "completed_batch": 70,
+  "next_batch": 71,
+  "pending_uploads": [],
+  "additional_expenditure_INR": 0,
+  "storage_recovered_prior_verified_bytes": 226664448,
+  "storage_projection": {
+    "current_original_bytes": 3496444501,
+    "projected_10000_original_bytes": 25226872302,
+    "provider_limits": "https://docs.github.com/en/repositories/creating-and-managing-repositories/repository-limits",
+    "note": "Projection only; 10 GB recommended git on-disk per repository, 2 GiB max push, 100 MB hard single-object limit. Monitor repository-specific sizes and directory width; no guarantee of quota for full target."
+  },
+  "automation": "One hourly cloud task active; first execution scheduled 01:58 IST. No claim of continuous process."
+}

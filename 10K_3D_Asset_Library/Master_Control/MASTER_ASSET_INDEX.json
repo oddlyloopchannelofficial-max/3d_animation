@@ -107545,5 +107545,92 @@
     ],
     "validation": "Master_Control/QUALITY_TRACKER.json",
     "visual_review": "Single textured view screened; physical scale unresolved."
+  },
+  {
+    "id": "V32-TEMPLEWALL-KARNATAKA",
+    "name": "Free - 3D Scan of 9th Century Temple Outer Wall",
+    "source": "https://sketchfab.com/3d-models/free-3d-scan-of-9th-century-temple-outer-wall-7ad2f66af45544deaa9465b678bc9f56",
+    "download": "https://images.artheonmuseum.org/ugc/sketchfab/7ad2f66af45544deaa9465b678bc9f56.glb",
+    "sha256": "265b0e75d86981bedb89e1dfd171151cc36a7903a8fc5e6f58ad3db9d23090ac",
+    "bytes": 8174592,
+    "path": "Assets/Indian/V32-TEMPLEWALL-KARNATAKA.glb",
+    "batch": 70,
+    "region": "Indian",
+    "context": "Creator identifies scanned outer wall of Bhoga Nandeeshwara temple, Karnataka, India. Karnataka Tourism corroborates the site; exact scan provenance is creator-reported. Static architectural photogrammetry; physical scale pending review.",
+    "regional_reference": "https://sketchfab.com/3d-models/free-3d-scan-of-9th-century-temple-outer-wall-7ad2f66af45544deaa9465b678bc9f56",
+    "repo": "muse-3d-architecture",
+    "category": "architecture",
+    "primary_sha256": "265b0e75d86981bedb89e1dfd171151cc36a7903a8fc5e6f58ad3db9d23090ac",
+    "files": [
+      {
+        "path": "Assets/Indian/V32-TEMPLEWALL-KARNATAKA.glb",
+        "bytes": 8174592,
+        "sha256": "265b0e75d86981bedb89e1dfd171151cc36a7903a8fc5e6f58ad3db9d23090ac",
+        "package": {
+          "path": "Delivery/V32/V32-TEMPLEWALL-KARNATAKA.glb.gz",
+          "format": "gzip-multipart-v1",
+          "sha256": "4e3cb039f6b02710168ff850cdc0079f74220b601c5599be96a7664736f3b839",
+          "bytes": 6386512,
+          "parts": [
+            {
+              "path": "Delivery/V32/V32-TEMPLEWALL-KARNATAKA.glb.gz.part000",
+              "git_blob": "543c064353ed302a85dcfbc24b6bd005e8ce9527",
+              "bytes": 2400000,
+              "sha256": "65d9bca7442e938f55920690d19a0c5024a56257be47237d2486c3d0624f7ba4",
+              "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/543c064353ed302a85dcfbc24b6bd005e8ce9527"
+            },
+            {
+              "path": "Delivery/V32/V32-TEMPLEWALL-KARNATAKA.glb.gz.part001",
+              "git_blob": "f055dc8247b51e5e4684ea8266a5587e0a4ce52d",
+              "bytes": 2400000,
+              "sha256": "b8ffb5def312793ebfd9bb3f5791dcc14994a0354fffd417678101737d831a67",
+              "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/f055dc8247b51e5e4684ea8266a5587e0a4ce52d"
+            },
+            {
+              "path": "Delivery/V32/V32-TEMPLEWALL-KARNATAKA.glb.gz.part002",
+              "git_blob": "178c5822ce2457d00455bc90dade2b3da2d190bb",
+              "bytes": 1586512,
+              "sha256": "2a2c29109dad5ba877e68f72fd110c56d55c166e4e791c91acf82254a51c8b77",
+              "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/178c5822ce2457d00455bc90dade2b3da2d190bb"
+            }
+          ]
+        }
+      }
+    ],
+    "remote_commit": "283789427e8558498653a367c6d117e5cd2233da",
+    "remote_verified": true,
+    "master_commit": null,
+    "repository_url": "https://github.com/oddlyloopchannelofficial-max/muse-3d-architecture",
+    "preview": "Master_Control/Previews/V32-TEMPLEWALL-KARNATAKA.jpg",
+    "preview_local": "Previews/V32-TEMPLEWALL-KARNATAKA.jpg",
+    "preview_file": {
+      "path": "Previews/V32-TEMPLEWALL-KARNATAKA.jpg",
+      "bytes": 47984,
+      "sha256": "28e437b87877c49895139e78a0f304e0e1b7cadbb883d82e35acde92a6dc1b09"
+    },
+    "preview_url": "https://github.com/oddlyloopchannelofficial-max/3d_animation/blob/v21-10k-real-acquisition/10K_3D_Asset_Library/Master_Control/Previews/V32-TEMPLEWALL-KARNATAKA.jpg",
+    "license": "CC-BY-4.0",
+    "creator": "gputhige (Akhanda Setu)",
+    "evidence": "https://sketchfab.com/3d-models/free-3d-scan-of-9th-century-temple-outer-wall-7ad2f66af45544deaa9465b678bc9f56",
+    "redistribution": "CC-BY-4.0",
+    "attribution_required": true,
+    "attribution_notice": "Free - 3D Scan of 9th Century Temple Outer Wall by gputhige (Akhanda Setu). Source: https://sketchfab.com/3d-models/free-3d-scan-of-9th-century-temple-outer-wall-7ad2f66af45544deaa9465b678bc9f56 ; licensed CC BY 4.0, https://creativecommons.org/licenses/by/4.0/ . Original GLB obtained via Artheon Museum mirror, unchanged; lossless gzip packaging only. Preserve attribution and license notice on redistribution; indicate any changes. No endorsement implied.\n",
+    "quality_grade": "REVIEW_REQUIRED",
+    "status": "REVIEW_REQUIRED",
+    "selectable": false,
+    "counted_download": true,
+    "dependencies": [],
+    "textures": 1,
+    "muse_compatibility": "LIVE_TEST_PENDING",
+    "tags": [
+      "India",
+      "Karnataka",
+      "temple",
+      "architecture",
+      "heritage",
+      "photogrammetry"
+    ],
+    "validation": "Master_Control/QUALITY_TRACKER.json",
+    "visual_review": "Single textured preview screened; physical scale and multiview review unresolved."
   }
 ]

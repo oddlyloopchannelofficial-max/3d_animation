@@ -12,6 +12,16 @@ def parse():
  p.add_argument('--id',action='store_true');p.add_argument('--load',action='store_true')
  return p.parse_args(sys.argv[sys.argv.index('--')+1:] if '--' in sys.argv else None)
 def words(text):return set(re.findall('[a-z0-9]+',text.lower()))-set('a an the find realistic create in wearing generate retrieve and of for'.split())
+def attribution(a,path):
+ if not a.get('attribution_required'):return path
+ notice=a.get('attribution_notice')
+ if not notice:raise ValueError('Missing required attribution notice')
+ dest=path.with_suffix(path.suffix+'.LICENSE.txt')
+ if dest.exists():
+  if dest.read_text()!=notice:raise ValueError('Existing attribution notice mismatch')
+ else:
+  with dest.open('x') as out:out.write(notice)
+ return path
 def resolve(a,args):
  if getattr(args,'delivery',None):
   if args.review or args.study:raise ValueError('Select one derivative')
@@ -20,7 +30,7 @@ def resolve(a,args):
   root=args.delivery.resolve()
   path=(root/match['repo']/match['path']).resolve()
   if root not in path.parents or hashlib.sha256(path.read_bytes()).hexdigest()!=match['sha256']:raise ValueError('Invalid compact file')
-  return path
+  return attribution(a,path)
  files=a['files'];primary=a['path']
  if args.review and a.get('review_files'):
   files=a['review_files'];primary='Review/'+primary
@@ -86,7 +96,7 @@ def resolve(a,args):
    dest.parent.mkdir(parents=True,exist_ok=True)
    with dest.open('xb') as out:out.write(b)
  with concurrent.futures.ThreadPoolExecutor(3) as pool:list(pool.map(one,files))
- return (args.cache/a['repo']/primary).resolve()
+ return attribution(a,(args.cache/a['repo']/primary).resolve())
 if __name__=='__main__':
  args=parse();items=json.loads((D/'MASTER_ASSET_INDEX.json').read_text())
  if args.id:

@@ -50582,5 +50582,66 @@
     "remote_verification": "Sixteen package parts independently fetched at pinned commit; byte-for-byte comparison, recombination SHA-256 and original decompressed SHA-256 matched.",
     "production_approval_status": "PENDING",
     "muse_compatibility_status": "PENDING"
+  },
+  "V32-TEMPLEWALL-KARNATAKA": {
+    "sha256": "265b0e75d86981bedb89e1dfd171151cc36a7903a8fc5e6f58ad3db9d23090ac",
+    "bytes": 8174592,
+    "vertices": 130824,
+    "faces": 150008,
+    "edges": 272798,
+    "small_faces": 0,
+    "uv": true,
+    "uv_checks": [
+      {
+        "mesh": "Object_2",
+        "textured_material": true,
+        "uv": true
+      },
+      {
+        "mesh": "Object_3",
+        "textured_material": true,
+        "uv": true
+      }
+    ],
+    "materials": 1,
+    "images": [
+      {
+        "name": "Image_0",
+        "size": [
+          4096,
+          4096
+        ],
+        "loaded": true,
+        "packed": true
+      }
+    ],
+    "bounds": [
+      26.46438217163086,
+      3.035609245300293,
+      26.708329796791077
+    ],
+    "geometry": "807bae028ad9a46044a4bf44a3628fb97fc8f9a5aa8cf17cd9578850c2fb541d",
+    "finite_vertices": true,
+    "armatures": 0,
+    "actions": 0,
+    "blender": "4.3.2",
+    "exact_duplicate_matches": 0,
+    "normalized_geometry_matches": 0,
+    "reference_fingerprints": 1380,
+    "non_geometry_reference_count": 7,
+    "scale_status": "Creator identifies scanned outer wall of Bhoga Nandeeshwara temple, Karnataka, India. Karnataka Tourism corroborates the site; exact scan provenance is creator-reported. Static architectural photogrammetry; physical scale pending review.",
+    "full_validation": "PENDING",
+    "production_approval": "PENDING",
+    "muse_runtime_compatibility": "PENDING",
+    "visual_review": "Single textured preview screened; carved wall recognizable, scan boundary and missing areas visible; production review pending.",
+    "basic_status": "PASS_GEOMETRY_TEXTURE_INTEGRITY",
+    "preview_rendered": true,
+    "geometry_reference_count": 1380,
+    "texture_check": "One embedded 4096x4096 image decoded; UV present.",
+    "topology_status": "Basic triangle integrity pass; production topology review pending",
+    "rig_animation_status": "Static architecture; no rig or animation applicable.",
+    "remote_verification": "Three package parts independently fetched at pinned commit; byte-for-byte comparison, recombination SHA-256 and original decompressed SHA-256 matched.",
+    "production_approval_status": "PENDING",
+    "muse_compatibility_status": "PENDING"
   }
 }

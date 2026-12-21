@@ -1,7 +1,7 @@
-# V32 · Batch 069 complete
+# V32 · Batch 070 complete
 
-1,385 of 10,000 acquired and independently remotely verified. 8,615 remaining. Indian focus 501/7,000 (495 legacy provisional, five documented museum scans, one Indian-specific museum tiffin carrier); international 884/3,000. Two generated studies excluded.
+1,386 of 10,000 acquired and independently remotely verified. 8,614 remaining. Indian focus 502/7,000 (495 legacy provisional, five documented Indian museum scans, one creator-documented Karnataka temple wall scan, one Indian-specific museum tiffin carrier); international 884/3,000. Two generated studies excluded.
 
-Added the CC0 Hampi Banjara costume from Karnataka, a static museum mannequin scan. All sixteen lossless package parts individually retrieved and verified; recombination and original checksums matched. Blender geometry, textures and clipping-adjusted visual preview passed. Scale, retopology, garment separation and rigging require production review. A reusable V32 GLB validation tool was tested on this actual model. See [receipt](V32_069.json).
+Added CC BY 4.0 Bhoga Nandeeshwara temple wall scan with creator attribution and license notice. Three lossless package parts independently retrieved and verified; recombination and original checksums matched. Blender geometry and textures passed; single textured preview screened. Physical scale, production topology and fuller visual review pending. See [receipt](V32_070.json).
 
-Next batch 070. Pending uploads 0. Full validation 0; production approved 0; actual Muse compatibility 0. Extra spend ₹0. Original 750 library untouched. One hourly cloud automation scheduled.
+Next batch 071. Pending uploads 0. Full validation 0; production approved 0; actual Muse compatibility 0. Extra spend ₹0. Original 750 library untouched. One hourly cloud automation scheduled.

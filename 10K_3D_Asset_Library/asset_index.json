@@ -45789,5 +45789,65 @@
     "muse_compatibility_status": "PENDING",
     "context": "Museum costume from Hampi, Karnataka, India, in the District Museum in Tarnów. Museum creator identifies Banjara costume with multiple inventory numbers and 2001 acquisition. Static mannequin scan, not rigged or simulation-ready clothing. Imported height 1663.35 scene units; likely millimeter-unit mismatch; scale correction requires review.",
     "regional_reference": "https://sketchfab.com/3d-models/banjara-costume-322d63ba27ec43d3a76eca3e3662aee8"
+  },
+  {
+    "asset_id": "V32-TEMPLEWALL-KARNATAKA",
+    "asset_name": "Free - 3D Scan of 9th Century Temple Outer Wall",
+    "classification": "Indian",
+    "category": "architecture",
+    "batch": 70,
+    "original_source_url": "https://sketchfab.com/3d-models/free-3d-scan-of-9th-century-temple-outer-wall-7ad2f66af45544deaa9465b678bc9f56",
+    "original_creator": "gputhige (Akhanda Setu)",
+    "license": "CC-BY-4.0",
+    "attribution_required": true,
+    "attribution_notice": "Free - 3D Scan of 9th Century Temple Outer Wall by gputhige (Akhanda Setu). Source: https://sketchfab.com/3d-models/free-3d-scan-of-9th-century-temple-outer-wall-7ad2f66af45544deaa9465b678bc9f56 ; licensed CC BY 4.0, https://creativecommons.org/licenses/by/4.0/ . Original GLB obtained via Artheon Museum mirror, unchanged; lossless gzip packaging only. Preserve attribution and license notice on redistribution; indicate any changes. No endorsement implied.\n",
+    "license_evidence": "https://sketchfab.com/3d-models/free-3d-scan-of-9th-century-temple-outer-wall-7ad2f66af45544deaa9465b678bc9f56",
+    "primary_repository_path": "Assets/Indian/V32-TEMPLEWALL-KARNATAKA.glb",
+    "repository": "muse-3d-architecture",
+    "revision": "283789427e8558498653a367c6d117e5cd2233da",
+    "files": [
+      {
+        "path": "Assets/Indian/V32-TEMPLEWALL-KARNATAKA.glb",
+        "bytes": 8174592,
+        "sha256": "265b0e75d86981bedb89e1dfd171151cc36a7903a8fc5e6f58ad3db9d23090ac",
+        "package": {
+          "path": "Delivery/V32/V32-TEMPLEWALL-KARNATAKA.glb.gz",
+          "format": "gzip-multipart-v1",
+          "sha256": "4e3cb039f6b02710168ff850cdc0079f74220b601c5599be96a7664736f3b839",
+          "bytes": 6386512,
+          "parts": [
+            {
+              "path": "Delivery/V32/V32-TEMPLEWALL-KARNATAKA.glb.gz.part000",
+              "git_blob": "543c064353ed302a85dcfbc24b6bd005e8ce9527",
+              "bytes": 2400000,
+              "sha256": "65d9bca7442e938f55920690d19a0c5024a56257be47237d2486c3d0624f7ba4",
+              "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/543c064353ed302a85dcfbc24b6bd005e8ce9527"
+            },
+            {
+              "path": "Delivery/V32/V32-TEMPLEWALL-KARNATAKA.glb.gz.part001",
+              "git_blob": "f055dc8247b51e5e4684ea8266a5587e0a4ce52d",
+              "bytes": 2400000,
+              "sha256": "b8ffb5def312793ebfd9bb3f5791dcc14994a0354fffd417678101737d831a67",
+              "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/f055dc8247b51e5e4684ea8266a5587e0a4ce52d"
+            },
+            {
+              "path": "Delivery/V32/V32-TEMPLEWALL-KARNATAKA.glb.gz.part002",
+              "git_blob": "178c5822ce2457d00455bc90dade2b3da2d190bb",
+              "bytes": 1586512,
+              "sha256": "2a2c29109dad5ba877e68f72fd110c56d55c166e4e791c91acf82254a51c8b77",
+              "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/178c5822ce2457d00455bc90dade2b3da2d190bb"
+            }
+          ]
+        }
+      }
+    ],
+    "sha256": "265b0e75d86981bedb89e1dfd171151cc36a7903a8fc5e6f58ad3db9d23090ac",
+    "preview_path": "https://github.com/oddlyloopchannelofficial-max/3d_animation/blob/v21-10k-real-acquisition/10K_3D_Asset_Library/Master_Control/Previews/V32-TEMPLEWALL-KARNATAKA.jpg",
+    "github_verification_status": "PINNED",
+    "validation": "Master_Control/QUALITY_TRACKER.json#V32-TEMPLEWALL-KARNATAKA",
+    "production_approval_status": "PENDING",
+    "muse_compatibility_status": "PENDING",
+    "context": "Creator identifies scanned outer wall of Bhoga Nandeeshwara temple, Karnataka, India. Karnataka Tourism corroborates the site; exact scan provenance is creator-reported. Static architectural photogrammetry; physical scale pending review.",
+    "regional_reference": "https://sketchfab.com/3d-models/free-3d-scan-of-9th-century-temple-outer-wall-7ad2f66af45544deaa9465b678bc9f56"
   }
 ]
