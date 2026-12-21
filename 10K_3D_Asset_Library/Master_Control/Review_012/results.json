@@ -1,0 +1,98 @@
+{
+  "counted": 0,
+  "storage": "Diagnostic images and results only",
+  "reasons": [
+    "Mongoose body and tail proportions need review",
+    "Slow loris has abnormal tail-like projection"
+  ],
+  "candidates": [
+    {
+      "id": "V25-MINT-MONGOOSE",
+      "name": "Mongoose",
+      "source": "https://mint.gg/free-3d-models/mongoose",
+      "download": "https://cdn.mint.gg/owned-artifacts/1d89c49d039c4b5cfa8c17a1366ad96df6d059da20de688a3ec5294b5edd2b8c",
+      "sha256": "683faa4ec9afe2e9dabfd1e86a17af0ea70df1647697aaf48831bbf3d399147e",
+      "bytes": 3355816,
+      "batch": 12,
+      "region": "Indian",
+      "context": "Delhi grey mongoose field guide comparison, species unconfirmed",
+      "regional_reference": "https://abwls.eforest.delhi.gov.in/assets/publications/Mammals%20of%20Delhi.pdf#page=15"
+    },
+    {
+      "id": "V25-MINT-SLOW-LORIS",
+      "name": "Slow Loris",
+      "source": "https://mint.gg/free-3d-models/slow-loris",
+      "download": "https://cdn.mint.gg/owned-artifacts/3e6fe330bcc10fc84d3d8268da7f182f2ebe5d021abbd98f138c595db0f6d02f",
+      "sha256": "663e66ff8e880b390cee5c9cb8aff45cb1e0964fd1a99cc728a7322a3afec249",
+      "bytes": 2770036,
+      "batch": 12,
+      "region": "Indian",
+      "context": "Assam slow loris reference, species unconfirmed",
+      "regional_reference": "https://www.asbb.gov.in/pdf/publication/booklets/Glimpses-of-biodiversity.pdf#page=13"
+    }
+  ],
+  "checks": [
+    {
+      "id": "V25-MINT-MONGOOSE",
+      "vertices": 11930,
+      "faces": 18596,
+      "edges": 30361,
+      "small_faces": 0,
+      "uv": true,
+      "materials": 1,
+      "images": [
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ]
+      ],
+      "bounds": [
+        0.59954,
+        1.89321,
+        1.22262
+      ],
+      "armatures": 0,
+      "actions": 0,
+      "geometry": "056c40c366f737535532e7efa4e53558d6e365a7c9e4a55abbf9b9736228f72a"
+    },
+    {
+      "id": "V25-MINT-SLOW-LORIS",
+      "vertices": 12791,
+      "faces": 18876,
+      "edges": 31422,
+      "small_faces": 0,
+      "uv": true,
+      "materials": 1,
+      "images": [
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ]
+      ],
+      "bounds": [
+        1.64157,
+        1.89954,
+        1.84757
+      ],
+      "armatures": 0,
+      "actions": 0,
+      "geometry": "966b5b6afa8bb078047bd6f863775cf47de5a0009a0b64e5fa451f5863a0f0af"
+    }
+  ]
+}

@@ -1,12 +1,16 @@
 {
-  "status": "BLOCKED_BEFORE_BATCH_003_PUSH",
-  "repository_reported_size_kib": 937661,
-  "repository_reported_size_mib": 915.68,
-  "current_asset_count": 200,
-  "current_asset_bytes": 455081726,
-  "average_asset_bytes": 2275409,
-  "projected_10000_asset_bytes": 22754086300,
-  "projected_10000_asset_gb_decimal": 22.75,
-  "reason": "The repository is already near GitHub\u2019s ideal <1 GB guidance. Linear payload projection is about 22.75 GB before Git history, previews and reports. Continuing in the same repository would exceed the zero-cost safe storage plan.",
-  "required_decision": "Authorize a different legitimate zero-cost storage architecture or reduce/compress the acquisition target before Batch 003."
+  "status": "SUPERSEDED_BY_V25",
+  "current": "../Master_Control/STORAGE_TRACKER.json",
+  "historical": {
+    "status": "BLOCKED_BEFORE_BATCH_003_PUSH",
+    "repository_reported_size_kib": 937661,
+    "repository_reported_size_mib": 915.68,
+    "current_asset_count": 200,
+    "current_asset_bytes": 455081726,
+    "average_asset_bytes": 2275409,
+    "projected_10000_asset_bytes": 22754086300,
+    "projected_10000_asset_gb_decimal": 22.75,
+    "reason": "The repository is already near GitHub’s ideal <1 GB guidance. Linear payload projection is about 22.75 GB before Git history, previews and reports. Continuing in the same repository would exceed the zero-cost safe storage plan.",
+    "required_decision": "Authorize a different legitimate zero-cost storage architecture or reduce/compress the acquisition target before Batch 003."
+  }
 }

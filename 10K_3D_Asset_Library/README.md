@@ -1,5 +1,5 @@
-# 10K 3D Asset Library
+# Muse 10K library
 
-V21 acquisition branch for a permanent Muse AI production asset catalog. The folder contains actual downloaded files, source/license metadata, Blender technical reports and diagnostic previews. A successful import is not production approval.
+[Current progress](PROGRESS.md) · [Download registry](asset_index.json) · [Blender retrieval](Master_Control/muse.py) · [Checkpoint](resume_checkpoint.json)
 
-Start with `PROGRESS.md`, `resume_checkpoint.json`, `asset_index.json`, `Source_Registry/`, and `Validation_Reports/`. Batch 001 recovers the verified V20 pilot. Batch 002 adds 100 new CC0 candidates. Existing `3d designs/` content is not modified.
+Use the private category repositories through the verified resolver. The public V21 pilot remains intact. Master_Control/MASTER_ASSET_INDEX.json includes two generated studies excluded from the acquisition registry. Use counted_download when filtering. Older batch records are historical.

@@ -1,3 +1,7 @@
+# Muse V25
+
+Follow [current instructions](PROGRESS.md) for compressed delivery and the current targets. The following V24 notes document the previous workflow.
+
 # Muse V24 · Central control
 
 [Current audit](PROGRESS.md) · [Pinned catalog](MASTER_ASSET_INDEX.json) · [Resume](NEXT_ACTION.md) · [Storage](STORAGE_TRACKER.json)

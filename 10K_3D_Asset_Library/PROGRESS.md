@@ -33,3 +33,9 @@ The existing private category repositories support this incremental project work
 ## Resume
 
 Batch 012 should prioritize documented Indian subjects. Check resume_checkpoint.json and Master_Control/V25_VERIFICATION.json before writing. The central index supersedes the V24 category listings for packed assets. Older tools, catalog views and capacity reports reflect earlier releases. Compare current remote heads against the checkpoint. Never treat the water lily delivery test as another asset.
+
+## Review after Batch 011
+
+Verified the 48 published index, report, tool and preview blob identifiers at a618ffd83ef4757997d3d25d1c31e9198a2666e2. All ten private heads matched the registry. Blender loaded the wheat bundle through muse.py with a fresh cache. Five existing Batch 009 review copies reimported without the 14 near-zero faces found across their originals. Production review remains open.
+
+Batch 012 is open. Two wildlife candidates passed basic Blender checks. The side view shows a tail-like projection on the slow loris. Check mongoose body and tail proportions against field references. Neither model is counted or stored in a category. See Master_Control/Review_012 in the library root. Four V25 exclusions overall include the lime and apple trees.
