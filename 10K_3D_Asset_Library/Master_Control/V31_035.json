@@ -1,0 +1,120 @@
+{
+  "staging": {
+    "available": 3744276480,
+    "peak_estimate": 167621248,
+    "original_sizes": {
+      "whole-pineapple": 2398416,
+      "whole-avocado": 1416716,
+      "purple-mangosteen": 1150956,
+      "orange-persimmon": 1021888,
+      "cantaloupe-melon": 2381768
+    }
+  },
+  "candidate_review": {
+    "scene": "International produce",
+    "omit": [],
+    "refs": [
+      {
+        "numbers": [
+          1,
+          2,
+          3
+        ],
+        "url": "https://agritech.tnau.ac.in/horticulture/horti_fruits_minorfruits.html",
+        "label": "Tamil Nadu horticulture minor fruit teaching references, cultivar unverified"
+      }
+    ]
+  },
+  "catalog": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/catalog.json",
+  "catalog_sha256": "45e4af15bede7713cbb137a92f662bd89a8cd03af2746068dcaafd7abe909a55",
+  "license_sha256": "c4153609b71ed09ed2d813b7d842375f86e5e3b9644f03d63b91f837d401fa2c",
+  "previous_master": "a2a0b54898cfb696040dd4647ee89e1cb2d44a70",
+  "receipts": [
+    {
+      "sha": "6dbe0bda4ec45413321f4d38e7673d65f4593db0",
+      "repo": "oddlyloopchannelofficial-max/muse-3d-objects",
+      "entries": [
+        {
+          "path": "Delivery/V25/V31-MINT-CANTALOUPE-MELON.glb.gz",
+          "sha": "43bb8385bfdb09945edff8d38c850ee6f21884f7",
+          "verified": true,
+          "source": "https://mint.gg/free-3d-models/cantaloupe-melon",
+          "license": "CC0-1.0",
+          "evidence": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/README.md#license",
+          "packed_sha256": "f160be4049d0e2da9e4049d29c16be5344107f92fa474d1c35538bab646e6624",
+          "slug": "cantaloupe-melon",
+          "sha256": "40c8ec13a533b6156eee07a80ae8090bd195a0377cbe7d4937800783d48ea17d",
+          "ref": null,
+          "url": "https://mint.gg/free-3d-models/cantaloupe-melon",
+          "download": "https://cdn.mint.gg/owned-artifacts/29936cb7c9630e562b06668ecc6830bdaacb0aeec4853e923fd9d9a699fa8e1e",
+          "name": "Cantaloupe Melon",
+          "geometry": "4fe3881f7a634f116003dcd4a98526daddf77a88ef6bd36378d9d50a28d4d2a6",
+          "scene": "International produce"
+        },
+        {
+          "path": "Delivery/V25/V31-MINT-ORANGE-PERSIMMON.glb.gz",
+          "sha": "98dcf25ff9d80741fe771a0e1e6b4e1dba4805a6",
+          "verified": true,
+          "source": "https://mint.gg/free-3d-models/orange-persimmon",
+          "license": "CC0-1.0",
+          "evidence": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/README.md#license",
+          "packed_sha256": "048f473e481dd70e4a0b7a4b5ca82a46c89b27bbbfcb13c88e1e232079c76615",
+          "slug": "orange-persimmon",
+          "sha256": "7093e25067fc6a635ed4347fb27ebd580e145f589ba4ada833ff6a3cf90dca6c",
+          "ref": "https://agritech.tnau.ac.in/horticulture/horti_fruits_minorfruits.html",
+          "url": "https://mint.gg/free-3d-models/orange-persimmon",
+          "download": "https://cdn.mint.gg/owned-artifacts/dc92401241149007250ac02eeb385a01215c88a1827e7b0495804f9b1f90ca9b",
+          "name": "Orange Persimmon",
+          "geometry": "29d2e70fb2b21be4b8084d9a402cc494c73254b2f7b5e8e7a0f36116aa819c9c",
+          "scene": "Tamil Nadu horticulture minor fruit teaching references, cultivar unverified"
+        },
+        {
+          "path": "Delivery/V25/V31-MINT-PURPLE-MANGOSTEEN.glb.gz",
+          "sha": "fdaac84356a295d720157c5483ede5e49c1bc43a",
+          "verified": true,
+          "source": "https://mint.gg/free-3d-models/purple-mangosteen",
+          "license": "CC0-1.0",
+          "evidence": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/README.md#license",
+          "packed_sha256": "cdf8d1cccd2f28ef861b3fd5b194a31e55ff544a866e0e9f0083956d3c7bea18",
+          "slug": "purple-mangosteen",
+          "sha256": "3dfa9ef6cc67031c91713ce1af3f85fbf3788fe2b075ec0367ef667acce4ad44",
+          "ref": "https://agritech.tnau.ac.in/horticulture/horti_fruits_minorfruits.html",
+          "url": "https://mint.gg/free-3d-models/purple-mangosteen",
+          "download": "https://cdn.mint.gg/owned-artifacts/cfd664b283b19a4b2b4242063c37065217192a20a002c096347f776ab2ab79ff",
+          "name": "Purple Mangosteen",
+          "geometry": "c36af6af0ea8e0ef6eb742147bc3f4fcf8cfa5c4b53680a35e0afea494d5365a",
+          "scene": "Tamil Nadu horticulture minor fruit teaching references, cultivar unverified"
+        },
+        {
+          "path": "Delivery/V25/V31-MINT-WHOLE-AVOCADO.glb.gz",
+          "sha": "6dd95ca650891993311f8c5dafa040b88cddfbe7",
+          "verified": true,
+          "source": "https://mint.gg/free-3d-models/whole-avocado",
+          "license": "CC0-1.0",
+          "evidence": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/README.md#license",
+          "packed_sha256": "db9aac7a33dfa3397ee6272b3af35ba519e1f65474f4b6cbf3cfd80f30b29bbb",
+          "slug": "whole-avocado",
+          "sha256": "013784170e4d7b0001828a0af2e162bbc62ba77878bc997f68fd6035179fbef9",
+          "ref": "https://agritech.tnau.ac.in/horticulture/horti_fruits_minorfruits.html",
+          "url": "https://mint.gg/free-3d-models/whole-avocado",
+          "download": "https://cdn.mint.gg/owned-artifacts/8ce08dc58e6c7ab78bf2e9394051e693961ae14102dba4ed89914719b99ad981",
+          "name": "Whole Avocado",
+          "geometry": "0b14092691b22d2bf59891141feadfca6940e1cb0e2dbc429c339c190902ba09",
+          "scene": "Tamil Nadu horticulture minor fruit teaching references, cultivar unverified"
+        }
+      ]
+    }
+  ],
+  "original_bytes": 5971328,
+  "packed_bytes": 4828984,
+  "excluded": {
+    "whole-pineapple": {
+      "source": "https://mint.gg/free-3d-models/whole-pineapple",
+      "download": "https://cdn.mint.gg/owned-artifacts/9f230dadb7954c44b7376837fe25f7904d3ae952f50b7671c18a073383e7a3d5",
+      "sha256": "3a93b8f0eed8944000533894a59662e872907083337e735359a8ad9611dd40d1",
+      "reason": "Import, texture or tiny triangle hold",
+      "status": "excluded from count"
+    }
+  },
+  "verification": "Remote Git checkout, blob ID, gzip CRC and catalog byte count and original SHA256, normalized vertices compared against available fingerprints. Blender mesh and image checks. Single view screened."
+}
