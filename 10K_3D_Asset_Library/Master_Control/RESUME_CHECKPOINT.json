@@ -15,7 +15,7 @@
     "muse-3d-objects": "3f2660dd96e28897f9009051c1e8adff31d4492e",
     "muse-3d-materials": "3057cd6f7a894acaf9c90cd65fdad25691ce1fde"
   },
-  "latest_verified_commit_sha": "68e164974085a3e521fb29892a32c695b66bf8b8",
+  "latest_verified_commit_sha": "b2b56fb5a0806944b23f680543b0ee86e739bcb8",
   "latest_verified_commit_repository": "muse-3d-architecture",
   "completed_batch": 73,
   "unfinished_batch": 74,
@@ -46,7 +46,7 @@
     "Verify botanical identity, cultural context, physical scale, topology and multiview duplicates",
     "No connected Muse runtime"
   ],
-  "next": "Verify current master head and category pins. Keep component and checksum exclusions. Continue Indian discovery.",
+  "next": "Batch 074. Compare central and category heads. Recover any unindexed package by pinned blob before new uploads. Respect V27 and V28 holds. Prioritize Indian documentation.",
   "batch_012_held": 2,
   "review_report": "Master_Control/Review_012/results.json",
   "pending_uploads": [],
@@ -117,7 +117,8 @@
     "Master_Control/V32_068.json": "05326abec38d97beb17e23e6eeaf22386ff56b21",
     "Master_Control/V32_069.json": "19fc12b4ae52885e581b3b5a4b812cb9994cb1cc",
     "Master_Control/V32_071.json": "92893160538730cdd6301614ab5446d46280764a",
-    "Master_Control/V32_072.json": "1e2785e2f3e5ad0501f77f8ebbceded180dcc355"
+    "Master_Control/V32_072.json": "1e2785e2f3e5ad0501f77f8ebbceded180dcc355",
+    "Master_Control/V32_073.json": "b2b56fb5a0806944b23f680543b0ee86e739bcb8"
   },
   "review_pending": [
     "97713",
@@ -556,7 +557,7 @@
     "muse-3d-clothing_tracked_bytes": 164524323,
     "muse-3d-modern-humans_tracked_bytes": 137023792,
     "muse-3d-historical-humans_tracked_bytes": 79698914,
-    "muse-3d-architecture_tracked_bytes": 415651687,
+    "muse-3d-architecture_tracked_bytes": 428791029,
     "muse-3d-materials_tracked_bytes": 13141615
   },
   "scheduled_automation": "Continue 10K asset acquisition, hourly cloud task active, created after two empty lookups; runs are scheduled, not proof of constant background execution."
