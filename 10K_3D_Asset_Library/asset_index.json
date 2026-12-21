@@ -45465,5 +45465,101 @@
     "muse_compatibility_status": "PENDING",
     "context": "MIA accession 29.2, bronze sculpture from India, circa 1100; after-conservation scan. Museum open metadata identifies country India. Prior Cleveland Nataraja is a separate accession, and geometry fingerprints differ. Imported height about 0.734 m versus museum listed 0.7112 m; physical scale requires review.",
     "regional_reference": "https://raw.githubusercontent.com/artsmia/collection/main/objects/0/376.json"
+  },
+  {
+    "asset_id": "V32-MIA-13212",
+    "asset_name": "Relief with a Floral Decoration",
+    "classification": "Indian",
+    "category": "architecture",
+    "batch": 67,
+    "original_source_url": "https://sketchfab.com/3d-models/none-f00af376b5214281b66b848fc4978d5f",
+    "original_creator": "Minneapolis Institute of Art",
+    "license": "CC0-1.0",
+    "license_evidence": "https://www.artheonmuseum.org/artwork/relief-with-a-floral-decoration-c-1700-f00af3",
+    "primary_repository_path": "Assets/Indian/V32-MIA-13212.glb",
+    "repository": "muse-3d-architecture",
+    "revision": "d4d3ae33648f5f1459ff42a632e1bcaf860586e6",
+    "files": [
+      {
+        "path": "Assets/Indian/V32-MIA-13212.glb",
+        "bytes": 2641052,
+        "sha256": "80885546bfe6171a13217ccbe66cf889bf8dafd87acdd56bd3e3f84205e08c99",
+        "package": {
+          "path": "Delivery/V25/V32-MIA-13212.glb.gz",
+          "git_blob": "fb5c17d10533b67a7ae69fb616ecea7d4c9a4002",
+          "sha256": "683302a80be81db928227f48a7762c7a86dabbae6ebfac6de2307b6b71880d0d",
+          "bytes": 2088909,
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/fb5c17d10533b67a7ae69fb616ecea7d4c9a4002"
+        }
+      }
+    ],
+    "sha256": "80885546bfe6171a13217ccbe66cf889bf8dafd87acdd56bd3e3f84205e08c99",
+    "preview_path": "https://github.com/oddlyloopchannelofficial-max/3d_animation/blob/v21-10k-real-acquisition/10K_3D_Asset_Library/Master_Control/Previews/V32-MIA-13212.jpg",
+    "github_verification_status": "PINNED",
+    "validation": "Master_Control/QUALITY_TRACKER.json#V32-MIA-13212",
+    "production_approval_status": "PENDING",
+    "muse_compatibility_status": "PENDING",
+    "context": "MIA accession 2000.65; mottled red sandstone relief from India, c. 1700. Museum height 1.702 m; imported mesh height 11.935 m, substantial scale correction required before production.",
+    "regional_reference": "https://raw.githubusercontent.com/artsmia/collection/main/objects/13/13212.json",
+    "license_verification_note": "The distributing Artheon record explicitly identifies the MIA scan as CC0; official MIA object metadata records Public Domain and India. Original Sketchfab listing was unavailable for direct inspection; mirror license evidence preserved. No claim of separately verified original-platform license."
+  },
+  {
+    "asset_id": "V32-MIA-5094",
+    "asset_name": "Shiva",
+    "classification": "Indian",
+    "category": "objects",
+    "batch": 67,
+    "original_source_url": "https://sketchfab.com/3d-models/none-010fea0fb44442bc8d0c6888b9d03f18",
+    "original_creator": "Minneapolis Institute of Art",
+    "license": "CC0-1.0",
+    "license_evidence": "https://www.artheonmuseum.org/artwork/shiva-late-10th-c-ce-010fea",
+    "primary_repository_path": "Assets/Indian/V32-MIA-5094.glb",
+    "repository": "muse-3d-objects",
+    "revision": "7ed5e2dbf40c31061195a7fa6f804075215a65de",
+    "files": [
+      {
+        "path": "Assets/Indian/V32-MIA-5094.glb",
+        "bytes": 7551420,
+        "sha256": "7cfb726e5a442ffbf984a9c7cd8972a3e500c553a4ce25952f08b3ca7468c002",
+        "package": {
+          "path": "Delivery/V32/V32-MIA-5094.glb.gz",
+          "format": "gzip-multipart-v1",
+          "sha256": "3218bce1238be2ea0b6cec17e1d4a8545d4815cb60e6969e71ccbd05d10a8ebd",
+          "bytes": 6665933,
+          "parts": [
+            {
+              "path": "Delivery/V32/V32-MIA-5094.glb.gz.part000",
+              "git_blob": "fb4b3069cfe9af52148ea7b7e93843699ef4b36d",
+              "bytes": 2400000,
+              "sha256": "569611fc9d044a4d9e87dcbabea68fad21da0f41ee970579ca53384973cb085d",
+              "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/fb4b3069cfe9af52148ea7b7e93843699ef4b36d"
+            },
+            {
+              "path": "Delivery/V32/V32-MIA-5094.glb.gz.part001",
+              "git_blob": "dbf8eb7570e5318e73d6ade4e2484d462cdfd493",
+              "bytes": 2400000,
+              "sha256": "b0a9c1c7ee8b4028f375ace94365d8337751213cae8347d51e043f5e954fad4d",
+              "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/dbf8eb7570e5318e73d6ade4e2484d462cdfd493"
+            },
+            {
+              "path": "Delivery/V32/V32-MIA-5094.glb.gz.part002",
+              "git_blob": "58130b80af4b38fc784a28c83bea7ddfb95989c1",
+              "bytes": 1865933,
+              "sha256": "91116e9263b44485382dcaccca2a6d070c152f69d3f8aabc8560e1cac1c81284",
+              "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/58130b80af4b38fc784a28c83bea7ddfb95989c1"
+            }
+          ]
+        }
+      }
+    ],
+    "sha256": "7cfb726e5a442ffbf984a9c7cd8972a3e500c553a4ce25952f08b3ca7468c002",
+    "preview_path": "https://github.com/oddlyloopchannelofficial-max/3d_animation/blob/v21-10k-real-acquisition/10K_3D_Asset_Library/Master_Control/Previews/V32-MIA-5094.jpg",
+    "github_verification_status": "PINNED",
+    "validation": "Master_Control/QUALITY_TRACKER.json#V32-MIA-5094",
+    "production_approval_status": "PENDING",
+    "muse_compatibility_status": "PENDING",
+    "context": "MIA accession 96.44; red sandstone Shiva from India, late 10th century. Museum height 1.2256 m, import height 1.2326 m; physical scale review pending.",
+    "regional_reference": "https://raw.githubusercontent.com/artsmia/collection/main/objects/5/5094.json",
+    "license_verification_note": "The distributing Artheon record explicitly identifies the MIA scan as CC0; official MIA object metadata records Public Domain and India. Original Sketchfab listing was unavailable for direct inspection; mirror license evidence preserved. No claim of separately verified original-platform license."
   }
 ]

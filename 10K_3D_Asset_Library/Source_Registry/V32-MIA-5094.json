@@ -1,0 +1,50 @@
+{
+  "asset_id": "V32-MIA-5094",
+  "name": "Shiva",
+  "creator": "Minneapolis Institute of Art",
+  "source": "https://sketchfab.com/3d-models/none-010fea0fb44442bc8d0c6888b9d03f18",
+  "museum_record": "https://collections.artsmia.org/art/5094/shiva-india",
+  "museum_metadata": "https://raw.githubusercontent.com/artsmia/collection/main/objects/5/5094.json",
+  "museum_accession": "96.44",
+  "acquisition_mirror": "https://www.artheonmuseum.org/artwork/shiva-late-10th-c-ce-010fea",
+  "download": "https://images.artheonmuseum.org/ugc/sketchfab/010fea0fb44442bc8d0c6888b9d03f18.glb",
+  "license": "CC0-1.0",
+  "license_evidence": "https://www.artheonmuseum.org/artwork/shiva-late-10th-c-ce-010fea",
+  "license_verification_note": "The distributing Artheon record explicitly identifies the MIA scan as CC0; official MIA object metadata records Public Domain and India. Original Sketchfab listing was unavailable for direct inspection; mirror license evidence preserved. No claim of separately verified original-platform license.",
+  "classification": "Indian",
+  "classification_basis": "MIA accession 96.44; red sandstone Shiva from India, late 10th century. Museum height 1.2256 m, import height 1.2326 m; physical scale review pending.",
+  "sha256": "7cfb726e5a442ffbf984a9c7cd8972a3e500c553a4ce25952f08b3ca7468c002",
+  "bytes": 7551420,
+  "geometry_fingerprint": "d677d392f2b5e0a304d65933854540f162d6f45a6ad9bc12f3d5107cfc836eeb",
+  "package": {
+    "path": "Delivery/V32/V32-MIA-5094.glb.gz",
+    "format": "gzip-multipart-v1",
+    "sha256": "3218bce1238be2ea0b6cec17e1d4a8545d4815cb60e6969e71ccbd05d10a8ebd",
+    "bytes": 6665933,
+    "parts": [
+      {
+        "path": "Delivery/V32/V32-MIA-5094.glb.gz.part000",
+        "git_blob": "fb4b3069cfe9af52148ea7b7e93843699ef4b36d",
+        "bytes": 2400000,
+        "sha256": "569611fc9d044a4d9e87dcbabea68fad21da0f41ee970579ca53384973cb085d",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/fb4b3069cfe9af52148ea7b7e93843699ef4b36d"
+      },
+      {
+        "path": "Delivery/V32/V32-MIA-5094.glb.gz.part001",
+        "git_blob": "dbf8eb7570e5318e73d6ade4e2484d462cdfd493",
+        "bytes": 2400000,
+        "sha256": "b0a9c1c7ee8b4028f375ace94365d8337751213cae8347d51e043f5e954fad4d",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/dbf8eb7570e5318e73d6ade4e2484d462cdfd493"
+      },
+      {
+        "path": "Delivery/V32/V32-MIA-5094.glb.gz.part002",
+        "git_blob": "58130b80af4b38fc784a28c83bea7ddfb95989c1",
+        "bytes": 1865933,
+        "sha256": "91116e9263b44485382dcaccca2a6d070c152f69d3f8aabc8560e1cac1c81284",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/58130b80af4b38fc784a28c83bea7ddfb95989c1"
+      }
+    ]
+  },
+  "remote_commit": "7ed5e2dbf40c31061195a7fa6f804075215a65de",
+  "remote_verified": true
+}
