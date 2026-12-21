@@ -40,7 +40,7 @@ with tempfile.TemporaryDirectory(dir='/workspace') as tmp:
  execute(code('audit32.py').split('pins={};')[0].replace('==17','=='+n))
  run('python','capacity31.py')
  (M/'PROGRESS.md').write_text((D/'PROGRESS.md').read_text().replace('](Master_Control/',']('))
- if B==80:run('python','save32.py')
+ if B==81:run('python','save32.py')
  if B==35:shutil.copy('storage31.json',M/'V32_RECOVERY.json')
  for f,suffix in [('push29',''),('ck29','a')]:
   if suffix:execute(code('seal28.py'))

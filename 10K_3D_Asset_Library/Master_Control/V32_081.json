@@ -1,0 +1,66 @@
+{
+  "staging": {
+    "available": 3171270656,
+    "peak_estimate": 469762048
+  },
+  "candidate_review": {
+    "refs": [],
+    "indian": [],
+    "omit": [],
+    "contexts": {
+      "0": "Wooden Ganesha mask from Ubud traditional market, Bali, Indonesia. Creator-provided context. International."
+    }
+  },
+  "previous_master": "d45df8d0b118049538164269899a407d80735b20",
+  "receipts": [
+    {
+      "sha": "0c6d2ff3079b862c106a1e9a4337fb7e4ad8e1d0",
+      "repo": "oddlyloopchannelofficial-max/muse-3d-objects",
+      "entries": [
+        {
+          "path": "Delivery/V25/V32-SK-2BEEF44155D9435A8A71F5BFCDC21A9B.glb.gz",
+          "sha": "aeac768db3037f8cf2141652dc676b8f04a065a2",
+          "verified": true,
+          "source": "https://sketchfab.com/3d-models/ganesha-wooden-mask-2beef44155d9435a8a71f5bfcdc21a9b",
+          "license": "CC-BY-4.0",
+          "evidence": "https://sketchfab.com/3d-models/ganesha-wooden-mask-2beef44155d9435a8a71f5bfcdc21a9b",
+          "packed_sha256": "d5e40b4f27678f0f757a317f1e256e2b5698582159b2dc93dca5829948a1a3b5",
+          "slug": "0",
+          "sha256": "614003e35865255b7d06f38be6d6b1cda0aca041643798f5e94c9133a88b375c",
+          "ref": null,
+          "url": "https://sketchfab.com/3d-models/ganesha-wooden-mask-2beef44155d9435a8a71f5bfcdc21a9b",
+          "download": "https://images.artheonmuseum.org/ugc/sketchfab/2beef44155d9435a8a71f5bfcdc21a9b.glb",
+          "name": "Ganesha wooden mask",
+          "geometry": "356a9b8aa87a571ed2d194981276f4eb0817a9c4fad925d7da305fd82df89e04",
+          "scene": "Wooden Ganesha mask from Ubud traditional market, Bali, Indonesia. Creator-provided context. International.",
+          "creator": "Rigsters (https://sketchfab.com/rigsters)",
+          "credit": "Ganesha wooden mask by Rigsters (https://sketchfab.com/rigsters) — https://sketchfab.com/3d-models/ganesha-wooden-mask-2beef44155d9435a8a71f5bfcdc21a9b — CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ — ArtHéon GLB preserved unchanged. Preview rendered in Blender. Retain this attribution on redistribution.",
+          "license_record": {
+            "uid": "322a749bcfa841b29dff1e8a1bb74b0b",
+            "label": "CC Attribution"
+          },
+          "provider_metadata": {
+            "author": "Rigsters (https://sketchfab.com/rigsters)",
+            "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+            "source": "https://sketchfab.com/3d-models/ganesha-wooden-mask-2beef44155d9435a8a71f5bfcdc21a9b",
+            "title": "Ganesha wooden mask"
+          }
+        }
+      ]
+    }
+  ],
+  "original_bytes": 9509180,
+  "packed_bytes": 8874205,
+  "excluded": {
+    "1": {
+      "source": "https://sketchfab.com/3d-models/none-fd3eb0c9390c486ebaa4d9dc231c9c29",
+      "download": "https://images.artheonmuseum.org/ugc/sketchfab/fd3eb0c9390c486ebaa4d9dc231c9c29.glb",
+      "sha256": "2b247bc4d7aae19d01c2b945e1a2af701488e8d224a859fdc81c044281a60b9b",
+      "reason": "Identity, license or face count requires review",
+      "catalog_faces": 154244,
+      "import_faces": 154243,
+      "status": "excluded from count"
+    }
+  },
+  "verification": "Remote Git checkout, blob ID, gzip CRC and catalog byte count and original SHA256, normalized vertices compared against available fingerprints. Blender mesh and image checks. Single view screened."
+}
