@@ -1,0 +1,105 @@
+{
+  "staging": {
+    "available": 3590971392,
+    "peak_estimate": 201448864,
+    "original_sizes": {
+      "mongoose": 3355816,
+      "asian-water-buffalo": 1482416,
+      "river-otter": 2151568,
+      "giant-tortoise": 2517668,
+      "amur-leopard": 3090728
+    }
+  },
+  "candidate_review": {
+    "scene": "International wildlife study",
+    "omit": [
+      2,
+      5
+    ],
+    "refs": []
+  },
+  "catalog": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/catalog.json",
+  "catalog_sha256": "45e4af15bede7713cbb137a92f662bd89a8cd03af2746068dcaafd7abe909a55",
+  "license_sha256": "c4153609b71ed09ed2d813b7d842375f86e5e3b9644f03d63b91f837d401fa2c",
+  "previous_master": "1cf68ebf0537db585ac1f78f474f19882e155838",
+  "receipts": [
+    {
+      "sha": "53a263ebb630bc76c812ee98c77dc736363f781a",
+      "repo": "oddlyloopchannelofficial-max/muse-3d-animals",
+      "entries": [
+        {
+          "path": "Delivery/V25/V31-MINT-GIANT-TORTOISE.glb.gz",
+          "sha": "7f0f6835e65fbdd2363e6cbc2df22379f9fab9cd",
+          "verified": true,
+          "source": "https://mint.gg/free-3d-models/giant-tortoise",
+          "license": "CC0-1.0",
+          "evidence": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/README.md#license",
+          "packed_sha256": "be8bd01ec405a7d4c6ebb2f025b8d67fd539f9d3e3f3ce3ec1b6fe048345d937",
+          "slug": "giant-tortoise",
+          "sha256": "d4450cec029b46e5faa4ee5f8b7c9d5689ad3f7e7b8df788f564e39698ca5d86",
+          "ref": null,
+          "url": "https://mint.gg/free-3d-models/giant-tortoise",
+          "download": "https://cdn.mint.gg/owned-artifacts/2dfe97b4be1bb3272bcac5e197eda65690999901560e189029fa37e8969f2983",
+          "name": "Giant Tortoise",
+          "geometry": "34906f160c7c508e50f4b5bdd50f46ae407b27aeba1e08d154db79216b3637d9",
+          "scene": "International wildlife study"
+        },
+        {
+          "path": "Delivery/V25/V31-MINT-MONGOOSE.glb.gz",
+          "sha": "a27780c2f03f39351215e67df7a978120ce24201",
+          "verified": true,
+          "source": "https://mint.gg/free-3d-models/mongoose",
+          "license": "CC0-1.0",
+          "evidence": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/README.md#license",
+          "packed_sha256": "93e1f99813fead1995a76034b83e24f5a89fff565b5440074da61e9b11da5320",
+          "slug": "mongoose",
+          "sha256": "683faa4ec9afe2e9dabfd1e86a17af0ea70df1647697aaf48831bbf3d399147e",
+          "ref": null,
+          "url": "https://mint.gg/free-3d-models/mongoose",
+          "download": "https://cdn.mint.gg/owned-artifacts/1d89c49d039c4b5cfa8c17a1366ad96df6d059da20de688a3ec5294b5edd2b8c",
+          "name": "Mongoose",
+          "geometry": "056c40c366f737535532e7efa4e53558d6e365a7c9e4a55abbf9b9736228f72a",
+          "scene": "International wildlife study"
+        },
+        {
+          "path": "Delivery/V25/V31-MINT-RIVER-OTTER.glb.gz",
+          "sha": "cba37ccf78c1cdcb51dacdba48ea8a49b570d7d3",
+          "verified": true,
+          "source": "https://mint.gg/free-3d-models/river-otter",
+          "license": "CC0-1.0",
+          "evidence": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/README.md#license",
+          "packed_sha256": "a4cc48ee1ff0fcfc6185c7dff3875801e4c9c75958a67b1ec96231c3c4c336f2",
+          "slug": "river-otter",
+          "sha256": "6c5c1893c6b1f78b3d623c556fc24c5dd5b02d75c1b9545618904b27e04a8b64",
+          "ref": null,
+          "url": "https://mint.gg/free-3d-models/river-otter",
+          "download": "https://cdn.mint.gg/owned-artifacts/c75e004c073a619414d03aeb5bf2647404124df09abe60d4c19c3b1e81a58ed1",
+          "name": "River Otter",
+          "geometry": "5cb67e3f3e69858573e227deb5807d867fd4ba99f6af9066dcab54f992c86aee",
+          "scene": "International wildlife study"
+        }
+      ]
+    }
+  ],
+  "original_bytes": 8025052,
+  "packed_bytes": 7185341,
+  "excluded": {
+    "asian-water-buffalo": {
+      "source": "https://mint.gg/free-3d-models/asian-water-buffalo",
+      "download": "https://cdn.mint.gg/owned-artifacts/dfb6f7b276c38b408bacc781a56482a1ef5d25d07727796ebffd3b4fd63a356d",
+      "sha256": "17ec8228aa097cfaf3c797117e7469c01cffab720e16d57f7a653d490a849379",
+      "geometry": "a9c2e22a726da176b35bb88e69b961e986fb32defde91a7c6305cf1f2c1d7da0",
+      "reason": "Visual or variant review",
+      "status": "excluded from count"
+    },
+    "amur-leopard": {
+      "source": "https://mint.gg/free-3d-models/amur-leopard",
+      "download": "https://cdn.mint.gg/owned-artifacts/4885115cb64efe05de892225c0430511566718ac008df7217b11d76dcdc1d7d8",
+      "sha256": "799e2e18ba1accaa8e9eb8533509b5c7521f9644fc4e6aec9cc20101eb509028",
+      "geometry": "d07a80dbec6da49dbadf22b1bfe625c311576f7c37ac7f8435448760be99ae4b",
+      "reason": "Visual or variant review",
+      "status": "excluded from count"
+    }
+  },
+  "verification": "Remote Git checkout, blob ID, gzip CRC and catalog byte count and original SHA256, normalized vertices compared against available fingerprints. Blender mesh and image checks. Single view screened."
+}
