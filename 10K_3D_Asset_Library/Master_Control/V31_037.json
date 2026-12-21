@@ -1,0 +1,116 @@
+{
+  "staging": {
+    "available": 3728244736,
+    "peak_estimate": 168545632,
+    "original_sizes": {
+      "cricket-ball": 1510624,
+      "cricket-batting-gloves": 1644780,
+      "field-hockey-goal": 1858340,
+      "badminton-shuttlecock": 1517496,
+      "badminton-net": 1954052
+    }
+  },
+  "candidate_review": {
+    "scene": "International sports",
+    "omit": [],
+    "refs": [
+      {
+        "numbers": [
+          1
+        ],
+        "url": "https://www.bcci.tv/",
+        "label": "Indian cricket practice gear"
+      },
+      {
+        "numbers": [
+          2,
+          3
+        ],
+        "url": "https://kheloindia.gov.in/",
+        "label": "Khelo India badminton training"
+      }
+    ]
+  },
+  "catalog": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/catalog.json",
+  "catalog_sha256": "45e4af15bede7713cbb137a92f662bd89a8cd03af2746068dcaafd7abe909a55",
+  "license_sha256": "c4153609b71ed09ed2d813b7d842375f86e5e3b9644f03d63b91f837d401fa2c",
+  "previous_master": "44a9fdaf4d3c8edf4ccf1423a52dd7f2cff449ba",
+  "receipts": [
+    {
+      "sha": "95d54b80cd9248f7d8f73ba78c9bc60ec39c081a",
+      "repo": "oddlyloopchannelofficial-max/muse-3d-objects",
+      "entries": [
+        {
+          "path": "Delivery/V25/V31-MINT-BADMINTON-NET.glb.gz",
+          "sha": "048385259cac8a457f536bc8fe848afd30e01299",
+          "verified": true,
+          "source": "https://mint.gg/free-3d-models/badminton-net",
+          "license": "CC0-1.0",
+          "evidence": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/README.md#license",
+          "packed_sha256": "7ab5e0fe6e811b00978a892b8365b2866b2b23eb248a2b70b7c0ee1ef0da529d",
+          "slug": "badminton-net",
+          "sha256": "1c3d688a7a907296071f6bc6005cc718af100f2b1857ab644f0dd8a8814b877b",
+          "ref": "https://kheloindia.gov.in/",
+          "url": "https://mint.gg/free-3d-models/badminton-net",
+          "download": "https://cdn.mint.gg/owned-artifacts/6df766c036c72807114c6807622d1462ae542269dbe182314912da6dbf7ec0d9",
+          "name": "Badminton Net",
+          "geometry": "5a006c397fdb2b16a94e71803ace8fc17922963879a224a03eab78f01d175343",
+          "scene": "Khelo India badminton training"
+        },
+        {
+          "path": "Delivery/V25/V31-MINT-BADMINTON-SHUTTLECOCK.glb.gz",
+          "sha": "acc81a2a5d47eb31f4b5c9fdd01f622c3064655f",
+          "verified": true,
+          "source": "https://mint.gg/free-3d-models/badminton-shuttlecock",
+          "license": "CC0-1.0",
+          "evidence": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/README.md#license",
+          "packed_sha256": "77378c2f2e010855433a398d9d44f886cade287778939cd0fbdcd616677b70a2",
+          "slug": "badminton-shuttlecock",
+          "sha256": "6b6c339c3d9696fa8dd7af0836d1d909431b27273778486167a675a7bbaeca49",
+          "ref": "https://kheloindia.gov.in/",
+          "url": "https://mint.gg/free-3d-models/badminton-shuttlecock",
+          "download": "https://cdn.mint.gg/owned-artifacts/32d5f8093fc220688b407059296446f90f5466505fc5697f41cc2019b85849b8",
+          "name": "Badminton Shuttlecock",
+          "geometry": "537204c5a81f5af99515cfad3e71a5f660aea69f446158df1bd52ccfcb51acc6",
+          "scene": "Khelo India badminton training"
+        },
+        {
+          "path": "Delivery/V25/V31-MINT-CRICKET-BATTING-GLOVES.glb.gz",
+          "sha": "5a0cb53d9911dca769e7a812cb8e73ce80ad2e59",
+          "verified": true,
+          "source": "https://mint.gg/free-3d-models/cricket-batting-gloves",
+          "license": "CC0-1.0",
+          "evidence": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/README.md#license",
+          "packed_sha256": "405c512193226aadbac74afaf84c13bcd74443f2dd527517cf7f28f1d82adbca",
+          "slug": "cricket-batting-gloves",
+          "sha256": "3a6b7954b8ca420820f4622ad834e991b0c9db93114e75301f8d00e338d88d87",
+          "ref": "https://www.bcci.tv/",
+          "url": "https://mint.gg/free-3d-models/cricket-batting-gloves",
+          "download": "https://cdn.mint.gg/owned-artifacts/63bd7b7fa25a887aaf2710205ff2d025b62b4da2e00306c37cd64fd79288297a",
+          "name": "Cricket Batting Gloves",
+          "geometry": "0d34de5c7d47da94466bf34d7f90249a7d007c0479a512adda9ce51aeab75067",
+          "scene": "Indian cricket practice gear"
+        }
+      ]
+    }
+  ],
+  "original_bytes": 5116328,
+  "packed_bytes": 4187936,
+  "excluded": {
+    "cricket-ball": {
+      "source": "https://mint.gg/free-3d-models/cricket-ball",
+      "download": "https://cdn.mint.gg/owned-artifacts/59e9930b2334dea6633e252e0048fe802d8dde3d5483157bf5091967078a51e0",
+      "sha256": "07d04871e5e6efeac1f364425e7dd4502a31eb82a5a62e0c53f77513113e02fc",
+      "reason": "Import, texture or tiny triangle hold",
+      "status": "excluded from count"
+    },
+    "field-hockey-goal": {
+      "source": "https://mint.gg/free-3d-models/field-hockey-goal",
+      "download": "https://cdn.mint.gg/owned-artifacts/13ad8766fbc486da7beb6c7d31dde5d7d6cb5b99727af54a85c02607616dd256",
+      "sha256": "573d23d85ade3dbf3996d0c9c8146a2edbd576504d64f1da1b42048a6eafd8f4",
+      "reason": "Import, texture or tiny triangle hold",
+      "status": "excluded from count"
+    }
+  },
+  "verification": "Remote Git checkout, blob ID, gzip CRC and catalog byte count and original SHA256, normalized vertices compared against available fingerprints. Blender mesh and image checks. Single view screened."
+}
