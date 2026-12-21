@@ -1,9 +1,9 @@
-# V29 · Batch 033
+# V29 · Batch 034
 
-1,262 of 10,000 downloaded and stored. 8,738 remaining. Indian focus 463 of 7,000 and international 799 of 3,000. Prior scene classifications remain provisional. Two generated studies excluded.
+1,269 of 10,000 downloaded and stored. 8,731 remaining. Indian focus 466 of 7,000 and international 803 of 3,000. Prior scene classifications remain provisional. Two generated studies excluded.
 
-Mint supplied 27 CC0 models in this batch. Original size 34,918,640 bytes, packed size 26,732,508 bytes. See [receipt and exclusions](Master_Control/V29_033.json). The library contains 3,179,804,249 original bytes. Storage for the full target remains unconfirmed.
+Mint supplied 7 CC0 models in this batch. Original size 9,054,696 bytes, packed size 6,810,342 bytes. See [receipt and exclusions](Master_Control/V29_034.json). The library contains 3,188,858,945 original bytes. Storage for the full target remains unconfirmed.
 
-Regional counts describe scene use. Generic models are not authenticated local objects. 23 candidates remain excluded. Next batch 034.
+Regional counts describe scene use. Generic models are not authenticated local objects. 5 candidates remain excluded. Next batch 035.
 
 Blender 4.3.2 imported the new models. Geometry, textures and single views were checked. Scale, cultural context, production approval, rigging, animation and live Muse support require separate review. Additional spend ₹0.
