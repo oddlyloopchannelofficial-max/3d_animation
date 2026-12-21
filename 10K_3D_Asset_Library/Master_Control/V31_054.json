@@ -1,0 +1,100 @@
+{
+  "staging": {
+    "available": 3551469568,
+    "peak_estimate": 227423584,
+    "original_sizes": {
+      "dairy-cow-shed": 2820768,
+      "grain-silo": 2711616,
+      "open-hay-barn": 2731100,
+      "brick-textile-mill": 3478512,
+      "metal-water-tower": 4103040
+    }
+  },
+  "candidate_review": {
+    "scene": "International agriculture and industrial architecture",
+    "omit": [],
+    "refs": []
+  },
+  "catalog": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/catalog.json",
+  "catalog_sha256": "45e4af15bede7713cbb137a92f662bd89a8cd03af2746068dcaafd7abe909a55",
+  "license_sha256": "c4153609b71ed09ed2d813b7d842375f86e5e3b9644f03d63b91f837d401fa2c",
+  "previous_master": "150d8690869a1cd0bc9693a268a9b1a14fe9351b",
+  "receipts": [
+    {
+      "sha": "d0538a5b334e6ec7467e70e29986fefa78696c36",
+      "repo": "oddlyloopchannelofficial-max/muse-3d-architecture",
+      "entries": [
+        {
+          "path": "Delivery/V25/V31-MINT-BRICK-TEXTILE-MILL.glb.gz",
+          "sha": "a3821817604d9ce7d71d7807edd261353c8bb49d",
+          "verified": true,
+          "source": "https://mint.gg/free-3d-models/brick-textile-mill",
+          "license": "CC0-1.0",
+          "evidence": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/README.md#license",
+          "packed_sha256": "dee93daa5ff07b9a3891bcd30ef680f1bf3ad568cbc6fd19b42132ae81b0d771",
+          "slug": "brick-textile-mill",
+          "sha256": "79ddd2e4109457e2bb7ea9581ded55bade0ecc0b21aab89fe12830af76002747",
+          "ref": null,
+          "url": "https://mint.gg/free-3d-models/brick-textile-mill",
+          "download": "https://cdn.mint.gg/owned-artifacts/5d27e6b6b0bd3bca95ff94a3662b41e2aaa2efa4d279d89f12e6f8ace29ae694",
+          "name": "Brick Textile Mill",
+          "geometry": "d5cf42a07432cc54051b57237a234612e847106776d84aceb011ca9a5d699ad4",
+          "scene": "International agriculture and industrial architecture"
+        },
+        {
+          "path": "Delivery/V25/V31-MINT-DAIRY-COW-SHED.glb.gz",
+          "sha": "69154b531903e1e413b0f29287c573df6a4f9418",
+          "verified": true,
+          "source": "https://mint.gg/free-3d-models/dairy-cow-shed",
+          "license": "CC0-1.0",
+          "evidence": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/README.md#license",
+          "packed_sha256": "ba5735cd730616c3c733497c78fb337a3097d8900251c120ac3fbb6f01fabae8",
+          "slug": "dairy-cow-shed",
+          "sha256": "f74e688377587c0e9082884e6255ca5caf4e04c2e2765d37d71367b044579437",
+          "ref": null,
+          "url": "https://mint.gg/free-3d-models/dairy-cow-shed",
+          "download": "https://cdn.mint.gg/owned-artifacts/a5b524e865c0e45230c58ad45a7dfbd8ae1fe231243d27fa9df652282305be41",
+          "name": "Dairy Cow Shed",
+          "geometry": "4da3ee81f1abc91219f62fc0622633a7d9aea0952d80a85939d46256d5d9b2da",
+          "scene": "International agriculture and industrial architecture"
+        },
+        {
+          "path": "Delivery/V25/V31-MINT-GRAIN-SILO.glb.gz",
+          "sha": "1454898861cb133a80d3fdde9cb28487f232720f",
+          "verified": true,
+          "source": "https://mint.gg/free-3d-models/grain-silo",
+          "license": "CC0-1.0",
+          "evidence": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/README.md#license",
+          "packed_sha256": "6cf4d985a59ca8cf218f545ce2c51dfc56e75184c9546f43a6c43efe80ff3cc9",
+          "slug": "grain-silo",
+          "sha256": "7cfc3cb2969c46cd36d0edf8cd5feace46b367f4644ccb5b3d71ef14b9d4fd88",
+          "ref": null,
+          "url": "https://mint.gg/free-3d-models/grain-silo",
+          "download": "https://cdn.mint.gg/owned-artifacts/219e5655ae91925b3db46aeaba34cba27793e87d088a12b8739e72d6316afec3",
+          "name": "Grain Silo",
+          "geometry": "304075e5d89597a5416db427a16dc3a62fdd0f6ba6c4f30d5eed7b247f8909ff",
+          "scene": "International agriculture and industrial architecture"
+        }
+      ]
+    }
+  ],
+  "original_bytes": 9010896,
+  "packed_bytes": 7846575,
+  "excluded": {
+    "open-hay-barn": {
+      "source": "https://mint.gg/free-3d-models/open-hay-barn",
+      "download": "https://cdn.mint.gg/owned-artifacts/a0762f2a7d079465ae2b14911b4e1c6f565e0e4b615106ef4ebd110ebc482919",
+      "sha256": "e749ceaad71ed6e0c5b8f02b71f138cd203a09b0a118175826f72db9636aec00",
+      "reason": "Import, texture or tiny triangle hold",
+      "status": "excluded from count"
+    },
+    "metal-water-tower": {
+      "source": "https://mint.gg/free-3d-models/metal-water-tower",
+      "download": "https://cdn.mint.gg/owned-artifacts/bf05bbdbcf3867382bf12f1fc3e6ca6994203080b50050fee719922d201f0af3",
+      "sha256": "c2ac1e67266743e80bc15d0b7d76c9c35eefa74eb3ba23792c7472842200805b",
+      "reason": "Import, texture or tiny triangle hold",
+      "status": "excluded from count"
+    }
+  },
+  "verification": "Remote Git checkout, blob ID, gzip CRC and catalog byte count and original SHA256, normalized vertices compared against available fingerprints. Blender mesh and image checks. Single view screened."
+}
