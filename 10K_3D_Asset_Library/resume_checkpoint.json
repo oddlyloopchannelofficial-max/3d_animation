@@ -15,7 +15,7 @@
     "muse-3d-objects": "db42313366310782f0c2cb077a581104e94c80fe",
     "muse-3d-materials": "3057cd6f7a894acaf9c90cd65fdad25691ce1fde"
   },
-  "latest_verified_commit_sha": "184b6af5fe39d012cbb87d0c0b763d2160121215",
+  "latest_verified_commit_sha": "5898c9c89dcb5297ac534444eb587f3f3ee4963a",
   "latest_verified_commit_repository": "3d_animation",
   "completed_batch": 33,
   "unfinished_batch": 34,
@@ -46,7 +46,7 @@
     "Verify botanical identity, cultural context, physical scale, topology and multiview duplicates",
     "No connected Muse runtime"
   ],
-  "next": "Verify current master head and category pins. Keep component and checksum exclusions. Continue Indian discovery.",
+  "next": "Batch 034. Compare central and category heads. Recover any unindexed package by pinned blob before new uploads. Respect V27 and V28 holds. Prioritize Indian documentation.",
   "batch_012_held": 2,
   "review_report": "Master_Control/Review_012/results.json",
   "pending_uploads": [],
@@ -77,7 +77,8 @@
     "Master_Control/V29_029.json": "f41635d64a77fc809d36c7e365328f3e2788c7c7",
     "Master_Control/V29_030.json": "4429523926bffd4e0ac88832ca597716f309e270",
     "Master_Control/V29_031.json": "9b2140142a3dbd08bc14e89ca46c6cef693ade9a",
-    "Master_Control/V29_032.json": "591a131ae51323b5f16b8114dc423e066a9813c4"
+    "Master_Control/V29_032.json": "591a131ae51323b5f16b8114dc423e066a9813c4",
+    "Master_Control/V29_033.json": "5898c9c89dcb5297ac534444eb587f3f3ee4963a"
   },
   "review_pending": [
     "97713",
@@ -454,7 +455,7 @@
     "recommended_repo_GB": 10,
     "objects_tracked_bytes": 1357943806,
     "muse-3d-environments_tracked_bytes": 291684713,
-    "muse-3d-objects_tracked_bytes": 1688431517,
+    "muse-3d-objects_tracked_bytes": 1715164025,
     "muse-3d-birds-aquatic_tracked_bytes": 239850603,
     "muse-3d-animals_tracked_bytes": 243870577,
     "muse-3d-vehicles-machinery_tracked_bytes": 182923347,
