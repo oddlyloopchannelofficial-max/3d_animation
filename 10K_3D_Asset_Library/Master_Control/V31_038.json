@@ -1,0 +1,100 @@
+{
+  "staging": {
+    "available": 3718590464,
+    "peak_estimate": 164314496,
+    "original_sizes": {
+      "cricket-ground-with-pavilion": 1819680,
+      "cricket-stadium": 2827352,
+      "badminton-court": 1343268,
+      "competition-swimming-pool": 1966100
+    }
+  },
+  "candidate_review": {
+    "scene": "International sports venue",
+    "omit": [
+      2
+    ],
+    "refs": [
+      {
+        "numbers": [
+          1
+        ],
+        "url": "https://www.bcci.tv/",
+        "label": "Indian cricket grounds study, no specific location claimed"
+      },
+      {
+        "numbers": [
+          3
+        ],
+        "url": "https://kheloindia.gov.in/",
+        "label": "Khelo India swimming competition venue study"
+      }
+    ]
+  },
+  "catalog": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/catalog.json",
+  "catalog_sha256": "45e4af15bede7713cbb137a92f662bd89a8cd03af2746068dcaafd7abe909a55",
+  "license_sha256": "c4153609b71ed09ed2d813b7d842375f86e5e3b9644f03d63b91f837d401fa2c",
+  "previous_master": "093ceef936cf69ec954546979ab78f76df3a6d5c",
+  "receipts": [
+    {
+      "sha": "da0a929159d4f9bd5adf745011b1be7307e14235",
+      "repo": "oddlyloopchannelofficial-max/muse-3d-environments",
+      "entries": [
+        {
+          "path": "Delivery/V25/V31-MINT-COMPETITION-SWIMMING-POOL.glb.gz",
+          "sha": "be18e9cd965a8383913d8337d9af19427841eedc",
+          "verified": true,
+          "source": "https://mint.gg/free-3d-models/competition-swimming-pool",
+          "license": "CC0-1.0",
+          "evidence": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/README.md#license",
+          "packed_sha256": "6c3b840e0107f1ccbd2482ccf01832a9f19adbd3a90b4af7374cf5cdfe0cc44c",
+          "slug": "competition-swimming-pool",
+          "sha256": "0819e73609ddfa32d9cabc2f61f3e944e294533922db874f9c4162275bd000bb",
+          "ref": "https://kheloindia.gov.in/",
+          "url": "https://mint.gg/free-3d-models/competition-swimming-pool",
+          "download": "https://cdn.mint.gg/owned-artifacts/b2765249b4dc8f8ba1184ce30775703ecc1b3738b12e526892ce313f301dfc02",
+          "name": "Competition Swimming Pool",
+          "geometry": "365bcb8fb1a6380126e105ac4a0ff41046b2753240a6558eecd1e16cbcd7fbb6",
+          "scene": "Khelo India swimming competition venue study"
+        },
+        {
+          "path": "Delivery/V25/V31-MINT-CRICKET-GROUND-WITH-PAVILION.glb.gz",
+          "sha": "d3a066e7eaf6dd06169306d987fae4db9c524ea9",
+          "verified": true,
+          "source": "https://mint.gg/free-3d-models/cricket-ground-with-pavilion",
+          "license": "CC0-1.0",
+          "evidence": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/README.md#license",
+          "packed_sha256": "575fa297d32933e77d7860ff870fae275241ce6969da9c406799c931f8407075",
+          "slug": "cricket-ground-with-pavilion",
+          "sha256": "ae7cb1f1f7abe3c40a6eff0003ab5cee2267e84294b13edc01d71ee79765e7a3",
+          "ref": "https://www.bcci.tv/",
+          "url": "https://mint.gg/free-3d-models/cricket-ground-with-pavilion",
+          "download": "https://cdn.mint.gg/owned-artifacts/8cf1ce061026f0baa107b6f6a82bea749dbcdcb3f2a8af0189271aac112670b4",
+          "name": "Cricket Ground with Pavilion",
+          "geometry": "58f41e057da9a6b76bd3afa7adec00932c882f08ca00f8a16b2a209d1499c287",
+          "scene": "Indian cricket grounds study, no specific location claimed"
+        }
+      ]
+    }
+  ],
+  "original_bytes": 3785780,
+  "packed_bytes": 3110226,
+  "excluded": {
+    "cricket-stadium": {
+      "source": "https://mint.gg/free-3d-models/cricket-stadium",
+      "download": "https://cdn.mint.gg/owned-artifacts/4c6e18d746f3a5133acb401ec407765c0409689958ab58589606d34210f90a53",
+      "sha256": "acbb6499b88fb13105ac34430dc0a3509c45bf7cfdac432fbf3642b0a6a4db57",
+      "reason": "Import, texture or tiny triangle hold",
+      "status": "excluded from count"
+    },
+    "badminton-court": {
+      "source": "https://mint.gg/free-3d-models/badminton-court",
+      "download": "https://cdn.mint.gg/owned-artifacts/878a463ee0aef9e11616b95cfad264cb6d85405ac5643c821bae72f07433e95c",
+      "sha256": "d55b009835035c1a250ca1b6bb614260d15cc85517c7fdce66d96e28cfe8f7a0",
+      "geometry": "cf88f5bd8e011f6107719ac6de09889baa697ee43101d16bd35aaa29d6d812b0",
+      "reason": "Visual or variant review",
+      "status": "excluded from count"
+    }
+  },
+  "verification": "Remote Git checkout, blob ID, gzip CRC and catalog byte count and original SHA256, normalized vertices compared against available fingerprints. Blender mesh and image checks. Single view screened."
+}
