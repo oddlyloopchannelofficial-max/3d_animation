@@ -1,0 +1,718 @@
+{
+  "candidate_review": {
+    "scene": "International animal reference",
+    "refs": [
+      {
+        "numbers": [
+          1
+        ],
+        "url": "https://www.gbif.org/occurrence/6129923551",
+        "label": "Indian fauna study, GBIF occurrence of Musca domestica"
+      },
+      {
+        "numbers": [
+          2
+        ],
+        "url": "https://www.gbif.org/occurrence/6400323781",
+        "label": "Indian fauna study, GBIF occurrence of Rattus norvegicus"
+      },
+      {
+        "numbers": [
+          3
+        ],
+        "url": "https://www.gbif.org/occurrence/6499102795",
+        "label": "Indian fauna study, GBIF occurrence of Gekko gecko"
+      },
+      {
+        "numbers": [
+          4
+        ],
+        "url": "https://www.gbif.org/occurrence/6470740597",
+        "label": "Indian fauna study, GBIF occurrence of Eublepharis macularius"
+      },
+      {
+        "numbers": [
+          5
+        ],
+        "url": "https://www.gbif.org/occurrence/6906835431",
+        "label": "Indian fauna study, GBIF occurrence of Malayopython reticulatus"
+      },
+      {
+        "numbers": [
+          6
+        ],
+        "url": "https://www.gbif.org/occurrence/6499680783",
+        "label": "Indian fauna study, GBIF occurrence of Ovis ammon"
+      },
+      {
+        "numbers": [
+          8
+        ],
+        "url": "https://www.gbif.org/occurrence/5938305962",
+        "label": "Indian fauna study, GBIF occurrence of Canis lupus"
+      },
+      {
+        "numbers": [
+          14
+        ],
+        "url": "https://www.gbif.org/occurrence/5938055545",
+        "label": "Indian fauna study, GBIF occurrence of Helarctos malayanus"
+      },
+      {
+        "numbers": [
+          16
+        ],
+        "url": "https://www.gbif.org/occurrence/5938102965",
+        "label": "Indian fauna study, GBIF occurrence of Panthera pardus"
+      },
+      {
+        "numbers": [
+          19
+        ],
+        "url": "https://www.gbif.org/occurrence/6129928734",
+        "label": "Indian fauna study, GBIF occurrence of Trachemys scripta"
+      }
+    ],
+    "omit": [
+      9,
+      10,
+      12,
+      13,
+      15,
+      17,
+      18,
+      26,
+      28,
+      29,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      40,
+      41,
+      42
+    ]
+  },
+  "catalog": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/catalog.json",
+  "catalog_sha256": "45e4af15bede7713cbb137a92f662bd89a8cd03af2746068dcaafd7abe909a55",
+  "license_sha256": "c4153609b71ed09ed2d813b7d842375f86e5e3b9644f03d63b91f837d401fa2c",
+  "previous_master": "216a0de988f35eaf4437ae06981b134e74fc2f42",
+  "receipts": [
+    {
+      "sha": "8b0d57681226b422ca4366942653e3def6100eb4",
+      "repo": "oddlyloopchannelofficial-max/muse-3d-animals",
+      "entries": [
+        {
+          "path": "Delivery/V25/V29-MINT-APHID.glb.gz",
+          "sha": "f1ba0dd5b25913719c81076b4c0c2f696193521a",
+          "verified": true,
+          "source": "https://mint.gg/free-3d-models/aphid",
+          "license": "CC0-1.0",
+          "evidence": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/README.md#license",
+          "packed_sha256": "248d745ad505506eaaefe7c4265a0ef317e467f9c94401a1694d9b2d9d097d63",
+          "slug": "aphid",
+          "sha256": "a207b06c97a941970293b98ac6c7e6c0adf45ec68ced5e81536bec1648f4e839",
+          "ref": null,
+          "url": "https://mint.gg/free-3d-models/aphid",
+          "download": "https://cdn.mint.gg/owned-artifacts/e04fc0f8f4bec201f03dfc6fe056d7d6374ce590574b45b387d66b7e37875a0b",
+          "name": "Aphid",
+          "geometry": "d3f56292941767e4b0c64db5bbaebe40516070fe2c66da1d77135c1e653db6e5",
+          "scene": "International animal reference"
+        },
+        {
+          "path": "Delivery/V25/V29-MINT-ARGALI-SHEEP.glb.gz",
+          "sha": "66f71e6997b8051f112853b9cee13b8b198b2de1",
+          "verified": true,
+          "source": "https://mint.gg/free-3d-models/argali-sheep",
+          "license": "CC0-1.0",
+          "evidence": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/README.md#license",
+          "packed_sha256": "a46364713e3a0a6db924d0227d3f3a55f7c1b2495a63539afff32c4f1d629dd2",
+          "slug": "argali-sheep",
+          "sha256": "278c1aed1391d906fb187658ec749ea642df79bda421ee39b182410b964efa53",
+          "ref": "https://www.gbif.org/occurrence/6499680783",
+          "url": "https://mint.gg/free-3d-models/argali-sheep",
+          "download": "https://cdn.mint.gg/owned-artifacts/b3a682f186695780a4deac6fcb73b420180ee14f77dae7c37bbdd136926d5ea5",
+          "name": "Argali Sheep",
+          "geometry": "8f7ab96433b004c4dfab8240351a39dfa2b83801a78812095615d558d0006019",
+          "scene": "Indian fauna study, GBIF occurrence of Ovis ammon"
+        },
+        {
+          "path": "Delivery/V25/V29-MINT-BRAHMAN-COW.glb.gz",
+          "sha": "e34fcda7652128c06f8fa201385635c7249418f2",
+          "verified": true,
+          "source": "https://mint.gg/free-3d-models/brahman-cow",
+          "license": "CC0-1.0",
+          "evidence": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/README.md#license",
+          "packed_sha256": "9c4c21b6defec6f98e97ff9e023f19a9f14c721c26aa3175ebcf0725d9331c88",
+          "slug": "brahman-cow",
+          "sha256": "1f71a8cf85afc7c14186c4e9a5eef9e94e485158658dc0bc492a0f44391dc65f",
+          "ref": null,
+          "url": "https://mint.gg/free-3d-models/brahman-cow",
+          "download": "https://cdn.mint.gg/owned-artifacts/7498050eba76254453398e0fa56093ddc9482b795cf7f1fa15e5680b9c6f1fca",
+          "name": "Brahman Cow",
+          "geometry": "d0a71512ce4842ad28a24f3bc7432a7fa75e4c477028b0811beb4c8a1655a02a",
+          "scene": "International animal reference"
+        },
+        {
+          "path": "Delivery/V25/V29-MINT-BROWN-RAT.glb.gz",
+          "sha": "62d56945c02a0384d3da7090dcd19f78f2392e5d",
+          "verified": true,
+          "source": "https://mint.gg/free-3d-models/brown-rat",
+          "license": "CC0-1.0",
+          "evidence": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/README.md#license",
+          "packed_sha256": "b3f1c3cdecf90f50fe102bb5e6c38dc30151aad042b0f43a8f830fe8e1b7db3d",
+          "slug": "brown-rat",
+          "sha256": "4d08a3d1d6f7f709c5d5a5425ecdca04a1a5f0c84b5b6121ba94df520f7948d6",
+          "ref": "https://www.gbif.org/occurrence/6400323781",
+          "url": "https://mint.gg/free-3d-models/brown-rat",
+          "download": "https://cdn.mint.gg/owned-artifacts/cb463c45cc91d74cfcdd116476e30eefc222847742429eeef10dc48d7f41acd3",
+          "name": "Brown Rat",
+          "geometry": "a866bcc0b2e3482718cd490580ce3dd85cf270a3fc682d469e0e3b6668baaf92",
+          "scene": "Indian fauna study, GBIF occurrence of Rattus norvegicus"
+        },
+        {
+          "path": "Delivery/V25/V29-MINT-CICADA.glb.gz",
+          "sha": "3a813defbec5a9a85d14f26b2f0c757f2e468fd8",
+          "verified": true,
+          "source": "https://mint.gg/free-3d-models/cicada",
+          "license": "CC0-1.0",
+          "evidence": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/README.md#license",
+          "packed_sha256": "e4f966396d1f37d03da2f0727299e54b288ecc29a8d2540e797ade4d47f601b2",
+          "slug": "cicada",
+          "sha256": "3df85d8a5e3144865d23f12a1a91544d8cc60a2d01e81e2a29ff6acccf1edab9",
+          "ref": null,
+          "url": "https://mint.gg/free-3d-models/cicada",
+          "download": "https://cdn.mint.gg/owned-artifacts/8166dcaa7c51f17b7033974186f7a0efdb77f84aee3535e92aee7029f3f096b3",
+          "name": "Cicada",
+          "geometry": "ce92dda5f5e4908a532435ed4a041c5fcbd179ef8fcb6717ddf84b7d606600c6",
+          "scene": "International animal reference"
+        },
+        {
+          "path": "Delivery/V25/V29-MINT-COMMON-HOUSEFLY.glb.gz",
+          "sha": "4ffc56b42cefafc5c5a4cbe7feba7661d792d1ef",
+          "verified": true,
+          "source": "https://mint.gg/free-3d-models/common-housefly",
+          "license": "CC0-1.0",
+          "evidence": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/README.md#license",
+          "packed_sha256": "236ad58c2e47bb529c74a0bc873079c5dbde6c61d81a98958806b583723a2fe8",
+          "slug": "common-housefly",
+          "sha256": "29b7ae2b07e0f7e156f5661b9b2c26c888f4b11504d479c38316b6d6098f5dc2",
+          "ref": "https://www.gbif.org/occurrence/6129923551",
+          "url": "https://mint.gg/free-3d-models/common-housefly",
+          "download": "https://cdn.mint.gg/owned-artifacts/f1311e66b6c071bb7fb7b244d4a0d751b03767eb14f77e38d9c4ae4df79e8676",
+          "name": "Common Housefly",
+          "geometry": "8cd9fd8e252ca67c539c119ed3ada40b0b4b3896ef61c7d9ef751c5c2bdb5996",
+          "scene": "Indian fauna study, GBIF occurrence of Musca domestica"
+        },
+        {
+          "path": "Delivery/V25/V29-MINT-GARDEN-ORB-WEAVER-SPIDER.glb.gz",
+          "sha": "b133234144ed343eca10088b19b3074a245de7a8",
+          "verified": true,
+          "source": "https://mint.gg/free-3d-models/garden-orb-weaver-spider",
+          "license": "CC0-1.0",
+          "evidence": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/README.md#license",
+          "packed_sha256": "172c32e3c90279e7759eadfd707176ae0077ff796242e1238b23ffd3e87478e7",
+          "slug": "garden-orb-weaver-spider",
+          "sha256": "40d91f11d83dd685eeb483006ff409696ba0d1132cbad48513c014f1fe34c0f0",
+          "ref": null,
+          "url": "https://mint.gg/free-3d-models/garden-orb-weaver-spider",
+          "download": "https://cdn.mint.gg/owned-artifacts/fdaf179911f5aea8a5152469203d1fddb6d919c008b41b7201fe1ec7296b426f",
+          "name": "Garden Orb Weaver Spider",
+          "geometry": "621cc2c5d9f2b26ec9b4d49dbacae14ec3221ba41cae7840eefd35762fa2d00f",
+          "scene": "International animal reference"
+        },
+        {
+          "path": "Delivery/V25/V29-MINT-GARDEN-SNAIL.glb.gz",
+          "sha": "8c08c05209fcb0ce44ca5e39199dddbad59882db",
+          "verified": true,
+          "source": "https://mint.gg/free-3d-models/garden-snail",
+          "license": "CC0-1.0",
+          "evidence": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/README.md#license",
+          "packed_sha256": "d3768c3678d8c1ccd41733197fd006f1a6859c5a12ac58725566cfeb5e8e5636",
+          "slug": "garden-snail",
+          "sha256": "1e06d854d448082b453ded2b4e61b06265bceca60da41ff7ec0e04f8e8693f53",
+          "ref": null,
+          "url": "https://mint.gg/free-3d-models/garden-snail",
+          "download": "https://cdn.mint.gg/owned-artifacts/d5f497bf9234e51f364c882d344bdca7e29c9ce3156483d0a92ec32f0c08a2be",
+          "name": "Garden Snail",
+          "geometry": "3647216568458b42937bd19e2dbc8d5fe1720396882ab4022302d3decbc5593f",
+          "scene": "International animal reference"
+        },
+        {
+          "path": "Delivery/V25/V29-MINT-GRAY-WOLF.glb.gz",
+          "sha": "e3cabef3755dc0ef37cd5c0e66a59297cc0b0dd5",
+          "verified": true,
+          "source": "https://mint.gg/free-3d-models/gray-wolf",
+          "license": "CC0-1.0",
+          "evidence": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/README.md#license",
+          "packed_sha256": "a251a84892071b8202973b6e29b2ac2720ee71805ead2cd83c4f51941937c7c4",
+          "slug": "gray-wolf",
+          "sha256": "d1406aaa131ce0f1df333f97f3b42ec08e78f0d697a2da44c7e9b03e6d3e3e33",
+          "ref": "https://www.gbif.org/occurrence/5938305962",
+          "url": "https://mint.gg/free-3d-models/gray-wolf",
+          "download": "https://cdn.mint.gg/owned-artifacts/05d6b83fe2e9ec93a133257fbe1c668d95edaf19c0342de7651a2c9331b40022",
+          "name": "Gray Wolf",
+          "geometry": "27a260bc72e5c00c66ff9a0bf21de59177b75c55c9e5c3b9925a8a0a227af136",
+          "scene": "Indian fauna study, GBIF occurrence of Canis lupus"
+        },
+        {
+          "path": "Delivery/V25/V29-MINT-GREEN-GRASSHOPPER.glb.gz",
+          "sha": "7af5a95e332c0a8105bd861ae10e26ed300e8004",
+          "verified": true,
+          "source": "https://mint.gg/free-3d-models/green-grasshopper",
+          "license": "CC0-1.0",
+          "evidence": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/README.md#license",
+          "packed_sha256": "5f3f944565e50c8f3ea4e3f3386e8053a5715389752945e986ce147ec6d4d983",
+          "slug": "green-grasshopper",
+          "sha256": "d4b04a5bd1c1176cd436398003a3439d68713ca54107e379b062632caaec6498",
+          "ref": null,
+          "url": "https://mint.gg/free-3d-models/green-grasshopper",
+          "download": "https://cdn.mint.gg/owned-artifacts/2ae4e3e1a435330b45234db119ad8c9929141c82764224aef7aa1cbaf186acef",
+          "name": "Green Grasshopper",
+          "geometry": "799476a65ede5edebb26dbebf3d93e871fefa210704ccb189c00dcf58b04ce27",
+          "scene": "International animal reference"
+        },
+        {
+          "path": "Delivery/V25/V29-MINT-GREEN-KATYDID.glb.gz",
+          "sha": "e431b13cbc4e93844b9d93c63b42ccc83aa56d99",
+          "verified": true,
+          "source": "https://mint.gg/free-3d-models/green-katydid",
+          "license": "CC0-1.0",
+          "evidence": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/README.md#license",
+          "packed_sha256": "e2d3e0a42317bc32a081e3655200e5872498186ef41f34bfe6f1d5942f02f9da",
+          "slug": "green-katydid",
+          "sha256": "cb55c610b2dc5e181c7f1db58667fb7bdf76ea243146e402ce6bed6645b21a27",
+          "ref": null,
+          "url": "https://mint.gg/free-3d-models/green-katydid",
+          "download": "https://cdn.mint.gg/owned-artifacts/6ef276813dc8eab7a976c865b38dbf47589aa0856f189224afafe977db402fb6",
+          "name": "Green Katydid",
+          "geometry": "a9cdb86508d25d02ad667bd3d492a541408f0dd23b8c893f99952c5550b62926",
+          "scene": "International animal reference"
+        },
+        {
+          "path": "Delivery/V25/V29-MINT-HOLSTEIN-COW.glb.gz",
+          "sha": "4f4bad1bd624af16512a380f785379457cab2493",
+          "verified": true,
+          "source": "https://mint.gg/free-3d-models/holstein-cow",
+          "license": "CC0-1.0",
+          "evidence": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/README.md#license",
+          "packed_sha256": "bd12a4edeb62b01350c51a39eb1ae92c6127b95fb3d892d40e0efff54475df6e",
+          "slug": "holstein-cow",
+          "sha256": "b6939616929023b30fde4c5cdfb7a71ca03f413a3a9e1acd76908032fc18729d",
+          "ref": null,
+          "url": "https://mint.gg/free-3d-models/holstein-cow",
+          "download": "https://cdn.mint.gg/owned-artifacts/6f6cebdff36ac5a079742d67e9fb43fbb35f9e9a2b619117dcfb8688272b32f4",
+          "name": "Holstein Cow",
+          "geometry": "ccd9ba9948691016371bc523dfa298f463ebc983ba596f8e4e671ce0262c2017",
+          "scene": "International animal reference"
+        },
+        {
+          "path": "Delivery/V25/V29-MINT-JEWEL-BEETLE.glb.gz",
+          "sha": "da97827a2184d3040de3f2ba1f097621d3712445",
+          "verified": true,
+          "source": "https://mint.gg/free-3d-models/jewel-beetle",
+          "license": "CC0-1.0",
+          "evidence": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/README.md#license",
+          "packed_sha256": "ef3deb98af55739afb36181ee82fc7251acbef6839b770a0e195c2a0961ed12f",
+          "slug": "jewel-beetle",
+          "sha256": "299866104528921623c1ba9e954921b1670b1a84a94d5f39b3c45e050f9a654a",
+          "ref": null,
+          "url": "https://mint.gg/free-3d-models/jewel-beetle",
+          "download": "https://cdn.mint.gg/owned-artifacts/67b6c89c0e67c2cd6d4c9e944dc8eecbdcfeb12b0e88881ee9d301021bbd1744",
+          "name": "Jewel Beetle",
+          "geometry": "80d0c34f1e051a3fb2b0e974ab9219ad3369a8b40cd6b25dd7e6f85b4399661b",
+          "scene": "International animal reference"
+        },
+        {
+          "path": "Delivery/V25/V29-MINT-JUMPING-SPIDER.glb.gz",
+          "sha": "8f23b2e201c6dc1938fe49e126ff58ef515bcda9",
+          "verified": true,
+          "source": "https://mint.gg/free-3d-models/jumping-spider",
+          "license": "CC0-1.0",
+          "evidence": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/README.md#license",
+          "packed_sha256": "d019611ea7b271bc0f5c5f3877df1ec02cbb7e09bd13f889584ede7d8e06fca8",
+          "slug": "jumping-spider",
+          "sha256": "e59d8832e29aa04963b7b8aceccdfcf3784bd4c6d71c3837c20ba77b3e7d2e8d",
+          "ref": null,
+          "url": "https://mint.gg/free-3d-models/jumping-spider",
+          "download": "https://cdn.mint.gg/owned-artifacts/eab3a490fb948a7b72a354ae7d8e792a15821f452a418b0bf0b4f4bdc5ff4604",
+          "name": "Jumping Spider",
+          "geometry": "fef3692997ee43b7eb2b9ca543acc81f1f65a8dfea812b0e56633d3f69f64ffb",
+          "scene": "International animal reference"
+        },
+        {
+          "path": "Delivery/V25/V29-MINT-LEOPARD-CUB.glb.gz",
+          "sha": "ac7589f2c0d880ee29a1e8efea8a42ec9b0a79dd",
+          "verified": true,
+          "source": "https://mint.gg/free-3d-models/leopard-cub",
+          "license": "CC0-1.0",
+          "evidence": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/README.md#license",
+          "packed_sha256": "61e9b1fd62781ed43ca71c4565f011fb87b12184a8db54c46604efcf0b73e373",
+          "slug": "leopard-cub",
+          "sha256": "e9bf610acc74dfb4139ccaebb139d38deabbdc92359c2c18d4cafeb86673928a",
+          "ref": "https://www.gbif.org/occurrence/5938102965",
+          "url": "https://mint.gg/free-3d-models/leopard-cub",
+          "download": "https://cdn.mint.gg/owned-artifacts/ba01dbb9ba5278c519f190debfe0ab49e688464f0eaafb11f391c9c79ecb9fb6",
+          "name": "Leopard Cub",
+          "geometry": "90918503e25b662903f6d2711e41a4a2d133a691155eb23720a3564f539e7d11",
+          "scene": "Indian fauna study, GBIF occurrence of Panthera pardus"
+        },
+        {
+          "path": "Delivery/V25/V29-MINT-LEOPARD-GECKO.glb.gz",
+          "sha": "9b501d85376513af271603771777968f3baabb43",
+          "verified": true,
+          "source": "https://mint.gg/free-3d-models/leopard-gecko",
+          "license": "CC0-1.0",
+          "evidence": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/README.md#license",
+          "packed_sha256": "ef5c2d8e3d3e84da0956a5f0816f9ba4b183223b870ba2dfb850af158b5b6920",
+          "slug": "leopard-gecko",
+          "sha256": "4e17124d221b05c2871eaf8dd632d5b1cc546a87919397c31147acbe9b6a0cae",
+          "ref": "https://www.gbif.org/occurrence/6470740597",
+          "url": "https://mint.gg/free-3d-models/leopard-gecko",
+          "download": "https://cdn.mint.gg/owned-artifacts/1924086a706d1c61b18ca75189c280d3195cb89de80e7b4762a4bc0082a961a7",
+          "name": "Leopard Gecko",
+          "geometry": "f6869d85a9c5b5eac500a18560ef667907f331515fb00709441d81e1289321ce",
+          "scene": "Indian fauna study, GBIF occurrence of Eublepharis macularius"
+        },
+        {
+          "path": "Delivery/V25/V29-MINT-LONGHORN-BEETLE.glb.gz",
+          "sha": "4e520ae2c1da8b1bd59552f17b31aa0949512209",
+          "verified": true,
+          "source": "https://mint.gg/free-3d-models/longhorn-beetle",
+          "license": "CC0-1.0",
+          "evidence": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/README.md#license",
+          "packed_sha256": "46228da4a3b6ecee0c347c5abec1272145077bab145296c98b04e87912a39ad0",
+          "slug": "longhorn-beetle",
+          "sha256": "af64264c9bd79f82af5c13c7373799c95c6048f08c8ab5ed7292dd2f847bf6e4",
+          "ref": null,
+          "url": "https://mint.gg/free-3d-models/longhorn-beetle",
+          "download": "https://cdn.mint.gg/owned-artifacts/bf0487033c55f3054e0cea582e29baeeb635a9ae3672aff49abda913bd0969f4",
+          "name": "Longhorn Beetle",
+          "geometry": "b435b337342f93bb5db78d86a5cb625a78ffb74a063a1caf90412ede2fd2a031",
+          "scene": "International animal reference"
+        },
+        {
+          "path": "Delivery/V25/V29-MINT-PALLASS-CAT.glb.gz",
+          "sha": "dc0a1e9302820e8d8ca830fa52e5b7c434d1a59c",
+          "verified": true,
+          "source": "https://mint.gg/free-3d-models/pallass-cat",
+          "license": "CC0-1.0",
+          "evidence": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/README.md#license",
+          "packed_sha256": "5ce88127e92af4bbbf900ab81ae5e7e1dd415b124595b4b22709421845c1f7e8",
+          "slug": "pallass-cat",
+          "sha256": "3c968b527fc0d13c803a364688424f12e19551ee2bfbb7858718d74b00487120",
+          "ref": null,
+          "url": "https://mint.gg/free-3d-models/pallass-cat",
+          "download": "https://cdn.mint.gg/owned-artifacts/5d31c388ef18aa4191677c84103052b88d3f57f5f5fcd54f3301f586ed4142d4",
+          "name": "Pallas's Cat",
+          "geometry": "8c4d68bc11f2f76a0857d6d8df0fb4fdb97f9e0e450c8f12784477c2cc892396",
+          "scene": "International animal reference"
+        },
+        {
+          "path": "Delivery/V25/V29-MINT-RED-EARED-SLIDER-TURTLE.glb.gz",
+          "sha": "45493248bdf07fd08a8b71b32d2d42d9c8f2ece8",
+          "verified": true,
+          "source": "https://mint.gg/free-3d-models/red-eared-slider-turtle",
+          "license": "CC0-1.0",
+          "evidence": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/README.md#license",
+          "packed_sha256": "538744aaf458991adcd5e9d48d40bf2784c0bc7e9905c146cb22c04f41ffbc20",
+          "slug": "red-eared-slider-turtle",
+          "sha256": "b07e275599549fc73d4c449361cbc09ce16680aec2e513f6582860b18b5052e9",
+          "ref": "https://www.gbif.org/occurrence/6129928734",
+          "url": "https://mint.gg/free-3d-models/red-eared-slider-turtle",
+          "download": "https://cdn.mint.gg/owned-artifacts/e87ab4f04f8b03ad2ceb91e55e0c7cfe6579c9b2a193bc547f8787bcbbe7f782",
+          "name": "Red-Eared Slider Turtle",
+          "geometry": "10f3e6dd71b49ba4cb3b8950a31f91d3b55d050051967bce214b1d17b8a3b571",
+          "scene": "Indian fauna study, GBIF occurrence of Trachemys scripta"
+        },
+        {
+          "path": "Delivery/V25/V29-MINT-RED-LADYBUG.glb.gz",
+          "sha": "4dca119f15c48ff70181bf064a47ab3a06fd630f",
+          "verified": true,
+          "source": "https://mint.gg/free-3d-models/red-ladybug",
+          "license": "CC0-1.0",
+          "evidence": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/README.md#license",
+          "packed_sha256": "5fbfb1dc43946c60eecd565851ffe81443d7fd38d3b476bc17d9afd3c3afa0a5",
+          "slug": "red-ladybug",
+          "sha256": "0740c0c4bfba2cf8693da3f9aeaf46391f8fe3b73f7d04190548dfa94a7faeaf",
+          "ref": null,
+          "url": "https://mint.gg/free-3d-models/red-ladybug",
+          "download": "https://cdn.mint.gg/owned-artifacts/a387d16fe3a1219ca3c0a1f0bb0de141f791e17532da92041ebe8574bc8b7be9",
+          "name": "Red Ladybug",
+          "geometry": "48f9ef10a2e127a88259428b876956779c5d26c42d89831493997cdfa6c7d9fa",
+          "scene": "International animal reference"
+        },
+        {
+          "path": "Delivery/V25/V29-MINT-RETICULATED-PYTHON.glb.gz",
+          "sha": "2e579981928a4622bd4e9f8285c902ee375a7860",
+          "verified": true,
+          "source": "https://mint.gg/free-3d-models/reticulated-python",
+          "license": "CC0-1.0",
+          "evidence": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/README.md#license",
+          "packed_sha256": "8b0d97ec8fd8de29da63621293035e24a8b63964c522cb5f07c082a8f0794aed",
+          "slug": "reticulated-python",
+          "sha256": "076211c7ee677014980e7e477b41c96a3c7c1fb92dfdfdd5f456b688d12747e0",
+          "ref": "https://www.gbif.org/occurrence/6906835431",
+          "url": "https://mint.gg/free-3d-models/reticulated-python",
+          "download": "https://cdn.mint.gg/owned-artifacts/c7b9ebfcc1b4b8ed8547cb0236653bf6b2388a5c757be711216f9a0069590d20",
+          "name": "Reticulated Python",
+          "geometry": "328d613362b4acf473870d0a63099e8d14588c4db333ef4856d8d7538e18f19b",
+          "scene": "Indian fauna study, GBIF occurrence of Malayopython reticulatus"
+        },
+        {
+          "path": "Delivery/V25/V29-MINT-ROOSTER.glb.gz",
+          "sha": "4032732fda7e69adc846812f50c638a77984bc70",
+          "verified": true,
+          "source": "https://mint.gg/free-3d-models/rooster",
+          "license": "CC0-1.0",
+          "evidence": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/README.md#license",
+          "packed_sha256": "e0044a2d3392191c8bd291b63120186ae7a07b9f3d0d4ffab8202f3bee203ac1",
+          "slug": "rooster",
+          "sha256": "6df03edf1e414b51536cfd1876d63e76ef6b92093cbd17f2b77af8b0d3dc111a",
+          "ref": null,
+          "url": "https://mint.gg/free-3d-models/rooster",
+          "download": "https://cdn.mint.gg/owned-artifacts/40a63748a49d63cd43f5d53b03edd575d1dff0f03528a574d22c3a4191f9dff1",
+          "name": "Rooster",
+          "geometry": "c0ac7c8b4fb96eaf0d2cf9d858eeaf444f4ed570a50b29555893c59a7e02a606",
+          "scene": "International animal reference"
+        },
+        {
+          "path": "Delivery/V25/V29-MINT-SUN-BEAR.glb.gz",
+          "sha": "2e7abb11397b24cca3eb9a3c593095948b73acee",
+          "verified": true,
+          "source": "https://mint.gg/free-3d-models/sun-bear",
+          "license": "CC0-1.0",
+          "evidence": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/README.md#license",
+          "packed_sha256": "a9daaaee2cc53dceaed069882f8917da59a3e3191a67e5f0caf8e782bd3d9d49",
+          "slug": "sun-bear",
+          "sha256": "6a2136c4ab7b35cf0d495c18142607bd1d960ac6d0340ab4535a3bc75bc3a911",
+          "ref": "https://www.gbif.org/occurrence/5938055545",
+          "url": "https://mint.gg/free-3d-models/sun-bear",
+          "download": "https://cdn.mint.gg/owned-artifacts/01b9297ae1fd6b1346054518295894b3aa6e49eab9cf9a12dd0780be69c6320c",
+          "name": "Sun Bear",
+          "geometry": "0581916c007e0c4f9b87496b87cfa9f5a8ab952c4b74df31d2835b08705f8eea",
+          "scene": "Indian fauna study, GBIF occurrence of Helarctos malayanus"
+        },
+        {
+          "path": "Delivery/V25/V29-MINT-TOKAY-GECKO.glb.gz",
+          "sha": "3768f9ab93c6c2a76fe43adae9a48b6c3f39939a",
+          "verified": true,
+          "source": "https://mint.gg/free-3d-models/tokay-gecko",
+          "license": "CC0-1.0",
+          "evidence": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/README.md#license",
+          "packed_sha256": "0335fd192891d7a9c610e5ec2129ca19def3684bf4920684cd1fc0b76789eda4",
+          "slug": "tokay-gecko",
+          "sha256": "5eba4a8eec57eb6b7e8d651dc0eac3da7d0bd580d93e96eb3a42c71258886813",
+          "ref": "https://www.gbif.org/occurrence/6499102795",
+          "url": "https://mint.gg/free-3d-models/tokay-gecko",
+          "download": "https://cdn.mint.gg/owned-artifacts/ac4bddd90a0f1b01c4c09b548b277d1a27b4434d0c9403a41b28fa93c20a94ae",
+          "name": "Tokay Gecko",
+          "geometry": "4c0d62b5ba5436b55f40e24a21879c24caf85b8801711975f7b9e6fa4421ebe0",
+          "scene": "Indian fauna study, GBIF occurrence of Gekko gecko"
+        }
+      ]
+    }
+  ],
+  "original_bytes": 47510388,
+  "packed_bytes": 40287414,
+  "excluded": {
+    "house-cricket": {
+      "source": "https://mint.gg/free-3d-models/house-cricket",
+      "download": "https://cdn.mint.gg/owned-artifacts/4fac351faef002959d5961c1bde421f05b55e0250af5f29e480c4d8504c14311",
+      "sha256": "8805e3cb26b58ce8f4c9566ecff96a6d1d3c33f359a4ccff973e051a69a50b75",
+      "reason": "Import, texture or tiny triangle hold",
+      "status": "excluded from count"
+    },
+    "merino-sheep": {
+      "source": "https://mint.gg/free-3d-models/merino-sheep",
+      "download": "https://cdn.mint.gg/owned-artifacts/ae42d74f4aa8e107f9f66f11c22b28f8864fb0dea1db4613b2d4b6e60ba04be0",
+      "sha256": "080b1f405814c820530aa70e85bc31ed5416a21671f4be4437764106b9688c8f",
+      "geometry": "cdd1027278c4c754a5505a0a8e84da65046c3b85479a03a8424bad663eb13adc",
+      "reason": "Visual or variant review",
+      "status": "excluded from count"
+    },
+    "mule": {
+      "source": "https://mint.gg/free-3d-models/mule",
+      "download": "https://cdn.mint.gg/owned-artifacts/2e6ba0f21d229fce1591dde95edbb2e34d024c65774836d4681dfcb8548d1570",
+      "sha256": "eb76dcc82b4575b5e43769c454bc75bd24aeb809f4562e213b558eb24aaae55e",
+      "geometry": "107e0bccfd53c76b9f53babde96e338ed59f680a18655be368d4bb5d97f64479",
+      "reason": "Visual or variant review",
+      "status": "excluded from count"
+    },
+    "aedes-dengue-mosquito": {
+      "source": "https://mint.gg/free-3d-models/aedes-dengue-mosquito",
+      "download": "https://cdn.mint.gg/owned-artifacts/3537a19e8efb2fac9483ada01632dedb55d905da27d8c80f55a5ef962e133f2b",
+      "sha256": "8fe5850f6838eff0785765fda9870decaff6ae089ee52b07c9a6e72dc801e3db",
+      "reason": "Import, texture or tiny triangle hold",
+      "status": "excluded from count"
+    },
+    "brown-swiss-cow": {
+      "source": "https://mint.gg/free-3d-models/brown-swiss-cow",
+      "download": "https://cdn.mint.gg/owned-artifacts/12caec9a6cf969590547c3671e40fb7e78db6e829e24657acf3b867139779618",
+      "sha256": "a9c7903bc9f76830049b9f45ffae7801d4513b64097e0ff8da88e408ddcbd276",
+      "geometry": "df637bf0412b0c10943685fba527aa85f221191e1a92fa93de5e0085f5a96dfc",
+      "reason": "Visual or variant review",
+      "status": "excluded from count"
+    },
+    "cane-toad": {
+      "source": "https://mint.gg/free-3d-models/cane-toad",
+      "download": "https://cdn.mint.gg/owned-artifacts/be7255d3d4bf9593ef5be7dd6f9448e2ee151428e71eeb1df6168f75ab4fbb35",
+      "sha256": "a817779587cf44b585519dadd5d86d3d6c958a778b31244f1b228d948b6f65f6",
+      "geometry": "3b5546923dbb16c79834ad611fd3890da1ca32da8f90507acfd7c861e9789a78",
+      "reason": "Visual or variant review",
+      "status": "excluded from count"
+    },
+    "sand-cat": {
+      "source": "https://mint.gg/free-3d-models/sand-cat",
+      "download": "https://cdn.mint.gg/owned-artifacts/3122747575f4548dc199d1fea4d2da7a50a1939fc73af411f5243b3dbbe76cea",
+      "sha256": "648aa606170633574c0fdf70d389d50fa4f28fa9a9bcffaf035386907d440ee7",
+      "geometry": "4f409d5cb0820a62556a2ad34774c1b3692aa5aae1733d0f89f9936ac0998766",
+      "reason": "Visual or variant review",
+      "status": "excluded from count"
+    },
+    "piglet": {
+      "source": "https://mint.gg/free-3d-models/piglet",
+      "download": "https://cdn.mint.gg/owned-artifacts/21858e96c05f3d99707b130ecb6568e6a79c6c3734d20465aa69350b7d954daf",
+      "sha256": "8133d9e37650060143330380578eba75e3b8c0721c91a7b49e27b3ab35c7a423",
+      "geometry": "c07c35597d0d7acdb95d689acd9f5ceaa11b643e7e63f7968055f5eee529eab6",
+      "reason": "Visual or variant review",
+      "status": "excluded from count"
+    },
+    "guinea-pig": {
+      "source": "https://mint.gg/free-3d-models/guinea-pig",
+      "download": "https://cdn.mint.gg/owned-artifacts/242f1228799a2c0a575747777fcdb746b2e07ce471e76be933be05e81d31ed3a",
+      "sha256": "3b45fe46e0064f03fe2095526c895c2342274b8da78ca3db47b30c19a3b43a1a",
+      "geometry": "3c775421e0e9a7cdd8ed86fa84ab0760823b74514e07266b2c2b5637bfe4ee3e",
+      "reason": "Visual or variant review",
+      "status": "excluded from count"
+    },
+    "termite-worker": {
+      "source": "https://mint.gg/free-3d-models/termite-worker",
+      "download": "https://cdn.mint.gg/owned-artifacts/e879cb7b642d2e82dcc4797c8f8c3de67fa7b82e71ae6bab5de6815fe6933678",
+      "sha256": "86495a5b3b8014fda03c50970aa2e1906976bb6852da4c2d8bdb62e18de86705",
+      "reason": "Import, texture or tiny triangle hold",
+      "status": "excluded from count"
+    },
+    "stag-beetle": {
+      "source": "https://mint.gg/free-3d-models/stag-beetle",
+      "download": "https://cdn.mint.gg/owned-artifacts/01625efe61e470d834409c2816b2a4ebc82dec9b4267e7683b8c0f2c5bcb39a9",
+      "sha256": "96e001cc802bf246b29838b5d98e55753a47003e0c8834e5b0e65e656963d6b0",
+      "geometry": "c319a1ed8971dede6750d4bbfb2ceab0b0332e01e79b95f2268bf644150f75d8",
+      "reason": "Visual or variant review",
+      "status": "excluded from count"
+    },
+    "baby-goat-kid": {
+      "source": "https://mint.gg/free-3d-models/baby-goat-kid",
+      "download": "https://cdn.mint.gg/owned-artifacts/5ada56360f11ff3b2cd3824abc50b60ed285e5821732990821aac0753afdb341",
+      "sha256": "64609d4fd45dddd3f2a2010c1c5204ecd2097c75439e027209ad52de36ec41b5",
+      "geometry": "273d9c725d449efe2cd97d54aa9e8b45353f297f12ef6ca3dd221c9f2d87b265",
+      "reason": "Visual or variant review",
+      "status": "excluded from count"
+    },
+    "white-goat": {
+      "source": "https://mint.gg/free-3d-models/white-goat",
+      "download": "https://cdn.mint.gg/owned-artifacts/7cfb2a1e3905e0778b32e7e26c75e4d95889962d96c5de2026f637c39599c244",
+      "sha256": "682cbf11d8ab50fda1177d2b0eaa41595479883aa24533819dd1df4352cf4993",
+      "geometry": "8fb75b2f7fd80d4c08e1146711419d420c00305abe4693c0cec7a415d66b6351",
+      "reason": "Visual or variant review",
+      "status": "excluded from count"
+    },
+    "black-pig": {
+      "source": "https://mint.gg/free-3d-models/black-pig",
+      "download": "https://cdn.mint.gg/owned-artifacts/78c1f3aa105d9203be1869bb43f998f42c69fbf769324bd84a3259e974c9f059",
+      "sha256": "1096ae410c28ec39727e11a626a1d038acb06ffa874aff577eac827b17016f3e",
+      "geometry": "708b92a468fd7860a1db56fc3177a4f2312ec8683876fbf315fa8b4417004803",
+      "reason": "Visual or variant review",
+      "status": "excluded from count"
+    },
+    "black-sheep": {
+      "source": "https://mint.gg/free-3d-models/black-sheep",
+      "download": "https://cdn.mint.gg/owned-artifacts/99ef9d0fb758e77edc2a394666d296fd7eb3396eba34abc16874a659711481e0",
+      "sha256": "5c09bce6a3d128b9dcc842b77ed9b1184b5b81e94b948f02572808eb0ff99e7c",
+      "geometry": "bef50416bbeda461dcb765d53b4553da8c83f917c5412f8eeae2b1978993a558",
+      "reason": "Visual or variant review",
+      "status": "excluded from count"
+    },
+    "lamb": {
+      "source": "https://mint.gg/free-3d-models/lamb",
+      "download": "https://cdn.mint.gg/owned-artifacts/a247a5ca2436b62a2b85211685a64ea826c4d3bd1a92a86ab8be0dc6d3589651",
+      "sha256": "38b4ca950e1cf2af486c12207279cd6969a5608675e79093e0ffb707794dae72",
+      "geometry": "5032db0ba597fee42d0030cf25ee5b22fd511c071bed228b968c4caa02a37546",
+      "reason": "Visual or variant review",
+      "status": "excluded from count"
+    },
+    "baby-elephant": {
+      "source": "https://mint.gg/free-3d-models/baby-elephant",
+      "download": "https://cdn.mint.gg/owned-artifacts/036cff9b97df900e16f08795e5c2f7da6996f2336b49f9d79dc8a614199bb5f3",
+      "sha256": "0dfeaf37f443225b5c02c2527e7b23914e44c7e19c1c686bacff0d04cb4b0750",
+      "geometry": "16bea02efbcb51cfd5c5357d89132b2670551f40e980dd6be49ac6700e65968e",
+      "reason": "Visual or variant review",
+      "status": "excluded from count"
+    },
+    "white-tiger": {
+      "source": "https://mint.gg/free-3d-models/white-tiger",
+      "download": "https://cdn.mint.gg/owned-artifacts/dd1b743b6dea0cbe3a15bfca59d196c17d67ec603ec23a41dab27aa9d0682e8a",
+      "sha256": "d6e01da52ff67755a72ec530f5d56e004eddb75390a7bb1f16e592252ac4c561",
+      "geometry": "d3b480409f509135e8b7cf9f5610d9f55afe2e165addee8427acc973a93c6985",
+      "reason": "Visual or variant review",
+      "status": "excluded from count"
+    },
+    "tiger-cub": {
+      "source": "https://mint.gg/free-3d-models/tiger-cub",
+      "download": "https://cdn.mint.gg/owned-artifacts/76b077a95d2747eb275492a7c236549dd74d35120e1425e63ea808cd6c9cb62d",
+      "sha256": "7b45f36d66c9bb0f84e5f069dd7947e5e5cb94136be204373a4083ca8e5026ef",
+      "geometry": "e698803601a3f6db9bfc19daa7b905c39782e0a54bb8d070f17bebf2a5f66b1d",
+      "reason": "Visual or variant review",
+      "status": "excluded from count"
+    },
+    "giant-hornet": {
+      "source": "https://mint.gg/free-3d-models/giant-hornet",
+      "download": "https://cdn.mint.gg/owned-artifacts/54841557d1676374fae759b2c1441c9684760e74d5879a69015c897b679f6e3c",
+      "sha256": "112bb53ffe45728ebbd0d9d4e53774bf835bc1e3093b5088a609f571c1bdcea7",
+      "geometry": "8ece811ec01a12fd9c5531b27f17cead62e88259447173f0917074a2bab6db1e",
+      "reason": "Visual or variant review",
+      "status": "excluded from count"
+    },
+    "spotted-pig": {
+      "source": "https://mint.gg/free-3d-models/spotted-pig",
+      "download": "https://cdn.mint.gg/owned-artifacts/27744615f8066f2a5dc98f72662009bf85015279a022554b3604b9b0855aa2e5",
+      "sha256": "a38be684775ead5a72053e465dbda13e778eae9daf8c318898d40106f40fb907",
+      "geometry": "c71ba43f366414ed795fff9ea790076656b758e2900c47ade4969d6e40c2fa1f",
+      "reason": "Visual or variant review",
+      "status": "excluded from count"
+    },
+    "common-toad": {
+      "source": "https://mint.gg/free-3d-models/common-toad",
+      "download": "https://cdn.mint.gg/owned-artifacts/fbe76f9b954a5e7a5d65bb552e6ab832d87e45594266daa096ddc70359104150",
+      "sha256": "b4f435420055d27bf661a5abbb994cbff505c1a6235b05d4abef9260ca579191",
+      "geometry": "9445d078c058da48f60de9122aa1aaed315570c30f1ec1021afa17bc64e7ae53",
+      "reason": "Visual or variant review",
+      "status": "excluded from count"
+    },
+    "leaf-tailed-gecko": {
+      "reason": "Not found in catalog",
+      "status": "excluded from count"
+    },
+    "orchid-mantis": {
+      "source": "https://mint.gg/free-3d-models/orchid-mantis",
+      "download": "https://cdn.mint.gg/owned-artifacts/38dc651de51faaf48f63582f09531f9014e8e477dd109fdeaaeb7576d3bc29ce",
+      "sha256": "3fbbe0ece3b884e9cd3ca7f1d82b4b4e5862d28c4a1733d273814a880f40df64",
+      "geometry": "f12ed35a951a5db0820797dbe327504ccd5ff6afcd39cfa25650e0b1e498f2bd",
+      "reason": "Visual or variant review",
+      "status": "excluded from count"
+    },
+    "flying-fox-bat": {
+      "source": "https://mint.gg/free-3d-models/flying-fox-bat",
+      "download": "https://cdn.mint.gg/owned-artifacts/0c1a699217e9892c15982fe863ac81dcb2f99bc6f460b4e579ade6ed6431706f",
+      "sha256": "56db6f8cdb578513035e5c74cd032dd3154ae3e477e2ade1eb60d73a8c2f8c67",
+      "geometry": "9b27faa2fdcf5237fd8eedd25cc601f89ae87a09eae53d3671ebb8b9451123c3",
+      "reason": "Visual or variant review",
+      "status": "excluded from count"
+    }
+  },
+  "verification": "Remote Git checkout, blob ID, gzip CRC and catalog byte count and original SHA256, normalized vertices compared against available fingerprints. Blender mesh and image checks. Single view screened."
+}
