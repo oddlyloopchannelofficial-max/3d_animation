@@ -1,0 +1,29 @@
+import sys,glob,json,hashlib,gzip
+from pathlib import Path as P
+def read(p):return json.loads(P(p).read_text())
+B=sys.argv[1];m=P(glob.glob('central/10*/Master_Control')[0]);a=read(m/'MASTER_ASSET_INDEX.json');q=read(m/'QUALITY_TRACKER.json')
+seen={v.get('geometry') for v in q.values()};hashes={x.get('primary_sha256') for x in a}
+data={};eligible={};held={}
+review=open('pass'+B).read().split();notes=read(P('notes'+B))
+for i in open('sel'+B).read().split():
+ d=read('b'+B+'/'+i+'.json');uid=d['uid'];url=d['viewerUrl']
+ assert d['license']['uid']=='322a749bcfa841b29dff1e8a1bb74b0b' and not any(uid in y['source'] for y in a)
+ x=dict(url=url,glbUrl='https://images.artheonmuseum.org/ugc/sketchfab/'+uid+'.glb',name=d['name'])
+ p=P('b'+B+'/'+i+'.glb');hold=dict(source=x['url'],download=x['glbUrl'])
+ if not p.exists():held[i]=dict(**hold,reason='Unavailable');continue
+ b=p.read_bytes();sha=hashlib.sha256(b).hexdigest();hold.update(sha256=sha)
+ if i not in review:held[i]=dict(**hold,reason='Import, texture or tiny triangle hold');continue
+ n=review.index(i)+1;v=read(str(p)+'.json')
+ assert v['uv'] and v['textures'] and v['faces']>0 and not v['small_faces']
+ if sha in hashes or v['geometry'] in seen or n in notes['omit']:
+  held[i]=dict(**hold,geometry=v['geometry'],reason='Duplicate' if sha in hashes or v['geometry'] in seen else 'Visual or variant review');continue
+ hashes.add(sha);seen.add(v['geometry'])
+ ref=next((r for r in notes['refs'] if n in r['numbers']),None)
+ e=json.loads(b[20:20+int.from_bytes(b[12:16],'little')])['asset']['extras']
+ if uid not in e['source'] or 'CC-BY-4.0' not in e['license'] or v['faces']!=d['faceCount']:held[i]=dict(**hold,reason='Identity, license or face count requires review',catalog_faces=d['faceCount'],import_faces=v['faces']);continue
+ id='V29-SK-'+uid.upper();url=e['source']
+ notice=e['title']+' by '+e['author']+' — '+url+' — CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ — ArtHéon GLB preserved unchanged. Preview rendered in Blender. Retain this attribution on redistribution.'
+ (P('objects/Delivery/V25')/(id+'.txt')).write_text(notice+'\n')
+ eligible[id]=dict(slug=i,sha256=sha,ref=url,url=x['url'],download=x['glbUrl'],name=x['name'],geometry=v['geometry'],scene=notes['contexts'][i],creator=e['author'],credit=notice,license_record=d['license'],provider_metadata=e)
+ (P('objects/Delivery/V25')/(id+'.glb.gz')).write_bytes(gzip.compress(b,mtime=0))
+P('plans'+B).write_text(json.dumps(dict(eligible=eligible,held=held),indent=2));print(len(eligible),len(held))

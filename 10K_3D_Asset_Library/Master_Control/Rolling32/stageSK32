@@ -1,0 +1,17 @@
+import json,subprocess,sys,hashlib,shutil,glob
+from pathlib import Path as P
+n,src,*ii=sys.argv[1:];D=P('b'+n);D.mkdir()
+assert len(ii)<=5
+a=json.load(open(glob.glob('central/10*/asset_index.json')[0]))
+r=json.load(open(src))['results'];assert json.load(open('ccby32'))['url'].endswith('/by/4.0/')
+budget=dict(available=shutil.disk_usage('.').free,peak_estimate=8*32*2**20*len(ii)+192*2**20)
+P('budget'+n).write_text(json.dumps(budget));assert budget['available']>budget['peak_estimate']+256*2**20
+for i in ii:
+ x=r[int(i)];u=x['uid'];assert x['license']['uid']=='322a749bcfa841b29dff1e8a1bb74b0b' and not any(u in y['original_source_url'] for y in a)
+ url='https://images.artheonmuseum.org/ugc/sketchfab/'+u+'.glb'
+ (D/(i+'.json')).write_text(json.dumps(x))
+ p=D/(i+'.glb')
+ t=subprocess.run(['curl','--max-filesize','33554432','--max-time','60','-fsSL',url],capture_output=True)
+ if t.returncode or t.stdout[:4]!=b'glTF' or len(t.stdout)!=int.from_bytes(t.stdout[8:12],'little'):print('hold',i);continue
+ p.write_bytes(t.stdout);print(i,len(t.stdout),flush=True)
+P('sel'+n).write_text(' '.join(ii))

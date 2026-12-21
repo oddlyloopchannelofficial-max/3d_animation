@@ -1,0 +1,5 @@
+set -e
+n=$1
+python stageSK32 "$@"
+sed "s/b18/b$n/g;s/log28/log$n/g;s/-n 5/-n 1/;s/-P 3/-P 1/" r28|bash
+bash screen $n

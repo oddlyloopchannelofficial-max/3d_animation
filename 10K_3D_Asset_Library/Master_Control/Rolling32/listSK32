@@ -1,0 +1,4 @@
+import sys,json,glob
+old=open(glob.glob('central/10*/asset_index.json')[0]).read()
+for f in sys.argv[1:]:
+ print(f,[(i,x['name'][:29]) for i,x in enumerate(json.load(open(f))['results']) if x['license']['label']=='CC Attribution' and 3000<x['faceCount']<650000 and x['uid'] not in old][:16])

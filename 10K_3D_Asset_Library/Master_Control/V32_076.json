@@ -1,0 +1,64 @@
+{
+  "staging": {
+    "available": 3264536576,
+    "peak_estimate": 469762048
+  },
+  "candidate_review": {
+    "refs": [],
+    "omit": [],
+    "contexts": {
+      "11": "Marble gravestone made in Cambay, Gujarat, India, acquired in Aden and now in the British Museum. Creator-documented origin"
+    },
+    "hold": "Karnataka temple wall has three tiny faces and a face-count difference."
+  },
+  "previous_master": "1e43adc0a4238dcbc22b29c65fc67abb5d52d7f9",
+  "receipts": [
+    {
+      "sha": "0fd6db0123b52ed5c4aafdcf6459ca5cb1816b30",
+      "repo": "oddlyloopchannelofficial-max/muse-3d-objects",
+      "entries": [
+        {
+          "path": "Delivery/V25/V32-SK-A0D850999F61401BBDB44BC58451D2AF.glb.gz",
+          "sha": "9d6f5bc9c6a17a4d5754c97a9d83be00b0844479",
+          "verified": true,
+          "source": "https://sketchfab.com/3d-models/none-a0d850999f61401bbdb44bc58451d2af",
+          "license": "CC-BY-4.0",
+          "evidence": "https://sketchfab.com/3d-models/none-a0d850999f61401bbdb44bc58451d2af",
+          "packed_sha256": "f79ddd1120dc212ea17c128614d46c8c7d2e984ad26d5d3533d9c35e6e621300",
+          "slug": "11",
+          "sha256": "e7df254ad70d0529ac7f76284c9b2cec62c3a681855fcd93cedef624e3ab5008",
+          "ref": "https://sketchfab.com/3d-models/cambay-carved-gravestone-a0d850999f61401bbdb44bc58451d2af",
+          "url": "https://sketchfab.com/3d-models/none-a0d850999f61401bbdb44bc58451d2af",
+          "download": "https://images.artheonmuseum.org/ugc/sketchfab/a0d850999f61401bbdb44bc58451d2af.glb",
+          "name": "Cambay Carved Gravestone",
+          "geometry": "33076abe6ea18ec9c28ea9d9849c80e2cffea4caa43aeb6a0b6bbedc4b183efe",
+          "scene": "Marble gravestone made in Cambay, Gujarat, India, acquired in Aden and now in the British Museum. Creator-documented origin",
+          "creator": "artfletch (https://sketchfab.com/artfletch)",
+          "credit": "Cambay Carved Gravestone by artfletch (https://sketchfab.com/artfletch) — https://sketchfab.com/3d-models/cambay-carved-gravestone-a0d850999f61401bbdb44bc58451d2af — CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ — ArtHéon GLB preserved unchanged. Preview rendered in Blender. Retain this attribution on redistribution.",
+          "license_record": {
+            "uid": "322a749bcfa841b29dff1e8a1bb74b0b",
+            "label": "CC Attribution"
+          },
+          "provider_metadata": {
+            "author": "artfletch (https://sketchfab.com/artfletch)",
+            "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+            "source": "https://sketchfab.com/3d-models/cambay-carved-gravestone-a0d850999f61401bbdb44bc58451d2af",
+            "title": "Cambay Carved Gravestone"
+          }
+        }
+      ]
+    }
+  ],
+  "original_bytes": 4159120,
+  "packed_bytes": 3331951,
+  "excluded": {
+    "1": {
+      "source": "https://sketchfab.com/3d-models/none-874fda1f754248659c84605dccc66e79",
+      "download": "https://images.artheonmuseum.org/ugc/sketchfab/874fda1f754248659c84605dccc66e79.glb",
+      "sha256": "3fb101a6e176f9071c9887278e89e512fd5b910f13ee387717dfe01e50b4592a",
+      "reason": "Import, texture or tiny triangle hold",
+      "status": "excluded from count"
+    }
+  },
+  "verification": "Remote Git checkout, blob ID, gzip CRC and catalog byte count and original SHA256, normalized vertices compared against available fingerprints. Blender mesh and image checks. Single view screened."
+}
