@@ -1,0 +1,119 @@
+{
+  "staging": {
+    "available": 3478118400,
+    "peak_estimate": 183302368,
+    "original_sizes": {
+      "brown-leather-sandal": 1605556,
+      "gray-cardigan-sweater": 3933932,
+      "leather-work-gloves": 1558652,
+      "plaid-flannel-shirt": 1950320,
+      "black-slide-sandals": 1281424
+    }
+  },
+  "candidate_review": {
+    "scene": "International clothing and footwear",
+    "omit": [],
+    "refs": []
+  },
+  "catalog": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/catalog.json",
+  "catalog_sha256": "45e4af15bede7713cbb137a92f662bd89a8cd03af2746068dcaafd7abe909a55",
+  "license_sha256": "c4153609b71ed09ed2d813b7d842375f86e5e3b9644f03d63b91f837d401fa2c",
+  "previous_master": "4cd4cf2e7e260e1c50ece1a237c82b0d4ea5671a",
+  "receipts": [
+    {
+      "sha": "7a9e563b2327407aa8f3b6e2726ca94111604798",
+      "repo": "oddlyloopchannelofficial-max/muse-3d-clothing",
+      "entries": [
+        {
+          "path": "Delivery/V25/V31-MINT-BLACK-SLIDE-SANDALS.glb.gz",
+          "sha": "a5f398dbac7bfce0cdfc99299a0cb3c07b3e9dae",
+          "verified": true,
+          "source": "https://mint.gg/free-3d-models/black-slide-sandals",
+          "license": "CC0-1.0",
+          "evidence": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/README.md#license",
+          "packed_sha256": "cc07a26eb1bb253dbae5cb5c524946d4abaa4bcffe9807ffe1a0acafd68c2048",
+          "slug": "black-slide-sandals",
+          "sha256": "a17f93272c154eb56da53c81e0df31781fe973504914e18c133871c49fb9284e",
+          "ref": null,
+          "url": "https://mint.gg/free-3d-models/black-slide-sandals",
+          "download": "https://cdn.mint.gg/owned-artifacts/db99afd4cbc98732a586e7bc24e6726c6a7b4dd76fbfc9371cceb09026147789",
+          "name": "Black Slide Sandals",
+          "geometry": "6316c6ec1301b90ea0b96ebfe592e5b14e770196869863ab451f661a81d28141",
+          "scene": "International clothing and footwear"
+        },
+        {
+          "path": "Delivery/V25/V31-MINT-BROWN-LEATHER-SANDAL.glb.gz",
+          "sha": "a061c52f97e2fad8b02cd7fcb0e370d8276683ba",
+          "verified": true,
+          "source": "https://mint.gg/free-3d-models/brown-leather-sandal",
+          "license": "CC0-1.0",
+          "evidence": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/README.md#license",
+          "packed_sha256": "78089a3a253f4729d84f360d253f38cdececb5a5e3a102dc53974340709b6495",
+          "slug": "brown-leather-sandal",
+          "sha256": "5c48b48ae2ebae548533e183a93e0408b0d7bf97683f00f6f2bc2ceffd598ae2",
+          "ref": null,
+          "url": "https://mint.gg/free-3d-models/brown-leather-sandal",
+          "download": "https://cdn.mint.gg/owned-artifacts/2a0e4882d4bbf98dc92250819ab6381fd5ffabec057a5e7590859e51a0c254f9",
+          "name": "Brown Leather Sandal",
+          "geometry": "1633f058029370bad7b623b51c18615116cf52976833d580c8d63e0ee958429a",
+          "scene": "International clothing and footwear"
+        },
+        {
+          "path": "Delivery/V25/V31-MINT-GRAY-CARDIGAN-SWEATER.glb.gz",
+          "sha": "841e272f034e7ab806753f4c5ffaf5159aae2f92",
+          "verified": true,
+          "source": "https://mint.gg/free-3d-models/gray-cardigan-sweater",
+          "license": "CC0-1.0",
+          "evidence": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/README.md#license",
+          "packed_sha256": "c77c82c1057ee090dbef22be731cbd6a315090827c6ec888aa6c9e3b11098fd2",
+          "slug": "gray-cardigan-sweater",
+          "sha256": "2c67f5249a3500ce2360db29dfecf43f4b3252e8926bb701c517c5ad05ec99aa",
+          "ref": null,
+          "url": "https://mint.gg/free-3d-models/gray-cardigan-sweater",
+          "download": "https://cdn.mint.gg/owned-artifacts/44cf06115bb705cf6d37926076bec6ab5855b5a9d34808fd364b7f4578a026e4",
+          "name": "Gray Cardigan Sweater",
+          "geometry": "8a6dc73c86c63da776efb796767af144b287e7480822723606a95e913e56b5ca",
+          "scene": "International clothing and footwear"
+        },
+        {
+          "path": "Delivery/V25/V31-MINT-LEATHER-WORK-GLOVES.glb.gz",
+          "sha": "043fc8677ded25e59c56bbff91d688c87c3a6e49",
+          "verified": true,
+          "source": "https://mint.gg/free-3d-models/leather-work-gloves",
+          "license": "CC0-1.0",
+          "evidence": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/README.md#license",
+          "packed_sha256": "d94f5cba5fc1c91dcf7852cf5675aad1bb442d04b905cd5310e73f409c632aa2",
+          "slug": "leather-work-gloves",
+          "sha256": "49ae5465fbee6ddd2eb47332a636d2451a31a1d6bbdb5f96d4d1cad4661ef924",
+          "ref": null,
+          "url": "https://mint.gg/free-3d-models/leather-work-gloves",
+          "download": "https://cdn.mint.gg/owned-artifacts/4c799b6a802bec85b4a3e2d50463910a44fbb700d7383c290fa0686832345b75",
+          "name": "Leather Work Gloves",
+          "geometry": "ffe1beab095b6bd3cd76a8085483c731fe2a83323b0299116036681d3ba41f6f",
+          "scene": "International clothing and footwear"
+        },
+        {
+          "path": "Delivery/V25/V31-MINT-PLAID-FLANNEL-SHIRT.glb.gz",
+          "sha": "649644256c5c5e839e01243a5aee6c18a0e78ef5",
+          "verified": true,
+          "source": "https://mint.gg/free-3d-models/plaid-flannel-shirt",
+          "license": "CC0-1.0",
+          "evidence": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/README.md#license",
+          "packed_sha256": "3eabb32d371283747fc4d3bed85ece0fa0d53ae9021fc914645556e3171bccf4",
+          "slug": "plaid-flannel-shirt",
+          "sha256": "b662799b3ecc791f68f27b518d9a71db9c7c25d01f9e8d129abc24dc90a6b610",
+          "ref": null,
+          "url": "https://mint.gg/free-3d-models/plaid-flannel-shirt",
+          "download": "https://cdn.mint.gg/owned-artifacts/1792a38a5dc728c994f3ca8888dfb1403e4b2f42e505587d08618f25a4af5246",
+          "name": "Plaid Flannel Shirt",
+          "geometry": "e7e29d9ab24c986196a67be35ba0bfbb935857cc0d4b03f2ad3c383c72019feb",
+          "scene": "International clothing and footwear"
+        }
+      ]
+    }
+  ],
+  "original_bytes": 10329884,
+  "packed_bytes": 8842316,
+  "excluded": {},
+  "verification": "Remote Git checkout, blob ID, gzip CRC and catalog byte count and original SHA256, normalized vertices compared against available fingerprints. Blender mesh and image checks. Single view screened."
+}
