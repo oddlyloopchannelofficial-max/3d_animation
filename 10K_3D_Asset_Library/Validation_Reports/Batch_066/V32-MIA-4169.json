@@ -1,0 +1,52 @@
+{
+  "sha256": "927884746ca22fb43eb97b82740d07bb2c782cd06d5ac82c2cb3c3e300be2538",
+  "bytes": 3608248,
+  "vertices": 54394,
+  "faces": 76656,
+  "edges": 130961,
+  "small_faces": 0,
+  "uv": false,
+  "materials": 3,
+  "images": [
+    {
+      "name": "Image_0",
+      "size": [
+        1024,
+        1024
+      ],
+      "loaded": true,
+      "packed": true
+    },
+    {
+      "name": "Image_1",
+      "size": [
+        1024,
+        1024
+      ],
+      "loaded": true,
+      "packed": true
+    }
+  ],
+  "bounds": [
+    1.1823872327804565,
+    0.12970105186104774,
+    0.3625880181789398
+  ],
+  "geometry": "97a3092daace9132941bca5804e956901ced7e8252b4a83e0a93af88b083dd86",
+  "finite_vertices": true,
+  "armatures": 0,
+  "actions": 0,
+  "blender": "4.3.2",
+  "exact_duplicate_matches": 0,
+  "normalized_geometry_matches": 0,
+  "geometry_reference_count": 1374,
+  "non_geometry_reference_count": 7,
+  "texture_check": "2 packed 1024x1024 images decoded. Three textured mesh primitives have UVs; untextured backing does not need UVs.",
+  "visual_review": "Front and back rendered; museum lintel recognizable, front textured; rear plain.",
+  "scale_status": "Not independently confirmed",
+  "topology_status": "Basic triangle integrity pass; production topology review pending",
+  "rig_animation_status": "Static architectural object; none",
+  "remote_verification": "Independent fetch_file base64 at pinned commit matched gzip bytes exactly; local original SHA-256 and packed SHA-256 recorded.",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING"
+}

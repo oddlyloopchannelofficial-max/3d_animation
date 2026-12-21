@@ -1,0 +1,114 @@
+{
+  "version": 32,
+  "batch": 66,
+  "microbatch": "066a",
+  "previous_master": "1687f099ad286fceae8d398b7856d1e2dadee786",
+  "category_commit": "a97c8a06b2e53485d3a86055b279431201192d0a",
+  "verified_assets": [
+    {
+      "asset_id": "V32-MIA-4169",
+      "name": "Door Lintel Depicting the Marriage of Shiva and Parvati",
+      "creator": "Minneapolis Institute of Art",
+      "source": "https://sketchfab.com/3d-models/shiva-and-pavarti-lintel-18th-c-ce-25a297d4d0954fbd820a8a3ae751dc36",
+      "museum_record": "https://collections.artsmia.org/art/4169/door-lintel-depicting-the-marriage-of-shiva-and-parvati-india",
+      "acquisition_mirror": "https://www.artheonmuseum.org/artwork/shiva-and-pavarti-lintel-18th-c-ce-25a297",
+      "download": "https://images.artheonmuseum.org/ugc/sketchfab/25a297d4d0954fbd820a8a3ae751dc36.glb",
+      "license": "CC0-1.0",
+      "license_evidence": "https://sketchfab.com/3d-models/shiva-and-pavarti-lintel-18th-c-ce-25a297d4d0954fbd820a8a3ae751dc36",
+      "license_legalcode": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "classification": "Indian",
+      "classification_basis": "Documented 18th-century Karnataka, South India household architectural lintel, museum photogrammetric scan. Original museum source identifies Indian provenance. Physical scale and suitability for production remain under review.",
+      "sha256": "927884746ca22fb43eb97b82740d07bb2c782cd06d5ac82c2cb3c3e300be2538",
+      "bytes": 3608248,
+      "geometry_fingerprint": "97a3092daace9132941bca5804e956901ced7e8252b4a83e0a93af88b083dd86",
+      "package": {
+        "path": "Delivery/V25/V32-MIA-4169.glb.gz",
+        "git_blob": "5a4b083b98cdd20cc13899b5bd0f1941823cb1b2",
+        "sha256": "46bd632e457a47b4d100fca4d80b043ac3943938408274b3319298e269f5f414",
+        "bytes": 2583758,
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/5a4b083b98cdd20cc13899b5bd0f1941823cb1b2"
+      },
+      "remote_commit": "a97c8a06b2e53485d3a86055b279431201192d0a",
+      "remote_verified": true
+    }
+  ],
+  "validation_report": "Validation_Reports/Batch_066/V32-MIA-4169.json",
+  "pending": [
+    {
+      "asset_id": "V32-MIA-376",
+      "source": "https://sketchfab.com/3d-models/shiva-nataraja-after-conservation-c-1100-ce-5bc151d954f74b238079726bf2205c23",
+      "download": "https://images.artheonmuseum.org/ugc/sketchfab/5bc151d954f74b238079726bf2205c23.glb",
+      "creator": "Minneapolis Institute of Art",
+      "license": "CC0-1.0",
+      "repo": "muse-3d-objects",
+      "unreferenced_commit": "f1b84801a3b70f90d2ed0e6f76a513b4f3ba432c",
+      "base_commit": "3c99e2a8bbfa65989ead12f2129629d10bfaaf5e",
+      "blob": "d8bc890db993d880e7510a3c66603322f2e7cdfa",
+      "path": "Delivery/V25/V32-MIA-376.glb.gz",
+      "sha256": "e7c175b432477eff70e59fd6eada1c608b8486755cc84181812337479d51a56e",
+      "packed_sha256": "cb22bbaf607920aba3ea2507ef3be533295319146e395137839808501d6f15df",
+      "original_bytes": 10887152,
+      "packed_bytes": 10129485,
+      "validation": {
+        "sha256": "e7c175b432477eff70e59fd6eada1c608b8486755cc84181812337479d51a56e",
+        "bytes": 10887152,
+        "vertices": 36458,
+        "faces": 64000,
+        "edges": 100280,
+        "small_faces": 0,
+        "uv": true,
+        "materials": 1,
+        "images": [
+          {
+            "name": "Image_0",
+            "size": [
+              4096,
+              4096
+            ],
+            "loaded": true,
+            "packed": true
+          },
+          {
+            "name": "Image_1",
+            "size": [
+              4096,
+              4096
+            ],
+            "loaded": true,
+            "packed": true
+          },
+          {
+            "name": "Image_2",
+            "size": [
+              4096,
+              4096
+            ],
+            "loaded": true,
+            "packed": true
+          }
+        ],
+        "bounds": [
+          0.5066890716552734,
+          0.3054656982421875,
+          0.7338962554931641
+        ],
+        "geometry": "0c381196a2e7c769aa000ae1bec5473f866b64c22aab330cec73b8c67994aec7",
+        "finite_vertices": true,
+        "armatures": 0,
+        "actions": 0,
+        "blender": "4.3.2"
+      },
+      "status": "Remote commit object created; independent retrieval failed with transport closed; not counted and branch not advanced. Local original and package retained. Retry retrieval or verified lossless multipart retrieval before counting."
+    }
+  ],
+  "storage_initial_available_bytes": 19819888640,
+  "expenditure_INR": 0,
+  "verified_count_before": 1379,
+  "verified_count_after": 1380,
+  "Indian_provisional_count_before": 495,
+  "Indian_focus_after": 496,
+  "international_after": 884,
+  "completed_batch": 65,
+  "unfinished_batch": 66,
+  "automation": "Existing automation lookup returned zero; no new automation created."
+}

@@ -1,9 +1,7 @@
-# V31 · Batch 065
+# V32 · Batch 066a
 
-1,379 of 10,000 downloaded and stored. 8,621 remaining. Indian focus 495 of 7,000 and international 884 of 3,000. Prior scene classifications remain provisional. Two generated studies excluded.
+1,380 of 10,000 downloaded and independently remotely verified. 8,620 remaining. Indian focus 496 of 7,000 (495 prior provisional; one new documented Indian museum scan), international 884 of 3,000. Two generated studies excluded.
 
-Mint supplied 2 CC0 models in this batch. Original size 5,844,452 bytes, packed size 5,132,416 bytes. See [receipt and exclusions](V31_065.json). The library contains 3,401,215,349 original bytes. Storage for the full target remains unconfirmed.
+New verified asset: Minneapolis Institute of Art CC0 photogrammetric scan of an 18th-century Karnataka door lintel. Blender import, geometry, texture checks and front/back preview completed; physical scale and production/Muse approval pending. One other museum scan has remote blob and commit object but independent retrieval failed; not counted. Batch 066 remains unfinished. See [receipt](V32_066a.json).
 
-Regional counts describe scene use. Generic models are not authenticated local objects. Excluded in this batch — 3. Next batch 066.
-
-Blender 4.3.2 imported the new models. Geometry, textures and single views were checked. Scale, cultural context, production approval, rigging, animation and live Muse support require separate review. Additional spend ₹0.
+Full validation 0, production approved 0, Muse compatibility 0. Additional spend ₹0. Original 750 asset library untouched.

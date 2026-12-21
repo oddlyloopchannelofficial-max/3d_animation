@@ -106941,5 +106941,72 @@
     ],
     "validation": "Master_Control/QUALITY_TRACKER.json",
     "visual_review": "Single view screened. Production review pending."
+  },
+  {
+    "id": "V32-MIA-4169",
+    "name": "Door Lintel Depicting the Marriage of Shiva and Parvati",
+    "source": "https://sketchfab.com/3d-models/shiva-and-pavarti-lintel-18th-c-ce-25a297d4d0954fbd820a8a3ae751dc36",
+    "download": "https://images.artheonmuseum.org/ugc/sketchfab/25a297d4d0954fbd820a8a3ae751dc36.glb",
+    "sha256": "927884746ca22fb43eb97b82740d07bb2c782cd06d5ac82c2cb3c3e300be2538",
+    "bytes": 3608248,
+    "path": "Assets/Indian/V32-MIA-4169.glb",
+    "batch": 66,
+    "region": "Indian",
+    "context": "Documented 18th-century Karnataka, South India household architectural lintel, museum photogrammetric scan. Original museum source identifies Indian provenance. Physical scale and suitability for production remain under review.",
+    "regional_reference": "https://collections.artsmia.org/art/4169/door-lintel-depicting-the-marriage-of-shiva-and-parvati-india",
+    "repo": "muse-3d-architecture",
+    "category": "architecture",
+    "primary_sha256": "927884746ca22fb43eb97b82740d07bb2c782cd06d5ac82c2cb3c3e300be2538",
+    "files": [
+      {
+        "path": "Assets/Indian/V32-MIA-4169.glb",
+        "bytes": 3608248,
+        "sha256": "927884746ca22fb43eb97b82740d07bb2c782cd06d5ac82c2cb3c3e300be2538",
+        "package": {
+          "path": "Delivery/V25/V32-MIA-4169.glb.gz",
+          "git_blob": "5a4b083b98cdd20cc13899b5bd0f1941823cb1b2",
+          "sha256": "46bd632e457a47b4d100fca4d80b043ac3943938408274b3319298e269f5f414",
+          "bytes": 2583758,
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/5a4b083b98cdd20cc13899b5bd0f1941823cb1b2"
+        }
+      }
+    ],
+    "remote_commit": "a97c8a06b2e53485d3a86055b279431201192d0a",
+    "remote_verified": true,
+    "master_commit": null,
+    "repository_url": "https://github.com/oddlyloopchannelofficial-max/muse-3d-architecture",
+    "preview": "Master_Control/Previews/V32-MIA-4169.jpg",
+    "preview_local": "Previews/V32-MIA-4169.jpg",
+    "preview_file": {
+      "path": "Previews/V32-MIA-4169.jpg",
+      "bytes": 22199,
+      "sha256": "f60baba21fc74fde14cc06bd5f1f93cc1a21e7d9e02254e43eeac23bce63bc26"
+    },
+    "preview_url": "https://github.com/oddlyloopchannelofficial-max/3d_animation/blob/v21-10k-real-acquisition/10K_3D_Asset_Library/Master_Control/Previews/V32-MIA-4169.jpg",
+    "license": "CC0-1.0",
+    "creator": "Minneapolis Institute of Art",
+    "evidence": "https://sketchfab.com/3d-models/shiva-and-pavarti-lintel-18th-c-ce-25a297d4d0954fbd820a8a3ae751dc36",
+    "redistribution": "CC0-1.0",
+    "attribution_required": false,
+    "quality_grade": "REVIEW_REQUIRED",
+    "status": "REVIEW_REQUIRED",
+    "selectable": false,
+    "counted_download": true,
+    "dependencies": [],
+    "textures": 2,
+    "muse_compatibility": "LIVE_TEST_PENDING",
+    "tags": [
+      "Karnataka",
+      "India",
+      "wooden",
+      "door",
+      "lintel",
+      "Shiva",
+      "Parvati",
+      "museum",
+      "photogrammetry"
+    ],
+    "validation": "Master_Control/QUALITY_TRACKER.json",
+    "visual_review": "Front and back rendered; carved front textured, backing uses plain material; production review pending."
   }
 ]
