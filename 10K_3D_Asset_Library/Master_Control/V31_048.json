@@ -1,0 +1,100 @@
+{
+  "staging": {
+    "available": 3607953408,
+    "peak_estimate": 201633184,
+    "original_sizes": {
+      "aerial-ladder-fire-truck": 3174284,
+      "box-ambulance-truck": 2389164,
+      "cement-mixer-truck": 2122472,
+      "cargo-lorry": 2140124,
+      "cargo-motor-tricycle": 2795192
+    }
+  },
+  "candidate_review": {
+    "scene": "International road transport and emergency vehicles",
+    "omit": [],
+    "refs": []
+  },
+  "catalog": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/catalog.json",
+  "catalog_sha256": "45e4af15bede7713cbb137a92f662bd89a8cd03af2746068dcaafd7abe909a55",
+  "license_sha256": "c4153609b71ed09ed2d813b7d842375f86e5e3b9644f03d63b91f837d401fa2c",
+  "previous_master": "f03601ab7e75c094cb47e5bf2a941159ca27b393",
+  "receipts": [
+    {
+      "sha": "bad250ae5a15407860b92797d922bdfc0a132272",
+      "repo": "oddlyloopchannelofficial-max/muse-3d-vehicles-machinery",
+      "entries": [
+        {
+          "path": "Delivery/V25/V31-MINT-AERIAL-LADDER-FIRE-TRUCK.glb.gz",
+          "sha": "538e01e628be67585a6c73f1e636b3dbc2aee70a",
+          "verified": true,
+          "source": "https://mint.gg/free-3d-models/aerial-ladder-fire-truck",
+          "license": "CC0-1.0",
+          "evidence": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/README.md#license",
+          "packed_sha256": "dbcac88c65d932e40e127c75b121c8c2d396cefd3e0a1f03705f5f7d1ab81952",
+          "slug": "aerial-ladder-fire-truck",
+          "sha256": "9a0cfadbf575fde4bd058ce5e7454f551945bb40e0e8f9c29f6999ccc885463f",
+          "ref": null,
+          "url": "https://mint.gg/free-3d-models/aerial-ladder-fire-truck",
+          "download": "https://cdn.mint.gg/owned-artifacts/61c7daffc47b9acf3967d8fe3daa4764df9d9caea1124a49dc0536a4711e4216",
+          "name": "Aerial Ladder Fire Truck",
+          "geometry": "5c8474eeeaf2b8db90c6f8db2bf078fec34a4ad6547ffafaec72e896deeb6300",
+          "scene": "International road transport and emergency vehicles"
+        },
+        {
+          "path": "Delivery/V25/V31-MINT-CARGO-LORRY.glb.gz",
+          "sha": "04cf6bf138652afe4b22cc5b0ef5a04364e3bb5a",
+          "verified": true,
+          "source": "https://mint.gg/free-3d-models/cargo-lorry",
+          "license": "CC0-1.0",
+          "evidence": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/README.md#license",
+          "packed_sha256": "814db2ae86944a07d00f4ba74971f2e3d399761c8070428180ef1d7dbf65bca9",
+          "slug": "cargo-lorry",
+          "sha256": "73876b6a6afb8291ec81c5214d2cf6ac165bce89aae82e3f5e8a447a8e401133",
+          "ref": null,
+          "url": "https://mint.gg/free-3d-models/cargo-lorry",
+          "download": "https://cdn.mint.gg/owned-artifacts/d4ff61df8cf4f373b0191b39982d73d551e220c262ae2b18283d61ace3b98137",
+          "name": "Cargo Lorry",
+          "geometry": "7543b9a63c2b8fdd19ffd253d0ab1c293ce3f2d473ebfef903571a397b8cbeba",
+          "scene": "International road transport and emergency vehicles"
+        },
+        {
+          "path": "Delivery/V25/V31-MINT-CARGO-MOTOR-TRICYCLE.glb.gz",
+          "sha": "51e73a240f16d59658e58c47903726f7ae0e0745",
+          "verified": true,
+          "source": "https://mint.gg/free-3d-models/cargo-motor-tricycle",
+          "license": "CC0-1.0",
+          "evidence": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/README.md#license",
+          "packed_sha256": "b6d38f8b79f0968aae83ddf6859eeb94c7fa96cb1017ddc711c3da0ed2cef9e4",
+          "slug": "cargo-motor-tricycle",
+          "sha256": "372befed8e5a30575c3fc6d41c897b08f4b7c0f2d118bf17538eb8b8b3a7eff2",
+          "ref": null,
+          "url": "https://mint.gg/free-3d-models/cargo-motor-tricycle",
+          "download": "https://cdn.mint.gg/owned-artifacts/e9b2a7899442777eb116cde15c430a937d7a7e91cf0bf2f7ca8012c20427e11a",
+          "name": "Cargo Motor Tricycle",
+          "geometry": "83b25b15ea63079c814cf5ae373154b0123c907ad183b64c7fd2eeb75b1e05f5",
+          "scene": "International road transport and emergency vehicles"
+        }
+      ]
+    }
+  ],
+  "original_bytes": 8109600,
+  "packed_bytes": 6938741,
+  "excluded": {
+    "box-ambulance-truck": {
+      "source": "https://mint.gg/free-3d-models/box-ambulance-truck",
+      "download": "https://cdn.mint.gg/owned-artifacts/6271198937e563155a23af5ea0aab9edacaeec7b6606665dc3c7bda1284fb0f6",
+      "sha256": "e8507c1f6a1e1af7f8fa4d52f14fe89acb585cfc9d94b9c07203486ec58d870f",
+      "reason": "Import, texture or tiny triangle hold",
+      "status": "excluded from count"
+    },
+    "cement-mixer-truck": {
+      "source": "https://mint.gg/free-3d-models/cement-mixer-truck",
+      "download": "https://cdn.mint.gg/owned-artifacts/582b0818a89e4f087c22d83ccfd2c7654c4faeaea0d2804846df100a16e2423e",
+      "sha256": "1a6b5bb1283d1786b686d0778e13b2940047698db2efe12f03d453ed6c3a2e4b",
+      "reason": "Import, texture or tiny triangle hold",
+      "status": "excluded from count"
+    }
+  },
+  "verification": "Remote Git checkout, blob ID, gzip CRC and catalog byte count and original SHA256, normalized vertices compared against available fingerprints. Blender mesh and image checks. Single view screened."
+}
