@@ -1,0 +1,110 @@
+{
+  "staging": {
+    "available": 3562950656,
+    "peak_estimate": 181569728,
+    "original_sizes": {
+      "disc-harrow": 2076576,
+      "hay-baler": 1759420,
+      "hay-wagon-trailer": 2989604,
+      "low-poly-combine-harvester": 1426280,
+      "tractor-with-front-loader": 1861424
+    }
+  },
+  "candidate_review": {
+    "scene": "International farm machinery",
+    "omit": [],
+    "refs": []
+  },
+  "catalog": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/catalog.json",
+  "catalog_sha256": "45e4af15bede7713cbb137a92f662bd89a8cd03af2746068dcaafd7abe909a55",
+  "license_sha256": "c4153609b71ed09ed2d813b7d842375f86e5e3b9644f03d63b91f837d401fa2c",
+  "previous_master": "99a052498b3427b59b0bc611d84e2f4375893b70",
+  "receipts": [
+    {
+      "sha": "e4f1954987cf3a5ed939946576b40931c4d91e4a",
+      "repo": "oddlyloopchannelofficial-max/muse-3d-vehicles-machinery",
+      "entries": [
+        {
+          "path": "Delivery/V25/V31-MINT-HAY-BALER.glb.gz",
+          "sha": "aa7adc4faefb897fe53e7c63709ad6b2292aff99",
+          "verified": true,
+          "source": "https://mint.gg/free-3d-models/hay-baler",
+          "license": "CC0-1.0",
+          "evidence": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/README.md#license",
+          "packed_sha256": "87fb453273563bc7a1110bacf752fcdb5458ce3d52b6cbd3382ea634a57b6aad",
+          "slug": "hay-baler",
+          "sha256": "64682cc3cdfd09636b3ed338c08a8e541a883855d1c2329b1a47e3f2bb23ca97",
+          "ref": null,
+          "url": "https://mint.gg/free-3d-models/hay-baler",
+          "download": "https://cdn.mint.gg/owned-artifacts/c8dddf1a7e7e6c6b86679ce7bcc8801ce207fc5f83556caff50ae1d4abb48669",
+          "name": "Hay Baler",
+          "geometry": "3fd9ce39ff75d524c9a7854f8e9eea8dcd1a7ce0156a4d07edb2042ad900464d",
+          "scene": "International farm machinery"
+        },
+        {
+          "path": "Delivery/V25/V31-MINT-HAY-WAGON-TRAILER.glb.gz",
+          "sha": "68e360fc58589e49aa3066b19f9ba51208d714b8",
+          "verified": true,
+          "source": "https://mint.gg/free-3d-models/hay-wagon-trailer",
+          "license": "CC0-1.0",
+          "evidence": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/README.md#license",
+          "packed_sha256": "d0c563cdf2c6963b93175f6e192cbb4af881f5bb99f94d77b5227ba41661aba1",
+          "slug": "hay-wagon-trailer",
+          "sha256": "8bd9bd512faed2f3fafd04f8a1136478574eab866b68c6e80428cc54349dce8f",
+          "ref": null,
+          "url": "https://mint.gg/free-3d-models/hay-wagon-trailer",
+          "download": "https://cdn.mint.gg/owned-artifacts/328a2489a3361b8a5c553f3bed4b2f58bcf1f4910ea52b82c17d743bb0c9cf58",
+          "name": "Hay Wagon Trailer",
+          "geometry": "f9b6b8d74dfe7d3a67f0d3f69400615234a03fd96033d9950595edebaf1e4cf9",
+          "scene": "International farm machinery"
+        },
+        {
+          "path": "Delivery/V25/V31-MINT-LOW-POLY-COMBINE-HARVESTER.glb.gz",
+          "sha": "4aa5f0b26a2e624b4888023cb54f7d8fc45f5888",
+          "verified": true,
+          "source": "https://mint.gg/free-3d-models/low-poly-combine-harvester",
+          "license": "CC0-1.0",
+          "evidence": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/README.md#license",
+          "packed_sha256": "1846f6b79389d9434078c787117e14fb99c0c190ac2e9783bb843b02d2ca3fe6",
+          "slug": "low-poly-combine-harvester",
+          "sha256": "8efa3c889b1e7c841d1da3823be9e2beec707d7fd5717d989ee00b7af9223d6d",
+          "ref": null,
+          "url": "https://mint.gg/free-3d-models/low-poly-combine-harvester",
+          "download": "https://cdn.mint.gg/owned-artifacts/d9d966367b907e5e0e4bb22a4f26a0576dd431103df7637f73b269309d726fac",
+          "name": "Low Poly Combine Harvester",
+          "geometry": "1b957487d1afd19f96da05d8b1806913831b13134f76edf711c806ae02b94096",
+          "scene": "International farm machinery"
+        },
+        {
+          "path": "Delivery/V25/V31-MINT-TRACTOR-WITH-FRONT-LOADER.glb.gz",
+          "sha": "36655d62c3dfe06009da5ae17cc0861f621616b2",
+          "verified": true,
+          "source": "https://mint.gg/free-3d-models/tractor-with-front-loader",
+          "license": "CC0-1.0",
+          "evidence": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/README.md#license",
+          "packed_sha256": "9c6f8a603927128ab7e82a623eced774a635dc8261ebf35c4f7c39afc726940c",
+          "slug": "tractor-with-front-loader",
+          "sha256": "7d82b990344c00b4538b4b12c61ccf0484fbf8a69e6141ebb81dd6f6cd04f286",
+          "ref": null,
+          "url": "https://mint.gg/free-3d-models/tractor-with-front-loader",
+          "download": "https://cdn.mint.gg/owned-artifacts/f0c4606e5fe725d339ba2dfbdb09ffeab2b877aba65e313239d611556046ab0f",
+          "name": "Tractor With Front Loader",
+          "geometry": "1183d09d60fb19c876a357b68c72a29f44bf873f8b47468cd7c6c5d1612e8616",
+          "scene": "International farm machinery"
+        }
+      ]
+    }
+  ],
+  "original_bytes": 8036728,
+  "packed_bytes": 6652583,
+  "excluded": {
+    "disc-harrow": {
+      "source": "https://mint.gg/free-3d-models/disc-harrow",
+      "download": "https://cdn.mint.gg/owned-artifacts/fcffe8209b8ceaea338a781f466190ef923a22455d7bc9412a3716f351767da1",
+      "sha256": "9db427a9852d1e88cf17684be4517811cb51f74801ee89f21117626da492a828",
+      "reason": "Import, texture or tiny triangle hold",
+      "status": "excluded from count"
+    }
+  },
+  "verification": "Remote Git checkout, blob ID, gzip CRC and catalog byte count and original SHA256, normalized vertices compared against available fingerprints. Blender mesh and image checks. Single view screened."
+}
