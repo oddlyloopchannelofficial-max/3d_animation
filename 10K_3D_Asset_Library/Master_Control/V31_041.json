@@ -1,0 +1,149 @@
+{
+  "staging": {
+    "available": 3692654592,
+    "peak_estimate": 169636128,
+    "original_sizes": {
+      "tailor-character": 1806380,
+      "gardener-character": 1481996,
+      "construction-worker-character": 2231244,
+      "female-construction-worker": 1598764,
+      "welder-character": 1503220
+    }
+  },
+  "candidate_review": {
+    "scene": "Occupational reference",
+    "omit": [],
+    "refs": [
+      {
+        "numbers": [
+          1
+        ],
+        "url": "https://bharatskills.gov.in/pdf/Curriculum/CTS/English/Dress%20Making.pdf",
+        "label": "India CTS tailoring practice"
+      },
+      {
+        "numbers": [
+          2
+        ],
+        "url": "https://bharatskills.gov.in/pdf/Curriculum/CTS/English/Horticulture.pdf",
+        "label": "India CTS nursery work"
+      },
+      {
+        "numbers": [
+          3,
+          4
+        ],
+        "url": "https://bharatskills.gov.in/pdf/Curriculum/CTS/English/Civil%20Engineering%20Assistant.pdf",
+        "label": "India CTS construction site practice"
+      },
+      {
+        "numbers": [
+          5
+        ],
+        "url": "https://bharatskills.gov.in/pdf/Curriculum/CTS/English/Welder%20(Fabrication%20%26%20Fitting).pdf",
+        "label": "India CTS welding workshop"
+      }
+    ]
+  },
+  "catalog": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/catalog.json",
+  "catalog_sha256": "45e4af15bede7713cbb137a92f662bd89a8cd03af2746068dcaafd7abe909a55",
+  "license_sha256": "c4153609b71ed09ed2d813b7d842375f86e5e3b9644f03d63b91f837d401fa2c",
+  "previous_master": "6b49ce19de5662ad803cc582883159ae308bbb2e",
+  "receipts": [
+    {
+      "sha": "55e6273679fa456eb0606c794fa9acfe8f810f15",
+      "repo": "oddlyloopchannelofficial-max/muse-3d-modern-humans",
+      "entries": [
+        {
+          "path": "Delivery/V25/V31-MINT-CONSTRUCTION-WORKER-CHARACTER.glb.gz",
+          "sha": "5d37cddf1447ca534b3ce8b384dde46fd93af78b",
+          "verified": true,
+          "source": "https://mint.gg/free-3d-models/construction-worker-character",
+          "license": "CC0-1.0",
+          "evidence": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/README.md#license",
+          "packed_sha256": "1ad02289c1a7e4211a0ac7ca51d0c287cfb629971d30bf8d7f8143af5b32f356",
+          "slug": "construction-worker-character",
+          "sha256": "b0805e431618477731fe3720dab4cfb87407bff14b6536542376c061d8333e0c",
+          "ref": "https://bharatskills.gov.in/pdf/Curriculum/CTS/English/Civil%20Engineering%20Assistant.pdf",
+          "url": "https://mint.gg/free-3d-models/construction-worker-character",
+          "download": "https://cdn.mint.gg/owned-artifacts/c84328c69e23540cc8821f44fba8da12a90570484d992736dbd5d259fdf574e6",
+          "name": "Construction Worker Character",
+          "geometry": "e5caa14f0b305fd0d9c2c54524cf45224e578d0b0cc9460c5d95105179c5ef4d",
+          "scene": "India CTS construction site practice"
+        },
+        {
+          "path": "Delivery/V25/V31-MINT-FEMALE-CONSTRUCTION-WORKER.glb.gz",
+          "sha": "69051e2f6de213fe036a62eac0146014a039f54e",
+          "verified": true,
+          "source": "https://mint.gg/free-3d-models/female-construction-worker",
+          "license": "CC0-1.0",
+          "evidence": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/README.md#license",
+          "packed_sha256": "8ae357c39efaad45b6bf843e3ddf46776f53d8b4213ff9aad1ee596b0a1aeed0",
+          "slug": "female-construction-worker",
+          "sha256": "d84f8eddbb223e0c40e5a8b4a2f6d8b799b13d00e6da51e2e5e26929e8354f14",
+          "ref": "https://bharatskills.gov.in/pdf/Curriculum/CTS/English/Civil%20Engineering%20Assistant.pdf",
+          "url": "https://mint.gg/free-3d-models/female-construction-worker",
+          "download": "https://cdn.mint.gg/owned-artifacts/a1cfceaee41deb9239a86088e8a4b80eb54f7e67d454b6eef4ecdec02b63eb8c",
+          "name": "Female Construction Worker",
+          "geometry": "3e91f7b6ae10082a8a7e69eb1f5f895ef1fc0895cc026a92f5d79f45439c4c7b",
+          "scene": "India CTS construction site practice"
+        },
+        {
+          "path": "Delivery/V25/V31-MINT-GARDENER-CHARACTER.glb.gz",
+          "sha": "9ead07ce809b53b1855d595d2a8f4a5016894b72",
+          "verified": true,
+          "source": "https://mint.gg/free-3d-models/gardener-character",
+          "license": "CC0-1.0",
+          "evidence": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/README.md#license",
+          "packed_sha256": "3042e92b12a4ff27ef5fbcb974ef4b913a323c5c71d773313b4f8f54eb361eed",
+          "slug": "gardener-character",
+          "sha256": "de17c89ef9cf000032a42df2b81a691d2aae0e79200cdbee21bff34f9319e654",
+          "ref": "https://bharatskills.gov.in/pdf/Curriculum/CTS/English/Horticulture.pdf",
+          "url": "https://mint.gg/free-3d-models/gardener-character",
+          "download": "https://cdn.mint.gg/owned-artifacts/f38cac603b723af0fc0870a80de8e29e91d4ee56e185ca9b8b5fa8e6287a1c65",
+          "name": "Gardener Character",
+          "geometry": "95dd8b7ab2d227abef33e698ddfeef874a9783690f65363f3bfee553dee3daa5",
+          "scene": "India CTS nursery work"
+        },
+        {
+          "path": "Delivery/V25/V31-MINT-TAILOR-CHARACTER.glb.gz",
+          "sha": "7bb8827456075e717805abe8ac2cab37b5c979a4",
+          "verified": true,
+          "source": "https://mint.gg/free-3d-models/tailor-character",
+          "license": "CC0-1.0",
+          "evidence": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/README.md#license",
+          "packed_sha256": "b57b8c4322ebc532604691df30b19e7b71ecee0e626d363090836eaf7bf33cf3",
+          "slug": "tailor-character",
+          "sha256": "1c8c96c444e48821bb8cbc1ac184770ed96c59026856a2fb41b59028b08b201f",
+          "ref": "https://bharatskills.gov.in/pdf/Curriculum/CTS/English/Dress%20Making.pdf",
+          "url": "https://mint.gg/free-3d-models/tailor-character",
+          "download": "https://cdn.mint.gg/owned-artifacts/f6ebc56866882ee8258a5cb83faca3d7569a156195f484f6ea241cc368756579",
+          "name": "Tailor Character",
+          "geometry": "01387edc204cf4b2b76718da686a5582fc69cfd94d0aff209fa8ca6b158a4954",
+          "scene": "India CTS tailoring practice"
+        },
+        {
+          "path": "Delivery/V25/V31-MINT-WELDER-CHARACTER.glb.gz",
+          "sha": "2172e87b5813bd75da288e540942ae9e50e20d9d",
+          "verified": true,
+          "source": "https://mint.gg/free-3d-models/welder-character",
+          "license": "CC0-1.0",
+          "evidence": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/README.md#license",
+          "packed_sha256": "f3a96ffce89bb84369ab9a43e4df848cb34b6aa392fb565df0b42f0d0eb17f75",
+          "slug": "welder-character",
+          "sha256": "e148c458b11411551ad3bd243954fb5220d2bc4d5c1990d4d50b0caa3c595336",
+          "ref": "https://bharatskills.gov.in/pdf/Curriculum/CTS/English/Welder%20(Fabrication%20%26%20Fitting).pdf",
+          "url": "https://mint.gg/free-3d-models/welder-character",
+          "download": "https://cdn.mint.gg/owned-artifacts/ae7e0623d1c595cfa69ffd0e44c34612f703a596fc0144e63bb00dfd83eb5460",
+          "name": "Welder Character",
+          "geometry": "59e72358a0316ad8a0f16b3044c07f29613d44a1740b112160c5c37f78d6aeb4",
+          "scene": "India CTS welding workshop"
+        }
+      ]
+    }
+  ],
+  "original_bytes": 8621604,
+  "packed_bytes": 7159447,
+  "excluded": {},
+  "verification": "Remote Git checkout, blob ID, gzip CRC and catalog byte count and original SHA256, normalized vertices compared against available fingerprints. Blender mesh and image checks. Single view screened."
+}
