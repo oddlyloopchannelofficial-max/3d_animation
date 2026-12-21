@@ -50402,5 +50402,66 @@
     "production_approval_status": "PENDING",
     "muse_compatibility_status": "PENDING",
     "license_verification_note": "The distributing Artheon record explicitly identifies the MIA scan as CC0; official MIA object metadata records Public Domain and India. Original Sketchfab listing was unavailable for direct inspection; mirror license evidence preserved. No claim of separately verified original-platform license."
+  },
+  "V32-VMM-83266": {
+    "sha256": "daa0da3e429ded2f6fceae83fd248b5623c346c200660185e51dd474a0f64ea4",
+    "bytes": 15701140,
+    "vertices": 65429,
+    "faces": 126788,
+    "edges": 192200,
+    "small_faces": 0,
+    "uv": true,
+    "materials": 1,
+    "images": [
+      {
+        "name": "Image_0",
+        "size": [
+          4096,
+          4096
+        ],
+        "loaded": true,
+        "packed": true
+      },
+      {
+        "name": "Image_1",
+        "size": [
+          4096,
+          4096
+        ],
+        "loaded": true,
+        "packed": true
+      },
+      {
+        "name": "Image_2",
+        "size": [
+          4096,
+          4096
+        ],
+        "loaded": true,
+        "packed": true
+      }
+    ],
+    "bounds": [
+      15.948802471160889,
+      16.772976756095886,
+      20.380420684814453
+    ],
+    "geometry": "55d69f883ad8b53669ce28539e4105c2e984954fb7830224b63cad2b2a9ef7cb",
+    "finite_vertices": true,
+    "armatures": 0,
+    "actions": 0,
+    "blender": "4.3.2",
+    "exact_duplicate_matches": 0,
+    "normalized_geometry_matches": 0,
+    "geometry_reference_count": 1378,
+    "non_geometry_reference_count": 7,
+    "texture_check": "Three embedded 4096x4096 images decoded; UV present.",
+    "visual_review": "Textured render screened; museum tiffin recognizable.",
+    "scale_status": "Museum inventory 83266/mek, Seweryn Udziela Ethnographic Museum in Kraków. Creator explicitly identifies the object as Indian tiffin carrier (dabba), with Mumbai, Maharashtra, India tags. Specific place of manufacture not independently established. Import height 20.38 scene units; likely unit mismatch, exact physical scale requires review.",
+    "topology_status": "Basic triangle integrity pass; production topology review pending",
+    "rig_animation_status": "Static object; none",
+    "remote_verification": "Six package parts independently fetched at pinned commit; byte-for-byte comparison, recombination SHA-256 and original decompressed SHA-256 matched.",
+    "production_approval_status": "PENDING",
+    "muse_compatibility_status": "PENDING"
   }
 }
