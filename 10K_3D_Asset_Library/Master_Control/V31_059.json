@@ -1,0 +1,100 @@
+{
+  "staging": {
+    "available": 3494666240,
+    "peak_estimate": 227639136,
+    "original_sizes": {
+      "bottle-palm-tree": 3503948,
+      "fan-palm-tree": 2811164,
+      "foxtail-palm-tree": 3247740,
+      "tall-tree-fern-plant": 3263036,
+      "sword-fern-plant": 3046092
+    }
+  },
+  "candidate_review": {
+    "scene": "International tropical vegetation",
+    "omit": [],
+    "refs": []
+  },
+  "catalog": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/catalog.json",
+  "catalog_sha256": "45e4af15bede7713cbb137a92f662bd89a8cd03af2746068dcaafd7abe909a55",
+  "license_sha256": "c4153609b71ed09ed2d813b7d842375f86e5e3b9644f03d63b91f837d401fa2c",
+  "previous_master": "6217d6188448dc677dcc43e3412e2b92d17bd56d",
+  "receipts": [
+    {
+      "sha": "6497aadbc21c5d61a982ce8af490733825d07672",
+      "repo": "oddlyloopchannelofficial-max/muse-3d-environments",
+      "entries": [
+        {
+          "path": "Delivery/V25/V31-MINT-BOTTLE-PALM-TREE.glb.gz",
+          "sha": "dc1a0c8ede96b6ca73af8ea808a68e0ac1290296",
+          "verified": true,
+          "source": "https://mint.gg/free-3d-models/bottle-palm-tree",
+          "license": "CC0-1.0",
+          "evidence": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/README.md#license",
+          "packed_sha256": "56353c1fe278b4a87e1cab746e67bcf5d68f9c16da81c23918f7518967c030ca",
+          "slug": "bottle-palm-tree",
+          "sha256": "09c0a4fab6c1c37c2687d7321aad085e0e51a9fbbdcad4c20ca32cdd1cb88034",
+          "ref": null,
+          "url": "https://mint.gg/free-3d-models/bottle-palm-tree",
+          "download": "https://cdn.mint.gg/owned-artifacts/8158a6236cdc5d9184341d67b22e37826fc60fc18ffa59f69de4a199463125db",
+          "name": "Bottle Palm Tree",
+          "geometry": "caef6daab43a1b76461757dbfa911215627626098816875d9820378480270e40",
+          "scene": "International tropical vegetation"
+        },
+        {
+          "path": "Delivery/V25/V31-MINT-FAN-PALM-TREE.glb.gz",
+          "sha": "6872c23cf26ab55591a8260d127785af73524b88",
+          "verified": true,
+          "source": "https://mint.gg/free-3d-models/fan-palm-tree",
+          "license": "CC0-1.0",
+          "evidence": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/README.md#license",
+          "packed_sha256": "c2b1efa96de649b9bbe91e5e20be43f0dcf231ae8c14b5e88e9f772dd8dca06d",
+          "slug": "fan-palm-tree",
+          "sha256": "2bce2e4180aae8d1af1c449d54cea20a0fbf207a1dcfdf2e8463ea73ba5becac",
+          "ref": null,
+          "url": "https://mint.gg/free-3d-models/fan-palm-tree",
+          "download": "https://cdn.mint.gg/owned-artifacts/90a90459eebb8c7ac5259db1b0a8812cb41039544b23613cc859e044301988db",
+          "name": "Fan Palm Tree",
+          "geometry": "3c02293948a08d40b66df59c583b1ba5183d49e8aee5118caf6c7a776b585181",
+          "scene": "International tropical vegetation"
+        },
+        {
+          "path": "Delivery/V25/V31-MINT-FOXTAIL-PALM-TREE.glb.gz",
+          "sha": "392233a688b17410d9e099ea301a2e80564a9861",
+          "verified": true,
+          "source": "https://mint.gg/free-3d-models/foxtail-palm-tree",
+          "license": "CC0-1.0",
+          "evidence": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/README.md#license",
+          "packed_sha256": "33b811f7c2532dafc7c30069d2e44a026715b063a2ce6ed7aa84fcbda08f1153",
+          "slug": "foxtail-palm-tree",
+          "sha256": "d4d429f41778b0c4f182c2a9669dc030fb2017fd7ffab1d91e5e402ee60850ab",
+          "ref": null,
+          "url": "https://mint.gg/free-3d-models/foxtail-palm-tree",
+          "download": "https://cdn.mint.gg/owned-artifacts/9881e7685349e0af5c7c9d5eb808b0cd4a83cd002b848be4e985b43588c6d857",
+          "name": "Foxtail Palm Tree",
+          "geometry": "ad8e797751a6f699208bbd6858f496acb535d347f5326967ac243378d6e6b384",
+          "scene": "International tropical vegetation"
+        }
+      ]
+    }
+  ],
+  "original_bytes": 9562852,
+  "packed_bytes": 8301172,
+  "excluded": {
+    "tall-tree-fern-plant": {
+      "source": "https://mint.gg/free-3d-models/tall-tree-fern-plant",
+      "download": "https://cdn.mint.gg/owned-artifacts/f1c0ba0ab625d66d7e3a758ea74df02e1f01b9b2c10230a3e4b35ce432746f4c",
+      "sha256": "842c784d5faaf35750d95a774b94bbb41e70284993b0f5248ee322dedd5eca95",
+      "reason": "Import, texture or tiny triangle hold",
+      "status": "excluded from count"
+    },
+    "sword-fern-plant": {
+      "source": "https://mint.gg/free-3d-models/sword-fern-plant",
+      "download": "https://cdn.mint.gg/owned-artifacts/081fd8b8975a755812772c62e32cc21c3425cc0e8a5926c4885dcbacd1a2176d",
+      "sha256": "4a0203a5edff08859a32cc2dbc03837d9a6206f1c3a784a6a6993f4cb80ff139",
+      "reason": "Import, texture or tiny triangle hold",
+      "status": "excluded from count"
+    }
+  },
+  "verification": "Remote Git checkout, blob ID, gzip CRC and catalog byte count and original SHA256, normalized vertices compared against available fingerprints. Blender mesh and image checks. Single view screened."
+}
