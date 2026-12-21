@@ -1,0 +1,74 @@
+{
+  "staging": {
+    "available": 3577356288,
+    "peak_estimate": 140411136,
+    "original_sizes": {
+      "pink-flamingo": 1538856,
+      "lovebird-parrot": 1818908,
+      "sun-conure-parrot": 1610716
+    }
+  },
+  "candidate_review": {
+    "scene": "International bird studies",
+    "omit": [],
+    "refs": []
+  },
+  "catalog": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/catalog.json",
+  "catalog_sha256": "45e4af15bede7713cbb137a92f662bd89a8cd03af2746068dcaafd7abe909a55",
+  "license_sha256": "c4153609b71ed09ed2d813b7d842375f86e5e3b9644f03d63b91f837d401fa2c",
+  "previous_master": "d4a55455af910f22135dcb26256ff68a99b3bddd",
+  "receipts": [
+    {
+      "sha": "dc9277f98cc608323b1a545cad0a7f2a574149be",
+      "repo": "oddlyloopchannelofficial-max/muse-3d-birds-aquatic",
+      "entries": [
+        {
+          "path": "Delivery/V25/V31-MINT-LOVEBIRD-PARROT.glb.gz",
+          "sha": "46be20de34eb897025f740856e724aa1c06b99b1",
+          "verified": true,
+          "source": "https://mint.gg/free-3d-models/lovebird-parrot",
+          "license": "CC0-1.0",
+          "evidence": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/README.md#license",
+          "packed_sha256": "210f439cc571c9d31c86745c8505ca0111a2dccc6b5d458fd194912b726c4fe7",
+          "slug": "lovebird-parrot",
+          "sha256": "f7cca16e3519a8361cd8a4325fba4bc66f67def79cb9053cdf61419b993f6c64",
+          "ref": null,
+          "url": "https://mint.gg/free-3d-models/lovebird-parrot",
+          "download": "https://cdn.mint.gg/owned-artifacts/3241deadc05125ab44b62b8bf5f28f37a628313a5669391400341d67d980f326",
+          "name": "Lovebird Parrot",
+          "geometry": "782ddbeff7d975eef7b6694d777313a06367dd1c9fd66638a2a0ab367d8a1d81",
+          "scene": "International bird studies"
+        },
+        {
+          "path": "Delivery/V25/V31-MINT-PINK-FLAMINGO.glb.gz",
+          "sha": "0c4dd154ecc737f76eb4b66f7d8f9c333fffb542",
+          "verified": true,
+          "source": "https://mint.gg/free-3d-models/pink-flamingo",
+          "license": "CC0-1.0",
+          "evidence": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/README.md#license",
+          "packed_sha256": "67499c75089610a33915ff2edd715c20b78096786e12ec1dc154eb015a9e6603",
+          "slug": "pink-flamingo",
+          "sha256": "d094367bbfdc6d0f04a97be8126f329badfeb01f89170613d36889b4219f14a9",
+          "ref": null,
+          "url": "https://mint.gg/free-3d-models/pink-flamingo",
+          "download": "https://cdn.mint.gg/owned-artifacts/9feec925ceee9fe5d60e863b138b13ce99ae531ea2b4887ea3d0c67522518bf2",
+          "name": "Pink Flamingo",
+          "geometry": "92ea1d8e4f6df3cfab5473aeea87c245c75f12a4e5a1162a799b9b088dadb0a0",
+          "scene": "International bird studies"
+        }
+      ]
+    }
+  ],
+  "original_bytes": 3357764,
+  "packed_bytes": 2750270,
+  "excluded": {
+    "sun-conure-parrot": {
+      "source": "https://mint.gg/free-3d-models/sun-conure-parrot",
+      "download": "https://cdn.mint.gg/owned-artifacts/e70ce6322627525242545dba86d76daf2e735e160e8bbe26e4ff9833fd246fb9",
+      "sha256": "43f0a8200b54545d0f96b09d6151e58d423b7992b336fecd91a38745e446f9f2",
+      "reason": "Import, texture or tiny triangle hold",
+      "status": "excluded from count"
+    }
+  },
+  "verification": "Remote Git checkout, blob ID, gzip CRC and catalog byte count and original SHA256, normalized vertices compared against available fingerprints. Blender mesh and image checks. Single view screened."
+}
