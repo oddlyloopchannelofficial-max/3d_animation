@@ -1,5 +1,5 @@
 {
-  "version": 27,
+  "version": 28,
   "categories": {
     "muse-3d-historical-humans": {
       "remote_commit": "6fe35cf34ff1824448f44d70730cace2e3dfeb4e",
@@ -32,9 +32,10 @@
       "raw_bytes": 241930832
     },
     "muse-3d-environments": {
-      "remote_commit": "ae5ac4539df1b2e430c036bfc2575df777d1f26e",
-      "downloads": 69,
-      "raw_bytes": 192973855
+      "remote_commit": "4b5e146fbcb16eb5d68642916c028ba29e9171ac",
+      "downloads": 92,
+      "raw_bytes": 245105139,
+      "tracked_bytes": 291684713
     },
     "muse-3d-vehicles-machinery": {
       "remote_commit": "2a9c2c713f6301388c5b3bcd918fca3ee813250b",
@@ -55,7 +56,7 @@
   },
   "category_kib_before_final_packs": 1123834,
   "master_kib_before": 1139392,
-  "projection_raw": 31223843888,
+  "projection_raw": 30986119771,
   "guaranteed_capacity": null,
   "actual_capacity_gap": null
 }
