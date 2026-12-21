@@ -1,7 +1,7 @@
-# V26 · Batch 013
+# V27 · Batch 014
 
-695 downloaded and stored candidates of 10,000 (6.95%). Remaining 9305. Indian-focused scene candidates 330 of 7,000. International 365 of 3,000. Regional identity and cultural accuracy remain provisional. Two generated studies excluded.
+710 of 10,000 downloaded and stored. 9,290 remaining. Indian focus 345 of 7,000 and international 365 of 3,000. Prior scene classifications remain provisional. Two generated studies excluded.
 
-Latest batch added 19 CC0 models. Original bytes 35977096, packed bytes 29668820. Library source bytes 1438035713. See Master_Control/V26_013.json for readback evidence and exclusions. Private category repositories use the existing Delivery/V25 gzip format. Use Master_Control/muse.py with authenticated GitHub CLI access.
+Cleveland Museum of Art supplied 15 CC0 models in this batch. Original size 164,652,576 bytes, packed size 164,103,509 bytes. See [receipt and exclusions](Master_Control/V27_014.json). The library contains 1,602,688,289 original bytes. Storage for the full target remains unconfirmed.
 
-695 license records, basic file checks and storage records including prior evidence. Mint AI models are approximations. Powered by Poly Haven. No confirmed exact or normalized mesh duplicates in this intake. Multi-angle equivalence, physical scale, production and live Muse approval remain pending. No additional spend. No background task. Check pinned heads before batch 014.
+Blender 4.3.2 imported the new models. Geometry, textures and single views were checked. Scale, cultural context, production approval, rigging, animation and live Muse support require separate review. Additional spend ₹0.

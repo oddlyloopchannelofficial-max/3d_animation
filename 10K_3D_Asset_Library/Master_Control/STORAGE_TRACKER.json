@@ -1,5 +1,5 @@
 {
-  "version": 26,
+  "version": 27,
   "categories": {
     "muse-3d-historical-humans": {
       "remote_commit": "6fe35cf34ff1824448f44d70730cace2e3dfeb4e",
@@ -42,9 +42,10 @@
       "raw_bytes": 132942544
     },
     "muse-3d-objects": {
-      "remote_commit": "582a2f8b838309d354b4b2b2b015b6b97e600100",
-      "downloads": 161,
-      "raw_bytes": 264169066
+      "remote_commit": "0bf68cc77834d47246407bf016faa23a7413b351",
+      "downloads": 176,
+      "raw_bytes": 428821642,
+      "tracked_bytes": 456625319
     },
     "muse-3d-materials": {
       "remote_commit": "3057cd6f7a894acaf9c90cd65fdad25691ce1fde",
@@ -54,7 +55,7 @@
   },
   "category_kib_before_final_packs": 1123834,
   "master_kib_before": 1139392,
-  "projection_raw": 20691161338,
+  "projection_raw": 22573074493,
   "guaranteed_capacity": null,
   "actual_capacity_gap": null
 }
