@@ -109037,5 +109037,249 @@
     ],
     "validation": "Master_Control/QUALITY_TRACKER.json",
     "visual_review": "Single view screened. Production review pending."
+  },
+  {
+    "id": "V32-PH-RABDENTSE_RUINS_WALL",
+    "name": "Rabdentse Ruins Wall",
+    "source": "https://polyhaven.com/a/rabdentse_ruins_wall",
+    "download": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rabdentse_ruins_wall/rabdentse_ruins_wall_diff_2k.jpg",
+    "sha256": "47d03e4fef1ac5c57a35cadfdf1c4ce00a09c000c9dfca6d9ae90c7cadcb17d0",
+    "bytes": 3333733,
+    "path": "Assets/Indian/V32-PH-RABDENTSE_RUINS_WALL/rabdentse_ruins_wall_diff_2k.jpg",
+    "batch": 82,
+    "region": "Indian",
+    "context": "Rabdentse ruins, Sikkim, India. Location named by Poly Haven, coordinates unverified. Single PBR set with diffuse, OpenGL normal, ARM and displacement.",
+    "regional_reference": "https://polyhaven.com/a/rabdentse_ruins_wall",
+    "repo": "muse-3d-materials",
+    "category": "materials",
+    "primary_sha256": "47d03e4fef1ac5c57a35cadfdf1c4ce00a09c000c9dfca6d9ae90c7cadcb17d0",
+    "files": [
+      {
+        "path": "Assets/Indian/V32-PH-RABDENTSE_RUINS_WALL/rabdentse_ruins_wall_diff_2k.jpg",
+        "bytes": 3333733,
+        "sha256": "47d03e4fef1ac5c57a35cadfdf1c4ce00a09c000c9dfca6d9ae90c7cadcb17d0",
+        "package": {
+          "path": "Delivery/V25/V32-PH-RABDENTSE_RUINS_WALL/rabdentse_ruins_wall_diff_2k.jpg.gz",
+          "git_blob": "0996948c7fff93ca1f7813fdebcf3b381c193f27",
+          "sha256": "5a8256a433a783b0e330931d8108e7f30beaac99d0bd23dfd488a8f1c29883c6",
+          "bytes": 3333872,
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-materials/git/blobs/0996948c7fff93ca1f7813fdebcf3b381c193f27"
+        }
+      },
+      {
+        "path": "Assets/Indian/V32-PH-RABDENTSE_RUINS_WALL/rabdentse_ruins_wall_nor_gl_2k.jpg",
+        "bytes": 5195187,
+        "sha256": "b13aead3e6c3d4e7e4ddc53d353139310dd60496a92e646b311553adfda6f5c8",
+        "package": {
+          "path": "Delivery/V25/V32-PH-RABDENTSE_RUINS_WALL/rabdentse_ruins_wall_nor_gl_2k.jpg.gz",
+          "git_blob": "a998a32cbf7dc2a60e3ad8dff35d416154413b54",
+          "sha256": "85431a43be2faab5526e2c097055c39e21f42da032b01c7b770075493dc66533",
+          "bytes": 5188061,
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-materials/git/blobs/a998a32cbf7dc2a60e3ad8dff35d416154413b54"
+        }
+      },
+      {
+        "path": "Assets/Indian/V32-PH-RABDENTSE_RUINS_WALL/rabdentse_ruins_wall_arm_2k.jpg",
+        "bytes": 2978836,
+        "sha256": "99c4abf935a874fb16c436e17b5148fa762d9a58041954e11603c88da3c5bb6f",
+        "package": {
+          "path": "Delivery/V25/V32-PH-RABDENTSE_RUINS_WALL/rabdentse_ruins_wall_arm_2k.jpg.gz",
+          "git_blob": "3fc7bda4269e9ed6bcae1b44cf4310951c6957ce",
+          "sha256": "6001ff55c5979fce60f0bc992c5d586ae19d4376decda7421dd5cb59eb0f61b7",
+          "bytes": 2979437,
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-materials/git/blobs/3fc7bda4269e9ed6bcae1b44cf4310951c6957ce"
+        }
+      },
+      {
+        "path": "Assets/Indian/V32-PH-RABDENTSE_RUINS_WALL/rabdentse_ruins_wall_disp_2k.jpg",
+        "bytes": 1115609,
+        "sha256": "81686a2b0940c2066debb9fdb0d24efbadf9b0e23380c05f7c5909f701e057a2",
+        "package": {
+          "path": "Delivery/V25/V32-PH-RABDENTSE_RUINS_WALL/rabdentse_ruins_wall_disp_2k.jpg.gz",
+          "git_blob": "6226e072a074bef60172d837f9f9955d4f96ef00",
+          "sha256": "1c5ba47c8dc9a493593cad3289189cc16e84362fe794d938a3e4755ca6ac5b8b",
+          "bytes": 1112924,
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-materials/git/blobs/6226e072a074bef60172d837f9f9955d4f96ef00"
+        }
+      }
+    ],
+    "remote_commit": "fbaeb7cf69f82a6bca17693c0299d8c18d7acda9",
+    "remote_verified": true,
+    "master_commit": null,
+    "repository_url": "https://github.com/oddlyloopchannelofficial-max/muse-3d-materials",
+    "preview": "Master_Control/Previews/V32-PH-RABDENTSE_RUINS_WALL.jpg",
+    "preview_local": "Previews/V32-PH-RABDENTSE_RUINS_WALL.jpg",
+    "preview_file": {
+      "path": "Previews/V32-PH-RABDENTSE_RUINS_WALL.jpg",
+      "bytes": 54851,
+      "sha256": "c5576ca5ebe8243bbf0783db927c36ca3170b8aad99511701e41620e99fbdc01"
+    },
+    "preview_url": "https://github.com/oddlyloopchannelofficial-max/3d_animation/blob/v21-10k-real-acquisition/10K_3D_Asset_Library/Master_Control/Previews/V32-PH-RABDENTSE_RUINS_WALL.jpg",
+    "license": "CC0-1.0",
+    "creator": "Amal Kumar",
+    "evidence": "https://polyhaven.com/license",
+    "redistribution": "CC0-1.0",
+    "attribution_required": false,
+    "quality_grade": "REVIEW_REQUIRED",
+    "status": "REVIEW_REQUIRED",
+    "selectable": false,
+    "counted_download": true,
+    "dependencies": [],
+    "textures": 4,
+    "muse_compatibility": "LIVE_TEST_PENDING",
+    "tags": [
+      "rabdentse",
+      "ruins",
+      "wall",
+      "rabdentse",
+      "ruins,",
+      "sikkim,",
+      "india.",
+      "location",
+      "named",
+      "by",
+      "poly",
+      "haven,",
+      "coordinates",
+      "unverified.",
+      "single",
+      "pbr",
+      "set",
+      "with",
+      "diffuse,",
+      "opengl",
+      "normal,",
+      "arm",
+      "and",
+      "displacement."
+    ],
+    "validation": "Master_Control/QUALITY_TRACKER.json",
+    "visual_review": "Single view screened. Production review pending."
+  },
+  {
+    "id": "V32-PH-GANGES_RIVER_PEBBLES",
+    "name": "Ganges River Pebbles",
+    "source": "https://polyhaven.com/a/ganges_river_pebbles",
+    "download": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/ganges_river_pebbles/ganges_river_pebbles_diff_2k.jpg",
+    "sha256": "4284c19b6a546c8536a2d5383e5dcdbbae83ab6c2c337c7a0fb25284b0bea419",
+    "bytes": 3264787,
+    "path": "Assets/Indian/V32-PH-GANGES_RIVER_PEBBLES/ganges_river_pebbles_diff_2k.jpg",
+    "batch": 82,
+    "region": "Indian",
+    "context": "Ganges river material. Indian river scene relevance only, exact capture country unverified as the river also flows in Bangladesh. Single PBR set with diffuse, OpenGL normal, ARM and displacement.",
+    "regional_reference": "https://polyhaven.com/a/ganges_river_pebbles",
+    "repo": "muse-3d-materials",
+    "category": "materials",
+    "primary_sha256": "4284c19b6a546c8536a2d5383e5dcdbbae83ab6c2c337c7a0fb25284b0bea419",
+    "files": [
+      {
+        "path": "Assets/Indian/V32-PH-GANGES_RIVER_PEBBLES/ganges_river_pebbles_diff_2k.jpg",
+        "bytes": 3264787,
+        "sha256": "4284c19b6a546c8536a2d5383e5dcdbbae83ab6c2c337c7a0fb25284b0bea419",
+        "package": {
+          "path": "Delivery/V25/V32-PH-GANGES_RIVER_PEBBLES/ganges_river_pebbles_diff_2k.jpg.gz",
+          "git_blob": "4b47d00770ecd31d9772d586aeda4fe31252a7e7",
+          "sha256": "2868f1dc4bfe644b5ab0ea0b99fb6e0d5332ac85535df2d2ce88ec3a574c4afe",
+          "bytes": 3265484,
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-materials/git/blobs/4b47d00770ecd31d9772d586aeda4fe31252a7e7"
+        }
+      },
+      {
+        "path": "Assets/Indian/V32-PH-GANGES_RIVER_PEBBLES/ganges_river_pebbles_nor_gl_2k.jpg",
+        "bytes": 4615719,
+        "sha256": "c73e2ea059f50f25d7f8dd719048d26bc0ca355d3009b0ef806898531231d03b",
+        "package": {
+          "path": "Delivery/V25/V32-PH-GANGES_RIVER_PEBBLES/ganges_river_pebbles_nor_gl_2k.jpg.gz",
+          "git_blob": "27494d756ecc56f7f8ed398cded2da53ae9dc544",
+          "sha256": "02c33a0ce2247bffa0198d09c91611c3f2db4789ffe25e64aedb9d03f24ac1d2",
+          "bytes": 4616362,
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-materials/git/blobs/27494d756ecc56f7f8ed398cded2da53ae9dc544"
+        }
+      },
+      {
+        "path": "Assets/Indian/V32-PH-GANGES_RIVER_PEBBLES/ganges_river_pebbles_arm_2k.jpg",
+        "bytes": 2802994,
+        "sha256": "0eff7b74b212195259a5b84daaa06bf57f8d4cb22ff9c568dd89bccc1b0a55dc",
+        "package": {
+          "path": "Delivery/V25/V32-PH-GANGES_RIVER_PEBBLES/ganges_river_pebbles_arm_2k.jpg.gz",
+          "git_blob": "1cf0842e1c2e70d1ef5a05070309a10b510bd06c",
+          "sha256": "acc4e3fea154a0f3b372b1f6bc6a612b8ab014e65bf3f187cddc898deff8e677",
+          "bytes": 2803639,
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-materials/git/blobs/1cf0842e1c2e70d1ef5a05070309a10b510bd06c"
+        }
+      },
+      {
+        "path": "Assets/Indian/V32-PH-GANGES_RIVER_PEBBLES/ganges_river_pebbles_disp_2k.jpg",
+        "bytes": 1180201,
+        "sha256": "b94d0412ba92f1dba019a73f915b2aaffd2737111c605dd9a6ff166f3cb3b536",
+        "package": {
+          "path": "Delivery/V25/V32-PH-GANGES_RIVER_PEBBLES/ganges_river_pebbles_disp_2k.jpg.gz",
+          "git_blob": "c1d018bad6e8ce2b8ea29da84c76720c17b2e0a3",
+          "sha256": "e1457126d4d8a132f2920f9107966d7c9a986829e56dc5d325ebad4f70695a79",
+          "bytes": 1178170,
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-materials/git/blobs/c1d018bad6e8ce2b8ea29da84c76720c17b2e0a3"
+        }
+      }
+    ],
+    "remote_commit": "fbaeb7cf69f82a6bca17693c0299d8c18d7acda9",
+    "remote_verified": true,
+    "master_commit": null,
+    "repository_url": "https://github.com/oddlyloopchannelofficial-max/muse-3d-materials",
+    "preview": "Master_Control/Previews/V32-PH-GANGES_RIVER_PEBBLES.jpg",
+    "preview_local": "Previews/V32-PH-GANGES_RIVER_PEBBLES.jpg",
+    "preview_file": {
+      "path": "Previews/V32-PH-GANGES_RIVER_PEBBLES.jpg",
+      "bytes": 60233,
+      "sha256": "110d88f25ece6f8887200eaedbd80bf8174f8de777cc3761ade7d6dbd70e9bfd"
+    },
+    "preview_url": "https://github.com/oddlyloopchannelofficial-max/3d_animation/blob/v21-10k-real-acquisition/10K_3D_Asset_Library/Master_Control/Previews/V32-PH-GANGES_RIVER_PEBBLES.jpg",
+    "license": "CC0-1.0",
+    "creator": "Amal Kumar",
+    "evidence": "https://polyhaven.com/license",
+    "redistribution": "CC0-1.0",
+    "attribution_required": false,
+    "quality_grade": "REVIEW_REQUIRED",
+    "status": "REVIEW_REQUIRED",
+    "selectable": false,
+    "counted_download": true,
+    "dependencies": [],
+    "textures": 4,
+    "muse_compatibility": "LIVE_TEST_PENDING",
+    "tags": [
+      "ganges",
+      "river",
+      "pebbles",
+      "ganges",
+      "river",
+      "material.",
+      "indian",
+      "river",
+      "scene",
+      "relevance",
+      "only,",
+      "exact",
+      "capture",
+      "country",
+      "unverified",
+      "as",
+      "the",
+      "river",
+      "also",
+      "flows",
+      "in",
+      "bangladesh.",
+      "single",
+      "pbr",
+      "set",
+      "with",
+      "diffuse,",
+      "opengl",
+      "normal,",
+      "arm",
+      "and",
+      "displacement."
+    ],
+    "validation": "Master_Control/QUALITY_TRACKER.json",
+    "visual_review": "Single view screened. Production review pending."
   }
 ]

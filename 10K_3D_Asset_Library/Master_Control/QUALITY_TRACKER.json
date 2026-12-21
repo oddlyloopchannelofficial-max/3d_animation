@@ -51181,5 +51181,81 @@
         4096
       ]
     ]
+  },
+  "V32-PH-RABDENTSE_RUINS_WALL": {
+    "textures": [
+      {
+        "size": [
+          2048,
+          2048
+        ],
+        "pixels_sha256": "251e392ea099f0e3b4f9ad207270d03c0d036e67e3e062fd3ae732245180b1dc"
+      },
+      {
+        "size": [
+          2048,
+          2048
+        ],
+        "pixels_sha256": "f2dd6566ddf0dfcb1643ae91299cb16ce5436a0425a8f1c4067b1b8e1ed3b8f0"
+      },
+      {
+        "size": [
+          2048,
+          2048
+        ],
+        "pixels_sha256": "70a0c11017f2bb4bb8038fdadd566f5c7b043567eea899764108a24e322eb748"
+      },
+      {
+        "size": [
+          2048,
+          2048
+        ],
+        "pixels_sha256": "99d9e9d7a91595168ef2b230260619eeee22bd3a206d1b08aabeed5ca61161ab"
+      }
+    ],
+    "blender": "4.3.2",
+    "geometry_applicability": "Material only. No mesh, animation, topology or rig.",
+    "scale_mm": [
+      2000,
+      2000
+    ]
+  },
+  "V32-PH-GANGES_RIVER_PEBBLES": {
+    "textures": [
+      {
+        "size": [
+          2048,
+          2048
+        ],
+        "pixels_sha256": "a3c750fa9abb65a2f686d8c17d8445b48f306c12226bfe45e27dc554f1ec46d1"
+      },
+      {
+        "size": [
+          2048,
+          2048
+        ],
+        "pixels_sha256": "7c01a82e6fcada8a450a63315c2e8dcdabdbb07c1f765d4bb4533012041fa0ad"
+      },
+      {
+        "size": [
+          2048,
+          2048
+        ],
+        "pixels_sha256": "bb64cdc888624371e18560e2c8d1487fcb82381a5d6f06f9aa3d68cfdd79b1bd"
+      },
+      {
+        "size": [
+          2048,
+          2048
+        ],
+        "pixels_sha256": "065cf4a632ef48d4c279eea8b603149553dea0fe02e8f6d906a73b369afe4c94"
+      }
+    ],
+    "blender": "4.3.2",
+    "geometry_applicability": "Material only. No mesh, animation, topology or rig.",
+    "scale_mm": [
+      2159.9998474121094,
+      2159.9998474121094
+    ]
   }
 }
