@@ -1,0 +1,110 @@
+{
+  "staging": {
+    "available": 3504807936,
+    "peak_estimate": 178020000,
+    "original_sizes": {
+      "blue-metro-train-car": 1947016,
+      "double-decker-passenger-train-car": 1856188,
+      "low-poly-freight-train-wagon": 1393760,
+      "rusty-abandoned-boxcar": 2020000,
+      "wooden-railroad-handcar": 2452624
+    }
+  },
+  "candidate_review": {
+    "scene": "International railway vehicles",
+    "omit": [],
+    "refs": []
+  },
+  "catalog": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/catalog.json",
+  "catalog_sha256": "45e4af15bede7713cbb137a92f662bd89a8cd03af2746068dcaafd7abe909a55",
+  "license_sha256": "c4153609b71ed09ed2d813b7d842375f86e5e3b9644f03d63b91f837d401fa2c",
+  "previous_master": "63928b50acfe75fafc30539ba14cf783b967e9ee",
+  "receipts": [
+    {
+      "sha": "9e244442b2dd97bcf8b8cf5bcaf32567f2e7ef8a",
+      "repo": "oddlyloopchannelofficial-max/muse-3d-vehicles-machinery",
+      "entries": [
+        {
+          "path": "Delivery/V25/V31-MINT-BLUE-METRO-TRAIN-CAR.glb.gz",
+          "sha": "43893b5421f62b2d2ab3f322f1178b58ca23ffef",
+          "verified": true,
+          "source": "https://mint.gg/free-3d-models/blue-metro-train-car",
+          "license": "CC0-1.0",
+          "evidence": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/README.md#license",
+          "packed_sha256": "f7a536b21fc4f43192b806b4ceb88da88d5021a87f89282216962a2402f57639",
+          "slug": "blue-metro-train-car",
+          "sha256": "8358c7e34fa23c5b715160a30ca345e95eb4ba7a6e772d6d728ae5fd7622245f",
+          "ref": null,
+          "url": "https://mint.gg/free-3d-models/blue-metro-train-car",
+          "download": "https://cdn.mint.gg/owned-artifacts/ff0415dd4daed83c82b98df130deada3e2c23ce7d24c073e9042e19297e1e922",
+          "name": "Blue Metro Train Car",
+          "geometry": "5fd09fdd9d2b0c984c0debc0b06700bacc71db10d2e080b1326a9624d07befea",
+          "scene": "International railway vehicles"
+        },
+        {
+          "path": "Delivery/V25/V31-MINT-DOUBLE-DECKER-PASSENGER-TRAIN-CAR.glb.gz",
+          "sha": "a74904f4e7bd06a58dd2208f76b43e1d78b8d271",
+          "verified": true,
+          "source": "https://mint.gg/free-3d-models/double-decker-passenger-train-car",
+          "license": "CC0-1.0",
+          "evidence": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/README.md#license",
+          "packed_sha256": "1eb6b66b1a0e5b2df82a6fa3052dcac687a1b884d3b8bc1282dcfd70e0e849ff",
+          "slug": "double-decker-passenger-train-car",
+          "sha256": "e8c588fbcd3c06204ce8a176e97ba932a03c0bceede68bf3927df29efa3c2f2a",
+          "ref": null,
+          "url": "https://mint.gg/free-3d-models/double-decker-passenger-train-car",
+          "download": "https://cdn.mint.gg/owned-artifacts/95293d292dd8d9ee8ca0d375523e30ec2cf24e8eecc548a7a8a2a563cd7deb68",
+          "name": "Double-Decker Passenger Train Car",
+          "geometry": "5402367b32179ff305091bad092604f434eb5d7bf05e747dbd2e52ce9e246a6b",
+          "scene": "International railway vehicles"
+        },
+        {
+          "path": "Delivery/V25/V31-MINT-LOW-POLY-FREIGHT-TRAIN-WAGON.glb.gz",
+          "sha": "019992bd3ce3bbf66e2695618603479ef97f46f0",
+          "verified": true,
+          "source": "https://mint.gg/free-3d-models/low-poly-freight-train-wagon",
+          "license": "CC0-1.0",
+          "evidence": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/README.md#license",
+          "packed_sha256": "babacc35553912112261a7f1d90b5acf8865bfe365f1186e006d4204ab943d3a",
+          "slug": "low-poly-freight-train-wagon",
+          "sha256": "4b3d4999def99311298e944146a445ac302e17fcc8d40d78b0715a509685f410",
+          "ref": null,
+          "url": "https://mint.gg/free-3d-models/low-poly-freight-train-wagon",
+          "download": "https://cdn.mint.gg/owned-artifacts/4eb7efae2a858ec9975bdbd32c1d39eddff8b27d331120cb0e4d9a4f95d9e10d",
+          "name": "Low Poly Freight Train Wagon",
+          "geometry": "7815933b34d3639b36e800aced2d851485d4d1c9045fb0fb87a17494475a6868",
+          "scene": "International railway vehicles"
+        },
+        {
+          "path": "Delivery/V25/V31-MINT-WOODEN-RAILROAD-HANDCAR.glb.gz",
+          "sha": "cb9914c3df9703f322e0151d308c62ab58611dd4",
+          "verified": true,
+          "source": "https://mint.gg/free-3d-models/wooden-railroad-handcar",
+          "license": "CC0-1.0",
+          "evidence": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/README.md#license",
+          "packed_sha256": "6925afafb40fa58ed6511f49da0d43df8f3cdac5189c013a11fcae09524d0309",
+          "slug": "wooden-railroad-handcar",
+          "sha256": "79b39e0b574bf9277a33fd36de8065ed53cc2706e20757516621a32ca2b4f454",
+          "ref": null,
+          "url": "https://mint.gg/free-3d-models/wooden-railroad-handcar",
+          "download": "https://cdn.mint.gg/owned-artifacts/3522d833561726256e8223559944c4472ffff064844272efac1c3e8a474ef2c5",
+          "name": "Wooden Railroad Handcar",
+          "geometry": "523491b325454330841e6ec5e70199ea24a2df3359cb3090c4c0bdb66beaabda",
+          "scene": "International railway vehicles"
+        }
+      ]
+    }
+  ],
+  "original_bytes": 7649588,
+  "packed_bytes": 6122208,
+  "excluded": {
+    "rusty-abandoned-boxcar": {
+      "source": "https://mint.gg/free-3d-models/rusty-abandoned-boxcar",
+      "download": "https://cdn.mint.gg/owned-artifacts/c6b224ca77cb681b2be4136eafd6545c038f27e2bc53ed550c8fd766cb0d0eae",
+      "sha256": "c93cd41bc114a0807954052c5def977fbf04d7b8f1fade14033782cc24711bac",
+      "reason": "Import, texture or tiny triangle hold",
+      "status": "excluded from count"
+    }
+  },
+  "verification": "Remote Git checkout, blob ID, gzip CRC and catalog byte count and original SHA256, normalized vertices compared against available fingerprints. Blender mesh and image checks. Single view screened."
+}
