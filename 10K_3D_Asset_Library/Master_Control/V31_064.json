@@ -1,0 +1,110 @@
+{
+  "staging": {
+    "available": 3428229120,
+    "peak_estimate": 191986624,
+    "original_sizes": {
+      "stone-water-well": 2038140,
+      "water-treatment-plant": 2128788,
+      "sewer-tunnel-section": 3082572,
+      "wooden-water-tower": 2368852,
+      "hydroelectric-power-plant": 1797064
+    }
+  },
+  "candidate_review": {
+    "scene": "International water infrastructure",
+    "omit": [],
+    "refs": []
+  },
+  "catalog": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/catalog.json",
+  "catalog_sha256": "45e4af15bede7713cbb137a92f662bd89a8cd03af2746068dcaafd7abe909a55",
+  "license_sha256": "c4153609b71ed09ed2d813b7d842375f86e5e3b9644f03d63b91f837d401fa2c",
+  "previous_master": "b9b0e84021ca2917809bde84911f0110ac4f7316",
+  "receipts": [
+    {
+      "sha": "c70aa1842bff1d7933cde977e573be3d8abdf053",
+      "repo": "oddlyloopchannelofficial-max/muse-3d-architecture",
+      "entries": [
+        {
+          "path": "Delivery/V25/V31-MINT-HYDROELECTRIC-POWER-PLANT.glb.gz",
+          "sha": "d4716a09e9e94591b1fec024d6565986afc3d14d",
+          "verified": true,
+          "source": "https://mint.gg/free-3d-models/hydroelectric-power-plant",
+          "license": "CC0-1.0",
+          "evidence": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/README.md#license",
+          "packed_sha256": "a88596d766086704a1cc3d450a506a752440a8313ec6feddfb911849bd8d2a9e",
+          "slug": "hydroelectric-power-plant",
+          "sha256": "88802f9d704c44982dfbbc00af66c17c32f041c4c8cd6a50a251e0f4a0cd7a18",
+          "ref": null,
+          "url": "https://mint.gg/free-3d-models/hydroelectric-power-plant",
+          "download": "https://cdn.mint.gg/owned-artifacts/62df873e24b4cc532a8fcfdf4f15680ef8e8a2eaf9b1637b8065b2f43e122f70",
+          "name": "Hydroelectric Power Plant",
+          "geometry": "0dd46c334fcb837ecfedc8364fc811e6e0baebb8c3fc32788384358e52be6e49",
+          "scene": "International water infrastructure"
+        },
+        {
+          "path": "Delivery/V25/V31-MINT-SEWER-TUNNEL-SECTION.glb.gz",
+          "sha": "c7ab3f446b6703a4132914d8b5abe9c8b3033a90",
+          "verified": true,
+          "source": "https://mint.gg/free-3d-models/sewer-tunnel-section",
+          "license": "CC0-1.0",
+          "evidence": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/README.md#license",
+          "packed_sha256": "60fecaffd43ad6e835f36b0031eeddbcdcafefdf48497574b3a4efd3e253c3ba",
+          "slug": "sewer-tunnel-section",
+          "sha256": "4187d6097bc469c9e97a6a1d4567e457f0402e14957d0c87fe7356bac32db9fd",
+          "ref": null,
+          "url": "https://mint.gg/free-3d-models/sewer-tunnel-section",
+          "download": "https://cdn.mint.gg/owned-artifacts/94f3194e27279a5296f90bbe060cd7f2da51346e13c08a6088cf420a1f71c862",
+          "name": "Sewer Tunnel Section",
+          "geometry": "ada1c02884051cffe7449c8e29d33e09d4751c464a2450bfff6506ff2eebb73f",
+          "scene": "International water infrastructure"
+        },
+        {
+          "path": "Delivery/V25/V31-MINT-WATER-TREATMENT-PLANT.glb.gz",
+          "sha": "10e21617e8d78b72366fe6cbfd0280ce4a304a14",
+          "verified": true,
+          "source": "https://mint.gg/free-3d-models/water-treatment-plant",
+          "license": "CC0-1.0",
+          "evidence": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/README.md#license",
+          "packed_sha256": "f2fa708817d66bd52fd19c04cca4181733dcf95a6e175c0a927a221053647056",
+          "slug": "water-treatment-plant",
+          "sha256": "60715773c2f2eb934d13440705ca556a889bb875b5c010249be782b686cdf467",
+          "ref": null,
+          "url": "https://mint.gg/free-3d-models/water-treatment-plant",
+          "download": "https://cdn.mint.gg/owned-artifacts/b7622d56d8f261906cb79c9cd31d44f1e0fe15860b631a33f2a110d4b5a30146",
+          "name": "Water Treatment Plant",
+          "geometry": "67b037263003f7e7dd252940ab8bbd44d3cf9c6eb4e1712b3de6b269675ce67e",
+          "scene": "International water infrastructure"
+        },
+        {
+          "path": "Delivery/V25/V31-MINT-WOODEN-WATER-TOWER.glb.gz",
+          "sha": "f139f5b81078c63536d808abdbe632a3e8c13e92",
+          "verified": true,
+          "source": "https://mint.gg/free-3d-models/wooden-water-tower",
+          "license": "CC0-1.0",
+          "evidence": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/README.md#license",
+          "packed_sha256": "0b4aa93200fa84870d05ac7d41182e2a295a42c6e4b08f04286e8025aae0b5ea",
+          "slug": "wooden-water-tower",
+          "sha256": "7011d5f0426fff4f3538101c2cd774df7a9ebea466a3f0daac4d6f8ab0bf7b34",
+          "ref": null,
+          "url": "https://mint.gg/free-3d-models/wooden-water-tower",
+          "download": "https://cdn.mint.gg/owned-artifacts/0c1b24478c6ee54aa23423fc335c0705f5eb7d20cf6d77909c15da35a289c0f0",
+          "name": "Wooden Water Tower",
+          "geometry": "01542c841f69c283d2308687d4dce0f19f9b116afa1a981153de78bfd35fd6cc",
+          "scene": "International water infrastructure"
+        }
+      ]
+    }
+  ],
+  "original_bytes": 9377276,
+  "packed_bytes": 7998202,
+  "excluded": {
+    "stone-water-well": {
+      "source": "https://mint.gg/free-3d-models/stone-water-well",
+      "download": "https://cdn.mint.gg/owned-artifacts/b6f929eae3529138066030fe8c72d8b8ce6fb88730d9385fd1d8c7292d638c98",
+      "sha256": "a299ab5f1b396997999933a5843dca8c678ffaf2cf00e54afa4f34d01a933133",
+      "reason": "Import, texture or tiny triangle hold",
+      "status": "excluded from count"
+    }
+  },
+  "verification": "Remote Git checkout, blob ID, gzip CRC and catalog byte count and original SHA256, normalized vertices compared against available fingerprints. Blender mesh and image checks. Single view screened."
+}
