@@ -1,0 +1,100 @@
+{
+  "staging": {
+    "available": 3571183616,
+    "peak_estimate": 158039808,
+    "original_sizes": {
+      "red-radish": 1351676,
+      "mini-pumpkin": 1327700,
+      "horseradish-root": 1943272,
+      "jar-of-peanut-butter": 1342076,
+      "peeled-banana": 1207340
+    }
+  },
+  "candidate_review": {
+    "scene": "International produce",
+    "omit": [],
+    "refs": []
+  },
+  "catalog": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/catalog.json",
+  "catalog_sha256": "45e4af15bede7713cbb137a92f662bd89a8cd03af2746068dcaafd7abe909a55",
+  "license_sha256": "c4153609b71ed09ed2d813b7d842375f86e5e3b9644f03d63b91f837d401fa2c",
+  "previous_master": "d31b1bd3b026b8bb2e09f796e7875b270eb46449",
+  "receipts": [
+    {
+      "sha": "75bbdbbea94e190c7772d9e01036cafa25e42140",
+      "repo": "oddlyloopchannelofficial-max/muse-3d-objects",
+      "entries": [
+        {
+          "path": "Delivery/V25/V31-MINT-HORSERADISH-ROOT.glb.gz",
+          "sha": "39012a9b42f16ae847051b622516fc7a5992d498",
+          "verified": true,
+          "source": "https://mint.gg/free-3d-models/horseradish-root",
+          "license": "CC0-1.0",
+          "evidence": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/README.md#license",
+          "packed_sha256": "db2c2554a9b11650f3a03b949e90ed9218f7d4834a74259fe259f0fdff18d32d",
+          "slug": "horseradish-root",
+          "sha256": "576ea8cd0fa155ea99c2aeb6459a1b50bde25433551dbd3c34cc12b2bc5816d9",
+          "ref": null,
+          "url": "https://mint.gg/free-3d-models/horseradish-root",
+          "download": "https://cdn.mint.gg/owned-artifacts/93bdd3711df0c24abbfd3a50ec10a91926eb1438aa9719a0e928bf632a049dc9",
+          "name": "Horseradish Root",
+          "geometry": "87c71543a555f4d71cf5a83078ecd86b174bfab2be1cf54413b1747a71997339",
+          "scene": "International produce"
+        },
+        {
+          "path": "Delivery/V25/V31-MINT-PEELED-BANANA.glb.gz",
+          "sha": "217822b62197a28d319ddbacbcc0558b6f9404bc",
+          "verified": true,
+          "source": "https://mint.gg/free-3d-models/peeled-banana",
+          "license": "CC0-1.0",
+          "evidence": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/README.md#license",
+          "packed_sha256": "3c5ac8991016b82bbf464675a2cbc6765be80d3e7c246db2219cfbb8c145c918",
+          "slug": "peeled-banana",
+          "sha256": "f64dca4c533eac5b1645e056c60fcb45d622b97c110fafa8c4d35d98d5ea3481",
+          "ref": null,
+          "url": "https://mint.gg/free-3d-models/peeled-banana",
+          "download": "https://cdn.mint.gg/owned-artifacts/077056d877daff4cd133c544cc870da40dcdf4f6792632b0363496c4f39d654f",
+          "name": "Peeled Banana",
+          "geometry": "b3393eeb056f731a0877ff5a2de2ba4b881427a55c60eb9f37324d9a7af3b0b3",
+          "scene": "International produce"
+        },
+        {
+          "path": "Delivery/V25/V31-MINT-RED-RADISH.glb.gz",
+          "sha": "88d32946f7fef69bc50dc84276a0dde0ee5f6a73",
+          "verified": true,
+          "source": "https://mint.gg/free-3d-models/red-radish",
+          "license": "CC0-1.0",
+          "evidence": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/README.md#license",
+          "packed_sha256": "771e65e5a1d9057a1935a010e7be9213ea5296acf130db1004c36b7a6b28deda",
+          "slug": "red-radish",
+          "sha256": "bb0dc094dfa2895aa5b8e41e09e66898b06b06f7fc4f9631003aa0461ff28652",
+          "ref": null,
+          "url": "https://mint.gg/free-3d-models/red-radish",
+          "download": "https://cdn.mint.gg/owned-artifacts/569f3bc0a27e932e6305d2796c483718b095192b8ef9754253263cda78bee14d",
+          "name": "Red Radish",
+          "geometry": "99fbdf8bb612944dffa0809b2f25b4345fcff385f0d64f0d58922e8c9cbac0a3",
+          "scene": "International produce"
+        }
+      ]
+    }
+  ],
+  "original_bytes": 4502288,
+  "packed_bytes": 3671402,
+  "excluded": {
+    "mini-pumpkin": {
+      "source": "https://mint.gg/free-3d-models/mini-pumpkin",
+      "download": "https://cdn.mint.gg/owned-artifacts/847a34087dd33d6b4edb8357bf227b841b43a7adf1c0f80b7b95721dd99618f0",
+      "sha256": "b5826615b4fa63707e6b34697259ecd2583276473e1fbb7418050d7c91dfcb5b",
+      "reason": "Import, texture or tiny triangle hold",
+      "status": "excluded from count"
+    },
+    "jar-of-peanut-butter": {
+      "source": "https://mint.gg/free-3d-models/jar-of-peanut-butter",
+      "download": "https://cdn.mint.gg/owned-artifacts/91a9f5faafabe8c3fce93b3a6cc58bf8b2a3cade16de11071ee27b5b2003e121",
+      "sha256": "cab3298ee4b9d676cd57ddb5cca9acb67d0ebf54ce2e83bdd5f6e4c9179e4cab",
+      "reason": "Import, texture or tiny triangle hold",
+      "status": "excluded from count"
+    }
+  },
+  "verification": "Remote Git checkout, blob ID, gzip CRC and catalog byte count and original SHA256, normalized vertices compared against available fingerprints. Blender mesh and image checks. Single view screened."
+}
