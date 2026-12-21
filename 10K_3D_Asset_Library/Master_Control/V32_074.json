@@ -1,0 +1,55 @@
+{
+  "staging": {
+    "available": 3289681920,
+    "peak_estimate": 469762048
+  },
+  "candidate_review": {
+    "refs": [],
+    "omit": [],
+    "contexts": {
+      "9": "Tamil Nadu bronze of Krishna, 13th–14th centuries, Museu Etnològic i de Cultures del Món, Barcelona. Provenance reported by Giravolt"
+    }
+  },
+  "previous_master": "f09e055e199c0cddf46a2d8d5bc0feb371a4d9f0",
+  "receipts": [
+    {
+      "sha": "fcc6d5c48ce91ec448ebfc1e678b4aadbc36f7a6",
+      "repo": "oddlyloopchannelofficial-max/muse-3d-objects",
+      "entries": [
+        {
+          "path": "Delivery/V25/V32-SK-002635095EB14F929D74333806AB47D2.glb.gz",
+          "sha": "9eb8caa264ebec2b722f7af2c390b8bd438a539a",
+          "verified": true,
+          "source": "https://sketchfab.com/3d-models/none-002635095eb14f929d74333806ab47d2",
+          "license": "CC-BY-4.0",
+          "evidence": "https://sketchfab.com/3d-models/none-002635095eb14f929d74333806ab47d2",
+          "packed_sha256": "d9e75a41891fc208f3a1110526983a724707b45049b841983dcddcdf2564300c",
+          "slug": "9",
+          "sha256": "15fb6873356dc5c59f4c2220014105690acc53c3c3ff1ea3d8bb332020159a40",
+          "ref": "https://sketchfab.com/3d-models/krishna-muec-002635095eb14f929d74333806ab47d2",
+          "url": "https://sketchfab.com/3d-models/none-002635095eb14f929d74333806ab47d2",
+          "download": "https://images.artheonmuseum.org/ugc/sketchfab/002635095eb14f929d74333806ab47d2.glb",
+          "name": "Krishna, MUEC",
+          "geometry": "1e9e413be27d4f61e7f6d893d0f04b7f60ee31ecab5534665f53271bad336633",
+          "scene": "Tamil Nadu bronze of Krishna, 13th–14th centuries, Museu Etnològic i de Cultures del Món, Barcelona. Provenance reported by Giravolt",
+          "creator": "Giravolt (https://sketchfab.com/giravolt)",
+          "credit": "Krishna, MUEC by Giravolt (https://sketchfab.com/giravolt) — https://sketchfab.com/3d-models/krishna-muec-002635095eb14f929d74333806ab47d2 — CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ — ArtHéon GLB preserved unchanged. Preview rendered in Blender. Retain this attribution on redistribution.",
+          "license_record": {
+            "uid": "322a749bcfa841b29dff1e8a1bb74b0b",
+            "label": "CC Attribution"
+          },
+          "provider_metadata": {
+            "author": "Giravolt (https://sketchfab.com/giravolt)",
+            "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+            "source": "https://sketchfab.com/3d-models/krishna-muec-002635095eb14f929d74333806ab47d2",
+            "title": "Krishna, MUEC"
+          }
+        }
+      ]
+    }
+  ],
+  "original_bytes": 15897976,
+  "packed_bytes": 10899550,
+  "excluded": {},
+  "verification": "Remote Git checkout, blob ID, gzip CRC and catalog byte count and original SHA256, normalized vertices compared against available fingerprints. Blender mesh and image checks. Single view screened."
+}
