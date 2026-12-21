@@ -1,0 +1,65 @@
+{
+  "staging": {
+    "available": 3197140992,
+    "peak_estimate": 738197504
+  },
+  "candidate_review": {
+    "refs": [],
+    "omit": [],
+    "contexts": {
+      "1": "Stylized Indian temple wall with a seated deity. India-specific creator design, geographic origin and historical fidelity unverified"
+    }
+  },
+  "previous_master": "09e2e4f17a3d592f95afd28fbb4dd11b83d6d3e8",
+  "receipts": [
+    {
+      "sha": "34baf7b038148c961c72b5638b3cdb79b847e09b",
+      "repo": "oddlyloopchannelofficial-max/muse-3d-architecture",
+      "entries": [
+        {
+          "path": "Delivery/V25/V32-SK-E3604A8207D448338485FB164C8F30C1.glb.gz",
+          "sha": "a9a810465ded6608f0aeaa60a19ac14fc6a269b9",
+          "verified": true,
+          "source": "https://sketchfab.com/3d-models/none-e3604a8207d448338485fb164c8f30c1",
+          "license": "CC-BY-4.0",
+          "evidence": "https://sketchfab.com/3d-models/none-e3604a8207d448338485fb164c8f30c1",
+          "packed_sha256": "52b1d8b54420f67a591ceb1f13bfb78c8fa4dee9f8c9d21340297ce7d9d1f921",
+          "slug": "1",
+          "sha256": "20fb24a672c77940b6a085d4dc6c9b49df7492aaebcc06342fbd8645f459b638",
+          "ref": "https://sketchfab.com/3d-models/low-poly-india-temple-wall-e3604a8207d448338485fb164c8f30c1",
+          "url": "https://sketchfab.com/3d-models/none-e3604a8207d448338485fb164c8f30c1",
+          "download": "https://images.artheonmuseum.org/ugc/sketchfab/e3604a8207d448338485fb164c8f30c1.glb",
+          "name": "Low poly India Temple Wall",
+          "geometry": "b2e6669df28d6ea15eaa4a631d71852ad8119b78d14f9a259f9ee5b9be8172d2",
+          "scene": "Stylized Indian temple wall with a seated deity. India-specific creator design, geographic origin and historical fidelity unverified",
+          "creator": "Mega 3D (https://sketchfab.com/3dlandscape)",
+          "credit": "Low poly India Temple Wall by Mega 3D (https://sketchfab.com/3dlandscape) — https://sketchfab.com/3d-models/low-poly-india-temple-wall-e3604a8207d448338485fb164c8f30c1 — CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ — ArtHéon GLB preserved unchanged. Preview rendered in Blender. Retain this attribution on redistribution.",
+          "license_record": {
+            "uid": "322a749bcfa841b29dff1e8a1bb74b0b",
+            "label": "CC Attribution"
+          },
+          "provider_metadata": {
+            "author": "Mega 3D (https://sketchfab.com/3dlandscape)",
+            "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+            "source": "https://sketchfab.com/3d-models/low-poly-india-temple-wall-e3604a8207d448338485fb164c8f30c1",
+            "title": "Low poly India Temple Wall"
+          }
+        }
+      ]
+    }
+  ],
+  "original_bytes": 10220964,
+  "packed_bytes": 10134680,
+  "excluded": {
+    "0": {
+      "source": "https://sketchfab.com/3d-models/none-25f0176668004faa98ec351e04e58920",
+      "download": "https://images.artheonmuseum.org/ugc/sketchfab/25f0176668004faa98ec351e04e58920.glb",
+      "sha256": "99a492bde4e1ff9a3043667342faa6234d6a606cc7f909ae4738ac52f118ea4c",
+      "reason": "Identity, license or face count requires review",
+      "catalog_faces": 8349,
+      "import_faces": 8251,
+      "status": "excluded from count"
+    }
+  },
+  "verification": "Remote Git checkout, blob ID, gzip CRC and catalog byte count and original SHA256, normalized vertices compared against available fingerprints. Blender mesh and image checks. Single view screened."
+}
