@@ -1,6 +1,9 @@
 {
-  "distinct_primary_hashes": 588,
-  "distinct_normalized_vertex_sets": 581,
+  "distinct_primary_hashes": 828,
+  "distinct_normalized_vertex_sets": 821,
   "preview_pairs_screened": 172578,
-  "judgment": "Single-view and orientation-sensitive checks cannot exclude visually equivalent content."
+  "judgment": "Single-view and orientation-sensitive checks cannot exclude visually equivalent content.",
+  "non_mesh_files": 7,
+  "preview_pairs_screened_scope": "Legacy pair review only",
+  "normalized_method": "World vertex positions minus minimum, divided by longest axis span, times 100000, rounded to little-endian int32, unique sorted rows, SHA256."
 }

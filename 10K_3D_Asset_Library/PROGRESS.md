@@ -8,4 +8,4 @@ Blender 4.3.2 imported the new models. Geometry, textures and single views were 
 
 Batch 018 started at 805. Of 50 candidates, 49 files were downloaded and 23 passed selection and remote readback. Seventeen are scene references for crops taught by Tamil Nadu Agricultural University. These are generic Mint AI models with no verified geographic origin. Six are international. The receipt records the other 27 candidates outside the count.
 
-The normalized comparison uses unique world vertices translated to the bounding box minimum, scaled by maximum extent and rounded to 100,000 units. This detects translation and uniform scale changes. Rotation and near-equivalence require separate review. The prior catalog has partial normalized fingerprint coverage.
+The normalized comparison uses unique world vertices translated to the bounding box minimum, scaled by maximum extent and rounded to 100,000 units. This detects translation and uniform scale changes. Rotation and near-equivalence require separate review. All 821 mesh fingerprints are distinct after adding 110 missing museum fingerprints. Seven non-mesh assets are checked by file hash.
