@@ -1,0 +1,108 @@
+{
+  "staging": {
+    "available": 3673624576,
+    "peak_estimate": 190166368,
+    "original_sizes": {
+      "combine-harvester": 2202908,
+      "crop-sprayer": 2339864,
+      "farm-plow": 1994264,
+      "farm-tipping-trailer": 2246688,
+      "bullock-cart-with-oxen": 2404160
+    }
+  },
+  "candidate_review": {
+    "scene": "Agricultural equipment",
+    "omit": [
+      3
+    ],
+    "refs": [
+      {
+        "numbers": [
+          1
+        ],
+        "url": "https://bharatskills.gov.in/pdf/Curriculum/CTS/English/Horticulture.pdf",
+        "label": "India horticulture crop spraying demonstration"
+      },
+      {
+        "numbers": [
+          2
+        ],
+        "url": "https://bharatskills.gov.in/pdf/Curriculum/CTS/English/Mechanic%20Tractor.pdf",
+        "label": "India tractor implement servicing, plough reference"
+      }
+    ]
+  },
+  "catalog": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/catalog.json",
+  "catalog_sha256": "45e4af15bede7713cbb137a92f662bd89a8cd03af2746068dcaafd7abe909a55",
+  "license_sha256": "c4153609b71ed09ed2d813b7d842375f86e5e3b9644f03d63b91f837d401fa2c",
+  "previous_master": "bf420eb74adb16f74667d30b7dc793960ecae2af",
+  "receipts": [
+    {
+      "sha": "a5101a293122d20b2ad5d31db69db4dad2bbc135",
+      "repo": "oddlyloopchannelofficial-max/muse-3d-vehicles-machinery",
+      "entries": [
+        {
+          "path": "Delivery/V25/V31-MINT-CROP-SPRAYER.glb.gz",
+          "sha": "73fd64a98feebaa7f8faca4811bf0eedd2528411",
+          "verified": true,
+          "source": "https://mint.gg/free-3d-models/crop-sprayer",
+          "license": "CC0-1.0",
+          "evidence": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/README.md#license",
+          "packed_sha256": "71d7f5db54fa5989f2f10bd08139bb6132bfdeebf36f1ec8c45c4ad257f2fa8a",
+          "slug": "crop-sprayer",
+          "sha256": "40d9d60712821c3a8fe5a2df3b6a6821b5fa33a8aa16346329cd0f7da4f7908d",
+          "ref": "https://bharatskills.gov.in/pdf/Curriculum/CTS/English/Horticulture.pdf",
+          "url": "https://mint.gg/free-3d-models/crop-sprayer",
+          "download": "https://cdn.mint.gg/owned-artifacts/083cb35b93880a9007f489741975b3a32ce3123a2e9b8e5698942e8527b1727c",
+          "name": "Crop Sprayer",
+          "geometry": "d14f732f6aef4ce6338b847a7c0eb7c7b95f9ae6d38ef9a1ff468a9d05a9f9cc",
+          "scene": "India horticulture crop spraying demonstration"
+        },
+        {
+          "path": "Delivery/V25/V31-MINT-FARM-PLOW.glb.gz",
+          "sha": "cfce84b42d5778c6c0106b6ca2e7a24e46f13152",
+          "verified": true,
+          "source": "https://mint.gg/free-3d-models/farm-plow",
+          "license": "CC0-1.0",
+          "evidence": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/README.md#license",
+          "packed_sha256": "a79a9c93c724f0cc67c5d402db9fbe7b9fe3c93a7286e53fbab5ea398bd472ca",
+          "slug": "farm-plow",
+          "sha256": "b89444f9d5cd8b3c5c267ed3fd14fad80d051cb8d445c6949c145773292a9b1f",
+          "ref": "https://bharatskills.gov.in/pdf/Curriculum/CTS/English/Mechanic%20Tractor.pdf",
+          "url": "https://mint.gg/free-3d-models/farm-plow",
+          "download": "https://cdn.mint.gg/owned-artifacts/8829f4da3d1a442832c4a95f25f2352007ad040936b465654fb20552853729cb",
+          "name": "Farm Plow",
+          "geometry": "8f408020674385a776f49ff88420a5ff721350d629d7d98543a39d20833ce3e0",
+          "scene": "India tractor implement servicing, plough reference"
+        }
+      ]
+    }
+  ],
+  "original_bytes": 4334128,
+  "packed_bytes": 3621179,
+  "excluded": {
+    "combine-harvester": {
+      "source": "https://mint.gg/free-3d-models/combine-harvester",
+      "download": "https://cdn.mint.gg/owned-artifacts/bfd7c2a21cbc72a7ea939c52bbb8bb22d81d23be412f29d1b63838913edfad49",
+      "sha256": "8ec9b9a18262b3df678b6f815353e18a37924a9d6125418ba53510a082bf15a4",
+      "reason": "Import, texture or tiny triangle hold",
+      "status": "excluded from count"
+    },
+    "farm-tipping-trailer": {
+      "source": "https://mint.gg/free-3d-models/farm-tipping-trailer",
+      "download": "https://cdn.mint.gg/owned-artifacts/594121f83e078cd581b6dabe850ac714d40b50f561a949e2a3118fe3c04a162b",
+      "sha256": "e23906eff313329225394c1b4efc7267b8d87fcb5f96fea912b78e95c9216ffb",
+      "reason": "Import, texture or tiny triangle hold",
+      "status": "excluded from count"
+    },
+    "bullock-cart-with-oxen": {
+      "source": "https://mint.gg/free-3d-models/bullock-cart-with-oxen",
+      "download": "https://cdn.mint.gg/owned-artifacts/af66823e8ee4ab4036080ac3c96a60050b74ec960737324d3d107106c6f6997c",
+      "sha256": "8b4739db83dccb66eda23db9fa641503f54696b4f1cc74d9a978ada47000cd4c",
+      "geometry": "1a03c22d0f23035320eaf2b553fddaab1c1b04fb8591bfa64331557f776f9061",
+      "reason": "Visual or variant review",
+      "status": "excluded from count"
+    }
+  },
+  "verification": "Remote Git checkout, blob ID, gzip CRC and catalog byte count and original SHA256, normalized vertices compared against available fingerprints. Blender mesh and image checks. Single view screened."
+}

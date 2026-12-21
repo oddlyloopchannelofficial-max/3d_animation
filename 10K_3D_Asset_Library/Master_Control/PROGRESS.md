@@ -1,7 +1,9 @@
-# V26 · Batch 013
+# V31 · Batch 043
 
-695 downloaded and stored candidates of 10,000 (6.95%). Remaining 9305. Indian-focused scene candidates 330 of 7,000. International 365 of 3,000. Regional identity and cultural accuracy remain provisional. Two generated studies excluded.
+1,302 of 10,000 downloaded and stored. 8,698 remaining. Indian focus 494 of 7,000 and international 808 of 3,000. Prior scene classifications remain provisional. Two generated studies excluded.
 
-Latest batch added 19 CC0 models. Original bytes 35977096, packed bytes 29668820. Library source bytes 1438035713. See Master_Control/V26_013.json for readback evidence and exclusions. Private category repositories use the existing Delivery/V25 gzip format. Use Master_Control/muse.py with authenticated GitHub CLI access.
+Mint supplied 2 CC0 models in this batch. Original size 4,334,128 bytes, packed size 3,621,179 bytes. See [receipt and exclusions](V31_043.json). The library contains 3,241,109,185 original bytes. Storage for the full target remains unconfirmed.
 
-695 license records, basic file checks and storage records including prior evidence. Mint AI models are approximations. Powered by Poly Haven. No confirmed exact or normalized mesh duplicates in this intake. Multi-angle equivalence, physical scale, production and live Muse approval remain pending. No additional spend. No background task. Check pinned heads before batch 014.
+Regional counts describe scene use. Generic models are not authenticated local objects. 3 candidates remain excluded. Next batch 044.
+
+Blender 4.3.2 imported the new models. Geometry, textures and single views were checked. Scale, cultural context, production approval, rigging, animation and live Muse support require separate review. Additional spend ₹0.
