@@ -1,0 +1,75 @@
+{
+  "staging": {
+    "available": 3182637056,
+    "peak_estimate": 738197504
+  },
+  "candidate_review": {
+    "refs": [],
+    "omit": [],
+    "contexts": {
+      "3": "Creator-described Indian thali with roti, dal, raita and cucumber. Modeled prop",
+      "5": "Creator-described Indian street food thela. Modeled stall, no claim of geographic capture"
+    }
+  },
+  "previous_master": "ff1847c9ba752080b829645a672c8b234cc51e33",
+  "receipts": [
+    {
+      "sha": "4529ce8f7fa9aac3f02e0dcc8171feedba89cb19",
+      "repo": "oddlyloopchannelofficial-max/muse-3d-objects",
+      "entries": [
+        {
+          "path": "Delivery/V25/V32-SK-0B8D45EB3AFC4014BCC0EEFBBD3A3B19.glb.gz",
+          "sha": "646f4332bd5de99fdd8cdc63e73a0f7905c763b5",
+          "verified": true,
+          "source": "https://sketchfab.com/3d-models/none-0b8d45eb3afc4014bcc0eefbbd3a3b19",
+          "license": "CC-BY-4.0",
+          "evidence": "https://sketchfab.com/3d-models/none-0b8d45eb3afc4014bcc0eefbbd3a3b19",
+          "packed_sha256": "3ccfefcc32c8faada29b4c998c6754933e49f8663aa6c0c949d861059c14a847",
+          "slug": "3",
+          "sha256": "28630596ca4823fd6a525e3fc37ec25d308bc1116546ef714476746ae1be7266",
+          "ref": "https://sketchfab.com/3d-models/indian-thali-free-0b8d45eb3afc4014bcc0eefbbd3a3b19",
+          "url": "https://sketchfab.com/3d-models/none-0b8d45eb3afc4014bcc0eefbbd3a3b19",
+          "download": "https://images.artheonmuseum.org/ugc/sketchfab/0b8d45eb3afc4014bcc0eefbbd3a3b19.glb",
+          "name": "Indian Thali ( FREE )",
+          "geometry": "7f67d93ecfd1e46194cbcdc4b31e213ca65842aa8c83a8fe6be7945aacfb4dcd",
+          "scene": "Creator-described Indian thali with roti, dal, raita and cucumber. Modeled prop",
+          "creator": "rajatnidaria (https://sketchfab.com/rajatnidaria)",
+          "credit": "Indian Thali ( FREE ) by rajatnidaria (https://sketchfab.com/rajatnidaria) — https://sketchfab.com/3d-models/indian-thali-free-0b8d45eb3afc4014bcc0eefbbd3a3b19 — CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ — ArtHéon GLB preserved unchanged. Preview rendered in Blender. Retain this attribution on redistribution.",
+          "license_record": {
+            "uid": "322a749bcfa841b29dff1e8a1bb74b0b",
+            "label": "CC Attribution"
+          },
+          "provider_metadata": {
+            "author": "rajatnidaria (https://sketchfab.com/rajatnidaria)",
+            "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+            "source": "https://sketchfab.com/3d-models/indian-thali-free-0b8d45eb3afc4014bcc0eefbbd3a3b19",
+            "title": "Indian Thali ( FREE )"
+          }
+        }
+      ]
+    }
+  ],
+  "original_bytes": 8196928,
+  "packed_bytes": 7921819,
+  "excluded": {
+    "5": {
+      "source": "https://sketchfab.com/3d-models/none-9407e18db7404bd5855707dd12ecd149",
+      "download": "https://images.artheonmuseum.org/ugc/sketchfab/9407e18db7404bd5855707dd12ecd149.glb",
+      "sha256": "d32b02226a5c9d0c2387bb9b45927b73a89abe0cd7c41e3ff9b5562657063a92",
+      "reason": "Identity, license or face count requires review",
+      "catalog_faces": 72916,
+      "import_faces": 72900,
+      "status": "excluded from count"
+    },
+    "7": {
+      "source": "https://sketchfab.com/3d-models/none-212b362c91fa4bf78cf5e717ace2a9e6",
+      "download": "https://images.artheonmuseum.org/ugc/sketchfab/212b362c91fa4bf78cf5e717ace2a9e6.glb",
+      "sha256": "35b7d9da28a41ed006a154020f742fada32a0d4f1fcb72f3170d9465a9bb37ca",
+      "reason": "Identity, license or face count requires review",
+      "catalog_faces": 95563,
+      "import_faces": 95322,
+      "status": "excluded from count"
+    }
+  },
+  "verification": "Remote Git checkout, blob ID, gzip CRC and catalog byte count and original SHA256, normalized vertices compared against available fingerprints. Blender mesh and image checks. Single view screened."
+}

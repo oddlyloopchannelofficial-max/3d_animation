@@ -2,7 +2,7 @@ import json,subprocess,concurrent.futures,sys
 r=json.load(open(sys.argv[1]))['results']
 def probe(i):
  x=r[i];u=x['uid'];url='https://images.artheonmuseum.org/ugc/sketchfab/'+u+'.glb'
- if x['license']['label'] not in ('CC Attribution','CC0','CC Zero'):return
+ if (x['license'] or {}).get('label') not in ('CC Attribution','CC0','CC Zero'):return
  h=subprocess.run(['curl','-sSI','--max-time','14',url],capture_output=True,text=True)
  print(i,x['name'][:25],[l for l in h.stdout.splitlines() if l.lower().startswith(('http/','content-length:'))][-2:],flush=True)
 list(concurrent.futures.ThreadPoolExecutor(3).map(probe,map(int,sys.argv[2:])))

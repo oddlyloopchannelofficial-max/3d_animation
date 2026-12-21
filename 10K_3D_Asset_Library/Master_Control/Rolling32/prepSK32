@@ -24,6 +24,6 @@ for i in open('sel'+B).read().split():
  id='V29-SK-'+uid.upper();url=e['source']
  notice=e['title']+' by '+e['author']+' — '+url+' — CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ — ArtHéon GLB preserved unchanged. Preview rendered in Blender. Retain this attribution on redistribution.'
  (P('objects/Delivery/V25')/(id+'.txt')).write_text(notice+'\n')
- eligible[id]=dict(slug=i,sha256=sha,ref=url,url=x['url'],download=x['glbUrl'],name=x['name'],geometry=v['geometry'],scene=notes['contexts'][i],creator=e['author'],credit=notice,license_record=d['license'],provider_metadata=e)
+ eligible[id]=dict(slug=i,sha256=sha,ref=url,url=x['url'],download=x['glbUrl'],name=notes.get('names',{}).get(i,x['name']),geometry=v['geometry'],scene=notes['contexts'][i],creator=e['author'],credit=notice,license_record=d['license'],provider_metadata=e)
  (P('objects/Delivery/V25')/(id+'.glb.gz')).write_bytes(gzip.compress(b,mtime=0))
 P('plans'+B).write_text(json.dumps(dict(eligible=eligible,held=held),indent=2));print(len(eligible),len(held))
