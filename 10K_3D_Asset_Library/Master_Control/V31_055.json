@@ -1,0 +1,218 @@
+{
+  "staging": {
+    "available": 3529551872,
+    "peak_estimate": 154161280,
+    "original_sizes": {
+      "enamel-camping-kettle": 1488324,
+      "portable-camping-stove": 1398112,
+      "porcelain-mortar-and-pestle": 1147156,
+      "laboratory-spatula": 1213372,
+      "laboratory-tongs": 1440284
+    }
+  },
+  "candidate_review": {
+    "scene": "International household and laboratory utensils",
+    "omit": [
+      2
+    ],
+    "refs": []
+  },
+  "catalog": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/catalog.json",
+  "catalog_sha256": "45e4af15bede7713cbb137a92f662bd89a8cd03af2746068dcaafd7abe909a55",
+  "license_sha256": "c4153609b71ed09ed2d813b7d842375f86e5e3b9644f03d63b91f837d401fa2c",
+  "previous_master": "1d74e5152346f21549132ac6287be824b2ea0aa8",
+  "receipts": [
+    {
+      "sha": "e236a4e22f58475a91659c1c94b235a6449333e4",
+      "repo": "oddlyloopchannelofficial-max/muse-3d-objects",
+      "entries": [
+        {
+          "path": "Delivery/V25/V31-MINT-ENAMEL-CAMPING-KETTLE.glb.gz",
+          "sha": "090756d44a9f6a96cb7aaa1e4f09263d55e5db31",
+          "verified": true,
+          "source": "https://mint.gg/free-3d-models/enamel-camping-kettle",
+          "license": "CC0-1.0",
+          "evidence": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/README.md#license",
+          "packed_sha256": "584c5e9122c012fd0d35b65d8cf547f7979b75480b93a6e692bd85de0bc54061",
+          "slug": "enamel-camping-kettle",
+          "sha256": "f4faf64b592a701aa4a98736e5173547726826bb62f07b7716cc361e2f00e9df",
+          "ref": null,
+          "url": "https://mint.gg/free-3d-models/enamel-camping-kettle",
+          "download": "https://cdn.mint.gg/owned-artifacts/acbae8c175457ad6712c1ff3abb5aee3b2bcecd44bf84bf9d34a885aa0dc7b4b",
+          "name": "Enamel Camping Kettle",
+          "geometry": "e29da03153f351ff233fd2b7da56ce4d9c130c6e67b2101a39a251b8b77ae057",
+          "scene": "International household and laboratory utensils"
+        },
+        {
+          "path": "Delivery/V25/V31-MINT-LABORATORY-SPATULA.glb.gz",
+          "sha": "00a3d1157bf698345b0a45cd780f85be0b7db1e7",
+          "verified": true,
+          "source": "https://mint.gg/free-3d-models/laboratory-spatula",
+          "license": "CC0-1.0",
+          "evidence": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/README.md#license",
+          "packed_sha256": "d101c7b585197592df96be6b9bf244790263a0d91eccd190b47fb5344e95fe0e",
+          "slug": "laboratory-spatula",
+          "sha256": "6cf966f58bd651e9440b311dd63386f4cfd27c0ab279600e041b7f6e4610bbac",
+          "ref": null,
+          "url": "https://mint.gg/free-3d-models/laboratory-spatula",
+          "download": "https://cdn.mint.gg/owned-artifacts/e0064a9d51ac46507b17a647c00b24520497ec2281f9fee1e2dda8c7d42ad5ba",
+          "name": "Laboratory Spatula",
+          "geometry": "3f00dd39546baad635edfeeee6c6eb40017a32ff56274722690a7d0b0187276c",
+          "scene": "International household and laboratory utensils"
+        },
+        {
+          "path": "Delivery/V25/V31-MINT-LABORATORY-TONGS.glb.gz",
+          "sha": "64639f48e9578fa19505309772ff9356c7ad1d5d",
+          "verified": true,
+          "source": "https://mint.gg/free-3d-models/laboratory-tongs",
+          "license": "CC0-1.0",
+          "evidence": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/README.md#license",
+          "packed_sha256": "a89e18453be298a945a033aca0676f1af840b1f62800debb63ddde20d9668db0",
+          "slug": "laboratory-tongs",
+          "sha256": "89a76ca9cf1b0c22d3c260d9d875653d6abcf894463339c2745bc56c629e249e",
+          "ref": null,
+          "url": "https://mint.gg/free-3d-models/laboratory-tongs",
+          "download": "https://cdn.mint.gg/owned-artifacts/3186c3ff5785ebf283ad55049d4a7f07a5cf0c41fdc9cbada79ed042028b74f1",
+          "name": "Laboratory Tongs",
+          "geometry": "e783f31ad5d1116e490a1b90193e542c04924f4196b38f567674d5b6b50316ad",
+          "scene": "International household and laboratory utensils"
+        }
+      ]
+    }
+  ],
+  "original_bytes": 4141980,
+  "packed_bytes": 3201738,
+  "excluded": {
+    "portable-camping-stove": {
+      "source": "https://mint.gg/free-3d-models/portable-camping-stove",
+      "download": "https://cdn.mint.gg/owned-artifacts/b4a728e36a90fe8d2f547b732917027f22a4331a3592d8ea68ef7e0024cb1707",
+      "sha256": "2da33c42faf49c53907406ea5f2d65ef21da98c85a2d829fc654a41d9a3fd43a",
+      "reason": "Import, texture or tiny triangle hold",
+      "status": "excluded from count"
+    },
+    "porcelain-mortar-and-pestle": {
+      "source": "https://mint.gg/free-3d-models/porcelain-mortar-and-pestle",
+      "download": "https://cdn.mint.gg/owned-artifacts/b9cc7b8e183e6de34e63c760e1862c66aa9da8db7d94dfd81e6a3d520c5b3072",
+      "sha256": "78bdd3e90a360922832effe0f68f5a085b2e5fed45bcc23f52daa534d5b4b391",
+      "geometry": "a9d306deb74739f8072a43a902e55b6f66ae707a86b53ecfb9250135287a1e4d",
+      "reason": "Visual or variant review",
+      "status": "excluded from count"
+    },
+    "147166": {
+      "reason": "Detached section visible in preview, published SHA256 matched",
+      "source": "https://openaccess-api.clevelandart.org/api/artworks/147166",
+      "model": {
+        "url": "https://3d.clevelandart.org/1973.106/mobile/1973.106.glb",
+        "sha256": "c9f85ad89545e5df6077aaab3ad288c09107174dbc2c55212392259c92dbcf2b",
+        "updated_at": "2026-11-18T21:42:34"
+      },
+      "rights": "CC0",
+      "culture": [
+        "Southern Cambodia, Takeo Province, Phnom Da"
+      ],
+      "validation": {
+        "vertices": 98798,
+        "faces": 161790,
+        "edges": 260128,
+        "small_faces": 0,
+        "uv": true,
+        "materials": 1,
+        "images": [
+          [
+            2048,
+            2048
+          ],
+          [
+            2048,
+            2048
+          ],
+          [
+            2048,
+            2048
+          ]
+        ],
+        "bounds": [
+          0.69035,
+          0.55153,
+          2.03051
+        ],
+        "armatures": 0,
+        "actions": 0,
+        "geometry": "f03bc37b92bf257d603af29eed14f3c533a0af8fa99aa06fbef219e74bc97731",
+        "blender": "4.3.2",
+        "textures": [
+          [
+            2048,
+            2048
+          ],
+          [
+            2048,
+            2048
+          ],
+          [
+            2048,
+            2048
+          ]
+        ]
+      },
+      "status": "excluded from count"
+    },
+    "111807": {
+      "reason": "Download timeout",
+      "source": "https://openaccess-api.clevelandart.org/api/artworks/111807",
+      "model": {
+        "url": "https://3d.clevelandart.org/1930.328.1/mobile/1930.328.1.glb",
+        "sha256": "1c3e769499940eac53c562f3f49ac91b841f7081654ad6e99b69c6433f8dcaec",
+        "updated_at": "2026-11-18T21:39:32"
+      },
+      "rights": "CC0",
+      "culture": [
+        "Pakistan, Gandhara, Buner area, early Kushan period"
+      ],
+      "status": "excluded from count"
+    },
+    "169267": {
+      "reason": "Download timeout",
+      "source": "https://openaccess-api.clevelandart.org/api/artworks/169267",
+      "model": {
+        "url": "https://3d.clevelandart.org/2011.147/mobile/2011.147.glb",
+        "sha256": "1ae227d0d3a78af48520a826ab807842d664d309dbe34934d15799187d2abb27",
+        "updated_at": "2026-11-18T21:42:13"
+      },
+      "rights": "CC0",
+      "culture": [
+        "Cambodia, Angkor, Preah Khan"
+      ],
+      "status": "excluded from count"
+    },
+    "152487": {
+      "reason": "HTTP 502",
+      "source": "https://openaccess-api.clevelandart.org/api/artworks/152487",
+      "model": {
+        "url": "https://3d.clevelandart.org/1985.31/mobile/1985.31.glb",
+        "sha256": "0ebf46d2060c5eaac525e67a91fdae0311dc587bcd85049849f7957a52c91439",
+        "updated_at": "2026-11-18T21:40:11"
+      },
+      "rights": "CC0",
+      "culture": [
+        "Afghanistan or Pakistan, Gandhara, Kushan period"
+      ],
+      "status": "excluded from count"
+    },
+    "125562": {
+      "reason": "HTTP 502",
+      "source": "https://openaccess-api.clevelandart.org/api/artworks/125562",
+      "model": {
+        "url": "https://3d.clevelandart.org/1947.494/mobile/1947.494.glb",
+        "sha256": "2aa600e385e701964d4661fc8532f40c86f12ddfbbdd3443a16d820d920623e6",
+        "updated_at": "2026-11-18T21:40:24"
+      },
+      "rights": "CC0",
+      "culture": [
+        "Cambodia, style of Angkor Thom, 12th-13th century"
+      ],
+      "status": "excluded from count"
+    }
+  },
+  "verification": "Remote Git checkout, blob ID, gzip CRC and catalog byte count and original SHA256, normalized vertices compared against available fingerprints. Blender mesh and image checks. Single view screened."
+}

@@ -50,10 +50,10 @@
       "tracked_bytes": 207423384
     },
     "muse-3d-objects": {
-      "remote_commit": "75bbdbbea94e190c7772d9e01036cafa25e42140",
-      "downloads": 643,
-      "raw_bytes": 1845216226,
-      "tracked_bytes": 1747165178
+      "remote_commit": "e236a4e22f58475a91659c1c94b235a6449333e4",
+      "downloads": 646,
+      "raw_bytes": 1849358206,
+      "tracked_bytes": 1750366916
     },
     "muse-3d-materials": {
       "remote_commit": "3057cd6f7a894acaf9c90cd65fdad25691ce1fde",
@@ -64,13 +64,13 @@
   },
   "category_kib_before_final_packs": 1123834,
   "master_kib_before": 1139392,
-  "projection_raw": 24764413132,
+  "projection_raw": 24739899008,
   "guaranteed_capacity": null,
   "actual_capacity_gap": null,
-  "tracked_snapshot_bytes": 3472347300,
+  "tracked_snapshot_bytes": 3475549038,
   "scope": "Category working trees from prior measurements plus packed additions. Excludes Git history and central repository. Actual free quota unknown.",
-  "additional_projected_raw_bytes": 21450934655,
+  "additional_projected_raw_bytes": 21422278551,
   "limits": "https://docs.github.com/en/repositories/creating-and-managing-repositories/repository-limits",
   "limits_summary": "GitHub file enforcement 100 MB, push limit 2 GB, recommended repository size 10 GB. Check history size and provider restrictions before scaling.",
-  "staging_free_at_checkpoint": 3503636480
+  "staging_free_at_checkpoint": 3509338112
 }
