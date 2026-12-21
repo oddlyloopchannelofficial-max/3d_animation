@@ -1,0 +1,708 @@
+{
+  "previous_master": "4478edf20f860f88b8d39500484881926ba8c8c5",
+  "receipts": [
+    {
+      "sha": "d6c059c1218caac0f40fba266841a155357c9d97",
+      "repo": "oddlyloopchannelofficial-max/muse-3d-objects",
+      "entries": [
+        {
+          "path": "Delivery/V25/V27-CMA-102366.glb.gz",
+          "sha": "43c59ed39a706b228a66cf903dd28e7c8b0a1f3d",
+          "verified": true,
+          "source": "https://openaccess-api.clevelandart.org/api/artworks/102366",
+          "model": {
+            "url": "https://3d.clevelandart.org/1921.1018/mobile/1921.1018.glb",
+            "sha256": "33f46e1f7df139e43a2320ff0f36a6ea5b18d1b15c6525d72affbf94fc2dc7f4",
+            "updated_at": "2026-11-18T21:41:30"
+          },
+          "license": "CC0",
+          "accession": "1921.1018",
+          "packed_sha256": "8d6e303fca28f90d1e850909a370109b917dfd83ade97866f49f5cac31c30eca"
+        },
+        {
+          "path": "Delivery/V25/V27-CMA-103677.glb.gz",
+          "sha": "156c60ffdd4286ea107b030b5dcc084e4dc4da6c",
+          "verified": true,
+          "source": "https://openaccess-api.clevelandart.org/api/artworks/103677",
+          "model": {
+            "url": "https://3d.clevelandart.org/1921.628/mobile/1921.628.glb",
+            "sha256": "89288dd72ee872c6f7fe7925ea9e34d085f150450649188c423b4f93a4ca202e",
+            "updated_at": "2026-11-18T21:42:42"
+          },
+          "license": "CC0",
+          "accession": "1921.628",
+          "packed_sha256": "a0e081db72c43124d11ffd903c219a0143bbc91d3c08d25ab901ee707768b322"
+        },
+        {
+          "path": "Delivery/V25/V27-CMA-103702.glb.gz",
+          "sha": "5de1688cbc4d5a408a6340744fb54a504b1bc80d",
+          "verified": true,
+          "source": "https://openaccess-api.clevelandart.org/api/artworks/103702",
+          "model": {
+            "url": "https://3d.clevelandart.org/1921.645/mobile/1921.645.glb",
+            "sha256": "14b92ff19b7e748fb4792cbf510322348c9f5210ff47cf7710d35e9798832ae4",
+            "updated_at": "2026-11-18T21:42:19"
+          },
+          "license": "CC0",
+          "accession": "1921.645",
+          "packed_sha256": "5d776fd855bfad065618363b1444b59f89c01aa692720c63134a3d8d7b827b0d"
+        },
+        {
+          "path": "Delivery/V25/V27-CMA-106841.glb.gz",
+          "sha": "9f69ea8f9c2bbcd1a94a1a6375a9d8c0f2f8622e",
+          "verified": true,
+          "source": "https://openaccess-api.clevelandart.org/api/artworks/106841",
+          "model": {
+            "url": "https://3d.clevelandart.org/1924.859/mobile/1924.859.glb",
+            "sha256": "21386835ce9b3c02c3173a7e8be75ec6a760235fcbddffdc868e428961007f15",
+            "updated_at": "2026-12-01T07:37:53.041084"
+          },
+          "license": "CC0",
+          "accession": "1924.859",
+          "packed_sha256": "918fbe7ce341ece687a6fd8d4eb9c7661c3c4f71993ad5b1237f463586f92aaa"
+        },
+        {
+          "path": "Delivery/V25/V27-CMA-109530.glb.gz",
+          "sha": "90a0fa11a1b48d362b31083175fbae811b6b7be4",
+          "verified": true,
+          "source": "https://openaccess-api.clevelandart.org/api/artworks/109530",
+          "model": {
+            "url": "https://3d.clevelandart.org/1928.172/mobile/1928.172.glb",
+            "sha256": "eb59f74c66acf21f370959bbd0e65621335b921521c80a95ee7d2f51a659ccfc",
+            "updated_at": "2026-11-18T21:40:14"
+          },
+          "license": "CC0",
+          "accession": "1928.172",
+          "packed_sha256": "eb90f61cf619213a6ec627693e8fef5bfcc3997b00a9a050dc8b59f25b4b25ba"
+        },
+        {
+          "path": "Delivery/V25/V27-CMA-112876.glb.gz",
+          "sha": "9de687f050b11454cebbf88a4d27ea90a2d08a87",
+          "verified": true,
+          "source": "https://openaccess-api.clevelandart.org/api/artworks/112876",
+          "model": {
+            "url": "https://3d.clevelandart.org/1931.462/mobile/1931.462.glb",
+            "sha256": "33bf626048b8ddeec8bada58b7eef2a35a57cd76b6c53056f9ae51bd06ea0f4b",
+            "updated_at": "2026-11-18T21:41:33"
+          },
+          "license": "CC0",
+          "accession": "1931.462",
+          "packed_sha256": "f75bafa75e167103419afa12e18d3142860eb4604cb05d61f9eab5bf22261245"
+        },
+        {
+          "path": "Delivery/V25/V27-CMA-123985.glb.gz",
+          "sha": "48818c556f7037bd76b163666d2177b6d64ddc4a",
+          "verified": true,
+          "source": "https://openaccess-api.clevelandart.org/api/artworks/123985",
+          "model": {
+            "url": "https://3d.clevelandart.org/1944.485/mobile/1944.485.glb",
+            "sha256": "f0990764297b85d3e9fb1f02f67394c14293ee2f2a0db92bfc4f8fce10c836fa",
+            "updated_at": "2026-11-18T21:40:58"
+          },
+          "license": "CC0",
+          "accession": "1944.485",
+          "packed_sha256": "82354ac9e4d7a3d6687b767c32fc0eacc7042526b1e6d554d694a72d9abffc4c"
+        },
+        {
+          "path": "Delivery/V25/V27-CMA-124286.glb.gz",
+          "sha": "7bc67263da2630c6b61ad0ac4da5e39ccd21efb4",
+          "verified": true,
+          "source": "https://openaccess-api.clevelandart.org/api/artworks/124286",
+          "model": {
+            "url": "https://3d.clevelandart.org/1945.27/mobile/1945.27.glb",
+            "sha256": "6f3a4a6476a10e304fb2436bd4beb7ec36cb35a2e73a1aaddea0145f03fe6745",
+            "updated_at": "2026-11-18T21:39:57"
+          },
+          "license": "CC0",
+          "accession": "1945.27",
+          "packed_sha256": "7d33d0e276b793d39469cb6a7c74e1f358ea4d4107469f37a4288474e83ef54f"
+        },
+        {
+          "path": "Delivery/V25/V27-CMA-124746.glb.gz",
+          "sha": "f207bd5857c0f2fa74b8c622f0e12e8881fefed1",
+          "verified": true,
+          "source": "https://openaccess-api.clevelandart.org/api/artworks/124746",
+          "model": {
+            "url": "https://3d.clevelandart.org/1946.233/mobile/1946.233.glb",
+            "sha256": "80a9d3b2d819774eec4352db81cce6bc2a2458e776fd13c4c66b44e79e37dac6",
+            "updated_at": "2026-11-18T21:42:37"
+          },
+          "license": "CC0",
+          "accession": "1946.233",
+          "packed_sha256": "6226078a0ce1736e258d87c61ca58bbb16f9cf4d0136aadb507be396ad5ce162"
+        },
+        {
+          "path": "Delivery/V25/V27-CMA-133446.glb.gz",
+          "sha": "70d697b14b57fa1488bb1f5fae595eb239a37931",
+          "verified": true,
+          "source": "https://openaccess-api.clevelandart.org/api/artworks/133446",
+          "model": {
+            "url": "https://3d.clevelandart.org/1956.1/mobile/1956.1.glb",
+            "sha256": "a1bc4097cab600670770b4e8b20fa16a4963f3051755838ba15103480f25b305",
+            "updated_at": "2026-11-18T21:39:55"
+          },
+          "license": "CC0",
+          "accession": "1956.1",
+          "packed_sha256": "be6d77b0da9572f4b14618e23d04f020291c4e47285e5049fb616502022da56e"
+        },
+        {
+          "path": "Delivery/V25/V27-CMA-137194.glb.gz",
+          "sha": "912d27d7fba536f294243753445aa4eb985f9b3b",
+          "verified": true,
+          "source": "https://openaccess-api.clevelandart.org/api/artworks/137194",
+          "model": {
+            "url": "https://3d.clevelandart.org/1962.150/mobile/1962.150.glb",
+            "sha256": "66a33d8ab16446647bad42c8bec53b75362eadd8066ccf5b9fa88758d9b7d9c9",
+            "updated_at": "2026-11-18T21:40:07"
+          },
+          "license": "CC0",
+          "accession": "1962.150",
+          "packed_sha256": "94ced8cac7e492e61a1805689e2158b9ca641e15722062929a1f15f070b5c5b1"
+        },
+        {
+          "path": "Delivery/V25/V27-CMA-137197.glb.gz",
+          "sha": "ffb9e1f860088f102843b79a5dda7ec06a5fd600",
+          "verified": true,
+          "source": "https://openaccess-api.clevelandart.org/api/artworks/137197",
+          "model": {
+            "url": "https://3d.clevelandart.org/1962.153/mobile/1962.153.glb",
+            "sha256": "4572916f1dd46967499817daac9aafc7f37e88662076ef0071df620fe2c8d456",
+            "updated_at": "2026-11-18T21:42:10"
+          },
+          "license": "CC0",
+          "accession": "1962.153",
+          "packed_sha256": "9d623a2cc9b40a966300946abfbce4b0e2434d03d273e5f47214ea9f52de6607"
+        },
+        {
+          "path": "Delivery/V25/V27-CMA-137198.glb.gz",
+          "sha": "c209af530e1aeb48f88e60dcbd7757c4cfdea548",
+          "verified": true,
+          "source": "https://openaccess-api.clevelandart.org/api/artworks/137198",
+          "model": {
+            "url": "https://3d.clevelandart.org/1962.154/mobile/1962.154.glb",
+            "sha256": "b97be51c17ae601cbec542a43764ce61c1f85543666ab9f5f619074c9c192256",
+            "updated_at": "2026-11-18T21:42:10"
+          },
+          "license": "CC0",
+          "accession": "1962.154",
+          "packed_sha256": "66733fbe8bb9a1a2934df2c16d42409a16cf1ac976e2969e23fbd23062f91620"
+        },
+        {
+          "path": "Delivery/V25/V27-CMA-139742.glb.gz",
+          "sha": "37b338d52f88879b7ddac3d0327cbfb0f47fb8d6",
+          "verified": true,
+          "source": "https://openaccess-api.clevelandart.org/api/artworks/139742",
+          "model": {
+            "url": "https://3d.clevelandart.org/1963.513/mobile/1963.513.glb",
+            "sha256": "81c5a68fe330e4f9f55a5b21768c500b0532c8fa214e505c2c57998b7178a266",
+            "updated_at": "2026-11-18T21:41:42"
+          },
+          "license": "CC0",
+          "accession": "1963.513",
+          "packed_sha256": "ae03ed5ba5897dd6664410bef5df9d55e65d977ecb899aba82cd5e042b43b7f9"
+        },
+        {
+          "path": "Delivery/V25/V27-CMA-139745.glb.gz",
+          "sha": "7e3e798d323329b0fe9f26f03fa6fce7289d611e",
+          "verified": true,
+          "source": "https://openaccess-api.clevelandart.org/api/artworks/139745",
+          "model": {
+            "url": "https://3d.clevelandart.org/1963.514/mobile/1963.514.glb",
+            "sha256": "0957cfa2a693c856485ef8968bbd1796ae1e20273b66062e63be25753d9af623",
+            "updated_at": "2026-11-18T21:41:38"
+          },
+          "license": "CC0",
+          "accession": "1963.514",
+          "packed_sha256": "e3f4d85161f06d10fded002402ce626c3ecb4cbf27bd40a9c29cb7a1a1272f46"
+        },
+        {
+          "path": "Delivery/V25/V27-CMA-142644.glb.gz",
+          "sha": "9df28f2ef799d62906b858f8cb7caba402616384",
+          "verified": true,
+          "source": "https://openaccess-api.clevelandart.org/api/artworks/142644",
+          "model": {
+            "url": "https://3d.clevelandart.org/1966.369/mobile/1966.369.glb",
+            "sha256": "1ae406fb2759f31a306da5a087076886eabdf932a150b2d59172d6f08a44dcca",
+            "updated_at": "2026-11-18T21:42:35"
+          },
+          "license": "CC0",
+          "accession": "1966.369",
+          "packed_sha256": "4a7d55ff875e25054413cf7dde7672d0b1400c7ebbcfd0ff00e7dc6b1cd435eb"
+        },
+        {
+          "path": "Delivery/V25/V27-CMA-143777.glb.gz",
+          "sha": "7464287ef914bd80bc8807b89ced7ba6f24ae481",
+          "verified": true,
+          "source": "https://openaccess-api.clevelandart.org/api/artworks/143777",
+          "model": {
+            "url": "https://3d.clevelandart.org/1968.214/mobile/1968.214.glb",
+            "sha256": "aa1e2230fbfb8fff9eefa07cf58c226cf99476f4d590eeb41288d213caeb994d",
+            "updated_at": "2026-11-18T21:39:48"
+          },
+          "license": "CC0",
+          "accession": "1968.214",
+          "packed_sha256": "caface3ae75be5c4885538281c849aca5b8f8ca74c748b9ae07044c2920dc7de"
+        },
+        {
+          "path": "Delivery/V25/V27-CMA-144965.glb.gz",
+          "sha": "ab946ca1ed989bb33409a580fe6018cca00df4fa",
+          "verified": true,
+          "source": "https://openaccess-api.clevelandart.org/api/artworks/144965",
+          "model": {
+            "url": "https://3d.clevelandart.org/1970.16/mobile/1970.16.glb",
+            "sha256": "2bb8fbf6e162e8ef2c8b113064f8bdb0dea3055a68c18230dfe735e035d16cc0",
+            "updated_at": "2026-11-18T21:40:30"
+          },
+          "license": "CC0",
+          "accession": "1970.16",
+          "packed_sha256": "b456e33ef8d8eadf6759485120fcedec7476331b18a4561e81467bf1bd43a8ea"
+        },
+        {
+          "path": "Delivery/V25/V27-CMA-147441.glb.gz",
+          "sha": "0f66741f45a1029fcec98df3e4ea55cce7470cff",
+          "verified": true,
+          "source": "https://openaccess-api.clevelandart.org/api/artworks/147441",
+          "model": {
+            "url": "https://3d.clevelandart.org/1973.18/mobile/1973.18.glb",
+            "sha256": "554ab3de102c17d10f669db0a8843f4510496537879b2c9811ca4afa88a1782e",
+            "updated_at": "2026-11-18T21:41:05"
+          },
+          "license": "CC0",
+          "accession": "1973.18",
+          "packed_sha256": "5c0e9a77c656264bbbc9fb2e24e7d609a47c4469c9db050f923c4bdf6c41ec1e"
+        },
+        {
+          "path": "Delivery/V25/V27-CMA-149041.glb.gz",
+          "sha": "b5dee18f775ed059886fdfe426f7d19f0fae95f4",
+          "verified": true,
+          "source": "https://openaccess-api.clevelandart.org/api/artworks/149041",
+          "model": {
+            "url": "https://3d.clevelandart.org/1977.182/mobile/1977.182.glb",
+            "sha256": "82de149fd2ef8552e122faa99ba1a5518019ca7bec51c2dc7f0cce58a880e0d5",
+            "updated_at": "2026-11-18T21:41:21"
+          },
+          "license": "CC0",
+          "accession": "1977.182",
+          "packed_sha256": "959a1e4aabb1982b6298f1c3b648ab0854267adcfae5a59e16a95d5eb666f38c"
+        },
+        {
+          "path": "Delivery/V25/V27-CMA-149111.glb.gz",
+          "sha": "880fb13441d06f3f4a277a3531472e06a0ed6afc",
+          "verified": true,
+          "source": "https://openaccess-api.clevelandart.org/api/artworks/149111",
+          "model": {
+            "url": "https://3d.clevelandart.org/1977.42/mobile/1977.42.glb",
+            "sha256": "6bd68ac90a1b5fdb09168439a528aba5df82c1de02794efe7eaae436ee5de8d6",
+            "updated_at": "2026-11-18T21:40:54"
+          },
+          "license": "CC0",
+          "accession": "1977.42",
+          "packed_sha256": "c9bf587e9923cb02f3d0c4e7ab63e52a1ee77f16f84655efa7f22a10247ddd7d"
+        },
+        {
+          "path": "Delivery/V25/V27-CMA-149146.glb.gz",
+          "sha": "b2438629aaf4c8ae1c6045bfde5b3ce73888b04a",
+          "verified": true,
+          "source": "https://openaccess-api.clevelandart.org/api/artworks/149146",
+          "model": {
+            "url": "https://3d.clevelandart.org/1977.7/mobile/1977.7.glb",
+            "sha256": "a89e8fa27b772583c8415a0b87bb68937b7e8ff8824390cad9806825af10d14f",
+            "updated_at": "2026-11-18T21:39:53"
+          },
+          "license": "CC0",
+          "accession": "1977.7",
+          "packed_sha256": "572f92133b6693bebb6e0cb1ae4605d86a0fc1a784ceffdb0d7ac5e68a47e3e7"
+        },
+        {
+          "path": "Delivery/V25/V27-CMA-149405.glb.gz",
+          "sha": "8e7037476e8a23ef7e5d060bee9ede6f6a44e0d0",
+          "verified": true,
+          "source": "https://openaccess-api.clevelandart.org/api/artworks/149405",
+          "model": {
+            "url": "https://3d.clevelandart.org/1978.59/mobile/1978.59.glb",
+            "sha256": "ee560e4728087507e8341ae872406b08182f1ebc3971bdf6e6f58e6d6045bd29",
+            "updated_at": "2026-11-18T21:40:46"
+          },
+          "license": "CC0",
+          "accession": "1978.59",
+          "packed_sha256": "a04c5513d1fc5afee71913560dc4e1c2cdd04f9133b21ca8c4b824baad1312af"
+        },
+        {
+          "path": "Delivery/V25/V27-CMA-149680.glb.gz",
+          "sha": "b8d4a79fd04ba0356cfca25c05182638af3487d9",
+          "verified": true,
+          "source": "https://openaccess-api.clevelandart.org/api/artworks/149680",
+          "model": {
+            "url": "https://3d.clevelandart.org/1979.69/mobile/1979.69.glb",
+            "sha256": "2d2a16bcda20043842f1f98e8c8d4c8dd7a1efe25dcd183d3e2a374771c56615",
+            "updated_at": "2026-11-18T21:41:17"
+          },
+          "license": "CC0",
+          "accession": "1979.69",
+          "packed_sha256": "8a82dcf445077e101214cf85784c69fa610a93807c1e14de36065db34d4fa8c1"
+        },
+        {
+          "path": "Delivery/V25/V27-CMA-151444.glb.gz",
+          "sha": "2d4ac0e6205017e4a7a9bd6f09acf62fc7104149",
+          "verified": true,
+          "source": "https://openaccess-api.clevelandart.org/api/artworks/151444",
+          "model": {
+            "url": "https://3d.clevelandart.org/1983.28/mobile/1983.28.glb",
+            "sha256": "7f6ce4948ab88903f99fec30deaf6a9738becfe634dca916131dab269ac8d3fb",
+            "updated_at": "2026-11-18T21:40:23"
+          },
+          "license": "CC0",
+          "accession": "1983.28",
+          "packed_sha256": "d1d76c503902cbedf49ba1638d60c198a4df51c0253becfa2051b9a694a7b4e6"
+        },
+        {
+          "path": "Delivery/V25/V27-CMA-151452.glb.gz",
+          "sha": "31602d53b12ed0c98d8f5b02333570717064c600",
+          "verified": true,
+          "source": "https://openaccess-api.clevelandart.org/api/artworks/151452",
+          "model": {
+            "url": "https://3d.clevelandart.org/1983.33/mobile/1983.33.glb",
+            "sha256": "203fc3bd36673d3f49efe5a76f1675671eed5264382e333cb60c1e3b05cad060",
+            "updated_at": "2026-11-18T21:39:03"
+          },
+          "license": "CC0",
+          "accession": "1983.33",
+          "packed_sha256": "714423037893957acd59f9ab4fa939ef862bb80bcab6d53cd5572e002219b4ac"
+        },
+        {
+          "path": "Delivery/V25/V27-CMA-153383.glb.gz",
+          "sha": "99db69f8934cdbb51c77a7cd3167dce272f77bb9",
+          "verified": true,
+          "source": "https://openaccess-api.clevelandart.org/api/artworks/153383",
+          "model": {
+            "url": "https://3d.clevelandart.org/1986.69/mobile/1986.69.glb",
+            "sha256": "d9126d83ef3fe48e326aa2c0c7e30f16b0f298b0628c956a13a44cbbad7c22a7",
+            "updated_at": "2026-11-18T21:39:30"
+          },
+          "license": "CC0",
+          "accession": "1986.69",
+          "packed_sha256": "2186e433bfa596b1468fc9984ca47f307179d594c038d4fdf28cd25233a04621"
+        },
+        {
+          "path": "Delivery/V25/V27-CMA-153401.glb.gz",
+          "sha": "d4d70286b574a1fd2d868fad51e0f2ec5be825ec",
+          "verified": true,
+          "source": "https://openaccess-api.clevelandart.org/api/artworks/153401",
+          "model": {
+            "url": "https://3d.clevelandart.org/1986.85/mobile/1986.85.glb",
+            "sha256": "7ec7541bd1528718372a054c470ef635de2fc8fb6e31784b2426ddb221f400f7",
+            "updated_at": "2026-11-18T21:41:49"
+          },
+          "license": "CC0",
+          "accession": "1986.85",
+          "packed_sha256": "469586f4f96985d93ca7f55d2361bbab61ed0f8315694749f4978afc55567d3d"
+        },
+        {
+          "path": "Delivery/V25/V27-CMA-154255.glb.gz",
+          "sha": "f7e8b123b36c16aed18d5230c51aa71c2c7e4199",
+          "verified": true,
+          "source": "https://openaccess-api.clevelandart.org/api/artworks/154255",
+          "model": {
+            "url": "https://3d.clevelandart.org/1988.67/mobile/1988.67.glb",
+            "sha256": "7701bd55e9491c886b595a4ab4b120dd2955728a6e49926565a80273b46eeed8",
+            "updated_at": "2026-12-16T18:59:48.273546"
+          },
+          "license": "CC0",
+          "accession": "1988.67",
+          "packed_sha256": "b6560c62d82866610853f6c2fcf136f3547251fba7cf70373667e0ba01b67b68"
+        },
+        {
+          "path": "Delivery/V25/V27-CMA-154287.glb.gz",
+          "sha": "a46f11dc47dae410d60fb340ef37438f70a9cfda",
+          "verified": true,
+          "source": "https://openaccess-api.clevelandart.org/api/artworks/154287",
+          "model": {
+            "url": "https://3d.clevelandart.org/1988.95/mobile/1988.95.glb",
+            "sha256": "324005137e87088c2eeee1a463a732acc3330a549e370837ef7280ce680268c4",
+            "updated_at": "2026-11-18T21:40:18"
+          },
+          "license": "CC0",
+          "accession": "1988.95",
+          "packed_sha256": "9f7cafc1ca5cbc6400be293cd0ee026bf6752d8a3989da14bcb8397fc471a9e1"
+        },
+        {
+          "path": "Delivery/V25/V27-CMA-154403.glb.gz",
+          "sha": "2c17c1448824ca5f98823e4f338459725ab36de2",
+          "verified": true,
+          "source": "https://openaccess-api.clevelandart.org/api/artworks/154403",
+          "model": {
+            "url": "https://3d.clevelandart.org/1989.117/mobile/1989.117.glb",
+            "sha256": "c306a01737037aa23acf740e3d40eb53201035a7aa83a68307b24f63ecb077db",
+            "updated_at": "2026-11-18T21:39:31"
+          },
+          "license": "CC0",
+          "accession": "1989.117",
+          "packed_sha256": "2d123dfd742fdf154b36153014694437156ddb1fa7ae6f3e2bb12b9aa131ffba"
+        },
+        {
+          "path": "Delivery/V25/V27-CMA-155420.glb.gz",
+          "sha": "ef7e131d9278a1d4913a3a38192088d1be828d6c",
+          "verified": true,
+          "source": "https://openaccess-api.clevelandart.org/api/artworks/155420",
+          "model": {
+            "url": "https://3d.clevelandart.org/1990.15/mobile/1990.15.glb",
+            "sha256": "cbc2a20ec1813e942d0b768d911f7e880e3df2de877a7cde24ac9f2dec2eb657",
+            "updated_at": "2026-12-01T07:42:20.420155"
+          },
+          "license": "CC0",
+          "accession": "1990.15",
+          "packed_sha256": "2e156adc79d9286c2308c32ea861fa441424ed3a83aead6d4f03b31365ac5a52"
+        },
+        {
+          "path": "Delivery/V25/V27-CMA-155454.glb.gz",
+          "sha": "1557e20a71789652185eda067484f26b948a7c15",
+          "verified": true,
+          "source": "https://openaccess-api.clevelandart.org/api/artworks/155454",
+          "model": {
+            "url": "https://3d.clevelandart.org/1990.180/mobile/1990.180.glb",
+            "sha256": "6209072e9e88a2151158dddc9d5e21aff87bfe951085a07eb23cddee91f98091",
+            "updated_at": "2026-11-18T21:41:54"
+          },
+          "license": "CC0",
+          "accession": "1990.180",
+          "packed_sha256": "024b302ab9431d9fe70f8537d5703e99d38d844238976884ffdde05cf2d89e70"
+        },
+        {
+          "path": "Delivery/V25/V27-CMA-156112.glb.gz",
+          "sha": "c09187eb7aff076c3b7307ff233684fc5b632553",
+          "verified": true,
+          "source": "https://openaccess-api.clevelandart.org/api/artworks/156112",
+          "model": {
+            "url": "https://3d.clevelandart.org/1991.45/mobile/1991.45.glb",
+            "sha256": "be5f7bdfa353aae04cb51373918911002a68f93c740dab734eeb0bb3c9a22913",
+            "updated_at": "2026-12-16T13:59:09.307655"
+          },
+          "license": "CC0",
+          "accession": "1991.45",
+          "packed_sha256": "93f8d254ab7734ad13b7610a0edd4d0da2c670e2ac964c3cd35adab4ebf5f66f"
+        },
+        {
+          "path": "Delivery/V25/V27-CMA-160539.glb.gz",
+          "sha": "86b49f7df7ff4710563ce13dfd1d0bdbad39400e",
+          "verified": true,
+          "source": "https://openaccess-api.clevelandart.org/api/artworks/160539",
+          "model": {
+            "url": "https://3d.clevelandart.org/1998.32/mobile/1998.32.glb",
+            "sha256": "b9bdb2572777f843f3babba1e5216ea897bba9a87e2fb41dabe63c0886ad01f7",
+            "updated_at": "2026-11-18T21:40:16"
+          },
+          "license": "CC0",
+          "accession": "1998.32",
+          "packed_sha256": "089595f1cd402821b76642bf8dc3237806683d5b30ba2a034f7536f4335ae050"
+        },
+        {
+          "path": "Delivery/V25/V27-CMA-170104.glb.gz",
+          "sha": "a308fe4b3d1396e62d743aeb802add0958554891",
+          "verified": true,
+          "source": "https://openaccess-api.clevelandart.org/api/artworks/170104",
+          "model": {
+            "url": "https://3d.clevelandart.org/2012.32/mobile/2012.32.glb",
+            "sha256": "c2e851da257aa1be4f288bcf566e4f5da537fe69c0c0dd347a4d59b4a2942353",
+            "updated_at": "2026-11-18T21:39:07"
+          },
+          "license": "CC0",
+          "accession": "2012.32",
+          "packed_sha256": "c85df48e88c3d61ae745b74d3b3566a4df9fe6448549190d6b7540dc73511f9a"
+        },
+        {
+          "path": "Delivery/V25/V27-CMA-173728.glb.gz",
+          "sha": "96619acfe6879a9b53df53cdbd085f7fc64d7567",
+          "verified": true,
+          "source": "https://openaccess-api.clevelandart.org/api/artworks/173728",
+          "model": {
+            "url": "https://3d.clevelandart.org/1915.718/mobile/1915.718.glb",
+            "sha256": "0f9d3ff991197c64a25a8cbc875b1bbc6128a7138a608931da6f6fecc639040c",
+            "updated_at": "2026-11-18T21:42:18"
+          },
+          "license": "CC0",
+          "accession": "1915.718",
+          "packed_sha256": "3d7af0ad8064efce0e788662d6e29236497c4c6e245ca50c7f815afd6ff627d7"
+        },
+        {
+          "path": "Delivery/V25/V27-CMA-296869.glb.gz",
+          "sha": "c0a5e94bc0bde9635abc7b59f75797f3f718ccfc",
+          "verified": true,
+          "source": "https://openaccess-api.clevelandart.org/api/artworks/296869",
+          "model": {
+            "url": "https://3d.clevelandart.org/2018.267/mobile/2018.267.glb",
+            "sha256": "15b6b55f8a03d2a9be10b6088fcd3c1f0cadd68ce447ef7ee9f94fe5de98baca",
+            "updated_at": "2026-12-16T18:07:32.238788"
+          },
+          "license": "CC0",
+          "accession": "2018.267",
+          "packed_sha256": "9d35ff74c706d2564ca4040487207ee9e2617217ef1a5fbdba1c193bd68b550f"
+        },
+        {
+          "path": "Delivery/V25/V27-CMA-299303.glb.gz",
+          "sha": "cc9aeb84342189832b8d41df4c84f7f2212c3593",
+          "verified": true,
+          "source": "https://openaccess-api.clevelandart.org/api/artworks/299303",
+          "model": {
+            "url": "https://3d.clevelandart.org/2017.61/mobile/2017.61.glb",
+            "sha256": "bc37f41a9dc122222dc5646c1b2f7a4957f4ced31f3df5862596a2004b61e8d3",
+            "updated_at": "2026-11-18T21:39:52"
+          },
+          "license": "CC0",
+          "accession": "2017.61",
+          "packed_sha256": "04d2be318134affcebd00608a37f93b9332a1fede54982235b618c856f348a23"
+        },
+        {
+          "path": "Delivery/V25/V27-CMA-299304.glb.gz",
+          "sha": "d36fb6276ef744f126db3a1f39f0f4f3b23505e7",
+          "verified": true,
+          "source": "https://openaccess-api.clevelandart.org/api/artworks/299304",
+          "model": {
+            "url": "https://3d.clevelandart.org/2017.62/mobile/2017.62.glb",
+            "sha256": "13568d5d1cfa6a330f887b1a39fbac4fedabc64bcf43afaeda03bfce42a8253b",
+            "updated_at": "2026-11-18T21:41:33"
+          },
+          "license": "CC0",
+          "accession": "2017.62",
+          "packed_sha256": "916ee4b8f937e079c5514eff6ade7c027a357b4afba8e65eab08e3242a51f0ef"
+        },
+        {
+          "path": "Delivery/V25/V27-CMA-299902.glb.gz",
+          "sha": "9c582d1f1557d59c76d0a5bb205984a2e759561d",
+          "verified": true,
+          "source": "https://openaccess-api.clevelandart.org/api/artworks/299902",
+          "model": {
+            "url": "https://3d.clevelandart.org/2020.421/mobile/2020.421.glb",
+            "sha256": "4520721ad9634a43df9dfde8c18c152326d941ae6f849969446f18f075b8a0cf",
+            "updated_at": "2026-12-16T16:47:54.139534"
+          },
+          "license": "CC0",
+          "accession": "2020.421",
+          "packed_sha256": "8e6bc5e19de25c3693c8d28801058e615005611570b777617fa5dd859e00e396"
+        },
+        {
+          "path": "Delivery/V25/V27-CMA-666994.glb.gz",
+          "sha": "417add9e09b634bbb052116598240e1e6e63117e",
+          "verified": true,
+          "source": "https://openaccess-api.clevelandart.org/api/artworks/666994",
+          "model": {
+            "url": "https://3d.clevelandart.org/2023.154/mobile/2023.154.glb",
+            "sha256": "4b80a52563a6fa37318e60af2213436fb6c95abf7504e2a23f05be942ae67c17",
+            "updated_at": "2026-12-16T17:24:40.251604"
+          },
+          "license": "CC0",
+          "accession": "2023.154",
+          "packed_sha256": "b8861ae42c7a43e972d87925e9cdd3034fe50cf6af854f35d19c67be88a7c3d1"
+        },
+        {
+          "path": "Delivery/V25/V27-CMA-678264.glb.gz",
+          "sha": "0880b317fbe46df13400d4129a83b48f3f703695",
+          "verified": true,
+          "source": "https://openaccess-api.clevelandart.org/api/artworks/678264",
+          "model": {
+            "url": "https://3d.clevelandart.org/2024.140/mobile/2024.140.glb",
+            "sha256": "83791ac9bf80633ab9d3fc46d37371fbf6863bf72711e4e8645a4a74f04c8cbc",
+            "updated_at": "2026-11-18T21:39:29"
+          },
+          "license": "CC0",
+          "accession": "2024.140",
+          "packed_sha256": "d689f95e037b73006c5864feae28a51ad1ea3ccd2e47c400c43f9da70bb50fc9"
+        },
+        {
+          "path": "Delivery/V25/V27-CMA-684923.glb.gz",
+          "sha": "1e7bb79e85a4bc14b7708e187325118e21924d06",
+          "verified": true,
+          "source": "https://openaccess-api.clevelandart.org/api/artworks/684923",
+          "model": {
+            "url": "https://3d.clevelandart.org/2026.12/mobile/2026.12.glb",
+            "sha256": "6eb1741dd8ae7f3b3e8704fd92a983e73c391621c746254c99f8548be2e70e61",
+            "updated_at": "2026-12-16T14:32:49.844524"
+          },
+          "license": "CC0",
+          "accession": "2026.12",
+          "packed_sha256": "15c8c423f9d68c76b9a1c697488866d33e5790bbbf50fc3e4181af9793673b92"
+        },
+        {
+          "path": "Delivery/V25/V27-CMA-94136.glb.gz",
+          "sha": "572ef2fe5c5c8b4cf1b91dce238d688c985d1647",
+          "verified": true,
+          "source": "https://openaccess-api.clevelandart.org/api/artworks/94136",
+          "model": {
+            "url": "https://3d.clevelandart.org/1914.680/mobile/1914.680.glb",
+            "sha256": "349228483ea8c7d0e4fbfb9d982e4dd284438a7a6c54c138f1140a804a7a516e",
+            "updated_at": "2026-11-18T21:39:27"
+          },
+          "license": "CC0",
+          "accession": "1914.680",
+          "packed_sha256": "0cb8a48cf8680e8075c8e890791894bd5e4c0dd807dbdeb3836d1dfb47e33bb3"
+        },
+        {
+          "path": "Delivery/V25/V27-CMA-95845.glb.gz",
+          "sha": "5bcff906f5b059c909352b2854c33dfd111cdf4a",
+          "verified": true,
+          "source": "https://openaccess-api.clevelandart.org/api/artworks/95845",
+          "model": {
+            "url": "https://3d.clevelandart.org/1916.1521/mobile/1916.1521.glb",
+            "sha256": "7bdbd3c0e55cd1986d37749eef08c5cda3324f962f9b7d38b67e1b3ff90fb152",
+            "updated_at": "2026-11-18T21:40:14"
+          },
+          "license": "CC0",
+          "accession": "1916.1521",
+          "packed_sha256": "6f7bb8a471cc90d4f8eb2450861e2250588efffe083f9745db2bc685e3666fe0"
+        }
+      ]
+    }
+  ],
+  "original_bytes": 385023580,
+  "packed_bytes": 382310558,
+  "excluded": {
+    "147041": {
+      "reason": "Checksum mismatch",
+      "actual": "a784587c75a7111e705de70c7beca9be95c5e226f29f11941a29d2818bd9cde6",
+      "published": {
+        "mobile": {
+          "url": "https://3d.clevelandart.org/1972.66/mobile/1972.66.glb",
+          "sha256": "a324a49e7cf165b530853e5e99326ca1058c7517e3236092d81faafd6f5e1ee5",
+          "updated_at": "2026-11-18T21:41:54"
+        }
+      },
+      "source": "https://openaccess-api.clevelandart.org/api/artworks/147041"
+    },
+    "97713": {
+      "reason": "Patchy black surface",
+      "status": "review pending",
+      "model": {
+        "mobile": {
+          "url": "https://3d.clevelandart.org/1917.357/mobile/1917.357.glb",
+          "sha256": "57de3b4451d026184ef806442cf72947972775d6e2ea55ae5e1fccfc55e7d99f",
+          "updated_at": "2026-11-18T21:40:48"
+        }
+      },
+      "source": "https://openaccess-api.clevelandart.org/api/artworks/97713"
+    },
+    "93149": {
+      "reason": "Detached geometry in render",
+      "status": "review pending",
+      "model": {
+        "mobile": {
+          "url": "https://3d.clevelandart.org/2018.281/mobile/2018.281.glb",
+          "sha256": "c4cc7989a67f706e07ce9f4f537c7c84fe043899934d8d49a877339335af6c12",
+          "updated_at": "2026-12-16T18:08:04.451621"
+        }
+      },
+      "source": "https://openaccess-api.clevelandart.org/api/artworks/93149"
+    },
+    "103681": {
+      "reason": "Outlying geometry or scale framing",
+      "status": "review pending",
+      "model": {
+        "mobile": {
+          "url": "https://3d.clevelandart.org/1921.631/mobile/1921.631.glb",
+          "sha256": "692276095c88177c3c2f68b790d400bf498c96baf3930503c40bd01a4e022c8b",
+          "updated_at": "2026-11-18T21:38:58"
+        }
+      },
+      "source": "https://openaccess-api.clevelandart.org/api/artworks/103681"
+    }
+  },
+  "verification": "Remote Git checkout, blob ID, gzip CRC and published mobile SHA256. Blender mesh and image checks. Single view screened."
+}
