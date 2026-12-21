@@ -1,0 +1,79 @@
+{
+  "staging": {
+    "peak_estimate": 1887436800,
+    "max_file": 47185920
+  },
+  "candidate_review": {
+    "refs": [],
+    "omit": [],
+    "recovery": "Previously failed Batch 055 model downloads. Two museum SHA256 matches and Blender 4.3.2 textured previews reviewed. Two unavailable."
+  },
+  "previous_master": "f9363c1b284e781faa73e3e2ff343dda6975eb52",
+  "receipts": [
+    {
+      "sha": "8c603d762aaf647bb03445ad7b6696706a44ce57",
+      "repo": "oddlyloopchannelofficial-max/muse-3d-objects",
+      "entries": [
+        {
+          "path": "Delivery/V25/V32-CMA-125562.glb.gz",
+          "sha": "2128d1e077212a5b6797aa6ae082db9c802f0f11",
+          "verified": true,
+          "source": "https://openaccess-api.clevelandart.org/api/artworks/125562",
+          "license": "CC0-1.0",
+          "evidence": "https://openaccess-api.clevelandart.org/api/artworks/125562",
+          "packed_sha256": "17e3345ddd15e6f668205ea086684194e4c94bbf80a070110ff2ddcc1a7bac6d",
+          "slug": "125562",
+          "sha256": "2aa600e385e701964d4661fc8532f40c86f12ddfbbdd3443a16d820d920623e6",
+          "ref": null,
+          "url": "https://openaccess-api.clevelandart.org/api/artworks/125562",
+          "download": "https://3d.clevelandart.org/1947.494/mobile/1947.494.glb",
+          "name": "Vajrasattva",
+          "geometry": "966cc45186b98b4c19a86380c188fd660943858f030bfbd3bf6e10aa7cd6fbaf",
+          "scene": "Cambodia, style of Angkor Thom, 12th-13th century",
+          "accession": "1947.494",
+          "published_sha256": "2aa600e385e701964d4661fc8532f40c86f12ddfbbdd3443a16d820d920623e6",
+          "artists": [],
+          "rights": "CC0"
+        },
+        {
+          "path": "Delivery/V25/V32-CMA-152487.glb.gz",
+          "sha": "3eb55aedb8ea75e96ae4b9a74193154158eee80a",
+          "verified": true,
+          "source": "https://openaccess-api.clevelandart.org/api/artworks/152487",
+          "license": "CC0-1.0",
+          "evidence": "https://openaccess-api.clevelandart.org/api/artworks/152487",
+          "packed_sha256": "fe58ea36978746e1338613d1bc45e9d590e29b0dcb1604223561e3d57ba70f94",
+          "slug": "152487",
+          "sha256": "0ebf46d2060c5eaac525e67a91fdae0311dc587bcd85049849f7957a52c91439",
+          "ref": null,
+          "url": "https://openaccess-api.clevelandart.org/api/artworks/152487",
+          "download": "https://3d.clevelandart.org/1985.31/mobile/1985.31.glb",
+          "name": "Head of Bodhisattva Avalokiteshvara",
+          "geometry": "17f052583655d52e707cde7793ebb37a84affb2c645023f32b8a3c5d3cd91ba4",
+          "scene": "Afghanistan or Pakistan, Gandhara, Kushan period",
+          "accession": "1985.31",
+          "published_sha256": "0ebf46d2060c5eaac525e67a91fdae0311dc587bcd85049849f7957a52c91439",
+          "artists": [],
+          "rights": "CC0"
+        }
+      ]
+    }
+  ],
+  "original_bytes": 23083532,
+  "packed_bytes": 23004733,
+  "excluded": {
+    "111807": {
+      "source": "https://openaccess-api.clevelandart.org/api/artworks/111807",
+      "download": "https://3d.clevelandart.org/1930.328.1/mobile/1930.328.1.glb",
+      "reason": "Unavailable",
+      "status": "excluded from count"
+    },
+    "169267": {
+      "source": "https://openaccess-api.clevelandart.org/api/artworks/169267",
+      "download": "https://3d.clevelandart.org/2011.147/mobile/2011.147.glb",
+      "reason": "Unavailable",
+      "status": "excluded from count"
+    }
+  },
+  "verification": "Remote Git checkout, blob ID, gzip CRC and catalog byte count and original SHA256, normalized vertices compared against available fingerprints. Blender mesh and image checks. Single view screened."
+}

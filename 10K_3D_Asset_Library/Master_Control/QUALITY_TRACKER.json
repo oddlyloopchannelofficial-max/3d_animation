@@ -50643,5 +50643,111 @@
     "remote_verification": "Three package parts independently fetched at pinned commit; byte-for-byte comparison, recombination SHA-256 and original decompressed SHA-256 matched.",
     "production_approval_status": "PENDING",
     "muse_compatibility_status": "PENDING"
+  },
+  "V32-CMA-125562": {
+    "vertices": 59414,
+    "faces": 115716,
+    "edges": 175123,
+    "small_faces": 0,
+    "uv": true,
+    "materials": 1,
+    "images": [
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ]
+    ],
+    "bounds": [
+      0.0995,
+      0.08431,
+      0.18318
+    ],
+    "armatures": 0,
+    "actions": 0,
+    "geometry": "966cc45186b98b4c19a86380c188fd660943858f030bfbd3bf6e10aa7cd6fbaf",
+    "blender": "4.3.2",
+    "textures": [
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ]
+    ]
+  },
+  "V32-CMA-152487": {
+    "vertices": 72164,
+    "faces": 133890,
+    "edges": 205945,
+    "small_faces": 0,
+    "uv": true,
+    "materials": 1,
+    "images": [
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ]
+    ],
+    "bounds": [
+      0.36506,
+      0.31055,
+      0.46123
+    ],
+    "armatures": 0,
+    "actions": 0,
+    "geometry": "17f052583655d52e707cde7793ebb37a84affb2c645023f32b8a3c5d3cd91ba4",
+    "blender": "4.3.2",
+    "textures": [
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ]
+    ]
   }
 }

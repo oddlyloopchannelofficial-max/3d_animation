@@ -1,5 +1,5 @@
 {
-  "version": 31,
+  "version": 32,
   "categories": {
     "muse-3d-historical-humans": {
       "remote_commit": "6fe35cf34ff1824448f44d70730cace2e3dfeb4e",
@@ -14,10 +14,10 @@
       "tracked_bytes": 137023792
     },
     "muse-3d-clothing": {
-      "remote_commit": "7a9e563b2327407aa8f3b6e2726ca94111604798",
-      "downloads": 80,
-      "raw_bytes": 119794256,
-      "tracked_bytes": 128007976
+      "remote_commit": "780b89ec5fd0e457045e47543f5dfe464a83d328",
+      "downloads": 81,
+      "raw_bytes": 166459804,
+      "tracked_bytes": 164524323
     },
     "muse-3d-animals": {
       "remote_commit": "53a263ebb630bc76c812ee98c77dc736363f781a",
@@ -32,10 +32,10 @@
       "tracked_bytes": 242600873
     },
     "muse-3d-architecture": {
-      "remote_commit": "b6b9cee625dd093d9fc284855f65c0a0ddf330a8",
-      "downloads": 97,
-      "raw_bytes": 275841124,
-      "tracked_bytes": 404592508
+      "remote_commit": "283789427e8558498653a367c6d117e5cd2233da",
+      "downloads": 100,
+      "raw_bytes": 290265016,
+      "tracked_bytes": 415651687
     },
     "muse-3d-environments": {
       "remote_commit": "6497aadbc21c5d61a982ce8af490733825d07672",
@@ -50,10 +50,10 @@
       "tracked_bytes": 227331684
     },
     "muse-3d-objects": {
-      "remote_commit": "3c99e2a8bbfa65989ead12f2129629d10bfaaf5e",
-      "downloads": 650,
-      "raw_bytes": 1859755322,
-      "tracked_bytes": 1759424760
+      "remote_commit": "8c603d762aaf647bb03445ad7b6696706a44ce57",
+      "downloads": 655,
+      "raw_bytes": 1916978566,
+      "tracked_bytes": 1813362318
     },
     "muse-3d-materials": {
       "remote_commit": "3057cd6f7a894acaf9c90cd65fdad25691ce1fde",
@@ -64,13 +64,13 @@
   },
   "category_kib_before_final_packs": 1123834,
   "master_kib_before": 1139392,
-  "projection_raw": 24664360761,
+  "projection_raw": 25356830209,
   "guaranteed_capacity": null,
   "actual_capacity_gap": null,
-  "tracked_snapshot_bytes": 3545974151,
+  "tracked_snapshot_bytes": 3647487235,
   "scope": "Category working trees from prior measurements plus packed additions. Excludes Git history and central repository. Actual free quota unknown.",
-  "additional_projected_raw_bytes": 21263145412,
+  "additional_projected_raw_bytes": 21837302176,
   "limits": "https://docs.github.com/en/repositories/creating-and-managing-repositories/repository-limits",
   "limits_summary": "GitHub file enforcement 100 MB, push limit 2 GB, recommended repository size 10 GB. Check history size and provider restrictions before scaling.",
-  "staging_free_at_checkpoint": 3381067776
+  "staging_free_at_checkpoint": 3263979520
 }
