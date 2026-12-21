@@ -53,7 +53,7 @@ write(M/'STORAGE_TRACKER.json',t)
 
 Mint supplied {N} CC0 models in this batch. Original size {raw:,} bytes, packed size {packed:,} bytes. See [receipt and exclusions](Master_Control/{report}). The library contains {s['total_asset_bytes']:,} original bytes. Storage for the full target remains unconfirmed.
 
-Regional counts describe scene use. Generic models are not authenticated local objects. {len(exclude)} candidates remain excluded. Next batch {B+1:03}.
+Regional counts describe scene use. Generic models are not authenticated local objects. Excluded in this batch — {len(exclude)}. Next batch {B+1:03}.
 
 Blender 4.3.2 imported the new models. Geometry, textures and single views were checked. Scale, cultural context, production approval, rigging, animation and live Muse support require separate review. Additional spend ₹0.
 """)

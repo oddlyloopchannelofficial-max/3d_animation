@@ -101982,5 +101982,82 @@
     ],
     "validation": "Master_Control/QUALITY_TRACKER.json",
     "visual_review": "Single view screened. Production review pending."
+  },
+  {
+    "id": "V31-MINT-BRICK-BAKERY-SHOP",
+    "name": "Brick Bakery Shop",
+    "source": "https://mint.gg/free-3d-models/brick-bakery-shop",
+    "download": "https://cdn.mint.gg/owned-artifacts/4f101089794cc8af7dc286e558e8ca9aa92149595e9724cd2c40e6b577e60e29",
+    "sha256": "ef4b7e019fada7c6a61c706d6763fcc4f15ca7a169b4d58a197f4141b365ba14",
+    "bytes": 2560152,
+    "path": "Assets/International/V31-MINT-BRICK-BAKERY-SHOP.glb",
+    "batch": 47,
+    "region": "International",
+    "context": "International bakery storefront. Generic Mint AI model. Scene reference only, physical dimensions and local origin unverified.",
+    "regional_reference": null,
+    "repo": "muse-3d-architecture",
+    "category": "architecture",
+    "primary_sha256": "ef4b7e019fada7c6a61c706d6763fcc4f15ca7a169b4d58a197f4141b365ba14",
+    "files": [
+      {
+        "path": "Assets/International/V31-MINT-BRICK-BAKERY-SHOP.glb",
+        "bytes": 2560152,
+        "sha256": "ef4b7e019fada7c6a61c706d6763fcc4f15ca7a169b4d58a197f4141b365ba14",
+        "package": {
+          "path": "Delivery/V25/V31-MINT-BRICK-BAKERY-SHOP.glb.gz",
+          "git_blob": "61da5c25a42128e5daecdec25fa31b8e3cb708a4",
+          "sha256": "d2a7037fbd6ba91da3c34ca88400621403f30a3c9ae1d83598ada9ff68c10b89",
+          "bytes": 2215579,
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/61da5c25a42128e5daecdec25fa31b8e3cb708a4"
+        }
+      }
+    ],
+    "remote_commit": "62cc1a106d89f2d954dfd43996b2d2d0c4de23a8",
+    "remote_verified": true,
+    "master_commit": null,
+    "repository_url": "https://github.com/oddlyloopchannelofficial-max/muse-3d-architecture",
+    "preview": "Master_Control/Previews/V31-MINT-BRICK-BAKERY-SHOP.jpg",
+    "preview_local": "Previews/V31-MINT-BRICK-BAKERY-SHOP.jpg",
+    "preview_file": {
+      "path": "Previews/V31-MINT-BRICK-BAKERY-SHOP.jpg",
+      "bytes": 15111,
+      "sha256": "729fd779a191b689d11eb06f26f07e0b22ce997e4041037bee5d1cf668495c4b"
+    },
+    "preview_url": "https://github.com/oddlyloopchannelofficial-max/3d_animation/blob/v21-10k-real-acquisition/10K_3D_Asset_Library/Master_Control/Previews/V31-MINT-BRICK-BAKERY-SHOP.jpg",
+    "license": "CC0-1.0",
+    "creator": "Mint AI 3D Modeler (provider reported)",
+    "evidence": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/README.md#license",
+    "redistribution": "CC0-1.0",
+    "attribution_required": false,
+    "quality_grade": "REVIEW_REQUIRED",
+    "status": "REVIEW_REQUIRED",
+    "selectable": false,
+    "counted_download": true,
+    "dependencies": [],
+    "textures": 3,
+    "muse_compatibility": "LIVE_TEST_PENDING",
+    "tags": [
+      "brick",
+      "bakery",
+      "shop",
+      "international",
+      "bakery",
+      "storefront.",
+      "generic",
+      "mint",
+      "ai",
+      "model.",
+      "scene",
+      "reference",
+      "only,",
+      "physical",
+      "dimensions",
+      "and",
+      "local",
+      "origin",
+      "unverified."
+    ],
+    "validation": "Master_Control/QUALITY_TRACKER.json",
+    "visual_review": "Single view screened. Production review pending."
   }
 ]

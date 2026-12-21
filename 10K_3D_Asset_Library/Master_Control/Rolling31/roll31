@@ -1,7 +1,7 @@
 import json,sys,shutil,subprocess,hashlib,gzip,tempfile,fcntl
 from pathlib import Path as P
 lock=open('/workspace/v29.lock','a');fcntl.flock(lock,fcntl.LOCK_EX)
-n=sys.argv[1];B=int(n);wd=sys.argv[2];repo={'humans31':'modern-humans','objects':'objects','cloth30':'clothing','animals29':'animals','aqua':'birds-aquatic','env28':'environments','rail29':'vehicles-machinery'}[wd]
+n=sys.argv[1];B=int(n);wd=sys.argv[2];repo={'arch31':'architecture','humans31':'modern-humans','objects':'objects','cloth30':'clothing','animals29':'animals','aqua':'birds-aquatic','env28':'environments','rail29':'vehicles-machinery'}[wd]
 def run(*a):subprocess.run(a,check=True)
 def get(*a):return subprocess.check_output(a,text=True).strip()
 def git(d,*a):return get('git','-C',d,*a)
@@ -38,7 +38,7 @@ with tempfile.TemporaryDirectory(dir='/workspace') as tmp:
  execute(code('audit.py').split('pins={};')[0].replace('==17','=='+n))
  run('python','capacity31.py')
  (M/'PROGRESS.md').write_text((D/'PROGRESS.md').read_text().replace('](Master_Control/',']('))
- if B==43:run('python','provision31')
+ if B==47:run('python','provision31')
  if B==35:shutil.copy('storage31.json',M/'V31_RECOVERY.json')
  for f,suffix in [('push29',''),('ck29','a')]:
   if suffix:execute(code('seal28.py'))

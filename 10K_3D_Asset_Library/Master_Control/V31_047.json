@@ -1,0 +1,80 @@
+{
+  "staging": {
+    "available": 3616620544,
+    "peak_estimate": 218000128,
+    "original_sizes": {
+      "roadside-dhaba-restaurant": 4364984,
+      "bamboo-hut": 3112940,
+      "bike-storage-shed": 1969112,
+      "brick-bungalow-house": 2659916,
+      "brick-bakery-shop": 2560152
+    }
+  },
+  "candidate_review": {
+    "scene": "International bakery storefront",
+    "omit": [],
+    "refs": []
+  },
+  "catalog": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/catalog.json",
+  "catalog_sha256": "45e4af15bede7713cbb137a92f662bd89a8cd03af2746068dcaafd7abe909a55",
+  "license_sha256": "c4153609b71ed09ed2d813b7d842375f86e5e3b9644f03d63b91f837d401fa2c",
+  "previous_master": "8b20659db85e498918374b617077d178a5f1f26c",
+  "receipts": [
+    {
+      "sha": "62cc1a106d89f2d954dfd43996b2d2d0c4de23a8",
+      "repo": "oddlyloopchannelofficial-max/muse-3d-architecture",
+      "entries": [
+        {
+          "path": "Delivery/V25/V31-MINT-BRICK-BAKERY-SHOP.glb.gz",
+          "sha": "61da5c25a42128e5daecdec25fa31b8e3cb708a4",
+          "verified": true,
+          "source": "https://mint.gg/free-3d-models/brick-bakery-shop",
+          "license": "CC0-1.0",
+          "evidence": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/README.md#license",
+          "packed_sha256": "d2a7037fbd6ba91da3c34ca88400621403f30a3c9ae1d83598ada9ff68c10b89",
+          "slug": "brick-bakery-shop",
+          "sha256": "ef4b7e019fada7c6a61c706d6763fcc4f15ca7a169b4d58a197f4141b365ba14",
+          "ref": null,
+          "url": "https://mint.gg/free-3d-models/brick-bakery-shop",
+          "download": "https://cdn.mint.gg/owned-artifacts/4f101089794cc8af7dc286e558e8ca9aa92149595e9724cd2c40e6b577e60e29",
+          "name": "Brick Bakery Shop",
+          "geometry": "f5de179d77b8f145eef3a19618ed5165d42863391b0c29608b0b777196c5f59b",
+          "scene": "International bakery storefront"
+        }
+      ]
+    }
+  ],
+  "original_bytes": 2560152,
+  "packed_bytes": 2215579,
+  "excluded": {
+    "roadside-dhaba-restaurant": {
+      "source": "https://mint.gg/free-3d-models/roadside-dhaba-restaurant",
+      "download": "https://cdn.mint.gg/owned-artifacts/7f471c7d7f475731e8ef06d3761abd5750e16d748f8e933d2c2a46b154d22157",
+      "sha256": "389aa975d5bee367b20bdb33f2ed048ae9839bb12abd54380483d26e7bef7463",
+      "reason": "Import, texture or tiny triangle hold",
+      "status": "excluded from count"
+    },
+    "bamboo-hut": {
+      "source": "https://mint.gg/free-3d-models/bamboo-hut",
+      "download": "https://cdn.mint.gg/owned-artifacts/b34d5dd3eb16c6e36d5726f5e1dba24d811640d2df48156b48fc093f3d8d7cce",
+      "sha256": "1ae502c2c52d61d8e054a9dcf3e86ffcf32962e6cf7d92d3c7746739b8d96bbc",
+      "reason": "Import, texture or tiny triangle hold",
+      "status": "excluded from count"
+    },
+    "bike-storage-shed": {
+      "source": "https://mint.gg/free-3d-models/bike-storage-shed",
+      "download": "https://cdn.mint.gg/owned-artifacts/fb7b22d7d3d69ce5f303506f1cb1b4f7f5607a1be693b4470b2f1552ad301368",
+      "sha256": "4d47624eaf04e38350fffd3e97fba201960cd56fa6305805433b37192dae8b69",
+      "reason": "Import, texture or tiny triangle hold",
+      "status": "excluded from count"
+    },
+    "brick-bungalow-house": {
+      "source": "https://mint.gg/free-3d-models/brick-bungalow-house",
+      "download": "https://cdn.mint.gg/owned-artifacts/fe19d8114dc07af9c957f1da637e9189cf47208d7359034a95582eb20c25457b",
+      "sha256": "6813cdd9489d82ff9303e460f88123d3f3c7c58363e4cf710ca093b49abad922",
+      "reason": "Import, texture or tiny triangle hold",
+      "status": "excluded from count"
+    }
+  },
+  "verification": "Remote Git checkout, blob ID, gzip CRC and catalog byte count and original SHA256, normalized vertices compared against available fingerprints. Blender mesh and image checks. Single view screened."
+}
