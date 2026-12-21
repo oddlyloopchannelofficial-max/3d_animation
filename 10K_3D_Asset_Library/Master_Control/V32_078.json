@@ -1,0 +1,58 @@
+{
+  "staging": {
+    "available": 3205865472,
+    "peak_estimate": 469762048
+  },
+  "candidate_review": {
+    "refs": [],
+    "omit": [],
+    "names": {
+      "4": "Chola Ganesha, South India, NMSK-2108"
+    },
+    "contexts": {
+      "4": "Early 12th century, Chola dynasty, South India, dark sandstone Ganesha. Världskulturmuseerna NMSK-2108 http://collections.smvk.se/carlotta-om/web/object/162627"
+    }
+  },
+  "previous_master": "cf130e222791cc49e290a1b8c3b361ad698d6d5e",
+  "receipts": [
+    {
+      "sha": "83e24e075a20ac2ac6cc6c64551de4db74cd23e4",
+      "repo": "oddlyloopchannelofficial-max/muse-3d-objects",
+      "entries": [
+        {
+          "path": "Delivery/V25/V32-SK-724F6B0CFB4645D88A3DBE469591373D.glb.gz",
+          "sha": "6a1c8b154535a3c21144fee6b5a9f2256b598446",
+          "verified": true,
+          "source": "https://sketchfab.com/3d-models/none-724f6b0cfb4645d88a3dbe469591373d",
+          "license": "CC-BY-4.0",
+          "evidence": "https://sketchfab.com/3d-models/none-724f6b0cfb4645d88a3dbe469591373d",
+          "packed_sha256": "f81195aa385956b86fd9a85e95371e92bcba6e8843e586641a2f6d231c88175c",
+          "slug": "4",
+          "sha256": "fa13ac63e232b0286bf5e6c02add4e698cd2c38744a802d28563e8ae974f34f0",
+          "ref": "https://sketchfab.com/3d-models/sculpture-724f6b0cfb4645d88a3dbe469591373d",
+          "url": "https://sketchfab.com/3d-models/none-724f6b0cfb4645d88a3dbe469591373d",
+          "download": "https://images.artheonmuseum.org/ugc/sketchfab/724f6b0cfb4645d88a3dbe469591373d.glb",
+          "name": "Chola Ganesha, South India, NMSK-2108",
+          "geometry": "d5c39268bb7310c88f9f47e097fd5651b9a99cfe910d6f67670fb3317d36de80",
+          "scene": "Early 12th century, Chola dynasty, South India, dark sandstone Ganesha. Världskulturmuseerna NMSK-2108 http://collections.smvk.se/carlotta-om/web/object/162627",
+          "creator": "Världskulturmuseerna (https://sketchfab.com/varldskulturmuseerna)",
+          "credit": "Sculpture by Världskulturmuseerna (https://sketchfab.com/varldskulturmuseerna) — https://sketchfab.com/3d-models/sculpture-724f6b0cfb4645d88a3dbe469591373d — CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ — ArtHéon GLB preserved unchanged. Preview rendered in Blender. Retain this attribution on redistribution.",
+          "license_record": {
+            "uid": "322a749bcfa841b29dff1e8a1bb74b0b",
+            "label": "CC Attribution"
+          },
+          "provider_metadata": {
+            "author": "Världskulturmuseerna (https://sketchfab.com/varldskulturmuseerna)",
+            "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+            "source": "https://sketchfab.com/3d-models/sculpture-724f6b0cfb4645d88a3dbe469591373d",
+            "title": "Sculpture"
+          }
+        }
+      ]
+    }
+  ],
+  "original_bytes": 8737452,
+  "packed_bytes": 6025053,
+  "excluded": {},
+  "verification": "Remote Git checkout, blob ID, gzip CRC and catalog byte count and original SHA256, normalized vertices compared against available fingerprints. Blender mesh and image checks. Single view screened."
+}

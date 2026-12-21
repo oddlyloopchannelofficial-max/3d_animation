@@ -1,9 +1,9 @@
-# V32 · Batch 077
+# V32 · Batch 078
 
-1,396 of 10,000 downloaded and stored. 8,604 remaining. Indian focus 510 of 7,000 and international 886 of 3,000. Prior scene classifications remain provisional. Two generated studies excluded.
+1,397 of 10,000 downloaded and stored. 8,603 remaining. Indian focus 511 of 7,000 and international 886 of 3,000. Prior scene classifications remain provisional. Two generated studies excluded.
 
-Acquired 2 CC BY 4.0 heritage models in this batch. Original size 30,347,960 bytes, packed size 19,570,453 bytes. See [receipt and exclusions](V32_077.json). The library contains 3,616,383,169 original bytes. Storage for the full target remains unconfirmed.
+Acquired 1 CC BY 4.0 heritage models in this batch. Original size 8,737,452 bytes, packed size 6,025,053 bytes. See [receipt and exclusions](V32_078.json). The library contains 3,625,120,621 original bytes. Storage for the full target remains unconfirmed.
 
-Regional counts describe scene use. Generic models are not authenticated local objects. Excluded in this batch — 1. Next batch 078.
+Regional counts describe scene use. Generic models are not authenticated local objects. Excluded in this batch — 0. Next batch 079.
 
 Blender 4.3.2 imported the new models. Geometry, textures and single views were checked. Scale, cultural context, production approval, rigging, animation and live Muse support require separate review. Additional spend ₹0.
