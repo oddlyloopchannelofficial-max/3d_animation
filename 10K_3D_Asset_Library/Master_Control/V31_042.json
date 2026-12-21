@@ -1,0 +1,125 @@
+{
+  "staging": {
+    "available": 3683364864,
+    "peak_estimate": 173189024,
+    "original_sizes": {
+      "female-chef-character": 2028312,
+      "shopkeeper-in-apron": 1389260,
+      "street-vendor-with-fruit-cart": 2066640,
+      "fisherman-character": 1513624,
+      "bhangra-dancer-character": 2067880
+    }
+  },
+  "candidate_review": {
+    "scene": "International occupational study",
+    "omit": [],
+    "refs": [
+      {
+        "numbers": [
+          4
+        ],
+        "label": "Punjabi bhangra dance reference, AI interpretation",
+        "url": "https://en.wikipedia.org/wiki/Bhangra_(dance)"
+      },
+      {
+        "numbers": [
+          2
+        ],
+        "label": "Tamil Nadu fruit marketing scene study",
+        "url": "https://agritech.tnau.ac.in/horticulture/horti_fruits.html"
+      }
+    ]
+  },
+  "catalog": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/catalog.json",
+  "catalog_sha256": "45e4af15bede7713cbb137a92f662bd89a8cd03af2746068dcaafd7abe909a55",
+  "license_sha256": "c4153609b71ed09ed2d813b7d842375f86e5e3b9644f03d63b91f837d401fa2c",
+  "previous_master": "9a1ab87c836a118a6c8c3ab9f72cbe33e29de523",
+  "receipts": [
+    {
+      "sha": "471e1dfe0492ddaee98a0199ec3507d017f116c1",
+      "repo": "oddlyloopchannelofficial-max/muse-3d-modern-humans",
+      "entries": [
+        {
+          "path": "Delivery/V25/V31-MINT-BHANGRA-DANCER-CHARACTER.glb.gz",
+          "sha": "3b61833020818a2ad2224211a191c6c47413a93f",
+          "verified": true,
+          "source": "https://mint.gg/free-3d-models/bhangra-dancer-character",
+          "license": "CC0-1.0",
+          "evidence": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/README.md#license",
+          "packed_sha256": "87d052123966b92c831aa66c90d52bc1506b250263b5ae8be68eb26120c03a3e",
+          "slug": "bhangra-dancer-character",
+          "sha256": "9cb0e2a4e4f63f229560c63a213c8fd847be0da5355b42cc21071be72f0d0f20",
+          "ref": "https://en.wikipedia.org/wiki/Bhangra_(dance)",
+          "url": "https://mint.gg/free-3d-models/bhangra-dancer-character",
+          "download": "https://cdn.mint.gg/owned-artifacts/a81e8e39c3c137a6b64c5b24e5d3fa451b1d17583f890f4e93a95b5327f9f0c2",
+          "name": "Bhangra Dancer Character",
+          "geometry": "7c85df47ecfd019fd91e340898823d0065953f4b823ecfca81090c20f2f64179",
+          "scene": "Punjabi bhangra dance reference, AI interpretation"
+        },
+        {
+          "path": "Delivery/V25/V31-MINT-FISHERMAN-CHARACTER.glb.gz",
+          "sha": "29eff4ddf015d7cf8f8d5141e1dfd2142dd324ac",
+          "verified": true,
+          "source": "https://mint.gg/free-3d-models/fisherman-character",
+          "license": "CC0-1.0",
+          "evidence": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/README.md#license",
+          "packed_sha256": "f24518f0f2d638b9fb374e9cdfb06951e33722d9dc4c2c997273f9349480d7f2",
+          "slug": "fisherman-character",
+          "sha256": "b50ce68b5152d8e6a905627be5a2ef221c95eb661f6268f3cc103361a9e12b9e",
+          "ref": null,
+          "url": "https://mint.gg/free-3d-models/fisherman-character",
+          "download": "https://cdn.mint.gg/owned-artifacts/48c79eaa8656909c6600748b361991cab4e19c3561d87099e939d234a880baeb",
+          "name": "Fisherman Character",
+          "geometry": "6658fc9757b86abc219b105999d89372705fb9545ad7ec72f4ccf72c48792380",
+          "scene": "International occupational study"
+        },
+        {
+          "path": "Delivery/V25/V31-MINT-SHOPKEEPER-IN-APRON.glb.gz",
+          "sha": "01d8f64770a7f58bcc3349e5744dac308ab6abf9",
+          "verified": true,
+          "source": "https://mint.gg/free-3d-models/shopkeeper-in-apron",
+          "license": "CC0-1.0",
+          "evidence": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/README.md#license",
+          "packed_sha256": "aa923c88cf9d43c43ec8f02cde7daf9890ba7be87a810a5683ec2989e7b7a547",
+          "slug": "shopkeeper-in-apron",
+          "sha256": "85dd72f63c1e6ede7bdbfd931ec3474dbd89dc74036f43564dcbce08d92db085",
+          "ref": null,
+          "url": "https://mint.gg/free-3d-models/shopkeeper-in-apron",
+          "download": "https://cdn.mint.gg/owned-artifacts/5929ecf864d955b99920f3ab1bd70fca3895529c953efe3245b7eb76b8bb1337",
+          "name": "Shopkeeper in Apron",
+          "geometry": "81310eca7509b5c7088a4c84b2823616e3f16df90ebedb65d37d49edeca25812",
+          "scene": "International occupational study"
+        },
+        {
+          "path": "Delivery/V25/V31-MINT-STREET-VENDOR-WITH-FRUIT-CART.glb.gz",
+          "sha": "92c52f6144aa7ded25137c9b14d318571f357ba0",
+          "verified": true,
+          "source": "https://mint.gg/free-3d-models/street-vendor-with-fruit-cart",
+          "license": "CC0-1.0",
+          "evidence": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/README.md#license",
+          "packed_sha256": "d80e6674154d84e9a1c4d8c5159817af1ee6ed7ae04d81a4d1c83226fd9a65c4",
+          "slug": "street-vendor-with-fruit-cart",
+          "sha256": "7e258a77d7e04e03113a85fe40aed70a748273f9f31e9df6e2529d94904e6c2c",
+          "ref": "https://agritech.tnau.ac.in/horticulture/horti_fruits.html",
+          "url": "https://mint.gg/free-3d-models/street-vendor-with-fruit-cart",
+          "download": "https://cdn.mint.gg/owned-artifacts/17be316f52123ed701b35bbe0ba5046a36655740a50f30444d1ef32d63a5a6e0",
+          "name": "Street Vendor with Fruit Cart",
+          "geometry": "962755e1a7db19338248ee4d85f2a6f7420e71e64a242f2f85f2f6f8c32faa74",
+          "scene": "Tamil Nadu fruit marketing scene study"
+        }
+      ]
+    }
+  ],
+  "original_bytes": 7037404,
+  "packed_bytes": 5793966,
+  "excluded": {
+    "female-chef-character": {
+      "source": "https://mint.gg/free-3d-models/female-chef-character",
+      "download": "https://cdn.mint.gg/owned-artifacts/f9eb84c08db9ba74f9f3ba9def98c1820a873c75dcc9be324d2a78636bbd4366",
+      "sha256": "17d88a07e3b2a207c39b8a86fa7b44b6becea5038b8b97866a780cf2241b7c33",
+      "reason": "Import, texture or tiny triangle hold",
+      "status": "excluded from count"
+    }
+  },
+  "verification": "Remote Git checkout, blob ID, gzip CRC and catalog byte count and original SHA256, normalized vertices compared against available fingerprints. Blender mesh and image checks. Single view screened."
+}
