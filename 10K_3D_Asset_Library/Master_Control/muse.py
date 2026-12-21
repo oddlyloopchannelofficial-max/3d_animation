@@ -1,4 +1,5 @@
-"""Search the V24 manifest and resolve an exact asset with verified dependencies."""
+"""Search Muse review assets and verify all file bytes before opening them."""
+import gzip,io
 from pathlib import Path
 import time,base64,concurrent.futures,json,sys,subprocess,re,hashlib,argparse
 D=Path(__file__).resolve().parent
@@ -28,12 +29,28 @@ def resolve(a,args):
  def one(f):
   rel=Path(f['path'])
   if rel.is_absolute() or '..' in rel.parts or a['repo'] not in (D/'repos').read_text().split():raise ValueError(rel)
-  dest=args.cache/a['repo']/rel
+  dest=(args.cache/a['repo']/rel).resolve()
+  if args.cache.resolve() not in dest.parents:raise ValueError('Outside cache')
   candidates=[dest]
   if args.categories:candidates.append(args.categories/a['repo']/rel)
   if a['master_commit'] and not (args.review or args.study):candidates.append(D.parent/rel)
   src=next((p for p in candidates if p.is_file()),None)
   if src:b=src.read_bytes()
+  elif 'package' in f:
+   pkg=f['package']
+   if not re.fullmatch(r'Delivery/V25/[A-Z0-9-]+\.glb\.gz',pkg['path']):raise ValueError('Package path')
+   local=args.categories/a['repo']/pkg['path'] if args.categories else None
+   if local and local.is_file():packed=local.read_bytes()
+   else:
+    blob=pkg['git_blob']
+    if not re.fullmatch('[0-9a-f]{40}',blob):raise ValueError('Blob')
+    url='repos/oddlyloopchannelofficial-max/'+a['repo']+'/git/blobs/'+blob
+    data=json.loads(subprocess.check_output(['gh','api',url],timeout=90))
+    if data['sha']!=blob or data['encoding']!='base64':raise ValueError('Blob response')
+    packed=base64.b64decode(data['content'])
+   if hashlib.sha256(packed).hexdigest()!=pkg['sha256']:raise ValueError('Corrupt package')
+   with gzip.GzipFile(fileobj=io.BytesIO(packed)) as stream:b=stream.read(f['bytes']+1)
+   if len(b)!=f['bytes']:raise ValueError('Invalid expanded length')
   elif f.get('git_blob'):
    blob=f['git_blob'];assert re.fullmatch('[0-9a-f]{40}',blob)
    url='repos/oddlyloopchannelofficial-max/'+a['repo']+'/git/blobs/'+blob
@@ -63,7 +80,8 @@ if __name__=='__main__':
   if args.load:
    import bpy
    if path.suffix=='.blend':bpy.ops.wm.open_mainfile(filepath=str(path),use_scripts=False)
-   elif path.suffix in ('.gltf','.glb'):assert bpy.ops.import_scene.gltf(filepath=str(path))=={'FINISHED'}
+   elif path.suffix in ('.gltf','.glb'):
+    if bpy.ops.import_scene.gltf(filepath=str(path))!={'FINISHED'}:raise RuntimeError(path)
    else:
     for f in a["files"]:bpy.data.images.load(str((args.cache/a["repo"]/f["path"]).resolve()))
  else:

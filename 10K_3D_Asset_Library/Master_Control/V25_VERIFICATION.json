@@ -1,0 +1,843 @@
+{
+  "previous_master": "a2e4346bba927b96b56e5d88337b019bbb1e8560",
+  "pinned_manifest_files_checked": 643,
+  "private_repositories": [
+    {
+      "repo": "muse-3d-historical-humans",
+      "ref": "6fe35cf34ff1824448f44d70730cace2e3dfeb4e",
+      "size": 64765,
+      "visibility": "private",
+      "sha": "170d6c90245def1aa37e3f0901a2b7ac8e5b1270"
+    },
+    {
+      "repo": "muse-3d-modern-humans",
+      "ref": "391f1616ff6ec294d9e1769b0959d96bf7a9ab59",
+      "size": 79936,
+      "visibility": "private",
+      "sha": "69d083e0750768c3b96e67adba37eaf8cd1b5c83"
+    },
+    {
+      "repo": "muse-3d-clothing",
+      "ref": "af637ababc22c7d5be8c2414f9a520af0b68f430",
+      "size": 59976,
+      "visibility": "private",
+      "sha": "d54c69f6d7b707709d9bffd2e92386a4db7e3bd2"
+    },
+    {
+      "repo": "muse-3d-animals",
+      "ref": "74da2422b47f44004c52895e4af7d6cf0448069e",
+      "size": 157683,
+      "visibility": "private",
+      "sha": "fc0889273f317aa595f64a434828517e6e6ef898"
+    },
+    {
+      "repo": "muse-3d-birds-aquatic",
+      "ref": "41dcd0a1b7e66e001bb9dbb3622a7f4ebc491700",
+      "size": 148144,
+      "visibility": "private",
+      "sha": "79fbb92e8cdc849b2744b53e7fc57ea398d6f931"
+    },
+    {
+      "repo": "muse-3d-architecture",
+      "ref": "9e5075bcca29b879796d666b0b734ffcd442a253",
+      "size": 210310,
+      "visibility": "private",
+      "sha": "8eea2dd56ad98d84cf4498c5c8f859c4addceba5"
+    },
+    {
+      "repo": "muse-3d-environments",
+      "ref": "a19bb93e5395f2e3c5c7ce55ee1dbbdbfa263d6a",
+      "size": 131174,
+      "visibility": "private",
+      "sha": "b9b91d0a8685934d990fa4a810bc14caa1a00928"
+    },
+    {
+      "repo": "muse-3d-vehicles-machinery",
+      "ref": "3f16dc86b1b977274007f334c10bc339196dd160",
+      "size": 97652,
+      "visibility": "private",
+      "sha": "ef1253447e21b845fd43fd3ac929cc63f1d678ab"
+    },
+    {
+      "repo": "muse-3d-objects",
+      "ref": "e822ae52c2d0fa21fc0a1c6fa88afb4743de6bf9",
+      "size": 161407,
+      "visibility": "private",
+      "sha": "cc1ad614cd58f4b0051b6eed170d7352e948bc9d"
+    },
+    {
+      "repo": "muse-3d-materials",
+      "ref": "3057cd6f7a894acaf9c90cd65fdad25691ce1fde",
+      "size": 12787,
+      "visibility": "private",
+      "sha": "f1d85140ec68e2d0c2b4552c9e5bd6d990991251"
+    }
+  ],
+  "pilot_commit": "35538d913dd76bcfb796f284c32b4eacaec39c78",
+  "pilot_glb_sha256": "397a14cd052912392105800f9e58a4929c13d1419da550d625874589f89eeba6",
+  "pilot_faces": 19888,
+  "original_bytes": 41203472,
+  "packed_bytes": 34853879,
+  "downloaded_bytes": 1327363157,
+  "projected_raw_bytes": 21271845465,
+  "repositories_kib_snapshot": 1123834,
+  "readback_ids": [
+    "V24-MINT-TROPICAL-COCONUT-PALM",
+    "V24-MINT-OUTDOOR-ARECA-PALM-TREE",
+    "V24-MINT-LEMONGRASS-PLANT",
+    "V24-MINT-BAMBOO-GROVE-CLUSTER",
+    "V24-MINT-PINK-WATER-LILY",
+    "V24-MINT-POMEGRANATE-TREE",
+    "V24-MINT-ORANGE-FRUIT-TREE",
+    "V24-MINT-WALNUT-TREE",
+    "V24-MINT-PEAR-FRUIT-TREE",
+    "V24-MINT-PLUM-FRUIT-TREE",
+    "V24-MINT-PONDEROSA-PINE-TREE",
+    "V24-MINT-QUAKING-ASPEN-TREE",
+    "V24-MINT-SUGAR-MAPLE-TREE",
+    "V24-MINT-SOUTHERN-LIVE-OAK-TREE",
+    "V24-MINT-WHITE-DOGWOOD-TREE",
+    "V24-MINT-NORWAY-SPRUCE-TREE",
+    "V24-MINT-SCOTS-PINE-TREE",
+    "V24-MINT-ROWAN-BERRY-TREE",
+    "V24-MINT-SWEET-CHESTNUT-TREE",
+    "V24-MINT-OLD-OAK-TREE",
+    "V25-MINT-GRAPE-VINE-WITH-GRAPES",
+    "V25-MINT-WHEAT-BUNDLE",
+    "V25-MINT-CORN-STALK-PLANT",
+    "V25-MINT-YELLOW-SUNFLOWER",
+    "V25-MINT-PUMPKIN-VINE-PLANT",
+    "V25-MINT-VANILLA-ORCHID-VINE",
+    "V25-MINT-MAGENTA-BOUGAINVILLEA-PLANT",
+    "V25-MINT-ALOE-VERA-PLANT",
+    "V25-MINT-SAGUARO-CACTUS",
+    "V25-MINT-MONKEY-PUZZLE-TREE",
+    "V25-MINT-VENUS-FLYTRAP-PLANT",
+    "V25-MINT-RAINBOW-EUCALYPTUS-TREE",
+    "V25-MINT-RED-FLY-AGARIC-MUSHROOM",
+    "V25-MINT-OLIVE-TREE",
+    "V25-MINT-BLUE-CORNFLOWER",
+    "V25-MINT-WHITE-SNOWDROP-FLOWERS",
+    "V25-MINT-OLD-MAN-CACTUS",
+    "V25-MINT-JAPANESE-MAPLE-TREE"
+  ],
+  "excluded": {
+    "lime-fruit-tree": "detached fruit in preview",
+    "spring-blossom-apple-tree": "4 near-zero faces"
+  },
+  "categories": {
+    "vehicles machinery": 55,
+    "objects": 102,
+    "animals": 92,
+    "birds aquatic": 98,
+    "architecture": 83,
+    "modern humans": 52,
+    "environments": 69,
+    "clothing": 41,
+    "materials": 4,
+    "historical humans": 28
+  },
+  "regions": {
+    "International": 313,
+    "Indian": 311
+  },
+  "batch_010": {
+    "sha": "d0519aadb4d307d5b061ef7bd800488d45a722d9",
+    "entries": [
+      {
+        "path": "Delivery/V25/V25-MINT-CORN-STALK-PLANT.glb.gz",
+        "sha": "e60f1179de933be762c72d8bfe038643932b970e",
+        "mode": "100644",
+        "type": "blob",
+        "packed_sha256": "d73453fa37ebc85f18930391b0acc4f29c477c1daa6b8c3bd2c2086fbf70db6c"
+      },
+      {
+        "path": "Delivery/V25/V25-MINT-GRAPE-VINE-WITH-GRAPES.glb.gz",
+        "sha": "4b0e75f6561a684cc7e691f1083c1374f157c023",
+        "mode": "100644",
+        "type": "blob",
+        "packed_sha256": "7c1c7d7ca3da6872240d10f520a6395ef67bc562e0ad2a11762d204a5ac184d2"
+      },
+      {
+        "path": "Delivery/V25/V25-MINT-WHEAT-BUNDLE.glb.gz",
+        "sha": "00f749339015227a836d3428e0d1a64456c5e3cb",
+        "mode": "100644",
+        "type": "blob",
+        "packed_sha256": "d632dd268003288000899a1fc9160e7214aa27ba37cbbe28ee4988cca5ef40a6"
+      },
+      {
+        "path": "Delivery/V25/V25-MINT-PUMPKIN-VINE-PLANT.glb.gz",
+        "sha": "14b7518c1fb8d21e58c753f4ef270cbddb027fb1",
+        "mode": "100644",
+        "type": "blob",
+        "packed_sha256": "142773ddbd6f7a2367787901ea3b6784cdec0a828d083cbbc6368fab4dcaa6d6"
+      },
+      {
+        "path": "Delivery/V25/V25-MINT-VANILLA-ORCHID-VINE.glb.gz",
+        "sha": "43f0b4008fadc5b0f3067f08c75c11cf3a214ea0",
+        "mode": "100644",
+        "type": "blob",
+        "packed_sha256": "c32b68e7849e8201a82c93575f556710454b0bfa699f21d49a3923788c20f01c"
+      },
+      {
+        "path": "Delivery/V25/V25-MINT-YELLOW-SUNFLOWER.glb.gz",
+        "sha": "b74ab1695269d95bff1ff6e130c363cb1bdc29cb",
+        "mode": "100644",
+        "type": "blob",
+        "packed_sha256": "c2f3e4f24b6c79b6d1dbd50fae7ddc1006250762b9f9774e9994fb332fbb3b73"
+      },
+      {
+        "path": "Delivery/V25/V25-MINT-ALOE-VERA-PLANT.glb.gz",
+        "sha": "19e3035665dc1affbf5b264ff19be49e4db22cab",
+        "mode": "100644",
+        "type": "blob",
+        "packed_sha256": "b2eb5ebdb81bfc2236749ae99f57bcaa471ace116f4d02978e95d3c6fd36738e"
+      },
+      {
+        "path": "Delivery/V25/V25-MINT-MAGENTA-BOUGAINVILLEA-PLANT.glb.gz",
+        "sha": "88c4b35a0ed062b6460357d3d3e7d2fabf05600b",
+        "mode": "100644",
+        "type": "blob",
+        "packed_sha256": "687473d7e1191ef8c2a1b2640eb2f87a0106475f19288533924c75a061aa44bc"
+      }
+    ]
+  },
+  "batch_011": {
+    "sha": "ae5ac4539df1b2e430c036bfc2575df777d1f26e",
+    "entries": [
+      {
+        "path": "Delivery/V25/V25-MINT-SAGUARO-CACTUS.glb.gz",
+        "sha": "9ab47728224f60ea23686ffcfaf86f38754a80c5",
+        "mode": "100644",
+        "type": "blob",
+        "packed_sha256": "227a2ec4c1b9aa30e86d0305c50e8d161d3eac82aab60a10cc77253668098424"
+      },
+      {
+        "path": "Delivery/V25/V25-MINT-VENUS-FLYTRAP-PLANT.glb.gz",
+        "sha": "3df459bda00db375b117b0ba286f8e49ca37a3e7",
+        "mode": "100644",
+        "type": "blob",
+        "packed_sha256": "4be425b28a4d16eadec42bf0fbae325c73aa0696b9a59a360611167581659ce9"
+      },
+      {
+        "path": "Delivery/V25/V25-MINT-MONKEY-PUZZLE-TREE.glb.gz",
+        "sha": "ecb7dcf6aad77b13c2f8eff8ca0aec55d0fc7e47",
+        "mode": "100644",
+        "type": "blob",
+        "packed_sha256": "b72a0731f095f0911e9359eeccd044da578a3e2efc5edc82763c6dada7c961ba"
+      },
+      {
+        "path": "Delivery/V25/V25-MINT-RED-FLY-AGARIC-MUSHROOM.glb.gz",
+        "sha": "a87990cd8a36b1b2c9f9899fb8c3995089883297",
+        "mode": "100644",
+        "type": "blob",
+        "packed_sha256": "6070c9ef53a43bc22142973acae773b6e7fb7bd500caf3d71b7941d2234a415a"
+      },
+      {
+        "path": "Delivery/V25/V25-MINT-RAINBOW-EUCALYPTUS-TREE.glb.gz",
+        "sha": "9f05bc1a3d0216d6be7138bb45a409ba2277209d",
+        "mode": "100644",
+        "type": "blob",
+        "packed_sha256": "3a8d8bdd18bf61df999b44744d160f7efeb88c4c0a0fa071191fced51cc2fb59"
+      },
+      {
+        "path": "Delivery/V25/V25-MINT-BLUE-CORNFLOWER.glb.gz",
+        "sha": "b920aa23b2f1e35bda02e705c24ae4081a224ba0",
+        "mode": "100644",
+        "type": "blob",
+        "packed_sha256": "c3cbf69ae1be2102b42e1b0f295355f8447894e8d31a1ca4c246dd31ddde2d9e"
+      },
+      {
+        "path": "Delivery/V25/V25-MINT-OLD-MAN-CACTUS.glb.gz",
+        "sha": "8a02421828482aeed64183cb7ce25056c647eb04",
+        "mode": "100644",
+        "type": "blob",
+        "packed_sha256": "55939bc95929d3896cb50b99912accb5e05b97938d9f5e509259421e894a5ea8"
+      },
+      {
+        "path": "Delivery/V25/V25-MINT-OLIVE-TREE.glb.gz",
+        "sha": "a71dd35bb26e6ea06574839a0822fb26e44e0acb",
+        "mode": "100644",
+        "type": "blob",
+        "packed_sha256": "feefdeec9c34073f825ad897f632700663ca7226207bbe67de3552373fabcf08"
+      },
+      {
+        "path": "Delivery/V25/V25-MINT-WHITE-SNOWDROP-FLOWERS.glb.gz",
+        "sha": "4449289c0eb7f0846edc1075182ff524d3faaa8a",
+        "mode": "100644",
+        "type": "blob",
+        "packed_sha256": "06972613209d56235c04dfd25201ab0305cb3e9438b9bb62d858c15b539a6057"
+      },
+      {
+        "path": "Delivery/V25/V25-MINT-JAPANESE-MAPLE-TREE.glb.gz",
+        "sha": "13f9540a2d28665e9f5c900433403c616b49c22c",
+        "mode": "100644",
+        "type": "blob",
+        "packed_sha256": "8763d6bc2ffe29cd1a172ffc75c47d0eaa4598292393754eefa5812b9d224ef8"
+      }
+    ]
+  },
+  "blender_4_3_2_reimport_equal": [
+    {
+      "id": "V25-MINT-GRAPE-VINE-WITH-GRAPES",
+      "vertices": 16588,
+      "faces": 19376,
+      "edges": 34767,
+      "small_faces": 0,
+      "uv": true,
+      "materials": 1,
+      "images": [
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ]
+      ],
+      "bounds": [
+        1.23942,
+        0.84349,
+        1.89605
+      ],
+      "armatures": 0,
+      "actions": 0,
+      "geometry": "ef9a3ff572d94b747023bcb3d87db9cb0c00ea9ad459a04fb5ecf273ec780eb2"
+    },
+    {
+      "id": "V25-MINT-WHEAT-BUNDLE",
+      "vertices": 23289,
+      "faces": 18462,
+      "edges": 38661,
+      "small_faces": 0,
+      "uv": true,
+      "materials": 1,
+      "images": [
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ]
+      ],
+      "bounds": [
+        0.94861,
+        0.89496,
+        1.87874
+      ],
+      "armatures": 0,
+      "actions": 0,
+      "geometry": "2ba0d7c0a8ec4837041fcb2bb018f3ba5cc2c0341cbfe6c4ac97b67bd1555db7"
+    },
+    {
+      "id": "V25-MINT-CORN-STALK-PLANT",
+      "vertices": 17827,
+      "faces": 18976,
+      "edges": 35065,
+      "small_faces": 0,
+      "uv": true,
+      "materials": 1,
+      "images": [
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ]
+      ],
+      "bounds": [
+        1.00696,
+        0.83773,
+        1.89781
+      ],
+      "armatures": 0,
+      "actions": 0,
+      "geometry": "c8af51871eb6443b2b4381e0a2853ad478f178d016923c09029faaf3139a51f0"
+    },
+    {
+      "id": "V25-MINT-YELLOW-SUNFLOWER",
+      "vertices": 15617,
+      "faces": 19212,
+      "edges": 34001,
+      "small_faces": 0,
+      "uv": true,
+      "materials": 1,
+      "images": [
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ]
+      ],
+      "bounds": [
+        0.86925,
+        0.75287,
+        1.90108
+      ],
+      "armatures": 0,
+      "actions": 0,
+      "geometry": "27f3537e92967d6ea5d61b544fb0b26e3b8d511724cee51e3a4164da32add1df"
+    },
+    {
+      "id": "V25-MINT-PUMPKIN-VINE-PLANT",
+      "vertices": 14642,
+      "faces": 19124,
+      "edges": 33115,
+      "small_faces": 0,
+      "uv": true,
+      "materials": 1,
+      "images": [
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ]
+      ],
+      "bounds": [
+        1.89248,
+        0.9549,
+        0.91031
+      ],
+      "armatures": 0,
+      "actions": 0,
+      "geometry": "105e34219ff13c46e484bc442469fadf5e5404305f269721b5bbe997fc3ca969"
+    },
+    {
+      "id": "V25-MINT-VANILLA-ORCHID-VINE",
+      "vertices": 17075,
+      "faces": 19874,
+      "edges": 35937,
+      "small_faces": 0,
+      "uv": true,
+      "materials": 1,
+      "images": [
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ]
+      ],
+      "bounds": [
+        1.01415,
+        1.03632,
+        1.90156
+      ],
+      "armatures": 0,
+      "actions": 0,
+      "geometry": "12f9d1e3081a4b4ec80df632915e20d5a50ab44a73b56dc81ef83f15907c9a99"
+    },
+    {
+      "id": "V25-MINT-MAGENTA-BOUGAINVILLEA-PLANT",
+      "vertices": 23379,
+      "faces": 19308,
+      "edges": 39815,
+      "small_faces": 0,
+      "uv": true,
+      "materials": 1,
+      "images": [
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ]
+      ],
+      "bounds": [
+        1.86548,
+        1.86195,
+        1.72405
+      ],
+      "armatures": 0,
+      "actions": 0,
+      "geometry": "5e4767bd1825b15cb523901e958cafc7b1b4c698189c10d88bbb9642b0139ae9"
+    },
+    {
+      "id": "V25-MINT-ALOE-VERA-PLANT",
+      "vertices": 15287,
+      "faces": 19376,
+      "edges": 33785,
+      "small_faces": 0,
+      "uv": true,
+      "materials": 1,
+      "images": [
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ]
+      ],
+      "bounds": [
+        1.89396,
+        1.85004,
+        1.80371
+      ],
+      "armatures": 0,
+      "actions": 0,
+      "geometry": "d3736ee64d432a6c5d79d82930a132c46e9433ce093020afd7a3dd7c05c82d00"
+    },
+    {
+      "id": "V25-MINT-SAGUARO-CACTUS",
+      "vertices": 15760,
+      "faces": 19490,
+      "edges": 34949,
+      "small_faces": 0,
+      "uv": true,
+      "materials": 1,
+      "images": [
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ]
+      ],
+      "bounds": [
+        0.60327,
+        0.70131,
+        1.9073
+      ],
+      "armatures": 0,
+      "actions": 0,
+      "geometry": "bc67119f8150cf9cef78ed3c8de1e85d503228e30be192cbbbe9a4509487f9a3"
+    },
+    {
+      "id": "V25-MINT-MONKEY-PUZZLE-TREE",
+      "vertices": 29182,
+      "faces": 18854,
+      "edges": 42367,
+      "small_faces": 0,
+      "uv": true,
+      "materials": 1,
+      "images": [
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ]
+      ],
+      "bounds": [
+        1.18223,
+        1.20017,
+        1.86646
+      ],
+      "armatures": 0,
+      "actions": 0,
+      "geometry": "1e7be1ec7346e579f2e285b648f499183d97929abf28b160d01b15574b2ea2d5"
+    },
+    {
+      "id": "V25-MINT-VENUS-FLYTRAP-PLANT",
+      "vertices": 16485,
+      "faces": 19310,
+      "edges": 34495,
+      "small_faces": 0,
+      "uv": true,
+      "materials": 1,
+      "images": [
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ]
+      ],
+      "bounds": [
+        1.21377,
+        1.22581,
+        1.91383
+      ],
+      "armatures": 0,
+      "actions": 0,
+      "geometry": "042001549800a96a50b136eb0c69241a54dc33767f82f1cb4d82807a7245534c"
+    },
+    {
+      "id": "V25-MINT-RAINBOW-EUCALYPTUS-TREE",
+      "vertices": 24978,
+      "faces": 18598,
+      "edges": 39595,
+      "small_faces": 0,
+      "uv": true,
+      "materials": 1,
+      "images": [
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ]
+      ],
+      "bounds": [
+        0.90123,
+        0.93044,
+        1.892
+      ],
+      "armatures": 0,
+      "actions": 0,
+      "geometry": "38c6a1ed7f439bbafd462c9b42e7bd832aa286475d5e72ed17778d2613710d1a"
+    },
+    {
+      "id": "V25-MINT-RED-FLY-AGARIC-MUSHROOM",
+      "vertices": 11576,
+      "faces": 19398,
+      "edges": 30897,
+      "small_faces": 0,
+      "uv": true,
+      "materials": 1,
+      "images": [
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ]
+      ],
+      "bounds": [
+        1.68618,
+        1.68085,
+        1.9007
+      ],
+      "armatures": 0,
+      "actions": 0,
+      "geometry": "b38a7c0dedd2270d11f24554fc026d82425d40c28b1e30330ab5f23539060d83"
+    },
+    {
+      "id": "V25-MINT-OLIVE-TREE",
+      "vertices": 16259,
+      "faces": 19658,
+      "edges": 35520,
+      "small_faces": 0,
+      "uv": true,
+      "materials": 1,
+      "images": [
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ]
+      ],
+      "bounds": [
+        1.63703,
+        1.58886,
+        1.78977
+      ],
+      "armatures": 0,
+      "actions": 0,
+      "geometry": "efeecc2409410f362c2a7d0768631a56e6760ecfecd29f0e7b1427d6175f0cb1"
+    },
+    {
+      "id": "V25-MINT-BLUE-CORNFLOWER",
+      "vertices": 15295,
+      "faces": 19700,
+      "edges": 34314,
+      "small_faces": 0,
+      "uv": true,
+      "materials": 1,
+      "images": [
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ]
+      ],
+      "bounds": [
+        0.85361,
+        1.04852,
+        1.88949
+      ],
+      "armatures": 0,
+      "actions": 0,
+      "geometry": "2ca8598e39ceef3d6693997984ae2f9f8d4ded82608ec24513ac2196af6a0da1"
+    },
+    {
+      "id": "V25-MINT-WHITE-SNOWDROP-FLOWERS",
+      "vertices": 14579,
+      "faces": 18558,
+      "edges": 32531,
+      "small_faces": 0,
+      "uv": true,
+      "materials": 1,
+      "images": [
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ]
+      ],
+      "bounds": [
+        1.35982,
+        1.12825,
+        1.90601
+      ],
+      "armatures": 0,
+      "actions": 0,
+      "geometry": "757f6b3c67082c14178ce4978612815b866068ec1c59bde56f28bada74d9d868"
+    },
+    {
+      "id": "V25-MINT-OLD-MAN-CACTUS",
+      "vertices": 14941,
+      "faces": 19800,
+      "edges": 34159,
+      "small_faces": 0,
+      "uv": true,
+      "materials": 1,
+      "images": [
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ]
+      ],
+      "bounds": [
+        0.76998,
+        0.77126,
+        1.9046
+      ],
+      "armatures": 0,
+      "actions": 0,
+      "geometry": "629625252118ead7070534cd86238f2256b644035fa1924abed86f95ab6de982"
+    },
+    {
+      "id": "V25-MINT-JAPANESE-MAPLE-TREE",
+      "vertices": 23105,
+      "faces": 18806,
+      "edges": 38596,
+      "small_faces": 0,
+      "uv": true,
+      "materials": 1,
+      "images": [
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ]
+      ],
+      "bounds": [
+        1.74732,
+        1.82374,
+        1.51061
+      ],
+      "armatures": 0,
+      "actions": 0,
+      "geometry": "1525639afe3cd11c8a19b7c03daff79fc04d554dae631b8791c37fec58ca2a94"
+    }
+  ],
+  "cache_rechecks": 18,
+  "corrupt_package_rejected": true,
+  "source_catalog_matches": 614
+}

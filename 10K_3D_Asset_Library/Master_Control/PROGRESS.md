@@ -1,55 +1,35 @@
-# Muse V24 · Batch 008
+# V25 · Batch 011
 
-**588 candidates out of 12,500 (4.70%).** 11,912 remain. No surplus. 294 Indian-focused and 294 international. Scene use is provisional. Three Indian historical characters are artistic approximations. None is a documented period reconstruction.
+624 distinct download records out of 10,000 (6.24%). 9,376 remain. The 311 Indian-focused and 313 international labels describe proposed scenes. They leave 6,689 and 2,687 respectively, subject to context review. Two generated shield studies remain searchable but are excluded. The original 750 designs are outside this inventory.
 
-Ten private repositories received the assets. Independent clones verified 1422 files including 623 primary and dependency files. Two generated shields use CC0 photographs and documented diameters from The Met. Depth and rear fittings are estimates. There are 576 Mint and 10 Poly Haven records licensed CC0. Four upper-body motion studies, 114 repair sets and two procedural costume studies and a legacy rig motion test are excluded from acquisition counts. Additional spending was ₹0.
+The V24 central checkpoint a2e4346bba927b96b56e5d88337b019bbb1e8560 contained 586 downloads and two generated studies. Batch 009 was recovered from the environments repository at a19bb93e5395f2e3c5c7ce55ee1dbbdbfa263d6a. All 20 GLBs were retrieved and rechecked. Batches 010 and 011 added 8 crop and garden candidates and 10 international plants and fungi. Two further downloads were excluded for detached fruit and near-zero faces.
 
-**No professional or live Muse approvals.** The acquisition percentage does not measure overall production readiness. The review film was decoded successfully and measured 2,700 frames at 1080 × 1920, 60 fps, 45 seconds. It is silent and uses three portrait animations with camera studies of seven other subjects.
-
-| Repository and verified revision | Count | Target | Deficit | Source MB | Tracked MB | Projected source GB |
-|---|---:|---:|---:|---:|---:|---:|
-| [historical-humans](https://github.com/oddlyloopchannelofficial-max/muse-3d-historical-humans) · [6fe35cf3](https://github.com/oddlyloopchannelofficial-max/muse-3d-historical-humans/commit/6fe35cf34ff1824448f44d70730cace2e3dfeb4e) | 28 | 1500 | 1472 | 59.40 | 79.70 | 3.18 |
-| [modern-humans](https://github.com/oddlyloopchannelofficial-max/muse-3d-modern-humans) · [391f1616](https://github.com/oddlyloopchannelofficial-max/muse-3d-modern-humans/commit/391f1616ff6ec294d9e1769b0959d96bf7a9ab59) | 52 | 1500 | 1448 | 88.53 | 100.34 | 2.55 |
-| [clothing](https://github.com/oddlyloopchannelofficial-max/muse-3d-clothing) · [af637aba](https://github.com/oddlyloopchannelofficial-max/muse-3d-clothing/commit/af637ababc22c7d5be8c2414f9a520af0b68f430) | 41 | 1200 | 1159 | 70.57 | 90.97 | 2.07 |
-| [animals](https://github.com/oddlyloopchannelofficial-max/muse-3d-animals) · [74da2422](https://github.com/oddlyloopchannelofficial-max/muse-3d-animals/commit/74da2422b47f44004c52895e4af7d6cf0448069e) | 92 | 1000 | 908 | 187.13 | 203.58 | 2.03 |
-| [birds-aquatic](https://github.com/oddlyloopchannelofficial-max/muse-3d-birds-aquatic) · [41dcd0a1](https://github.com/oddlyloopchannelofficial-max/muse-3d-birds-aquatic/commit/41dcd0a1b7e66e001bb9dbb3622a7f4ebc491700) | 98 | 800 | 702 | 179.93 | 198.78 | 1.47 |
-| [architecture](https://github.com/oddlyloopchannelofficial-max/muse-3d-architecture) · [9e5075bc](https://github.com/oddlyloopchannelofficial-max/muse-3d-architecture/commit/9e5075bcca29b879796d666b0b734ffcd442a253) | 83 | 1500 | 1417 | 241.93 | 375.70 | 4.37 |
-| [environments](https://github.com/oddlyloopchannelofficial-max/muse-3d-environments) · [7be12b99](https://github.com/oddlyloopchannelofficial-max/muse-3d-environments/commit/7be12b99ef70232032a5f70147f9406925a2aa2f) | 31 | 1500 | 1469 | 89.50 | 133.52 | 4.33 |
-| [vehicles-machinery](https://github.com/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery) · [3f16dc86](https://github.com/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/commit/3f16dc86b1b977274007f334c10bc339196dd160) | 55 | 1200 | 1145 | 118.05 | 154.38 | 2.58 |
-| [objects](https://github.com/oddlyloopchannelofficial-max/muse-3d-objects) · [e822ae52](https://github.com/oddlyloopchannelofficial-max/muse-3d-objects/commit/e822ae52c2d0fa21fc0a1c6fa88afb4743de6bf9) | 104 | 1500 | 1396 | 196.07 | 222.29 | 2.83 |
-| [materials](https://github.com/oddlyloopchannelofficial-max/muse-3d-materials) · [3057cd6f](https://github.com/oddlyloopchannelofficial-max/muse-3d-materials/commit/3057cd6f7a894acaf9c90cd65fdad25691ce1fde) | 4 | 800 | 796 | 12.83 | 13.14 | 2.57 |
-
-Tracked files sum to 1,572,397,333 bytes including 1,243,929,897 bytes of primary bundles. These are logical file sizes. GitHub size reporting may lag. Compressed history and billable usage are separate from logical file sizes. See [receipts](Verified) and [full SHAs](REPOSITORY_REGISTRY.json).
-
-At the current category means, source payloads alone project to 27.98 GB. Architecture and environments exceed 4 GB each at target. Reassess at 3 GB per repository. The 40 GB aggregate is a planning ceiling. [GitHub limits](https://docs.github.com/en/repositories/creating-and-managing-repositories/repository-limits) do not establish a storage entitlement. No paid LFS or compute was enabled.
-
-## A–Z audit
-
-| Gate | Evidence and outstanding work |
+| Check | Result |
 |---|---|
-| A Acquisition | 586 acquisitions plus 2 generated studies. Original 750 excluded. |
-| B Integrity | 623 source bundle files and all release files verified. |
-| C Culture | No confirmed period reconstruction. No era assigned from dress alone. |
-| D Duplicates | 588 distinct hashes, 581 distinct normalized vertex sets. 172,578 preview comparisons. Multi-view equivalence pending. |
-| E Environments | 31 candidates. Scene-scale review pending. |
-| F Organization | Ten private repositories verified. |
-| G Geometry | 351 zero-area triangles removed in 114 separate copies. Blender reimport passed. Topology and silhouette QA pending. |
-| H Anatomy | Portrait deformation tested. Full anatomy pending. |
-| I Integration | 581 mesh records searched and loaded offline. No live Muse test. |
-| J Joints | Four three-bone studies and one legacy 20-bone motion test. No full-body approval. |
-| K Keyframes | Portrait checks cover 241 samples per study. Zero measured foot drift. Highest relative edge strain 7.14%. |
-| L Licensing | CC0 evidence retained. Other rights and source accuracy require review. |
-| M Materials | 12 offline Studio renders. Image loading checked. Physical fidelity pending. |
-| N Naming | Unique stable IDs preserved. |
-| O Optimization | 111 compact copies tested. See [development review](DEVELOPMENT_008.md). LOD pending. |
-| P Production | No approvals. |
-| Q Quality evidence | Diagnostic previews, offline renders, motion checks and review reel. |
-| R Remote | Fresh category clones, pinned commits and checksums. |
-| S Scale | Bounding boxes checked. Physical measurements pending. |
-| T Texture | Repaired three external glTF image path sets. Studio UV orientation corrected for diagnostic renders. |
-| U Usability | Sampled private downloads and cache rechecks in all ten categories. |
-| V Visual consistency | Additional scene lighting and multi-angle tests needed. |
-| W Workflow | Recovery code and checkpoints saved. No unattended continuation active. |
-| X Cross-repository | On-demand GitHub retrieval tested. Live scene assembly pending. |
-| Y Yield | Review reel meets technical format. Final cinematic demonstrations incomplete. |
-| Z Cost | ₹0 additional expenditure. |
+| Candidate acquisition and remote storage | 624/10,000 each (6.24%) |
+| Source license | 614 Mint catalog matches and 10 Poly Haven records, CC0 |
+| Basic checks | 624/624 including prior reports |
+| Full validation, production approval, live Muse | 0 confirmed each |
+| Integrity | 659 primary and dependency files. 643 manifest matches including two studies, plus 18 packed originals |
+| Source payload excluding studies | 1,327,363,157 bytes |
+| Spend | ₹0 |
+
+All 38 recovered and new GLBs have distinct normalized geometry against the saved set. One-view review cannot exclude all visual duplicates. 119 acquired originals have small faces. Keep repairs separate. Physical scale, cultivar, regional accuracy and suitability for production remain open. Mint models are AI approximations. Powered by Poly Haven.
+
+## Retrieval and storage
+
+Use Master_Control/muse.py with the master index. Run from Master_Control with authenticated read access to the private repositories.
+
+```sh
+python3 muse.py "wheat"
+blender -b --factory-startup --python-exit-code 1 -P muse.py -- --id V25-MINT-WHEAT-BUNDLE --cache /tmp/muse25 --load
+python3 test_packages.py /path/to/category-checkouts /tmp/muse25-test
+```
+
+The root index lists logical paths and pinned file URLs. For packed files use files[].package.retrieval_url. The importer checks the archive and original hashes and bounds expansion. The pilot at 35538d913dd76bcfb796f284c32b4eacaec39c78 reproduced the original water lily exactly. New GLBs shrank from 41,203,472 to 34,853,879 bytes with gzip. The downloaded archives passed two local retrievals, a negative corruption test and Blender 4.3.2 reimport. Readback used authenticated GitHub access and local checkout mode. The live Muse service was unavailable.
+
+The existing private category repositories support this incremental project workload. Use on-demand caching. Avoid bulk distribution or quota splitting. The former 1 GB stop was a recommendation. [GitHub limits](https://docs.github.com/en/repositories/creating-and-managing-repositories/repository-limits) recommend 10 GB on disk and enforce 2 GB per push and 100 MB per object. [Acceptable use](https://docs.github.com/en/site-policy/acceptable-use-policies/github-acceptable-use-policies) still applies. No guaranteed free capacity or bandwidth was established. A 21,271,845,465 byte raw projection exceeds an unused [Free LFS allowance](https://docs.github.com/en/billing/concepts/product-billing/git-lfs) by 10,534,427,225 bytes and [R2 Standard](https://developers.cloudflare.com/r2/pricing/) by 11,271,845,465 bytes over a full month. LFS includes 10 GiB bandwidth and 10 GiB storage on Free. R2 offers 10 GB-month, 1 million Class A and 10 million Class B requests with free direct egress. Overage charges are possible. Neither service was activated. Actual account headroom and future sizes are unknown.
+
+## Resume
+
+Batch 012 should prioritize documented Indian subjects. Check resume_checkpoint.json and Master_Control/V25_VERIFICATION.json before writing. The central index supersedes the V24 category listings for packed assets. Older tools, catalog views and capacity reports reflect earlier releases. Compare current remote heads against the checkpoint. Never treat the water lily delivery test as another asset.
