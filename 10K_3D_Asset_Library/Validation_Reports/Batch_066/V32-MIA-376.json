@@ -1,0 +1,61 @@
+{
+  "sha256": "e7c175b432477eff70e59fd6eada1c608b8486755cc84181812337479d51a56e",
+  "bytes": 10887152,
+  "vertices": 36458,
+  "faces": 64000,
+  "edges": 100280,
+  "small_faces": 0,
+  "uv": true,
+  "materials": 1,
+  "images": [
+    {
+      "name": "Image_0",
+      "size": [
+        4096,
+        4096
+      ],
+      "loaded": true,
+      "packed": true
+    },
+    {
+      "name": "Image_1",
+      "size": [
+        4096,
+        4096
+      ],
+      "loaded": true,
+      "packed": true
+    },
+    {
+      "name": "Image_2",
+      "size": [
+        4096,
+        4096
+      ],
+      "loaded": true,
+      "packed": true
+    }
+  ],
+  "bounds": [
+    0.5066890716552734,
+    0.3054656982421875,
+    0.7338962554931641
+  ],
+  "geometry": "0c381196a2e7c769aa000ae1bec5473f866b64c22aab330cec73b8c67994aec7",
+  "finite_vertices": true,
+  "armatures": 0,
+  "actions": 0,
+  "blender": "4.3.2",
+  "exact_duplicate_matches": 0,
+  "normalized_geometry_matches": 0,
+  "geometry_reference_count": 1375,
+  "non_geometry_reference_count": 7,
+  "texture_check": "3 packed 4096x4096 images decoded; UV present.",
+  "visual_review": "Single textured render screened; statue recognizable.",
+  "scale_status": "Museum height 0.7112m; import height 0.7339m, discrepancy requires review.",
+  "topology_status": "Basic triangle integrity pass; production topology review pending",
+  "rig_animation_status": "Static sculpture; none",
+  "remote_verification": "All five parts independently retrieved at pinned commit via base64; exact bytes matched each local part; concatenated SHA-256 and decompressed original SHA-256 matched.",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING"
+}

@@ -45393,5 +45393,77 @@
     "muse_compatibility_status": "PENDING",
     "context": "Documented 18th-century Karnataka, South India household architectural lintel, museum photogrammetric scan. Original museum source identifies Indian provenance. Physical scale and suitability for production remain under review.",
     "regional_reference": "https://collections.artsmia.org/art/4169/door-lintel-depicting-the-marriage-of-shiva-and-parvati-india"
+  },
+  {
+    "asset_id": "V32-MIA-376",
+    "asset_name": "Shiva Nataraja (Lord of the Dance), after conservation",
+    "classification": "Indian",
+    "category": "objects",
+    "batch": 66,
+    "original_source_url": "https://sketchfab.com/3d-models/shiva-nataraja-after-conservation-c-1100-ce-5bc151d954f74b238079726bf2205c23",
+    "original_creator": "Minneapolis Institute of Art",
+    "license": "CC0-1.0",
+    "license_evidence": "https://sketchfab.com/3d-models/shiva-nataraja-after-conservation-c-1100-ce-5bc151d954f74b238079726bf2205c23",
+    "primary_repository_path": "Assets/Indian/V32-MIA-376.glb",
+    "repository": "muse-3d-objects",
+    "revision": "022088a67650a68f075633d0be2fb877daed0b98",
+    "files": [
+      {
+        "path": "Assets/Indian/V32-MIA-376.glb",
+        "bytes": 10887152,
+        "sha256": "e7c175b432477eff70e59fd6eada1c608b8486755cc84181812337479d51a56e",
+        "package": {
+          "path": "Delivery/V32/V32-MIA-376.glb.gz",
+          "format": "gzip-multipart-v1",
+          "sha256": "cb22bbaf607920aba3ea2507ef3be533295319146e395137839808501d6f15df",
+          "bytes": 10129485,
+          "parts": [
+            {
+              "path": "Delivery/V32/V32-MIA-376.glb.gz.part000",
+              "git_blob": "ac01e1eeb61477474130e4b8d80e1cc7c2e99b99",
+              "bytes": 2400000,
+              "sha256": "5edb6f9af14e5440dd78b0ddada191c363e35170f4d959c8fd1bf14d3f1dd905",
+              "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/ac01e1eeb61477474130e4b8d80e1cc7c2e99b99"
+            },
+            {
+              "path": "Delivery/V32/V32-MIA-376.glb.gz.part001",
+              "git_blob": "62f1ab169f5b8fa219aa3aa9cc2ae6c101f23496",
+              "bytes": 2400000,
+              "sha256": "bd6c01c4026e2d1c2dadb2338ef5080fe8dd029570dd4198a09c69b2e3f53608",
+              "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/62f1ab169f5b8fa219aa3aa9cc2ae6c101f23496"
+            },
+            {
+              "path": "Delivery/V32/V32-MIA-376.glb.gz.part002",
+              "git_blob": "ec1d22d634b730ce592c4df0bcc5a831a4c7fbd9",
+              "bytes": 2400000,
+              "sha256": "6bcc1ed4d7141efd52939ae540021e2a22e63f79f390d3259c8afddc716c0ac4",
+              "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/ec1d22d634b730ce592c4df0bcc5a831a4c7fbd9"
+            },
+            {
+              "path": "Delivery/V32/V32-MIA-376.glb.gz.part003",
+              "git_blob": "4985e48b3222aa92caf86086820ecf0261d51b55",
+              "bytes": 2400000,
+              "sha256": "d04c9656cb88e1c05f01d91abb5ce267808429fac566998e5c0ec2d35143c222",
+              "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/4985e48b3222aa92caf86086820ecf0261d51b55"
+            },
+            {
+              "path": "Delivery/V32/V32-MIA-376.glb.gz.part004",
+              "git_blob": "76ece89695e4e0588623550921c4efc92f831523",
+              "bytes": 529485,
+              "sha256": "225d64a50004d7383e40df8666e79166e84e451f0cab338deb707082b5800c82",
+              "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/76ece89695e4e0588623550921c4efc92f831523"
+            }
+          ]
+        }
+      }
+    ],
+    "sha256": "e7c175b432477eff70e59fd6eada1c608b8486755cc84181812337479d51a56e",
+    "preview_path": "https://github.com/oddlyloopchannelofficial-max/3d_animation/blob/v21-10k-real-acquisition/10K_3D_Asset_Library/Master_Control/Previews/V32-MIA-376.jpg",
+    "github_verification_status": "PINNED",
+    "validation": "Master_Control/QUALITY_TRACKER.json#V32-MIA-376",
+    "production_approval_status": "PENDING",
+    "muse_compatibility_status": "PENDING",
+    "context": "MIA accession 29.2, bronze sculpture from India, circa 1100; after-conservation scan. Museum open metadata identifies country India. Prior Cleveland Nataraja is a separate accession, and geometry fingerprints differ. Imported height about 0.734 m versus museum listed 0.7112 m; physical scale requires review.",
+    "regional_reference": "https://raw.githubusercontent.com/artsmia/collection/main/objects/0/376.json"
   }
 ]

@@ -38,16 +38,31 @@ def resolve(a,args):
   if src:b=src.read_bytes()
   elif 'package' in f:
    pkg=f['package']
-   if not re.fullmatch(r'Delivery/V25/[A-Z0-9-]+\.(?:glb|stl)\.gz',pkg['path']):raise ValueError('Package path')
-   local=args.categories/a['repo']/pkg['path'] if args.categories else None
-   if local and local.is_file():packed=local.read_bytes()
-   else:
-    blob=pkg['git_blob']
+   def read_blob(entry):
+    blob=entry['git_blob']
     if not re.fullmatch('[0-9a-f]{40}',blob):raise ValueError('Blob')
-    url='repos/oddlyloopchannelofficial-max/'+a['repo']+'/git/blobs/'+blob
-    data=json.loads(subprocess.check_output(['gh','api',url],timeout=90))
-    if data['sha']!=blob or data['encoding']!='base64':raise ValueError('Blob response')
-    packed=base64.b64decode(data['content'])
+    local=args.categories/a['repo']/entry['path'] if args.categories else None
+    if local and local.is_file():data_bytes=local.read_bytes()
+    else:
+     url='repos/oddlyloopchannelofficial-max/'+a['repo']+'/git/blobs/'+blob
+     data=json.loads(subprocess.check_output(['gh','api',url],timeout=90))
+     if data['sha']!=blob or data['encoding']!='base64':raise ValueError('Blob response')
+     data_bytes=base64.b64decode(data['content'],validate=False)
+    if len(data_bytes)!=entry['bytes'] or hashlib.sha256(data_bytes).hexdigest()!=entry['sha256']:raise ValueError('Corrupt package part')
+    return data_bytes
+   if pkg.get('parts'):
+    if not re.fullmatch(r'Delivery/V32/[A-Z0-9-]+\.(?:glb|stl)\.gz',pkg['path']):raise ValueError('Multipart package path')
+    if len(pkg['parts'])>1000:raise ValueError('Too many parts')
+    packed_buffer=io.BytesIO()
+    for i,part in enumerate(pkg['parts']):
+     if part['path']!=pkg['path']+f'.part{i:03d}':raise ValueError('Multipart order or path')
+     packed_buffer.write(read_blob(part))
+     if packed_buffer.tell()>pkg['bytes']:raise ValueError('Multipart length exceeded')
+    packed=packed_buffer.getvalue()
+    if len(packed)!=pkg['bytes']:raise ValueError('Multipart length')
+   else:
+    if not re.fullmatch(r'Delivery/V25/[A-Z0-9-]+\.(?:glb|stl)\.gz',pkg['path']):raise ValueError('Package path')
+    packed=read_blob(pkg)
    if hashlib.sha256(packed).hexdigest()!=pkg['sha256']:raise ValueError('Corrupt package')
    with gzip.GzipFile(fileobj=io.BytesIO(packed)) as stream:b=stream.read(f['bytes']+1)
    if len(b)!=f['bytes']:raise ValueError('Invalid expanded length')

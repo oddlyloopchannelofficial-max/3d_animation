@@ -1,0 +1,64 @@
+{
+  "asset_id": "V32-MIA-376",
+  "name": "Shiva Nataraja (Lord of the Dance), after conservation",
+  "creator": "Minneapolis Institute of Art",
+  "source": "https://sketchfab.com/3d-models/shiva-nataraja-after-conservation-c-1100-ce-5bc151d954f74b238079726bf2205c23",
+  "museum_record": "https://collections.artsmia.org/art/376/shiva-nataraja-india",
+  "museum_metadata": "https://raw.githubusercontent.com/artsmia/collection/main/objects/0/376.json",
+  "museum_accession": "29.2",
+  "acquisition_mirror": "https://www.artheonmuseum.org/artwork/shiva-nataraja-after-conservation-c-1100-ce-5bc151",
+  "download": "https://images.artheonmuseum.org/ugc/sketchfab/5bc151d954f74b238079726bf2205c23.glb",
+  "license": "CC0-1.0",
+  "license_evidence": "https://sketchfab.com/3d-models/shiva-nataraja-after-conservation-c-1100-ce-5bc151d954f74b238079726bf2205c23",
+  "license_legalcode": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "classification": "Indian",
+  "classification_basis": "MIA accession 29.2, bronze sculpture from India, circa 1100; after-conservation scan. Museum open metadata identifies country India. Prior Cleveland Nataraja is a separate accession, and geometry fingerprints differ. Imported height about 0.734 m versus museum listed 0.7112 m; physical scale requires review.",
+  "sha256": "e7c175b432477eff70e59fd6eada1c608b8486755cc84181812337479d51a56e",
+  "bytes": 10887152,
+  "geometry_fingerprint": "0c381196a2e7c769aa000ae1bec5473f866b64c22aab330cec73b8c67994aec7",
+  "package": {
+    "path": "Delivery/V32/V32-MIA-376.glb.gz",
+    "format": "gzip-multipart-v1",
+    "sha256": "cb22bbaf607920aba3ea2507ef3be533295319146e395137839808501d6f15df",
+    "bytes": 10129485,
+    "parts": [
+      {
+        "path": "Delivery/V32/V32-MIA-376.glb.gz.part000",
+        "git_blob": "ac01e1eeb61477474130e4b8d80e1cc7c2e99b99",
+        "bytes": 2400000,
+        "sha256": "5edb6f9af14e5440dd78b0ddada191c363e35170f4d959c8fd1bf14d3f1dd905",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/ac01e1eeb61477474130e4b8d80e1cc7c2e99b99"
+      },
+      {
+        "path": "Delivery/V32/V32-MIA-376.glb.gz.part001",
+        "git_blob": "62f1ab169f5b8fa219aa3aa9cc2ae6c101f23496",
+        "bytes": 2400000,
+        "sha256": "bd6c01c4026e2d1c2dadb2338ef5080fe8dd029570dd4198a09c69b2e3f53608",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/62f1ab169f5b8fa219aa3aa9cc2ae6c101f23496"
+      },
+      {
+        "path": "Delivery/V32/V32-MIA-376.glb.gz.part002",
+        "git_blob": "ec1d22d634b730ce592c4df0bcc5a831a4c7fbd9",
+        "bytes": 2400000,
+        "sha256": "6bcc1ed4d7141efd52939ae540021e2a22e63f79f390d3259c8afddc716c0ac4",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/ec1d22d634b730ce592c4df0bcc5a831a4c7fbd9"
+      },
+      {
+        "path": "Delivery/V32/V32-MIA-376.glb.gz.part003",
+        "git_blob": "4985e48b3222aa92caf86086820ecf0261d51b55",
+        "bytes": 2400000,
+        "sha256": "d04c9656cb88e1c05f01d91abb5ce267808429fac566998e5c0ec2d35143c222",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/4985e48b3222aa92caf86086820ecf0261d51b55"
+      },
+      {
+        "path": "Delivery/V32/V32-MIA-376.glb.gz.part004",
+        "git_blob": "76ece89695e4e0588623550921c4efc92f831523",
+        "bytes": 529485,
+        "sha256": "225d64a50004d7383e40df8666e79166e84e451f0cab338deb707082b5800c82",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/76ece89695e4e0588623550921c4efc92f831523"
+      }
+    ]
+  },
+  "remote_commit": "022088a67650a68f075633d0be2fb877daed0b98",
+  "remote_verified": true
+}

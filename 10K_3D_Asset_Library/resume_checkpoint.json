@@ -2,7 +2,7 @@
   "version": 32,
   "repository": "oddlyloopchannelofficial-max/3d_animation",
   "branch": "v21-10k-real-acquisition",
-  "verified_prior_master": "1687f099ad286fceae8d398b7856d1e2dadee786",
+  "verified_prior_master": "eba233616882eaad29242e35bdfd8556a7e7d7da",
   "commits": {
     "muse-3d-historical-humans": "6fe35cf34ff1824448f44d70730cace2e3dfeb4e",
     "muse-3d-modern-humans": "815bf37ba64e16ce6e59e3d8757752961464eeb5",
@@ -12,112 +12,45 @@
     "muse-3d-architecture": "a97c8a06b2e53485d3a86055b279431201192d0a",
     "muse-3d-environments": "6497aadbc21c5d61a982ce8af490733825d07672",
     "muse-3d-vehicles-machinery": "62ac0668f2eb533648a50d1748dc25426dc95a82",
-    "muse-3d-objects": "3c99e2a8bbfa65989ead12f2129629d10bfaaf5e",
+    "muse-3d-objects": "022088a67650a68f075633d0be2fb877daed0b98",
     "muse-3d-materials": "3057cd6f7a894acaf9c90cd65fdad25691ce1fde"
   },
-  "latest_verified_commit_sha": "a97c8a06b2e53485d3a86055b279431201192d0a",
-  "latest_verified_commit_repository": "muse-3d-architecture",
-  "completed_batch": 65,
-  "unfinished_batch": 66,
-  "next_batch": 66,
+  "latest_verified_commit_sha": "022088a67650a68f075633d0be2fb877daed0b98",
+  "latest_verified_commit_repository": "muse-3d-objects",
+  "completed_batch": 66,
+  "unfinished_batch": 67,
+  "next_batch": 67,
   "total_target": 10000,
-  "actual_downloaded": 1380,
-  "remaining": 8620,
-  "Indian": 496,
+  "actual_downloaded": 1381,
+  "remaining": 8619,
+  "Indian": 497,
   "International": 884,
-  "region_basis": "495 legacy provisional scene-focus records plus one new museum-authenticated Indian lintel; international remains 884.",
-  "remaining_Indian": 6504,
+  "region_basis": "495 legacy provisional scene-focus records plus two new museum-authenticated Indian scans; international remains 884.",
+  "remaining_Indian": 6503,
   "remaining_International": 2116,
-  "catalog_count": 1382,
+  "catalog_count": 1383,
   "generated_counted": 0,
   "generated_shields_excluded": 2,
-  "license_records": 1380,
-  "basic_checks": 1380,
+  "license_records": 1381,
+  "basic_checks": 1381,
   "full_validation": 0,
-  "github_stored_verified": 1380,
-  "source_files": 1415,
+  "github_stored_verified": 1381,
+  "source_files": 1416,
   "production_approved": 0,
   "Muse_compatible": 0,
   "additional_expenditure_INR": 0,
   "background_job": false,
-  "total_asset_bytes": 3404823597,
+  "total_asset_bytes": 3415710749,
   "blockers": [
     "Full capacity not guaranteed",
     "Verify botanical identity, cultural context, physical scale, topology and multiview duplicates",
     "No connected Muse runtime"
   ],
-  "next": "Batch 066 remains unfinished. Independently retrieve and verify pending MIA-376 package; then finish next microbatch. Preserve existing histories and verify all category heads.",
+  "next": "Batch 067. Inspect master and all ten category heads, verify provenance and CC0/compatible reuse of new museum scans, and use bounded acquisition and multipart package retrieval where required.",
   "batch_012_held": 2,
   "review_report": "Master_Control/Review_012/results.json",
-  "pending_uploads": [
-    {
-      "asset_id": "V32-MIA-376",
-      "source": "https://sketchfab.com/3d-models/shiva-nataraja-after-conservation-c-1100-ce-5bc151d954f74b238079726bf2205c23",
-      "download": "https://images.artheonmuseum.org/ugc/sketchfab/5bc151d954f74b238079726bf2205c23.glb",
-      "creator": "Minneapolis Institute of Art",
-      "license": "CC0-1.0",
-      "repo": "muse-3d-objects",
-      "unreferenced_commit": "f1b84801a3b70f90d2ed0e6f76a513b4f3ba432c",
-      "base_commit": "3c99e2a8bbfa65989ead12f2129629d10bfaaf5e",
-      "blob": "d8bc890db993d880e7510a3c66603322f2e7cdfa",
-      "path": "Delivery/V25/V32-MIA-376.glb.gz",
-      "sha256": "e7c175b432477eff70e59fd6eada1c608b8486755cc84181812337479d51a56e",
-      "packed_sha256": "cb22bbaf607920aba3ea2507ef3be533295319146e395137839808501d6f15df",
-      "original_bytes": 10887152,
-      "packed_bytes": 10129485,
-      "validation": {
-        "sha256": "e7c175b432477eff70e59fd6eada1c608b8486755cc84181812337479d51a56e",
-        "bytes": 10887152,
-        "vertices": 36458,
-        "faces": 64000,
-        "edges": 100280,
-        "small_faces": 0,
-        "uv": true,
-        "materials": 1,
-        "images": [
-          {
-            "name": "Image_0",
-            "size": [
-              4096,
-              4096
-            ],
-            "loaded": true,
-            "packed": true
-          },
-          {
-            "name": "Image_1",
-            "size": [
-              4096,
-              4096
-            ],
-            "loaded": true,
-            "packed": true
-          },
-          {
-            "name": "Image_2",
-            "size": [
-              4096,
-              4096
-            ],
-            "loaded": true,
-            "packed": true
-          }
-        ],
-        "bounds": [
-          0.5066890716552734,
-          0.3054656982421875,
-          0.7338962554931641
-        ],
-        "geometry": "0c381196a2e7c769aa000ae1bec5473f866b64c22aab330cec73b8c67994aec7",
-        "finite_vertices": true,
-        "armatures": 0,
-        "actions": 0,
-        "blender": "4.3.2"
-      },
-      "status": "Remote commit object created; independent retrieval failed with transport closed; not counted and branch not advanced. Local original and package retained. Retry retrieval or verified lossless multipart retrieval before counting."
-    }
-  ],
-  "batch_receipt": "Master_Control/V32_066a.json",
+  "pending_uploads": [],
+  "batch_receipt": "Master_Control/V32_066b.json",
   "rejected_candidates": [
     "399504",
     "399505",
@@ -177,7 +110,8 @@
     "Master_Control/V31_062.json": "3dfbb1ed9e34b2260cd40f8bba4210ddb0570de5",
     "Master_Control/V31_063.json": "c6e2864a20bf5a8a26bcc65fb0c4249d49bd2858",
     "Master_Control/V31_064.json": "adf4ce254fac8ceca3a893f73bf5c2ae9cd31a1f",
-    "Master_Control/V31_065.json": "b4fc1756fdfd3e3728ded4655ed534394c386505"
+    "Master_Control/V31_065.json": "b4fc1756fdfd3e3728ded4655ed534394c386505",
+    "Master_Control/V32_066a.json": "eba233616882eaad29242e35bdfd8556a7e7d7da"
   },
   "review_pending": [
     "97713",
@@ -606,7 +540,7 @@
     "recommended_repo_GB": 10,
     "objects_tracked_bytes": 1357943806,
     "muse-3d-environments_tracked_bytes": 303096111,
-    "muse-3d-objects_tracked_bytes": 1759424760,
+    "muse-3d-objects_tracked_bytes": 1769554245,
     "muse-3d-birds-aquatic_tracked_bytes": 242600873,
     "muse-3d-animals_tracked_bytes": 251055918,
     "muse-3d-vehicles-machinery_tracked_bytes": 227331684,

@@ -1,7 +1,7 @@
-# V32 · Batch 066a
+# V32 · Batch 066 complete
 
-1,380 of 10,000 downloaded and independently remotely verified. 8,620 remaining. Indian focus 496 of 7,000 (495 prior provisional; one new documented Indian museum scan), international 884 of 3,000. Two generated studies excluded.
+1,381 of 10,000 downloaded and independently remotely verified. 8,619 remaining. Indian focus 497 of 7,000 (495 legacy provisional plus two museum-authenticated Indian scans), international 884 of 3,000. Two generated studies excluded.
 
-New verified asset: Minneapolis Institute of Art CC0 photogrammetric scan of an 18th-century Karnataka door lintel. Blender import, geometry, texture checks and front/back preview completed; physical scale and production/Muse approval pending. One other museum scan has remote blob and commit object but independent retrieval failed; not counted. Batch 066 remains unfinished. See [receipt](V32_066a.json).
+New CC0 museum assets: an 18th-century Karnataka door lintel and the circa 1100 Indian bronze Nataraja (MIA accession 29.2). Blender geometry and textures checked; visual previews reviewed. Larger Nataraja original gzip stored as five lossless, independently byte-verified parts; newly supported by retrieval code. Scale and production/Muse approval pending. See [066a receipt](V32_066a.json) and [066b receipt](V32_066b.json).
 
-Full validation 0, production approved 0, Muse compatibility 0. Additional spend ₹0. Original 750 asset library untouched.
+Next batch 067. Pending uploads 0. Full validation 0, production approved 0, actual Muse compatibility 0. Additional spend ₹0. Original 750 asset library untouched.
