@@ -1,0 +1,119 @@
+{
+  "staging": {
+    "available": 3521843200,
+    "peak_estimate": 156907424,
+    "original_sizes": {
+      "bricklayer-character": 1623864,
+      "bus-driver-character": 1282356,
+      "female-electrician": 1399436,
+      "female-mechanic": 1382020,
+      "engineer-in-hard-hat": 1342840
+    }
+  },
+  "candidate_review": {
+    "scene": "International occupations",
+    "omit": [],
+    "refs": []
+  },
+  "catalog": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/catalog.json",
+  "catalog_sha256": "45e4af15bede7713cbb137a92f662bd89a8cd03af2746068dcaafd7abe909a55",
+  "license_sha256": "c4153609b71ed09ed2d813b7d842375f86e5e3b9644f03d63b91f837d401fa2c",
+  "previous_master": "c908ffdd21524478dd6aea0579494e6e2d89a717",
+  "receipts": [
+    {
+      "sha": "815bf37ba64e16ce6e59e3d8757752961464eeb5",
+      "repo": "oddlyloopchannelofficial-max/muse-3d-modern-humans",
+      "entries": [
+        {
+          "path": "Delivery/V25/V31-MINT-BRICKLAYER-CHARACTER.glb.gz",
+          "sha": "6eb946c3618e70fd245683c1c027232be139c703",
+          "verified": true,
+          "source": "https://mint.gg/free-3d-models/bricklayer-character",
+          "license": "CC0-1.0",
+          "evidence": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/README.md#license",
+          "packed_sha256": "3c5dd836fe9fa04704badadd59171954358cdc63226b807965165ad4f8e5ee23",
+          "slug": "bricklayer-character",
+          "sha256": "716cca71438bb76b68392416c2151d0ee337e86a805e4c562427137efce9c5bc",
+          "ref": null,
+          "url": "https://mint.gg/free-3d-models/bricklayer-character",
+          "download": "https://cdn.mint.gg/owned-artifacts/73a9afe98ed18ec629a5618fcf3c0a3586268097bc4f642dff6aa03e8e4c1a7a",
+          "name": "Bricklayer Character",
+          "geometry": "9641be0f11bc687f892687682ddb8f0c07bd13f8665f7b42e3bc8bafac3edfbc",
+          "scene": "International occupations"
+        },
+        {
+          "path": "Delivery/V25/V31-MINT-BUS-DRIVER-CHARACTER.glb.gz",
+          "sha": "dc57efb898733673b48597c562827dcc8c8c6499",
+          "verified": true,
+          "source": "https://mint.gg/free-3d-models/bus-driver-character",
+          "license": "CC0-1.0",
+          "evidence": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/README.md#license",
+          "packed_sha256": "1dca2a839af7cdc47bdd2e8690efdcd33dbf10e78f1fa4d3ac55fb349ad47943",
+          "slug": "bus-driver-character",
+          "sha256": "2870dda802dab99c489bb89dfb2072aa43ae14512822d39ee1353f0e875d48d8",
+          "ref": null,
+          "url": "https://mint.gg/free-3d-models/bus-driver-character",
+          "download": "https://cdn.mint.gg/owned-artifacts/85e56a61892f83236879d6a7f4ae7987fc717bde3c36ede7c6796bb03d358536",
+          "name": "Bus Driver Character",
+          "geometry": "bdc9acb490efc9b92e0705a1e5c5846fef7c4065899f6162eab3a809dfc7518c",
+          "scene": "International occupations"
+        },
+        {
+          "path": "Delivery/V25/V31-MINT-ENGINEER-IN-HARD-HAT.glb.gz",
+          "sha": "f0c3dd4a8b390aedc5db4297e6ccc0f85ad2f419",
+          "verified": true,
+          "source": "https://mint.gg/free-3d-models/engineer-in-hard-hat",
+          "license": "CC0-1.0",
+          "evidence": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/README.md#license",
+          "packed_sha256": "6a8d7955715c2f61fad85525ca3de7478979dc31f022135d4f7599d455c417cf",
+          "slug": "engineer-in-hard-hat",
+          "sha256": "eeaf9b408569581258a779d66a6b0b0ee23de15711dbaa70ab5b78384a7821b9",
+          "ref": null,
+          "url": "https://mint.gg/free-3d-models/engineer-in-hard-hat",
+          "download": "https://cdn.mint.gg/owned-artifacts/794faf962583ee04ce7dea08ddb19368c25ea0004d1ac45b61e10698b1b1b6e6",
+          "name": "Engineer in Hard Hat",
+          "geometry": "5d4c24c0f3824dafe20f37953fe1169e970ec87556036fc96b2b71918456a508",
+          "scene": "International occupations"
+        },
+        {
+          "path": "Delivery/V25/V31-MINT-FEMALE-ELECTRICIAN.glb.gz",
+          "sha": "150c537dcf7903a595a76f71420c12ae106271ce",
+          "verified": true,
+          "source": "https://mint.gg/free-3d-models/female-electrician",
+          "license": "CC0-1.0",
+          "evidence": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/README.md#license",
+          "packed_sha256": "bdc4453d9418ca860ad53fb2b9a9a4b6d3a7253d11a31ad5dea667f50bfa3953",
+          "slug": "female-electrician",
+          "sha256": "6ca0e545ce866413eeaa2115cadc5aee5467f0ae1c8e397386564a3576bd2474",
+          "ref": null,
+          "url": "https://mint.gg/free-3d-models/female-electrician",
+          "download": "https://cdn.mint.gg/owned-artifacts/32232ff7f4724b129eba2f1ad79118c70203a1cac20e12f6dce555d676dac05d",
+          "name": "Female Electrician",
+          "geometry": "c105ffe2963f3f7d1bd7e5a32decd63f5ec0251ef592fafb14c8ae0d444fc343",
+          "scene": "International occupations"
+        },
+        {
+          "path": "Delivery/V25/V31-MINT-FEMALE-MECHANIC.glb.gz",
+          "sha": "79bc289a0514b0f9a92176d306c69a86b8e04ca8",
+          "verified": true,
+          "source": "https://mint.gg/free-3d-models/female-mechanic",
+          "license": "CC0-1.0",
+          "evidence": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/README.md#license",
+          "packed_sha256": "db21eef3f97c3e42fffb8b2486f1923c1a96c610dcc835622434a60a44c9eec0",
+          "slug": "female-mechanic",
+          "sha256": "f54e595b6bc2e8f6f1f077ff11f3bf10bbd3d81e2e2a0802848e0b56371c1e95",
+          "ref": null,
+          "url": "https://mint.gg/free-3d-models/female-mechanic",
+          "download": "https://cdn.mint.gg/owned-artifacts/35af4b80a9ecba0acbd7af9deda4f20486b9558d2639273c69dd95d68b9d9014",
+          "name": "Female Mechanic",
+          "geometry": "06346b38b21f2b7a06a6f2c6f6fb0701c08b1018f90b1839ed7f71808f2cd8aa",
+          "scene": "International occupations"
+        }
+      ]
+    }
+  ],
+  "original_bytes": 7030516,
+  "packed_bytes": 5484567,
+  "excluded": {},
+  "verification": "Remote Git checkout, blob ID, gzip CRC and catalog byte count and original SHA256, normalized vertices compared against available fingerprints. Blender mesh and image checks. Single view screened."
+}
