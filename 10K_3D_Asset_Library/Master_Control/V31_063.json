@@ -1,0 +1,110 @@
+{
+  "staging": {
+    "available": 3441397760,
+    "peak_estimate": 200453824,
+    "original_sizes": {
+      "solar-panel": 2076700,
+      "stone-garden-bench": 4043180,
+      "red-fire-hydrant": 2507116,
+      "metal-bus-stop-shelter": 1607636,
+      "electrical-transformer-model": 2239184
+    }
+  },
+  "candidate_review": {
+    "scene": "International street furniture and utilities",
+    "omit": [],
+    "refs": []
+  },
+  "catalog": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/catalog.json",
+  "catalog_sha256": "45e4af15bede7713cbb137a92f662bd89a8cd03af2746068dcaafd7abe909a55",
+  "license_sha256": "c4153609b71ed09ed2d813b7d842375f86e5e3b9644f03d63b91f837d401fa2c",
+  "previous_master": "2eb9fd3895900ce73c36d3bedccb1e00fa7db62b",
+  "receipts": [
+    {
+      "sha": "3c99e2a8bbfa65989ead12f2129629d10bfaaf5e",
+      "repo": "oddlyloopchannelofficial-max/muse-3d-objects",
+      "entries": [
+        {
+          "path": "Delivery/V25/V31-MINT-ELECTRICAL-TRANSFORMER-MODEL.glb.gz",
+          "sha": "89c6105f466f388d0345d39dc396fe79a48ec832",
+          "verified": true,
+          "source": "https://mint.gg/free-3d-models/electrical-transformer-model",
+          "license": "CC0-1.0",
+          "evidence": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/README.md#license",
+          "packed_sha256": "040cd962000145278cd10d892c2ef78874e2f422ce6c7b73fdab6717be6cbb10",
+          "slug": "electrical-transformer-model",
+          "sha256": "71653db2c9e35d45468e9997508605f35480e28cd3092ff1ce89b80bddd39b8b",
+          "ref": null,
+          "url": "https://mint.gg/free-3d-models/electrical-transformer-model",
+          "download": "https://cdn.mint.gg/owned-artifacts/5aab5af3ac496edbbc46b864fc513b0ee1e58adcdf9ec984a79b1732ea1b72ff",
+          "name": "Electrical Transformer Model",
+          "geometry": "9a8b877f63ff3d63960250aa7353b86fe62da8441788ff997a4b7b011e174bba",
+          "scene": "International street furniture and utilities"
+        },
+        {
+          "path": "Delivery/V25/V31-MINT-METAL-BUS-STOP-SHELTER.glb.gz",
+          "sha": "376ac45a6f7765dfb63ce01ef29f6a8002c08b24",
+          "verified": true,
+          "source": "https://mint.gg/free-3d-models/metal-bus-stop-shelter",
+          "license": "CC0-1.0",
+          "evidence": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/README.md#license",
+          "packed_sha256": "73238f8b698814e63c320bf2e1b1505521ced2a391515dc700d7c05038a56b48",
+          "slug": "metal-bus-stop-shelter",
+          "sha256": "35b3a86d0eed2c36de23bab53c14d05dfe4f79be89a16e8de8d42a838ad4952c",
+          "ref": null,
+          "url": "https://mint.gg/free-3d-models/metal-bus-stop-shelter",
+          "download": "https://cdn.mint.gg/owned-artifacts/3fe983566306c591730cd4f3788fc09e32c50d2fb54f2dcab8a7635de6a87932",
+          "name": "Metal Bus Stop Shelter",
+          "geometry": "deed6abb19b15f0840596ac81c20ed3c2706adf77100a06be66fb0194b825e6e",
+          "scene": "International street furniture and utilities"
+        },
+        {
+          "path": "Delivery/V25/V31-MINT-RED-FIRE-HYDRANT.glb.gz",
+          "sha": "0b28c28be09b1c5b4f5b64b37b7cec8277fbe510",
+          "verified": true,
+          "source": "https://mint.gg/free-3d-models/red-fire-hydrant",
+          "license": "CC0-1.0",
+          "evidence": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/README.md#license",
+          "packed_sha256": "dd196f139a1ac604a2bf921cc03e8205ead7df4de6f652e5de04e7d5dc2cb780",
+          "slug": "red-fire-hydrant",
+          "sha256": "49f6c46a9da2cde8fcf922a126bae79eabca1395dad14283bc78256e9e8da292",
+          "ref": null,
+          "url": "https://mint.gg/free-3d-models/red-fire-hydrant",
+          "download": "https://cdn.mint.gg/owned-artifacts/7c7b0f2647f055e59b4324bd599a8e9888d602ce231110942cea69c320cd277a",
+          "name": "Red Fire Hydrant",
+          "geometry": "bc754d46d0f029d00611c5d80c4c460b2998ea4baa9d4bcadb23e606270b10b5",
+          "scene": "International street furniture and utilities"
+        },
+        {
+          "path": "Delivery/V25/V31-MINT-STONE-GARDEN-BENCH.glb.gz",
+          "sha": "2faad3f9749d74008721ab3de5cc9114f22fdd09",
+          "verified": true,
+          "source": "https://mint.gg/free-3d-models/stone-garden-bench",
+          "license": "CC0-1.0",
+          "evidence": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/README.md#license",
+          "packed_sha256": "eccfdc361f54bd2083403690b3c5f4f8dc28be8cf11c8084700c91ec517a4aa7",
+          "slug": "stone-garden-bench",
+          "sha256": "b3e06c1b1823bca69656a762f7dbbfd24b5005c77fd04887fa67491cd7e012de",
+          "ref": null,
+          "url": "https://mint.gg/free-3d-models/stone-garden-bench",
+          "download": "https://cdn.mint.gg/owned-artifacts/b4a9f4e87b2843e14d05270d6d935cf7a5981d439c0ce5ba5be194ca27b7b872",
+          "name": "Stone Garden Bench",
+          "geometry": "9958ab2838a7270d7d78b05c08e3c1e84d1ca441e1bdb98027fbde203811a349",
+          "scene": "International street furniture and utilities"
+        }
+      ]
+    }
+  ],
+  "original_bytes": 10397116,
+  "packed_bytes": 9057844,
+  "excluded": {
+    "solar-panel": {
+      "source": "https://mint.gg/free-3d-models/solar-panel",
+      "download": "https://cdn.mint.gg/owned-artifacts/6ddd86dbbe78df1acde3256d11d76f652b1c5291768f9918034986874c4ba92d",
+      "sha256": "425ca38d922935349740ee67e176ad55384929ca4a17f57577620557bf043c7f",
+      "reason": "Import, texture or tiny triangle hold",
+      "status": "excluded from count"
+    }
+  },
+  "verification": "Remote Git checkout, blob ID, gzip CRC and catalog byte count and original SHA256, normalized vertices compared against available fingerprints. Blender mesh and image checks. Single view screened."
+}
