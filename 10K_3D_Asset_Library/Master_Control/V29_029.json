@@ -1,0 +1,335 @@
+{
+  "candidate_review": {
+    "scene": "International rail reference",
+    "omit": [
+      2,
+      7,
+      8
+    ],
+    "refs": [
+      {
+        "numbers": [
+          6
+        ],
+        "url": "https://en.wikipedia.org/wiki/Mumbai_Monorail",
+        "label": "Mumbai monorail scene, general train type only"
+      },
+      {
+        "numbers": [
+          9
+        ],
+        "url": "https://en.wikipedia.org/wiki/Western_Dedicated_Freight_Corridor",
+        "label": "Indian Western Dedicated Freight Corridor, double stack container service"
+      }
+    ]
+  },
+  "catalog": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/catalog.json",
+  "catalog_sha256": "45e4af15bede7713cbb137a92f662bd89a8cd03af2746068dcaafd7abe909a55",
+  "license_sha256": "c4153609b71ed09ed2d813b7d842375f86e5e3b9644f03d63b91f837d401fa2c",
+  "previous_master": "32d813be254a6b1b5a54e247536e7d637d092e5d",
+  "receipts": [
+    {
+      "sha": "7444d0cb168ded2a900f84173757c6adc1d0c986",
+      "repo": "oddlyloopchannelofficial-max/muse-3d-vehicles-machinery",
+      "entries": [
+        {
+          "path": "Delivery/V25/V29-MINT-BLUE-FREIGHT-DIESEL-LOCOMOTIVE.glb.gz",
+          "sha": "0329c48055c6f96b1ff6e79d461c763b9fad6775",
+          "verified": true,
+          "source": "https://mint.gg/free-3d-models/blue-freight-diesel-locomotive",
+          "license": "CC0-1.0",
+          "evidence": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/README.md#license",
+          "packed_sha256": "94ad22d843d8e654a0b26deb6c57b6361e5053c84d356eb126d98f332eb60c03",
+          "slug": "blue-freight-diesel-locomotive",
+          "sha256": "86f1e488358382877f2451357401bb176b597d86fdb46a5ab88d39e698d0a6d3",
+          "ref": null,
+          "url": "https://mint.gg/free-3d-models/blue-freight-diesel-locomotive",
+          "download": "https://cdn.mint.gg/owned-artifacts/3ee8583389e76e523d63c8b1c164ff7eb9ab4a33b1de7b8859372615727433fb",
+          "name": "Blue Freight Diesel Locomotive",
+          "geometry": "b3b97d620e539881dd5cbdb7f0dfa289d319a53a53b68718ddbbaaa9b5ff1de1",
+          "scene": "International rail reference"
+        },
+        {
+          "path": "Delivery/V25/V29-MINT-DOUBLE-STACK-CONTAINER-RAIL-CAR.glb.gz",
+          "sha": "abff09d7d1093f794c3e546a93778abcbf6c7040",
+          "verified": true,
+          "source": "https://mint.gg/free-3d-models/double-stack-container-rail-car",
+          "license": "CC0-1.0",
+          "evidence": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/README.md#license",
+          "packed_sha256": "6b8a6bed655b438b18bacb8d2beda224e8fda07f4df6cbd84aa7fef05b5f63ad",
+          "slug": "double-stack-container-rail-car",
+          "sha256": "45e0ffdac11a728cff238187b61e1d05235cdcaa934f050d8d5589589eb4104d",
+          "ref": "https://en.wikipedia.org/wiki/Western_Dedicated_Freight_Corridor",
+          "url": "https://mint.gg/free-3d-models/double-stack-container-rail-car",
+          "download": "https://cdn.mint.gg/owned-artifacts/6618849dd6a57b3c4cea3c70d34191aca564671d0e68e23aec9b1052291ee728",
+          "name": "Double-Stack Container Rail Car",
+          "geometry": "c9a56411248724e35d7e21d8eed5788fbc8502b798b85702611f96c65e664600",
+          "scene": "Indian Western Dedicated Freight Corridor, double stack container service"
+        },
+        {
+          "path": "Delivery/V25/V29-MINT-MONORAIL-TRAIN.glb.gz",
+          "sha": "b1f197ce63b833e388cadc6230c9c7f330fb4bd6",
+          "verified": true,
+          "source": "https://mint.gg/free-3d-models/monorail-train",
+          "license": "CC0-1.0",
+          "evidence": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/README.md#license",
+          "packed_sha256": "987c180c17f5755d47d0e2085c9ea6c88a590e5c9eba57311c105596a5df18fe",
+          "slug": "monorail-train",
+          "sha256": "ca4a2eb1f8e49b4505464fa10ce0feeaf564f0b0d14ed82e20f0a99eb5d13667",
+          "ref": "https://en.wikipedia.org/wiki/Mumbai_Monorail",
+          "url": "https://mint.gg/free-3d-models/monorail-train",
+          "download": "https://cdn.mint.gg/owned-artifacts/106422480a5d5c3a6db51e98bcb095828902dd9b35a812181748b404ee4fa34e",
+          "name": "Monorail Train",
+          "geometry": "06b96c65f63dbd2adba974f96d7238feaf054d55c35d517c8def794e2a397ec5",
+          "scene": "Mumbai monorail scene, general train type only"
+        },
+        {
+          "path": "Delivery/V25/V29-MINT-RAILROAD-BUFFER-STOP.glb.gz",
+          "sha": "62d782f5f370055a8fd7172793bbaad8e0b60c8c",
+          "verified": true,
+          "source": "https://mint.gg/free-3d-models/railroad-buffer-stop",
+          "license": "CC0-1.0",
+          "evidence": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/README.md#license",
+          "packed_sha256": "cd291518c0d1292696249dc35b407c36db06fcf356d19b2afc284b7765a25f58",
+          "slug": "railroad-buffer-stop",
+          "sha256": "195424f138f0075e3b7c4e56bc4f2f4d55626408d6aa2da8360b7afa6c13868d",
+          "ref": null,
+          "url": "https://mint.gg/free-3d-models/railroad-buffer-stop",
+          "download": "https://cdn.mint.gg/owned-artifacts/071cb6c7fa9d90661c7ac8b39bf14bb7ce679289b0d61da80ebb1740c8c589fd",
+          "name": "Railroad Buffer Stop",
+          "geometry": "4ab2c86b550331785807fd15da30e7fd9ae2acd6099950bef07e2b7920ec019b",
+          "scene": "International rail reference"
+        },
+        {
+          "path": "Delivery/V25/V29-MINT-RAILROAD-LANTERN.glb.gz",
+          "sha": "a090ae3bac156793162276b1ed4dcf6ad5870507",
+          "verified": true,
+          "source": "https://mint.gg/free-3d-models/railroad-lantern",
+          "license": "CC0-1.0",
+          "evidence": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/README.md#license",
+          "packed_sha256": "72eee37db2c307675f4312ac3e2b87c6f1140e4447d3c2b5a9ef317ce6e3303e",
+          "slug": "railroad-lantern",
+          "sha256": "674093ba986719bf6e20e215d3dfc3a9059cddb4c07d04afb095ba38bb3d5758",
+          "ref": null,
+          "url": "https://mint.gg/free-3d-models/railroad-lantern",
+          "download": "https://cdn.mint.gg/owned-artifacts/f12d44bfc95cd0954777714daf512f6f49ff50e97982310e2c966a37f07bd024",
+          "name": "Railroad Lantern",
+          "geometry": "a38376fabd6edf1ca843601223d7c9e515a974f588f702d95f99a19a632f1eed",
+          "scene": "International rail reference"
+        },
+        {
+          "path": "Delivery/V25/V29-MINT-RAILWAY-SIGNAL-POST.glb.gz",
+          "sha": "e10f08a5a1b86186169c891078f411226157b74d",
+          "verified": true,
+          "source": "https://mint.gg/free-3d-models/railway-signal-post",
+          "license": "CC0-1.0",
+          "evidence": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/README.md#license",
+          "packed_sha256": "6bb3c5feac7f2dfca300b6f793bcef8299c43b549589d208ee0d0516535cb5ab",
+          "slug": "railway-signal-post",
+          "sha256": "041640b05c133c78081389029e8336efdd8045145b00e33dff6da6a961519c30",
+          "ref": null,
+          "url": "https://mint.gg/free-3d-models/railway-signal-post",
+          "download": "https://cdn.mint.gg/owned-artifacts/633320c4d3f89100ff53580289dbe6a4d7aa88115cb6e2fd1412fe6e83c2d9cc",
+          "name": "Railway Signal Post",
+          "geometry": "cbfbeb1310ee29bb396c191d74eb9ab5a9e349d7f7f0c4487e7fd1c671a141bb",
+          "scene": "International rail reference"
+        },
+        {
+          "path": "Delivery/V25/V29-MINT-STACK-OF-RAILROAD-TIES.glb.gz",
+          "sha": "dbc3a18534354f79ce96454874550f5180708ff3",
+          "verified": true,
+          "source": "https://mint.gg/free-3d-models/stack-of-railroad-ties",
+          "license": "CC0-1.0",
+          "evidence": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/README.md#license",
+          "packed_sha256": "94470c90c9464ba15a10589fb0d6b68e4e9ee7edf55c929cb0adcacfb6bf3980",
+          "slug": "stack-of-railroad-ties",
+          "sha256": "da5cf54bab81f8ddb7d9e61540fa982eb834cdc7387e5180163c6b1f7d94e3ee",
+          "ref": null,
+          "url": "https://mint.gg/free-3d-models/stack-of-railroad-ties",
+          "download": "https://cdn.mint.gg/owned-artifacts/edb58a0ad59abb1b223d3c74d8a0f58197e741421f1bda71835cc5690d40d877",
+          "name": "Stack Of Railroad Ties",
+          "geometry": "a397f9248d756d6e155c8841c2e53ffff00592671dbae1e6a4380e9690ffbdaf",
+          "scene": "International rail reference"
+        },
+        {
+          "path": "Delivery/V25/V29-MINT-STATION-PLATFORM-CLOCK.glb.gz",
+          "sha": "9d7b004e6918907ef73d02aba03fe64e9e6f3ac6",
+          "verified": true,
+          "source": "https://mint.gg/free-3d-models/station-platform-clock",
+          "license": "CC0-1.0",
+          "evidence": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/README.md#license",
+          "packed_sha256": "8869b2dcbf234f14a1d4fff82e547b2f586ce5c1f6c913116b80614b4a0d2e69",
+          "slug": "station-platform-clock",
+          "sha256": "d9b8fe443a3008034ea1f995c79ed777944d6438bf50008b125cd81f98ccfaa6",
+          "ref": null,
+          "url": "https://mint.gg/free-3d-models/station-platform-clock",
+          "download": "https://cdn.mint.gg/owned-artifacts/4eeac71fb6edd76c5f4c40a171792bdc030c10d2d92641a81136df4e2444cf4e",
+          "name": "Station Platform Clock",
+          "geometry": "434e5a418dcdf8d704fd793b3f2b4e9665499f45b43329363ea4de9e4117d52f",
+          "scene": "International rail reference"
+        },
+        {
+          "path": "Delivery/V25/V29-MINT-STEAM-LOCOMOTIVE-COAL-TENDER.glb.gz",
+          "sha": "f64aaa2f8e6f71b70c5ca4bb82f8cfefa19a5c3a",
+          "verified": true,
+          "source": "https://mint.gg/free-3d-models/steam-locomotive-coal-tender",
+          "license": "CC0-1.0",
+          "evidence": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/README.md#license",
+          "packed_sha256": "d1776d5f64288a65888347deff9c11bc1ad8161ee2294b8d7b2a738e73c9b2a7",
+          "slug": "steam-locomotive-coal-tender",
+          "sha256": "62f909bf53d16a55fef5252894198100f12066481c741be30805cc8b4ceabf5c",
+          "ref": null,
+          "url": "https://mint.gg/free-3d-models/steam-locomotive-coal-tender",
+          "download": "https://cdn.mint.gg/owned-artifacts/18af5ded37a64406e04056e40c2d4e6871c82ec740650a606410317bab38b8ba",
+          "name": "Steam Locomotive Coal Tender",
+          "geometry": "0a0368e5b1a5b068b76b2bef316fabd0e8ebdb5306cb8ea99b77673f5431d39e",
+          "scene": "International rail reference"
+        }
+      ]
+    }
+  ],
+  "original_bytes": 19517012,
+  "packed_bytes": 16162964,
+  "excluded": {
+    "railway-semaphore-signal": {
+      "source": "https://mint.gg/free-3d-models/railway-semaphore-signal",
+      "download": "https://cdn.mint.gg/owned-artifacts/f5796094e30892499e1ca022f5fbdae4256a8b7046b568cf5173c6c07930bf0c",
+      "reason": "Unavailable",
+      "status": "excluded from count"
+    },
+    "railroad-crossing-gate": {
+      "source": "https://mint.gg/free-3d-models/railroad-crossing-gate",
+      "download": "https://cdn.mint.gg/owned-artifacts/e77ef33a2598332624a1f20e1a73890ef37136b1b5223b0fc8c6235856b77ad3",
+      "sha256": "97aeb570227a69041b8d6cdb01469c1b8db0c3d47e34ec6085f5c9b329116f0d",
+      "geometry": "f2da47e5810adb1f53ffaf04f5557c6cb49fd0b262a4c9b761e69252929f472a",
+      "reason": "Visual or variant review",
+      "status": "excluded from count"
+    },
+    "railway-luggage-trolley": {
+      "source": "https://mint.gg/free-3d-models/railway-luggage-trolley",
+      "download": "https://cdn.mint.gg/owned-artifacts/8615e3116e0837d279bb829e3d35c97f9b0525f3c654daa0dfbf9f09f3026bf8",
+      "reason": "Unavailable",
+      "status": "excluded from count"
+    },
+    "railway-tunnel-entrance": {
+      "source": "https://mint.gg/free-3d-models/railway-tunnel-entrance",
+      "download": "https://cdn.mint.gg/owned-artifacts/e250dce5ed11959cc0fa33a87bd80352dfb6710778065624bdb87520cf204795",
+      "sha256": "5e9f0b52bafe9ed3900c2a16c03e3f276a0c3cf0fd366a868c72e1a47fca18d9",
+      "reason": "Import, texture or tiny triangle hold",
+      "status": "excluded from count"
+    },
+    "railway-track-switch-lever": {
+      "source": "https://mint.gg/free-3d-models/railway-track-switch-lever",
+      "download": "https://cdn.mint.gg/owned-artifacts/f590087da8acf2d439536fbe4ad337c5b7743309eb23c5e36f34e6b63fac8018",
+      "reason": "Unavailable",
+      "status": "excluded from count"
+    },
+    "railroad-water-tower": {
+      "source": "https://mint.gg/free-3d-models/railroad-water-tower",
+      "download": "https://cdn.mint.gg/owned-artifacts/698b14f4492d6a1da245dd93ad2b0da1003f1527f139ccc3384dbb7846af50e7",
+      "sha256": "bf3ba24f21fada16035901e875bcbdbee078d63feb6a805fee0872cfc719209c",
+      "reason": "Import, texture or tiny triangle hold",
+      "status": "excluded from count"
+    },
+    "narrow-gauge-steam-locomotive": {
+      "source": "https://mint.gg/free-3d-models/narrow-gauge-steam-locomotive",
+      "download": "https://cdn.mint.gg/owned-artifacts/65ed0ac959b353c895f40199778e012640548ae4c437591ba6d8b6cc652d94ac",
+      "reason": "Unavailable",
+      "status": "excluded from count"
+    },
+    "green-vintage-tram": {
+      "source": "https://mint.gg/free-3d-models/green-vintage-tram",
+      "download": "https://cdn.mint.gg/owned-artifacts/b143b30f18b7c7004c0a1be6e3ecdcfc05ec39f2cac3ceecf5314f7d4f365f56",
+      "sha256": "6ccd36ba271a13d8b9a9db5c28c4289c75f87a976cc54f29e3f6bfc0e7f5c325",
+      "reason": "Import, texture or tiny triangle hold",
+      "status": "excluded from count"
+    },
+    "commuter-electric-train": {
+      "source": "https://mint.gg/free-3d-models/commuter-electric-train",
+      "download": "https://cdn.mint.gg/owned-artifacts/1f25f172bdc023ce6ef978576d72847c2c63fa7411f8bfdd6213dc99f47e26f8",
+      "reason": "Unavailable",
+      "status": "excluded from count"
+    },
+    "electric-city-bus": {
+      "source": "https://mint.gg/free-3d-models/electric-city-bus",
+      "download": "https://cdn.mint.gg/owned-artifacts/59c8cb48b6c5ccaa4d0ff7bbfb71cc280c51b8c9524277ef3890a539f967a0b7",
+      "reason": "Unavailable",
+      "status": "excluded from count"
+    },
+    "blue-intercity-coach-bus": {
+      "source": "https://mint.gg/free-3d-models/blue-intercity-coach-bus",
+      "download": "https://cdn.mint.gg/owned-artifacts/55d1ba0ef93fd0d248ca94af47f2950872775bb932b08aa0ba7915b820257b8c",
+      "sha256": "4599d009de061144f3ad6808a0c4fe02bc26272468fd8a8c2a64b287b358380c",
+      "reason": "Import, texture or tiny triangle hold",
+      "status": "excluded from count"
+    },
+    "articulated-city-bus": {
+      "source": "https://mint.gg/free-3d-models/articulated-city-bus",
+      "download": "https://cdn.mint.gg/owned-artifacts/193d808801d56f5f566566b01af5ce9e0d5182f3486c716e124e1f4a10d228f9",
+      "reason": "Unavailable",
+      "status": "excluded from count"
+    },
+    "double-decker-coach-bus": {
+      "source": "https://mint.gg/free-3d-models/double-decker-coach-bus",
+      "download": "https://cdn.mint.gg/owned-artifacts/0daa28e81b717979b86a11755a892509e21333bc2ea5ee7213f92433776811be",
+      "sha256": "5e4da78fcb65326cedc11e7be260369e7252a23d8b61463b31c1323b6eff345a",
+      "geometry": "21509140cbb081ecf041f7642a5a49437fa61adf8c364a976c708b1067aa43df",
+      "reason": "Visual or variant review",
+      "status": "excluded from count"
+    },
+    "locomotive-turntable": {
+      "source": "https://mint.gg/free-3d-models/locomotive-turntable",
+      "download": "https://cdn.mint.gg/owned-artifacts/4e22b9586ba544e10fc32e0d59e6a14bdf7ea512afbf6337cb43471902866c65",
+      "reason": "Unavailable",
+      "status": "excluded from count"
+    },
+    "black-coal-hopper-car": {
+      "source": "https://mint.gg/free-3d-models/black-coal-hopper-car",
+      "download": "https://cdn.mint.gg/owned-artifacts/de525836b8d4ef66fe9dfa58a0f32467926f203da72fd8f09c7baadae35b1710",
+      "reason": "Unavailable",
+      "status": "excluded from count"
+    },
+    "flatcar-with-shipping-container": {
+      "source": "https://mint.gg/free-3d-models/flatcar-with-shipping-container",
+      "download": "https://cdn.mint.gg/owned-artifacts/413f02e1cc6364332f505b4db4e2695cd45b8bf5204e2317fe9a054288fcee3d",
+      "sha256": "71dddd780a13a71181b36898516605173ae945f1d0a48bdebb0f1adc0cc8f354",
+      "geometry": "29e924c7a96306fa41840979a54d8b008cf55b6fdfedd17c43dc8639dd5850bd",
+      "reason": "Visual or variant review",
+      "status": "excluded from count"
+    },
+    "silver-tank-rail-car": {
+      "source": "https://mint.gg/free-3d-models/silver-tank-rail-car",
+      "download": "https://cdn.mint.gg/owned-artifacts/f413e4c0719406869a0cb80c9347e0968e35970ffd5bf1a42e822266e9255b1c",
+      "sha256": "c0f39080d583cd33e99e5e4068110995ce87c68a7486372d51b6f274d1e07a1d",
+      "reason": "Import, texture or tiny triangle hold",
+      "status": "excluded from count"
+    },
+    "covered-grain-hopper-car": {
+      "source": "https://mint.gg/free-3d-models/covered-grain-hopper-car",
+      "download": "https://cdn.mint.gg/owned-artifacts/09cd415ba61b4f82aeb5bf36e0c7acc60211ed7c62bb65a2ce8535d2878fa13c",
+      "reason": "Unavailable",
+      "status": "excluded from count"
+    },
+    "railway-crane-car": {
+      "source": "https://mint.gg/free-3d-models/railway-crane-car",
+      "download": "https://cdn.mint.gg/owned-artifacts/c92251a3b975072c5a9c823ec8c7cb2ffbbe8858575b66967c30046cba9ae122",
+      "sha256": "3e61e85d3ab6c85d3e949008d6f0e5bb2f926f69c070a5fbed402904f3c1ae08",
+      "reason": "Import, texture or tiny triangle hold",
+      "status": "excluded from count"
+    },
+    "mine-cart": {
+      "source": "https://mint.gg/free-3d-models/mine-cart",
+      "download": "https://cdn.mint.gg/owned-artifacts/44ae3a7172b5acb1e7f5b1a8d9aad8975b4286c915c99be5d1d153ba343b2478",
+      "sha256": "c0773c9ad755bb3260ddf9df209c0a469976a99e697382a2e21868f593fe837c",
+      "reason": "Import, texture or tiny triangle hold",
+      "status": "excluded from count"
+    },
+    "funicular-railway-car": {
+      "source": "https://mint.gg/free-3d-models/funicular-railway-car",
+      "download": "https://cdn.mint.gg/owned-artifacts/cb685d88fcdcd89b324037bec9cd53cd7e0a7e32bb3c53710cbafe6ef13a31c7",
+      "reason": "Unavailable",
+      "status": "excluded from count"
+    }
+  },
+  "verification": "Remote Git checkout, blob ID, gzip CRC and catalog byte count and original SHA256, normalized vertices compared against available fingerprints. Blender mesh and image checks. Single view screened."
+}
