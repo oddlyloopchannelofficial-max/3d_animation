@@ -1,0 +1,131 @@
+{
+  "staging": {
+    "available": 3709534208,
+    "peak_estimate": 158032672,
+    "original_sizes": {
+      "kabaddi-player-character": 1383460,
+      "female-field-hockey-player": 1443948,
+      "field-hockey-player": 1510032,
+      "badminton-player-character": 1401472,
+      "kid-cricket-player": 1432260
+    }
+  },
+  "candidate_review": {
+    "scene": "Sports training",
+    "omit": [
+      4
+    ],
+    "refs": [
+      {
+        "numbers": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "label": "Khelo India kabaddi, hockey and badminton training, athletes are generic approximations",
+        "url": "https://kheloindia.gov.in/"
+      },
+      {
+        "numbers": [
+          5
+        ],
+        "label": "Youth cricket practice in India",
+        "url": "https://www.bcci.tv/"
+      }
+    ]
+  },
+  "catalog": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/catalog.json",
+  "catalog_sha256": "45e4af15bede7713cbb137a92f662bd89a8cd03af2746068dcaafd7abe909a55",
+  "license_sha256": "c4153609b71ed09ed2d813b7d842375f86e5e3b9644f03d63b91f837d401fa2c",
+  "previous_master": "58bf71f89283ae831276845dec48cb69b7de7377",
+  "receipts": [
+    {
+      "sha": "9e968f623c83da41b5146e96d50f3c68090f8334",
+      "repo": "oddlyloopchannelofficial-max/muse-3d-modern-humans",
+      "entries": [
+        {
+          "path": "Delivery/V25/V31-MINT-FEMALE-FIELD-HOCKEY-PLAYER.glb.gz",
+          "sha": "7ade75020f127edbf4facd122859de183f629f62",
+          "verified": true,
+          "source": "https://mint.gg/free-3d-models/female-field-hockey-player",
+          "license": "CC0-1.0",
+          "evidence": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/README.md#license",
+          "packed_sha256": "859472ab25275621631f3002593472930e1a8b049b5663c603443d4a7491fac3",
+          "slug": "female-field-hockey-player",
+          "sha256": "b87a897f2ad59d49010f0451a51b2cfb0e67ac48c6a4fdb65a43635a7c822836",
+          "ref": "https://kheloindia.gov.in/",
+          "url": "https://mint.gg/free-3d-models/female-field-hockey-player",
+          "download": "https://cdn.mint.gg/owned-artifacts/d1c878ac96197b392ff5398bad80cd477525e4dc556ce30ef43726a3c7054274",
+          "name": "Female Field Hockey Player",
+          "geometry": "f1e2c0bd2fcf5dc9a2e60068444f5915c9283694f3dd656f049f50408b7101ba",
+          "scene": "Khelo India kabaddi, hockey and badminton training, athletes are generic approximations"
+        },
+        {
+          "path": "Delivery/V25/V31-MINT-FIELD-HOCKEY-PLAYER.glb.gz",
+          "sha": "5adfd724302f8c6370bf7804c983ad4fe52e2907",
+          "verified": true,
+          "source": "https://mint.gg/free-3d-models/field-hockey-player",
+          "license": "CC0-1.0",
+          "evidence": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/README.md#license",
+          "packed_sha256": "9933854eabaf76ccc2cae085ccb96427c27d63cca58d5cafc181b414980153c3",
+          "slug": "field-hockey-player",
+          "sha256": "8ecc4f5f992ef140bb2e0cbbae29d22f251c8da2b7db1a11dff843f805e416c6",
+          "ref": "https://kheloindia.gov.in/",
+          "url": "https://mint.gg/free-3d-models/field-hockey-player",
+          "download": "https://cdn.mint.gg/owned-artifacts/bc4f56d09607ff818da92e1d08127d59ef80673c990ece7f86eca1c33aaabe62",
+          "name": "Field Hockey Player",
+          "geometry": "5f9edfa0868cf9f9ef2d07586723f861db63196e4d8df4a55df6b23c67d39244",
+          "scene": "Khelo India kabaddi, hockey and badminton training, athletes are generic approximations"
+        },
+        {
+          "path": "Delivery/V25/V31-MINT-KABADDI-PLAYER-CHARACTER.glb.gz",
+          "sha": "af6466c9f93695aa4f6d89094a5b571c443d0f63",
+          "verified": true,
+          "source": "https://mint.gg/free-3d-models/kabaddi-player-character",
+          "license": "CC0-1.0",
+          "evidence": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/README.md#license",
+          "packed_sha256": "8157c4d75babcb27450884d3f09aad7e05b44694cc6f03605950a70d813897b1",
+          "slug": "kabaddi-player-character",
+          "sha256": "bf448562b2241340c88c9a46a13995f909bb47cbbe61b16a6950f35d3ff0b2c4",
+          "ref": "https://kheloindia.gov.in/",
+          "url": "https://mint.gg/free-3d-models/kabaddi-player-character",
+          "download": "https://cdn.mint.gg/owned-artifacts/18f60d2efc40e97d356a6b37887a086c26777906b0ff25e89cc76dd4d6d8a415",
+          "name": "Kabaddi Player Character",
+          "geometry": "31cefbff16fab2ce73d9bb979c0b201d621549e67aa337af0d988109ddaccad2",
+          "scene": "Khelo India kabaddi, hockey and badminton training, athletes are generic approximations"
+        },
+        {
+          "path": "Delivery/V25/V31-MINT-KID-CRICKET-PLAYER.glb.gz",
+          "sha": "9cb37439ef8b1697412e5ec901791afa85b9566b",
+          "verified": true,
+          "source": "https://mint.gg/free-3d-models/kid-cricket-player",
+          "license": "CC0-1.0",
+          "evidence": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/README.md#license",
+          "packed_sha256": "c6a885b1886692c4c5d69e03c45cb10cf8d8301e57dfe7da7596f71d5b593954",
+          "slug": "kid-cricket-player",
+          "sha256": "539696c9941eca402d0755e62589a02ada896c1c0090e8ed33c76bc64578d95d",
+          "ref": "https://www.bcci.tv/",
+          "url": "https://mint.gg/free-3d-models/kid-cricket-player",
+          "download": "https://cdn.mint.gg/owned-artifacts/cae1f26e3c41c270e246d4dd461258febb92eeccec243ee9cd79ee165d33c09e",
+          "name": "Kid Cricket Player",
+          "geometry": "9660c47df688cd247c397f299465ac2d52d1143aeccf27823500432ebc73d3c2",
+          "scene": "Youth cricket practice in India"
+        }
+      ]
+    }
+  ],
+  "original_bytes": 5769700,
+  "packed_bytes": 4569578,
+  "excluded": {
+    "badminton-player-character": {
+      "source": "https://mint.gg/free-3d-models/badminton-player-character",
+      "download": "https://cdn.mint.gg/owned-artifacts/d88767b21e623a0fcd677e9a27d88a4b2ad83a62284ebe2a89278cc454c48abd",
+      "sha256": "83cb26f4c28b27944ab36bcc16a754ed38443863710e8720707df32c5ea8259b",
+      "geometry": "1789b425a08dfd3571c49497b56e97e366ffcd274cc16fabc9cca6609a145e9b",
+      "reason": "Visual or variant review",
+      "status": "excluded from count"
+    }
+  },
+  "verification": "Remote Git checkout, blob ID, gzip CRC and catalog byte count and original SHA256, normalized vertices compared against available fingerprints. Blender mesh and image checks. Single view screened."
+}
