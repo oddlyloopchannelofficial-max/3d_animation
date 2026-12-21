@@ -1,0 +1,108 @@
+{
+  "staging": {
+    "available": 3661271040,
+    "peak_estimate": 165456416,
+    "original_sizes": {
+      "female-weightlifter-character": 1880752,
+      "weightlifter-character": 1687944,
+      "road-cyclist-character": 1281620,
+      "male-school-teacher": 1608356,
+      "student-with-backpack": 1640468
+    }
+  },
+  "candidate_review": {
+    "scene": "International school scene",
+    "omit": [],
+    "refs": [
+      {
+        "numbers": [
+          1
+        ],
+        "label": "Khelo India cycling study",
+        "url": "https://kheloindia.gov.in/"
+      }
+    ]
+  },
+  "catalog": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/catalog.json",
+  "catalog_sha256": "45e4af15bede7713cbb137a92f662bd89a8cd03af2746068dcaafd7abe909a55",
+  "license_sha256": "c4153609b71ed09ed2d813b7d842375f86e5e3b9644f03d63b91f837d401fa2c",
+  "previous_master": "652e11ef5dc83d53c01601dfcf8b441c498c580d",
+  "receipts": [
+    {
+      "sha": "9de415d050afd680fe75f2fbbe194b56b922ab7e",
+      "repo": "oddlyloopchannelofficial-max/muse-3d-modern-humans",
+      "entries": [
+        {
+          "path": "Delivery/V25/V31-MINT-MALE-SCHOOL-TEACHER.glb.gz",
+          "sha": "67ffc01c540250b5aafa8284ca37c182c9d0766c",
+          "verified": true,
+          "source": "https://mint.gg/free-3d-models/male-school-teacher",
+          "license": "CC0-1.0",
+          "evidence": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/README.md#license",
+          "packed_sha256": "4f3922ad2f9b834e1254ef72593ddd5530d8872c21f5002139c172d193c2ea0a",
+          "slug": "male-school-teacher",
+          "sha256": "5c21c70fbb9bde54ee4839c11f669f93cfb99fad57be6e709aea5fe8208d609c",
+          "ref": null,
+          "url": "https://mint.gg/free-3d-models/male-school-teacher",
+          "download": "https://cdn.mint.gg/owned-artifacts/48768f43712a7803dc76d17f9fe25f4319cd514b90f9de7eca77416a85a0f964",
+          "name": "Male School Teacher",
+          "geometry": "f9039f7701f34c3ff2d32c49196b63ae96b41d365ab02a3837693d814e37eeea",
+          "scene": "International school scene"
+        },
+        {
+          "path": "Delivery/V25/V31-MINT-ROAD-CYCLIST-CHARACTER.glb.gz",
+          "sha": "b9120bf49d48cc1cafc6bd591aee94bad4be1ca6",
+          "verified": true,
+          "source": "https://mint.gg/free-3d-models/road-cyclist-character",
+          "license": "CC0-1.0",
+          "evidence": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/README.md#license",
+          "packed_sha256": "c7fe2bdd252a6d57a39e51aeae62ee6787540dd1e5526e1fa78515aeb9139828",
+          "slug": "road-cyclist-character",
+          "sha256": "42c2736ec280012e2075726ad71361381b62fbcd21fec05c600744ed274e7e2b",
+          "ref": "https://kheloindia.gov.in/",
+          "url": "https://mint.gg/free-3d-models/road-cyclist-character",
+          "download": "https://cdn.mint.gg/owned-artifacts/d89a5624a6978ee4c681befc0ba0bd09c79b0e52170eb3e985f5da726f3f8c16",
+          "name": "Road Cyclist Character",
+          "geometry": "58ed5f5a1b0a5996a9f59dc82ab68a8c69c1b14679d4e8058c9b1b2ab03ede8b",
+          "scene": "Khelo India cycling study"
+        },
+        {
+          "path": "Delivery/V25/V31-MINT-STUDENT-WITH-BACKPACK.glb.gz",
+          "sha": "dcc911f478505e9d1d519200cd5f0577693e1c7c",
+          "verified": true,
+          "source": "https://mint.gg/free-3d-models/student-with-backpack",
+          "license": "CC0-1.0",
+          "evidence": "https://github.com/mintdotgg/free-3d-models/blob/a028d38f220534dfbc9f1ec486f6d2a4f0470c64/README.md#license",
+          "packed_sha256": "c57d5826ee5eee86b8a086ad43de8c5a1a9d4842667afc71b0931e0c9b287e87",
+          "slug": "student-with-backpack",
+          "sha256": "adc66d2918b9475cbbb27c8e2cafeb3d95fb36fb846e21fefae468287d98ec44",
+          "ref": null,
+          "url": "https://mint.gg/free-3d-models/student-with-backpack",
+          "download": "https://cdn.mint.gg/owned-artifacts/66c8d99b839af75cddbef76475e0fe83a797180613dc67521c7e11ba5d9ef58a",
+          "name": "Student with Backpack",
+          "geometry": "0dea15c0fe019f53d1a942df80b0764d66873f64ea8e25a7a8ed75d4024e3918",
+          "scene": "International school scene"
+        }
+      ]
+    }
+  ],
+  "original_bytes": 4530444,
+  "packed_bytes": 3613053,
+  "excluded": {
+    "female-weightlifter-character": {
+      "source": "https://mint.gg/free-3d-models/female-weightlifter-character",
+      "download": "https://cdn.mint.gg/owned-artifacts/63cbadf3dfea7461d4e1284c57ff4c205a385de761db2500c92ae3a830c580c3",
+      "sha256": "e129804af788f2fd0a877abdad675af3d7bc34b45ecdf23d9ae0eb4bf29ccbd6",
+      "reason": "Import, texture or tiny triangle hold",
+      "status": "excluded from count"
+    },
+    "weightlifter-character": {
+      "source": "https://mint.gg/free-3d-models/weightlifter-character",
+      "download": "https://cdn.mint.gg/owned-artifacts/ed1168579cee8bf4106bc844e0b8ada9072ae03bc0966c7d2cd0ab4f1605309e",
+      "sha256": "e131609f6f3ae31959d510022d78c4b830805ca5a7724027ce4a3c5093a71388",
+      "reason": "Import, texture or tiny triangle hold",
+      "status": "excluded from count"
+    }
+  },
+  "verification": "Remote Git checkout, blob ID, gzip CRC and catalog byte count and original SHA256, normalized vertices compared against available fingerprints. Blender mesh and image checks. Single view screened."
+}
