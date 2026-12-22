@@ -1,0 +1,61 @@
+{
+  "sha256": "aaf772251e74a668259e1be962a2ea0dd8037c9e5cf781db7b960ecff5c38e57",
+  "bytes": 4326916,
+  "vertices": 65978,
+  "faces": 126578,
+  "edges": 192528,
+  "small_faces": 0,
+  "uv": true,
+  "uv_checks": [
+    {
+      "mesh": "MT_E_3709_Naszyjnik_dla_konia_61K_edit02w_0",
+      "textured_material": true,
+      "uv": true
+    },
+    {
+      "mesh": "MT_E_3709_Naszyjnik_dla_konia_podstawa_0",
+      "textured_material": false,
+      "uv": false
+    }
+  ],
+  "materials": 2,
+  "images": [
+    {
+      "name": "Image_0",
+      "size": [
+        4096,
+        4096
+      ],
+      "loaded": true,
+      "packed": true
+    }
+  ],
+  "bounds": [
+    53.69207954406738,
+    53.69207763671875,
+    11.63327169418335
+  ],
+  "geometry": "3fa8a3e459055ed7847ae6b59092d2ac7d167a262da19e59a00e882d790b1cec",
+  "finite_vertices": true,
+  "armatures": 0,
+  "actions": 0,
+  "blender": "4.3.2",
+  "exact_duplicate_matches": 0,
+  "normalized_geometry_matches": 0,
+  "reference_fingerprints": 1397,
+  "non_geometry_reference_count": 9,
+  "scale_status": "Imported width 53.69 scene units; likely unit mismatch; actual physical dimensions require verification.",
+  "full_validation": "PENDING",
+  "production_approval": "PENDING",
+  "muse_runtime_compatibility": "PENDING",
+  "visual_review": "Single textured view screened; beaded horse ornament and display platform recognizable; production review pending.",
+  "basic_status": "PASS_GEOMETRY_TEXTURE_INTEGRITY",
+  "preview_rendered": true,
+  "geometry_reference_count": 1397,
+  "texture_check": "One embedded 4096x4096 image decoded; UV present.",
+  "topology_status": "Basic triangle integrity pass; production topology review pending",
+  "rig_animation_status": "Static ornament with display base; not rigged.",
+  "remote_verification": "All package parts independently fetched at pinned commit; byte-for-byte comparison, recombination SHA-256 and original decompressed SHA-256 matched.",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING"
+}

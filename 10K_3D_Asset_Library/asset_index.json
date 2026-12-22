@@ -46648,5 +46648,57 @@
     "muse_compatibility_status": "PENDING",
     "context": "Museum accession 1973.73, Eastern India, Bihar, medieval Pala dynasty, 600s–700s. Museum API identifies CC0 and exact Sketchfab ID c21b2f738e274935af18df57f20a7921; distributor explicitly labels scan CC0. Mirror GLB distributed as CC0; museum API confirms the source scan ID. Official mobile variant not acquired or counted. Static sculpture, not a rigged character.",
     "regional_reference": "https://openaccess-api.clevelandart.org/api/artworks/147575"
+  },
+  {
+    "asset_id": "V32-VMM-MTE3709",
+    "asset_name": "Ornament for a horse (Pushkar)",
+    "classification": "Indian",
+    "category": "objects",
+    "batch": 85,
+    "original_source_url": "https://sketchfab.com/3d-models/ornament-for-a-horse-be6ef0a613ab41ad908d0deb2b399925",
+    "original_creator": "Virtual Museums of Małopolska",
+    "license": "CC0-1.0",
+    "attribution_required": false,
+    "license_evidence": "https://sketchfab.com/3d-models/ornament-for-a-horse-be6ef0a613ab41ad908d0deb2b399925",
+    "primary_repository_path": "Assets/Indian/V32-VMM-MTE3709.glb",
+    "repository": "muse-3d-objects",
+    "revision": "270dcd6f22382224c3f7906a6105498894d135a7",
+    "files": [
+      {
+        "path": "Assets/Indian/V32-VMM-MTE3709.glb",
+        "bytes": 4326916,
+        "sha256": "aaf772251e74a668259e1be962a2ea0dd8037c9e5cf781db7b960ecff5c38e57",
+        "package": {
+          "path": "Delivery/V32/V32-VMM-MTE3709.glb.gz",
+          "format": "gzip-multipart-v1",
+          "sha256": "c029e8220fff28496ebc3558976e5f057aa95be984424b6243aab4c4c83733da",
+          "bytes": 3086978,
+          "parts": [
+            {
+              "path": "Delivery/V32/V32-VMM-MTE3709.glb.gz.part000",
+              "git_blob": "acab26a841dd2d5cca49a805074c393996b8ffa8",
+              "bytes": 2400000,
+              "sha256": "f9ad3c51d2f3d1eb75087608369f8e66ae47f538503b510e948c5b953f56ebad",
+              "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/acab26a841dd2d5cca49a805074c393996b8ffa8"
+            },
+            {
+              "path": "Delivery/V32/V32-VMM-MTE3709.glb.gz.part001",
+              "git_blob": "a118050dba3c51db1fa739b5625a6310f7c88191",
+              "bytes": 686978,
+              "sha256": "02e397c905bb0b8ebbd9864198d0249399e777ebd23ee229ade19eb17e601f84",
+              "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/a118050dba3c51db1fa739b5625a6310f7c88191"
+            }
+          ]
+        }
+      }
+    ],
+    "sha256": "aaf772251e74a668259e1be962a2ea0dd8037c9e5cf781db7b960ecff5c38e57",
+    "preview_path": "https://github.com/oddlyloopchannelofficial-max/3d_animation/blob/v21-10k-real-acquisition/10K_3D_Asset_Library/Master_Control/Previews/V32-VMM-MTE3709.jpg",
+    "github_verification_status": "PINNED",
+    "validation": "Master_Control/QUALITY_TRACKER.json#V32-VMM-MTE3709",
+    "production_approval_status": "PENDING",
+    "muse_compatibility_status": "PENDING",
+    "context": "District Museum in Tarnów inventory MT-E/3709; maker not recorded. Creator identifies Pushkar, India, circa 2000 and field collection in India. Creator declares CC0 on original Sketchfab listing; mirror also labels CC0. Static textile/bead ornament with a display platform included in original GLB. Not a live horse or rigged garment. Physical scale and display-platform removal require production review.",
+    "regional_reference": "https://sketchfab.com/3d-models/ornament-for-a-horse-be6ef0a613ab41ad908d0deb2b399925"
   }
 ]
