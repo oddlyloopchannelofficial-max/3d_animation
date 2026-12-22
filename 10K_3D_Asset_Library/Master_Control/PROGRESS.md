@@ -1,7 +1,3 @@
-# V32 · Batch 086 complete
+# V33 reconciliation
 
-1,408 of 10,000 acquired and remotely verified. 8,592 remaining. Indian focus 521/7,000 (including 495 legacy provisional); international 887/3,000. Two generated studies excluded.
-
-Added 3 CC0 museum objects: Portable Buddhist Temple, Bidri Basin, Bidri Pandan with Chevrons. Geometry, texture, exact and normalized duplicate validation passed; package parts independently retrieved, original SHA-256 matched. Full production review pending. See [receipt](V32_086.json).
-
-Next batch 087. Pending uploads 0. Full validation 0; production approved 0; actual Muse compatibility 0. Extra spend ₹0. Original 750 library untouched. Existing hourly automation active.
+1,403 counted after excluding five alternate scans of existing Cleveland Museum objects. All files retained. Indian focus 516 including 495 legacy provisional, international 887. Remaining 8,597. Batch 086 complete, 087 open. Channakeshwara scan held. Pending uploads 0. Full validation, production and Muse approvals 0. See Master_Control/V33_reconciliation.json.

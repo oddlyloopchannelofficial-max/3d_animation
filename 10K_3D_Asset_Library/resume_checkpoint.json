@@ -1,8 +1,8 @@
 {
-  "version": 32,
+  "version": 33,
   "repository": "oddlyloopchannelofficial-max/3d_animation",
   "branch": "v21-10k-real-acquisition",
-  "verified_prior_master": "10d75a2b2ed99e5112dcd3399f837b8b9a81416b",
+  "verified_prior_master": "babb38479b2130e7d7271f89712eba5966c97fa8",
   "commits": {
     "muse-3d-historical-humans": "6fe35cf34ff1824448f44d70730cace2e3dfeb4e",
     "muse-3d-modern-humans": "815bf37ba64e16ce6e59e3d8757752961464eeb5",
@@ -21,26 +21,26 @@
   "unfinished_batch": 87,
   "next_batch": 87,
   "total_target": 10000,
-  "actual_downloaded": 1408,
-  "remaining": 8592,
-  "Indian": 521,
+  "actual_downloaded": 1403,
+  "remaining": 8597,
+  "Indian": 516,
   "International": 887,
-  "region_basis": "521 Indian-focused records including 495 legacy provisional; new batch contains 3 museum-documented Indian objects. International 887. Prior regional classifications preserved.",
-  "remaining_Indian": 6479,
+  "region_basis": "495 legacy provisional and 21 subsequent Indian-focused records. Museum authentication is not established for every record.",
+  "remaining_Indian": 6484,
   "remaining_International": 2113,
   "catalog_count": 1410,
   "generated_counted": 0,
   "generated_shields_excluded": 2,
-  "license_records": 1408,
-  "basic_checks": 1408,
+  "license_records": 1403,
+  "basic_checks": 1403,
   "full_validation": 0,
-  "github_stored_verified": 1408,
-  "source_files": 1449,
+  "github_stored_verified": 1403,
+  "source_files": 1444,
   "production_approved": 0,
   "Muse_compatible": 0,
   "additional_expenditure_INR": 0,
   "background_job": false,
-  "total_asset_bytes": 3748293351,
+  "total_asset_bytes": 3681861675,
   "blockers": [
     "Full capacity not guaranteed",
     "Verify botanical identity, cultural context, physical scale, topology and multiview duplicates",
@@ -587,5 +587,13 @@
       "status": "HOLD_NOT_COUNTED",
       "report": "Validation_Reports/Batch_087/Channakeshwara_HOLD.json"
     }
-  ]
+  ],
+  "retained_alternate_bytes": 66431676,
+  "alternate_scans": {
+    "V32-CMA-387677": "V26-CMA-387677",
+    "V32-CMA-145961": "V26-CMA-145961",
+    "V32-CMA-147575": "V26-CMA-147575",
+    "V32-CMA-145407": "V26-CMA-145407",
+    "V32-CMA-387678": "V26-CMA-387678"
+  }
 }
