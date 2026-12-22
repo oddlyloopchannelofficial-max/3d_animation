@@ -1,9 +1,7 @@
-# V32 · Batch 082
+# V32 · Batch 083 complete
 
-1,402 of 10,000 downloaded and stored. 8,598 remaining. Indian focus 515 of 7,000 and international 887 of 3,000. Prior scene classifications remain provisional. Two generated studies excluded.
+1,403 of 10,000 acquired and remotely verified. 8,597 remaining. Indian focus 516/7,000 (including 495 legacy provisional); international 887/3,000. Two generated studies excluded.
 
-Poly Haven supplied 2 CC0 material sets in this batch. Original size 24,487,066 bytes, packed size 24,477,949 bytes. See [receipt and exclusions](Master_Control/V32_082.json). The library contains 3,677,534,759 original bytes. Storage for the full target remains unconfirmed.
+Added CC0 Cleveland Museum of Art Ganesha bronze (Chola-period South India, accession 1970.62), verified museum API and Artheon distributor. Original mirror GLB passes Blender geometry, texture, exact and normalized duplicate checks. Four lossless package parts independently retrieved and SHA-256 verified; official mobile GLB failed Blender import and was not counted separately. Single preview screened. Full production tests pending. See [receipt](Master_Control/V32_083.json).
 
-Rabdentse is in Sikkim. Ganges denotes provisional scene relevance, not verified capture country. Generic models are not authenticated local objects. Excluded in this batch — 0. Next batch 083.
-
-Blender 4.3.2 decoded all eight 2K maps. Published MD5, SHA-256, decoded pixels and previews checked. Mesh checks do not apply. Scale, cultural context, production approval, rigging, animation and live Muse support require separate review. Additional spend ₹0.
+Next batch 084. Pending uploads 0. Full validation 0; production approved 0; actual Muse compatibility 0. Extra spend ₹0. Original 750 library untouched. Existing hourly automation active.

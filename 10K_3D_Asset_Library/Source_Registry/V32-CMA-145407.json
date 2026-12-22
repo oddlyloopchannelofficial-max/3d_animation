@@ -1,0 +1,58 @@
+{
+  "asset_id": "V32-CMA-145407",
+  "name": "Ganesha (Chola bronze, c. 1070)",
+  "creator": "Cleveland Museum of Art (3D model provider)",
+  "source": "https://openaccess-api.clevelandart.org/api/artworks/145407",
+  "regional_reference": "https://www.clevelandart.org/art/1970.62",
+  "acquisition_mirror": "https://www.artheonmuseum.org/artwork/1970-62-ganesha-83f15d",
+  "download": "https://images.artheonmuseum.org/ugc/sketchfab/83f15d05e6c4463d875bd7bf2717fd9e.glb",
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "license_evidence": "https://openaccess-api.clevelandart.org/api/artworks/145407",
+  "license_mirror_evidence": "https://www.artheonmuseum.org/artwork/1970-62-ganesha-83f15d",
+  "original_sketchfab_id": "83f15d05e6c4463d875bd7bf2717fd9e",
+  "license_legalcode": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "classification": "Indian",
+  "classification_basis": "Museum accession 1970.62, South India, Medieval Chola dynasty, c. 1070. Museum API identifies CC0 and exact Sketchfab ID 83f15d05e6c4463d875bd7bf2717fd9e; distributor explicitly labels scan CC0. Museum mobile GLB hash matched official API but Blender import failed; mirror GLB representing same scan passed. Counted once. Static sculpture, not a rigged character.",
+  "sha256": "a8d7fb17289dc93ec46edb89ebc0f197e50becc0c9e0ddb70492b41f649fe9e8",
+  "bytes": 8482212,
+  "geometry_fingerprint": "14cda489cd9e4ef58beadfee58d0d22d3066215f573f18a2c6d4cca6108590f9",
+  "package": {
+    "path": "Delivery/V32/V32-CMA-145407.glb.gz",
+    "format": "gzip-multipart-v1",
+    "sha256": "d2c467cb564bbf016ce0610c3da2422aa5a7e40ac72ab08ce8df17432165b45b",
+    "bytes": 7555041,
+    "parts": [
+      {
+        "path": "Delivery/V32/V32-CMA-145407.glb.gz.part000",
+        "git_blob": "1dd869fb8dcf6a34d10b7ff7f52f2ac9da382f75",
+        "bytes": 2400000,
+        "sha256": "acfedc43f5bf4b02ea2003d0cdb7cea7a359f73a8c9a8b0732eb56ddb47c665f",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/1dd869fb8dcf6a34d10b7ff7f52f2ac9da382f75"
+      },
+      {
+        "path": "Delivery/V32/V32-CMA-145407.glb.gz.part001",
+        "git_blob": "683f976a0df3fd67d9c3f93a6dc25276c6e25eae",
+        "bytes": 2400000,
+        "sha256": "58842ad28729e5c16b744913d1e84ad9d2cc1fbd4eda07902de632c45b3bc6c3",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/683f976a0df3fd67d9c3f93a6dc25276c6e25eae"
+      },
+      {
+        "path": "Delivery/V32/V32-CMA-145407.glb.gz.part002",
+        "git_blob": "7c6cf75196c33ac0b4abd7d5c8b9701c85fb5294",
+        "bytes": 2400000,
+        "sha256": "e8c477abfee39c42b29cee97fc2a09a7d832f492f8313a523653d8d2ea43cd87",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/7c6cf75196c33ac0b4abd7d5c8b9701c85fb5294"
+      },
+      {
+        "path": "Delivery/V32/V32-CMA-145407.glb.gz.part003",
+        "git_blob": "a006b9ea9789586c563e3a8a56703a8221374fff",
+        "bytes": 355041,
+        "sha256": "cb35406eb40a09d38b4f20c97da274f56ded0f33b88278782048932fb60ef9a7",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/a006b9ea9789586c563e3a8a56703a8221374fff"
+      }
+    ]
+  },
+  "remote_commit": "d050fcf106afef4140f1efa49d3ed3e60e6d5923",
+  "remote_verified": true
+}

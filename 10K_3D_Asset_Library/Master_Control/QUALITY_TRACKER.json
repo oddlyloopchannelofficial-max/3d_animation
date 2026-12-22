@@ -51257,5 +51257,79 @@
       2159.9998474121094,
       2159.9998474121094
     ]
+  },
+  "V32-CMA-145407": {
+    "sha256": "a8d7fb17289dc93ec46edb89ebc0f197e50becc0c9e0ddb70492b41f649fe9e8",
+    "bytes": 8482212,
+    "vertices": 44909,
+    "faces": 84940,
+    "edges": 129833,
+    "small_faces": 0,
+    "uv": true,
+    "uv_checks": [
+      {
+        "mesh": "Object_2",
+        "textured_material": true,
+        "uv": true
+      }
+    ],
+    "materials": 1,
+    "images": [
+      {
+        "name": "Image_0",
+        "size": [
+          4096,
+          4096
+        ],
+        "loaded": true,
+        "packed": true
+      },
+      {
+        "name": "Image_1",
+        "size": [
+          4096,
+          4096
+        ],
+        "loaded": true,
+        "packed": true
+      },
+      {
+        "name": "Image_2",
+        "size": [
+          4096,
+          4096
+        ],
+        "loaded": true,
+        "packed": true
+      }
+    ],
+    "bounds": [
+      0.26962271332740784,
+      0.18289115745574236,
+      0.49927398562431335
+    ],
+    "geometry": "14cda489cd9e4ef58beadfee58d0d22d3066215f573f18a2c6d4cca6108590f9",
+    "finite_vertices": true,
+    "armatures": 0,
+    "actions": 0,
+    "blender": "4.3.2",
+    "exact_duplicate_matches": 0,
+    "normalized_geometry_matches": 0,
+    "reference_fingerprints": 1395,
+    "non_geometry_reference_count": 9,
+    "scale_status": "Imported height 0.499 m vs museum overall 0.508 m (approximate agreement); full scale review pending",
+    "full_validation": "PENDING",
+    "production_approval": "PENDING",
+    "muse_runtime_compatibility": "PENDING",
+    "visual_review": "Single textured view screened; bronze statue and pedestal recognizable; production review pending.",
+    "basic_status": "PASS_GEOMETRY_TEXTURE_INTEGRITY",
+    "preview_rendered": true,
+    "geometry_reference_count": 1395,
+    "texture_check": "Three embedded 4096x4096 images decoded; UV present.",
+    "topology_status": "Basic triangle integrity pass; production topology review pending",
+    "rig_animation_status": "Static sculpture; no rig or animation applicable.",
+    "remote_verification": "Four package parts independently fetched at pinned commit; byte-for-byte comparison, recombination SHA-256 and original decompressed SHA-256 matched.",
+    "production_approval_status": "PENDING",
+    "muse_compatibility_status": "PENDING"
   }
 }
