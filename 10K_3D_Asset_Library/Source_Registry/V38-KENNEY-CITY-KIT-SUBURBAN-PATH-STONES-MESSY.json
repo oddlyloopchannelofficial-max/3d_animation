@@ -1,0 +1,70 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "path-stones-messy — Kenney, CC0-1.0 (https://creativecommons.org/publicdomain/zero/1.0/).\nOriginal creator pack: https://kenney.nl/assets/city-kit-suburban\nUnchanged original GLB from https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/city-kit-suburban/Models/GLB%20format/path-stones-messy.glb\nLossless gzip package. Shared original texture Textures/colormap.png: V38-KENNEY-CITY-KIT-SUBURBAN-COLORMAP.png.gz.part000. Attribution optional.\n",
+  "context": "International CC0 Kenney low-poly architecture kit; creator license bundled in mirrored pack; no Indian provenance.",
+  "regional_reference": "https://kenney.nl/assets/city-kit-suburban",
+  "sha256": "5493589dfac443ecbc0ad5563d9bb98edcefdaa972a0dc65fa65575609fbcd92",
+  "files": [
+    {
+      "path": "Assets/International/V38-KENNEY-CITY-KIT-SUBURBAN/V38-KENNEY-CITY-KIT-SUBURBAN-PATH-STONES-MESSY.glb",
+      "bytes": 5476,
+      "sha256": "5493589dfac443ecbc0ad5563d9bb98edcefdaa972a0dc65fa65575609fbcd92",
+      "package": {
+        "path": "Delivery/V32/V38-KENNEY-CITY-KIT-SUBURBAN-PATH-STONES-MESSY.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "f4864f7e714bd74503ddc6ad2cc814f4d7e5c0155d6d7b28299c04d565b5e4bd",
+        "bytes": 1924,
+        "parts": [
+          {
+            "path": "Delivery/V32/V38-KENNEY-CITY-KIT-SUBURBAN-PATH-STONES-MESSY.glb.gz.part000",
+            "git_blob": "5bba4131b943615cf706d33d88c1f52bf8e53f90",
+            "bytes": 1924,
+            "sha256": "f4864f7e714bd74503ddc6ad2cc814f4d7e5c0155d6d7b28299c04d565b5e4bd",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/5bba4131b943615cf706d33d88c1f52bf8e53f90"
+          }
+        ]
+      }
+    },
+    {
+      "path": "Assets/International/V38-KENNEY-CITY-KIT-SUBURBAN/Textures/colormap.png",
+      "bytes": 11784,
+      "sha256": "9b5de86078c25ef02351a80d35ff3c978693a1044565b73eedd9ae9b5b80665d",
+      "package": {
+        "path": "Delivery/V32/V38-KENNEY-CITY-KIT-SUBURBAN-COLORMAP.png.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "1e849cb69e78ba3b7a7faa53f9817d1e37d2a78aa7cb9ce2ff9ca4718e930578",
+        "bytes": 11299,
+        "parts": [
+          {
+            "path": "Delivery/V32/V38-KENNEY-CITY-KIT-SUBURBAN-COLORMAP.png.gz.part000",
+            "git_blob": "30c4a9c34bdea78c769b1f3e5bc5cbf3c57d81d3",
+            "bytes": 11299,
+            "sha256": "1e849cb69e78ba3b7a7faa53f9817d1e37d2a78aa7cb9ce2ff9ca4718e930578",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/30c4a9c34bdea78c769b1f3e5bc5cbf3c57d81d3"
+          }
+        ]
+      },
+      "role": "shared_texture_dependency"
+    }
+  ],
+  "category": "architecture",
+  "batch": 101,
+  "asset_id": "V38-KENNEY-CITY-KIT-SUBURBAN-PATH-STONES-MESSY",
+  "asset_name": "path-stones-messy",
+  "classification": "International",
+  "original_source_url": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/city-kit-suburban/Models/GLB%20format/path-stones-messy.glb",
+  "original_creator": "Kenney",
+  "license_evidence": "https://github.com/OmniTender-Systems/game-3d-assets/blob/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/city-kit-suburban/License.txt",
+  "primary_repository_path": "Assets/International/V38-KENNEY-CITY-KIT-SUBURBAN/V38-KENNEY-CITY-KIT-SUBURBAN-PATH-STONES-MESSY.glb",
+  "repository": "muse-3d-architecture",
+  "revision": "4364ec7b2bd782a3c19b00437bebf08236b15d24",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V38-KENNEY-CITY-KIT-SUBURBAN-PATH-STONES-MESSY",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": "b8984ce96e222b5d5ba5a7a17b9a5faa3be38995",
+  "source_git_blob": "392f07d38245d7a4d4547a3c6e67b0c612bede9b",
+  "source_pack_license": "Licenses/V38-KENNEY-CITY-KIT-SUBURBAN.source.LICENSE.txt"
+}

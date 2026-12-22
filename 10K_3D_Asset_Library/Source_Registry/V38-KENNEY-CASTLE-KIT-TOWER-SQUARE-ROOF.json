@@ -1,0 +1,70 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "tower-square-roof — Kenney, CC0-1.0 (https://creativecommons.org/publicdomain/zero/1.0/).\nOriginal creator pack: https://kenney.nl/assets/castle-kit\nUnchanged original GLB from https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/castle-kit/Models/GLB%20format/tower-square-roof.glb\nLossless gzip package. Shared original texture Textures/colormap.png: V38-KENNEY-CASTLE-KIT-COLORMAP.png.gz.part000. Attribution optional.\n",
+  "context": "International CC0 Kenney low-poly architecture kit; creator license bundled in mirrored pack; no Indian provenance.",
+  "regional_reference": "https://kenney.nl/assets/castle-kit",
+  "sha256": "94215209b27f5274188d70906d2a4df357529abd878b6b916bfb61ac5e64d1c8",
+  "files": [
+    {
+      "path": "Assets/International/V38-KENNEY-CASTLE-KIT/V38-KENNEY-CASTLE-KIT-TOWER-SQUARE-ROOF.glb",
+      "bytes": 14036,
+      "sha256": "94215209b27f5274188d70906d2a4df357529abd878b6b916bfb61ac5e64d1c8",
+      "package": {
+        "path": "Delivery/V32/V38-KENNEY-CASTLE-KIT-TOWER-SQUARE-ROOF.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "6838f4ce3cb00276fca2039416ccafd88ad882e85d12843e5f21ac10f0c56aff",
+        "bytes": 2372,
+        "parts": [
+          {
+            "path": "Delivery/V32/V38-KENNEY-CASTLE-KIT-TOWER-SQUARE-ROOF.glb.gz.part000",
+            "git_blob": "f141f3b2e355e2f582a07e5880de8f8e28dd669a",
+            "bytes": 2372,
+            "sha256": "6838f4ce3cb00276fca2039416ccafd88ad882e85d12843e5f21ac10f0c56aff",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/f141f3b2e355e2f582a07e5880de8f8e28dd669a"
+          }
+        ]
+      }
+    },
+    {
+      "path": "Assets/International/V38-KENNEY-CASTLE-KIT/Textures/colormap.png",
+      "bytes": 7529,
+      "sha256": "66fd49be148f32e88f6c8cace67120250d1943a7856601158ad0ff24651db0b0",
+      "package": {
+        "path": "Delivery/V32/V38-KENNEY-CASTLE-KIT-COLORMAP.png.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "bff1bf5200d40b2f37052503445bc8e80f745ff5c86a16526fbf785c2beab2f4",
+        "bytes": 7112,
+        "parts": [
+          {
+            "path": "Delivery/V32/V38-KENNEY-CASTLE-KIT-COLORMAP.png.gz.part000",
+            "git_blob": "b864636e478b235523ea33a70b4852b8aef9d896",
+            "bytes": 7112,
+            "sha256": "bff1bf5200d40b2f37052503445bc8e80f745ff5c86a16526fbf785c2beab2f4",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/b864636e478b235523ea33a70b4852b8aef9d896"
+          }
+        ]
+      },
+      "role": "shared_texture_dependency"
+    }
+  ],
+  "category": "architecture",
+  "batch": 101,
+  "asset_id": "V38-KENNEY-CASTLE-KIT-TOWER-SQUARE-ROOF",
+  "asset_name": "tower-square-roof",
+  "classification": "International",
+  "original_source_url": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/castle-kit/Models/GLB%20format/tower-square-roof.glb",
+  "original_creator": "Kenney",
+  "license_evidence": "https://github.com/OmniTender-Systems/game-3d-assets/blob/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/castle-kit/License.txt",
+  "primary_repository_path": "Assets/International/V38-KENNEY-CASTLE-KIT/V38-KENNEY-CASTLE-KIT-TOWER-SQUARE-ROOF.glb",
+  "repository": "muse-3d-architecture",
+  "revision": "4364ec7b2bd782a3c19b00437bebf08236b15d24",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V38-KENNEY-CASTLE-KIT-TOWER-SQUARE-ROOF",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": "b8984ce96e222b5d5ba5a7a17b9a5faa3be38995",
+  "source_git_blob": "6c0ea2840ebeeceddc9e47707b1510fe45ab8bf6",
+  "source_pack_license": "Licenses/V38-KENNEY-CASTLE-KIT.source.LICENSE.txt"
+}

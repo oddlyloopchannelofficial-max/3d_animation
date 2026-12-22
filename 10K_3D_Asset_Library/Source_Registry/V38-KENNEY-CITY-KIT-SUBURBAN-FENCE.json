@@ -1,0 +1,70 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "fence — Kenney, CC0-1.0 (https://creativecommons.org/publicdomain/zero/1.0/).\nOriginal creator pack: https://kenney.nl/assets/city-kit-suburban\nUnchanged original GLB from https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/city-kit-suburban/Models/GLB%20format/fence.glb\nLossless gzip package. Shared original texture Textures/colormap.png: V38-KENNEY-CITY-KIT-SUBURBAN-COLORMAP.png.gz.part000. Attribution optional.\n",
+  "context": "International CC0 Kenney low-poly architecture kit; creator license bundled in mirrored pack; no Indian provenance.",
+  "regional_reference": "https://kenney.nl/assets/city-kit-suburban",
+  "sha256": "073bd2000ac51879516d49f835d5156dac4d5038085380b1232858fc3f562d02",
+  "files": [
+    {
+      "path": "Assets/International/V38-KENNEY-CITY-KIT-SUBURBAN/V38-KENNEY-CITY-KIT-SUBURBAN-FENCE.glb",
+      "bytes": 9672,
+      "sha256": "073bd2000ac51879516d49f835d5156dac4d5038085380b1232858fc3f562d02",
+      "package": {
+        "path": "Delivery/V32/V38-KENNEY-CITY-KIT-SUBURBAN-FENCE.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "1a037ff9e5f42fbd1cd533bdaae2b4fcb1e61414e37349fe79621b7859a9142a",
+        "bytes": 1828,
+        "parts": [
+          {
+            "path": "Delivery/V32/V38-KENNEY-CITY-KIT-SUBURBAN-FENCE.glb.gz.part000",
+            "git_blob": "202d89d30f07a3a816e1ad0df6d3a4942d0667e2",
+            "bytes": 1828,
+            "sha256": "1a037ff9e5f42fbd1cd533bdaae2b4fcb1e61414e37349fe79621b7859a9142a",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/202d89d30f07a3a816e1ad0df6d3a4942d0667e2"
+          }
+        ]
+      }
+    },
+    {
+      "path": "Assets/International/V38-KENNEY-CITY-KIT-SUBURBAN/Textures/colormap.png",
+      "bytes": 11784,
+      "sha256": "9b5de86078c25ef02351a80d35ff3c978693a1044565b73eedd9ae9b5b80665d",
+      "package": {
+        "path": "Delivery/V32/V38-KENNEY-CITY-KIT-SUBURBAN-COLORMAP.png.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "1e849cb69e78ba3b7a7faa53f9817d1e37d2a78aa7cb9ce2ff9ca4718e930578",
+        "bytes": 11299,
+        "parts": [
+          {
+            "path": "Delivery/V32/V38-KENNEY-CITY-KIT-SUBURBAN-COLORMAP.png.gz.part000",
+            "git_blob": "30c4a9c34bdea78c769b1f3e5bc5cbf3c57d81d3",
+            "bytes": 11299,
+            "sha256": "1e849cb69e78ba3b7a7faa53f9817d1e37d2a78aa7cb9ce2ff9ca4718e930578",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/30c4a9c34bdea78c769b1f3e5bc5cbf3c57d81d3"
+          }
+        ]
+      },
+      "role": "shared_texture_dependency"
+    }
+  ],
+  "category": "architecture",
+  "batch": 101,
+  "asset_id": "V38-KENNEY-CITY-KIT-SUBURBAN-FENCE",
+  "asset_name": "fence",
+  "classification": "International",
+  "original_source_url": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/city-kit-suburban/Models/GLB%20format/fence.glb",
+  "original_creator": "Kenney",
+  "license_evidence": "https://github.com/OmniTender-Systems/game-3d-assets/blob/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/city-kit-suburban/License.txt",
+  "primary_repository_path": "Assets/International/V38-KENNEY-CITY-KIT-SUBURBAN/V38-KENNEY-CITY-KIT-SUBURBAN-FENCE.glb",
+  "repository": "muse-3d-architecture",
+  "revision": "4364ec7b2bd782a3c19b00437bebf08236b15d24",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V38-KENNEY-CITY-KIT-SUBURBAN-FENCE",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": "b8984ce96e222b5d5ba5a7a17b9a5faa3be38995",
+  "source_git_blob": "b4172b7fc7dcae945a43e3118a1a7b09c72c34b9",
+  "source_pack_license": "Licenses/V38-KENNEY-CITY-KIT-SUBURBAN.source.LICENSE.txt"
+}

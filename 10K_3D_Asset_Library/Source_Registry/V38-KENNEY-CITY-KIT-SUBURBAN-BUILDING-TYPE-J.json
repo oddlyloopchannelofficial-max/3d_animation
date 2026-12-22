@@ -1,0 +1,70 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "building-type-j — Kenney, CC0-1.0 (https://creativecommons.org/publicdomain/zero/1.0/).\nOriginal creator pack: https://kenney.nl/assets/city-kit-suburban\nUnchanged original GLB from https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/city-kit-suburban/Models/GLB%20format/building-type-j.glb\nLossless gzip package. Shared original texture Textures/colormap.png: V38-KENNEY-CITY-KIT-SUBURBAN-COLORMAP.png.gz.part000. Attribution optional.\n",
+  "context": "International CC0 Kenney low-poly architecture kit; creator license bundled in mirrored pack; no Indian provenance.",
+  "regional_reference": "https://kenney.nl/assets/city-kit-suburban",
+  "sha256": "fbdce9cb6bb6cf60a861bab36a896403aff604afbf2cb2b86676ae6f49fa2de3",
+  "files": [
+    {
+      "path": "Assets/International/V38-KENNEY-CITY-KIT-SUBURBAN/V38-KENNEY-CITY-KIT-SUBURBAN-BUILDING-TYPE-J.glb",
+      "bytes": 99512,
+      "sha256": "fbdce9cb6bb6cf60a861bab36a896403aff604afbf2cb2b86676ae6f49fa2de3",
+      "package": {
+        "path": "Delivery/V32/V38-KENNEY-CITY-KIT-SUBURBAN-BUILDING-TYPE-J.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "db3d3e1edd3edfe0bd59375700cdd03ce44e205dd69d985fd34776e7b232e484",
+        "bytes": 16454,
+        "parts": [
+          {
+            "path": "Delivery/V32/V38-KENNEY-CITY-KIT-SUBURBAN-BUILDING-TYPE-J.glb.gz.part000",
+            "git_blob": "1b34cfa275924aeac1fa3de407d0812d4d1a6eec",
+            "bytes": 16454,
+            "sha256": "db3d3e1edd3edfe0bd59375700cdd03ce44e205dd69d985fd34776e7b232e484",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/1b34cfa275924aeac1fa3de407d0812d4d1a6eec"
+          }
+        ]
+      }
+    },
+    {
+      "path": "Assets/International/V38-KENNEY-CITY-KIT-SUBURBAN/Textures/colormap.png",
+      "bytes": 11784,
+      "sha256": "9b5de86078c25ef02351a80d35ff3c978693a1044565b73eedd9ae9b5b80665d",
+      "package": {
+        "path": "Delivery/V32/V38-KENNEY-CITY-KIT-SUBURBAN-COLORMAP.png.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "1e849cb69e78ba3b7a7faa53f9817d1e37d2a78aa7cb9ce2ff9ca4718e930578",
+        "bytes": 11299,
+        "parts": [
+          {
+            "path": "Delivery/V32/V38-KENNEY-CITY-KIT-SUBURBAN-COLORMAP.png.gz.part000",
+            "git_blob": "30c4a9c34bdea78c769b1f3e5bc5cbf3c57d81d3",
+            "bytes": 11299,
+            "sha256": "1e849cb69e78ba3b7a7faa53f9817d1e37d2a78aa7cb9ce2ff9ca4718e930578",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/30c4a9c34bdea78c769b1f3e5bc5cbf3c57d81d3"
+          }
+        ]
+      },
+      "role": "shared_texture_dependency"
+    }
+  ],
+  "category": "architecture",
+  "batch": 101,
+  "asset_id": "V38-KENNEY-CITY-KIT-SUBURBAN-BUILDING-TYPE-J",
+  "asset_name": "building-type-j",
+  "classification": "International",
+  "original_source_url": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/city-kit-suburban/Models/GLB%20format/building-type-j.glb",
+  "original_creator": "Kenney",
+  "license_evidence": "https://github.com/OmniTender-Systems/game-3d-assets/blob/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/city-kit-suburban/License.txt",
+  "primary_repository_path": "Assets/International/V38-KENNEY-CITY-KIT-SUBURBAN/V38-KENNEY-CITY-KIT-SUBURBAN-BUILDING-TYPE-J.glb",
+  "repository": "muse-3d-architecture",
+  "revision": "4364ec7b2bd782a3c19b00437bebf08236b15d24",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V38-KENNEY-CITY-KIT-SUBURBAN-BUILDING-TYPE-J",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": "b8984ce96e222b5d5ba5a7a17b9a5faa3be38995",
+  "source_git_blob": "363afd7c2ae39e00d28843fe34996f5aae892b15",
+  "source_pack_license": "Licenses/V38-KENNEY-CITY-KIT-SUBURBAN.source.LICENSE.txt"
+}

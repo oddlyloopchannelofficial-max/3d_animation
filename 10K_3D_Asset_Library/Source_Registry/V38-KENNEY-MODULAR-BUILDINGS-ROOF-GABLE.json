@@ -1,0 +1,70 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "roof-gable — Kenney, CC0-1.0 (https://creativecommons.org/publicdomain/zero/1.0/).\nOriginal creator pack: https://kenney.nl/assets/modular-buildings\nUnchanged original GLB from https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/modular-buildings/Models/GLB%20format/roof-gable.glb\nLossless gzip package. Shared original texture Textures/colormap.png: V38-KENNEY-MODULAR-BUILDINGS-COLORMAP.png.gz.part000. Attribution optional.\n",
+  "context": "International CC0 Kenney low-poly architecture kit; creator license bundled in mirrored pack; no Indian provenance.",
+  "regional_reference": "https://kenney.nl/assets/modular-buildings",
+  "sha256": "46c82911f18f6f6c65a5f814538626477321fc97c9eaf2d4549628c890f87dde",
+  "files": [
+    {
+      "path": "Assets/International/V38-KENNEY-MODULAR-BUILDINGS/V38-KENNEY-MODULAR-BUILDINGS-ROOF-GABLE.glb",
+      "bytes": 3624,
+      "sha256": "46c82911f18f6f6c65a5f814538626477321fc97c9eaf2d4549628c890f87dde",
+      "package": {
+        "path": "Delivery/V32/V38-KENNEY-MODULAR-BUILDINGS-ROOF-GABLE.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "21f5d7121914fb7cb2510997ae18134565b8712049c5c2441d238bf0a79ed1d4",
+        "bytes": 1094,
+        "parts": [
+          {
+            "path": "Delivery/V32/V38-KENNEY-MODULAR-BUILDINGS-ROOF-GABLE.glb.gz.part000",
+            "git_blob": "8ac13ec755b01553f12a5d02c5ad4295c13a7ceb",
+            "bytes": 1094,
+            "sha256": "21f5d7121914fb7cb2510997ae18134565b8712049c5c2441d238bf0a79ed1d4",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/8ac13ec755b01553f12a5d02c5ad4295c13a7ceb"
+          }
+        ]
+      }
+    },
+    {
+      "path": "Assets/International/V38-KENNEY-MODULAR-BUILDINGS/Textures/colormap.png",
+      "bytes": 7529,
+      "sha256": "66fd49be148f32e88f6c8cace67120250d1943a7856601158ad0ff24651db0b0",
+      "package": {
+        "path": "Delivery/V32/V38-KENNEY-MODULAR-BUILDINGS-COLORMAP.png.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "bff1bf5200d40b2f37052503445bc8e80f745ff5c86a16526fbf785c2beab2f4",
+        "bytes": 7112,
+        "parts": [
+          {
+            "path": "Delivery/V32/V38-KENNEY-MODULAR-BUILDINGS-COLORMAP.png.gz.part000",
+            "git_blob": "b864636e478b235523ea33a70b4852b8aef9d896",
+            "bytes": 7112,
+            "sha256": "bff1bf5200d40b2f37052503445bc8e80f745ff5c86a16526fbf785c2beab2f4",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/b864636e478b235523ea33a70b4852b8aef9d896"
+          }
+        ]
+      },
+      "role": "shared_texture_dependency"
+    }
+  ],
+  "category": "architecture",
+  "batch": 101,
+  "asset_id": "V38-KENNEY-MODULAR-BUILDINGS-ROOF-GABLE",
+  "asset_name": "roof-gable",
+  "classification": "International",
+  "original_source_url": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/modular-buildings/Models/GLB%20format/roof-gable.glb",
+  "original_creator": "Kenney",
+  "license_evidence": "https://github.com/OmniTender-Systems/game-3d-assets/blob/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/modular-buildings/License.txt",
+  "primary_repository_path": "Assets/International/V38-KENNEY-MODULAR-BUILDINGS/V38-KENNEY-MODULAR-BUILDINGS-ROOF-GABLE.glb",
+  "repository": "muse-3d-architecture",
+  "revision": "4364ec7b2bd782a3c19b00437bebf08236b15d24",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V38-KENNEY-MODULAR-BUILDINGS-ROOF-GABLE",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": "b8984ce96e222b5d5ba5a7a17b9a5faa3be38995",
+  "source_git_blob": "23e0db8f05ea4bff77893ba88d71448f52d87460",
+  "source_pack_license": "Licenses/V38-KENNEY-MODULAR-BUILDINGS.source.LICENSE.txt"
+}

@@ -1,0 +1,70 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "tower-hexagon-base — Kenney, CC0-1.0 (https://creativecommons.org/publicdomain/zero/1.0/).\nOriginal creator pack: https://kenney.nl/assets/castle-kit\nUnchanged original GLB from https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/castle-kit/Models/GLB%20format/tower-hexagon-base.glb\nLossless gzip package. Shared original texture Textures/colormap.png: V38-KENNEY-CASTLE-KIT-COLORMAP.png.gz.part000. Attribution optional.\n",
+  "context": "International CC0 Kenney low-poly architecture kit; creator license bundled in mirrored pack; no Indian provenance.",
+  "regional_reference": "https://kenney.nl/assets/castle-kit",
+  "sha256": "1185110eb885e70652558465bfabd07b80bb09afaa7b4be0a2e309fd685982b9",
+  "files": [
+    {
+      "path": "Assets/International/V38-KENNEY-CASTLE-KIT/V38-KENNEY-CASTLE-KIT-TOWER-HEXAGON-BASE.glb",
+      "bytes": 8336,
+      "sha256": "1185110eb885e70652558465bfabd07b80bb09afaa7b4be0a2e309fd685982b9",
+      "package": {
+        "path": "Delivery/V32/V38-KENNEY-CASTLE-KIT-TOWER-HEXAGON-BASE.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "689846ae92d28c723d3b1bcf0dc4205d63a5a3398e1fa5546ba4d0b2f533737d",
+        "bytes": 1986,
+        "parts": [
+          {
+            "path": "Delivery/V32/V38-KENNEY-CASTLE-KIT-TOWER-HEXAGON-BASE.glb.gz.part000",
+            "git_blob": "89eb393b22627a74664c92dfc4a2a0760a63cb90",
+            "bytes": 1986,
+            "sha256": "689846ae92d28c723d3b1bcf0dc4205d63a5a3398e1fa5546ba4d0b2f533737d",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/89eb393b22627a74664c92dfc4a2a0760a63cb90"
+          }
+        ]
+      }
+    },
+    {
+      "path": "Assets/International/V38-KENNEY-CASTLE-KIT/Textures/colormap.png",
+      "bytes": 7529,
+      "sha256": "66fd49be148f32e88f6c8cace67120250d1943a7856601158ad0ff24651db0b0",
+      "package": {
+        "path": "Delivery/V32/V38-KENNEY-CASTLE-KIT-COLORMAP.png.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "bff1bf5200d40b2f37052503445bc8e80f745ff5c86a16526fbf785c2beab2f4",
+        "bytes": 7112,
+        "parts": [
+          {
+            "path": "Delivery/V32/V38-KENNEY-CASTLE-KIT-COLORMAP.png.gz.part000",
+            "git_blob": "b864636e478b235523ea33a70b4852b8aef9d896",
+            "bytes": 7112,
+            "sha256": "bff1bf5200d40b2f37052503445bc8e80f745ff5c86a16526fbf785c2beab2f4",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/b864636e478b235523ea33a70b4852b8aef9d896"
+          }
+        ]
+      },
+      "role": "shared_texture_dependency"
+    }
+  ],
+  "category": "architecture",
+  "batch": 101,
+  "asset_id": "V38-KENNEY-CASTLE-KIT-TOWER-HEXAGON-BASE",
+  "asset_name": "tower-hexagon-base",
+  "classification": "International",
+  "original_source_url": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/castle-kit/Models/GLB%20format/tower-hexagon-base.glb",
+  "original_creator": "Kenney",
+  "license_evidence": "https://github.com/OmniTender-Systems/game-3d-assets/blob/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/castle-kit/License.txt",
+  "primary_repository_path": "Assets/International/V38-KENNEY-CASTLE-KIT/V38-KENNEY-CASTLE-KIT-TOWER-HEXAGON-BASE.glb",
+  "repository": "muse-3d-architecture",
+  "revision": "4364ec7b2bd782a3c19b00437bebf08236b15d24",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V38-KENNEY-CASTLE-KIT-TOWER-HEXAGON-BASE",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": "b8984ce96e222b5d5ba5a7a17b9a5faa3be38995",
+  "source_git_blob": "91aadb7cbbcc7a63f86d0154c8cde78eb6784b60",
+  "source_pack_license": "Licenses/V38-KENNEY-CASTLE-KIT.source.LICENSE.txt"
+}

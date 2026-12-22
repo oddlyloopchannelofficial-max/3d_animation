@@ -1,0 +1,70 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "building-sample-tower-b — Kenney, CC0-1.0 (https://creativecommons.org/publicdomain/zero/1.0/).\nOriginal creator pack: https://kenney.nl/assets/modular-buildings\nUnchanged original GLB from https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/modular-buildings/Models/GLB%20format/building-sample-tower-b.glb\nLossless gzip package. Shared original texture Textures/colormap.png: V38-KENNEY-MODULAR-BUILDINGS-COLORMAP.png.gz.part000. Attribution optional.\n",
+  "context": "International CC0 Kenney low-poly architecture kit; creator license bundled in mirrored pack; no Indian provenance.",
+  "regional_reference": "https://kenney.nl/assets/modular-buildings",
+  "sha256": "b7360904ab4a6e26098b4ae6f761a6a98022c851faf04ea7760a0ef11328c704",
+  "files": [
+    {
+      "path": "Assets/International/V38-KENNEY-MODULAR-BUILDINGS/V38-KENNEY-MODULAR-BUILDINGS-BUILDING-SAMPLE-TOWER-B.glb",
+      "bytes": 28904,
+      "sha256": "b7360904ab4a6e26098b4ae6f761a6a98022c851faf04ea7760a0ef11328c704",
+      "package": {
+        "path": "Delivery/V32/V38-KENNEY-MODULAR-BUILDINGS-BUILDING-SAMPLE-TOWER-B.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "0e9e4d2c2ca7b81aa1e571f3ea81a3d02211f5e037ab64a5a53b4208d38bb624",
+        "bytes": 4769,
+        "parts": [
+          {
+            "path": "Delivery/V32/V38-KENNEY-MODULAR-BUILDINGS-BUILDING-SAMPLE-TOWER-B.glb.gz.part000",
+            "git_blob": "6fd5b4fa203d1dbc082f41133999665c464d9eb4",
+            "bytes": 4769,
+            "sha256": "0e9e4d2c2ca7b81aa1e571f3ea81a3d02211f5e037ab64a5a53b4208d38bb624",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/6fd5b4fa203d1dbc082f41133999665c464d9eb4"
+          }
+        ]
+      }
+    },
+    {
+      "path": "Assets/International/V38-KENNEY-MODULAR-BUILDINGS/Textures/colormap.png",
+      "bytes": 7529,
+      "sha256": "66fd49be148f32e88f6c8cace67120250d1943a7856601158ad0ff24651db0b0",
+      "package": {
+        "path": "Delivery/V32/V38-KENNEY-MODULAR-BUILDINGS-COLORMAP.png.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "bff1bf5200d40b2f37052503445bc8e80f745ff5c86a16526fbf785c2beab2f4",
+        "bytes": 7112,
+        "parts": [
+          {
+            "path": "Delivery/V32/V38-KENNEY-MODULAR-BUILDINGS-COLORMAP.png.gz.part000",
+            "git_blob": "b864636e478b235523ea33a70b4852b8aef9d896",
+            "bytes": 7112,
+            "sha256": "bff1bf5200d40b2f37052503445bc8e80f745ff5c86a16526fbf785c2beab2f4",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/b864636e478b235523ea33a70b4852b8aef9d896"
+          }
+        ]
+      },
+      "role": "shared_texture_dependency"
+    }
+  ],
+  "category": "architecture",
+  "batch": 101,
+  "asset_id": "V38-KENNEY-MODULAR-BUILDINGS-BUILDING-SAMPLE-TOWER-B",
+  "asset_name": "building-sample-tower-b",
+  "classification": "International",
+  "original_source_url": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/modular-buildings/Models/GLB%20format/building-sample-tower-b.glb",
+  "original_creator": "Kenney",
+  "license_evidence": "https://github.com/OmniTender-Systems/game-3d-assets/blob/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/modular-buildings/License.txt",
+  "primary_repository_path": "Assets/International/V38-KENNEY-MODULAR-BUILDINGS/V38-KENNEY-MODULAR-BUILDINGS-BUILDING-SAMPLE-TOWER-B.glb",
+  "repository": "muse-3d-architecture",
+  "revision": "4364ec7b2bd782a3c19b00437bebf08236b15d24",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V38-KENNEY-MODULAR-BUILDINGS-BUILDING-SAMPLE-TOWER-B",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": "b8984ce96e222b5d5ba5a7a17b9a5faa3be38995",
+  "source_git_blob": "b4d4c765f0b1c2ddebade271173290323e4b398f",
+  "source_pack_license": "Licenses/V38-KENNEY-MODULAR-BUILDINGS.source.LICENSE.txt"
+}
