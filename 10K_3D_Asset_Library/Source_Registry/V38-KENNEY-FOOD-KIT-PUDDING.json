@@ -1,0 +1,70 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "pudding — Kenney, CC0-1.0 (https://creativecommons.org/publicdomain/zero/1.0/).\nOriginal creator pack: https://kenney.nl/assets/food-kit\nUnchanged original GLB from https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/food-kit/Models/GLB%20format/pudding.glb\nLossless gzip package. Shared original texture Textures/colormap.png: V38-KENNEY-FOOD-KIT-COLORMAP.png.gz.part000. Attribution optional.\n",
+  "context": "International CC0 Kenney low-poly food kit; creator license bundled in mirrored pack; no Indian provenance.",
+  "regional_reference": "https://kenney.nl/assets/food-kit",
+  "sha256": "c7a6b5f20d18d8b0540d914accd8d1cced02210d53901ad38d79d6661f71396c",
+  "files": [
+    {
+      "path": "Assets/International/V38-KENNEY-FOOD-KIT/V38-KENNEY-FOOD-KIT-PUDDING.glb",
+      "bytes": 6612,
+      "sha256": "c7a6b5f20d18d8b0540d914accd8d1cced02210d53901ad38d79d6661f71396c",
+      "package": {
+        "path": "Delivery/V32/V38-KENNEY-FOOD-KIT-PUDDING.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "77389047491660ff29633621ece08041ccce7b084672afbed8ca302f51863fd9",
+        "bytes": 2002,
+        "parts": [
+          {
+            "path": "Delivery/V32/V38-KENNEY-FOOD-KIT-PUDDING.glb.gz.part000",
+            "git_blob": "16edb6f803e6ce0da1d713778c10f8632ee0cb22",
+            "bytes": 2002,
+            "sha256": "77389047491660ff29633621ece08041ccce7b084672afbed8ca302f51863fd9",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/16edb6f803e6ce0da1d713778c10f8632ee0cb22"
+          }
+        ]
+      }
+    },
+    {
+      "path": "Assets/International/V38-KENNEY-FOOD-KIT/Textures/colormap.png",
+      "bytes": 10715,
+      "sha256": "75baf74d9483a0fc56ac21ceba346fbe16fc24a2a1bf0524c53e6bbe802e1153",
+      "package": {
+        "path": "Delivery/V32/V38-KENNEY-FOOD-KIT-COLORMAP.png.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "27beab9a4bcc53a0e10cf34969ac613741cbb065ee23b6ec847b6d791141174c",
+        "bytes": 10300,
+        "parts": [
+          {
+            "path": "Delivery/V32/V38-KENNEY-FOOD-KIT-COLORMAP.png.gz.part000",
+            "git_blob": "94a2d7122d2ac7a3eeac92a8bfc58194c0cdb4f9",
+            "bytes": 10300,
+            "sha256": "27beab9a4bcc53a0e10cf34969ac613741cbb065ee23b6ec847b6d791141174c",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/94a2d7122d2ac7a3eeac92a8bfc58194c0cdb4f9"
+          }
+        ]
+      },
+      "role": "shared_texture_dependency"
+    }
+  ],
+  "category": "objects",
+  "batch": 99,
+  "asset_id": "V38-KENNEY-FOOD-KIT-PUDDING",
+  "asset_name": "pudding",
+  "classification": "International",
+  "original_source_url": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/food-kit/Models/GLB%20format/pudding.glb",
+  "original_creator": "Kenney",
+  "license_evidence": "https://github.com/OmniTender-Systems/game-3d-assets/blob/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/food-kit/License.txt",
+  "primary_repository_path": "Assets/International/V38-KENNEY-FOOD-KIT/V38-KENNEY-FOOD-KIT-PUDDING.glb",
+  "repository": "muse-3d-objects",
+  "revision": "bee39d355be3fe001e0a779b37c5abad5405b926",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V38-KENNEY-FOOD-KIT-PUDDING",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": "b8984ce96e222b5d5ba5a7a17b9a5faa3be38995",
+  "source_git_blob": "0e194544d1446d2da60f7c2b080dae8b1e43c5d8",
+  "source_pack_license": "Licenses/V38-KENNEY-FOOD-KIT.source.LICENSE.txt"
+}

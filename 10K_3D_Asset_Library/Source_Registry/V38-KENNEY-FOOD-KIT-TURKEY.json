@@ -1,0 +1,70 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "turkey — Kenney, CC0-1.0 (https://creativecommons.org/publicdomain/zero/1.0/).\nOriginal creator pack: https://kenney.nl/assets/food-kit\nUnchanged original GLB from https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/food-kit/Models/GLB%20format/turkey.glb\nLossless gzip package. Shared original texture Textures/colormap.png: V38-KENNEY-FOOD-KIT-COLORMAP.png.gz.part000. Attribution optional.\n",
+  "context": "International CC0 Kenney low-poly food kit; creator license bundled in mirrored pack; no Indian provenance.",
+  "regional_reference": "https://kenney.nl/assets/food-kit",
+  "sha256": "7d5edab26f512fdc8a5be1e31023b559b0755fcebff06ef766842e0dd356dbf5",
+  "files": [
+    {
+      "path": "Assets/International/V38-KENNEY-FOOD-KIT/V38-KENNEY-FOOD-KIT-TURKEY.glb",
+      "bytes": 37192,
+      "sha256": "7d5edab26f512fdc8a5be1e31023b559b0755fcebff06ef766842e0dd356dbf5",
+      "package": {
+        "path": "Delivery/V32/V38-KENNEY-FOOD-KIT-TURKEY.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "4ddc4969aaf25f26df4b0946cc95c840a05a2b2fd5615ed642165fc781d8bcb5",
+        "bytes": 9659,
+        "parts": [
+          {
+            "path": "Delivery/V32/V38-KENNEY-FOOD-KIT-TURKEY.glb.gz.part000",
+            "git_blob": "cac04bf31a402009fe4d6e1aeacecfb5b00b5021",
+            "bytes": 9659,
+            "sha256": "4ddc4969aaf25f26df4b0946cc95c840a05a2b2fd5615ed642165fc781d8bcb5",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/cac04bf31a402009fe4d6e1aeacecfb5b00b5021"
+          }
+        ]
+      }
+    },
+    {
+      "path": "Assets/International/V38-KENNEY-FOOD-KIT/Textures/colormap.png",
+      "bytes": 10715,
+      "sha256": "75baf74d9483a0fc56ac21ceba346fbe16fc24a2a1bf0524c53e6bbe802e1153",
+      "package": {
+        "path": "Delivery/V32/V38-KENNEY-FOOD-KIT-COLORMAP.png.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "27beab9a4bcc53a0e10cf34969ac613741cbb065ee23b6ec847b6d791141174c",
+        "bytes": 10300,
+        "parts": [
+          {
+            "path": "Delivery/V32/V38-KENNEY-FOOD-KIT-COLORMAP.png.gz.part000",
+            "git_blob": "94a2d7122d2ac7a3eeac92a8bfc58194c0cdb4f9",
+            "bytes": 10300,
+            "sha256": "27beab9a4bcc53a0e10cf34969ac613741cbb065ee23b6ec847b6d791141174c",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/94a2d7122d2ac7a3eeac92a8bfc58194c0cdb4f9"
+          }
+        ]
+      },
+      "role": "shared_texture_dependency"
+    }
+  ],
+  "category": "objects",
+  "batch": 99,
+  "asset_id": "V38-KENNEY-FOOD-KIT-TURKEY",
+  "asset_name": "turkey",
+  "classification": "International",
+  "original_source_url": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/food-kit/Models/GLB%20format/turkey.glb",
+  "original_creator": "Kenney",
+  "license_evidence": "https://github.com/OmniTender-Systems/game-3d-assets/blob/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/food-kit/License.txt",
+  "primary_repository_path": "Assets/International/V38-KENNEY-FOOD-KIT/V38-KENNEY-FOOD-KIT-TURKEY.glb",
+  "repository": "muse-3d-objects",
+  "revision": "bee39d355be3fe001e0a779b37c5abad5405b926",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V38-KENNEY-FOOD-KIT-TURKEY",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": "b8984ce96e222b5d5ba5a7a17b9a5faa3be38995",
+  "source_git_blob": "ffaf7ab933e62f0821bd6f885b2cfd1382f6a2da",
+  "source_pack_license": "Licenses/V38-KENNEY-FOOD-KIT.source.LICENSE.txt"
+}

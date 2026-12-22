@@ -1,0 +1,70 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "cauliflower — Kenney, CC0-1.0 (https://creativecommons.org/publicdomain/zero/1.0/).\nOriginal creator pack: https://kenney.nl/assets/food-kit\nUnchanged original GLB from https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/food-kit/Models/GLB%20format/cauliflower.glb\nLossless gzip package. Shared original texture Textures/colormap.png: V38-KENNEY-FOOD-KIT-COLORMAP.png.gz.part000. Attribution optional.\n",
+  "context": "International CC0 Kenney low-poly food kit; creator license bundled in mirrored pack; no Indian provenance.",
+  "regional_reference": "https://kenney.nl/assets/food-kit",
+  "sha256": "3667f655936f1ad4de753d9b4e2123beb8723fb89b87a7500b462ea31e63f20a",
+  "files": [
+    {
+      "path": "Assets/International/V38-KENNEY-FOOD-KIT/V38-KENNEY-FOOD-KIT-CAULIFLOWER.glb",
+      "bytes": 16592,
+      "sha256": "3667f655936f1ad4de753d9b4e2123beb8723fb89b87a7500b462ea31e63f20a",
+      "package": {
+        "path": "Delivery/V32/V38-KENNEY-FOOD-KIT-CAULIFLOWER.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "7d55de177198b222abcef63d1bf1c91aab469733fa54181eb2ee734cceb26f95",
+        "bytes": 4399,
+        "parts": [
+          {
+            "path": "Delivery/V32/V38-KENNEY-FOOD-KIT-CAULIFLOWER.glb.gz.part000",
+            "git_blob": "b5ece734b5129f4692e149821e783401a8452a82",
+            "bytes": 4399,
+            "sha256": "7d55de177198b222abcef63d1bf1c91aab469733fa54181eb2ee734cceb26f95",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/b5ece734b5129f4692e149821e783401a8452a82"
+          }
+        ]
+      }
+    },
+    {
+      "path": "Assets/International/V38-KENNEY-FOOD-KIT/Textures/colormap.png",
+      "bytes": 10715,
+      "sha256": "75baf74d9483a0fc56ac21ceba346fbe16fc24a2a1bf0524c53e6bbe802e1153",
+      "package": {
+        "path": "Delivery/V32/V38-KENNEY-FOOD-KIT-COLORMAP.png.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "27beab9a4bcc53a0e10cf34969ac613741cbb065ee23b6ec847b6d791141174c",
+        "bytes": 10300,
+        "parts": [
+          {
+            "path": "Delivery/V32/V38-KENNEY-FOOD-KIT-COLORMAP.png.gz.part000",
+            "git_blob": "94a2d7122d2ac7a3eeac92a8bfc58194c0cdb4f9",
+            "bytes": 10300,
+            "sha256": "27beab9a4bcc53a0e10cf34969ac613741cbb065ee23b6ec847b6d791141174c",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/94a2d7122d2ac7a3eeac92a8bfc58194c0cdb4f9"
+          }
+        ]
+      },
+      "role": "shared_texture_dependency"
+    }
+  ],
+  "category": "objects",
+  "batch": 99,
+  "asset_id": "V38-KENNEY-FOOD-KIT-CAULIFLOWER",
+  "asset_name": "cauliflower",
+  "classification": "International",
+  "original_source_url": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/food-kit/Models/GLB%20format/cauliflower.glb",
+  "original_creator": "Kenney",
+  "license_evidence": "https://github.com/OmniTender-Systems/game-3d-assets/blob/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/food-kit/License.txt",
+  "primary_repository_path": "Assets/International/V38-KENNEY-FOOD-KIT/V38-KENNEY-FOOD-KIT-CAULIFLOWER.glb",
+  "repository": "muse-3d-objects",
+  "revision": "bee39d355be3fe001e0a779b37c5abad5405b926",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V38-KENNEY-FOOD-KIT-CAULIFLOWER",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": "b8984ce96e222b5d5ba5a7a17b9a5faa3be38995",
+  "source_git_blob": "bb31c6be53c5881a17422597a73080ee89a05b48",
+  "source_pack_license": "Licenses/V38-KENNEY-FOOD-KIT.source.LICENSE.txt"
+}

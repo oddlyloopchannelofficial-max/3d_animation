@@ -1,0 +1,70 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "hot-dog — Kenney, CC0-1.0 (https://creativecommons.org/publicdomain/zero/1.0/).\nOriginal creator pack: https://kenney.nl/assets/food-kit\nUnchanged original GLB from https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/food-kit/Models/GLB%20format/hot-dog.glb\nLossless gzip package. Shared original texture Textures/colormap.png: V38-KENNEY-FOOD-KIT-COLORMAP.png.gz.part000. Attribution optional.\n",
+  "context": "International CC0 Kenney low-poly food kit; creator license bundled in mirrored pack; no Indian provenance.",
+  "regional_reference": "https://kenney.nl/assets/food-kit",
+  "sha256": "9248794c75184c195d495d93281a756e850a0f299e9734ac2bd88aa900d720d6",
+  "files": [
+    {
+      "path": "Assets/International/V38-KENNEY-FOOD-KIT/V38-KENNEY-FOOD-KIT-HOT-DOG.glb",
+      "bytes": 27700,
+      "sha256": "9248794c75184c195d495d93281a756e850a0f299e9734ac2bd88aa900d720d6",
+      "package": {
+        "path": "Delivery/V32/V38-KENNEY-FOOD-KIT-HOT-DOG.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "5aef93d358019c01c48863dee35b4a380653c2b448844aad63f27fc01e564308",
+        "bytes": 7055,
+        "parts": [
+          {
+            "path": "Delivery/V32/V38-KENNEY-FOOD-KIT-HOT-DOG.glb.gz.part000",
+            "git_blob": "cc1eefad5ca767e96e5a975c3df60937fc47f3b5",
+            "bytes": 7055,
+            "sha256": "5aef93d358019c01c48863dee35b4a380653c2b448844aad63f27fc01e564308",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/cc1eefad5ca767e96e5a975c3df60937fc47f3b5"
+          }
+        ]
+      }
+    },
+    {
+      "path": "Assets/International/V38-KENNEY-FOOD-KIT/Textures/colormap.png",
+      "bytes": 10715,
+      "sha256": "75baf74d9483a0fc56ac21ceba346fbe16fc24a2a1bf0524c53e6bbe802e1153",
+      "package": {
+        "path": "Delivery/V32/V38-KENNEY-FOOD-KIT-COLORMAP.png.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "27beab9a4bcc53a0e10cf34969ac613741cbb065ee23b6ec847b6d791141174c",
+        "bytes": 10300,
+        "parts": [
+          {
+            "path": "Delivery/V32/V38-KENNEY-FOOD-KIT-COLORMAP.png.gz.part000",
+            "git_blob": "94a2d7122d2ac7a3eeac92a8bfc58194c0cdb4f9",
+            "bytes": 10300,
+            "sha256": "27beab9a4bcc53a0e10cf34969ac613741cbb065ee23b6ec847b6d791141174c",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/94a2d7122d2ac7a3eeac92a8bfc58194c0cdb4f9"
+          }
+        ]
+      },
+      "role": "shared_texture_dependency"
+    }
+  ],
+  "category": "objects",
+  "batch": 99,
+  "asset_id": "V38-KENNEY-FOOD-KIT-HOT-DOG",
+  "asset_name": "hot-dog",
+  "classification": "International",
+  "original_source_url": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/food-kit/Models/GLB%20format/hot-dog.glb",
+  "original_creator": "Kenney",
+  "license_evidence": "https://github.com/OmniTender-Systems/game-3d-assets/blob/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/food-kit/License.txt",
+  "primary_repository_path": "Assets/International/V38-KENNEY-FOOD-KIT/V38-KENNEY-FOOD-KIT-HOT-DOG.glb",
+  "repository": "muse-3d-objects",
+  "revision": "bee39d355be3fe001e0a779b37c5abad5405b926",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V38-KENNEY-FOOD-KIT-HOT-DOG",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": "b8984ce96e222b5d5ba5a7a17b9a5faa3be38995",
+  "source_git_blob": "7237ab74cf76cfd10ed7e4a8b525e2e1992fdc65",
+  "source_pack_license": "Licenses/V38-KENNEY-FOOD-KIT.source.LICENSE.txt"
+}

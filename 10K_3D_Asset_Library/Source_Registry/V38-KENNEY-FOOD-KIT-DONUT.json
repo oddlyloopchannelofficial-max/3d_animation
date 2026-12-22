@@ -1,0 +1,70 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "donut — Kenney, CC0-1.0 (https://creativecommons.org/publicdomain/zero/1.0/).\nOriginal creator pack: https://kenney.nl/assets/food-kit\nUnchanged original GLB from https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/food-kit/Models/GLB%20format/donut.glb\nLossless gzip package. Shared original texture Textures/colormap.png: V38-KENNEY-FOOD-KIT-COLORMAP.png.gz.part000. Attribution optional.\n",
+  "context": "International CC0 Kenney low-poly food kit; creator license bundled in mirrored pack; no Indian provenance.",
+  "regional_reference": "https://kenney.nl/assets/food-kit",
+  "sha256": "7dcd094f063efb215b2e1740c426f5b899776ce63e223ce1b1377af6c7d9ef2f",
+  "files": [
+    {
+      "path": "Assets/International/V38-KENNEY-FOOD-KIT/V38-KENNEY-FOOD-KIT-DONUT.glb",
+      "bytes": 11360,
+      "sha256": "7dcd094f063efb215b2e1740c426f5b899776ce63e223ce1b1377af6c7d9ef2f",
+      "package": {
+        "path": "Delivery/V32/V38-KENNEY-FOOD-KIT-DONUT.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "dc8409eae09c52658c92d912796d473b5a974b716e1ac33a0d763b99e127ef32",
+        "bytes": 3118,
+        "parts": [
+          {
+            "path": "Delivery/V32/V38-KENNEY-FOOD-KIT-DONUT.glb.gz.part000",
+            "git_blob": "7eba0c9f8e26fdfb21a6f0c90c660c90a6fe27ac",
+            "bytes": 3118,
+            "sha256": "dc8409eae09c52658c92d912796d473b5a974b716e1ac33a0d763b99e127ef32",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/7eba0c9f8e26fdfb21a6f0c90c660c90a6fe27ac"
+          }
+        ]
+      }
+    },
+    {
+      "path": "Assets/International/V38-KENNEY-FOOD-KIT/Textures/colormap.png",
+      "bytes": 10715,
+      "sha256": "75baf74d9483a0fc56ac21ceba346fbe16fc24a2a1bf0524c53e6bbe802e1153",
+      "package": {
+        "path": "Delivery/V32/V38-KENNEY-FOOD-KIT-COLORMAP.png.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "27beab9a4bcc53a0e10cf34969ac613741cbb065ee23b6ec847b6d791141174c",
+        "bytes": 10300,
+        "parts": [
+          {
+            "path": "Delivery/V32/V38-KENNEY-FOOD-KIT-COLORMAP.png.gz.part000",
+            "git_blob": "94a2d7122d2ac7a3eeac92a8bfc58194c0cdb4f9",
+            "bytes": 10300,
+            "sha256": "27beab9a4bcc53a0e10cf34969ac613741cbb065ee23b6ec847b6d791141174c",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/94a2d7122d2ac7a3eeac92a8bfc58194c0cdb4f9"
+          }
+        ]
+      },
+      "role": "shared_texture_dependency"
+    }
+  ],
+  "category": "objects",
+  "batch": 99,
+  "asset_id": "V38-KENNEY-FOOD-KIT-DONUT",
+  "asset_name": "donut",
+  "classification": "International",
+  "original_source_url": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/food-kit/Models/GLB%20format/donut.glb",
+  "original_creator": "Kenney",
+  "license_evidence": "https://github.com/OmniTender-Systems/game-3d-assets/blob/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/food-kit/License.txt",
+  "primary_repository_path": "Assets/International/V38-KENNEY-FOOD-KIT/V38-KENNEY-FOOD-KIT-DONUT.glb",
+  "repository": "muse-3d-objects",
+  "revision": "bee39d355be3fe001e0a779b37c5abad5405b926",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V38-KENNEY-FOOD-KIT-DONUT",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": "b8984ce96e222b5d5ba5a7a17b9a5faa3be38995",
+  "source_git_blob": "950704446389b0415cbe77fa986920e42a52d36f",
+  "source_pack_license": "Licenses/V38-KENNEY-FOOD-KIT.source.LICENSE.txt"
+}
