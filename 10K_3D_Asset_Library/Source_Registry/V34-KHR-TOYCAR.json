@@ -1,0 +1,55 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "Toy Car by Guido Odendahl (car), Eric Chadwick (extensions and scene composition). https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/ToyCar CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ Original GLB unchanged. Lossless gzip packaging. Blender preview. Retain credit and license and mark changes when redistributing CC BY material.\n",
+  "context": "Khronos glTF Sample Assets. International. See model-specific legal section.",
+  "regional_reference": "https://github.com/KhronosGroup/glTF-Sample-Assets/blob/main/Models/ToyCar/README.md",
+  "sha256": "01a60862de55cd4b9f3acfab0b0def86451800f9c42467fcd61052c16cb9838c",
+  "files": [
+    {
+      "path": "Assets/International/V34-KHR-TOYCAR.glb",
+      "bytes": 5422412,
+      "sha256": "01a60862de55cd4b9f3acfab0b0def86451800f9c42467fcd61052c16cb9838c",
+      "package": {
+        "path": "Delivery/V32/V34-KHR-TOYCAR.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "853c26f1cf2d8257a5f49eed30d47a60781d923d3bd9c7cd23dd1ef845dd5e17",
+        "bytes": 4470707,
+        "parts": [
+          {
+            "path": "Delivery/V32/V34-KHR-TOYCAR.glb.gz.part000",
+            "git_blob": "4ed876e6fc4527d759c102d29b432df162a1f6cd",
+            "bytes": 2400000,
+            "sha256": "8d2e49cac8e81e897576b470f67bbc3f074a3be88e7ea9babc03b322b5008ee1",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/4ed876e6fc4527d759c102d29b432df162a1f6cd"
+          },
+          {
+            "path": "Delivery/V32/V34-KHR-TOYCAR.glb.gz.part001",
+            "git_blob": "a59c3b693a9bcb157cf903bbf4f4b8b276403a6d",
+            "bytes": 2070707,
+            "sha256": "d77ee18e1a1fcd5d604e1869524f22b41d25e9d6b5a90a27c3891b322aa2a52f",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/a59c3b693a9bcb157cf903bbf4f4b8b276403a6d"
+          }
+        ]
+      }
+    }
+  ],
+  "category": "objects",
+  "batch": 90,
+  "asset_id": "V34-KHR-TOYCAR",
+  "asset_name": "Toy Car",
+  "classification": "International",
+  "original_source_url": "https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/ToyCar",
+  "original_creator": "Guido Odendahl (car), Eric Chadwick (extensions and scene composition)",
+  "license_evidence": "https://github.com/KhronosGroup/glTF-Sample-Assets/blob/main/Models/ToyCar/README.md",
+  "primary_repository_path": "Assets/International/V34-KHR-TOYCAR.glb",
+  "repository": "muse-3d-objects",
+  "revision": "e16961642e425f20fc52b37c6aae876e1debc504",
+  "preview_path": "https://github.com/oddlyloopchannelofficial-max/3d_animation/blob/v21-10k-real-acquisition/10K_3D_Asset_Library/Master_Control/Previews/V34-KHR-TOYCAR.jpg",
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V34-KHR-TOYCAR",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "download": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/ToyCar/glTF-Binary/ToyCar.glb",
+  "mirror": "https://github.com/KhronosGroup/glTF-Sample-Assets/blob/main/Models/ToyCar/README.md"
+}

@@ -1,0 +1,131 @@
+{
+  "sha256": "01a60862de55cd4b9f3acfab0b0def86451800f9c42467fcd61052c16cb9838c",
+  "bytes": 5422412,
+  "vertices": 77429,
+  "faces": 108936,
+  "edges": 184456,
+  "small_faces": 0,
+  "uv": true,
+  "uv_checks": [
+    {
+      "mesh": "ToyCar",
+      "textured_material": true,
+      "uv": true
+    },
+    {
+      "mesh": "Fabric",
+      "textured_material": true,
+      "uv": true
+    },
+    {
+      "mesh": "Glass",
+      "textured_material": false,
+      "uv": true
+    }
+  ],
+  "materials": 3,
+  "images": [
+    {
+      "name": "Image_0",
+      "size": [
+        1024,
+        1024
+      ],
+      "loaded": true,
+      "packed": true
+    },
+    {
+      "name": "Image_1",
+      "size": [
+        1024,
+        1024
+      ],
+      "loaded": true,
+      "packed": true
+    },
+    {
+      "name": "Image_2",
+      "size": [
+        1024,
+        1024
+      ],
+      "loaded": true,
+      "packed": true
+    },
+    {
+      "name": "Image_3",
+      "size": [
+        1024,
+        1024
+      ],
+      "loaded": true,
+      "packed": true
+    },
+    {
+      "name": "Image_4",
+      "size": [
+        512,
+        512
+      ],
+      "loaded": true,
+      "packed": true
+    },
+    {
+      "name": "Image_5",
+      "size": [
+        1024,
+        1024
+      ],
+      "loaded": true,
+      "packed": true
+    },
+    {
+      "name": "Image_6",
+      "size": [
+        512,
+        512
+      ],
+      "loaded": true,
+      "packed": true
+    },
+    {
+      "name": "Image_7",
+      "size": [
+        1024,
+        1024
+      ],
+      "loaded": true,
+      "packed": true
+    }
+  ],
+  "bounds": [
+    0.07344291731715202,
+    0.07396229356527328,
+    0.02882289234548807
+  ],
+  "geometry": "78a92419061d7ab14fce6bf2b12c2e9eb61e565aaa731641833bbed49c71aee8",
+  "finite_vertices": true,
+  "armatures": 0,
+  "actions": 0,
+  "blender": "4.3.2",
+  "exact_duplicate_matches": [],
+  "normalized_geometry_matches": [],
+  "reference_fingerprints": 1404,
+  "non_geometry_reference_count": 9,
+  "scale_status": "Scene bounds recorded. Physical scale unconfirmed.",
+  "full_validation": "PENDING",
+  "production_approval": "PENDING",
+  "muse_runtime_compatibility": "PENDING",
+  "visual_review": "Black toy car on draped red cloth. Dark body needs material review.",
+  "basic_status": "PASS_GEOMETRY_TEXTURE_INTEGRITY",
+  "preview_rendered": true,
+  "normals": "finite nonzero face normals",
+  "transforms": "finite nonsingular",
+  "dependencies": "embedded images loaded",
+  "meshes": 3,
+  "boundary_review": "production pending",
+  "topology_status": "Zero degenerate triangles. Manifold review pending.",
+  "rig_animation": "Static, no armatures or actions",
+  "remote_verification": "Each pinned part read back byte for byte. Gzip reassembled and decompressed.",
+  "legacy_check": "750 registry hash, available geometry signatures and triangle counts compared. Legacy algorithm equivalence not proven."
+}

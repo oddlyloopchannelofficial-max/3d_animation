@@ -110119,5 +110119,173 @@
     ],
     "validation": "Master_Control/QUALITY_TRACKER.json",
     "visual_review": "Single view screened. Canopied passenger seat, handlebar, three wheels and frame visible."
+  },
+  {
+    "license": "CC0-1.0",
+    "attribution_required": false,
+    "attribution_notice": "Toy Car by Guido Odendahl (car), Eric Chadwick (extensions and scene composition). https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/ToyCar CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ Original GLB unchanged. Lossless gzip packaging. Blender preview. Retain credit and license and mark changes when redistributing CC BY material.\n",
+    "context": "Khronos glTF Sample Assets. International. See model-specific legal section.",
+    "regional_reference": "https://github.com/KhronosGroup/glTF-Sample-Assets/blob/main/Models/ToyCar/README.md",
+    "sha256": "01a60862de55cd4b9f3acfab0b0def86451800f9c42467fcd61052c16cb9838c",
+    "files": [
+      {
+        "path": "Assets/International/V34-KHR-TOYCAR.glb",
+        "bytes": 5422412,
+        "sha256": "01a60862de55cd4b9f3acfab0b0def86451800f9c42467fcd61052c16cb9838c",
+        "package": {
+          "path": "Delivery/V32/V34-KHR-TOYCAR.glb.gz",
+          "format": "gzip-multipart-v1",
+          "sha256": "853c26f1cf2d8257a5f49eed30d47a60781d923d3bd9c7cd23dd1ef845dd5e17",
+          "bytes": 4470707,
+          "parts": [
+            {
+              "path": "Delivery/V32/V34-KHR-TOYCAR.glb.gz.part000",
+              "git_blob": "4ed876e6fc4527d759c102d29b432df162a1f6cd",
+              "bytes": 2400000,
+              "sha256": "8d2e49cac8e81e897576b470f67bbc3f074a3be88e7ea9babc03b322b5008ee1",
+              "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/4ed876e6fc4527d759c102d29b432df162a1f6cd"
+            },
+            {
+              "path": "Delivery/V32/V34-KHR-TOYCAR.glb.gz.part001",
+              "git_blob": "a59c3b693a9bcb157cf903bbf4f4b8b276403a6d",
+              "bytes": 2070707,
+              "sha256": "d77ee18e1a1fcd5d604e1869524f22b41d25e9d6b5a90a27c3891b322aa2a52f",
+              "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/a59c3b693a9bcb157cf903bbf4f4b8b276403a6d"
+            }
+          ]
+        }
+      }
+    ],
+    "category": "objects",
+    "batch": 90,
+    "id": "V34-KHR-TOYCAR",
+    "name": "Toy Car",
+    "source": "https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/ToyCar",
+    "download": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/ToyCar/glTF-Binary/ToyCar.glb",
+    "bytes": 5422412,
+    "path": "Assets/International/V34-KHR-TOYCAR.glb",
+    "region": "International",
+    "repo": "muse-3d-objects",
+    "primary_sha256": "01a60862de55cd4b9f3acfab0b0def86451800f9c42467fcd61052c16cb9838c",
+    "remote_commit": "e16961642e425f20fc52b37c6aae876e1debc504",
+    "remote_verified": true,
+    "master_commit": null,
+    "repository_url": "https://github.com/oddlyloopchannelofficial-max/muse-3d-objects",
+    "preview": "Master_Control/Previews/V34-KHR-TOYCAR.jpg",
+    "preview_local": "Previews/V34-KHR-TOYCAR.jpg",
+    "preview_file": {
+      "path": "Previews/V34-KHR-TOYCAR.jpg",
+      "bytes": 17087,
+      "sha256": "bbbd1cebe3fbf9c7a247dcc30a9081e0a08acc51af0ce7a1585be7f72e7f4ada"
+    },
+    "preview_url": "https://github.com/oddlyloopchannelofficial-max/3d_animation/blob/v21-10k-real-acquisition/10K_3D_Asset_Library/Master_Control/Previews/V34-KHR-TOYCAR.jpg",
+    "creator": "Guido Odendahl (car), Eric Chadwick (extensions and scene composition)",
+    "evidence": "https://github.com/KhronosGroup/glTF-Sample-Assets/blob/main/Models/ToyCar/README.md",
+    "redistribution": "CC0-1.0",
+    "quality_grade": "REVIEW_REQUIRED",
+    "status": "REVIEW_REQUIRED",
+    "selectable": false,
+    "counted_download": true,
+    "dependencies": [],
+    "textures": 8,
+    "muse_compatibility": "LIVE_TEST_PENDING",
+    "tags": [
+      "International",
+      "Khronos",
+      "ToyCar"
+    ],
+    "validation": "Master_Control/QUALITY_TRACKER.json",
+    "visual_review": "Black toy car on draped red cloth. Dark body needs material review."
+  },
+  {
+    "license": "CC-BY-4.0",
+    "attribution_required": true,
+    "attribution_notice": "Anisotropy Barn Lamp by Eric Chadwick, Copyright 2023 Wayfair, LLC. https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/AnisotropyBarnLamp CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/ Original GLB unchanged. Lossless gzip packaging. Blender preview. Retain credit and license and mark changes when redistributing CC BY material.\n",
+    "context": "Khronos glTF Sample Assets. International. See model-specific legal section.",
+    "regional_reference": "https://github.com/KhronosGroup/glTF-Sample-Assets/blob/main/Models/AnisotropyBarnLamp/README.md",
+    "sha256": "0e728826c30bd6f3a18a0911db9f5f9ddc2dafa8e20bf9c3312c9625d1e32a24",
+    "files": [
+      {
+        "path": "Assets/International/V34-KHR-ANISOTROPYBARNLAMP.glb",
+        "bytes": 7833440,
+        "sha256": "0e728826c30bd6f3a18a0911db9f5f9ddc2dafa8e20bf9c3312c9625d1e32a24",
+        "package": {
+          "path": "Delivery/V32/V34-KHR-ANISOTROPYBARNLAMP.glb.gz",
+          "format": "gzip-multipart-v1",
+          "sha256": "71f591df0546c2eadee5a30b983ba3cf3bad30bdaa868f488cfd73e361f6a066",
+          "bytes": 7684086,
+          "parts": [
+            {
+              "path": "Delivery/V32/V34-KHR-ANISOTROPYBARNLAMP.glb.gz.part000",
+              "git_blob": "762b3ff7bcfcbbac0257f87efc8f400bdc7d728b",
+              "bytes": 2400000,
+              "sha256": "6c7015bfa13db17beb0fef594695ef8d515f466043dd2b0a1c4574f0ff86977b",
+              "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/762b3ff7bcfcbbac0257f87efc8f400bdc7d728b"
+            },
+            {
+              "path": "Delivery/V32/V34-KHR-ANISOTROPYBARNLAMP.glb.gz.part001",
+              "git_blob": "5f24ee3c26a7741e5fb0270bc7cfa3bb4ebecd83",
+              "bytes": 2400000,
+              "sha256": "64291a948cc018b686e36e2128a68d85ee36005ceb46a76f7a3ed6b6fa4980d0",
+              "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/5f24ee3c26a7741e5fb0270bc7cfa3bb4ebecd83"
+            },
+            {
+              "path": "Delivery/V32/V34-KHR-ANISOTROPYBARNLAMP.glb.gz.part002",
+              "git_blob": "8d9482dc8291817522060020a2ddd73d7988344b",
+              "bytes": 2400000,
+              "sha256": "f6e7008fde7197d742d2a59822cf2478f4c914daace3361bc3723e648a01d95d",
+              "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/8d9482dc8291817522060020a2ddd73d7988344b"
+            },
+            {
+              "path": "Delivery/V32/V34-KHR-ANISOTROPYBARNLAMP.glb.gz.part003",
+              "git_blob": "11c3c389590a75d77e7f89a8c67b75a7f7202e70",
+              "bytes": 484086,
+              "sha256": "d6f61aed2c40c91ea69f4e8df161219c4f55282353004c674e553b4d333f92f7",
+              "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/11c3c389590a75d77e7f89a8c67b75a7f7202e70"
+            }
+          ]
+        }
+      }
+    ],
+    "category": "objects",
+    "batch": 90,
+    "id": "V34-KHR-ANISOTROPYBARNLAMP",
+    "name": "Anisotropy Barn Lamp",
+    "source": "https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/AnisotropyBarnLamp",
+    "download": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/AnisotropyBarnLamp/glTF-Binary/AnisotropyBarnLamp.glb",
+    "bytes": 7833440,
+    "path": "Assets/International/V34-KHR-ANISOTROPYBARNLAMP.glb",
+    "region": "International",
+    "repo": "muse-3d-objects",
+    "primary_sha256": "0e728826c30bd6f3a18a0911db9f5f9ddc2dafa8e20bf9c3312c9625d1e32a24",
+    "remote_commit": "e16961642e425f20fc52b37c6aae876e1debc504",
+    "remote_verified": true,
+    "master_commit": null,
+    "repository_url": "https://github.com/oddlyloopchannelofficial-max/muse-3d-objects",
+    "preview": "Master_Control/Previews/V34-KHR-ANISOTROPYBARNLAMP.jpg",
+    "preview_local": "Previews/V34-KHR-ANISOTROPYBARNLAMP.jpg",
+    "preview_file": {
+      "path": "Previews/V34-KHR-ANISOTROPYBARNLAMP.jpg",
+      "bytes": 20169,
+      "sha256": "99370c8ef375c463f6c25727d78289cd0379d0b250d6ef9ed62bb4748a94fb38"
+    },
+    "preview_url": "https://github.com/oddlyloopchannelofficial-max/3d_animation/blob/v21-10k-real-acquisition/10K_3D_Asset_Library/Master_Control/Previews/V34-KHR-ANISOTROPYBARNLAMP.jpg",
+    "creator": "Eric Chadwick, Copyright 2023 Wayfair, LLC",
+    "evidence": "https://github.com/KhronosGroup/glTF-Sample-Assets/blob/main/Models/AnisotropyBarnLamp/README.md",
+    "redistribution": "CC-BY-4.0",
+    "quality_grade": "REVIEW_REQUIRED",
+    "status": "REVIEW_REQUIRED",
+    "selectable": false,
+    "counted_download": true,
+    "dependencies": [],
+    "textures": 4,
+    "muse_compatibility": "LIVE_TEST_PENDING",
+    "tags": [
+      "International",
+      "Khronos",
+      "AnisotropyBarnLamp"
+    ],
+    "validation": "Master_Control/QUALITY_TRACKER.json",
+    "visual_review": "Wall bracket, adjustable arm, shade and bulb visible. Anisotropy requires material review."
   }
 ]

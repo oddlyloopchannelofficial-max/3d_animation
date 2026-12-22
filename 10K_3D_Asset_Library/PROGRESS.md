@@ -1,3 +1,3 @@
-# V33 · Batch 089 complete
+# V34 · Batch 090 complete
 
-1,406 counted after excluding five alternate scans and adding Golden India Model, Indian House Old and Indian Ricksha under CC BY 4.0. Indian focus 519 (495 legacy provisional), international 887. 8,594 remaining. Channakeshwara held. Full validation, production and Muse approvals 0. Pending uploads 0. Next batch 090.
+1,408 counted. Indian focus 519 (495 provisional), international 889. 8,592 remaining. Added Toy Car and Anisotropy Barn Lamp. Krishna MUEC excluded as duplicate of batch 074. Channakeshwara held. Full validation, production approval and Muse runtime verified 0. Pending uploads 0. Next batch 091.
