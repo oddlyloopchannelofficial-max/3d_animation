@@ -1,3 +1,3 @@
-# V33 reconciliation
+# V33 · Batch 087 complete
 
-1,403 counted after excluding five alternate scans of existing Cleveland Museum objects. All files retained. Indian focus 516 including 495 legacy provisional, international 887. Remaining 8,597. Batch 086 complete, 087 open. Channakeshwara scan held. Pending uploads 0. Full validation, production and Muse approvals 0. See Master_Control/V33_reconciliation.json.
+1,404 counted after excluding five alternate scans and adding Golden India Model under CC BY 4.0. Indian focus 517 (495 legacy provisional), international 887. 8,596 remaining. Channakeshwara held. Full validation, production and Muse approvals 0. Pending uploads 0. Next batch 088.

@@ -33843,5 +33843,66 @@
       "bytes": 32644,
       "sha256": "65a88c870a1fb6c117de056c63efac1741f581e537e8271989a25356f387cde7"
     }
+  },
+  "V33-SMVK-1989-04-0030": {
+    "repo": "muse-3d-objects",
+    "commit": "7ce08758c7dbf05c81312e24750f9c56f9507404",
+    "files": [
+      {
+        "path": "Assets/Indian/V33-SMVK-1989-04-0030.glb",
+        "bytes": 16047120,
+        "sha256": "6611b1d73f635916085a6ea6628f4ead30f55451d9c53af70b68f9387676bdc9",
+        "package": {
+          "path": "Delivery/V32/V33-SMVK-1989-04-0030.glb.gz",
+          "format": "gzip-multipart-v1",
+          "sha256": "3ce9e795e8e9aefe7a271169f2bc9f218f7cada0907f78676cc8d197dd5cb87b",
+          "bytes": 11755580,
+          "parts": [
+            {
+              "path": "Delivery/V32/V33-SMVK-1989-04-0030.glb.gz.part000",
+              "git_blob": "f59ff12706a2f502e2af3f01512fd4335d433f97",
+              "bytes": 2400000,
+              "sha256": "d557a78e3b37d49443126552977fb2535b44d3540f8e351f2f832816e5a77e57",
+              "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/f59ff12706a2f502e2af3f01512fd4335d433f97"
+            },
+            {
+              "path": "Delivery/V32/V33-SMVK-1989-04-0030.glb.gz.part001",
+              "git_blob": "b0e98591484529493bd82a3890e7782316274135",
+              "bytes": 2400000,
+              "sha256": "f6554ae8232ce0cebc7c8cf5763b960e2a05c5af3a7c236b3b5c3124d00432e7",
+              "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/b0e98591484529493bd82a3890e7782316274135"
+            },
+            {
+              "path": "Delivery/V32/V33-SMVK-1989-04-0030.glb.gz.part002",
+              "git_blob": "868b09b29384ae9c7ad06e9dc5479af26e159baa",
+              "bytes": 2400000,
+              "sha256": "b2870263c59cd0d77e0f572c516d79d16b4f2313b293db126cef8779a6368e26",
+              "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/868b09b29384ae9c7ad06e9dc5479af26e159baa"
+            },
+            {
+              "path": "Delivery/V32/V33-SMVK-1989-04-0030.glb.gz.part003",
+              "git_blob": "99d582ee2ae060fa89d5d67ef9d12949dd7fbd31",
+              "bytes": 2400000,
+              "sha256": "0a718dd64e684f896406ea7b679882bffa3067839c6106a3b574cb423da1a079",
+              "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/99d582ee2ae060fa89d5d67ef9d12949dd7fbd31"
+            },
+            {
+              "path": "Delivery/V32/V33-SMVK-1989-04-0030.glb.gz.part004",
+              "git_blob": "50ea176bfba6ea6f35c06490b606a5854c94ac8b",
+              "bytes": 2155580,
+              "sha256": "990c6a7a0246d7523b100fc0bd2f81df09a2fd08ab044087bd56d4daec3f6049",
+              "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/50ea176bfba6ea6f35c06490b606a5854c94ac8b"
+            }
+          ]
+        }
+      }
+    ],
+    "review": [],
+    "portrait": null,
+    "preview": {
+      "path": "Previews/V33-SMVK-1989-04-0030.jpg",
+      "bytes": 41899,
+      "sha256": "3b40014391acf441dd061e7e46fbe70426ee465c912c042549d5f71d596b4607"
+    }
   }
 }

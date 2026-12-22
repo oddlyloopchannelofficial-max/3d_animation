@@ -1,0 +1,72 @@
+{
+  "sha256": "6611b1d73f635916085a6ea6628f4ead30f55451d9c53af70b68f9387676bdc9",
+  "bytes": 16047120,
+  "vertices": 251456,
+  "faces": 393834,
+  "edges": 644473,
+  "small_faces": 0,
+  "uv": true,
+  "uv_checks": [
+    {
+      "mesh": "Model_material0_0",
+      "textured_material": true,
+      "uv": true
+    },
+    {
+      "mesh": "Model_material0_0.001",
+      "textured_material": true,
+      "uv": true
+    },
+    {
+      "mesh": "Model_material0_0.002",
+      "textured_material": true,
+      "uv": true
+    },
+    {
+      "mesh": "Model_material0_0.003",
+      "textured_material": true,
+      "uv": true
+    }
+  ],
+  "materials": 1,
+  "images": [
+    {
+      "name": "Image_0",
+      "size": [
+        4096,
+        4096
+      ],
+      "loaded": true,
+      "packed": true
+    }
+  ],
+  "bounds": [
+    347.1595001220703,
+    258.08362579345703,
+    409.3094940185547
+  ],
+  "geometry": "4e57e181e55583caa15c20e5f59d397b36c6203df4dbfda031874d6084040f68",
+  "finite_vertices": true,
+  "armatures": 0,
+  "actions": 0,
+  "blender": "4.3.2",
+  "exact_duplicate_matches": [],
+  "normalized_geometry_matches": [],
+  "reference_fingerprints": 1401,
+  "non_geometry_reference_count": 9,
+  "scale_status": "409 scene units high. Unverified physical units. Review before placement.",
+  "full_validation": "PENDING",
+  "production_approval": "PENDING",
+  "muse_runtime_compatibility": "PENDING",
+  "visual_review": "Single view screened. Freestanding ornate metal seat form visible. Exact function unresolved.",
+  "basic_status": "PASS_GEOMETRY_TEXTURE_INTEGRITY",
+  "preview_rendered": true,
+  "normals": "finite nonzero face normals",
+  "transforms": "finite nonsingular",
+  "dependencies": "embedded images loaded",
+  "meshes": 4,
+  "boundary_review": "production pending",
+  "topology_status": "Triangle integrity pass; manifold review pending",
+  "remote_verification": "Independent byte readback of every part and lossless SHA-256 reconstruction",
+  "legacy_check": "750-index SHA, available geometry signatures, triangle counts, names and source identifiers checked. No matching face count. Legacy signatures not proven algorithm-equivalent."
+}
