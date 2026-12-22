@@ -1,0 +1,94 @@
+{
+  "sha256": "faa2e19329961652b585cc62132ef50b1d95dca8a6a2fd63409158e680563761",
+  "bytes": 1819824,
+  "vertices": 8550,
+  "faces": 14036,
+  "edges": 22514,
+  "small_faces": 0,
+  "uv": true,
+  "uv_checks": [
+    {
+      "mesh": "Flowers1",
+      "textured_material": true,
+      "uv": true
+    },
+    {
+      "mesh": "GlassAlpha",
+      "textured_material": false,
+      "uv": true
+    },
+    {
+      "mesh": "Flowers2",
+      "textured_material": true,
+      "uv": true
+    },
+    {
+      "mesh": "GlassTransmission",
+      "textured_material": true,
+      "uv": true
+    }
+  ],
+  "materials": 3,
+  "images": [
+    {
+      "name": "Image_0",
+      "size": [
+        1024,
+        1024
+      ],
+      "loaded": true,
+      "packed": true
+    },
+    {
+      "name": "Image_1",
+      "size": [
+        1024,
+        1024
+      ],
+      "loaded": true,
+      "packed": true
+    },
+    {
+      "name": "Image_2",
+      "size": [
+        1024,
+        1024
+      ],
+      "loaded": true,
+      "packed": true
+    },
+    {
+      "name": "Image_3",
+      "size": [
+        1024,
+        1024
+      ],
+      "loaded": true,
+      "packed": true
+    }
+  ],
+  "bounds": [
+    0.21727445721626282,
+    0.1424931138753891,
+    0.20321935415267944
+  ],
+  "geometry": "9e1f855850339df21e4bc08cbc0b6b98e3208a7abf84eb345d2f76ddcb172d3f",
+  "finite_vertices": true,
+  "armatures": 0,
+  "actions": 0,
+  "blender": "4.3.2",
+  "exact_duplicate_matches": [],
+  "normalized_geometry_matches": [],
+  "reference_fingerprints": 1415,
+  "non_geometry_reference_count": 9,
+  "scale_status": "Requires documented real-world reference",
+  "full_validation": "PENDING",
+  "production_approval": "PENDING",
+  "muse_runtime_compatibility": "PENDING",
+  "visual_review": "Preview rendered; full visual/material review pending.",
+  "basic_status": "PASS_GEOMETRY_TEXTURE_INTEGRITY",
+  "preview_rendered": true,
+  "topology_status": "Basic geometry checks passed; full topology review pending.",
+  "remote_verification": "Pinned package retrieved independently, compressed SHA-256 matched, decompressed original byte-for-byte and original SHA-256 verified.",
+  "legacy_check": "Current registry original hash, source ID and available geometry signatures checked; no match."
+}

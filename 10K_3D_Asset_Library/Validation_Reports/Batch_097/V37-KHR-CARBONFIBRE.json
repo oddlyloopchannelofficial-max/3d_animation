@@ -1,0 +1,70 @@
+{
+  "sha256": "2def0763e86c723bccdf6ad234f4f858c678f2f2c3beee7fd1f003a1881c656e",
+  "bytes": 429880,
+  "vertices": 2129,
+  "faces": 3968,
+  "edges": 6094,
+  "small_faces": 0,
+  "uv": true,
+  "uv_checks": [
+    {
+      "mesh": "CarbonFibre",
+      "textured_material": true,
+      "uv": true
+    }
+  ],
+  "materials": 1,
+  "images": [
+    {
+      "name": "Image_0",
+      "size": [
+        256,
+        256
+      ],
+      "loaded": true,
+      "packed": true
+    },
+    {
+      "name": "Image_1",
+      "size": [
+        512,
+        512
+      ],
+      "loaded": true,
+      "packed": true
+    },
+    {
+      "name": "Image_2",
+      "size": [
+        128,
+        128
+      ],
+      "loaded": true,
+      "packed": true
+    }
+  ],
+  "bounds": [
+    1.0,
+    1.0,
+    1.0
+  ],
+  "geometry": "be88a1519ad2e2620777531ff8cb35db8a8e0f5f77d26b565853c7660bd43bca",
+  "finite_vertices": true,
+  "armatures": 0,
+  "actions": 0,
+  "blender": "4.3.2",
+  "exact_duplicate_matches": [],
+  "normalized_geometry_matches": [],
+  "reference_fingerprints": 1415,
+  "non_geometry_reference_count": 9,
+  "scale_status": "Requires documented real-world reference",
+  "full_validation": "PENDING",
+  "production_approval": "PENDING",
+  "muse_runtime_compatibility": "PENDING",
+  "visual_review": "Preview rendered; full visual/material review pending.",
+  "basic_status": "PASS_GEOMETRY_TEXTURE_INTEGRITY",
+  "preview_rendered": true,
+  "topology_status": "Basic geometry checks passed; full topology review pending.",
+  "remote_verification": "Pinned package retrieved independently, compressed SHA-256 matched, decompressed original byte-for-byte and original SHA-256 verified.",
+  "legacy_check": "Current registry original hash, source ID and available geometry signatures checked; no match."
+}

@@ -1,0 +1,49 @@
+{
+  "license": "CC-BY-4.0",
+  "attribution_required": true,
+  "attribution_notice": "CarbonFibre — Wayfair / Eric Chadwick. CC BY 4.0 https://creativecommons.org/licenses/by/4.0/\nSource: https://github.com/KhronosGroup/glTF-Sample-Assets/tree/6927e3f720516e33929f0361d564a2c075f4b3d2/Models/CarbonFibre\nOriginal GLB unchanged; lossless gzip packaging and validation preview. Retain applicable attribution and license, and indicate modifications. No endorsement implied.\n",
+  "context": "International official Khronos glTF sample asset; not India-specific, full production review pending. Material sample sphere; count one source material asset.",
+  "regional_reference": "https://github.com/KhronosGroup/glTF-Sample-Assets/tree/6927e3f720516e33929f0361d564a2c075f4b3d2/Models/CarbonFibre",
+  "sha256": "2def0763e86c723bccdf6ad234f4f858c678f2f2c3beee7fd1f003a1881c656e",
+  "files": [
+    {
+      "path": "Assets/International/V37-KHR-CARBONFIBRE.glb",
+      "bytes": 429880,
+      "sha256": "2def0763e86c723bccdf6ad234f4f858c678f2f2c3beee7fd1f003a1881c656e",
+      "package": {
+        "path": "Delivery/V32/V37-KHR-CARBONFIBRE.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "99e81de9abedd99de85f2b29341a4d92b4ebc6cc91a2f09f17989c07568a30be",
+        "bytes": 387578,
+        "parts": [
+          {
+            "path": "Delivery/V32/V37-KHR-CARBONFIBRE.glb.gz.part000",
+            "git_blob": "ce11df6eb485d2d4e2886f9b05f2002bfd5bfc30",
+            "bytes": 387578,
+            "sha256": "99e81de9abedd99de85f2b29341a4d92b4ebc6cc91a2f09f17989c07568a30be",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-materials/git/blobs/ce11df6eb485d2d4e2886f9b05f2002bfd5bfc30"
+          }
+        ]
+      }
+    }
+  ],
+  "category": "materials",
+  "batch": 97,
+  "asset_id": "V37-KHR-CARBONFIBRE",
+  "asset_name": "CarbonFibre",
+  "classification": "International",
+  "original_source_url": "https://github.com/KhronosGroup/glTF-Sample-Assets/tree/6927e3f720516e33929f0361d564a2c075f4b3d2/Models/CarbonFibre",
+  "original_creator": "Wayfair / Eric Chadwick",
+  "license_evidence": "https://github.com/KhronosGroup/glTF-Sample-Assets/blob/6927e3f720516e33929f0361d564a2c075f4b3d2/Models/CarbonFibre/README.md#legal",
+  "primary_repository_path": "Assets/International/V37-KHR-CARBONFIBRE.glb",
+  "repository": "muse-3d-materials",
+  "revision": "50cc30f5bc4df3c0b37e9321ebda350b9e529e70",
+  "preview_path": "https://github.com/oddlyloopchannelofficial-max/3d_animation/blob/v21-10k-real-acquisition/10K_3D_Asset_Library/Master_Control/Previews/V37-KHR-CARBONFIBRE.jpg",
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V37-KHR-CARBONFIBRE",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "download": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/6927e3f720516e33929f0361d564a2c075f4b3d2/Models/CarbonFibre/glTF-Binary/CarbonFibre.glb",
+  "source_commit": "6927e3f720516e33929f0361d564a2c075f4b3d2",
+  "source_git_blob": "9ed2885eba443d115246b2324cdb713ee0889009"
+}

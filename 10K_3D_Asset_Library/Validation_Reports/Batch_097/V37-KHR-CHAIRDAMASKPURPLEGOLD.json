@@ -1,0 +1,174 @@
+{
+  "sha256": "9862ff753f25ca6738bf5924afbfde01b794fae73db3f94bcd8cdc7cc570d9bb",
+  "bytes": 2028924,
+  "vertices": 6275,
+  "faces": 9984,
+  "edges": 16188,
+  "small_faces": 0,
+  "uv": true,
+  "uv_checks": [
+    {
+      "mesh": "oval-tufted-chair_legs-frame",
+      "textured_material": true,
+      "uv": true
+    },
+    {
+      "mesh": "oval-tufted-chair_legs-hardware",
+      "textured_material": true,
+      "uv": true
+    },
+    {
+      "mesh": "oval-tufted-chair_back-panel",
+      "textured_material": true,
+      "uv": true
+    },
+    {
+      "mesh": "oval-tufted-chair_back-fabric",
+      "textured_material": true,
+      "uv": true
+    },
+    {
+      "mesh": "oval-tufted-chair_back-buttons",
+      "textured_material": true,
+      "uv": true
+    },
+    {
+      "mesh": "oval-tufted-chair_back-welt",
+      "textured_material": true,
+      "uv": true
+    },
+    {
+      "mesh": "oval-tufted-chair_seat-panel",
+      "textured_material": true,
+      "uv": true
+    },
+    {
+      "mesh": "oval-tufted-chair_seat-label",
+      "textured_material": true,
+      "uv": true
+    },
+    {
+      "mesh": "oval-tufted-chair_seat-fabric",
+      "textured_material": true,
+      "uv": true
+    },
+    {
+      "mesh": "oval-tufted-chair_seat-buttons",
+      "textured_material": true,
+      "uv": true
+    },
+    {
+      "mesh": "oval-tufted-chair_seat-welt",
+      "textured_material": true,
+      "uv": true
+    }
+  ],
+  "materials": 4,
+  "images": [
+    {
+      "name": "Image_0",
+      "size": [
+        512,
+        512
+      ],
+      "loaded": true,
+      "packed": true
+    },
+    {
+      "name": "Image_1",
+      "size": [
+        512,
+        512
+      ],
+      "loaded": true,
+      "packed": true
+    },
+    {
+      "name": "Image_2",
+      "size": [
+        512,
+        512
+      ],
+      "loaded": true,
+      "packed": true
+    },
+    {
+      "name": "Image_3",
+      "size": [
+        512,
+        512
+      ],
+      "loaded": true,
+      "packed": true
+    },
+    {
+      "name": "Image_4",
+      "size": [
+        128,
+        128
+      ],
+      "loaded": true,
+      "packed": true
+    },
+    {
+      "name": "Image_5",
+      "size": [
+        512,
+        512
+      ],
+      "loaded": true,
+      "packed": true
+    },
+    {
+      "name": "Image_6",
+      "size": [
+        512,
+        512
+      ],
+      "loaded": true,
+      "packed": true
+    },
+    {
+      "name": "Image_7",
+      "size": [
+        512,
+        512
+      ],
+      "loaded": true,
+      "packed": true
+    },
+    {
+      "name": "Image_8",
+      "size": [
+        1024,
+        512
+      ],
+      "loaded": true,
+      "packed": true
+    }
+  ],
+  "bounds": [
+    0.8286142647266388,
+    0.5718295574188232,
+    0.6873546573915519
+  ],
+  "geometry": "b340203436f6daae4b025c2f8548232a32093af9d34ac2dca3157d7cf98934a4",
+  "finite_vertices": true,
+  "armatures": 0,
+  "actions": 0,
+  "blender": "4.3.2",
+  "exact_duplicate_matches": [],
+  "normalized_geometry_matches": [],
+  "reference_fingerprints": 1415,
+  "non_geometry_reference_count": 9,
+  "scale_status": "Requires documented real-world reference",
+  "full_validation": "PENDING",
+  "production_approval": "PENDING",
+  "muse_runtime_compatibility": "PENDING",
+  "visual_review": "Preview rendered; full visual/material review pending.",
+  "basic_status": "PASS_GEOMETRY_TEXTURE_INTEGRITY",
+  "preview_rendered": true,
+  "topology_status": "Basic geometry checks passed; full topology review pending.",
+  "remote_verification": "Pinned package retrieved independently, compressed SHA-256 matched, decompressed original byte-for-byte and original SHA-256 verified.",
+  "legacy_check": "Current registry original hash, source ID and available geometry signatures checked; no match."
+}

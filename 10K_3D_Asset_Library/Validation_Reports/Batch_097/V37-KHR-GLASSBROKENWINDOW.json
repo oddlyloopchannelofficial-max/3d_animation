@@ -1,0 +1,98 @@
+{
+  "sha256": "66c4261fc0f5fe77f11a4f457b61774e5c7f43f9a382b49720cef0e128738416",
+  "bytes": 1076624,
+  "vertices": 984,
+  "faces": 987,
+  "edges": 1896,
+  "small_faces": 0,
+  "uv": true,
+  "uv_checks": [
+    {
+      "mesh": "WindowFrame",
+      "textured_material": true,
+      "uv": true
+    },
+    {
+      "mesh": "WindowsGlass",
+      "textured_material": true,
+      "uv": true
+    },
+    {
+      "mesh": "WindowClasp",
+      "textured_material": true,
+      "uv": true
+    }
+  ],
+  "materials": 3,
+  "images": [
+    {
+      "name": "Image_0",
+      "size": [
+        1024,
+        1024
+      ],
+      "loaded": true,
+      "packed": true
+    },
+    {
+      "name": "Image_1",
+      "size": [
+        1024,
+        1024
+      ],
+      "loaded": true,
+      "packed": true
+    },
+    {
+      "name": "Image_2",
+      "size": [
+        1024,
+        1024
+      ],
+      "loaded": true,
+      "packed": true
+    },
+    {
+      "name": "Image_3",
+      "size": [
+        1024,
+        1024
+      ],
+      "loaded": true,
+      "packed": true
+    },
+    {
+      "name": "Image_4",
+      "size": [
+        256,
+        256
+      ],
+      "loaded": true,
+      "packed": true
+    }
+  ],
+  "bounds": [
+    0.5079998970031738,
+    0.03808800131082535,
+    0.5164708437951049
+  ],
+  "geometry": "6d261ff584a37ddb13a786bd004a645e7f6592b8c0784125c98ded949dfa711b",
+  "finite_vertices": true,
+  "armatures": 0,
+  "actions": 0,
+  "blender": "4.3.2",
+  "exact_duplicate_matches": [],
+  "normalized_geometry_matches": [],
+  "reference_fingerprints": 1415,
+  "non_geometry_reference_count": 9,
+  "scale_status": "Requires documented real-world reference",
+  "full_validation": "PENDING",
+  "production_approval": "PENDING",
+  "muse_runtime_compatibility": "PENDING",
+  "visual_review": "Preview rendered; full visual/material review pending.",
+  "basic_status": "PASS_GEOMETRY_TEXTURE_INTEGRITY",
+  "preview_rendered": true,
+  "topology_status": "Basic geometry checks passed; full topology review pending.",
+  "remote_verification": "Pinned package retrieved independently, compressed SHA-256 matched, decompressed original byte-for-byte and original SHA-256 verified.",
+  "legacy_check": "Current registry original hash, source ID and available geometry signatures checked; no match."
+}
