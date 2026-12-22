@@ -46,10 +46,17 @@
     "Verify botanical identity, cultural context, physical scale, topology and multiview duplicates",
     "No connected Muse runtime"
   ],
-  "next": "Batch 094. Prioritize new India-specific objects. Skip duplicate Krishna and tiffin, retain temple hold. Check source rights before considering derived Saraswati scan.",
+  "next": "Batch 094. Read Master_Control/V34_094_recovery.json before attempting Elephanta Caves. Retain Channakeshwara hold.",
   "batch_012_held": 2,
   "review_report": "Master_Control/Review_012/results.json",
-  "pending_uploads": [],
+  "pending_uploads": [
+    {
+      "batch": 94,
+      "sha256": "a6ef235b363fd7da1bdd930dbe2eea8e5dc9e226b36e8cefa82a3a2808766578",
+      "record": "Master_Control/V34_094_recovery.json",
+      "status": "unpublished candidate, validation and readback required"
+    }
+  ],
   "batch_receipt": "Master_Control/V34_093.json",
   "rejected_candidates": [
     "399504",
@@ -136,7 +143,8 @@
     "Master_Control/V33_089.json": "d28596ee913a5409249359b8eec49ee8906dd706",
     "Master_Control/V34_090.json": "cac30b397f08d3540df7b80792ec6a86152ffc8f",
     "Master_Control/V34_091.json": "3ae9a9a9f6050195825ebe066712353e60491e1b",
-    "Master_Control/V34_092.json": "c81c69857d259cee0476106e18921e3c62888497"
+    "Master_Control/V34_092.json": "c81c69857d259cee0476106e18921e3c62888497",
+    "Master_Control/V34_093.json": "905e1aa908f687523e26d10d355cd9c4f9bc1329"
   },
   "review_pending": [
     "97713",

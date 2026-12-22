@@ -1,0 +1,180 @@
+{
+  "batch": 94,
+  "counted": false,
+  "status": "Staged in manual cloud workspace, no category upload attempted at checkpoint",
+  "title": "Elephanta Caves, Mumbai India",
+  "creator": "Realitycapture.in (https://sketchfab.com/realitycapturein)",
+  "source": "https://sketchfab.com/3d-models/elephanta-caves-mumbai-india-b3152003546c44e49b7e0d5bcedd6193",
+  "evidence": "https://www.artheonmuseum.org/artwork/elephanta-caves-mumbai-india-b31520",
+  "download": "https://images.artheonmuseum.org/ugc/sketchfab/b3152003546c44e49b7e0d5bcedd6193.glb",
+  "license": "CC-BY-4.0 embedded in asset.extras. Preserve attribution and license and disclose any changes.",
+  "staging": "batch094/caves.glb",
+  "validation_snapshot": {
+    "sha256": "a6ef235b363fd7da1bdd930dbe2eea8e5dc9e226b36e8cefa82a3a2808766578",
+    "bytes": 81491828,
+    "vertices": 1533206,
+    "faces": 1678638,
+    "edges": 3141349,
+    "small_faces": 0,
+    "uv": true,
+    "uv_checks": [
+      {
+        "mesh": "Object_2",
+        "textured_material": false,
+        "uv": false
+      },
+      {
+        "mesh": "Object_3",
+        "textured_material": false,
+        "uv": false
+      },
+      {
+        "mesh": "Object_4",
+        "textured_material": false,
+        "uv": false
+      },
+      {
+        "mesh": "Object_5",
+        "textured_material": false,
+        "uv": false
+      },
+      {
+        "mesh": "Object_6",
+        "textured_material": false,
+        "uv": false
+      },
+      {
+        "mesh": "Object_7",
+        "textured_material": false,
+        "uv": false
+      },
+      {
+        "mesh": "Object_8",
+        "textured_material": false,
+        "uv": false
+      },
+      {
+        "mesh": "Object_9",
+        "textured_material": false,
+        "uv": false
+      },
+      {
+        "mesh": "Object_10",
+        "textured_material": false,
+        "uv": false
+      },
+      {
+        "mesh": "Object_11",
+        "textured_material": false,
+        "uv": false
+      },
+      {
+        "mesh": "Object_12",
+        "textured_material": false,
+        "uv": false
+      },
+      {
+        "mesh": "Object_13",
+        "textured_material": false,
+        "uv": false
+      },
+      {
+        "mesh": "Object_14",
+        "textured_material": false,
+        "uv": false
+      },
+      {
+        "mesh": "Object_15",
+        "textured_material": false,
+        "uv": false
+      },
+      {
+        "mesh": "Object_16",
+        "textured_material": false,
+        "uv": false
+      },
+      {
+        "mesh": "Object_17",
+        "textured_material": false,
+        "uv": false
+      },
+      {
+        "mesh": "Object_18",
+        "textured_material": false,
+        "uv": false
+      },
+      {
+        "mesh": "Object_19",
+        "textured_material": false,
+        "uv": false
+      },
+      {
+        "mesh": "Object_20",
+        "textured_material": false,
+        "uv": false
+      },
+      {
+        "mesh": "Object_21",
+        "textured_material": false,
+        "uv": false
+      },
+      {
+        "mesh": "Object_22",
+        "textured_material": false,
+        "uv": false
+      },
+      {
+        "mesh": "Object_23",
+        "textured_material": false,
+        "uv": false
+      },
+      {
+        "mesh": "Object_24",
+        "textured_material": false,
+        "uv": false
+      },
+      {
+        "mesh": "Object_25",
+        "textured_material": false,
+        "uv": false
+      },
+      {
+        "mesh": "Object_26",
+        "textured_material": false,
+        "uv": false
+      },
+      {
+        "mesh": "Object_27",
+        "textured_material": false,
+        "uv": false
+      }
+    ],
+    "materials": 1,
+    "images": [],
+    "bounds": [
+      18.941227912902832,
+      6.427335739135742,
+      6.597112536430359
+    ],
+    "geometry": "8e5527ffb7a03be5baf2edbe642e873c03d6de59a6798c29614be0eebbf3675e",
+    "finite_vertices": true,
+    "armatures": 0,
+    "actions": 0,
+    "blender": "4.3.2",
+    "exact_duplicate_matches": [],
+    "normalized_geometry_matches": [],
+    "reference_fingerprints": 1412,
+    "non_geometry_reference_count": 9,
+    "scale_status": "Requires documented real-world reference",
+    "full_validation": "PENDING",
+    "production_approval": "PENDING",
+    "muse_runtime_compatibility": "PENDING",
+    "visual_review": "RENDERED_REQUIRES_HUMAN_OR_AGENT_INSPECTION",
+    "basic_status": "PASS_GEOMETRY_TEXTURE_INTEGRITY",
+    "preview_rendered": true
+  },
+  "materials": "Vertex colors COLOR_0, no texture images",
+  "prior_master": "905e1aa908f687523e26d10d355cd9c4f9bc1329",
+  "verified_local_bytes_recovered_batches_090_093": 149372336,
+  "next": "Check active worker and branch heads. Reuse manual staging and package if present, otherwise recover by SHA-256 from distributor. Check preview, extra.json, package.json, original checksum and current registry before any upload. Verify every part at pinned revision before counting."
+}
