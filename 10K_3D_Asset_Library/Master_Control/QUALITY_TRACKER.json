@@ -52985,5 +52985,108 @@
     "rig_animation": "Static, no armatures or actions",
     "remote_verification": "Each pinned part read back byte for byte. Gzip reassembled and decompressed.",
     "legacy_check": "750 registry hash, available geometry signatures and triangle counts compared. Legacy algorithm equivalence not proven."
+  },
+  "V34-SK-6CE02C082CF94B3E8759FC5CEB11F5D7": {
+    "sha256": "377ec9ea97c54e20280436fe6fd757da16dafdccbd6b34fc9d71c7e628310eb9",
+    "bytes": 35149264,
+    "vertices": 620891,
+    "faces": 1000000,
+    "edges": 1620000,
+    "small_faces": 0,
+    "uv": true,
+    "uv_checks": [
+      {
+        "mesh": "Object_2",
+        "textured_material": true,
+        "uv": true
+      },
+      {
+        "mesh": "Object_3",
+        "textured_material": true,
+        "uv": true
+      },
+      {
+        "mesh": "Object_4",
+        "textured_material": true,
+        "uv": true
+      },
+      {
+        "mesh": "Object_5",
+        "textured_material": true,
+        "uv": true
+      },
+      {
+        "mesh": "Object_6",
+        "textured_material": true,
+        "uv": true
+      },
+      {
+        "mesh": "Object_7",
+        "textured_material": true,
+        "uv": true
+      },
+      {
+        "mesh": "Object_8",
+        "textured_material": true,
+        "uv": true
+      },
+      {
+        "mesh": "Object_9",
+        "textured_material": true,
+        "uv": true
+      },
+      {
+        "mesh": "Object_10",
+        "textured_material": true,
+        "uv": true
+      },
+      {
+        "mesh": "Object_11",
+        "textured_material": true,
+        "uv": true
+      }
+    ],
+    "materials": 1,
+    "images": [
+      {
+        "name": "Image_0",
+        "size": [
+          4096,
+          4096
+        ],
+        "loaded": true,
+        "packed": true
+      }
+    ],
+    "bounds": [
+      4.49541699886322,
+      2.585521697998047,
+      5.56566858291626
+    ],
+    "geometry": "7d75590909a9b933c95306e0cb951d626552089ad31b934ade13d2dda04fdd54",
+    "finite_vertices": true,
+    "armatures": 0,
+    "actions": 0,
+    "blender": "4.3.2",
+    "exact_duplicate_matches": [],
+    "normalized_geometry_matches": [],
+    "reference_fingerprints": 1410,
+    "non_geometry_reference_count": 9,
+    "scale_status": "Scene bounds recorded. Physical scale unconfirmed.",
+    "full_validation": "PENDING",
+    "production_approval": "PENDING",
+    "muse_runtime_compatibility": "PENDING",
+    "visual_review": "Carved wooden relief, figure and central axle opening visible. Single-view review only.",
+    "basic_status": "PASS_GEOMETRY_TEXTURE_INTEGRITY",
+    "preview_rendered": true,
+    "normals": "finite nonzero face normals",
+    "transforms": "finite nonsingular",
+    "dependencies": "embedded images loaded",
+    "meshes": 10,
+    "boundary_review": "production pending",
+    "topology_status": "Zero degenerate triangles. Manifold review pending.",
+    "rig_animation": "Static, no armatures or actions",
+    "remote_verification": "Each pinned part read back byte for byte. Gzip reassembled and decompressed.",
+    "legacy_check": "750 registry hash, available geometry signatures and triangle counts compared. Legacy algorithm equivalence not proven."
   }
 }
