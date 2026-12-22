@@ -51896,5 +51896,242 @@
     "topology_status": "Triangle integrity pass; manifold review pending",
     "remote_verification": "Independent byte readback of every part and lossless SHA-256 reconstruction",
     "legacy_check": "750-index SHA, available geometry signatures, triangle counts, names and source identifiers checked. No matching face count. Legacy signatures not proven algorithm-equivalent."
+  },
+  "V33-SK-FD3EB0C9390C486EBAA4D9DC231C9C29": {
+    "sha256": "2b247bc4d7aae19d01c2b945e1a2af701488e8d224a859fdc81c044281a60b9b",
+    "bytes": 4790772,
+    "vertices": 142407,
+    "faces": 154243,
+    "edges": 279215,
+    "small_faces": 0,
+    "uv": true,
+    "uv_checks": [
+      {
+        "mesh": "Object_4",
+        "textured_material": false,
+        "uv": false
+      },
+      {
+        "mesh": "Object_5",
+        "textured_material": true,
+        "uv": true
+      },
+      {
+        "mesh": "Object_7",
+        "textured_material": false,
+        "uv": false
+      },
+      {
+        "mesh": "Object_8",
+        "textured_material": true,
+        "uv": true
+      },
+      {
+        "mesh": "Object_10",
+        "textured_material": false,
+        "uv": false
+      },
+      {
+        "mesh": "Object_11",
+        "textured_material": true,
+        "uv": true
+      },
+      {
+        "mesh": "Object_13",
+        "textured_material": false,
+        "uv": false
+      },
+      {
+        "mesh": "Object_15",
+        "textured_material": false,
+        "uv": false
+      },
+      {
+        "mesh": "Object_17",
+        "textured_material": false,
+        "uv": false
+      },
+      {
+        "mesh": "Object_19",
+        "textured_material": false,
+        "uv": false
+      },
+      {
+        "mesh": "Object_21",
+        "textured_material": false,
+        "uv": false
+      },
+      {
+        "mesh": "Object_22",
+        "textured_material": false,
+        "uv": false
+      },
+      {
+        "mesh": "Object_23",
+        "textured_material": false,
+        "uv": false
+      },
+      {
+        "mesh": "Object_25",
+        "textured_material": false,
+        "uv": false
+      },
+      {
+        "mesh": "Object_27",
+        "textured_material": false,
+        "uv": false
+      },
+      {
+        "mesh": "Object_29",
+        "textured_material": false,
+        "uv": false
+      },
+      {
+        "mesh": "Object_31",
+        "textured_material": false,
+        "uv": false
+      },
+      {
+        "mesh": "Object_33",
+        "textured_material": false,
+        "uv": false
+      },
+      {
+        "mesh": "Object_35",
+        "textured_material": false,
+        "uv": false
+      },
+      {
+        "mesh": "Object_37",
+        "textured_material": false,
+        "uv": false
+      },
+      {
+        "mesh": "Object_39",
+        "textured_material": false,
+        "uv": false
+      },
+      {
+        "mesh": "Object_41",
+        "textured_material": false,
+        "uv": false
+      },
+      {
+        "mesh": "Object_43",
+        "textured_material": false,
+        "uv": false
+      },
+      {
+        "mesh": "Object_45",
+        "textured_material": false,
+        "uv": false
+      },
+      {
+        "mesh": "Object_46",
+        "textured_material": false,
+        "uv": false
+      },
+      {
+        "mesh": "Object_48",
+        "textured_material": false,
+        "uv": false
+      },
+      {
+        "mesh": "Object_50",
+        "textured_material": false,
+        "uv": false
+      },
+      {
+        "mesh": "Object_52",
+        "textured_material": false,
+        "uv": false
+      },
+      {
+        "mesh": "Object_54",
+        "textured_material": false,
+        "uv": false
+      },
+      {
+        "mesh": "Object_56",
+        "textured_material": false,
+        "uv": false
+      },
+      {
+        "mesh": "Object_58",
+        "textured_material": false,
+        "uv": false
+      },
+      {
+        "mesh": "Object_60",
+        "textured_material": false,
+        "uv": false
+      },
+      {
+        "mesh": "Object_61",
+        "textured_material": false,
+        "uv": false
+      },
+      {
+        "mesh": "Object_62",
+        "textured_material": false,
+        "uv": false
+      },
+      {
+        "mesh": "Object_63",
+        "textured_material": false,
+        "uv": false
+      },
+      {
+        "mesh": "Object_65",
+        "textured_material": false,
+        "uv": false
+      },
+      {
+        "mesh": "Object_67",
+        "textured_material": false,
+        "uv": false
+      }
+    ],
+    "materials": 13,
+    "images": [
+      {
+        "name": "Image_0",
+        "size": [
+          512,
+          4096
+        ],
+        "loaded": true,
+        "packed": true
+      }
+    ],
+    "bounds": [
+      1.4255682229995728,
+      2.7471742033958435,
+      1.797568529844284
+    ],
+    "geometry": "368240d1474efbb5833507e97d4c9763452508041138b369c8e9cae171977ee3",
+    "finite_vertices": true,
+    "armatures": 0,
+    "actions": 0,
+    "blender": "4.3.2",
+    "exact_duplicate_matches": [],
+    "normalized_geometry_matches": [],
+    "reference_fingerprints": 1403,
+    "non_geometry_reference_count": 9,
+    "scale_status": "1.43 x 2.75 x 1.80 scene units; no measured dimensions.",
+    "full_validation": "PENDING",
+    "production_approval": "PENDING",
+    "muse_runtime_compatibility": "PENDING",
+    "visual_review": "Single view screened. Canopied passenger seat, handlebar, three wheels and frame visible.",
+    "basic_status": "PASS_GEOMETRY_TEXTURE_INTEGRITY",
+    "preview_rendered": true,
+    "normals": "finite nonzero face normals",
+    "transforms": "finite nonsingular",
+    "dependencies": "embedded images loaded",
+    "meshes": 37,
+    "boundary_review": "production pending",
+    "topology_status": "Triangle integrity pass; manifold review pending",
+    "remote_verification": "Independent byte readback of every part and lossless SHA-256 reconstruction",
+    "legacy_check": "750-index SHA, available geometry signatures, triangle counts, names and source identifiers checked. No matching face count. Legacy signatures not proven algorithm-equivalent."
   }
 }

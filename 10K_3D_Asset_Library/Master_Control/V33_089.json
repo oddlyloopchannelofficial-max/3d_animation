@@ -1,0 +1,61 @@
+{
+  "version": 33,
+  "batch": 89,
+  "previous_master": "653531975b4f04faaf63d34847cc9c456c833031",
+  "category_commit": "c222816cbc3043ef546531731bbe7416fe650e75",
+  "verified_assets": [
+    {
+      "license": "CC-BY-4.0",
+      "attribution_required": true,
+      "attribution_notice": "Indian Ricksha by anandmohan662. https://sketchfab.com/models/fd3eb0c9390c486ebaa4d9dc231c9c29 via https://www.artheonmuseum.org/artwork/indian-ricksha-fd3eb0 . CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ . Mirror GLB unchanged, lossless gzip packaging. Retain attribution and license and indicate any changes on redistribution. No endorsement implied.\n",
+      "context": "Creator-described Indian cycle rickshaw. No specific regional origin claimed. CC BY 4.0 stated on distributor listing.",
+      "regional_reference": "https://www.artheonmuseum.org/artwork/indian-ricksha-fd3eb0",
+      "sha256": "2b247bc4d7aae19d01c2b945e1a2af701488e8d224a859fdc81c044281a60b9b",
+      "files": [
+        {
+          "path": "Assets/Indian/V33-SK-FD3EB0C9390C486EBAA4D9DC231C9C29.glb",
+          "bytes": 4790772,
+          "sha256": "2b247bc4d7aae19d01c2b945e1a2af701488e8d224a859fdc81c044281a60b9b",
+          "package": {
+            "path": "Delivery/V32/V33-SK-FD3EB0C9390C486EBAA4D9DC231C9C29.glb.gz",
+            "format": "gzip-multipart-v1",
+            "sha256": "de8e95922ef0193cdb2cdcecf281ee83d322d42e51316894819eb708a3b001e7",
+            "bytes": 2106701,
+            "parts": [
+              {
+                "path": "Delivery/V32/V33-SK-FD3EB0C9390C486EBAA4D9DC231C9C29.glb.gz.part000",
+                "git_blob": "60202265eabfc99e32e7341d9ec86d474d3ee384",
+                "bytes": 2106701,
+                "sha256": "de8e95922ef0193cdb2cdcecf281ee83d322d42e51316894819eb708a3b001e7",
+                "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/60202265eabfc99e32e7341d9ec86d474d3ee384"
+              }
+            ]
+          }
+        }
+      ],
+      "category": "vehicles machinery",
+      "batch": 89,
+      "asset_id": "V33-SK-FD3EB0C9390C486EBAA4D9DC231C9C29",
+      "asset_name": "Indian Ricksha",
+      "classification": "Indian",
+      "original_source_url": "https://sketchfab.com/models/fd3eb0c9390c486ebaa4d9dc231c9c29",
+      "original_creator": "anandmohan662",
+      "license_evidence": "https://www.artheonmuseum.org/artwork/indian-ricksha-fd3eb0",
+      "primary_repository_path": "Assets/Indian/V33-SK-FD3EB0C9390C486EBAA4D9DC231C9C29.glb",
+      "repository": "muse-3d-vehicles-machinery",
+      "revision": "c222816cbc3043ef546531731bbe7416fe650e75",
+      "preview_path": "https://github.com/oddlyloopchannelofficial-max/3d_animation/blob/v21-10k-real-acquisition/10K_3D_Asset_Library/Master_Control/Previews/V33-SK-FD3EB0C9390C486EBAA4D9DC231C9C29.jpg",
+      "github_verification_status": "PINNED",
+      "validation": "Master_Control/QUALITY_TRACKER.json#V33-SK-FD3EB0C9390C486EBAA4D9DC231C9C29",
+      "production_approval_status": "PENDING",
+      "muse_compatibility_status": "PENDING"
+    }
+  ],
+  "verified_count_before": 1405,
+  "verified_count_after": 1406,
+  "next_batch": 90,
+  "pending_uploads": [],
+  "storage_recovered_bytes": 5806850,
+  "storage_peak_budget_bytes": 512000000,
+  "additional_expenditure_INR": 0
+}
