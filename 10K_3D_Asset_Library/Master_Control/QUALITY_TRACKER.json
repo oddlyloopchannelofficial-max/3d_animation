@@ -53418,5 +53418,74 @@
     "remote_verification": "4 pinned package parts independently retrieved from category commit in base64; each matched original bytes exactly; reconstructed gzip and original SHA-256 verified.",
     "legacy_check": "Live-pinned registry hash, source identifier, title, accession number, and available normalized geometry signatures checked; no match. Legacy signature algorithm equivalence not proven.",
     "preview_rendered": true
+  },
+  "V36-KHR-RIGGEDFIGURE": {
+    "sha256": "d6be85417d3e256861ee733eea6916093a7af7c79c16366181fd8abcaeb38cf5",
+    "bytes": 50116,
+    "vertices": 370,
+    "faces": 256,
+    "edges": null,
+    "small_faces": 0,
+    "uv": true,
+    "uv_checks": [
+      {
+        "mesh": "Proxy",
+        "textured_material": false,
+        "uv": false
+      }
+    ],
+    "materials": 1,
+    "images": [],
+    "bounds": [
+      1.9021157026290894,
+      1.9999998807907104,
+      2.449920415878296
+    ],
+    "geometry": "99837a429f5dbd8b6d023396df17d2a10a4d148069604d9d40a13bc03e948f4a",
+    "finite_vertices": true,
+    "armatures": 1,
+    "actions": 1,
+    "blender": "4.3.2",
+    "exact_duplicate_matches": [],
+    "normalized_geometry_matches": [],
+    "reference_fingerprints": 1414,
+    "non_geometry_reference_count": 9,
+    "scale_status": "Synthetic test figure; physical scale not established.",
+    "full_validation": "PENDING",
+    "production_approval": "PENDING",
+    "muse_runtime_compatibility": "PENDING",
+    "visual_review": "Rendered low-poly humanoid rig proxy visually reviewed; intended as animation/skin test asset. Not a realistic human.",
+    "basic_status": "PASS_GEOMETRY_TEXTURE_INTEGRITY",
+    "preview_rendered": true,
+    "importer_inclusive_geometry": "98ec6d50cb76341259751c9d83ff1be24b2ee52e6aae027ea9fd8c6c9c8b5f5f",
+    "source_mesh_checks": {
+      "source_mesh": "Proxy",
+      "source_vertices": 370,
+      "source_triangles": 256,
+      "degenerate_triangles": 0,
+      "finite_vertices": true,
+      "source_geometry_signature": "99837a429f5dbd8b6d023396df17d2a10a4d148069604d9d40a13bc03e948f4a",
+      "normalized_geometry_matches": [],
+      "armature_bones": 19,
+      "actions": [
+        {
+          "name": "Anim_0_Armature",
+          "frame_range": [
+            0.0,
+            30.0
+          ]
+        }
+      ],
+      "weights_min": 0.9999999329447746,
+      "weights_max": 1.0000000577419996,
+      "unweighted_vertices": 0,
+      "finite_weight_sums": true,
+      "importer_custom_shape_excluded": "Icosphere"
+    },
+    "source_mesh_count": 1,
+    "topology_status": "Source mesh has zero degenerate triangles; manifold review pending.",
+    "rig_animation": "19 bones, one action (0–30 frames), all source vertices weighted, weight sums finite and approximately 1. Full animation and deformation review pending.",
+    "remote_verification": "Pinned category package retrieved independently, matched compressed SHA-256; decompressed original byte-for-byte, original SHA-256 verified.",
+    "legacy_check": "Full current registry original hash, source ID and available geometry signatures checked; no match. Importer-added custom bone shape excluded from source geometry signature."
   }
 }

@@ -34538,5 +34538,38 @@
       "bytes": 30071,
       "sha256": "b78b9bae2b5404e0a64d3fb43ae2d9dcfcd1fe5247f3c85840d5beac891ef012"
     }
+  },
+  "V36-KHR-RIGGEDFIGURE": {
+    "repo": "muse-3d-modern-humans",
+    "commit": "994f7dde52020edcd22595a190a5649e5e020d4a",
+    "files": [
+      {
+        "path": "Assets/International/V36-KHR-RIGGEDFIGURE.glb",
+        "bytes": 50116,
+        "sha256": "d6be85417d3e256861ee733eea6916093a7af7c79c16366181fd8abcaeb38cf5",
+        "package": {
+          "path": "Delivery/V32/V36-KHR-RIGGEDFIGURE.glb.gz",
+          "format": "gzip-multipart-v1",
+          "sha256": "eb6dbbcf0834c530b433448f9bc35bfa9c8ebe825127ec463837d1c6617dba33",
+          "bytes": 14675,
+          "parts": [
+            {
+              "path": "Delivery/V32/V36-KHR-RIGGEDFIGURE.glb.gz.part000",
+              "git_blob": "6c5ec7c5dc5e5cef8dcc5bd0cebd34d822f6a574",
+              "bytes": 14675,
+              "sha256": "eb6dbbcf0834c530b433448f9bc35bfa9c8ebe825127ec463837d1c6617dba33",
+              "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-modern-humans/git/blobs/6c5ec7c5dc5e5cef8dcc5bd0cebd34d822f6a574"
+            }
+          ]
+        }
+      }
+    ],
+    "review": [],
+    "portrait": null,
+    "preview": {
+      "path": "Previews/V36-KHR-RIGGEDFIGURE.jpg",
+      "bytes": 9649,
+      "sha256": "4c05ad841ba987da26d6c7e0ba60d4a56d6ecfc2fab13c5957d3ae71b7a61c7d"
+    }
   }
 }
