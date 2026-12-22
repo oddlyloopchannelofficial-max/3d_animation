@@ -1,0 +1,81 @@
+{
+  "sha256": "7265427f08eb9fa6cfc3b27616fafd0799043ea83c2295714906f3a4c7350183",
+  "bytes": 9310080,
+  "vertices": 82301,
+  "faces": 100000,
+  "edges": 177064,
+  "small_faces": 0,
+  "uv": true,
+  "uv_checks": [
+    {
+      "mesh": "Object_2",
+      "textured_material": true,
+      "uv": true
+    },
+    {
+      "mesh": "Object_3",
+      "textured_material": true,
+      "uv": true
+    }
+  ],
+  "materials": 1,
+  "images": [
+    {
+      "name": "Image_0",
+      "size": [
+        4096,
+        4096
+      ],
+      "loaded": true,
+      "packed": true
+    },
+    {
+      "name": "Image_1",
+      "size": [
+        4096,
+        4096
+      ],
+      "loaded": true,
+      "packed": true
+    },
+    {
+      "name": "Image_2",
+      "size": [
+        4096,
+        4096
+      ],
+      "loaded": true,
+      "packed": true
+    }
+  ],
+  "bounds": [
+    0.6702816486358643,
+    0.33879876136779785,
+    0.6103606224060059
+  ],
+  "geometry": "62ef1828d75663fb15cc89f6d5a62aff8ae7cc69998f842c97a47706e83e5f56",
+  "finite_vertices": true,
+  "armatures": 0,
+  "actions": 0,
+  "blender": "4.3.2",
+  "exact_duplicate_matches": [],
+  "normalized_geometry_matches": [],
+  "reference_fingerprints": 1413,
+  "non_geometry_reference_count": 9,
+  "scale_status": "Scene extents 0.670 x 0.339 x 0.610 units; museum measures 59.06 x 66.68 x 33.02 cm, axis correspondence and unit calibration pending.",
+  "full_validation": "PENDING",
+  "production_approval": "PENDING",
+  "muse_runtime_compatibility": "PENDING",
+  "visual_review": "Single rendered view reviewed: bronze seated Shiva and Uma on pedestal; visible texture and silhouette. Museum object description matches. Full visual and topology review pending.",
+  "basic_status": "PASS_GEOMETRY_TEXTURE_INTEGRITY",
+  "normals": "finite nonzero face normals",
+  "transforms": "finite nonsingular",
+  "dependencies": "embedded images loaded",
+  "meshes": 2,
+  "boundary_review": "production pending",
+  "topology_status": "Zero small/degenerate faces from basic check; manifold review pending.",
+  "rig_animation": "Static; no armatures or actions",
+  "remote_verification": "4 pinned package parts independently retrieved from category commit in base64; each matched original bytes exactly; reconstructed gzip and original SHA-256 verified.",
+  "legacy_check": "Live-pinned registry hash, source identifier, title, accession number, and available normalized geometry signatures checked; no match. Legacy signature algorithm equivalence not proven.",
+  "preview_rendered": true
+}

@@ -47358,5 +47358,74 @@
     "validation": "Master_Control/QUALITY_TRACKER.json#V34-SK-B3152003546C44E49B7E0D5BCEDD6193",
     "production_approval_status": "PENDING",
     "muse_compatibility_status": "PENDING"
+  },
+  {
+    "license": "CC0-1.0",
+    "attribution_required": false,
+    "attribution_notice": "Somaskanda, 14th or 15th C CE — 3D scan by Minneapolis Institute of Art (CC0-1.0). Source: https://sketchfab.com/3d-models/somaskanda-14th-or-15th-c-ce-c4377b0209764be4a3baa10969d6cd01\nMirror: https://www.artheonmuseum.org/artwork/somaskanda-14th-or-15th-c-ce-c4377b\nLicense: https://creativecommons.org/publicdomain/zero/1.0/\nMuseum: https://collections.artsmia.org/art/6224/ — India (Tamil Nadu), accession 2009.12.2a-c; museum date 13th–14th century (model title retained).\n",
+    "context": "Museum-authenticated sculpture, India (Tamil Nadu); accession 2009.12.2a-c. Museum dates 13th–14th century; distributor/model title retains 14th or 15th century. Bronze, static scan.",
+    "regional_reference": "https://collections.artsmia.org/art/6224/",
+    "museum_accession": "2009.12.2a-c",
+    "provenance_class": "museum-authenticated Indian",
+    "sha256": "7265427f08eb9fa6cfc3b27616fafd0799043ea83c2295714906f3a4c7350183",
+    "files": [
+      {
+        "path": "Assets/Indian/V36-SK-C4377B0209764BE4A3BAA10969D6CD01.glb",
+        "bytes": 9310080,
+        "sha256": "7265427f08eb9fa6cfc3b27616fafd0799043ea83c2295714906f3a4c7350183",
+        "package": {
+          "path": "Delivery/V32/V36-SK-C4377B0209764BE4A3BAA10969D6CD01.glb.gz",
+          "format": "gzip-multipart-v1",
+          "sha256": "2244b5efad3dc2b51227f84951d74f5dc744d4df73708866ab3bc892f4b3b0f0",
+          "bytes": 7536504,
+          "parts": [
+            {
+              "path": "Delivery/V32/V36-SK-C4377B0209764BE4A3BAA10969D6CD01.glb.gz.part000",
+              "git_blob": "8134061b8a2b89418752f4c591ab82a475772c77",
+              "bytes": 2400000,
+              "sha256": "a3a8c41f8f24efb5e2273e8599656efa4bd222f93692350d6a831f3e27f15092",
+              "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/8134061b8a2b89418752f4c591ab82a475772c77"
+            },
+            {
+              "path": "Delivery/V32/V36-SK-C4377B0209764BE4A3BAA10969D6CD01.glb.gz.part001",
+              "git_blob": "f20793e9351c2f64a02fa2756d1fae6e4b38a60c",
+              "bytes": 2400000,
+              "sha256": "11ea120090fccd9743a45124092bf8f2e272ad548224e8018cfba60bf92ff85c",
+              "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/f20793e9351c2f64a02fa2756d1fae6e4b38a60c"
+            },
+            {
+              "path": "Delivery/V32/V36-SK-C4377B0209764BE4A3BAA10969D6CD01.glb.gz.part002",
+              "git_blob": "137a94a5036084cc7d8473cf121b28dcd136f337",
+              "bytes": 2400000,
+              "sha256": "72406bd203ff57e0fa3ed2d3ee267d17e2077a553c24d48301ce14f22638c959",
+              "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/137a94a5036084cc7d8473cf121b28dcd136f337"
+            },
+            {
+              "path": "Delivery/V32/V36-SK-C4377B0209764BE4A3BAA10969D6CD01.glb.gz.part003",
+              "git_blob": "dc71baf987252053cdfacbb5ec6736759fe78987",
+              "bytes": 336504,
+              "sha256": "6b92c21a548201cc7bf1252f44c923e9a266e7b148e655a3502a65dfc810f4e4",
+              "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/dc71baf987252053cdfacbb5ec6736759fe78987"
+            }
+          ]
+        }
+      }
+    ],
+    "category": "objects",
+    "batch": 95,
+    "asset_id": "V36-SK-C4377B0209764BE4A3BAA10969D6CD01",
+    "asset_name": "Somaskanda, 14th or 15th C CE",
+    "classification": "Indian",
+    "original_source_url": "https://sketchfab.com/3d-models/somaskanda-14th-or-15th-c-ce-c4377b0209764be4a3baa10969d6cd01",
+    "original_creator": "Minneapolis Institute of Art",
+    "license_evidence": "https://www.artheonmuseum.org/artwork/somaskanda-14th-or-15th-c-ce-c4377b",
+    "primary_repository_path": "Assets/Indian/V36-SK-C4377B0209764BE4A3BAA10969D6CD01.glb",
+    "repository": "muse-3d-objects",
+    "revision": "a64954b27483738eb95fc6993439c681b8369a4d",
+    "preview_path": "https://github.com/oddlyloopchannelofficial-max/3d_animation/blob/v21-10k-real-acquisition/10K_3D_Asset_Library/Master_Control/Previews/V36-SK-C4377B0209764BE4A3BAA10969D6CD01.jpg",
+    "github_verification_status": "PINNED",
+    "validation": "Master_Control/QUALITY_TRACKER.json#V36-SK-C4377B0209764BE4A3BAA10969D6CD01",
+    "production_approval_status": "PENDING",
+    "muse_compatibility_status": "PENDING"
   }
 ]
