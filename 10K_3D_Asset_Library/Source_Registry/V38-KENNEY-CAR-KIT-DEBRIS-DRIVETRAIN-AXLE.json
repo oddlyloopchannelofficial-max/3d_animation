@@ -1,0 +1,70 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "debris-drivetrain-axle — Kenney, CC0-1.0 (https://creativecommons.org/publicdomain/zero/1.0/).\nOriginal creator pack: https://kenney.nl/assets/car-kit\nUnchanged original GLB from https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/car-kit/Models/GLB%20format/debris-drivetrain-axle.glb\nLossless gzip package. Shared original texture Textures/colormap.png: V38-KENNEY-CAR-KIT-COLORMAP.png.gz.part000. Attribution optional.\n",
+  "context": "International CC0 Kenney low-poly vehicles/machinery kit; creator license bundled in mirrored pack; no Indian provenance.",
+  "regional_reference": "https://kenney.nl/assets/car-kit",
+  "sha256": "5ac6335574ba941e8afa827a377d667686541668b71192972179b5439e53bf78",
+  "files": [
+    {
+      "path": "Assets/International/V38-KENNEY-CAR-KIT/V38-KENNEY-CAR-KIT-DEBRIS-DRIVETRAIN-AXLE.glb",
+      "bytes": 18740,
+      "sha256": "5ac6335574ba941e8afa827a377d667686541668b71192972179b5439e53bf78",
+      "package": {
+        "path": "Delivery/V32/V38-KENNEY-CAR-KIT-DEBRIS-DRIVETRAIN-AXLE.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "2694533ce906e1e312e8f58c9418c628b333e9c288124ece9a23e86e632945c0",
+        "bytes": 3770,
+        "parts": [
+          {
+            "path": "Delivery/V32/V38-KENNEY-CAR-KIT-DEBRIS-DRIVETRAIN-AXLE.glb.gz.part000",
+            "git_blob": "568193ebb82db7f0c9610ae03324db273335c304",
+            "bytes": 3770,
+            "sha256": "2694533ce906e1e312e8f58c9418c628b333e9c288124ece9a23e86e632945c0",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/568193ebb82db7f0c9610ae03324db273335c304"
+          }
+        ]
+      }
+    },
+    {
+      "path": "Assets/International/V38-KENNEY-CAR-KIT/Textures/colormap.png",
+      "bytes": 12371,
+      "sha256": "f3622a03a20c6696065cae9cbe391351be873508af190c2ebd1d420c055787a5",
+      "package": {
+        "path": "Delivery/V32/V38-KENNEY-CAR-KIT-COLORMAP.png.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "4651cae6479473cb442f0e7c6a84b82ea2b3c4e831efd1956030f1b5db540c92",
+        "bytes": 11212,
+        "parts": [
+          {
+            "path": "Delivery/V32/V38-KENNEY-CAR-KIT-COLORMAP.png.gz.part000",
+            "git_blob": "4f8a67acc4c6d49f5298f39d7c1618fc4d87b2a0",
+            "bytes": 11212,
+            "sha256": "4651cae6479473cb442f0e7c6a84b82ea2b3c4e831efd1956030f1b5db540c92",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/4f8a67acc4c6d49f5298f39d7c1618fc4d87b2a0"
+          }
+        ]
+      },
+      "role": "shared_texture_dependency"
+    }
+  ],
+  "category": "vehicles machinery",
+  "batch": 102,
+  "asset_id": "V38-KENNEY-CAR-KIT-DEBRIS-DRIVETRAIN-AXLE",
+  "asset_name": "debris-drivetrain-axle",
+  "classification": "International",
+  "original_source_url": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/car-kit/Models/GLB%20format/debris-drivetrain-axle.glb",
+  "original_creator": "Kenney",
+  "license_evidence": "https://github.com/OmniTender-Systems/game-3d-assets/blob/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/car-kit/License.txt",
+  "primary_repository_path": "Assets/International/V38-KENNEY-CAR-KIT/V38-KENNEY-CAR-KIT-DEBRIS-DRIVETRAIN-AXLE.glb",
+  "repository": "muse-3d-vehicles-machinery",
+  "revision": "10e6e5b90e1b0dcf217cb7688daf9940fc6d20d1",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V38-KENNEY-CAR-KIT-DEBRIS-DRIVETRAIN-AXLE",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": "b8984ce96e222b5d5ba5a7a17b9a5faa3be38995",
+  "source_git_blob": "b92f96ddc5c59b2dbe7ce1ce49c589a1f6fced36",
+  "source_pack_license": "Licenses/V38-KENNEY-CAR-KIT.source.LICENSE.txt"
+}

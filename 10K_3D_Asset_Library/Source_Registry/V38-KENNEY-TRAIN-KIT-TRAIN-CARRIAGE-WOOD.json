@@ -1,0 +1,70 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "train-carriage-wood — Kenney, CC0-1.0 (https://creativecommons.org/publicdomain/zero/1.0/).\nOriginal creator pack: https://kenney.nl/assets/train-kit\nUnchanged original GLB from https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/train-kit/Models/GLB%20format/train-carriage-wood.glb\nLossless gzip package. Shared original texture Textures/colormap.png: V38-KENNEY-TRAIN-KIT-COLORMAP.png.gz.part000. Attribution optional.\n",
+  "context": "International CC0 Kenney low-poly vehicles/machinery kit; creator license bundled in mirrored pack; no Indian provenance.",
+  "regional_reference": "https://kenney.nl/assets/train-kit",
+  "sha256": "14dc6c4bb62143d1213d60f503a005165c3cdf864cbe2a14e41e9f41b43facf7",
+  "files": [
+    {
+      "path": "Assets/International/V38-KENNEY-TRAIN-KIT/V38-KENNEY-TRAIN-KIT-TRAIN-CARRIAGE-WOOD.glb",
+      "bytes": 105368,
+      "sha256": "14dc6c4bb62143d1213d60f503a005165c3cdf864cbe2a14e41e9f41b43facf7",
+      "package": {
+        "path": "Delivery/V32/V38-KENNEY-TRAIN-KIT-TRAIN-CARRIAGE-WOOD.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "b141d411b3bca3c7a77acf25c09430f8ca00e6cf2977160f897b13abb313bf06",
+        "bytes": 12662,
+        "parts": [
+          {
+            "path": "Delivery/V32/V38-KENNEY-TRAIN-KIT-TRAIN-CARRIAGE-WOOD.glb.gz.part000",
+            "git_blob": "8cd7b4962538e4c3ede3d884388413620b82eac5",
+            "bytes": 12662,
+            "sha256": "b141d411b3bca3c7a77acf25c09430f8ca00e6cf2977160f897b13abb313bf06",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/8cd7b4962538e4c3ede3d884388413620b82eac5"
+          }
+        ]
+      }
+    },
+    {
+      "path": "Assets/International/V38-KENNEY-TRAIN-KIT/Textures/colormap.png",
+      "bytes": 12684,
+      "sha256": "e264660f3fc9ecbd642bdb7fb7b7dc10755a061560a66651baf48274c729af09",
+      "package": {
+        "path": "Delivery/V32/V38-KENNEY-TRAIN-KIT-COLORMAP.png.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "00626ea36de3c6c82182643c9daff7d895fbecc1d6392d91972afd780d2a5839",
+        "bytes": 12184,
+        "parts": [
+          {
+            "path": "Delivery/V32/V38-KENNEY-TRAIN-KIT-COLORMAP.png.gz.part000",
+            "git_blob": "d5b988b418ded55f136726fe5c58fa5c5fd8122e",
+            "bytes": 12184,
+            "sha256": "00626ea36de3c6c82182643c9daff7d895fbecc1d6392d91972afd780d2a5839",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/d5b988b418ded55f136726fe5c58fa5c5fd8122e"
+          }
+        ]
+      },
+      "role": "shared_texture_dependency"
+    }
+  ],
+  "category": "vehicles machinery",
+  "batch": 102,
+  "asset_id": "V38-KENNEY-TRAIN-KIT-TRAIN-CARRIAGE-WOOD",
+  "asset_name": "train-carriage-wood",
+  "classification": "International",
+  "original_source_url": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/train-kit/Models/GLB%20format/train-carriage-wood.glb",
+  "original_creator": "Kenney",
+  "license_evidence": "https://github.com/OmniTender-Systems/game-3d-assets/blob/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/train-kit/License.txt",
+  "primary_repository_path": "Assets/International/V38-KENNEY-TRAIN-KIT/V38-KENNEY-TRAIN-KIT-TRAIN-CARRIAGE-WOOD.glb",
+  "repository": "muse-3d-vehicles-machinery",
+  "revision": "10e6e5b90e1b0dcf217cb7688daf9940fc6d20d1",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V38-KENNEY-TRAIN-KIT-TRAIN-CARRIAGE-WOOD",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": "b8984ce96e222b5d5ba5a7a17b9a5faa3be38995",
+  "source_git_blob": "dbfe4fd7d103935738c3cb3db99066bb98552b7a",
+  "source_pack_license": "Licenses/V38-KENNEY-TRAIN-KIT.source.LICENSE.txt"
+}

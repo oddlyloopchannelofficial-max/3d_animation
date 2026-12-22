@@ -1,0 +1,70 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "debris-door-window — Kenney, CC0-1.0 (https://creativecommons.org/publicdomain/zero/1.0/).\nOriginal creator pack: https://kenney.nl/assets/car-kit\nUnchanged original GLB from https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/car-kit/Models/GLB%20format/debris-door-window.glb\nLossless gzip package. Shared original texture Textures/colormap.png: V38-KENNEY-CAR-KIT-COLORMAP.png.gz.part000. Attribution optional.\n",
+  "context": "International CC0 Kenney low-poly vehicles/machinery kit; creator license bundled in mirrored pack; no Indian provenance.",
+  "regional_reference": "https://kenney.nl/assets/car-kit",
+  "sha256": "b1adc1a83d72f96754c000ab7661844ecc8c26a6b5b8053716c608f2aa91ca42",
+  "files": [
+    {
+      "path": "Assets/International/V38-KENNEY-CAR-KIT/V38-KENNEY-CAR-KIT-DEBRIS-DOOR-WINDOW.glb",
+      "bytes": 7576,
+      "sha256": "b1adc1a83d72f96754c000ab7661844ecc8c26a6b5b8053716c608f2aa91ca42",
+      "package": {
+        "path": "Delivery/V32/V38-KENNEY-CAR-KIT-DEBRIS-DOOR-WINDOW.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "a88fbf99321fdf3bf992fd566e0b76532cc2cf21e46ea05dbdc6308cfca7bcd3",
+        "bytes": 1837,
+        "parts": [
+          {
+            "path": "Delivery/V32/V38-KENNEY-CAR-KIT-DEBRIS-DOOR-WINDOW.glb.gz.part000",
+            "git_blob": "f9693c6c42bd3f3c238e39f93c77a609ea0051a7",
+            "bytes": 1837,
+            "sha256": "a88fbf99321fdf3bf992fd566e0b76532cc2cf21e46ea05dbdc6308cfca7bcd3",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/f9693c6c42bd3f3c238e39f93c77a609ea0051a7"
+          }
+        ]
+      }
+    },
+    {
+      "path": "Assets/International/V38-KENNEY-CAR-KIT/Textures/colormap.png",
+      "bytes": 12371,
+      "sha256": "f3622a03a20c6696065cae9cbe391351be873508af190c2ebd1d420c055787a5",
+      "package": {
+        "path": "Delivery/V32/V38-KENNEY-CAR-KIT-COLORMAP.png.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "4651cae6479473cb442f0e7c6a84b82ea2b3c4e831efd1956030f1b5db540c92",
+        "bytes": 11212,
+        "parts": [
+          {
+            "path": "Delivery/V32/V38-KENNEY-CAR-KIT-COLORMAP.png.gz.part000",
+            "git_blob": "4f8a67acc4c6d49f5298f39d7c1618fc4d87b2a0",
+            "bytes": 11212,
+            "sha256": "4651cae6479473cb442f0e7c6a84b82ea2b3c4e831efd1956030f1b5db540c92",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/4f8a67acc4c6d49f5298f39d7c1618fc4d87b2a0"
+          }
+        ]
+      },
+      "role": "shared_texture_dependency"
+    }
+  ],
+  "category": "vehicles machinery",
+  "batch": 102,
+  "asset_id": "V38-KENNEY-CAR-KIT-DEBRIS-DOOR-WINDOW",
+  "asset_name": "debris-door-window",
+  "classification": "International",
+  "original_source_url": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/car-kit/Models/GLB%20format/debris-door-window.glb",
+  "original_creator": "Kenney",
+  "license_evidence": "https://github.com/OmniTender-Systems/game-3d-assets/blob/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/car-kit/License.txt",
+  "primary_repository_path": "Assets/International/V38-KENNEY-CAR-KIT/V38-KENNEY-CAR-KIT-DEBRIS-DOOR-WINDOW.glb",
+  "repository": "muse-3d-vehicles-machinery",
+  "revision": "10e6e5b90e1b0dcf217cb7688daf9940fc6d20d1",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V38-KENNEY-CAR-KIT-DEBRIS-DOOR-WINDOW",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": "b8984ce96e222b5d5ba5a7a17b9a5faa3be38995",
+  "source_git_blob": "aa9a473efc85ac831a8d6138c509e3634de09054",
+  "source_pack_license": "Licenses/V38-KENNEY-CAR-KIT.source.LICENSE.txt"
+}

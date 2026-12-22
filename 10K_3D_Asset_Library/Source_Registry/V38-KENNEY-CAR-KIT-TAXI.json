@@ -1,0 +1,70 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "taxi — Kenney, CC0-1.0 (https://creativecommons.org/publicdomain/zero/1.0/).\nOriginal creator pack: https://kenney.nl/assets/car-kit\nUnchanged original GLB from https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/car-kit/Models/GLB%20format/taxi.glb\nLossless gzip package. Shared original texture Textures/colormap.png: V38-KENNEY-CAR-KIT-COLORMAP.png.gz.part000. Attribution optional.\n",
+  "context": "International CC0 Kenney low-poly vehicles/machinery kit; creator license bundled in mirrored pack; no Indian provenance.",
+  "regional_reference": "https://kenney.nl/assets/car-kit",
+  "sha256": "3803539718ffd3b84b515dbce8ed6b489f1ff5be58edb1903d2c5db5c584bdc7",
+  "files": [
+    {
+      "path": "Assets/International/V38-KENNEY-CAR-KIT/V38-KENNEY-CAR-KIT-TAXI.glb",
+      "bytes": 175608,
+      "sha256": "3803539718ffd3b84b515dbce8ed6b489f1ff5be58edb1903d2c5db5c584bdc7",
+      "package": {
+        "path": "Delivery/V32/V38-KENNEY-CAR-KIT-TAXI.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "7cc4dee98334e805c77a53e6e7ed46da586e7678f32e7a32ad60706169a6dc96",
+        "bytes": 24293,
+        "parts": [
+          {
+            "path": "Delivery/V32/V38-KENNEY-CAR-KIT-TAXI.glb.gz.part000",
+            "git_blob": "16d67bc2aa6a0b5798e517a5ff1879fb1e3f1c59",
+            "bytes": 24293,
+            "sha256": "7cc4dee98334e805c77a53e6e7ed46da586e7678f32e7a32ad60706169a6dc96",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/16d67bc2aa6a0b5798e517a5ff1879fb1e3f1c59"
+          }
+        ]
+      }
+    },
+    {
+      "path": "Assets/International/V38-KENNEY-CAR-KIT/Textures/colormap.png",
+      "bytes": 12371,
+      "sha256": "f3622a03a20c6696065cae9cbe391351be873508af190c2ebd1d420c055787a5",
+      "package": {
+        "path": "Delivery/V32/V38-KENNEY-CAR-KIT-COLORMAP.png.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "4651cae6479473cb442f0e7c6a84b82ea2b3c4e831efd1956030f1b5db540c92",
+        "bytes": 11212,
+        "parts": [
+          {
+            "path": "Delivery/V32/V38-KENNEY-CAR-KIT-COLORMAP.png.gz.part000",
+            "git_blob": "4f8a67acc4c6d49f5298f39d7c1618fc4d87b2a0",
+            "bytes": 11212,
+            "sha256": "4651cae6479473cb442f0e7c6a84b82ea2b3c4e831efd1956030f1b5db540c92",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/4f8a67acc4c6d49f5298f39d7c1618fc4d87b2a0"
+          }
+        ]
+      },
+      "role": "shared_texture_dependency"
+    }
+  ],
+  "category": "vehicles machinery",
+  "batch": 102,
+  "asset_id": "V38-KENNEY-CAR-KIT-TAXI",
+  "asset_name": "taxi",
+  "classification": "International",
+  "original_source_url": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/car-kit/Models/GLB%20format/taxi.glb",
+  "original_creator": "Kenney",
+  "license_evidence": "https://github.com/OmniTender-Systems/game-3d-assets/blob/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/car-kit/License.txt",
+  "primary_repository_path": "Assets/International/V38-KENNEY-CAR-KIT/V38-KENNEY-CAR-KIT-TAXI.glb",
+  "repository": "muse-3d-vehicles-machinery",
+  "revision": "10e6e5b90e1b0dcf217cb7688daf9940fc6d20d1",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V38-KENNEY-CAR-KIT-TAXI",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": "b8984ce96e222b5d5ba5a7a17b9a5faa3be38995",
+  "source_git_blob": "509e3ccb8a525a37f5a41eb5ddf6a6adbc1fe216",
+  "source_pack_license": "Licenses/V38-KENNEY-CAR-KIT.source.LICENSE.txt"
+}

@@ -1,0 +1,70 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "race — Kenney, CC0-1.0 (https://creativecommons.org/publicdomain/zero/1.0/).\nOriginal creator pack: https://kenney.nl/assets/car-kit\nUnchanged original GLB from https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/car-kit/Models/GLB%20format/race.glb\nLossless gzip package. Shared original texture Textures/colormap.png: V38-KENNEY-CAR-KIT-COLORMAP.png.gz.part000. Attribution optional.\n",
+  "context": "International CC0 Kenney low-poly vehicles/machinery kit; creator license bundled in mirrored pack; no Indian provenance.",
+  "regional_reference": "https://kenney.nl/assets/car-kit",
+  "sha256": "e1408c4c6e135f5a39c5f34cbfbcac9ae21c5c491e793fdee74bccac8334d942",
+  "files": [
+    {
+      "path": "Assets/International/V38-KENNEY-CAR-KIT/V38-KENNEY-CAR-KIT-RACE.glb",
+      "bytes": 167272,
+      "sha256": "e1408c4c6e135f5a39c5f34cbfbcac9ae21c5c491e793fdee74bccac8334d942",
+      "package": {
+        "path": "Delivery/V32/V38-KENNEY-CAR-KIT-RACE.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "c400101b2d989cf5905cbc093841e27ba4698a7b75fc67a20650b3195efba8ee",
+        "bytes": 26157,
+        "parts": [
+          {
+            "path": "Delivery/V32/V38-KENNEY-CAR-KIT-RACE.glb.gz.part000",
+            "git_blob": "ab88a190deafd13b17bcb7bdf6a7880a5ef98e9c",
+            "bytes": 26157,
+            "sha256": "c400101b2d989cf5905cbc093841e27ba4698a7b75fc67a20650b3195efba8ee",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/ab88a190deafd13b17bcb7bdf6a7880a5ef98e9c"
+          }
+        ]
+      }
+    },
+    {
+      "path": "Assets/International/V38-KENNEY-CAR-KIT/Textures/colormap.png",
+      "bytes": 12371,
+      "sha256": "f3622a03a20c6696065cae9cbe391351be873508af190c2ebd1d420c055787a5",
+      "package": {
+        "path": "Delivery/V32/V38-KENNEY-CAR-KIT-COLORMAP.png.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "4651cae6479473cb442f0e7c6a84b82ea2b3c4e831efd1956030f1b5db540c92",
+        "bytes": 11212,
+        "parts": [
+          {
+            "path": "Delivery/V32/V38-KENNEY-CAR-KIT-COLORMAP.png.gz.part000",
+            "git_blob": "4f8a67acc4c6d49f5298f39d7c1618fc4d87b2a0",
+            "bytes": 11212,
+            "sha256": "4651cae6479473cb442f0e7c6a84b82ea2b3c4e831efd1956030f1b5db540c92",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/4f8a67acc4c6d49f5298f39d7c1618fc4d87b2a0"
+          }
+        ]
+      },
+      "role": "shared_texture_dependency"
+    }
+  ],
+  "category": "vehicles machinery",
+  "batch": 102,
+  "asset_id": "V38-KENNEY-CAR-KIT-RACE",
+  "asset_name": "race",
+  "classification": "International",
+  "original_source_url": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/car-kit/Models/GLB%20format/race.glb",
+  "original_creator": "Kenney",
+  "license_evidence": "https://github.com/OmniTender-Systems/game-3d-assets/blob/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/car-kit/License.txt",
+  "primary_repository_path": "Assets/International/V38-KENNEY-CAR-KIT/V38-KENNEY-CAR-KIT-RACE.glb",
+  "repository": "muse-3d-vehicles-machinery",
+  "revision": "10e6e5b90e1b0dcf217cb7688daf9940fc6d20d1",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V38-KENNEY-CAR-KIT-RACE",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": "b8984ce96e222b5d5ba5a7a17b9a5faa3be38995",
+  "source_git_blob": "69d431579169cf6181a8611883237ad378a1ec0d",
+  "source_pack_license": "Licenses/V38-KENNEY-CAR-KIT.source.LICENSE.txt"
+}

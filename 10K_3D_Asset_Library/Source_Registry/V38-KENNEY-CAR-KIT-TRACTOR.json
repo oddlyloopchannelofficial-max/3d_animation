@@ -1,0 +1,70 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "tractor — Kenney, CC0-1.0 (https://creativecommons.org/publicdomain/zero/1.0/).\nOriginal creator pack: https://kenney.nl/assets/car-kit\nUnchanged original GLB from https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/car-kit/Models/GLB%20format/tractor.glb\nLossless gzip package. Shared original texture Textures/colormap.png: V38-KENNEY-CAR-KIT-COLORMAP.png.gz.part000. Attribution optional.\n",
+  "context": "International CC0 Kenney low-poly vehicles/machinery kit; creator license bundled in mirrored pack; no Indian provenance.",
+  "regional_reference": "https://kenney.nl/assets/car-kit",
+  "sha256": "48b30b3e4bb0adb48378c473dc27ee5ae4d9296ec758c85816f17121a3ce8371",
+  "files": [
+    {
+      "path": "Assets/International/V38-KENNEY-CAR-KIT/V38-KENNEY-CAR-KIT-TRACTOR.glb",
+      "bytes": 175960,
+      "sha256": "48b30b3e4bb0adb48378c473dc27ee5ae4d9296ec758c85816f17121a3ce8371",
+      "package": {
+        "path": "Delivery/V32/V38-KENNEY-CAR-KIT-TRACTOR.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "3a9d32b5720ca2bf44eedc3c7539d13e299c0965790c9610fc3c896dc5cef94a",
+        "bytes": 38649,
+        "parts": [
+          {
+            "path": "Delivery/V32/V38-KENNEY-CAR-KIT-TRACTOR.glb.gz.part000",
+            "git_blob": "52228851f56e0d0c9f50156f0169effc1fc793bc",
+            "bytes": 38649,
+            "sha256": "3a9d32b5720ca2bf44eedc3c7539d13e299c0965790c9610fc3c896dc5cef94a",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/52228851f56e0d0c9f50156f0169effc1fc793bc"
+          }
+        ]
+      }
+    },
+    {
+      "path": "Assets/International/V38-KENNEY-CAR-KIT/Textures/colormap.png",
+      "bytes": 12371,
+      "sha256": "f3622a03a20c6696065cae9cbe391351be873508af190c2ebd1d420c055787a5",
+      "package": {
+        "path": "Delivery/V32/V38-KENNEY-CAR-KIT-COLORMAP.png.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "4651cae6479473cb442f0e7c6a84b82ea2b3c4e831efd1956030f1b5db540c92",
+        "bytes": 11212,
+        "parts": [
+          {
+            "path": "Delivery/V32/V38-KENNEY-CAR-KIT-COLORMAP.png.gz.part000",
+            "git_blob": "4f8a67acc4c6d49f5298f39d7c1618fc4d87b2a0",
+            "bytes": 11212,
+            "sha256": "4651cae6479473cb442f0e7c6a84b82ea2b3c4e831efd1956030f1b5db540c92",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/4f8a67acc4c6d49f5298f39d7c1618fc4d87b2a0"
+          }
+        ]
+      },
+      "role": "shared_texture_dependency"
+    }
+  ],
+  "category": "vehicles machinery",
+  "batch": 102,
+  "asset_id": "V38-KENNEY-CAR-KIT-TRACTOR",
+  "asset_name": "tractor",
+  "classification": "International",
+  "original_source_url": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/car-kit/Models/GLB%20format/tractor.glb",
+  "original_creator": "Kenney",
+  "license_evidence": "https://github.com/OmniTender-Systems/game-3d-assets/blob/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/car-kit/License.txt",
+  "primary_repository_path": "Assets/International/V38-KENNEY-CAR-KIT/V38-KENNEY-CAR-KIT-TRACTOR.glb",
+  "repository": "muse-3d-vehicles-machinery",
+  "revision": "10e6e5b90e1b0dcf217cb7688daf9940fc6d20d1",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V38-KENNEY-CAR-KIT-TRACTOR",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": "b8984ce96e222b5d5ba5a7a17b9a5faa3be38995",
+  "source_git_blob": "b7655cdf7535d7da70005ff1e9f6945aaa44b2d9",
+  "source_pack_license": "Licenses/V38-KENNEY-CAR-KIT.source.LICENSE.txt"
+}

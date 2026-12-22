@@ -1,0 +1,70 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "buoy-flag — Kenney, CC0-1.0 (https://creativecommons.org/publicdomain/zero/1.0/).\nOriginal creator pack: https://kenney.nl/assets/watercraft-kit\nUnchanged original GLB from https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/watercraft-kit/Models/GLB%20format/buoy-flag.glb\nLossless gzip package. Shared original texture Textures/colormap.png: V38-KENNEY-WATERCRAFT-KIT-COLORMAP.png.gz.part000. Attribution optional.\n",
+  "context": "International CC0 Kenney low-poly vehicles/machinery kit; creator license bundled in mirrored pack; no Indian provenance.",
+  "regional_reference": "https://kenney.nl/assets/watercraft-kit",
+  "sha256": "2c1116caef32bc00ac939f73c7c48fff343ef577580fad2210f31c0afc5836bd",
+  "files": [
+    {
+      "path": "Assets/International/V38-KENNEY-WATERCRAFT-KIT/V38-KENNEY-WATERCRAFT-KIT-BUOY-FLAG.glb",
+      "bytes": 21720,
+      "sha256": "2c1116caef32bc00ac939f73c7c48fff343ef577580fad2210f31c0afc5836bd",
+      "package": {
+        "path": "Delivery/V32/V38-KENNEY-WATERCRAFT-KIT-BUOY-FLAG.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "1b81301f76f363b3aec0beac1d9c3468af8f470ffaa9a4fa07259c76f83cf4cd",
+        "bytes": 3971,
+        "parts": [
+          {
+            "path": "Delivery/V32/V38-KENNEY-WATERCRAFT-KIT-BUOY-FLAG.glb.gz.part000",
+            "git_blob": "cbed60678dd6a998fa255e06a33d07497b1f4e8a",
+            "bytes": 3971,
+            "sha256": "1b81301f76f363b3aec0beac1d9c3468af8f470ffaa9a4fa07259c76f83cf4cd",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/cbed60678dd6a998fa255e06a33d07497b1f4e8a"
+          }
+        ]
+      }
+    },
+    {
+      "path": "Assets/International/V38-KENNEY-WATERCRAFT-KIT/Textures/colormap.png",
+      "bytes": 8814,
+      "sha256": "311138350e74e35c5497a1bd8076a01740b7c302bed11027639fa553459a68de",
+      "package": {
+        "path": "Delivery/V32/V38-KENNEY-WATERCRAFT-KIT-COLORMAP.png.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "9c12e27798d8c3d8f2d69b0963b774a2d3459a1f5412c758504f6b080574fcce",
+        "bytes": 8387,
+        "parts": [
+          {
+            "path": "Delivery/V32/V38-KENNEY-WATERCRAFT-KIT-COLORMAP.png.gz.part000",
+            "git_blob": "f5f7dfc993d849483e6789f09bc7b9d9e5499914",
+            "bytes": 8387,
+            "sha256": "9c12e27798d8c3d8f2d69b0963b774a2d3459a1f5412c758504f6b080574fcce",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/f5f7dfc993d849483e6789f09bc7b9d9e5499914"
+          }
+        ]
+      },
+      "role": "shared_texture_dependency"
+    }
+  ],
+  "category": "vehicles machinery",
+  "batch": 102,
+  "asset_id": "V38-KENNEY-WATERCRAFT-KIT-BUOY-FLAG",
+  "asset_name": "buoy-flag",
+  "classification": "International",
+  "original_source_url": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/watercraft-kit/Models/GLB%20format/buoy-flag.glb",
+  "original_creator": "Kenney",
+  "license_evidence": "https://github.com/OmniTender-Systems/game-3d-assets/blob/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/watercraft-kit/License.txt",
+  "primary_repository_path": "Assets/International/V38-KENNEY-WATERCRAFT-KIT/V38-KENNEY-WATERCRAFT-KIT-BUOY-FLAG.glb",
+  "repository": "muse-3d-vehicles-machinery",
+  "revision": "10e6e5b90e1b0dcf217cb7688daf9940fc6d20d1",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V38-KENNEY-WATERCRAFT-KIT-BUOY-FLAG",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": "b8984ce96e222b5d5ba5a7a17b9a5faa3be38995",
+  "source_git_blob": "060d8b28cd4d5d4546da2dce49207f8e5f96e52a",
+  "source_pack_license": "Licenses/V38-KENNEY-WATERCRAFT-KIT.source.LICENSE.txt"
+}

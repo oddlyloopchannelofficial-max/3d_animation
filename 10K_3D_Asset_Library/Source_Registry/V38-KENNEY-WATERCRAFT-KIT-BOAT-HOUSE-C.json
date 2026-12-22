@@ -1,0 +1,70 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "boat-house-c — Kenney, CC0-1.0 (https://creativecommons.org/publicdomain/zero/1.0/).\nOriginal creator pack: https://kenney.nl/assets/watercraft-kit\nUnchanged original GLB from https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/watercraft-kit/Models/GLB%20format/boat-house-c.glb\nLossless gzip package. Shared original texture Textures/colormap.png: V38-KENNEY-WATERCRAFT-KIT-COLORMAP.png.gz.part000. Attribution optional.\n",
+  "context": "International CC0 Kenney low-poly vehicles/machinery kit; creator license bundled in mirrored pack; no Indian provenance.",
+  "regional_reference": "https://kenney.nl/assets/watercraft-kit",
+  "sha256": "847620d910064ad38a7bf2e2fad062270bebc66e20d490f5d56d9370496f2bd2",
+  "files": [
+    {
+      "path": "Assets/International/V38-KENNEY-WATERCRAFT-KIT/V38-KENNEY-WATERCRAFT-KIT-BOAT-HOUSE-C.glb",
+      "bytes": 40780,
+      "sha256": "847620d910064ad38a7bf2e2fad062270bebc66e20d490f5d56d9370496f2bd2",
+      "package": {
+        "path": "Delivery/V32/V38-KENNEY-WATERCRAFT-KIT-BOAT-HOUSE-C.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "f7e17bb411f0b541f305fd5a18808adffe83b34c75231b4f808c053280c13021",
+        "bytes": 7963,
+        "parts": [
+          {
+            "path": "Delivery/V32/V38-KENNEY-WATERCRAFT-KIT-BOAT-HOUSE-C.glb.gz.part000",
+            "git_blob": "e296268e877bb69e942a3e9b8cbf306c7c2e8fe0",
+            "bytes": 7963,
+            "sha256": "f7e17bb411f0b541f305fd5a18808adffe83b34c75231b4f808c053280c13021",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/e296268e877bb69e942a3e9b8cbf306c7c2e8fe0"
+          }
+        ]
+      }
+    },
+    {
+      "path": "Assets/International/V38-KENNEY-WATERCRAFT-KIT/Textures/colormap.png",
+      "bytes": 8814,
+      "sha256": "311138350e74e35c5497a1bd8076a01740b7c302bed11027639fa553459a68de",
+      "package": {
+        "path": "Delivery/V32/V38-KENNEY-WATERCRAFT-KIT-COLORMAP.png.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "9c12e27798d8c3d8f2d69b0963b774a2d3459a1f5412c758504f6b080574fcce",
+        "bytes": 8387,
+        "parts": [
+          {
+            "path": "Delivery/V32/V38-KENNEY-WATERCRAFT-KIT-COLORMAP.png.gz.part000",
+            "git_blob": "f5f7dfc993d849483e6789f09bc7b9d9e5499914",
+            "bytes": 8387,
+            "sha256": "9c12e27798d8c3d8f2d69b0963b774a2d3459a1f5412c758504f6b080574fcce",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/f5f7dfc993d849483e6789f09bc7b9d9e5499914"
+          }
+        ]
+      },
+      "role": "shared_texture_dependency"
+    }
+  ],
+  "category": "vehicles machinery",
+  "batch": 102,
+  "asset_id": "V38-KENNEY-WATERCRAFT-KIT-BOAT-HOUSE-C",
+  "asset_name": "boat-house-c",
+  "classification": "International",
+  "original_source_url": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/watercraft-kit/Models/GLB%20format/boat-house-c.glb",
+  "original_creator": "Kenney",
+  "license_evidence": "https://github.com/OmniTender-Systems/game-3d-assets/blob/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/watercraft-kit/License.txt",
+  "primary_repository_path": "Assets/International/V38-KENNEY-WATERCRAFT-KIT/V38-KENNEY-WATERCRAFT-KIT-BOAT-HOUSE-C.glb",
+  "repository": "muse-3d-vehicles-machinery",
+  "revision": "10e6e5b90e1b0dcf217cb7688daf9940fc6d20d1",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V38-KENNEY-WATERCRAFT-KIT-BOAT-HOUSE-C",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": "b8984ce96e222b5d5ba5a7a17b9a5faa3be38995",
+  "source_git_blob": "96f4ef07ae0ee05b3f4d8234586294f724fcab01",
+  "source_pack_license": "Licenses/V38-KENNEY-WATERCRAFT-KIT.source.LICENSE.txt"
+}

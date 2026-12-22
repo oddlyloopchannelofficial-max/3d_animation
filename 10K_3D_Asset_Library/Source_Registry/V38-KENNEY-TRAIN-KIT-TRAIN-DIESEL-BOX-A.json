@@ -1,0 +1,70 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "train-diesel-box-a — Kenney, CC0-1.0 (https://creativecommons.org/publicdomain/zero/1.0/).\nOriginal creator pack: https://kenney.nl/assets/train-kit\nUnchanged original GLB from https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/train-kit/Models/GLB%20format/train-diesel-box-a.glb\nLossless gzip package. Shared original texture Textures/colormap.png: V38-KENNEY-TRAIN-KIT-COLORMAP.png.gz.part000. Attribution optional.\n",
+  "context": "International CC0 Kenney low-poly vehicles/machinery kit; creator license bundled in mirrored pack; no Indian provenance.",
+  "regional_reference": "https://kenney.nl/assets/train-kit",
+  "sha256": "396a7d723d748efb249f16083e9ec5bf9a017a4eab3ed16a30facd3faea8d4b1",
+  "files": [
+    {
+      "path": "Assets/International/V38-KENNEY-TRAIN-KIT/V38-KENNEY-TRAIN-KIT-TRAIN-DIESEL-BOX-A.glb",
+      "bytes": 156056,
+      "sha256": "396a7d723d748efb249f16083e9ec5bf9a017a4eab3ed16a30facd3faea8d4b1",
+      "package": {
+        "path": "Delivery/V32/V38-KENNEY-TRAIN-KIT-TRAIN-DIESEL-BOX-A.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "6fe00ff39d51decb53a42f669d1ab6ee0d88fa183d6d5bb5fc0978be6e886174",
+        "bytes": 21829,
+        "parts": [
+          {
+            "path": "Delivery/V32/V38-KENNEY-TRAIN-KIT-TRAIN-DIESEL-BOX-A.glb.gz.part000",
+            "git_blob": "101b3e103bab3ebda2c9adb13f0bb00c20c32777",
+            "bytes": 21829,
+            "sha256": "6fe00ff39d51decb53a42f669d1ab6ee0d88fa183d6d5bb5fc0978be6e886174",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/101b3e103bab3ebda2c9adb13f0bb00c20c32777"
+          }
+        ]
+      }
+    },
+    {
+      "path": "Assets/International/V38-KENNEY-TRAIN-KIT/Textures/colormap.png",
+      "bytes": 12684,
+      "sha256": "e264660f3fc9ecbd642bdb7fb7b7dc10755a061560a66651baf48274c729af09",
+      "package": {
+        "path": "Delivery/V32/V38-KENNEY-TRAIN-KIT-COLORMAP.png.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "00626ea36de3c6c82182643c9daff7d895fbecc1d6392d91972afd780d2a5839",
+        "bytes": 12184,
+        "parts": [
+          {
+            "path": "Delivery/V32/V38-KENNEY-TRAIN-KIT-COLORMAP.png.gz.part000",
+            "git_blob": "d5b988b418ded55f136726fe5c58fa5c5fd8122e",
+            "bytes": 12184,
+            "sha256": "00626ea36de3c6c82182643c9daff7d895fbecc1d6392d91972afd780d2a5839",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/d5b988b418ded55f136726fe5c58fa5c5fd8122e"
+          }
+        ]
+      },
+      "role": "shared_texture_dependency"
+    }
+  ],
+  "category": "vehicles machinery",
+  "batch": 102,
+  "asset_id": "V38-KENNEY-TRAIN-KIT-TRAIN-DIESEL-BOX-A",
+  "asset_name": "train-diesel-box-a",
+  "classification": "International",
+  "original_source_url": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/train-kit/Models/GLB%20format/train-diesel-box-a.glb",
+  "original_creator": "Kenney",
+  "license_evidence": "https://github.com/OmniTender-Systems/game-3d-assets/blob/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/train-kit/License.txt",
+  "primary_repository_path": "Assets/International/V38-KENNEY-TRAIN-KIT/V38-KENNEY-TRAIN-KIT-TRAIN-DIESEL-BOX-A.glb",
+  "repository": "muse-3d-vehicles-machinery",
+  "revision": "10e6e5b90e1b0dcf217cb7688daf9940fc6d20d1",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V38-KENNEY-TRAIN-KIT-TRAIN-DIESEL-BOX-A",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": "b8984ce96e222b5d5ba5a7a17b9a5faa3be38995",
+  "source_git_blob": "4b919cbc325bebd3f6b57f46d1d0e50391421471",
+  "source_pack_license": "Licenses/V38-KENNEY-TRAIN-KIT.source.LICENSE.txt"
+}
