@@ -53164,5 +53164,178 @@
     "rig_animation": "Static, no armatures or actions",
     "remote_verification": "Each pinned part read back byte for byte. Gzip reassembled and decompressed.",
     "legacy_check": "750 registry hash, available geometry signatures and triangle counts compared. Legacy algorithm equivalence not proven."
+  },
+  "V34-SK-B3152003546C44E49B7E0D5BCEDD6193": {
+    "sha256": "a6ef235b363fd7da1bdd930dbe2eea8e5dc9e226b36e8cefa82a3a2808766578",
+    "bytes": 81491828,
+    "vertices": 1533206,
+    "faces": 1678638,
+    "edges": 3141349,
+    "small_faces": 0,
+    "uv": true,
+    "uv_checks": [
+      {
+        "mesh": "Object_2",
+        "textured_material": false,
+        "uv": false
+      },
+      {
+        "mesh": "Object_3",
+        "textured_material": false,
+        "uv": false
+      },
+      {
+        "mesh": "Object_4",
+        "textured_material": false,
+        "uv": false
+      },
+      {
+        "mesh": "Object_5",
+        "textured_material": false,
+        "uv": false
+      },
+      {
+        "mesh": "Object_6",
+        "textured_material": false,
+        "uv": false
+      },
+      {
+        "mesh": "Object_7",
+        "textured_material": false,
+        "uv": false
+      },
+      {
+        "mesh": "Object_8",
+        "textured_material": false,
+        "uv": false
+      },
+      {
+        "mesh": "Object_9",
+        "textured_material": false,
+        "uv": false
+      },
+      {
+        "mesh": "Object_10",
+        "textured_material": false,
+        "uv": false
+      },
+      {
+        "mesh": "Object_11",
+        "textured_material": false,
+        "uv": false
+      },
+      {
+        "mesh": "Object_12",
+        "textured_material": false,
+        "uv": false
+      },
+      {
+        "mesh": "Object_13",
+        "textured_material": false,
+        "uv": false
+      },
+      {
+        "mesh": "Object_14",
+        "textured_material": false,
+        "uv": false
+      },
+      {
+        "mesh": "Object_15",
+        "textured_material": false,
+        "uv": false
+      },
+      {
+        "mesh": "Object_16",
+        "textured_material": false,
+        "uv": false
+      },
+      {
+        "mesh": "Object_17",
+        "textured_material": false,
+        "uv": false
+      },
+      {
+        "mesh": "Object_18",
+        "textured_material": false,
+        "uv": false
+      },
+      {
+        "mesh": "Object_19",
+        "textured_material": false,
+        "uv": false
+      },
+      {
+        "mesh": "Object_20",
+        "textured_material": false,
+        "uv": false
+      },
+      {
+        "mesh": "Object_21",
+        "textured_material": false,
+        "uv": false
+      },
+      {
+        "mesh": "Object_22",
+        "textured_material": false,
+        "uv": false
+      },
+      {
+        "mesh": "Object_23",
+        "textured_material": false,
+        "uv": false
+      },
+      {
+        "mesh": "Object_24",
+        "textured_material": false,
+        "uv": false
+      },
+      {
+        "mesh": "Object_25",
+        "textured_material": false,
+        "uv": false
+      },
+      {
+        "mesh": "Object_26",
+        "textured_material": false,
+        "uv": false
+      },
+      {
+        "mesh": "Object_27",
+        "textured_material": false,
+        "uv": false
+      }
+    ],
+    "materials": 1,
+    "images": [],
+    "bounds": [
+      18.941227912902832,
+      6.427335739135742,
+      6.597112536430359
+    ],
+    "geometry": "8e5527ffb7a03be5baf2edbe642e873c03d6de59a6798c29614be0eebbf3675e",
+    "finite_vertices": true,
+    "armatures": 0,
+    "actions": 0,
+    "blender": "4.3.2",
+    "exact_duplicate_matches": [],
+    "normalized_geometry_matches": [],
+    "reference_fingerprints": 1412,
+    "non_geometry_reference_count": 9,
+    "scale_status": "Scene bounds recorded. Physical scale unconfirmed.",
+    "full_validation": "PENDING",
+    "production_approval": "PENDING",
+    "muse_runtime_compatibility": "PENDING",
+    "visual_review": "Single view shows carved relief section with open edges, not complete caves. Vertex colors present. Workbench preview grey. Review color rendering.",
+    "basic_status": "PASS_GEOMETRY_TEXTURE_INTEGRITY",
+    "preview_rendered": true,
+    "normals": "finite nonzero face normals",
+    "transforms": "finite nonsingular",
+    "dependencies": "embedded images loaded",
+    "meshes": 26,
+    "boundary_review": "production pending",
+    "topology_status": "Zero degenerate triangles. Manifold review pending.",
+    "rig_animation": "Static, no armatures or actions",
+    "remote_verification": "Each pinned part read back byte for byte. Gzip reassembled and decompressed.",
+    "legacy_check": "750 registry hash, available geometry signatures and triangle counts compared. Legacy algorithm equivalence not proven."
   }
 }

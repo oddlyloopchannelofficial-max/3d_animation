@@ -47207,5 +47207,156 @@
     "validation": "Master_Control/QUALITY_TRACKER.json#V34-SK-FCA1088C468C480A845977189D66BF59",
     "production_approval_status": "PENDING",
     "muse_compatibility_status": "PENDING"
+  },
+  {
+    "license": "CC-BY-4.0",
+    "attribution_required": true,
+    "attribution_notice": "Elephanta Caves, Mumbai India by Realitycapture.in (https://sketchfab.com/realitycapturein). https://sketchfab.com/3d-models/elephanta-caves-mumbai-india-b3152003546c44e49b7e0d5bcedd6193 via https://www.artheonmuseum.org/artwork/elephanta-caves-mumbai-india-b31520. CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ . Mirror GLB unchanged, gzip packaging and Blender preview. Retain attribution and license, indicate changes. No endorsement implied.\n",
+    "context": "Creator identifies Elephanta Caves in Mumbai Harbour, Maharashtra. Partial relief scan, vertex colours, no image textures.",
+    "regional_reference": "https://www.artheonmuseum.org/artwork/elephanta-caves-mumbai-india-b31520",
+    "sha256": "a6ef235b363fd7da1bdd930dbe2eea8e5dc9e226b36e8cefa82a3a2808766578",
+    "files": [
+      {
+        "path": "Assets/Indian/V34-SK-B3152003546C44E49B7E0D5BCEDD6193.glb",
+        "bytes": 81491828,
+        "sha256": "a6ef235b363fd7da1bdd930dbe2eea8e5dc9e226b36e8cefa82a3a2808766578",
+        "package": {
+          "path": "Delivery/V32/V34-SK-B3152003546C44E49B7E0D5BCEDD6193.glb.gz",
+          "format": "gzip-multipart-v1",
+          "sha256": "57d393b47ab5c8635429924ad2799ddc2549ca8d09449476fbd744a57b43efe9",
+          "bytes": 37820606,
+          "parts": [
+            {
+              "path": "Delivery/V32/V34-SK-B3152003546C44E49B7E0D5BCEDD6193.glb.gz.part000",
+              "git_blob": "515c142ec0be404413bf8fad635aad692952a67e",
+              "bytes": 2400000,
+              "sha256": "bb73308bd3c4a1210d6c93402ff8d395d1ed7ea01fd11c041d226b47358ba880",
+              "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/515c142ec0be404413bf8fad635aad692952a67e"
+            },
+            {
+              "path": "Delivery/V32/V34-SK-B3152003546C44E49B7E0D5BCEDD6193.glb.gz.part001",
+              "git_blob": "b959433de67cef8c25d74865607149c4b704441c",
+              "bytes": 2400000,
+              "sha256": "59a9f7c74d2f1b697545bdff9eefbf2e808381e19d974b053be58f5948596b40",
+              "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/b959433de67cef8c25d74865607149c4b704441c"
+            },
+            {
+              "path": "Delivery/V32/V34-SK-B3152003546C44E49B7E0D5BCEDD6193.glb.gz.part002",
+              "git_blob": "684b0ecdbe597fc94ddfbe648e800b3b7d67179f",
+              "bytes": 2400000,
+              "sha256": "9f6a4eaa43bff8a13b7889430a4b67ec897dd62810d29fc212316d767b1d1b90",
+              "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/684b0ecdbe597fc94ddfbe648e800b3b7d67179f"
+            },
+            {
+              "path": "Delivery/V32/V34-SK-B3152003546C44E49B7E0D5BCEDD6193.glb.gz.part003",
+              "git_blob": "2343da5fab6831093ecfecbc91e16cf90c8011f7",
+              "bytes": 2400000,
+              "sha256": "33788db15d64ef673deb901c017dc184e96bdb81dac77c644c4239d4ab190441",
+              "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/2343da5fab6831093ecfecbc91e16cf90c8011f7"
+            },
+            {
+              "path": "Delivery/V32/V34-SK-B3152003546C44E49B7E0D5BCEDD6193.glb.gz.part004",
+              "git_blob": "46d5cca8609da9ab360c0e04bd250f65bd570284",
+              "bytes": 2400000,
+              "sha256": "29f7bc6c0404f35d30d4d3b4e1eb29102645d32fc1bcce10df1ffc9f22962cfc",
+              "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/46d5cca8609da9ab360c0e04bd250f65bd570284"
+            },
+            {
+              "path": "Delivery/V32/V34-SK-B3152003546C44E49B7E0D5BCEDD6193.glb.gz.part005",
+              "git_blob": "e71769979d135ec6dc0c86d98815d3d2b1c10e77",
+              "bytes": 2400000,
+              "sha256": "51ecb3ae8d74ff51fe7e3059ab385e34cdc3353a7de265e427f21b98a1a7ecfe",
+              "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/e71769979d135ec6dc0c86d98815d3d2b1c10e77"
+            },
+            {
+              "path": "Delivery/V32/V34-SK-B3152003546C44E49B7E0D5BCEDD6193.glb.gz.part006",
+              "git_blob": "3aab3e852bfa76dec5ef5e41ac6cc2d14a6c4415",
+              "bytes": 2400000,
+              "sha256": "25a36f1d5fdc78224b1bfd297a492ee025c321a95dd654539e8a9080265ae92a",
+              "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/3aab3e852bfa76dec5ef5e41ac6cc2d14a6c4415"
+            },
+            {
+              "path": "Delivery/V32/V34-SK-B3152003546C44E49B7E0D5BCEDD6193.glb.gz.part007",
+              "git_blob": "311ef88a0f3fc68823c180dd274333bf0e4637dc",
+              "bytes": 2400000,
+              "sha256": "92e121f0a1b954991a0e4d7ba9652a6ee590e803c5115ab91d84b0fb04965a8b",
+              "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/311ef88a0f3fc68823c180dd274333bf0e4637dc"
+            },
+            {
+              "path": "Delivery/V32/V34-SK-B3152003546C44E49B7E0D5BCEDD6193.glb.gz.part008",
+              "git_blob": "1dac501a841b51f0873dd19c198f71c96e257497",
+              "bytes": 2400000,
+              "sha256": "c9e4c4a1ad03d49621bf2a2a7b002159913a73c4197e4f89d81951d65e3f09e4",
+              "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/1dac501a841b51f0873dd19c198f71c96e257497"
+            },
+            {
+              "path": "Delivery/V32/V34-SK-B3152003546C44E49B7E0D5BCEDD6193.glb.gz.part009",
+              "git_blob": "7f44c904439d483ac2ac80fd813bfbb5f6cf35f9",
+              "bytes": 2400000,
+              "sha256": "6c874a41282bf6adcd67e66472e2b2f1d2627b3563614644566b1e2a0862dea9",
+              "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/7f44c904439d483ac2ac80fd813bfbb5f6cf35f9"
+            },
+            {
+              "path": "Delivery/V32/V34-SK-B3152003546C44E49B7E0D5BCEDD6193.glb.gz.part010",
+              "git_blob": "10b3a3ca2a4e76362a16441913f5a90abedb5ed6",
+              "bytes": 2400000,
+              "sha256": "d6afd9b9decc0824cf1c8283d925ed3bebc57bff5107c588244b0148825415c1",
+              "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/10b3a3ca2a4e76362a16441913f5a90abedb5ed6"
+            },
+            {
+              "path": "Delivery/V32/V34-SK-B3152003546C44E49B7E0D5BCEDD6193.glb.gz.part011",
+              "git_blob": "7566632f564fd8a193df8774a017053d7049a719",
+              "bytes": 2400000,
+              "sha256": "d4d6c9b1c3f97394cc0b99f565d9c21ea1a63cd92c737723471015929835e90a",
+              "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/7566632f564fd8a193df8774a017053d7049a719"
+            },
+            {
+              "path": "Delivery/V32/V34-SK-B3152003546C44E49B7E0D5BCEDD6193.glb.gz.part012",
+              "git_blob": "742c68810974df854a291ca34e6382dcec6f34c1",
+              "bytes": 2400000,
+              "sha256": "2ff817d71743530d98825792ff64a11cdb43208cb20fa7a24bfb8cfdc0d83db5",
+              "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/742c68810974df854a291ca34e6382dcec6f34c1"
+            },
+            {
+              "path": "Delivery/V32/V34-SK-B3152003546C44E49B7E0D5BCEDD6193.glb.gz.part013",
+              "git_blob": "bc43bf8225f53b1c587d4d9b15c0a7604b135cf3",
+              "bytes": 2400000,
+              "sha256": "bfd1c52ab1370b2386e8cf6d90fe2a8b14abbd02dd9f71a208281b4fde47192d",
+              "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/bc43bf8225f53b1c587d4d9b15c0a7604b135cf3"
+            },
+            {
+              "path": "Delivery/V32/V34-SK-B3152003546C44E49B7E0D5BCEDD6193.glb.gz.part014",
+              "git_blob": "68fe63b9d2b36406586f3f56eba007cbb3005d58",
+              "bytes": 2400000,
+              "sha256": "9ebf29908995315b31d0ad760a3ff07cadb294394b62b56175e639b4f95ed604",
+              "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/68fe63b9d2b36406586f3f56eba007cbb3005d58"
+            },
+            {
+              "path": "Delivery/V32/V34-SK-B3152003546C44E49B7E0D5BCEDD6193.glb.gz.part015",
+              "git_blob": "848090b7e176a82d2126d59b11199f920cc509d6",
+              "bytes": 1820606,
+              "sha256": "105f67fac5582084ca5430831628018560986e627ed63824a940c7a635a31665",
+              "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/848090b7e176a82d2126d59b11199f920cc509d6"
+            }
+          ]
+        }
+      }
+    ],
+    "category": "architecture",
+    "batch": 94,
+    "asset_id": "V34-SK-B3152003546C44E49B7E0D5BCEDD6193",
+    "asset_name": "Elephanta Caves, Mumbai India",
+    "classification": "Indian",
+    "original_source_url": "https://sketchfab.com/3d-models/elephanta-caves-mumbai-india-b3152003546c44e49b7e0d5bcedd6193",
+    "original_creator": "Realitycapture.in (https://sketchfab.com/realitycapturein)",
+    "license_evidence": "https://www.artheonmuseum.org/artwork/elephanta-caves-mumbai-india-b31520",
+    "primary_repository_path": "Assets/Indian/V34-SK-B3152003546C44E49B7E0D5BCEDD6193.glb",
+    "repository": "muse-3d-architecture",
+    "revision": "d4bb7352315554510e5c029cd1cd80e4c3825005",
+    "preview_path": "https://github.com/oddlyloopchannelofficial-max/3d_animation/blob/v21-10k-real-acquisition/10K_3D_Asset_Library/Master_Control/Previews/V34-SK-B3152003546C44E49B7E0D5BCEDD6193.jpg",
+    "github_verification_status": "PINNED",
+    "validation": "Master_Control/QUALITY_TRACKER.json#V34-SK-B3152003546C44E49B7E0D5BCEDD6193",
+    "production_approval_status": "PENDING",
+    "muse_compatibility_status": "PENDING"
   }
 ]
