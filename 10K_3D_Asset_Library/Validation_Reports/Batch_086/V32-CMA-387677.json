@@ -1,0 +1,88 @@
+{
+  "sha256": "1f80b643df61d18c0a0a72da415d8b9a571183d147412f31ba4c9c7155d5cb09",
+  "bytes": 12118712,
+  "vertices": 77216,
+  "faces": 137370,
+  "edges": 214635,
+  "small_faces": 0,
+  "uv": true,
+  "uv_checks": [
+    {
+      "mesh": "Object_2",
+      "textured_material": true,
+      "uv": true
+    },
+    {
+      "mesh": "Object_3",
+      "textured_material": true,
+      "uv": true
+    }
+  ],
+  "materials": 1,
+  "images": [
+    {
+      "name": "Image_0",
+      "size": [
+        4096,
+        4096
+      ],
+      "loaded": true,
+      "packed": true
+    },
+    {
+      "name": "Image_1",
+      "size": [
+        4096,
+        4096
+      ],
+      "loaded": true,
+      "packed": true
+    },
+    {
+      "name": "Image_2",
+      "size": [
+        4096,
+        4096
+      ],
+      "loaded": true,
+      "packed": true
+    },
+    {
+      "name": "Image_3",
+      "size": [
+        4096,
+        4096
+      ],
+      "loaded": true,
+      "packed": true
+    }
+  ],
+  "bounds": [
+    0.34221453964710236,
+    0.3418640047311783,
+    0.17653650790452957
+  ],
+  "geometry": "52f3f863cb0854db343d819ac935203c1b0c26dec2330390051261d2f28800ec",
+  "finite_vertices": true,
+  "armatures": 0,
+  "actions": 0,
+  "blender": "4.3.2",
+  "exact_duplicate_matches": 0,
+  "normalized_geometry_matches": 0,
+  "reference_fingerprints": 1398,
+  "non_geometry_reference_count": 9,
+  "scale_status": "Diameter: 34.5 cm (13 9/16 in.); height: 17 cm (6 11/16 in.); imported bounds recorded; scale requires further review.",
+  "full_validation": "PENDING",
+  "production_approval": "PENDING",
+  "muse_runtime_compatibility": "PENDING",
+  "visual_review": "Single textured preview screened; floral inlay and basin form visible.",
+  "basic_status": "PASS_GEOMETRY_TEXTURE_INTEGRITY",
+  "preview_rendered": true,
+  "geometry_reference_count": 1399,
+  "texture_check": "Embedded images decoded and UV verified.",
+  "topology_status": "Basic triangle integrity pass; production topology review pending",
+  "rig_animation_status": "Static object; no rig or animation applicable.",
+  "remote_verification": "Every package part independently fetched at pinned commit; byte-for-byte comparison, recombination and original SHA-256 matched.",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING"
+}

@@ -1,0 +1,246 @@
+{
+  "version": 32,
+  "batch": 86,
+  "previous_master": "10d75a2b2ed99e5112dcd3399f837b8b9a81416b",
+  "category_commit": "d2f3eef7e07480c72ea88ef13e292019fa10f21b",
+  "verified_assets": [
+    {
+      "asset_id": "V32-CMA-145961",
+      "name": "Portable Buddhist Temple",
+      "creator": "Cleveland Museum of Art (3D model provider)",
+      "source": "https://openaccess-api.clevelandart.org/api/artworks/145961",
+      "regional_reference": "https://clevelandart.org/art/1971.167",
+      "acquisition_mirror": "https://www.artheonmuseum.org/artwork/1971-167-model-of-a-sikhara-63afd3",
+      "download": "https://images.artheonmuseum.org/ugc/sketchfab/63afd3211ec44bd186b20dc47ddafa9e.glb",
+      "license": "CC0-1.0",
+      "attribution_required": false,
+      "license_evidence": "https://openaccess-api.clevelandart.org/api/artworks/145961",
+      "license_mirror_evidence": "https://www.artheonmuseum.org/artwork/1971-167-model-of-a-sikhara-63afd3",
+      "original_sketchfab_id": "63afd3211ec44bd186b20dc47ddafa9e",
+      "license_legalcode": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "classification": "Indian",
+      "classification_basis": "Museum accession 1971.167; Eastern India, Bihar; 900s. Museum API identifies CC0 and Sketchfab ID, with scan mirror explicitly CC0. Overall: 28 x 9 x 9 cm (11 x 3 9/16 x 3 9/16 in.). Static museum object; not a life-size architecture or rigged model.",
+      "sha256": "785e9ec96135d15f1cb5f2c963fcbc2a24db4df4ee3bd656673347e4309d3fd1",
+      "bytes": 13702792,
+      "geometry_fingerprint": "bcf39809231f94f5aba2cff538738fc98b91e6b21abc453e0978f8b811e11b89",
+      "package": {
+        "path": "Delivery/V32/V32-CMA-145961.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "adeaccbca6ff09a175747a617c73e56f657126c993b6ee90eb8dd5caaf063168",
+        "bytes": 12124213,
+        "parts": [
+          {
+            "path": "Delivery/V32/V32-CMA-145961.glb.gz.part000",
+            "git_blob": "72e6bfb226ce719d9562ec6714380ef47dca1552",
+            "bytes": 2400000,
+            "sha256": "8c0991223c53c006b54e27cc09778944f83f9ed46260fa5a57c2083be480ea53",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/72e6bfb226ce719d9562ec6714380ef47dca1552"
+          },
+          {
+            "path": "Delivery/V32/V32-CMA-145961.glb.gz.part001",
+            "git_blob": "7a0aa0f7827c54fdf46bdfe2ede58c1395fc072d",
+            "bytes": 2400000,
+            "sha256": "7e78aeae060d9a237e7bb5e2b798270aaf74b85678430f501ecfc37b9cb75130",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/7a0aa0f7827c54fdf46bdfe2ede58c1395fc072d"
+          },
+          {
+            "path": "Delivery/V32/V32-CMA-145961.glb.gz.part002",
+            "git_blob": "f463769e2455dbf0f799d5b5c2136c1d2da7c26d",
+            "bytes": 2400000,
+            "sha256": "ba57ed0c0ed09aa033ba9ec2e074e0fed5cf29d430e8cf5a850b851f3ab6279c",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/f463769e2455dbf0f799d5b5c2136c1d2da7c26d"
+          },
+          {
+            "path": "Delivery/V32/V32-CMA-145961.glb.gz.part003",
+            "git_blob": "691f22f52a36bf1c3fe01df10b09ce587833c1b0",
+            "bytes": 2400000,
+            "sha256": "d40e790abe0223caf1f10356d9abd38bfe012dd817fe2c04432900f6fed1191a",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/691f22f52a36bf1c3fe01df10b09ce587833c1b0"
+          },
+          {
+            "path": "Delivery/V32/V32-CMA-145961.glb.gz.part004",
+            "git_blob": "f1660438cb06a5b75ed66b2f862fc756079ddc4d",
+            "bytes": 2400000,
+            "sha256": "6defdbe765aaa7769e0feaa53b65a7caf9cd5bb557db5787c6aee460ab17b09e",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/f1660438cb06a5b75ed66b2f862fc756079ddc4d"
+          },
+          {
+            "path": "Delivery/V32/V32-CMA-145961.glb.gz.part005",
+            "git_blob": "ceada0dc1d4627d4a963691bee3d2ee7d796759b",
+            "bytes": 124213,
+            "sha256": "a0910ec8e5efe8b1d5754858ea585773cb3fd716f48b85c24317cdc7b2c7bbe1",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/ceada0dc1d4627d4a963691bee3d2ee7d796759b"
+          }
+        ]
+      },
+      "remote_commit": "d2f3eef7e07480c72ea88ef13e292019fa10f21b",
+      "remote_verified": true
+    },
+    {
+      "asset_id": "V32-CMA-387677",
+      "name": "Bidri Basin",
+      "creator": "Cleveland Museum of Art (3D model provider)",
+      "source": "https://openaccess-api.clevelandart.org/api/artworks/387677",
+      "regional_reference": "https://clevelandart.org/art/2020.205",
+      "acquisition_mirror": "https://www.artheonmuseum.org/artwork/2020-205-bidri-basin-de0592",
+      "download": "https://images.artheonmuseum.org/ugc/sketchfab/de05926348ca4629bb5001b428df7bd7.glb",
+      "license": "CC0-1.0",
+      "attribution_required": false,
+      "license_evidence": "https://openaccess-api.clevelandart.org/api/artworks/387677",
+      "license_mirror_evidence": "https://www.artheonmuseum.org/artwork/2020-205-bidri-basin-de0592",
+      "original_sketchfab_id": "de05926348ca4629bb5001b428df7bd7",
+      "license_legalcode": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "classification": "Indian",
+      "classification_basis": "Museum accession 2020.205; Southwestern India, Deccan, Karnataka, Bidar​; c. 1650. Museum API identifies CC0 and Sketchfab ID, with scan mirror explicitly CC0. Diameter: 34.5 cm (13 9/16 in.); height: 17 cm (6 11/16 in.). Static museum object; not a life-size architecture or rigged model.",
+      "sha256": "1f80b643df61d18c0a0a72da415d8b9a571183d147412f31ba4c9c7155d5cb09",
+      "bytes": 12118712,
+      "geometry_fingerprint": "52f3f863cb0854db343d819ac935203c1b0c26dec2330390051261d2f28800ec",
+      "package": {
+        "path": "Delivery/V32/V32-CMA-387677.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "921917860cf92dfe3da9a90e1c2b936c9fd1625b7a1cae9a256af754b5645f47",
+        "bytes": 10416126,
+        "parts": [
+          {
+            "path": "Delivery/V32/V32-CMA-387677.glb.gz.part000",
+            "git_blob": "406c4ba77270a18766093f02c5b8b376dbc5caee",
+            "bytes": 2400000,
+            "sha256": "d516071355165e2c1e1feb7966ef62b4c25bab474341fe41745343d467c3e54f",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/406c4ba77270a18766093f02c5b8b376dbc5caee"
+          },
+          {
+            "path": "Delivery/V32/V32-CMA-387677.glb.gz.part001",
+            "git_blob": "1bdd86dfb3af48504b71c44777a6d62074feee09",
+            "bytes": 2400000,
+            "sha256": "2a5a621f77ff166d00525a6a84ddd72ecab245ff2b29f53d9445168fe8a80117",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/1bdd86dfb3af48504b71c44777a6d62074feee09"
+          },
+          {
+            "path": "Delivery/V32/V32-CMA-387677.glb.gz.part002",
+            "git_blob": "ba7e14f7336d8c9b09118e59c7ef0a380855b99a",
+            "bytes": 2400000,
+            "sha256": "b149ee9a2436dc18b388fa98cf0222a4363e10923e9c46ad32e51d65a3f12986",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/ba7e14f7336d8c9b09118e59c7ef0a380855b99a"
+          },
+          {
+            "path": "Delivery/V32/V32-CMA-387677.glb.gz.part003",
+            "git_blob": "29980aadffbae5d98d6be28510bcf30450140fa5",
+            "bytes": 2400000,
+            "sha256": "f3571a904425dc15e1b531f6367f9e5e9b9ddc1e5ca415978bdfbb1d663bc874",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/29980aadffbae5d98d6be28510bcf30450140fa5"
+          },
+          {
+            "path": "Delivery/V32/V32-CMA-387677.glb.gz.part004",
+            "git_blob": "a78750221920de6f25803ec460b752a66e7e44ba",
+            "bytes": 816126,
+            "sha256": "899b0b633e42cdfd9840d54869fa093eb55179bab32047267627ee9487b1e9c5",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/a78750221920de6f25803ec460b752a66e7e44ba"
+          }
+        ]
+      },
+      "remote_commit": "d2f3eef7e07480c72ea88ef13e292019fa10f21b",
+      "remote_verified": true
+    },
+    {
+      "asset_id": "V32-CMA-387678",
+      "name": "Bidri Pandan with Chevrons",
+      "creator": "Cleveland Museum of Art (3D model provider)",
+      "source": "https://openaccess-api.clevelandart.org/api/artworks/387678",
+      "regional_reference": "https://clevelandart.org/art/2020.206",
+      "acquisition_mirror": "https://www.artheonmuseum.org/artwork/2020-206-bidri-pandan-with-chevrons-81a158",
+      "download": "https://images.artheonmuseum.org/ugc/sketchfab/81a1581843af42c193ae66eeb5830fc9.glb",
+      "license": "CC0-1.0",
+      "attribution_required": false,
+      "license_evidence": "https://openaccess-api.clevelandart.org/api/artworks/387678",
+      "license_mirror_evidence": "https://www.artheonmuseum.org/artwork/2020-206-bidri-pandan-with-chevrons-81a158",
+      "original_sketchfab_id": "81a1581843af42c193ae66eeb5830fc9",
+      "license_legalcode": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "classification": "Indian",
+      "classification_basis": "Museum accession 2020.206; Southwestern India, Deccan, Karnataka, Bidar​; c. 1700. Museum API identifies CC0 and Sketchfab ID, with scan mirror explicitly CC0. Diameter: 15 cm (5 7/8 in.); height: 10.5 cm (4 1/8 in.). Static museum object; not a life-size architecture or rigged model.",
+      "sha256": "66a578fa5e84244eb5826a9c6502a7a4157ad8dfb66503a60bbfe5ac8796d3d2",
+      "bytes": 18831648,
+      "geometry_fingerprint": "b49970e3a2ee630f27d765399ccb24a34e7ab53d10296b4f3fdba0b9738b1876",
+      "package": {
+        "path": "Delivery/V32/V32-CMA-387678.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "860e4b869c754bf3baac1d92c3d8613fa30c5f9e44fc33cff82f3595944b1b9e",
+        "bytes": 17243737,
+        "parts": [
+          {
+            "path": "Delivery/V32/V32-CMA-387678.glb.gz.part000",
+            "git_blob": "4ca1ffe478528248d5e530c22e1f2cdaa53104ff",
+            "bytes": 2400000,
+            "sha256": "e98a4a8700665feae59741de5b00e363191b5f1f64cc3b4310deda6173c1a59b",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/4ca1ffe478528248d5e530c22e1f2cdaa53104ff"
+          },
+          {
+            "path": "Delivery/V32/V32-CMA-387678.glb.gz.part001",
+            "git_blob": "38174be87cc10ce0ae68bafcbc0cedf3d6c64b8d",
+            "bytes": 2400000,
+            "sha256": "4d3338e05ff8bd718d166cc2222af994d80ffd2a789aaa84044b06d6d24a1f69",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/38174be87cc10ce0ae68bafcbc0cedf3d6c64b8d"
+          },
+          {
+            "path": "Delivery/V32/V32-CMA-387678.glb.gz.part002",
+            "git_blob": "e486cf6324b8ef70b8721b8faca2072ed7437b93",
+            "bytes": 2400000,
+            "sha256": "833b01c1c2d7398260fa80e4595e937bd1cf40435e24f9bd8fb1a058600d7895",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/e486cf6324b8ef70b8721b8faca2072ed7437b93"
+          },
+          {
+            "path": "Delivery/V32/V32-CMA-387678.glb.gz.part003",
+            "git_blob": "a85b2806e44f392a79d59fa1e9e46968ac9bdb51",
+            "bytes": 2400000,
+            "sha256": "6aa0578a0373f55cf3959d52a21c90da34b3e82a50f11b04fa5c3b4cc96a38a5",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/a85b2806e44f392a79d59fa1e9e46968ac9bdb51"
+          },
+          {
+            "path": "Delivery/V32/V32-CMA-387678.glb.gz.part004",
+            "git_blob": "baa480aa56fb47d0a24475786b9b4ed47f5e53a3",
+            "bytes": 2400000,
+            "sha256": "e47d2cc1ace237740b7bd492bfb23ed5f6bc1406002b0c7089eeb7649c3bb728",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/baa480aa56fb47d0a24475786b9b4ed47f5e53a3"
+          },
+          {
+            "path": "Delivery/V32/V32-CMA-387678.glb.gz.part005",
+            "git_blob": "c60f3968d0c9ddd09ef0b0807754d8766e495365",
+            "bytes": 2400000,
+            "sha256": "1d48f960fc5c17b3f079beee6eaa5b81a6614373b9bf5a62930045e3bf9bb531",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/c60f3968d0c9ddd09ef0b0807754d8766e495365"
+          },
+          {
+            "path": "Delivery/V32/V32-CMA-387678.glb.gz.part006",
+            "git_blob": "fbd3fad48b5238276d67533159dabdcafdb34a40",
+            "bytes": 2400000,
+            "sha256": "9213f12eb47d5ebba59a887982bbb1e9cdea078100093e0f62df9283b03e8d0f",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/fbd3fad48b5238276d67533159dabdcafdb34a40"
+          },
+          {
+            "path": "Delivery/V32/V32-CMA-387678.glb.gz.part007",
+            "git_blob": "6ebc74d1db5dceefe31c563567d8952e3b8b8de5",
+            "bytes": 443737,
+            "sha256": "2d249361f92a64838e88592d0d61ed9a8635de18dfa50be6441234638ea4a0ef",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/6ebc74d1db5dceefe31c563567d8952e3b8b8de5"
+          }
+        ]
+      },
+      "remote_commit": "d2f3eef7e07480c72ea88ef13e292019fa10f21b",
+      "remote_verified": true
+    }
+  ],
+  "verified_count_before": 1405,
+  "verified_count_after": 1408,
+  "Indian_focus_after": 521,
+  "international_after": 887,
+  "completed_batch": 86,
+  "next_batch": 87,
+  "pending_uploads": [],
+  "additional_expenditure_INR": 0,
+  "storage_recovered_prior_verified_bytes": 10500872,
+  "storage_projection": {
+    "current_original_bytes": 3748293351,
+    "projected_10000_original_bytes": 26621401641,
+    "provider_limits": "https://docs.github.com/en/repositories/creating-and-managing-repositories/repository-limits",
+    "note": "Projection only; no guarantee of full target storage capacity."
+  }
+}

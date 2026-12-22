@@ -1,0 +1,79 @@
+{
+  "sha256": "785e9ec96135d15f1cb5f2c963fcbc2a24db4df4ee3bd656673347e4309d3fd1",
+  "bytes": 13702792,
+  "vertices": 83431,
+  "faces": 85000,
+  "edges": 197504,
+  "small_faces": 0,
+  "uv": true,
+  "uv_checks": [
+    {
+      "mesh": "Object_2",
+      "textured_material": true,
+      "uv": true
+    },
+    {
+      "mesh": "Object_3",
+      "textured_material": true,
+      "uv": true
+    }
+  ],
+  "materials": 1,
+  "images": [
+    {
+      "name": "Image_0",
+      "size": [
+        4096,
+        4096
+      ],
+      "loaded": true,
+      "packed": true
+    },
+    {
+      "name": "Image_1",
+      "size": [
+        4096,
+        4096
+      ],
+      "loaded": true,
+      "packed": true
+    },
+    {
+      "name": "Image_2",
+      "size": [
+        4096,
+        4096
+      ],
+      "loaded": true,
+      "packed": true
+    }
+  ],
+  "bounds": [
+    0.0921424925327301,
+    0.09353899955749512,
+    0.2760237546171993
+  ],
+  "geometry": "bcf39809231f94f5aba2cff538738fc98b91e6b21abc453e0978f8b811e11b89",
+  "finite_vertices": true,
+  "armatures": 0,
+  "actions": 0,
+  "blender": "4.3.2",
+  "exact_duplicate_matches": 0,
+  "normalized_geometry_matches": 0,
+  "reference_fingerprints": 1398,
+  "non_geometry_reference_count": 9,
+  "scale_status": "Overall: 28 x 9 x 9 cm (11 x 3 9/16 x 3 9/16 in.); imported bounds recorded; scale requires further review.",
+  "full_validation": "PENDING",
+  "production_approval": "PENDING",
+  "muse_runtime_compatibility": "PENDING",
+  "visual_review": "Single textured preview screened; carved miniature shrine recognizable, not life-size architecture.",
+  "basic_status": "PASS_GEOMETRY_TEXTURE_INTEGRITY",
+  "preview_rendered": true,
+  "geometry_reference_count": 1398,
+  "texture_check": "Embedded images decoded and UV verified.",
+  "topology_status": "Basic triangle integrity pass; production topology review pending",
+  "rig_animation_status": "Static object; no rig or animation applicable.",
+  "remote_verification": "Every package part independently fetched at pinned commit; byte-for-byte comparison, recombination and original SHA-256 matched.",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING"
+}

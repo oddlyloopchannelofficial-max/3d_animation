@@ -1,0 +1,65 @@
+{
+  "asset_id": "V32-CMA-387677",
+  "name": "Bidri Basin",
+  "creator": "Cleveland Museum of Art (3D model provider)",
+  "source": "https://openaccess-api.clevelandart.org/api/artworks/387677",
+  "regional_reference": "https://clevelandart.org/art/2020.205",
+  "acquisition_mirror": "https://www.artheonmuseum.org/artwork/2020-205-bidri-basin-de0592",
+  "download": "https://images.artheonmuseum.org/ugc/sketchfab/de05926348ca4629bb5001b428df7bd7.glb",
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "license_evidence": "https://openaccess-api.clevelandart.org/api/artworks/387677",
+  "license_mirror_evidence": "https://www.artheonmuseum.org/artwork/2020-205-bidri-basin-de0592",
+  "original_sketchfab_id": "de05926348ca4629bb5001b428df7bd7",
+  "license_legalcode": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "classification": "Indian",
+  "classification_basis": "Museum accession 2020.205; Southwestern India, Deccan, Karnataka, Bidar​; c. 1650. Museum API identifies CC0 and Sketchfab ID, with scan mirror explicitly CC0. Diameter: 34.5 cm (13 9/16 in.); height: 17 cm (6 11/16 in.). Static museum object; not a life-size architecture or rigged model.",
+  "sha256": "1f80b643df61d18c0a0a72da415d8b9a571183d147412f31ba4c9c7155d5cb09",
+  "bytes": 12118712,
+  "geometry_fingerprint": "52f3f863cb0854db343d819ac935203c1b0c26dec2330390051261d2f28800ec",
+  "package": {
+    "path": "Delivery/V32/V32-CMA-387677.glb.gz",
+    "format": "gzip-multipart-v1",
+    "sha256": "921917860cf92dfe3da9a90e1c2b936c9fd1625b7a1cae9a256af754b5645f47",
+    "bytes": 10416126,
+    "parts": [
+      {
+        "path": "Delivery/V32/V32-CMA-387677.glb.gz.part000",
+        "git_blob": "406c4ba77270a18766093f02c5b8b376dbc5caee",
+        "bytes": 2400000,
+        "sha256": "d516071355165e2c1e1feb7966ef62b4c25bab474341fe41745343d467c3e54f",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/406c4ba77270a18766093f02c5b8b376dbc5caee"
+      },
+      {
+        "path": "Delivery/V32/V32-CMA-387677.glb.gz.part001",
+        "git_blob": "1bdd86dfb3af48504b71c44777a6d62074feee09",
+        "bytes": 2400000,
+        "sha256": "2a5a621f77ff166d00525a6a84ddd72ecab245ff2b29f53d9445168fe8a80117",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/1bdd86dfb3af48504b71c44777a6d62074feee09"
+      },
+      {
+        "path": "Delivery/V32/V32-CMA-387677.glb.gz.part002",
+        "git_blob": "ba7e14f7336d8c9b09118e59c7ef0a380855b99a",
+        "bytes": 2400000,
+        "sha256": "b149ee9a2436dc18b388fa98cf0222a4363e10923e9c46ad32e51d65a3f12986",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/ba7e14f7336d8c9b09118e59c7ef0a380855b99a"
+      },
+      {
+        "path": "Delivery/V32/V32-CMA-387677.glb.gz.part003",
+        "git_blob": "29980aadffbae5d98d6be28510bcf30450140fa5",
+        "bytes": 2400000,
+        "sha256": "f3571a904425dc15e1b531f6367f9e5e9b9ddc1e5ca415978bdfbb1d663bc874",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/29980aadffbae5d98d6be28510bcf30450140fa5"
+      },
+      {
+        "path": "Delivery/V32/V32-CMA-387677.glb.gz.part004",
+        "git_blob": "a78750221920de6f25803ec460b752a66e7e44ba",
+        "bytes": 816126,
+        "sha256": "899b0b633e42cdfd9840d54869fa093eb55179bab32047267627ee9487b1e9c5",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/a78750221920de6f25803ec460b752a66e7e44ba"
+      }
+    ]
+  },
+  "remote_commit": "d2f3eef7e07480c72ea88ef13e292019fa10f21b",
+  "remote_verified": true
+}

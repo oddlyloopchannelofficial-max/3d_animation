@@ -1,0 +1,124 @@
+{
+  "sha256": "66a578fa5e84244eb5826a9c6502a7a4157ad8dfb66503a60bbfe5ac8796d3d2",
+  "bytes": 18831648,
+  "vertices": 64868,
+  "faces": 127524,
+  "edges": 192385,
+  "small_faces": 0,
+  "uv": true,
+  "uv_checks": [
+    {
+      "mesh": "Object_4",
+      "textured_material": true,
+      "uv": true
+    },
+    {
+      "mesh": "Object_6",
+      "textured_material": true,
+      "uv": true
+    }
+  ],
+  "materials": 2,
+  "images": [
+    {
+      "name": "Image_0",
+      "size": [
+        4096,
+        4096
+      ],
+      "loaded": true,
+      "packed": true
+    },
+    {
+      "name": "Image_1",
+      "size": [
+        4096,
+        4096
+      ],
+      "loaded": true,
+      "packed": true
+    },
+    {
+      "name": "Image_2",
+      "size": [
+        4096,
+        4096
+      ],
+      "loaded": true,
+      "packed": true
+    },
+    {
+      "name": "Image_3",
+      "size": [
+        4096,
+        4096
+      ],
+      "loaded": true,
+      "packed": true
+    },
+    {
+      "name": "Image_4",
+      "size": [
+        4096,
+        4096
+      ],
+      "loaded": true,
+      "packed": true
+    },
+    {
+      "name": "Image_5",
+      "size": [
+        4096,
+        4096
+      ],
+      "loaded": true,
+      "packed": true
+    },
+    {
+      "name": "Image_6",
+      "size": [
+        4096,
+        4096
+      ],
+      "loaded": true,
+      "packed": true
+    },
+    {
+      "name": "Image_7",
+      "size": [
+        4096,
+        4096
+      ],
+      "loaded": true,
+      "packed": true
+    }
+  ],
+  "bounds": [
+    0.1428435891866684,
+    0.1435123011469841,
+    0.10807009227573872
+  ],
+  "geometry": "b49970e3a2ee630f27d765399ccb24a34e7ab53d10296b4f3fdba0b9738b1876",
+  "finite_vertices": true,
+  "armatures": 0,
+  "actions": 2,
+  "blender": "4.3.2",
+  "exact_duplicate_matches": 0,
+  "normalized_geometry_matches": 0,
+  "reference_fingerprints": 1398,
+  "non_geometry_reference_count": 9,
+  "scale_status": "Diameter: 15 cm (5 7/8 in.); height: 10.5 cm (4 1/8 in.); imported bounds recorded; scale requires further review.",
+  "full_validation": "PENDING",
+  "production_approval": "PENDING",
+  "muse_runtime_compatibility": "PENDING",
+  "visual_review": "Single textured preview screened; chevron inlay and closed lid visible. Lid separation and animation pending.",
+  "basic_status": "PASS_GEOMETRY_TEXTURE_INTEGRITY",
+  "preview_rendered": true,
+  "geometry_reference_count": 1400,
+  "texture_check": "Embedded images decoded and UV verified.",
+  "topology_status": "Basic triangle integrity pass; production topology review pending",
+  "rig_animation_status": "Static object; no rig or animation applicable.",
+  "remote_verification": "Every package part independently fetched at pinned commit; byte-for-byte comparison, recombination and original SHA-256 matched.",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING"
+}
