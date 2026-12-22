@@ -1,0 +1,95 @@
+{
+  "candidate": "Channakeshwara Temple Wall 3D Scan",
+  "source": "https://sketchfab.com/3d-models/channakeshwara-temple-wall-3d-scan-874fda1f754248659c84605dccc66e79",
+  "creator": "Perspectiv (@nagaraj.bhat)",
+  "license": "CC-BY-4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "classification_basis": "Creator identifies Aralaguppe, Karnataka, India; government planning document corroborates temple site.",
+  "source_mirror": "https://www.artheonmuseum.org/artwork/channakeshwara-temple-wall-3d-scan-874fda",
+  "download": "https://images.artheonmuseum.org/ugc/sketchfab/874fda1f754248659c84605dccc66e79.glb",
+  "status": "HOLD_NOT_COUNTED",
+  "reason": "Three degenerate triangles; basic validation REVIEW_REQUIRED. Original retained locally; not uploaded; re-download by SHA-256 if needed, preserve original if repairing. Attribution required for redistribution.",
+  "validation": {
+    "sha256": "3fb101a6e176f9071c9887278e89e512fd5b910f13ee387717dfe01e50b4592a",
+    "bytes": 16442320,
+    "vertices": 248387,
+    "faces": 396581,
+    "edges": 655991,
+    "small_faces": 3,
+    "uv": true,
+    "uv_checks": [
+      {
+        "mesh": "Object_2",
+        "textured_material": true,
+        "uv": true
+      },
+      {
+        "mesh": "Object_3",
+        "textured_material": true,
+        "uv": true
+      },
+      {
+        "mesh": "Object_4",
+        "textured_material": true,
+        "uv": true
+      },
+      {
+        "mesh": "Object_5",
+        "textured_material": true,
+        "uv": true
+      },
+      {
+        "mesh": "Object_6",
+        "textured_material": true,
+        "uv": true
+      },
+      {
+        "mesh": "Object_7",
+        "textured_material": true,
+        "uv": true
+      }
+    ],
+    "materials": 3,
+    "images": [
+      {
+        "name": "Image_0",
+        "size": [
+          4096,
+          4096
+        ],
+        "loaded": true,
+        "packed": true
+      },
+      {
+        "name": "Image_1",
+        "size": [
+          256,
+          256
+        ],
+        "loaded": true,
+        "packed": true
+      }
+    ],
+    "bounds": [
+      22.387505531311035,
+      3.931194305419922,
+      10.648993492126465
+    ],
+    "geometry": "ba4cdc8eae605b32e4a05139b33b4a0fc03834c90e6d9215e97754ddb664a465",
+    "finite_vertices": true,
+    "armatures": 0,
+    "actions": 0,
+    "blender": "4.3.2",
+    "exact_duplicate_matches": [],
+    "normalized_geometry_matches": [],
+    "reference_fingerprints": 1401,
+    "non_geometry_reference_count": 9,
+    "scale_status": "Requires documented real-world reference",
+    "full_validation": "PENDING",
+    "production_approval": "PENDING",
+    "muse_runtime_compatibility": "PENDING",
+    "visual_review": "RENDERED_REQUIRES_HUMAN_OR_AGENT_INSPECTION",
+    "basic_status": "REVIEW_REQUIRED",
+    "preview_rendered": true
+  }
+}

@@ -46,7 +46,7 @@
     "Verify botanical identity, cultural context, physical scale, topology and multiview duplicates",
     "No connected Muse runtime"
   ],
-  "next": "Batch 087. Verify all category heads and prior master. Prioritize Indian-specific legally reusable models, underrepresented categories.",
+  "next": "Batch 087 remains unfinished. Hold Channakeshwara Temple Wall scan (3 degenerate triangles); preserve original, do not count. Other eligible candidates can be acquired without blocking. Resume from live master and all ten category heads.",
   "batch_012_held": 2,
   "review_report": "Master_Control/Review_012/results.json",
   "pending_uploads": [],
@@ -579,5 +579,13 @@
     "muse-3d-architecture_tracked_bytes": 438925709,
     "muse-3d-materials_tracked_bytes": 37619564
   },
-  "scheduled_automation": "Continue 10K asset acquisition, hourly cloud task active, created after two empty lookups; runs are scheduled, not proof of constant background execution."
+  "scheduled_automation": "Continue 10K asset acquisition, hourly cloud task active, created after two empty lookups; runs are scheduled, not proof of constant background execution.",
+  "held_candidates": [
+    {
+      "source": "https://sketchfab.com/3d-models/channakeshwara-temple-wall-3d-scan-874fda1f754248659c84605dccc66e79",
+      "sha256": "3fb101a6e176f9071c9887278e89e512fd5b910f13ee387717dfe01e50b4592a",
+      "status": "HOLD_NOT_COUNTED",
+      "report": "Validation_Reports/Batch_087/Channakeshwara_HOLD.json"
+    }
+  ]
 }
