@@ -33904,5 +33904,38 @@
       "bytes": 41899,
       "sha256": "3b40014391acf441dd061e7e46fbe70426ee465c912c042549d5f71d596b4607"
     }
+  },
+  "V33-SK-3BEB064C1AE841C5BEB556B5AA267036": {
+    "repo": "muse-3d-architecture",
+    "commit": "289c4afce56ef6a52c9d39d9ac7d48fa66110b3e",
+    "files": [
+      {
+        "path": "Assets/Indian/V33-SK-3BEB064C1AE841C5BEB556B5AA267036.glb",
+        "bytes": 4020444,
+        "sha256": "0d7162b8fa21c9989a36c3d4a69d578447655814d472a747de078e03b857bb7f",
+        "package": {
+          "path": "Delivery/V32/V33-SK-3BEB064C1AE841C5BEB556B5AA267036.glb.gz",
+          "format": "gzip-multipart-v1",
+          "sha256": "00e2be7f3a0bace04c773199bb0b6d7206aea46bf70069d2638d40351d5a28a3",
+          "bytes": 1786406,
+          "parts": [
+            {
+              "path": "Delivery/V32/V33-SK-3BEB064C1AE841C5BEB556B5AA267036.glb.gz.part000",
+              "git_blob": "0ca1a014b7679acb596691cf69d4c7d164f55fcb",
+              "bytes": 1786406,
+              "sha256": "00e2be7f3a0bace04c773199bb0b6d7206aea46bf70069d2638d40351d5a28a3",
+              "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/0ca1a014b7679acb596691cf69d4c7d164f55fcb"
+            }
+          ]
+        }
+      }
+    ],
+    "review": [],
+    "portrait": null,
+    "preview": {
+      "path": "Previews/V33-SK-3BEB064C1AE841C5BEB556B5AA267036.jpg",
+      "bytes": 28138,
+      "sha256": "7ae07837392b325cfbe5f231a53b7270195646262690bf676b0ae42f09882510"
+    }
   }
 }

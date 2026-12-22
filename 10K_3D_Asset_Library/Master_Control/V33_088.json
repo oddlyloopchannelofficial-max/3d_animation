@@ -1,0 +1,61 @@
+{
+  "version": 33,
+  "batch": 88,
+  "previous_master": "ce21278c5affe7f1c9a3f0deae06bc2a1f1ab663",
+  "category_commit": "289c4afce56ef6a52c9d39d9ac7d48fa66110b3e",
+  "verified_assets": [
+    {
+      "license": "CC-BY-4.0",
+      "attribution_required": true,
+      "attribution_notice": "Indian House Old by bhagathartworks. https://sketchfab.com/models/3beb064c1ae841c5beb556b5aa267036 via https://www.artheonmuseum.org/artwork/indian-house-old-3beb06 . CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ . Mirror GLB unchanged, lossless packaging. Keep attribution and license and identify changes when sharing. No endorsement implied.\n",
+      "context": "Creator-described South Indian house, low-detail original scene asset. No specific Tamil Nadu location or historical authenticity claimed. CC BY 4.0 stated on distributor listing.",
+      "regional_reference": "https://www.artheonmuseum.org/artwork/indian-house-old-3beb06",
+      "sha256": "0d7162b8fa21c9989a36c3d4a69d578447655814d472a747de078e03b857bb7f",
+      "files": [
+        {
+          "path": "Assets/Indian/V33-SK-3BEB064C1AE841C5BEB556B5AA267036.glb",
+          "bytes": 4020444,
+          "sha256": "0d7162b8fa21c9989a36c3d4a69d578447655814d472a747de078e03b857bb7f",
+          "package": {
+            "path": "Delivery/V32/V33-SK-3BEB064C1AE841C5BEB556B5AA267036.glb.gz",
+            "format": "gzip-multipart-v1",
+            "sha256": "00e2be7f3a0bace04c773199bb0b6d7206aea46bf70069d2638d40351d5a28a3",
+            "bytes": 1786406,
+            "parts": [
+              {
+                "path": "Delivery/V32/V33-SK-3BEB064C1AE841C5BEB556B5AA267036.glb.gz.part000",
+                "git_blob": "0ca1a014b7679acb596691cf69d4c7d164f55fcb",
+                "bytes": 1786406,
+                "sha256": "00e2be7f3a0bace04c773199bb0b6d7206aea46bf70069d2638d40351d5a28a3",
+                "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/0ca1a014b7679acb596691cf69d4c7d164f55fcb"
+              }
+            ]
+          }
+        }
+      ],
+      "category": "architecture",
+      "batch": 88,
+      "asset_id": "V33-SK-3BEB064C1AE841C5BEB556B5AA267036",
+      "asset_name": "Indian House Old",
+      "classification": "Indian",
+      "original_source_url": "https://sketchfab.com/models/3beb064c1ae841c5beb556b5aa267036",
+      "original_creator": "bhagathartworks",
+      "license_evidence": "https://www.artheonmuseum.org/artwork/indian-house-old-3beb06",
+      "primary_repository_path": "Assets/Indian/V33-SK-3BEB064C1AE841C5BEB556B5AA267036.glb",
+      "repository": "muse-3d-architecture",
+      "revision": "289c4afce56ef6a52c9d39d9ac7d48fa66110b3e",
+      "preview_path": "https://github.com/oddlyloopchannelofficial-max/3d_animation/blob/v21-10k-real-acquisition/10K_3D_Asset_Library/Master_Control/Previews/V33-SK-3BEB064C1AE841C5BEB556B5AA267036.jpg",
+      "github_verification_status": "PINNED",
+      "validation": "Master_Control/QUALITY_TRACKER.json#V33-SK-3BEB064C1AE841C5BEB556B5AA267036",
+      "production_approval_status": "PENDING",
+      "muse_compatibility_status": "PENDING"
+    }
+  ],
+  "verified_count_before": 1404,
+  "verified_count_after": 1405,
+  "next_batch": 89,
+  "pending_uploads": [],
+  "storage_recovered_bytes": 39558280,
+  "storage_peak_budget_bytes": 512000000,
+  "additional_expenditure_INR": 0
+}

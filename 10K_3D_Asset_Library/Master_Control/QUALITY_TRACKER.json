@@ -51834,5 +51834,67 @@
     "topology_status": "Triangle integrity pass; manifold review pending",
     "remote_verification": "Independent byte readback of every part and lossless SHA-256 reconstruction",
     "legacy_check": "750-index SHA, available geometry signatures, triangle counts, names and source identifiers checked. No matching face count. Legacy signatures not proven algorithm-equivalent."
+  },
+  "V33-SK-3BEB064C1AE841C5BEB556B5AA267036": {
+    "sha256": "0d7162b8fa21c9989a36c3d4a69d578447655814d472a747de078e03b857bb7f",
+    "bytes": 4020444,
+    "vertices": 106695,
+    "faces": 35565,
+    "edges": 106695,
+    "small_faces": 0,
+    "uv": true,
+    "uv_checks": [
+      {
+        "mesh": "Indian House_Material_0_0",
+        "textured_material": true,
+        "uv": true
+      },
+      {
+        "mesh": "Indian House_Material_0_0.001",
+        "textured_material": true,
+        "uv": true
+      }
+    ],
+    "materials": 1,
+    "images": [
+      {
+        "name": "Image_0",
+        "size": [
+          1024,
+          1024
+        ],
+        "loaded": true,
+        "packed": true
+      }
+    ],
+    "bounds": [
+      7.31648850440979,
+      7.310994386672974,
+      4.264741629362106
+    ],
+    "geometry": "d17f6ed3a3cad5596bab7acb1aa534feb5ad47be205f52a9ea429d8c7b891ffb",
+    "finite_vertices": true,
+    "armatures": 0,
+    "actions": 0,
+    "blender": "4.3.2",
+    "exact_duplicate_matches": [],
+    "normalized_geometry_matches": [],
+    "reference_fingerprints": 1402,
+    "non_geometry_reference_count": 9,
+    "scale_status": "7.32 x 7.31 x 4.26 scene units; no measured dimensions.",
+    "full_validation": "PENDING",
+    "production_approval": "PENDING",
+    "muse_runtime_compatibility": "PENDING",
+    "visual_review": "Single view screened. Low-detail tiled roof, veranda, fence and blue door visible. Background use pending review.",
+    "basic_status": "PASS_GEOMETRY_TEXTURE_INTEGRITY",
+    "preview_rendered": true,
+    "normals": "finite nonzero face normals",
+    "transforms": "finite nonsingular",
+    "dependencies": "embedded images loaded",
+    "meshes": 2,
+    "boundary_review": "production pending",
+    "topology_status": "Triangle integrity pass; manifold review pending",
+    "remote_verification": "Independent byte readback of every part and lossless SHA-256 reconstruction",
+    "legacy_check": "750-index SHA, available geometry signatures, triangle counts, names and source identifiers checked. No matching face count. Legacy signatures not proven algorithm-equivalent."
   }
 }
