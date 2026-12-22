@@ -1,0 +1,62 @@
+{
+  "version": 34,
+  "batch": 93,
+  "previous_master": "c81c69857d259cee0476106e18921e3c62888497",
+  "category_commit": "aa8a48769fe0412d952db254a3c62f96674ce938",
+  "verified_assets": [
+    {
+      "license": "CC-BY-4.0",
+      "attribution_required": true,
+      "attribution_notice": "Indian dhal (shield), 19th century by Pedram Ashoori (https://sketchfab.com/pedramashoori). https://sketchfab.com/3d-models/indian-dhal-shield-19th-century-fca1088c468c480a845977189d66bf59 via https://www.artheonmuseum.org/artwork/indian-dhal-shield-19th-century-fca108. CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ . Mirror GLB unchanged, gzip packaging and Blender preview. Retain attribution and license, indicate changes. No endorsement implied.\n",
+      "context": "Creator interpretation of Indian dhal. Historical dating not independently authenticated. Scale review required.",
+      "regional_reference": "https://www.artheonmuseum.org/artwork/indian-dhal-shield-19th-century-fca108",
+      "sha256": "2b56af0b1bc5b515c3d2e42ec610bf41b8e9ce1eb5706045366f9576e390fd9a",
+      "files": [
+        {
+          "path": "Assets/Indian/V34-SK-FCA1088C468C480A845977189D66BF59.glb",
+          "bytes": 2078968,
+          "sha256": "2b56af0b1bc5b515c3d2e42ec610bf41b8e9ce1eb5706045366f9576e390fd9a",
+          "package": {
+            "path": "Delivery/V32/V34-SK-FCA1088C468C480A845977189D66BF59.glb.gz",
+            "format": "gzip-multipart-v1",
+            "sha256": "71a5b42d28c37e4a3711947372768320b518fe272a2d301d4cfa8adc61fb7ace",
+            "bytes": 2026376,
+            "parts": [
+              {
+                "path": "Delivery/V32/V34-SK-FCA1088C468C480A845977189D66BF59.glb.gz.part000",
+                "git_blob": "416fc7679a0e68058e3121f13f259518905b42a2",
+                "bytes": 2026376,
+                "sha256": "71a5b42d28c37e4a3711947372768320b518fe272a2d301d4cfa8adc61fb7ace",
+                "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/416fc7679a0e68058e3121f13f259518905b42a2"
+              }
+            ]
+          }
+        }
+      ],
+      "category": "objects",
+      "batch": 93,
+      "asset_id": "V34-SK-FCA1088C468C480A845977189D66BF59",
+      "asset_name": "Indian dhal (shield), 19th century",
+      "classification": "Indian",
+      "original_source_url": "https://sketchfab.com/3d-models/indian-dhal-shield-19th-century-fca1088c468c480a845977189d66bf59",
+      "original_creator": "Pedram Ashoori (https://sketchfab.com/pedramashoori)",
+      "license_evidence": "https://www.artheonmuseum.org/artwork/indian-dhal-shield-19th-century-fca108",
+      "primary_repository_path": "Assets/Indian/V34-SK-FCA1088C468C480A845977189D66BF59.glb",
+      "repository": "muse-3d-objects",
+      "revision": "aa8a48769fe0412d952db254a3c62f96674ce938",
+      "preview_path": "https://github.com/oddlyloopchannelofficial-max/3d_animation/blob/v21-10k-real-acquisition/10K_3D_Asset_Library/Master_Control/Previews/V34-SK-FCA1088C468C480A845977189D66BF59.jpg",
+      "github_verification_status": "PINNED",
+      "validation": "Master_Control/QUALITY_TRACKER.json#V34-SK-FCA1088C468C480A845977189D66BF59",
+      "production_approval_status": "PENDING",
+      "muse_compatibility_status": "PENDING"
+    }
+  ],
+  "verified_count_before": 1413,
+  "verified_count_after": 1414,
+  "next_batch": 94,
+  "pending_uploads": [],
+  "duplicate_review": "Creator, title, source, geometry, original and legacy checks. No match.",
+  "storage_recovered_bytes": 84430682,
+  "storage_peak_budget_bytes": 2147483648,
+  "additional_expenditure_INR": 0
+}
