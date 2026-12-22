@@ -1,0 +1,67 @@
+{
+  "sha256": "6090e9a8313a48599e39408c406a40ae31c1e19b08ff2b51410a8f78da77d720",
+  "bytes": 618500,
+  "vertices": 1499,
+  "faces": 1656,
+  "edges": 3117,
+  "small_faces": 0,
+  "uv": true,
+  "uv_checks": [
+    {
+      "mesh": "Final Letterbox_letterbox_Baked_0",
+      "textured_material": true,
+      "uv": true
+    }
+  ],
+  "materials": 1,
+  "images": [
+    {
+      "name": "Image_0",
+      "size": [
+        2048,
+        2048
+      ],
+      "loaded": true,
+      "packed": true
+    },
+    {
+      "name": "Image_1",
+      "size": [
+        2048,
+        2048
+      ],
+      "loaded": true,
+      "packed": true
+    }
+  ],
+  "bounds": [
+    0.28545764088630676,
+    0.14192724972963333,
+    0.41859965046751313
+  ],
+  "geometry": "d991cc1e725b6e89ecb057767d84ef526f2453c136f4b755e9206e51f4a41997",
+  "finite_vertices": true,
+  "armatures": 0,
+  "actions": 0,
+  "blender": "4.3.2",
+  "exact_duplicate_matches": [],
+  "normalized_geometry_matches": [],
+  "reference_fingerprints": 1406,
+  "non_geometry_reference_count": 9,
+  "scale_status": "Scene bounds recorded. Physical scale unconfirmed.",
+  "full_validation": "PENDING",
+  "production_approval": "PENDING",
+  "muse_runtime_compatibility": "PENDING",
+  "visual_review": "Weathered red box with Querim postal text. Face count matches unrelated terrace in legacy index, distinct source and geometry.",
+  "basic_status": "PASS_GEOMETRY_TEXTURE_INTEGRITY",
+  "preview_rendered": true,
+  "normals": "finite nonzero face normals",
+  "transforms": "finite nonsingular",
+  "dependencies": "embedded images loaded",
+  "meshes": 1,
+  "boundary_review": "production pending",
+  "topology_status": "Zero degenerate triangles. Manifold review pending.",
+  "rig_animation": "Static, no armatures or actions",
+  "remote_verification": "Each pinned part read back byte for byte. Gzip reassembled and decompressed.",
+  "legacy_check": "750 registry hash, available geometry signatures and triangle counts compared. Legacy algorithm equivalence not proven."
+}

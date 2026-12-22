@@ -1,0 +1,85 @@
+{
+  "sha256": "6292dbd229b2aa92712652ad02276e2fde21b573498eee503a936f816257d0b3",
+  "bytes": 2114796,
+  "vertices": 627,
+  "faces": 432,
+  "edges": 964,
+  "small_faces": 0,
+  "uv": true,
+  "uv_checks": [
+    {
+      "mesh": "defaultMaterial",
+      "textured_material": true,
+      "uv": true
+    }
+  ],
+  "materials": 1,
+  "images": [
+    {
+      "name": "Image_0",
+      "size": [
+        2048,
+        2048
+      ],
+      "loaded": true,
+      "packed": true
+    },
+    {
+      "name": "Image_1",
+      "size": [
+        2048,
+        2048
+      ],
+      "loaded": true,
+      "packed": true
+    },
+    {
+      "name": "Image_2",
+      "size": [
+        2048,
+        2048
+      ],
+      "loaded": true,
+      "packed": true
+    },
+    {
+      "name": "Image_3",
+      "size": [
+        2048,
+        2048
+      ],
+      "loaded": true,
+      "packed": true
+    }
+  ],
+  "bounds": [
+    2.129999876022339,
+    1.250000149011612,
+    2.63828756660223
+  ],
+  "geometry": "2c093b0732efeb8073fbe23626761a82543c8fe0c13b00dfe29ed807358a286c",
+  "finite_vertices": true,
+  "armatures": 0,
+  "actions": 0,
+  "blender": "4.3.2",
+  "exact_duplicate_matches": [],
+  "normalized_geometry_matches": [],
+  "reference_fingerprints": 1406,
+  "non_geometry_reference_count": 9,
+  "scale_status": "Scene bounds recorded. Physical scale unconfirmed.",
+  "full_validation": "PENDING",
+  "production_approval": "PENDING",
+  "muse_runtime_compatibility": "PENDING",
+  "visual_review": "Dark stall with Raja signage. Review illumination.",
+  "basic_status": "PASS_GEOMETRY_TEXTURE_INTEGRITY",
+  "preview_rendered": true,
+  "normals": "finite nonzero face normals",
+  "transforms": "finite nonsingular",
+  "dependencies": "embedded images loaded",
+  "meshes": 1,
+  "boundary_review": "production pending",
+  "topology_status": "Zero degenerate triangles. Manifold review pending.",
+  "rig_animation": "Static, no armatures or actions",
+  "remote_verification": "Each pinned part read back byte for byte. Gzip reassembled and decompressed.",
+  "legacy_check": "750 registry hash, available geometry signatures and triangle counts compared. Legacy algorithm equivalence not proven."
+}

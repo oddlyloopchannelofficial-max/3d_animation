@@ -1,0 +1,63 @@
+{
+  "sha256": "f2a06e0d99dbf40e2f39537cc7eb6d69bceeb294944eb40479870eb24f574f15",
+  "bytes": 209620,
+  "vertices": 2378,
+  "faces": 1948,
+  "edges": 4007,
+  "small_faces": 0,
+  "uv": true,
+  "uv_checks": [
+    {
+      "mesh": "Object_4",
+      "textured_material": true,
+      "uv": true
+    },
+    {
+      "mesh": "Object_5",
+      "textured_material": false,
+      "uv": false
+    }
+  ],
+  "materials": 2,
+  "images": [
+    {
+      "name": "Image_0",
+      "size": [
+        1024,
+        512
+      ],
+      "loaded": true,
+      "packed": true
+    }
+  ],
+  "bounds": [
+    7.393089294433594,
+    8.592548847198486,
+    5.989798665046692
+  ],
+  "geometry": "2fe055597298dc8b5fd6baf3c9c3446d1bdb7c756edeb588a87dc23ae5d5c3dd",
+  "finite_vertices": true,
+  "armatures": 0,
+  "actions": 0,
+  "blender": "4.3.2",
+  "exact_duplicate_matches": [],
+  "normalized_geometry_matches": [],
+  "reference_fingerprints": 1406,
+  "non_geometry_reference_count": 9,
+  "scale_status": "Scene bounds recorded. Physical scale unconfirmed.",
+  "full_validation": "PENDING",
+  "production_approval": "PENDING",
+  "muse_runtime_compatibility": "PENDING",
+  "visual_review": "Grocery facade with steps. Side and roof plain. Review signage before commercial placement.",
+  "basic_status": "PASS_GEOMETRY_TEXTURE_INTEGRITY",
+  "preview_rendered": true,
+  "normals": "finite nonzero face normals",
+  "transforms": "finite nonsingular",
+  "dependencies": "embedded images loaded",
+  "meshes": 2,
+  "boundary_review": "production pending",
+  "topology_status": "Zero degenerate triangles. Manifold review pending.",
+  "rig_animation": "Static, no armatures or actions",
+  "remote_verification": "Each pinned part read back byte for byte. Gzip reassembled and decompressed.",
+  "legacy_check": "750 registry hash, available geometry signatures and triangle counts compared. Legacy algorithm equivalence not proven."
+}
