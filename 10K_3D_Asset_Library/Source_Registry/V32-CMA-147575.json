@@ -1,0 +1,65 @@
+{
+  "asset_id": "V32-CMA-147575",
+  "name": "One-Faced Linga (Ekamukhalinga)",
+  "creator": "Cleveland Museum of Art (3D model provider)",
+  "source": "https://openaccess-api.clevelandart.org/api/artworks/147575",
+  "regional_reference": "https://www.clevelandart.org/art/1973.73",
+  "acquisition_mirror": "https://www.artheonmuseum.org/artwork/1973-73-one-faced-linga-ekamukhalinga-c21b2f",
+  "download": "https://images.artheonmuseum.org/ugc/sketchfab/c21b2f738e274935af18df57f20a7921.glb",
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "license_evidence": "https://openaccess-api.clevelandart.org/api/artworks/147575",
+  "license_mirror_evidence": "https://www.artheonmuseum.org/artwork/1973-73-one-faced-linga-ekamukhalinga-c21b2f",
+  "original_sketchfab_id": "c21b2f738e274935af18df57f20a7921",
+  "license_legalcode": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "classification": "Indian",
+  "classification_basis": "Museum accession 1973.73, Eastern India, Bihar, medieval Pala dynasty, 600s–700s. Museum API identifies CC0 and exact Sketchfab ID c21b2f738e274935af18df57f20a7921; distributor explicitly labels scan CC0. Mirror GLB distributed as CC0; museum API confirms the source scan ID. Official mobile variant not acquired or counted. Static sculpture, not a rigged character.",
+  "sha256": "ebc8e69f408a4782b6c7eefb26f28888fda827d50d0ab8d865399a1e515ed76d",
+  "bytes": 13296312,
+  "geometry_fingerprint": "ec5938090f1e6cbe57f4b26dfcfd8106fce28a6ff5b94e9b24f8f57c05677750",
+  "package": {
+    "path": "Delivery/V32/V32-CMA-147575.glb.gz",
+    "format": "gzip-multipart-v1",
+    "sha256": "18f49d8be1928acf312059336719d6e6dcf556680a8c862ded72de950d0e5678",
+    "bytes": 11431113,
+    "parts": [
+      {
+        "path": "Delivery/V32/V32-CMA-147575.glb.gz.part000",
+        "git_blob": "6bb82d7ae9976a568a71ebd1c731a3937009a1dc",
+        "bytes": 2400000,
+        "sha256": "5baf30ba163a3d7e567ba5b08c8175dd6acb2854aa1adedf2ab812fc997b03b5",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/6bb82d7ae9976a568a71ebd1c731a3937009a1dc"
+      },
+      {
+        "path": "Delivery/V32/V32-CMA-147575.glb.gz.part001",
+        "git_blob": "b768eb1486c24d057fb64aceee90cae8f06741ae",
+        "bytes": 2400000,
+        "sha256": "dde1c47a9de0339758e703cf769fde047bb28620914e60f5b8bd09d8b634ef19",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/b768eb1486c24d057fb64aceee90cae8f06741ae"
+      },
+      {
+        "path": "Delivery/V32/V32-CMA-147575.glb.gz.part002",
+        "git_blob": "69317f9d25f5c82aa7ba6be519f1d300abaf5861",
+        "bytes": 2400000,
+        "sha256": "bdf6ceb261197d05c57f7b4f33e1b54bc3babe8d11e4bc205644dfa23d456907",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/69317f9d25f5c82aa7ba6be519f1d300abaf5861"
+      },
+      {
+        "path": "Delivery/V32/V32-CMA-147575.glb.gz.part003",
+        "git_blob": "bad70978dbbcd4122e0161cd09a2f21a0bca3c57",
+        "bytes": 2400000,
+        "sha256": "1fa79ab3be06ae2b9bb9baa738fc993648edf2381e6955b8f79e1da000aea947",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/bad70978dbbcd4122e0161cd09a2f21a0bca3c57"
+      },
+      {
+        "path": "Delivery/V32/V32-CMA-147575.glb.gz.part004",
+        "git_blob": "0f269724e88ba8238e73fb228d2ea2d50013889d",
+        "bytes": 1831113,
+        "sha256": "ccdbce88a147be34c922e0050d55da17aad3e7d5865fd560b700671bd0653611",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/0f269724e88ba8238e73fb228d2ea2d50013889d"
+      }
+    ]
+  },
+  "remote_commit": "6ff6490fa6a88672f6c26ae1edc174cd1a6da263",
+  "remote_verified": true
+}

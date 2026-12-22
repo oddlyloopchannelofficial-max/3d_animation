@@ -51331,5 +51331,84 @@
     "remote_verification": "Four package parts independently fetched at pinned commit; byte-for-byte comparison, recombination SHA-256 and original decompressed SHA-256 matched.",
     "production_approval_status": "PENDING",
     "muse_compatibility_status": "PENDING"
+  },
+  "V32-CMA-147575": {
+    "sha256": "ebc8e69f408a4782b6c7eefb26f28888fda827d50d0ab8d865399a1e515ed76d",
+    "bytes": 13296312,
+    "vertices": 94328,
+    "faces": 85000,
+    "edges": 203091,
+    "small_faces": 0,
+    "uv": true,
+    "uv_checks": [
+      {
+        "mesh": "Object_2",
+        "textured_material": true,
+        "uv": true
+      },
+      {
+        "mesh": "Object_3",
+        "textured_material": true,
+        "uv": true
+      }
+    ],
+    "materials": 1,
+    "images": [
+      {
+        "name": "Image_0",
+        "size": [
+          4096,
+          4096
+        ],
+        "loaded": true,
+        "packed": true
+      },
+      {
+        "name": "Image_1",
+        "size": [
+          4096,
+          4096
+        ],
+        "loaded": true,
+        "packed": true
+      },
+      {
+        "name": "Image_2",
+        "size": [
+          4096,
+          4096
+        ],
+        "loaded": true,
+        "packed": true
+      }
+    ],
+    "bounds": [
+      0.26275422144681215,
+      0.3618253469467163,
+      0.8150669932365417
+    ],
+    "geometry": "ec5938090f1e6cbe57f4b26dfcfd8106fce28a6ff5b94e9b24f8f57c05677750",
+    "finite_vertices": true,
+    "armatures": 0,
+    "actions": 0,
+    "blender": "4.3.2",
+    "exact_duplicate_matches": 0,
+    "normalized_geometry_matches": 0,
+    "reference_fingerprints": 1396,
+    "non_geometry_reference_count": 9,
+    "scale_status": "Museum overall height 0.838 m; imported height 0.815 m, approximate agreement; full scale review pending.",
+    "full_validation": "PENDING",
+    "production_approval": "PENDING",
+    "muse_runtime_compatibility": "PENDING",
+    "visual_review": "Single textured view screened; stone sculpture and base recognizable; production review pending.",
+    "basic_status": "PASS_GEOMETRY_TEXTURE_INTEGRITY",
+    "preview_rendered": true,
+    "geometry_reference_count": 1396,
+    "texture_check": "Embedded texture images decoded; UV present.",
+    "topology_status": "Basic triangle integrity pass; production topology review pending",
+    "rig_animation_status": "Static sculpture; no rig or animation applicable.",
+    "remote_verification": "All package parts independently fetched at pinned commit; byte-for-byte comparison, recombination SHA-256 and original decompressed SHA-256 matched.",
+    "production_approval_status": "PENDING",
+    "muse_compatibility_status": "PENDING"
   }
 }
