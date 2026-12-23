@@ -1,0 +1,73 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "cross — Kenney, CC0-1.0 (https://creativecommons.org/publicdomain/zero/1.0/).\nOriginal creator pack: https://kenney.nl/assets/graveyard-kit\nUnchanged original GLB from https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/graveyard-kit/Models/GLB%20format/cross.glb\nLossless gzip package. Shared original texture Textures/colormap.png: V40-KENNEY-GRAVEYARD-KIT-COLORMAP.png.gz.part000. Attribution optional.\n",
+  "context": "International CC0 Kenney low-poly kit; creator license bundled in mirrored pack; no Indian provenance.",
+  "model_type": "GLB mesh",
+  "description": "cross — Kenney graveyard kit low-poly model.",
+  "file_format": "GLB",
+  "regional_reference": "https://kenney.nl/assets/graveyard-kit",
+  "sha256": "9ef9a14c461b1892f2a0a288de909b71c8f6ca44f446cfa77248103b61142123",
+  "files": [
+    {
+      "path": "Assets/International/V40-KENNEY-GRAVEYARD-KIT/V40-KENNEY-GRAVEYARD-KIT-CROSS.glb",
+      "bytes": 15556,
+      "sha256": "9ef9a14c461b1892f2a0a288de909b71c8f6ca44f446cfa77248103b61142123",
+      "package": {
+        "path": "Delivery/V32/V40-KENNEY-GRAVEYARD-KIT-CROSS.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "66e2e2f786b4dbfbfafe68ff39e1b774f6f88c23ab56d4a597f7f13d776cf74f",
+        "bytes": 3078,
+        "parts": [
+          {
+            "path": "Delivery/V32/V40-KENNEY-GRAVEYARD-KIT-CROSS.glb.gz.part000",
+            "git_blob": "2e96efff4ebeefa346591a8c00f8029fc460ca51",
+            "bytes": 3078,
+            "sha256": "66e2e2f786b4dbfbfafe68ff39e1b774f6f88c23ab56d4a597f7f13d776cf74f",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/2e96efff4ebeefa346591a8c00f8029fc460ca51"
+          }
+        ]
+      }
+    },
+    {
+      "path": "Assets/International/V40-KENNEY-GRAVEYARD-KIT/Textures/colormap.png",
+      "bytes": 10965,
+      "sha256": "a94b4dc4f77a4b8aec96bde94f63912a1ce12aa98eec2c1e9a37c89e20a5f091",
+      "package": {
+        "path": "Delivery/V32/V40-KENNEY-GRAVEYARD-KIT-COLORMAP.png.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "b3e1a5dc6f93f15a94df00d76e01c2d2305399b2e5e153f63a8ca5499e3e6a81",
+        "bytes": 8785,
+        "parts": [
+          {
+            "path": "Delivery/V32/V40-KENNEY-GRAVEYARD-KIT-COLORMAP.png.gz.part000",
+            "git_blob": "ff3872d39916df9154689010998b4d6f98de2dab",
+            "bytes": 8785,
+            "sha256": "b3e1a5dc6f93f15a94df00d76e01c2d2305399b2e5e153f63a8ca5499e3e6a81",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/ff3872d39916df9154689010998b4d6f98de2dab"
+          }
+        ]
+      },
+      "role": "shared_texture_dependency"
+    }
+  ],
+  "category": "objects",
+  "batch": 106,
+  "asset_id": "V40-KENNEY-GRAVEYARD-KIT-CROSS",
+  "asset_name": "cross",
+  "classification": "International",
+  "original_source_url": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/graveyard-kit/Models/GLB%20format/cross.glb",
+  "original_creator": "Kenney",
+  "license_evidence": "https://github.com/OmniTender-Systems/game-3d-assets/blob/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/graveyard-kit/License.txt",
+  "primary_repository_path": "Assets/International/V40-KENNEY-GRAVEYARD-KIT/V40-KENNEY-GRAVEYARD-KIT-CROSS.glb",
+  "repository": "muse-3d-objects",
+  "revision": "51ede1c6b58b0704788b4aff7f6423bb6e1ba11f",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V40-KENNEY-GRAVEYARD-KIT-CROSS",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": "b8984ce96e222b5d5ba5a7a17b9a5faa3be38995",
+  "source_git_blob": "f88fe6caf6227005fd8939b558c2cda65515da88",
+  "source_pack_license": "Licenses/V40-KENNEY-GRAVEYARD-KIT.source.LICENSE.txt"
+}

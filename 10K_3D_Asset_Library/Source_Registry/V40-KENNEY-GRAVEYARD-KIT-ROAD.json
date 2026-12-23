@@ -1,0 +1,73 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "road — Kenney, CC0-1.0 (https://creativecommons.org/publicdomain/zero/1.0/).\nOriginal creator pack: https://kenney.nl/assets/graveyard-kit\nUnchanged original GLB from https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/graveyard-kit/Models/GLB%20format/road.glb\nLossless gzip package. Shared original texture Textures/colormap.png: V40-KENNEY-GRAVEYARD-KIT-COLORMAP.png.gz.part000. Attribution optional.\n",
+  "context": "International CC0 Kenney low-poly kit; creator license bundled in mirrored pack; no Indian provenance.",
+  "model_type": "GLB mesh",
+  "description": "road — Kenney graveyard kit low-poly model.",
+  "file_format": "GLB",
+  "regional_reference": "https://kenney.nl/assets/graveyard-kit",
+  "sha256": "2c090747a40ff5fb70d61d04ae546b30329589609dd410509895713228f41984",
+  "files": [
+    {
+      "path": "Assets/International/V40-KENNEY-GRAVEYARD-KIT/V40-KENNEY-GRAVEYARD-KIT-ROAD.glb",
+      "bytes": 29048,
+      "sha256": "2c090747a40ff5fb70d61d04ae546b30329589609dd410509895713228f41984",
+      "package": {
+        "path": "Delivery/V32/V40-KENNEY-GRAVEYARD-KIT-ROAD.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "61796f3d35a740f6af638c8404c9bd44bff1a78b6ae9106a8aa6ef27594fc62e",
+        "bytes": 7360,
+        "parts": [
+          {
+            "path": "Delivery/V32/V40-KENNEY-GRAVEYARD-KIT-ROAD.glb.gz.part000",
+            "git_blob": "584647bf76498c1db98898c2cbf1cb40d84dd06e",
+            "bytes": 7360,
+            "sha256": "61796f3d35a740f6af638c8404c9bd44bff1a78b6ae9106a8aa6ef27594fc62e",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/584647bf76498c1db98898c2cbf1cb40d84dd06e"
+          }
+        ]
+      }
+    },
+    {
+      "path": "Assets/International/V40-KENNEY-GRAVEYARD-KIT/Textures/colormap.png",
+      "bytes": 10965,
+      "sha256": "a94b4dc4f77a4b8aec96bde94f63912a1ce12aa98eec2c1e9a37c89e20a5f091",
+      "package": {
+        "path": "Delivery/V32/V40-KENNEY-GRAVEYARD-KIT-COLORMAP.png.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "b3e1a5dc6f93f15a94df00d76e01c2d2305399b2e5e153f63a8ca5499e3e6a81",
+        "bytes": 8785,
+        "parts": [
+          {
+            "path": "Delivery/V32/V40-KENNEY-GRAVEYARD-KIT-COLORMAP.png.gz.part000",
+            "git_blob": "ff3872d39916df9154689010998b4d6f98de2dab",
+            "bytes": 8785,
+            "sha256": "b3e1a5dc6f93f15a94df00d76e01c2d2305399b2e5e153f63a8ca5499e3e6a81",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/ff3872d39916df9154689010998b4d6f98de2dab"
+          }
+        ]
+      },
+      "role": "shared_texture_dependency"
+    }
+  ],
+  "category": "architecture",
+  "batch": 106,
+  "asset_id": "V40-KENNEY-GRAVEYARD-KIT-ROAD",
+  "asset_name": "road",
+  "classification": "International",
+  "original_source_url": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/graveyard-kit/Models/GLB%20format/road.glb",
+  "original_creator": "Kenney",
+  "license_evidence": "https://github.com/OmniTender-Systems/game-3d-assets/blob/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/graveyard-kit/License.txt",
+  "primary_repository_path": "Assets/International/V40-KENNEY-GRAVEYARD-KIT/V40-KENNEY-GRAVEYARD-KIT-ROAD.glb",
+  "repository": "muse-3d-architecture",
+  "revision": "08d1b536326e8b4dfd771558cb4bf89feaf2e7b9",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V40-KENNEY-GRAVEYARD-KIT-ROAD",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": "b8984ce96e222b5d5ba5a7a17b9a5faa3be38995",
+  "source_git_blob": "c61aff8a29406df549abfaf9b8690c4707a08702",
+  "source_pack_license": "Licenses/V40-KENNEY-GRAVEYARD-KIT.source.LICENSE.txt"
+}

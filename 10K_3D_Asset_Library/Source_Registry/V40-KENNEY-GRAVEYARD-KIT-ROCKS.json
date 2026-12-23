@@ -1,0 +1,73 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "rocks — Kenney, CC0-1.0 (https://creativecommons.org/publicdomain/zero/1.0/).\nOriginal creator pack: https://kenney.nl/assets/graveyard-kit\nUnchanged original GLB from https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/graveyard-kit/Models/GLB%20format/rocks.glb\nLossless gzip package. Shared original texture Textures/colormap.png: V40-KENNEY-GRAVEYARD-KIT-COLORMAP.png.gz.part000. Attribution optional.\n",
+  "context": "International CC0 Kenney low-poly kit; creator license bundled in mirrored pack; no Indian provenance.",
+  "model_type": "GLB mesh",
+  "description": "rocks — Kenney graveyard kit low-poly model.",
+  "file_format": "GLB",
+  "regional_reference": "https://kenney.nl/assets/graveyard-kit",
+  "sha256": "e574e8dd7e71a8673765b4385c1fbef3af05940bdf6b6df7690225509a6d394b",
+  "files": [
+    {
+      "path": "Assets/International/V40-KENNEY-GRAVEYARD-KIT/V40-KENNEY-GRAVEYARD-KIT-ROCKS.glb",
+      "bytes": 36844,
+      "sha256": "e574e8dd7e71a8673765b4385c1fbef3af05940bdf6b6df7690225509a6d394b",
+      "package": {
+        "path": "Delivery/V32/V40-KENNEY-GRAVEYARD-KIT-ROCKS.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "65a4e7c8ea89360fe310384efa7a789bf9fb0813ca2924f76c802fe685f1c9d2",
+        "bytes": 10526,
+        "parts": [
+          {
+            "path": "Delivery/V32/V40-KENNEY-GRAVEYARD-KIT-ROCKS.glb.gz.part000",
+            "git_blob": "f3bb50102346c340d8b9468e70edb66ceb17e04c",
+            "bytes": 10526,
+            "sha256": "65a4e7c8ea89360fe310384efa7a789bf9fb0813ca2924f76c802fe685f1c9d2",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-environments/git/blobs/f3bb50102346c340d8b9468e70edb66ceb17e04c"
+          }
+        ]
+      }
+    },
+    {
+      "path": "Assets/International/V40-KENNEY-GRAVEYARD-KIT/Textures/colormap.png",
+      "bytes": 10965,
+      "sha256": "a94b4dc4f77a4b8aec96bde94f63912a1ce12aa98eec2c1e9a37c89e20a5f091",
+      "package": {
+        "path": "Delivery/V32/V40-KENNEY-GRAVEYARD-KIT-COLORMAP.png.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "b3e1a5dc6f93f15a94df00d76e01c2d2305399b2e5e153f63a8ca5499e3e6a81",
+        "bytes": 8785,
+        "parts": [
+          {
+            "path": "Delivery/V32/V40-KENNEY-GRAVEYARD-KIT-COLORMAP.png.gz.part000",
+            "git_blob": "ff3872d39916df9154689010998b4d6f98de2dab",
+            "bytes": 8785,
+            "sha256": "b3e1a5dc6f93f15a94df00d76e01c2d2305399b2e5e153f63a8ca5499e3e6a81",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-environments/git/blobs/ff3872d39916df9154689010998b4d6f98de2dab"
+          }
+        ]
+      },
+      "role": "shared_texture_dependency"
+    }
+  ],
+  "category": "environments",
+  "batch": 106,
+  "asset_id": "V40-KENNEY-GRAVEYARD-KIT-ROCKS",
+  "asset_name": "rocks",
+  "classification": "International",
+  "original_source_url": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/graveyard-kit/Models/GLB%20format/rocks.glb",
+  "original_creator": "Kenney",
+  "license_evidence": "https://github.com/OmniTender-Systems/game-3d-assets/blob/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/graveyard-kit/License.txt",
+  "primary_repository_path": "Assets/International/V40-KENNEY-GRAVEYARD-KIT/V40-KENNEY-GRAVEYARD-KIT-ROCKS.glb",
+  "repository": "muse-3d-environments",
+  "revision": "149b42630cbc01fe68f4a27db9d1d16cf47622bc",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V40-KENNEY-GRAVEYARD-KIT-ROCKS",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": "b8984ce96e222b5d5ba5a7a17b9a5faa3be38995",
+  "source_git_blob": "5dc8f5c80f9586e3963bcd8308c9c8456f5d018a",
+  "source_pack_license": "Licenses/V40-KENNEY-GRAVEYARD-KIT.source.LICENSE.txt"
+}

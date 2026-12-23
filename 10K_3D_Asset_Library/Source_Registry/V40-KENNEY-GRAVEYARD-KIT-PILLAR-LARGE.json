@@ -1,0 +1,73 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "pillar-large — Kenney, CC0-1.0 (https://creativecommons.org/publicdomain/zero/1.0/).\nOriginal creator pack: https://kenney.nl/assets/graveyard-kit\nUnchanged original GLB from https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/graveyard-kit/Models/GLB%20format/pillar-large.glb\nLossless gzip package. Shared original texture Textures/colormap.png: V40-KENNEY-GRAVEYARD-KIT-COLORMAP.png.gz.part000. Attribution optional.\n",
+  "context": "International CC0 Kenney low-poly kit; creator license bundled in mirrored pack; no Indian provenance.",
+  "model_type": "GLB mesh",
+  "description": "pillar large — Kenney graveyard kit low-poly model.",
+  "file_format": "GLB",
+  "regional_reference": "https://kenney.nl/assets/graveyard-kit",
+  "sha256": "971b13ead8b9c45b3ee4e664ae0fbca3e78a95bdbd373596a13b8a9970de36a4",
+  "files": [
+    {
+      "path": "Assets/International/V40-KENNEY-GRAVEYARD-KIT/V40-KENNEY-GRAVEYARD-KIT-PILLAR-LARGE.glb",
+      "bytes": 17076,
+      "sha256": "971b13ead8b9c45b3ee4e664ae0fbca3e78a95bdbd373596a13b8a9970de36a4",
+      "package": {
+        "path": "Delivery/V32/V40-KENNEY-GRAVEYARD-KIT-PILLAR-LARGE.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "e324c5c09f3428997e902dd5870a916445ab0d2a0e90fc552eec2c3b6616c70b",
+        "bytes": 4009,
+        "parts": [
+          {
+            "path": "Delivery/V32/V40-KENNEY-GRAVEYARD-KIT-PILLAR-LARGE.glb.gz.part000",
+            "git_blob": "4575aced7ed4991fb628c1577effd210e23819e5",
+            "bytes": 4009,
+            "sha256": "e324c5c09f3428997e902dd5870a916445ab0d2a0e90fc552eec2c3b6616c70b",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/4575aced7ed4991fb628c1577effd210e23819e5"
+          }
+        ]
+      }
+    },
+    {
+      "path": "Assets/International/V40-KENNEY-GRAVEYARD-KIT/Textures/colormap.png",
+      "bytes": 10965,
+      "sha256": "a94b4dc4f77a4b8aec96bde94f63912a1ce12aa98eec2c1e9a37c89e20a5f091",
+      "package": {
+        "path": "Delivery/V32/V40-KENNEY-GRAVEYARD-KIT-COLORMAP.png.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "b3e1a5dc6f93f15a94df00d76e01c2d2305399b2e5e153f63a8ca5499e3e6a81",
+        "bytes": 8785,
+        "parts": [
+          {
+            "path": "Delivery/V32/V40-KENNEY-GRAVEYARD-KIT-COLORMAP.png.gz.part000",
+            "git_blob": "ff3872d39916df9154689010998b4d6f98de2dab",
+            "bytes": 8785,
+            "sha256": "b3e1a5dc6f93f15a94df00d76e01c2d2305399b2e5e153f63a8ca5499e3e6a81",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/ff3872d39916df9154689010998b4d6f98de2dab"
+          }
+        ]
+      },
+      "role": "shared_texture_dependency"
+    }
+  ],
+  "category": "architecture",
+  "batch": 106,
+  "asset_id": "V40-KENNEY-GRAVEYARD-KIT-PILLAR-LARGE",
+  "asset_name": "pillar-large",
+  "classification": "International",
+  "original_source_url": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/graveyard-kit/Models/GLB%20format/pillar-large.glb",
+  "original_creator": "Kenney",
+  "license_evidence": "https://github.com/OmniTender-Systems/game-3d-assets/blob/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/graveyard-kit/License.txt",
+  "primary_repository_path": "Assets/International/V40-KENNEY-GRAVEYARD-KIT/V40-KENNEY-GRAVEYARD-KIT-PILLAR-LARGE.glb",
+  "repository": "muse-3d-architecture",
+  "revision": "08d1b536326e8b4dfd771558cb4bf89feaf2e7b9",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V40-KENNEY-GRAVEYARD-KIT-PILLAR-LARGE",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": "b8984ce96e222b5d5ba5a7a17b9a5faa3be38995",
+  "source_git_blob": "6fc80afc22c3fb6bb5af082591c57fc79a964bc9",
+  "source_pack_license": "Licenses/V40-KENNEY-GRAVEYARD-KIT.source.LICENSE.txt"
+}

@@ -1,0 +1,73 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "debris-wood — Kenney, CC0-1.0 (https://creativecommons.org/publicdomain/zero/1.0/).\nOriginal creator pack: https://kenney.nl/assets/graveyard-kit\nUnchanged original GLB from https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/graveyard-kit/Models/GLB%20format/debris-wood.glb\nLossless gzip package. Shared original texture Textures/colormap.png: V40-KENNEY-GRAVEYARD-KIT-COLORMAP.png.gz.part000. Attribution optional.\n",
+  "context": "International CC0 Kenney low-poly kit; creator license bundled in mirrored pack; no Indian provenance.",
+  "model_type": "GLB mesh",
+  "description": "debris wood — Kenney graveyard kit low-poly model.",
+  "file_format": "GLB",
+  "regional_reference": "https://kenney.nl/assets/graveyard-kit",
+  "sha256": "f0cf5285322f7d75125487f1574a61cca2fd96edb0e702a2773ae5cbb0244133",
+  "files": [
+    {
+      "path": "Assets/International/V40-KENNEY-GRAVEYARD-KIT/V40-KENNEY-GRAVEYARD-KIT-DEBRIS-WOOD.glb",
+      "bytes": 10820,
+      "sha256": "f0cf5285322f7d75125487f1574a61cca2fd96edb0e702a2773ae5cbb0244133",
+      "package": {
+        "path": "Delivery/V32/V40-KENNEY-GRAVEYARD-KIT-DEBRIS-WOOD.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "986a6f799851bddeb7222c5cb4cfca636a1b7f32c840d5a3e74a3793ae8bcf96",
+        "bytes": 2746,
+        "parts": [
+          {
+            "path": "Delivery/V32/V40-KENNEY-GRAVEYARD-KIT-DEBRIS-WOOD.glb.gz.part000",
+            "git_blob": "8011bdc649985a6ea4e5d5947637bd69db909169",
+            "bytes": 2746,
+            "sha256": "986a6f799851bddeb7222c5cb4cfca636a1b7f32c840d5a3e74a3793ae8bcf96",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-environments/git/blobs/8011bdc649985a6ea4e5d5947637bd69db909169"
+          }
+        ]
+      }
+    },
+    {
+      "path": "Assets/International/V40-KENNEY-GRAVEYARD-KIT/Textures/colormap.png",
+      "bytes": 10965,
+      "sha256": "a94b4dc4f77a4b8aec96bde94f63912a1ce12aa98eec2c1e9a37c89e20a5f091",
+      "package": {
+        "path": "Delivery/V32/V40-KENNEY-GRAVEYARD-KIT-COLORMAP.png.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "b3e1a5dc6f93f15a94df00d76e01c2d2305399b2e5e153f63a8ca5499e3e6a81",
+        "bytes": 8785,
+        "parts": [
+          {
+            "path": "Delivery/V32/V40-KENNEY-GRAVEYARD-KIT-COLORMAP.png.gz.part000",
+            "git_blob": "ff3872d39916df9154689010998b4d6f98de2dab",
+            "bytes": 8785,
+            "sha256": "b3e1a5dc6f93f15a94df00d76e01c2d2305399b2e5e153f63a8ca5499e3e6a81",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-environments/git/blobs/ff3872d39916df9154689010998b4d6f98de2dab"
+          }
+        ]
+      },
+      "role": "shared_texture_dependency"
+    }
+  ],
+  "category": "environments",
+  "batch": 106,
+  "asset_id": "V40-KENNEY-GRAVEYARD-KIT-DEBRIS-WOOD",
+  "asset_name": "debris-wood",
+  "classification": "International",
+  "original_source_url": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/graveyard-kit/Models/GLB%20format/debris-wood.glb",
+  "original_creator": "Kenney",
+  "license_evidence": "https://github.com/OmniTender-Systems/game-3d-assets/blob/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/graveyard-kit/License.txt",
+  "primary_repository_path": "Assets/International/V40-KENNEY-GRAVEYARD-KIT/V40-KENNEY-GRAVEYARD-KIT-DEBRIS-WOOD.glb",
+  "repository": "muse-3d-environments",
+  "revision": "149b42630cbc01fe68f4a27db9d1d16cf47622bc",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V40-KENNEY-GRAVEYARD-KIT-DEBRIS-WOOD",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": "b8984ce96e222b5d5ba5a7a17b9a5faa3be38995",
+  "source_git_blob": "eef9923f34e7a1472948345a5251df3905bd552b",
+  "source_pack_license": "Licenses/V40-KENNEY-GRAVEYARD-KIT.source.LICENSE.txt"
+}

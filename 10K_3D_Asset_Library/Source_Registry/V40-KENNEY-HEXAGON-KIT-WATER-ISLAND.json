@@ -1,0 +1,73 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "water-island — Kenney, CC0-1.0 (https://creativecommons.org/publicdomain/zero/1.0/).\nOriginal creator pack: https://kenney.nl/assets/hexagon-kit\nUnchanged original GLB from https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/hexagon-kit/Models/GLB%20format/water-island.glb\nLossless gzip package. Shared original texture Textures/colormap.png: V40-KENNEY-HEXAGON-KIT-COLORMAP.png.gz.part000. Attribution optional.\n",
+  "context": "International CC0 Kenney low-poly kit; creator license bundled in mirrored pack; no Indian provenance.",
+  "model_type": "GLB mesh",
+  "description": "water island — Kenney hexagon kit low-poly model.",
+  "file_format": "GLB",
+  "regional_reference": "https://kenney.nl/assets/hexagon-kit",
+  "sha256": "bf40f6c76814c2ef03be501d85b65e303a21a0305ead18875fd3c692a7d82649",
+  "files": [
+    {
+      "path": "Assets/International/V40-KENNEY-HEXAGON-KIT/V40-KENNEY-HEXAGON-KIT-WATER-ISLAND.glb",
+      "bytes": 9800,
+      "sha256": "bf40f6c76814c2ef03be501d85b65e303a21a0305ead18875fd3c692a7d82649",
+      "package": {
+        "path": "Delivery/V32/V40-KENNEY-HEXAGON-KIT-WATER-ISLAND.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "826e497b9ba82b78c41dec5a99a5b3a7fff293aaf64e8374b690c9982ece5b6a",
+        "bytes": 2342,
+        "parts": [
+          {
+            "path": "Delivery/V32/V40-KENNEY-HEXAGON-KIT-WATER-ISLAND.glb.gz.part000",
+            "git_blob": "52c8b79ffc795087102dc11f82d1526e543fb49e",
+            "bytes": 2342,
+            "sha256": "826e497b9ba82b78c41dec5a99a5b3a7fff293aaf64e8374b690c9982ece5b6a",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-environments/git/blobs/52c8b79ffc795087102dc11f82d1526e543fb49e"
+          }
+        ]
+      }
+    },
+    {
+      "path": "Assets/International/V40-KENNEY-HEXAGON-KIT/Textures/colormap.png",
+      "bytes": 10831,
+      "sha256": "1c3ae3b62c14acc87810027ebbe3397f21c3de7a076fdd2b2246782bab88afd3",
+      "package": {
+        "path": "Delivery/V32/V40-KENNEY-HEXAGON-KIT-COLORMAP.png.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "864f691753991c64b98bce6a55b9d05148124985433231fd20d2e927ae48ad35",
+        "bytes": 10370,
+        "parts": [
+          {
+            "path": "Delivery/V32/V40-KENNEY-HEXAGON-KIT-COLORMAP.png.gz.part000",
+            "git_blob": "95a123da14d062b183786a03a2cc7ce58b348ef2",
+            "bytes": 10370,
+            "sha256": "864f691753991c64b98bce6a55b9d05148124985433231fd20d2e927ae48ad35",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-environments/git/blobs/95a123da14d062b183786a03a2cc7ce58b348ef2"
+          }
+        ]
+      },
+      "role": "shared_texture_dependency"
+    }
+  ],
+  "category": "environments",
+  "batch": 106,
+  "asset_id": "V40-KENNEY-HEXAGON-KIT-WATER-ISLAND",
+  "asset_name": "water-island",
+  "classification": "International",
+  "original_source_url": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/hexagon-kit/Models/GLB%20format/water-island.glb",
+  "original_creator": "Kenney",
+  "license_evidence": "https://github.com/OmniTender-Systems/game-3d-assets/blob/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/hexagon-kit/License.txt",
+  "primary_repository_path": "Assets/International/V40-KENNEY-HEXAGON-KIT/V40-KENNEY-HEXAGON-KIT-WATER-ISLAND.glb",
+  "repository": "muse-3d-environments",
+  "revision": "149b42630cbc01fe68f4a27db9d1d16cf47622bc",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V40-KENNEY-HEXAGON-KIT-WATER-ISLAND",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": "b8984ce96e222b5d5ba5a7a17b9a5faa3be38995",
+  "source_git_blob": "2dee2598067c3d6acd63152dd444444f05dbf77c",
+  "source_pack_license": "Licenses/V40-KENNEY-HEXAGON-KIT.source.LICENSE.txt"
+}

@@ -1,0 +1,73 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "path-square — Kenney, CC0-1.0 (https://creativecommons.org/publicdomain/zero/1.0/).\nOriginal creator pack: https://kenney.nl/assets/hexagon-kit\nUnchanged original GLB from https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/hexagon-kit/Models/GLB%20format/path-square.glb\nLossless gzip package. Shared original texture Textures/colormap.png: V40-KENNEY-HEXAGON-KIT-COLORMAP.png.gz.part000. Attribution optional.\n",
+  "context": "International CC0 Kenney low-poly kit; creator license bundled in mirrored pack; no Indian provenance.",
+  "model_type": "GLB mesh",
+  "description": "path square — Kenney hexagon kit low-poly model.",
+  "file_format": "GLB",
+  "regional_reference": "https://kenney.nl/assets/hexagon-kit",
+  "sha256": "d91fa2ce038e593c0b6fcbcc7204481e223c9d76b005d3b7dab1064ff3fc265b",
+  "files": [
+    {
+      "path": "Assets/International/V40-KENNEY-HEXAGON-KIT/V40-KENNEY-HEXAGON-KIT-PATH-SQUARE.glb",
+      "bytes": 6260,
+      "sha256": "d91fa2ce038e593c0b6fcbcc7204481e223c9d76b005d3b7dab1064ff3fc265b",
+      "package": {
+        "path": "Delivery/V32/V40-KENNEY-HEXAGON-KIT-PATH-SQUARE.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "093d16950ef686469fe57d009af8354b07a724320e9899219d7e23298e1b487c",
+        "bytes": 1942,
+        "parts": [
+          {
+            "path": "Delivery/V32/V40-KENNEY-HEXAGON-KIT-PATH-SQUARE.glb.gz.part000",
+            "git_blob": "783a8ca0353a377034ee2140d5c695d32d3739fe",
+            "bytes": 1942,
+            "sha256": "093d16950ef686469fe57d009af8354b07a724320e9899219d7e23298e1b487c",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-environments/git/blobs/783a8ca0353a377034ee2140d5c695d32d3739fe"
+          }
+        ]
+      }
+    },
+    {
+      "path": "Assets/International/V40-KENNEY-HEXAGON-KIT/Textures/colormap.png",
+      "bytes": 10831,
+      "sha256": "1c3ae3b62c14acc87810027ebbe3397f21c3de7a076fdd2b2246782bab88afd3",
+      "package": {
+        "path": "Delivery/V32/V40-KENNEY-HEXAGON-KIT-COLORMAP.png.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "864f691753991c64b98bce6a55b9d05148124985433231fd20d2e927ae48ad35",
+        "bytes": 10370,
+        "parts": [
+          {
+            "path": "Delivery/V32/V40-KENNEY-HEXAGON-KIT-COLORMAP.png.gz.part000",
+            "git_blob": "95a123da14d062b183786a03a2cc7ce58b348ef2",
+            "bytes": 10370,
+            "sha256": "864f691753991c64b98bce6a55b9d05148124985433231fd20d2e927ae48ad35",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-environments/git/blobs/95a123da14d062b183786a03a2cc7ce58b348ef2"
+          }
+        ]
+      },
+      "role": "shared_texture_dependency"
+    }
+  ],
+  "category": "environments",
+  "batch": 106,
+  "asset_id": "V40-KENNEY-HEXAGON-KIT-PATH-SQUARE",
+  "asset_name": "path-square",
+  "classification": "International",
+  "original_source_url": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/hexagon-kit/Models/GLB%20format/path-square.glb",
+  "original_creator": "Kenney",
+  "license_evidence": "https://github.com/OmniTender-Systems/game-3d-assets/blob/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/hexagon-kit/License.txt",
+  "primary_repository_path": "Assets/International/V40-KENNEY-HEXAGON-KIT/V40-KENNEY-HEXAGON-KIT-PATH-SQUARE.glb",
+  "repository": "muse-3d-environments",
+  "revision": "149b42630cbc01fe68f4a27db9d1d16cf47622bc",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V40-KENNEY-HEXAGON-KIT-PATH-SQUARE",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": "b8984ce96e222b5d5ba5a7a17b9a5faa3be38995",
+  "source_git_blob": "b21a673a70ade1e34623d3ddbcd0412f9ec14436",
+  "source_pack_license": "Licenses/V40-KENNEY-HEXAGON-KIT.source.LICENSE.txt"
+}

@@ -1,0 +1,73 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "building-tower — Kenney, CC0-1.0 (https://creativecommons.org/publicdomain/zero/1.0/).\nOriginal creator pack: https://kenney.nl/assets/hexagon-kit\nUnchanged original GLB from https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/hexagon-kit/Models/GLB%20format/building-tower.glb\nLossless gzip package. Shared original texture Textures/colormap.png: V40-KENNEY-HEXAGON-KIT-COLORMAP.png.gz.part000. Attribution optional.\n",
+  "context": "International CC0 Kenney low-poly kit; creator license bundled in mirrored pack; no Indian provenance.",
+  "model_type": "GLB mesh",
+  "description": "building tower — Kenney hexagon kit low-poly model.",
+  "file_format": "GLB",
+  "regional_reference": "https://kenney.nl/assets/hexagon-kit",
+  "sha256": "477e4674f15add98f053699fe2b7aaeb36b40abf191a355683003ec6bfcfc557",
+  "files": [
+    {
+      "path": "Assets/International/V40-KENNEY-HEXAGON-KIT/V40-KENNEY-HEXAGON-KIT-BUILDING-TOWER.glb",
+      "bytes": 50916,
+      "sha256": "477e4674f15add98f053699fe2b7aaeb36b40abf191a355683003ec6bfcfc557",
+      "package": {
+        "path": "Delivery/V32/V40-KENNEY-HEXAGON-KIT-BUILDING-TOWER.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "176857b5068df8374a95172fff4de3b97b4b5f18a45e551053468c3da4a5ccca",
+        "bytes": 12639,
+        "parts": [
+          {
+            "path": "Delivery/V32/V40-KENNEY-HEXAGON-KIT-BUILDING-TOWER.glb.gz.part000",
+            "git_blob": "45a8c8bda038d28494348ffd9dd284c579d86822",
+            "bytes": 12639,
+            "sha256": "176857b5068df8374a95172fff4de3b97b4b5f18a45e551053468c3da4a5ccca",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/45a8c8bda038d28494348ffd9dd284c579d86822"
+          }
+        ]
+      }
+    },
+    {
+      "path": "Assets/International/V40-KENNEY-HEXAGON-KIT/Textures/colormap.png",
+      "bytes": 10831,
+      "sha256": "1c3ae3b62c14acc87810027ebbe3397f21c3de7a076fdd2b2246782bab88afd3",
+      "package": {
+        "path": "Delivery/V32/V40-KENNEY-HEXAGON-KIT-COLORMAP.png.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "864f691753991c64b98bce6a55b9d05148124985433231fd20d2e927ae48ad35",
+        "bytes": 10370,
+        "parts": [
+          {
+            "path": "Delivery/V32/V40-KENNEY-HEXAGON-KIT-COLORMAP.png.gz.part000",
+            "git_blob": "95a123da14d062b183786a03a2cc7ce58b348ef2",
+            "bytes": 10370,
+            "sha256": "864f691753991c64b98bce6a55b9d05148124985433231fd20d2e927ae48ad35",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/95a123da14d062b183786a03a2cc7ce58b348ef2"
+          }
+        ]
+      },
+      "role": "shared_texture_dependency"
+    }
+  ],
+  "category": "architecture",
+  "batch": 106,
+  "asset_id": "V40-KENNEY-HEXAGON-KIT-BUILDING-TOWER",
+  "asset_name": "building-tower",
+  "classification": "International",
+  "original_source_url": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/hexagon-kit/Models/GLB%20format/building-tower.glb",
+  "original_creator": "Kenney",
+  "license_evidence": "https://github.com/OmniTender-Systems/game-3d-assets/blob/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/hexagon-kit/License.txt",
+  "primary_repository_path": "Assets/International/V40-KENNEY-HEXAGON-KIT/V40-KENNEY-HEXAGON-KIT-BUILDING-TOWER.glb",
+  "repository": "muse-3d-architecture",
+  "revision": "08d1b536326e8b4dfd771558cb4bf89feaf2e7b9",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V40-KENNEY-HEXAGON-KIT-BUILDING-TOWER",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": "b8984ce96e222b5d5ba5a7a17b9a5faa3be38995",
+  "source_git_blob": "1a76e832be036943969d2c721cb6b39f2b6629d9",
+  "source_pack_license": "Licenses/V40-KENNEY-HEXAGON-KIT.source.LICENSE.txt"
+}

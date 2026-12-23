@@ -1,0 +1,73 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "building-watermill — Kenney, CC0-1.0 (https://creativecommons.org/publicdomain/zero/1.0/).\nOriginal creator pack: https://kenney.nl/assets/hexagon-kit\nUnchanged original GLB from https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/hexagon-kit/Models/GLB%20format/building-watermill.glb\nLossless gzip package. Shared original texture Textures/colormap.png: V40-KENNEY-HEXAGON-KIT-COLORMAP.png.gz.part000. Attribution optional.\n",
+  "context": "International CC0 Kenney low-poly kit; creator license bundled in mirrored pack; no Indian provenance.",
+  "model_type": "GLB mesh",
+  "description": "building watermill — Kenney hexagon kit low-poly model.",
+  "file_format": "GLB",
+  "regional_reference": "https://kenney.nl/assets/hexagon-kit",
+  "sha256": "f33380f5283508b5ea195c41e3e0d170ebf95b90978b9632ff485badcddd2b5c",
+  "files": [
+    {
+      "path": "Assets/International/V40-KENNEY-HEXAGON-KIT/V40-KENNEY-HEXAGON-KIT-BUILDING-WATERMILL.glb",
+      "bytes": 55712,
+      "sha256": "f33380f5283508b5ea195c41e3e0d170ebf95b90978b9632ff485badcddd2b5c",
+      "package": {
+        "path": "Delivery/V32/V40-KENNEY-HEXAGON-KIT-BUILDING-WATERMILL.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "489eda1c10b49578b03219a0c0e8ec15a39c53e6ef42a4a612222e7c8cb002a0",
+        "bytes": 11989,
+        "parts": [
+          {
+            "path": "Delivery/V32/V40-KENNEY-HEXAGON-KIT-BUILDING-WATERMILL.glb.gz.part000",
+            "git_blob": "81d4478440bf82e066adc6df5eef3cfabc4ba49e",
+            "bytes": 11989,
+            "sha256": "489eda1c10b49578b03219a0c0e8ec15a39c53e6ef42a4a612222e7c8cb002a0",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/81d4478440bf82e066adc6df5eef3cfabc4ba49e"
+          }
+        ]
+      }
+    },
+    {
+      "path": "Assets/International/V40-KENNEY-HEXAGON-KIT/Textures/colormap.png",
+      "bytes": 10831,
+      "sha256": "1c3ae3b62c14acc87810027ebbe3397f21c3de7a076fdd2b2246782bab88afd3",
+      "package": {
+        "path": "Delivery/V32/V40-KENNEY-HEXAGON-KIT-COLORMAP.png.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "864f691753991c64b98bce6a55b9d05148124985433231fd20d2e927ae48ad35",
+        "bytes": 10370,
+        "parts": [
+          {
+            "path": "Delivery/V32/V40-KENNEY-HEXAGON-KIT-COLORMAP.png.gz.part000",
+            "git_blob": "95a123da14d062b183786a03a2cc7ce58b348ef2",
+            "bytes": 10370,
+            "sha256": "864f691753991c64b98bce6a55b9d05148124985433231fd20d2e927ae48ad35",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/95a123da14d062b183786a03a2cc7ce58b348ef2"
+          }
+        ]
+      },
+      "role": "shared_texture_dependency"
+    }
+  ],
+  "category": "architecture",
+  "batch": 106,
+  "asset_id": "V40-KENNEY-HEXAGON-KIT-BUILDING-WATERMILL",
+  "asset_name": "building-watermill",
+  "classification": "International",
+  "original_source_url": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/hexagon-kit/Models/GLB%20format/building-watermill.glb",
+  "original_creator": "Kenney",
+  "license_evidence": "https://github.com/OmniTender-Systems/game-3d-assets/blob/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/hexagon-kit/License.txt",
+  "primary_repository_path": "Assets/International/V40-KENNEY-HEXAGON-KIT/V40-KENNEY-HEXAGON-KIT-BUILDING-WATERMILL.glb",
+  "repository": "muse-3d-architecture",
+  "revision": "08d1b536326e8b4dfd771558cb4bf89feaf2e7b9",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V40-KENNEY-HEXAGON-KIT-BUILDING-WATERMILL",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": "b8984ce96e222b5d5ba5a7a17b9a5faa3be38995",
+  "source_git_blob": "a162eef20b85bdc984e117f6f0773735112f23c6",
+  "source_pack_license": "Licenses/V40-KENNEY-HEXAGON-KIT.source.LICENSE.txt"
+}

@@ -1,0 +1,37 @@
+{
+  "sha256": "2c95fe71e6b31430b8379febf31b4b6118a21b55a6bb1e197a4e4fabfd026c20",
+  "bytes": 14520,
+  "vertices": 184,
+  "faces": 136,
+  "small_faces": 6,
+  "geometry": "5f142606b4602330a4c5510d88816cd74cf4a855c2f8dcc3185671d816fde9b5",
+  "finite_vertices": true,
+  "images": [
+    {
+      "name": "tankcoBanner",
+      "loaded": true,
+      "size": [
+        256,
+        128
+      ],
+      "packed": true
+    }
+  ],
+  "exact_duplicate_matches": [],
+  "normalized_geometry_matches": [],
+  "bounds": [
+    1.0,
+    0.47620004415512085,
+    1.0000000093132257
+  ],
+  "blender": "4.3.2",
+  "basic_status": "PASS_MINIMUM_INTEGRITY",
+  "full_validation": "PENDING",
+  "production_approval": "PENDING",
+  "muse_runtime_compatibility": "PENDING",
+  "visual_review": "PENDING",
+  "topology_status": "PENDING",
+  "scale_status": "PENDING",
+  "remote_verification": "Pinned gzip part retrieved independently, compressed SHA-256 matched, decompressed original matched original bytes and SHA-256.",
+  "legacy_check": "Original SHA-256 and available current normalized geometry fingerprint index checked; source name from distinct named original pack file."
+}
