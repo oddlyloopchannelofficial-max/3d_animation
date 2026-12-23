@@ -1,0 +1,73 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "trainset-rail-bend — Kenney, CC0-1.0 (https://creativecommons.org/publicdomain/zero/1.0/).\nOriginal creator pack: https://kenney.nl/assets/holiday-kit\nUnchanged original GLB from https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/holiday-kit/Models/GLB%20format/trainset-rail-bend.glb\nLossless gzip package. Shared original texture Textures/colormap.png: V41-KENNEY-HOLIDAY-KIT-COLORMAP.png.gz.part000. Attribution optional.\n",
+  "context": "International CC0 Kenney low-poly kit; creator license bundled in mirrored pack; no Indian provenance.",
+  "model_type": "GLB mesh",
+  "description": "trainset rail bend — Kenney holiday kit low-poly model.",
+  "file_format": "GLB",
+  "regional_reference": "https://kenney.nl/assets/holiday-kit",
+  "sha256": "778bf160a7254d9296a6975d7c4927ffcb40ef88e6f34aae595e40129b7f9d36",
+  "files": [
+    {
+      "path": "Assets/International/V41-KENNEY-HOLIDAY-KIT/V41-KENNEY-HOLIDAY-KIT-TRAINSET-RAIL-BEND.glb",
+      "bytes": 12672,
+      "sha256": "778bf160a7254d9296a6975d7c4927ffcb40ef88e6f34aae595e40129b7f9d36",
+      "package": {
+        "path": "Delivery/V32/V41-KENNEY-HOLIDAY-KIT-TRAINSET-RAIL-BEND.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "40c6982293121f56817072e4966d5fdee563cd9994292d2ddb0d1be5a5c2c0e3",
+        "bytes": 3529,
+        "parts": [
+          {
+            "path": "Delivery/V32/V41-KENNEY-HOLIDAY-KIT-TRAINSET-RAIL-BEND.glb.gz.part000",
+            "git_blob": "d3dc4db3e7a61fdbb8e804f083e64004c3ba3398",
+            "bytes": 3529,
+            "sha256": "40c6982293121f56817072e4966d5fdee563cd9994292d2ddb0d1be5a5c2c0e3",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/d3dc4db3e7a61fdbb8e804f083e64004c3ba3398"
+          }
+        ]
+      }
+    },
+    {
+      "path": "Assets/International/V41-KENNEY-HOLIDAY-KIT/Textures/colormap.png",
+      "bytes": 12777,
+      "sha256": "015fcc1664be7576f468a98bc4f5f329ef8b3c9caef0d85b2a4dc0ca69516863",
+      "package": {
+        "path": "Delivery/V32/V41-KENNEY-HOLIDAY-KIT-COLORMAP.png.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "832639c227234c98aeda1fe37c57a5a1ba676889b4ee8e357d5376407186f253",
+        "bytes": 12285,
+        "parts": [
+          {
+            "path": "Delivery/V32/V41-KENNEY-HOLIDAY-KIT-COLORMAP.png.gz.part000",
+            "git_blob": "f964a08980aeef28af54bba9aa4b943fe0b285de",
+            "bytes": 12285,
+            "sha256": "832639c227234c98aeda1fe37c57a5a1ba676889b4ee8e357d5376407186f253",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/f964a08980aeef28af54bba9aa4b943fe0b285de"
+          }
+        ]
+      },
+      "role": "shared_texture_dependency"
+    }
+  ],
+  "category": "vehicles machinery",
+  "batch": 109,
+  "asset_id": "V41-KENNEY-HOLIDAY-KIT-TRAINSET-RAIL-BEND",
+  "asset_name": "trainset-rail-bend",
+  "classification": "International",
+  "original_source_url": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/holiday-kit/Models/GLB%20format/trainset-rail-bend.glb",
+  "original_creator": "Kenney",
+  "license_evidence": "https://github.com/OmniTender-Systems/game-3d-assets/blob/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/holiday-kit/License.txt",
+  "primary_repository_path": "Assets/International/V41-KENNEY-HOLIDAY-KIT/V41-KENNEY-HOLIDAY-KIT-TRAINSET-RAIL-BEND.glb",
+  "repository": "muse-3d-vehicles-machinery",
+  "revision": "9a6e53d4dd28939229c6c90155e6b72cefa99c74",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V41-KENNEY-HOLIDAY-KIT-TRAINSET-RAIL-BEND",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": "b8984ce96e222b5d5ba5a7a17b9a5faa3be38995",
+  "source_git_blob": "cf98d5ee735a7c5a9ab1c8152803406a230ba341",
+  "source_pack_license": "Licenses/V41-KENNEY-HOLIDAY-KIT.source.LICENSE.txt"
+}

@@ -1,0 +1,73 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "train-locomotive — Kenney, CC0-1.0 (https://creativecommons.org/publicdomain/zero/1.0/).\nOriginal creator pack: https://kenney.nl/assets/holiday-kit\nUnchanged original GLB from https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/holiday-kit/Models/GLB%20format/train-locomotive.glb\nLossless gzip package. Shared original texture Textures/colormap.png: V41-KENNEY-HOLIDAY-KIT-COLORMAP.png.gz.part000. Attribution optional.\n",
+  "context": "International CC0 Kenney low-poly kit; creator license bundled in mirrored pack; no Indian provenance.",
+  "model_type": "GLB mesh",
+  "description": "train locomotive — Kenney holiday kit low-poly model.",
+  "file_format": "GLB",
+  "regional_reference": "https://kenney.nl/assets/holiday-kit",
+  "sha256": "9d3457ce856a07f9793194d00042260fb215f9352889131aa9687fa1905e45c9",
+  "files": [
+    {
+      "path": "Assets/International/V41-KENNEY-HOLIDAY-KIT/V41-KENNEY-HOLIDAY-KIT-TRAIN-LOCOMOTIVE.glb",
+      "bytes": 71020,
+      "sha256": "9d3457ce856a07f9793194d00042260fb215f9352889131aa9687fa1905e45c9",
+      "package": {
+        "path": "Delivery/V32/V41-KENNEY-HOLIDAY-KIT-TRAIN-LOCOMOTIVE.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "11d11efb509d934d30b5955b97e89f02a2e183faa4149031a525bc35b1cbcf8d",
+        "bytes": 12784,
+        "parts": [
+          {
+            "path": "Delivery/V32/V41-KENNEY-HOLIDAY-KIT-TRAIN-LOCOMOTIVE.glb.gz.part000",
+            "git_blob": "a4e28477269aa05baaf3340dee7fb928dab626ed",
+            "bytes": 12784,
+            "sha256": "11d11efb509d934d30b5955b97e89f02a2e183faa4149031a525bc35b1cbcf8d",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/a4e28477269aa05baaf3340dee7fb928dab626ed"
+          }
+        ]
+      }
+    },
+    {
+      "path": "Assets/International/V41-KENNEY-HOLIDAY-KIT/Textures/colormap.png",
+      "bytes": 12777,
+      "sha256": "015fcc1664be7576f468a98bc4f5f329ef8b3c9caef0d85b2a4dc0ca69516863",
+      "package": {
+        "path": "Delivery/V32/V41-KENNEY-HOLIDAY-KIT-COLORMAP.png.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "832639c227234c98aeda1fe37c57a5a1ba676889b4ee8e357d5376407186f253",
+        "bytes": 12285,
+        "parts": [
+          {
+            "path": "Delivery/V32/V41-KENNEY-HOLIDAY-KIT-COLORMAP.png.gz.part000",
+            "git_blob": "f964a08980aeef28af54bba9aa4b943fe0b285de",
+            "bytes": 12285,
+            "sha256": "832639c227234c98aeda1fe37c57a5a1ba676889b4ee8e357d5376407186f253",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/f964a08980aeef28af54bba9aa4b943fe0b285de"
+          }
+        ]
+      },
+      "role": "shared_texture_dependency"
+    }
+  ],
+  "category": "vehicles machinery",
+  "batch": 109,
+  "asset_id": "V41-KENNEY-HOLIDAY-KIT-TRAIN-LOCOMOTIVE",
+  "asset_name": "train-locomotive",
+  "classification": "International",
+  "original_source_url": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/holiday-kit/Models/GLB%20format/train-locomotive.glb",
+  "original_creator": "Kenney",
+  "license_evidence": "https://github.com/OmniTender-Systems/game-3d-assets/blob/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/holiday-kit/License.txt",
+  "primary_repository_path": "Assets/International/V41-KENNEY-HOLIDAY-KIT/V41-KENNEY-HOLIDAY-KIT-TRAIN-LOCOMOTIVE.glb",
+  "repository": "muse-3d-vehicles-machinery",
+  "revision": "9a6e53d4dd28939229c6c90155e6b72cefa99c74",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V41-KENNEY-HOLIDAY-KIT-TRAIN-LOCOMOTIVE",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": "b8984ce96e222b5d5ba5a7a17b9a5faa3be38995",
+  "source_git_blob": "415b8e807c1feaecb35bece1455e77a30f886f70",
+  "source_pack_license": "Licenses/V41-KENNEY-HOLIDAY-KIT.source.LICENSE.txt"
+}

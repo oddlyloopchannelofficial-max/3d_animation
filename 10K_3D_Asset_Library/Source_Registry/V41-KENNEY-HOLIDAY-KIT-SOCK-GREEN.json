@@ -1,0 +1,73 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "sock-green — Kenney, CC0-1.0 (https://creativecommons.org/publicdomain/zero/1.0/).\nOriginal creator pack: https://kenney.nl/assets/holiday-kit\nUnchanged original GLB from https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/holiday-kit/Models/GLB%20format/sock-green.glb\nLossless gzip package. Shared original texture Textures/colormap.png: V41-KENNEY-HOLIDAY-KIT-COLORMAP.png.gz.part000. Attribution optional.\n",
+  "context": "International CC0 Kenney low-poly kit; creator license bundled in mirrored pack; no Indian provenance.",
+  "model_type": "GLB mesh",
+  "description": "sock green — Kenney holiday kit low-poly model.",
+  "file_format": "GLB",
+  "regional_reference": "https://kenney.nl/assets/holiday-kit",
+  "sha256": "35d28b5b655b23f6d959aec6a6b7f540b3e59b868db1aadea3e4620eb71c6185",
+  "files": [
+    {
+      "path": "Assets/International/V41-KENNEY-HOLIDAY-KIT/V41-KENNEY-HOLIDAY-KIT-SOCK-GREEN.glb",
+      "bytes": 13848,
+      "sha256": "35d28b5b655b23f6d959aec6a6b7f540b3e59b868db1aadea3e4620eb71c6185",
+      "package": {
+        "path": "Delivery/V32/V41-KENNEY-HOLIDAY-KIT-SOCK-GREEN.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "33a87844d9f01736bec60871710a481b726f17e86453ce797ae36440574b3de2",
+        "bytes": 4579,
+        "parts": [
+          {
+            "path": "Delivery/V32/V41-KENNEY-HOLIDAY-KIT-SOCK-GREEN.glb.gz.part000",
+            "git_blob": "1966ca19555d74d8304021630505ef8397ff2939",
+            "bytes": 4579,
+            "sha256": "33a87844d9f01736bec60871710a481b726f17e86453ce797ae36440574b3de2",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/1966ca19555d74d8304021630505ef8397ff2939"
+          }
+        ]
+      }
+    },
+    {
+      "path": "Assets/International/V41-KENNEY-HOLIDAY-KIT/Textures/colormap.png",
+      "bytes": 12777,
+      "sha256": "015fcc1664be7576f468a98bc4f5f329ef8b3c9caef0d85b2a4dc0ca69516863",
+      "package": {
+        "path": "Delivery/V32/V41-KENNEY-HOLIDAY-KIT-COLORMAP.png.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "832639c227234c98aeda1fe37c57a5a1ba676889b4ee8e357d5376407186f253",
+        "bytes": 12285,
+        "parts": [
+          {
+            "path": "Delivery/V32/V41-KENNEY-HOLIDAY-KIT-COLORMAP.png.gz.part000",
+            "git_blob": "f964a08980aeef28af54bba9aa4b943fe0b285de",
+            "bytes": 12285,
+            "sha256": "832639c227234c98aeda1fe37c57a5a1ba676889b4ee8e357d5376407186f253",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/f964a08980aeef28af54bba9aa4b943fe0b285de"
+          }
+        ]
+      },
+      "role": "shared_texture_dependency"
+    }
+  ],
+  "category": "objects",
+  "batch": 109,
+  "asset_id": "V41-KENNEY-HOLIDAY-KIT-SOCK-GREEN",
+  "asset_name": "sock-green",
+  "classification": "International",
+  "original_source_url": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/holiday-kit/Models/GLB%20format/sock-green.glb",
+  "original_creator": "Kenney",
+  "license_evidence": "https://github.com/OmniTender-Systems/game-3d-assets/blob/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/holiday-kit/License.txt",
+  "primary_repository_path": "Assets/International/V41-KENNEY-HOLIDAY-KIT/V41-KENNEY-HOLIDAY-KIT-SOCK-GREEN.glb",
+  "repository": "muse-3d-objects",
+  "revision": "d14e35398c34f45daeae7c0c5d226442dc938b2c",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V41-KENNEY-HOLIDAY-KIT-SOCK-GREEN",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": "b8984ce96e222b5d5ba5a7a17b9a5faa3be38995",
+  "source_git_blob": "589ca3407e1b670a1e9d9e3f442782388e1e6e51",
+  "source_pack_license": "Licenses/V41-KENNEY-HOLIDAY-KIT.source.LICENSE.txt"
+}

@@ -1,0 +1,73 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "ship-pirate-small — Kenney, CC0-1.0 (https://creativecommons.org/publicdomain/zero/1.0/).\nOriginal creator pack: https://kenney.nl/assets/pirate-kit\nUnchanged original GLB from https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/pirate-kit/Models/GLB%20format/ship-pirate-small.glb\nLossless gzip package. Shared original texture Textures/colormap.png: V41-KENNEY-PIRATE-KIT-COLORMAP.png.gz.part000. Attribution optional.\n",
+  "context": "International CC0 Kenney low-poly kit; creator license bundled in mirrored pack; no Indian provenance.",
+  "model_type": "GLB mesh",
+  "description": "ship pirate small — Kenney pirate kit low-poly model.",
+  "file_format": "GLB",
+  "regional_reference": "https://kenney.nl/assets/pirate-kit",
+  "sha256": "4b075cd7f90cc152acd477c2636b38dad08890391c5947b060a7ac0c6da8fcdb",
+  "files": [
+    {
+      "path": "Assets/International/V41-KENNEY-PIRATE-KIT/V41-KENNEY-PIRATE-KIT-SHIP-PIRATE-SMALL.glb",
+      "bytes": 131464,
+      "sha256": "4b075cd7f90cc152acd477c2636b38dad08890391c5947b060a7ac0c6da8fcdb",
+      "package": {
+        "path": "Delivery/V32/V41-KENNEY-PIRATE-KIT-SHIP-PIRATE-SMALL.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "d20aa21205fe08444ead1364d508c38c8ccfa7fc3a2e75568b40583c8cbe910a",
+        "bytes": 21436,
+        "parts": [
+          {
+            "path": "Delivery/V32/V41-KENNEY-PIRATE-KIT-SHIP-PIRATE-SMALL.glb.gz.part000",
+            "git_blob": "2c17ad44cf8aa3815103305c879f5f0dd62d9708",
+            "bytes": 21436,
+            "sha256": "d20aa21205fe08444ead1364d508c38c8ccfa7fc3a2e75568b40583c8cbe910a",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/2c17ad44cf8aa3815103305c879f5f0dd62d9708"
+          }
+        ]
+      }
+    },
+    {
+      "path": "Assets/International/V41-KENNEY-PIRATE-KIT/Textures/colormap.png",
+      "bytes": 10061,
+      "sha256": "451e1d7a53b8e76f4b2ee58742e241509fee5f82cf2cee6e3f7aca86ba718abe",
+      "package": {
+        "path": "Delivery/V32/V41-KENNEY-PIRATE-KIT-COLORMAP.png.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "fcbcd6414dd232bde08f2b0147fca767a2f7c3f4b09fad0030cdf4db2d16ae0a",
+        "bytes": 7485,
+        "parts": [
+          {
+            "path": "Delivery/V32/V41-KENNEY-PIRATE-KIT-COLORMAP.png.gz.part000",
+            "git_blob": "1ddf17a59487c13811d5546f9246da34db3ccf59",
+            "bytes": 7485,
+            "sha256": "fcbcd6414dd232bde08f2b0147fca767a2f7c3f4b09fad0030cdf4db2d16ae0a",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/1ddf17a59487c13811d5546f9246da34db3ccf59"
+          }
+        ]
+      },
+      "role": "shared_texture_dependency"
+    }
+  ],
+  "category": "vehicles machinery",
+  "batch": 109,
+  "asset_id": "V41-KENNEY-PIRATE-KIT-SHIP-PIRATE-SMALL",
+  "asset_name": "ship-pirate-small",
+  "classification": "International",
+  "original_source_url": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/pirate-kit/Models/GLB%20format/ship-pirate-small.glb",
+  "original_creator": "Kenney",
+  "license_evidence": "https://github.com/OmniTender-Systems/game-3d-assets/blob/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/pirate-kit/License.txt",
+  "primary_repository_path": "Assets/International/V41-KENNEY-PIRATE-KIT/V41-KENNEY-PIRATE-KIT-SHIP-PIRATE-SMALL.glb",
+  "repository": "muse-3d-vehicles-machinery",
+  "revision": "9a6e53d4dd28939229c6c90155e6b72cefa99c74",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V41-KENNEY-PIRATE-KIT-SHIP-PIRATE-SMALL",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": "b8984ce96e222b5d5ba5a7a17b9a5faa3be38995",
+  "source_git_blob": "45fa3cbd3d7068c16e6caf105a6317d7cc61d4e8",
+  "source_pack_license": "Licenses/V41-KENNEY-PIRATE-KIT.source.LICENSE.txt"
+}

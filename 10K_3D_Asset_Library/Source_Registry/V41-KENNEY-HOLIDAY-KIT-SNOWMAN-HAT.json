@@ -1,0 +1,73 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "snowman-hat — Kenney, CC0-1.0 (https://creativecommons.org/publicdomain/zero/1.0/).\nOriginal creator pack: https://kenney.nl/assets/holiday-kit\nUnchanged original GLB from https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/holiday-kit/Models/GLB%20format/snowman-hat.glb\nLossless gzip package. Shared original texture Textures/colormap.png: V41-KENNEY-HOLIDAY-KIT-COLORMAP.png.gz.part000. Attribution optional.\n",
+  "context": "International CC0 Kenney low-poly kit; creator license bundled in mirrored pack; no Indian provenance.",
+  "model_type": "GLB mesh",
+  "description": "snowman hat — Kenney holiday kit low-poly model.",
+  "file_format": "GLB",
+  "regional_reference": "https://kenney.nl/assets/holiday-kit",
+  "sha256": "3734abb86420eda3278012beccc7344afc39161415c10422a20a6ae5fa4e338f",
+  "files": [
+    {
+      "path": "Assets/International/V41-KENNEY-HOLIDAY-KIT/V41-KENNEY-HOLIDAY-KIT-SNOWMAN-HAT.glb",
+      "bytes": 56284,
+      "sha256": "3734abb86420eda3278012beccc7344afc39161415c10422a20a6ae5fa4e338f",
+      "package": {
+        "path": "Delivery/V32/V41-KENNEY-HOLIDAY-KIT-SNOWMAN-HAT.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "258366d47f01184303c188796881e99a1d80b7b36574c32045772e8337a331e2",
+        "bytes": 12962,
+        "parts": [
+          {
+            "path": "Delivery/V32/V41-KENNEY-HOLIDAY-KIT-SNOWMAN-HAT.glb.gz.part000",
+            "git_blob": "598ef89007a2419d9af0bd4b6bba35478f91db06",
+            "bytes": 12962,
+            "sha256": "258366d47f01184303c188796881e99a1d80b7b36574c32045772e8337a331e2",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/598ef89007a2419d9af0bd4b6bba35478f91db06"
+          }
+        ]
+      }
+    },
+    {
+      "path": "Assets/International/V41-KENNEY-HOLIDAY-KIT/Textures/colormap.png",
+      "bytes": 12777,
+      "sha256": "015fcc1664be7576f468a98bc4f5f329ef8b3c9caef0d85b2a4dc0ca69516863",
+      "package": {
+        "path": "Delivery/V32/V41-KENNEY-HOLIDAY-KIT-COLORMAP.png.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "832639c227234c98aeda1fe37c57a5a1ba676889b4ee8e357d5376407186f253",
+        "bytes": 12285,
+        "parts": [
+          {
+            "path": "Delivery/V32/V41-KENNEY-HOLIDAY-KIT-COLORMAP.png.gz.part000",
+            "git_blob": "f964a08980aeef28af54bba9aa4b943fe0b285de",
+            "bytes": 12285,
+            "sha256": "832639c227234c98aeda1fe37c57a5a1ba676889b4ee8e357d5376407186f253",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/f964a08980aeef28af54bba9aa4b943fe0b285de"
+          }
+        ]
+      },
+      "role": "shared_texture_dependency"
+    }
+  ],
+  "category": "objects",
+  "batch": 109,
+  "asset_id": "V41-KENNEY-HOLIDAY-KIT-SNOWMAN-HAT",
+  "asset_name": "snowman-hat",
+  "classification": "International",
+  "original_source_url": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/holiday-kit/Models/GLB%20format/snowman-hat.glb",
+  "original_creator": "Kenney",
+  "license_evidence": "https://github.com/OmniTender-Systems/game-3d-assets/blob/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/holiday-kit/License.txt",
+  "primary_repository_path": "Assets/International/V41-KENNEY-HOLIDAY-KIT/V41-KENNEY-HOLIDAY-KIT-SNOWMAN-HAT.glb",
+  "repository": "muse-3d-objects",
+  "revision": "d14e35398c34f45daeae7c0c5d226442dc938b2c",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V41-KENNEY-HOLIDAY-KIT-SNOWMAN-HAT",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": "b8984ce96e222b5d5ba5a7a17b9a5faa3be38995",
+  "source_git_blob": "20604f50a95b39c80091705dc40230ec6fe1ec20",
+  "source_pack_license": "Licenses/V41-KENNEY-HOLIDAY-KIT.source.LICENSE.txt"
+}

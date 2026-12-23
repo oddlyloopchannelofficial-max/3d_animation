@@ -1,0 +1,73 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "flag-high — Kenney, CC0-1.0 (https://creativecommons.org/publicdomain/zero/1.0/).\nOriginal creator pack: https://kenney.nl/assets/pirate-kit\nUnchanged original GLB from https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/pirate-kit/Models/GLB%20format/flag-high.glb\nLossless gzip package. Shared original texture Textures/colormap.png: V41-KENNEY-PIRATE-KIT-COLORMAP.png.gz.part000. Attribution optional.\n",
+  "context": "International CC0 Kenney low-poly kit; creator license bundled in mirrored pack; no Indian provenance.",
+  "model_type": "GLB mesh",
+  "description": "flag high — Kenney pirate kit low-poly model.",
+  "file_format": "GLB",
+  "regional_reference": "https://kenney.nl/assets/pirate-kit",
+  "sha256": "a82a944b7bf57a1329e4595fde4d076f3ac8bb650b6d212d47791ec90cb4f47a",
+  "files": [
+    {
+      "path": "Assets/International/V41-KENNEY-PIRATE-KIT/V41-KENNEY-PIRATE-KIT-FLAG-HIGH.glb",
+      "bytes": 15196,
+      "sha256": "a82a944b7bf57a1329e4595fde4d076f3ac8bb650b6d212d47791ec90cb4f47a",
+      "package": {
+        "path": "Delivery/V32/V41-KENNEY-PIRATE-KIT-FLAG-HIGH.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "da27db0e2397ce79ba810e890ff7fa8bd789badd7006e13159e99e18a040c8f1",
+        "bytes": 3516,
+        "parts": [
+          {
+            "path": "Delivery/V32/V41-KENNEY-PIRATE-KIT-FLAG-HIGH.glb.gz.part000",
+            "git_blob": "cd2a9d4ad60713518fc1fd44b91c83702a07a8b3",
+            "bytes": 3516,
+            "sha256": "da27db0e2397ce79ba810e890ff7fa8bd789badd7006e13159e99e18a040c8f1",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/cd2a9d4ad60713518fc1fd44b91c83702a07a8b3"
+          }
+        ]
+      }
+    },
+    {
+      "path": "Assets/International/V41-KENNEY-PIRATE-KIT/Textures/colormap.png",
+      "bytes": 10061,
+      "sha256": "451e1d7a53b8e76f4b2ee58742e241509fee5f82cf2cee6e3f7aca86ba718abe",
+      "package": {
+        "path": "Delivery/V32/V41-KENNEY-PIRATE-KIT-COLORMAP.png.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "fcbcd6414dd232bde08f2b0147fca767a2f7c3f4b09fad0030cdf4db2d16ae0a",
+        "bytes": 7485,
+        "parts": [
+          {
+            "path": "Delivery/V32/V41-KENNEY-PIRATE-KIT-COLORMAP.png.gz.part000",
+            "git_blob": "1ddf17a59487c13811d5546f9246da34db3ccf59",
+            "bytes": 7485,
+            "sha256": "fcbcd6414dd232bde08f2b0147fca767a2f7c3f4b09fad0030cdf4db2d16ae0a",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/1ddf17a59487c13811d5546f9246da34db3ccf59"
+          }
+        ]
+      },
+      "role": "shared_texture_dependency"
+    }
+  ],
+  "category": "objects",
+  "batch": 109,
+  "asset_id": "V41-KENNEY-PIRATE-KIT-FLAG-HIGH",
+  "asset_name": "flag-high",
+  "classification": "International",
+  "original_source_url": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/pirate-kit/Models/GLB%20format/flag-high.glb",
+  "original_creator": "Kenney",
+  "license_evidence": "https://github.com/OmniTender-Systems/game-3d-assets/blob/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/pirate-kit/License.txt",
+  "primary_repository_path": "Assets/International/V41-KENNEY-PIRATE-KIT/V41-KENNEY-PIRATE-KIT-FLAG-HIGH.glb",
+  "repository": "muse-3d-objects",
+  "revision": "d14e35398c34f45daeae7c0c5d226442dc938b2c",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V41-KENNEY-PIRATE-KIT-FLAG-HIGH",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": "b8984ce96e222b5d5ba5a7a17b9a5faa3be38995",
+  "source_git_blob": "58073bbe5f6a8297eda935227ed30041555f4ae0",
+  "source_pack_license": "Licenses/V41-KENNEY-PIRATE-KIT.source.LICENSE.txt"
+}

@@ -1,0 +1,73 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "snow-flat — Kenney, CC0-1.0 (https://creativecommons.org/publicdomain/zero/1.0/).\nOriginal creator pack: https://kenney.nl/assets/holiday-kit\nUnchanged original GLB from https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/holiday-kit/Models/GLB%20format/snow-flat.glb\nLossless gzip package. Shared original texture Textures/colormap.png: V41-KENNEY-HOLIDAY-KIT-COLORMAP.png.gz.part000. Attribution optional.\n",
+  "context": "International CC0 Kenney low-poly kit; creator license bundled in mirrored pack; no Indian provenance.",
+  "model_type": "GLB mesh",
+  "description": "snow flat — Kenney holiday kit low-poly model.",
+  "file_format": "GLB",
+  "regional_reference": "https://kenney.nl/assets/holiday-kit",
+  "sha256": "ea050ec31a22d24fca5209dc87acf451d28d00431e8c7251ace54e9c099fdcf2",
+  "files": [
+    {
+      "path": "Assets/International/V41-KENNEY-HOLIDAY-KIT/V41-KENNEY-HOLIDAY-KIT-SNOW-FLAT.glb",
+      "bytes": 15552,
+      "sha256": "ea050ec31a22d24fca5209dc87acf451d28d00431e8c7251ace54e9c099fdcf2",
+      "package": {
+        "path": "Delivery/V32/V41-KENNEY-HOLIDAY-KIT-SNOW-FLAT.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "e8a51782d7ddaef03a4503cd84530821313c6edb1a0377ec83d68c20cbfa297f",
+        "bytes": 4863,
+        "parts": [
+          {
+            "path": "Delivery/V32/V41-KENNEY-HOLIDAY-KIT-SNOW-FLAT.glb.gz.part000",
+            "git_blob": "cf72445c823855f9fb109748facd0626173c5160",
+            "bytes": 4863,
+            "sha256": "e8a51782d7ddaef03a4503cd84530821313c6edb1a0377ec83d68c20cbfa297f",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-environments/git/blobs/cf72445c823855f9fb109748facd0626173c5160"
+          }
+        ]
+      }
+    },
+    {
+      "path": "Assets/International/V41-KENNEY-HOLIDAY-KIT/Textures/colormap.png",
+      "bytes": 12777,
+      "sha256": "015fcc1664be7576f468a98bc4f5f329ef8b3c9caef0d85b2a4dc0ca69516863",
+      "package": {
+        "path": "Delivery/V32/V41-KENNEY-HOLIDAY-KIT-COLORMAP.png.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "832639c227234c98aeda1fe37c57a5a1ba676889b4ee8e357d5376407186f253",
+        "bytes": 12285,
+        "parts": [
+          {
+            "path": "Delivery/V32/V41-KENNEY-HOLIDAY-KIT-COLORMAP.png.gz.part000",
+            "git_blob": "f964a08980aeef28af54bba9aa4b943fe0b285de",
+            "bytes": 12285,
+            "sha256": "832639c227234c98aeda1fe37c57a5a1ba676889b4ee8e357d5376407186f253",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-environments/git/blobs/f964a08980aeef28af54bba9aa4b943fe0b285de"
+          }
+        ]
+      },
+      "role": "shared_texture_dependency"
+    }
+  ],
+  "category": "environments",
+  "batch": 109,
+  "asset_id": "V41-KENNEY-HOLIDAY-KIT-SNOW-FLAT",
+  "asset_name": "snow-flat",
+  "classification": "International",
+  "original_source_url": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/holiday-kit/Models/GLB%20format/snow-flat.glb",
+  "original_creator": "Kenney",
+  "license_evidence": "https://github.com/OmniTender-Systems/game-3d-assets/blob/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/holiday-kit/License.txt",
+  "primary_repository_path": "Assets/International/V41-KENNEY-HOLIDAY-KIT/V41-KENNEY-HOLIDAY-KIT-SNOW-FLAT.glb",
+  "repository": "muse-3d-environments",
+  "revision": "70f0bd2f2e48740d2b315924a09c3ec3189878b4",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V41-KENNEY-HOLIDAY-KIT-SNOW-FLAT",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": "b8984ce96e222b5d5ba5a7a17b9a5faa3be38995",
+  "source_git_blob": "1a70d4ee7712e98280493f770556a4fc771f7744",
+  "source_pack_license": "Licenses/V41-KENNEY-HOLIDAY-KIT.source.LICENSE.txt"
+}

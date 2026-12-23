@@ -1,0 +1,73 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "grass-patch — Kenney, CC0-1.0 (https://creativecommons.org/publicdomain/zero/1.0/).\nOriginal creator pack: https://kenney.nl/assets/pirate-kit\nUnchanged original GLB from https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/pirate-kit/Models/GLB%20format/grass-patch.glb\nLossless gzip package. Shared original texture Textures/colormap.png: V41-KENNEY-PIRATE-KIT-COLORMAP.png.gz.part000. Attribution optional.\n",
+  "context": "International CC0 Kenney low-poly kit; creator license bundled in mirrored pack; no Indian provenance.",
+  "model_type": "GLB mesh",
+  "description": "grass patch — Kenney pirate kit low-poly model.",
+  "file_format": "GLB",
+  "regional_reference": "https://kenney.nl/assets/pirate-kit",
+  "sha256": "6458a2b3224bb709f3da175ef33833494357f425583b28c12eec2ca5df421c60",
+  "files": [
+    {
+      "path": "Assets/International/V41-KENNEY-PIRATE-KIT/V41-KENNEY-PIRATE-KIT-GRASS-PATCH.glb",
+      "bytes": 38640,
+      "sha256": "6458a2b3224bb709f3da175ef33833494357f425583b28c12eec2ca5df421c60",
+      "package": {
+        "path": "Delivery/V32/V41-KENNEY-PIRATE-KIT-GRASS-PATCH.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "a0cc827350f387df6808dca366be0e20270dd73e05e72cad571b0c8aef17c374",
+        "bytes": 14068,
+        "parts": [
+          {
+            "path": "Delivery/V32/V41-KENNEY-PIRATE-KIT-GRASS-PATCH.glb.gz.part000",
+            "git_blob": "022b1c800356202067306979764157f0bf93392e",
+            "bytes": 14068,
+            "sha256": "a0cc827350f387df6808dca366be0e20270dd73e05e72cad571b0c8aef17c374",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-environments/git/blobs/022b1c800356202067306979764157f0bf93392e"
+          }
+        ]
+      }
+    },
+    {
+      "path": "Assets/International/V41-KENNEY-PIRATE-KIT/Textures/colormap.png",
+      "bytes": 10061,
+      "sha256": "451e1d7a53b8e76f4b2ee58742e241509fee5f82cf2cee6e3f7aca86ba718abe",
+      "package": {
+        "path": "Delivery/V32/V41-KENNEY-PIRATE-KIT-COLORMAP.png.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "fcbcd6414dd232bde08f2b0147fca767a2f7c3f4b09fad0030cdf4db2d16ae0a",
+        "bytes": 7485,
+        "parts": [
+          {
+            "path": "Delivery/V32/V41-KENNEY-PIRATE-KIT-COLORMAP.png.gz.part000",
+            "git_blob": "1ddf17a59487c13811d5546f9246da34db3ccf59",
+            "bytes": 7485,
+            "sha256": "fcbcd6414dd232bde08f2b0147fca767a2f7c3f4b09fad0030cdf4db2d16ae0a",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-environments/git/blobs/1ddf17a59487c13811d5546f9246da34db3ccf59"
+          }
+        ]
+      },
+      "role": "shared_texture_dependency"
+    }
+  ],
+  "category": "environments",
+  "batch": 109,
+  "asset_id": "V41-KENNEY-PIRATE-KIT-GRASS-PATCH",
+  "asset_name": "grass-patch",
+  "classification": "International",
+  "original_source_url": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/pirate-kit/Models/GLB%20format/grass-patch.glb",
+  "original_creator": "Kenney",
+  "license_evidence": "https://github.com/OmniTender-Systems/game-3d-assets/blob/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/pirate-kit/License.txt",
+  "primary_repository_path": "Assets/International/V41-KENNEY-PIRATE-KIT/V41-KENNEY-PIRATE-KIT-GRASS-PATCH.glb",
+  "repository": "muse-3d-environments",
+  "revision": "70f0bd2f2e48740d2b315924a09c3ec3189878b4",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V41-KENNEY-PIRATE-KIT-GRASS-PATCH",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": "b8984ce96e222b5d5ba5a7a17b9a5faa3be38995",
+  "source_git_blob": "76fb03dc7748ecf7f87fc2c9077c5b6f732f324d",
+  "source_pack_license": "Licenses/V41-KENNEY-PIRATE-KIT.source.LICENSE.txt"
+}
