@@ -1,0 +1,12 @@
+{
+  "version": 42,
+  "source_acquisition_commit": "43ed7750e2250c94478865b6ac1b6955195bef2b",
+  "source_asset_count": 2450,
+  "state": "LOCAL_RECONCILIATION_COMPLETE_CANONICAL_SNAPSHOT",
+  "next_metadata_batch": "append newly verified assets after current source commit",
+  "canonical_records": "records/<category>/part-NNN.jsonl",
+  "pending_reviews": "pending_metadata_review.jsonl",
+  "acquisition_count_unchanged": true,
+  "last_verified_metadata_commit": "resolve pinned commit containing this file after remote verification",
+  "latest_verified_metadata_commit": "Use the independently verified Git commit that contains this checkpoint; self-referential SHA is intentionally not embedded."
+}

@@ -1,0 +1,795 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/oddlyloopchannelofficial-max/3d_animation/blob/v21-10k-real-acquisition/10K_3D_Asset_Library/Muse_Metadata/metadata_schema.json",
+  "title": "Muse review-only metadata V42",
+  "type": "object",
+  "required": [
+    "appearance",
+    "asset_id",
+    "evidence",
+    "function",
+    "geography",
+    "identity",
+    "license",
+    "quality",
+    "semantic",
+    "storage",
+    "technical"
+  ],
+  "properties": {
+    "appearance": {
+      "type": "object",
+      "required": [
+        "condition",
+        "detailed_description",
+        "distinguishing_features",
+        "evidence_status",
+        "main_components_and_accessories",
+        "object_appearance",
+        "primary_colours",
+        "secondary_colours",
+        "shape",
+        "short_description",
+        "surface_appearance",
+        "texture_characteristics",
+        "visible_materials",
+        "visual_style"
+      ],
+      "properties": {
+        "condition": {
+          "type": "string"
+        },
+        "detailed_description": {
+          "type": "string"
+        },
+        "distinguishing_features": {
+          "type": "string"
+        },
+        "evidence_status": {
+          "type": "string"
+        },
+        "main_components_and_accessories": {
+          "type": "string"
+        },
+        "object_appearance": {
+          "type": "string"
+        },
+        "primary_colours": {
+          "type": [
+            "array",
+            "string"
+          ]
+        },
+        "secondary_colours": {
+          "type": [
+            "array",
+            "string"
+          ]
+        },
+        "shape": {
+          "type": [
+            "object",
+            "string"
+          ]
+        },
+        "short_description": {
+          "type": "string"
+        },
+        "surface_appearance": {
+          "type": "string"
+        },
+        "texture_characteristics": {
+          "type": "string"
+        },
+        "visible_materials": {
+          "type": [
+            "array",
+            "string"
+          ]
+        },
+        "visual_style": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": true
+    },
+    "asset_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "evidence": {
+      "type": "object",
+      "required": [
+        "asset_index",
+        "catalog",
+        "facts_vs_inference",
+        "license_registry",
+        "source_checkpoint",
+        "source_context"
+      ],
+      "properties": {
+        "asset_index": {
+          "type": "string"
+        },
+        "catalog": {
+          "type": "string"
+        },
+        "facts_vs_inference": {
+          "type": "string"
+        },
+        "license_registry": {
+          "type": "string"
+        },
+        "source_checkpoint": {
+          "type": "string"
+        },
+        "source_context": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": true
+    },
+    "function": {
+      "type": "object",
+      "required": [
+        "animation_available",
+        "animation_count",
+        "animation_names",
+        "articulated_components",
+        "character_type",
+        "functionality_status",
+        "movable_parts",
+        "potential_interactions",
+        "rigged",
+        "scene_placement",
+        "skeleton_available",
+        "static_or_movable",
+        "suggested_usage_scenarios"
+      ],
+      "properties": {
+        "animation_available": {
+          "type": [
+            "boolean",
+            "string"
+          ]
+        },
+        "animation_count": {
+          "type": [
+            "integer",
+            "string"
+          ]
+        },
+        "animation_names": {
+          "type": [
+            "array",
+            "object",
+            "string"
+          ]
+        },
+        "articulated_components": {
+          "type": "string"
+        },
+        "character_type": {
+          "type": "string"
+        },
+        "functionality_status": {
+          "type": "string"
+        },
+        "movable_parts": {
+          "type": "string"
+        },
+        "potential_interactions": {
+          "type": "string"
+        },
+        "rigged": {
+          "type": [
+            "boolean",
+            "string"
+          ]
+        },
+        "scene_placement": {
+          "type": "string"
+        },
+        "skeleton_available": {
+          "type": [
+            "boolean",
+            "string"
+          ]
+        },
+        "static_or_movable": {
+          "type": "string"
+        },
+        "suggested_usage_scenarios": {
+          "type": "array"
+        }
+      },
+      "additionalProperties": true
+    },
+    "geography": {
+      "type": "object",
+      "required": [
+        "authenticity_status",
+        "city_locality",
+        "classification",
+        "classification_evidence",
+        "country",
+        "creation_period",
+        "cultural_association",
+        "documented_subject_period",
+        "existing_provenance_context",
+        "historical_period",
+        "historical_significance",
+        "museum_identifier",
+        "state_region",
+        "traditional_modern_classification"
+      ],
+      "properties": {
+        "authenticity_status": {
+          "type": "string"
+        },
+        "city_locality": {
+          "type": "string"
+        },
+        "classification": {
+          "type": "string"
+        },
+        "classification_evidence": {
+          "type": "string"
+        },
+        "country": {
+          "type": "string"
+        },
+        "creation_period": {
+          "type": "string"
+        },
+        "cultural_association": {
+          "type": "string"
+        },
+        "documented_subject_period": {
+          "type": [
+            "array",
+            "string"
+          ]
+        },
+        "existing_provenance_context": {
+          "type": "string"
+        },
+        "historical_period": {
+          "type": [
+            "array",
+            "string"
+          ]
+        },
+        "historical_significance": {
+          "type": "string"
+        },
+        "museum_identifier": {
+          "type": "string"
+        },
+        "state_region": {
+          "type": [
+            "array",
+            "string"
+          ]
+        },
+        "traditional_modern_classification": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": true
+    },
+    "identity": {
+      "type": "object",
+      "required": [
+        "alternative_names",
+        "category",
+        "collection",
+        "common_names",
+        "human_readable_name",
+        "model_type",
+        "original_filename",
+        "original_title",
+        "regional_names",
+        "subcategory",
+        "title"
+      ],
+      "properties": {
+        "alternative_names": {
+          "type": "array"
+        },
+        "category": {
+          "type": "string"
+        },
+        "collection": {
+          "type": "string"
+        },
+        "common_names": {
+          "type": "array"
+        },
+        "human_readable_name": {
+          "type": "string"
+        },
+        "model_type": {
+          "type": "string"
+        },
+        "original_filename": {
+          "type": "string"
+        },
+        "original_title": {
+          "type": "string"
+        },
+        "regional_names": {
+          "type": "array"
+        },
+        "subcategory": {
+          "type": "string"
+        },
+        "title": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": true
+    },
+    "license": {
+      "type": "object",
+      "required": [
+        "acquisition_batch",
+        "acquisition_date",
+        "attribution_required",
+        "commercial_use",
+        "copyright_notice",
+        "creator",
+        "download_url",
+        "exact_license",
+        "license_evidence",
+        "license_url",
+        "license_version",
+        "modification",
+        "original_asset_url",
+        "provenance_status",
+        "publisher",
+        "redistribution",
+        "source_identifier",
+        "source_platform"
+      ],
+      "properties": {
+        "acquisition_batch": {
+          "type": "integer"
+        },
+        "acquisition_date": {
+          "type": "string"
+        },
+        "attribution_required": {
+          "type": "boolean"
+        },
+        "commercial_use": {
+          "type": "boolean"
+        },
+        "copyright_notice": {
+          "type": "string"
+        },
+        "creator": {
+          "type": "string"
+        },
+        "download_url": {
+          "type": "string"
+        },
+        "exact_license": {
+          "type": "string"
+        },
+        "license_evidence": {
+          "type": "string"
+        },
+        "license_url": {
+          "type": "string"
+        },
+        "license_version": {
+          "type": "string"
+        },
+        "modification": {
+          "type": "boolean"
+        },
+        "original_asset_url": {
+          "type": "string"
+        },
+        "provenance_status": {
+          "type": "string"
+        },
+        "publisher": {
+          "type": "string"
+        },
+        "redistribution": {
+          "type": "boolean"
+        },
+        "source_identifier": {
+          "type": "string"
+        },
+        "source_platform": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": true
+    },
+    "quality": {
+      "type": "object",
+      "required": [
+        "acquisition_verification",
+        "animation_validation",
+        "full_technical_validation",
+        "geometry_validation",
+        "last_metadata_verification_date",
+        "license_verification",
+        "metadata_completeness",
+        "metadata_confidence",
+        "muse_runtime_compatibility",
+        "original_binary_fresh_parse",
+        "pending_issues",
+        "production_readiness",
+        "remote_storage_verification",
+        "scale_validation",
+        "selectable",
+        "texture_validation",
+        "visual_inspection"
+      ],
+      "properties": {
+        "acquisition_verification": {
+          "type": "string"
+        },
+        "animation_validation": {
+          "type": "string"
+        },
+        "full_technical_validation": {
+          "type": "string"
+        },
+        "geometry_validation": {
+          "type": "string"
+        },
+        "last_metadata_verification_date": {
+          "type": "string"
+        },
+        "license_verification": {
+          "type": "string"
+        },
+        "metadata_completeness": {
+          "type": "string"
+        },
+        "metadata_confidence": {
+          "type": "string"
+        },
+        "muse_runtime_compatibility": {
+          "type": "string"
+        },
+        "original_binary_fresh_parse": {
+          "type": "boolean"
+        },
+        "pending_issues": {
+          "type": "array"
+        },
+        "production_readiness": {
+          "type": "string"
+        },
+        "remote_storage_verification": {
+          "type": "string"
+        },
+        "scale_validation": {
+          "type": "string"
+        },
+        "selectable": {
+          "const": false
+        },
+        "texture_validation": {
+          "type": "string"
+        },
+        "visual_inspection": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": true
+    },
+    "semantic": {
+      "type": "object",
+      "required": [
+        "alternative_search_terms",
+        "evidence_status",
+        "functional_purpose",
+        "intended_usage",
+        "keywords",
+        "natural_language_queries",
+        "regional_names",
+        "related_objects",
+        "relevant_environments",
+        "relevant_scene_types",
+        "semantic_classification",
+        "synonyms",
+        "tags"
+      ],
+      "properties": {
+        "alternative_search_terms": {
+          "type": "array"
+        },
+        "evidence_status": {
+          "type": "string"
+        },
+        "functional_purpose": {
+          "type": "string"
+        },
+        "intended_usage": {
+          "type": "string"
+        },
+        "keywords": {
+          "type": "array"
+        },
+        "natural_language_queries": {
+          "type": "array"
+        },
+        "regional_names": {
+          "type": "array"
+        },
+        "related_objects": {
+          "type": "array"
+        },
+        "relevant_environments": {
+          "type": "string"
+        },
+        "relevant_scene_types": {
+          "type": "array"
+        },
+        "semantic_classification": {
+          "type": "string"
+        },
+        "synonyms": {
+          "type": "array"
+        },
+        "tags": {
+          "type": "array"
+        }
+      },
+      "additionalProperties": true
+    },
+    "storage": {
+      "type": "object",
+      "required": [
+        "branch",
+        "compressed_package_sha256",
+        "compression_format",
+        "files",
+        "github_account",
+        "manifest_location",
+        "metadata_record_location",
+        "original_bytes",
+        "original_filename",
+        "original_sha256",
+        "pinned_commit",
+        "preview",
+        "repository",
+        "repository_relative_path",
+        "retrieval_instructions"
+      ],
+      "properties": {
+        "branch": {
+          "type": "string"
+        },
+        "compressed_package_sha256": {
+          "type": "string"
+        },
+        "compression_format": {
+          "type": "string"
+        },
+        "files": {
+          "type": "array"
+        },
+        "github_account": {
+          "type": "string"
+        },
+        "manifest_location": {
+          "type": "string"
+        },
+        "metadata_record_location": {
+          "type": "object"
+        },
+        "original_bytes": {
+          "type": "integer"
+        },
+        "original_filename": {
+          "type": "string"
+        },
+        "original_sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "pinned_commit": {
+          "type": "string"
+        },
+        "preview": {
+          "type": "string"
+        },
+        "repository": {
+          "type": "string"
+        },
+        "repository_relative_path": {
+          "type": "string"
+        },
+        "retrieval_instructions": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": true
+    },
+    "technical": {
+      "type": "object",
+      "required": [
+        "animation_details",
+        "bounds_dimensions",
+        "compressed_package_bytes",
+        "coordinate_orientation",
+        "dependencies",
+        "existing_quality_measurement_reference",
+        "face_count",
+        "file_format",
+        "fresh_extraction_status",
+        "geometry_validation",
+        "gltf_details",
+        "import_compatibility",
+        "joint_counts",
+        "lod_available",
+        "material_count",
+        "mesh_count",
+        "mesh_node_count",
+        "object_count",
+        "origin_and_pivot",
+        "original_bytes",
+        "original_units",
+        "physical_scale",
+        "rig_skin_count",
+        "texture_count",
+        "texture_filenames",
+        "texture_resolutions",
+        "triangle_count",
+        "uv_available",
+        "vertex_count"
+      ],
+      "properties": {
+        "animation_details": {
+          "type": [
+            "array",
+            "string"
+          ]
+        },
+        "bounds_dimensions": {
+          "type": [
+            "array",
+            "string"
+          ]
+        },
+        "compressed_package_bytes": {
+          "type": [
+            "integer",
+            "string"
+          ]
+        },
+        "coordinate_orientation": {
+          "type": "string"
+        },
+        "dependencies": {
+          "type": "array"
+        },
+        "existing_quality_measurement_reference": {
+          "type": "string"
+        },
+        "face_count": {
+          "type": [
+            "integer",
+            "string"
+          ]
+        },
+        "file_format": {
+          "type": "string"
+        },
+        "fresh_extraction_status": {
+          "type": "string"
+        },
+        "geometry_validation": {
+          "type": "string"
+        },
+        "gltf_details": {
+          "type": [
+            "object",
+            "string"
+          ]
+        },
+        "import_compatibility": {
+          "type": "string"
+        },
+        "joint_counts": {
+          "type": [
+            "array",
+            "string"
+          ]
+        },
+        "lod_available": {
+          "type": [
+            "boolean",
+            "string"
+          ]
+        },
+        "material_count": {
+          "type": [
+            "integer",
+            "string"
+          ]
+        },
+        "mesh_count": {
+          "type": [
+            "integer",
+            "string"
+          ]
+        },
+        "mesh_node_count": {
+          "type": [
+            "integer",
+            "string"
+          ]
+        },
+        "object_count": {
+          "type": [
+            "integer",
+            "string"
+          ]
+        },
+        "origin_and_pivot": {
+          "type": "string"
+        },
+        "original_bytes": {
+          "type": "integer"
+        },
+        "original_units": {
+          "type": "string"
+        },
+        "physical_scale": {
+          "type": "string"
+        },
+        "rig_skin_count": {
+          "type": [
+            "integer",
+            "string"
+          ]
+        },
+        "texture_count": {
+          "type": "integer"
+        },
+        "texture_filenames": {
+          "type": [
+            "array",
+            "string"
+          ]
+        },
+        "texture_resolutions": {
+          "type": [
+            "array",
+            "string"
+          ]
+        },
+        "triangle_count": {
+          "type": [
+            "integer",
+            "string"
+          ]
+        },
+        "uv_available": {
+          "type": [
+            "boolean",
+            "string"
+          ]
+        },
+        "vertex_count": {
+          "type": [
+            "integer",
+            "string"
+          ]
+        }
+      },
+      "additionalProperties": true
+    }
+  },
+  "additionalProperties": true
+}

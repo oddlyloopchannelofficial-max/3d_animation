@@ -1,0 +1,668 @@
+{
+  "checkpoint": "43ed7750e2250c94478865b6ac1b6955195bef2b",
+  "assets": 2450,
+  "canonical_rows": 2450,
+  "no_duplicate_ids": true,
+  "no_orphan_metadata": true,
+  "category_match": true,
+  "original_sha256_preserved": true,
+  "license_fields_preserved": true,
+  "jsonl_csv_parse_pass": true,
+  "search_coverage": 2450,
+  "retrieval_reference_coverage": 2450,
+  "fresh_remote_retrieval_samples": [
+    {
+      "id": "V38-KENNEY-HOLIDAY-KIT-REINDEER",
+      "category": "animals",
+      "commit": "6d1deff5dbc74e0c56ce9f45cec5bda842d9b379",
+      "verified_files": [
+        "Assets/International/V38-KENNEY-HOLIDAY-KIT/V38-KENNEY-HOLIDAY-KIT-REINDEER.glb",
+        "Assets/International/V38-KENNEY-HOLIDAY-KIT/Textures/colormap.png"
+      ],
+      "expected_files": 2,
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "id": "V39-KENNEY-SPACE-KIT-PLATFORM_CENTER",
+      "category": "architecture",
+      "commit": "649616e8e64851f4f67f030258e0fda53f584e74",
+      "verified_files": [
+        "Assets/International/V39-KENNEY-SPACE-KIT/V39-KENNEY-SPACE-KIT-PLATFORM_CENTER.glb"
+      ],
+      "expected_files": 1,
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "id": "V28-MINT-BLUE-SHARK",
+      "category": "birds aquatic",
+      "commit": "5c3df955db1ab6e1068319a8d7f4ba308a5ab52b",
+      "verified_files": [
+        "Assets/International/V28-MINT-BLUE-SHARK.glb"
+      ],
+      "expected_files": 1,
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "id": "V29-MINT-BLACK-SKINNY-JEANS",
+      "category": "clothing",
+      "commit": "6525dabec74dd03302a3170683356965947f06ea",
+      "verified_files": [
+        "Assets/International/V29-MINT-BLACK-SKINNY-JEANS.glb"
+      ],
+      "expected_files": 1,
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "id": "V39-KENNEY-SPACE-KIT-TERRAIN",
+      "category": "environments",
+      "commit": "307dc2d1d439a794cae46147a3a38f103c72542e",
+      "verified_files": [
+        "Assets/International/V39-KENNEY-SPACE-KIT/V39-KENNEY-SPACE-KIT-TERRAIN.glb"
+      ],
+      "expected_files": 1,
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "id": "V24-MINT-PLAGUE-DOCTOR-CHARACTER",
+      "category": "historical humans",
+      "commit": "6fe35cf34ff1824448f44d70730cace2e3dfeb4e",
+      "verified_files": [
+        "Assets/International/plague-doctor-character.glb"
+      ],
+      "expected_files": 1,
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "id": "V37-KHR-CARBONFIBRE",
+      "category": "materials",
+      "commit": "50cc30f5bc4df3c0b37e9321ebda350b9e529e70",
+      "verified_files": [
+        "Assets/International/V37-KHR-CARBONFIBRE.glb"
+      ],
+      "expected_files": 1,
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "id": "V36-KHR-RIGGEDFIGURE",
+      "category": "modern humans",
+      "commit": "994f7dde52020edcd22595a190a5649e5e020d4a",
+      "verified_files": [
+        "Assets/International/V36-KHR-RIGGEDFIGURE.glb"
+      ],
+      "expected_files": 1,
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "id": "V41-KENNEY-FURNITURE-KIT-RUGRECTANGLE",
+      "category": "objects",
+      "commit": "557b971b01a8bcdd2607673912a91b945f45a96b",
+      "verified_files": [
+        "Assets/International/V41-KENNEY-FURNITURE-KIT/V41-KENNEY-FURNITURE-KIT-RUGRECTANGLE.glb"
+      ],
+      "expected_files": 1,
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "id": "V39-KENNEY-SPACE-KIT-MONORAIL_TRACKSTRAIGHT",
+      "category": "vehicles machinery",
+      "commit": "1c5d9d6cd0d329da56db1ae2aff497e5767463c6",
+      "verified_files": [
+        "Assets/International/V39-KENNEY-SPACE-KIT/V39-KENNEY-SPACE-KIT-MONORAIL_TRACKSTRAIGHT.glb"
+      ],
+      "expected_files": 1,
+      "status": "PASS",
+      "errors": []
+    }
+  ],
+  "existing_quality_measurement_coverage": 2450,
+  "fresh_original_parse_coverage": 1040,
+  "license_registry_consistent": 2450,
+  "full_technical_validation": "PENDING",
+  "connected_muse_runtime": "NOT_TESTED",
+  "noncounted_reference_records": 7,
+  "provisional_indian_records": 495,
+  "category_counts": {
+    "animals": 121,
+    "architecture": 440,
+    "birds aquatic": 127,
+    "clothing": 81,
+    "environments": 318,
+    "historical humans": 28,
+    "materials": 7,
+    "modern humans": 83,
+    "objects": 1040,
+    "vehicles machinery": 205
+  },
+  "json_schema_validation": {
+    "status": "PASS",
+    "records": 2450
+  },
+  "search_category_tests": [
+    {
+      "query": "Reindeer",
+      "category": "animals",
+      "expected_id": "V38-KENNEY-HOLIDAY-KIT-REINDEER",
+      "top_results": [
+        "V38-KENNEY-HOLIDAY-KIT-REINDEER"
+      ],
+      "status": "PASS"
+    },
+    {
+      "query": "Platform center",
+      "category": "architecture",
+      "expected_id": "V39-KENNEY-SPACE-KIT-PLATFORM_CENTER",
+      "top_results": [
+        "V39-KENNEY-SPACE-KIT-PLATFORM_CENTER",
+        "V38-KENNEY-PIRATE-KIT-PLATFORM-PLANKS",
+        "V38-KENNEY-PIRATE-KIT-STRUCTURE-PLATFORM-DOCK-SMALL"
+      ],
+      "status": "PASS"
+    },
+    {
+      "query": "Blue Shark",
+      "category": "birds aquatic",
+      "expected_id": "V28-MINT-BLUE-SHARK",
+      "top_results": [
+        "V28-MINT-BLUE-SHARK",
+        "V24-MINT-WHALE-SHARK",
+        "V24-MINT-BLUE-JAY"
+      ],
+      "status": "PASS"
+    },
+    {
+      "query": "Black Skinny Jeans",
+      "category": "clothing",
+      "expected_id": "V29-MINT-BLACK-SKINNY-JEANS",
+      "top_results": [
+        "V29-MINT-BLACK-SKINNY-JEANS",
+        "V24-MINT-BLACK-BOWLER-HAT",
+        "V24-MINT-BLACK-COMBAT-BOOTS"
+      ],
+      "status": "PASS"
+    },
+    {
+      "query": "Terrain",
+      "category": "environments",
+      "expected_id": "V39-KENNEY-SPACE-KIT-TERRAIN",
+      "top_results": [
+        "V39-KENNEY-SPACE-KIT-TERRAIN",
+        "V39-KENNEY-SPACE-KIT-TERRAIN_RAMP",
+        "V39-KENNEY-SPACE-KIT-TERRAIN_ROADCORNER"
+      ],
+      "status": "PASS"
+    },
+    {
+      "query": "Plague Doctor Character",
+      "category": "historical humans",
+      "expected_id": "V24-MINT-PLAGUE-DOCTOR-CHARACTER",
+      "top_results": [
+        "V24-MINT-PLAGUE-DOCTOR-CHARACTER",
+        "V24-MINT-MEDIEVAL-ARCHER-CHARACTER",
+        "V24-MINT-MEDIEVAL-KNIGHT-CHARACTER"
+      ],
+      "status": "PASS"
+    },
+    {
+      "query": "Carbon Fibre",
+      "category": "materials",
+      "expected_id": "V37-KHR-CARBONFIBRE",
+      "top_results": [
+        "V37-KHR-CARBONFIBRE"
+      ],
+      "status": "PASS"
+    },
+    {
+      "query": "Rigged Figure",
+      "category": "modern humans",
+      "expected_id": "V36-KHR-RIGGEDFIGURE",
+      "top_results": [
+        "V36-KHR-RIGGEDFIGURE",
+        "V21-MINT-INDIAN-WOMAN-IN-SAREE",
+        "V24-MINT-CHEF-IN-WHITE-UNIFORM"
+      ],
+      "status": "PASS"
+    },
+    {
+      "query": "Rug Rectangle",
+      "category": "objects",
+      "expected_id": "V41-KENNEY-FURNITURE-KIT-RUGRECTANGLE",
+      "top_results": [
+        "V41-KENNEY-FURNITURE-KIT-RUGRECTANGLE",
+        "V41-KENNEY-FOOD-KIT-PLATE-RECTANGLE",
+        "V38-KENNEY-FURNITURE-KIT-RUGDOORMAT"
+      ],
+      "status": "PASS"
+    },
+    {
+      "query": "Monorail track Straight",
+      "category": "vehicles machinery",
+      "expected_id": "V39-KENNEY-SPACE-KIT-MONORAIL_TRACKSTRAIGHT",
+      "top_results": [
+        "V39-KENNEY-SPACE-KIT-MONORAIL_TRACKSTRAIGHT",
+        "V39-KENNEY-SPACE-KIT-MONORAIL_TRACKCORNERLARGE",
+        "V39-KENNEY-SPACE-KIT-MONORAIL_TRACKSLOPE"
+      ],
+      "status": "PASS"
+    }
+  ],
+  "natural_language_query_examples": [
+    {
+      "query": "Traditional Tamil Nadu village house",
+      "results": [
+        {
+          "asset_id": "V20-MINT-INDIAN-VILLAGE-HOUSE",
+          "score": 46.0,
+          "matched_terms": 3,
+          "title": "Indian Village House",
+          "category": "architecture",
+          "region": "Indian",
+          "license": "CC0-1.0",
+          "format": "GLB",
+          "metadata_record": {
+            "path": "records/architecture/part-001.jsonl",
+            "line": 15
+          },
+          "selectable": false
+        },
+        {
+          "asset_id": "V20-MINT-TRADITIONAL-KERALA-HOUSE",
+          "score": 46.0,
+          "matched_terms": 3,
+          "title": "Traditional Kerala House",
+          "category": "architecture",
+          "region": "Indian",
+          "license": "CC0-1.0",
+          "format": "GLB",
+          "metadata_record": {
+            "path": "records/architecture/part-001.jsonl",
+            "line": 24
+          },
+          "selectable": false
+        },
+        {
+          "asset_id": "V20-MINT-KERALA-STYLE-HOUSE",
+          "score": 33.0,
+          "matched_terms": 3,
+          "title": "Kerala Style House",
+          "category": "architecture",
+          "region": "Indian",
+          "license": "CC0-1.0",
+          "format": "GLB",
+          "metadata_record": {
+            "path": "records/architecture/part-001.jsonl",
+            "line": 18
+          },
+          "selectable": false
+        }
+      ],
+      "status": "RANKED_CANDIDATES_NOT_SEMANTIC_OR_RUNTIME_APPROVAL"
+    },
+    {
+      "query": "Ancient Indian bronze statue",
+      "results": [
+        {
+          "asset_id": "V24-MINT-KAMAKURA-GREAT-BUDDHA-STATUE",
+          "score": 31.0,
+          "matched_terms": 2,
+          "title": "Kamakura Great Buddha Statue",
+          "category": "architecture",
+          "region": "International",
+          "license": "CC0-1.0",
+          "format": "GLB",
+          "metadata_record": {
+            "path": "records/architecture/part-001.jsonl",
+            "line": 70
+          },
+          "selectable": false
+        },
+        {
+          "asset_id": "V36-SK-C4377B0209764BE4A3BAA10969D6CD01",
+          "score": 30.0,
+          "matched_terms": 3,
+          "title": "Somaskanda 14th or 15th C CE",
+          "category": "objects",
+          "region": "Indian",
+          "license": "CC0-1.0",
+          "format": "GLB",
+          "metadata_record": {
+            "path": "records/objects/part-004.jsonl",
+            "line": 76
+          },
+          "selectable": false
+        },
+        {
+          "asset_id": "V21-MINT-GANESHA-IDOL-STATUE",
+          "score": 30.0,
+          "matched_terms": 2,
+          "title": "Ganesha Idol Statue",
+          "category": "architecture",
+          "region": "Indian",
+          "license": "CC0-1.0",
+          "format": "GLB",
+          "metadata_record": {
+            "path": "records/architecture/part-001.jsonl",
+            "line": 35
+          },
+          "selectable": false
+        }
+      ],
+      "status": "RANKED_CANDIDATES_NOT_SEMANTIC_OR_RUNTIME_APPROVAL"
+    },
+    {
+      "query": "Low-poly red sports car",
+      "results": [
+        {
+          "asset_id": "V38-KENNEY-HOLIDAY-KIT-CANDY-CANE-RED",
+          "score": 50.0,
+          "matched_terms": 3,
+          "title": "Candy cane red",
+          "category": "objects",
+          "region": "International",
+          "license": "CC0-1.0",
+          "format": "GLB",
+          "metadata_record": {
+            "path": "records/objects/part-005.jsonl",
+            "line": 9
+          },
+          "selectable": false
+        },
+        {
+          "asset_id": "V40-KENNEY-RACING-KIT-RACECARGREEN",
+          "score": 45.0,
+          "matched_terms": 3,
+          "title": "Race Car Green",
+          "category": "vehicles machinery",
+          "region": "International",
+          "license": "CC0-1.0",
+          "format": "GLB",
+          "metadata_record": {
+            "path": "records/vehicles-machinery/part-001.jsonl",
+            "line": 195
+          },
+          "selectable": false
+        },
+        {
+          "asset_id": "V38-KENNEY-NATURE-KIT-MUSHROOM_RED",
+          "score": 44.0,
+          "matched_terms": 3,
+          "title": "Mushroom red",
+          "category": "environments",
+          "region": "International",
+          "license": "CC0-1.0",
+          "format": "GLB",
+          "metadata_record": {
+            "path": "records/environments/part-001.jsonl",
+            "line": 141
+          },
+          "selectable": false
+        }
+      ],
+      "status": "RANKED_CANDIDATES_NOT_SEMANTIC_OR_RUNTIME_APPROVAL"
+    },
+    {
+      "query": "Wooden dining table",
+      "results": [
+        {
+          "asset_id": "V29-MINT-WOODEN-CONSOLE-TABLE",
+          "score": 47.33,
+          "matched_terms": 2,
+          "title": "Wooden Console Table",
+          "category": "objects",
+          "region": "International",
+          "license": "CC0-1.0",
+          "format": "GLB",
+          "metadata_record": {
+            "path": "records/objects/part-003.jsonl",
+            "line": 126
+          },
+          "selectable": false
+        },
+        {
+          "asset_id": "V21-MINT-BAR-HEIGHT-PUB-TABLE",
+          "score": 34.33,
+          "matched_terms": 2,
+          "title": "Bar Height Pub Table",
+          "category": "objects",
+          "region": "International",
+          "license": "CC0-1.0",
+          "format": "GLB",
+          "metadata_record": {
+            "path": "records/objects/part-001.jsonl",
+            "line": 17
+          },
+          "selectable": false
+        },
+        {
+          "asset_id": "V24-MINT-WOODEN-SAILING-GALLEON",
+          "score": 24.67,
+          "matched_terms": 1,
+          "title": "Wooden Sailing Galleon",
+          "category": "vehicles machinery",
+          "region": "International",
+          "license": "CC0-1.0",
+          "format": "GLB",
+          "metadata_record": {
+            "path": "records/vehicles-machinery/part-001.jsonl",
+            "line": 48
+          },
+          "selectable": false
+        }
+      ],
+      "status": "RANKED_CANDIDATES_NOT_SEMANTIC_OR_RUNTIME_APPROVAL"
+    },
+    {
+      "query": "Animated walking human character",
+      "results": [
+        {
+          "asset_id": "V21-MINT-HINDU-PRIEST-CHARACTER",
+          "score": 22.0,
+          "matched_terms": 1,
+          "title": "Hindu Priest Character",
+          "category": "modern humans",
+          "region": "Indian",
+          "license": "CC0-1.0",
+          "format": "GLB",
+          "metadata_record": {
+            "path": "records/modern-humans/part-001.jsonl",
+            "line": 21
+          },
+          "selectable": false
+        },
+        {
+          "asset_id": "V26-MINT-CRICKET-BATSMAN-CHARACTER",
+          "score": 22.0,
+          "matched_terms": 1,
+          "title": "Cricket Batsman Character",
+          "category": "modern humans",
+          "region": "Indian",
+          "license": "CC0-1.0",
+          "format": "GLB",
+          "metadata_record": {
+            "path": "records/modern-humans/part-001.jsonl",
+            "line": 54
+          },
+          "selectable": false
+        },
+        {
+          "asset_id": "V26-MINT-CRICKET-BOWLER-CHARACTER",
+          "score": 22.0,
+          "matched_terms": 1,
+          "title": "Cricket Bowler Character",
+          "category": "modern humans",
+          "region": "Indian",
+          "license": "CC0-1.0",
+          "format": "GLB",
+          "metadata_record": {
+            "path": "records/modern-humans/part-001.jsonl",
+            "line": 56
+          },
+          "selectable": false
+        }
+      ],
+      "status": "RANKED_CANDIDATES_NOT_SEMANTIC_OR_RUNTIME_APPROVAL"
+    },
+    {
+      "query": "Medieval stone temple",
+      "results": [
+        {
+          "asset_id": "V20-MINT-HAMPI-STONE-CHARIOT",
+          "score": 34.33,
+          "matched_terms": 2,
+          "title": "Hampi Stone Chariot",
+          "category": "architecture",
+          "region": "Indian",
+          "license": "CC0-1.0",
+          "format": "GLB",
+          "metadata_record": {
+            "path": "records/architecture/part-001.jsonl",
+            "line": 6
+          },
+          "selectable": false
+        },
+        {
+          "asset_id": "V20-MINT-KEDARNATH-TEMPLE",
+          "score": 34.33,
+          "matched_terms": 2,
+          "title": "Kedarnath Temple",
+          "category": "architecture",
+          "region": "Indian",
+          "license": "CC0-1.0",
+          "format": "GLB",
+          "metadata_record": {
+            "path": "records/architecture/part-001.jsonl",
+            "line": 17
+          },
+          "selectable": false
+        },
+        {
+          "asset_id": "V20-MINT-KONARK-SUN-TEMPLE",
+          "score": 34.33,
+          "matched_terms": 2,
+          "title": "Konark Sun Temple",
+          "category": "architecture",
+          "region": "Indian",
+          "license": "CC0-1.0",
+          "format": "GLB",
+          "metadata_record": {
+            "path": "records/architecture/part-001.jsonl",
+            "line": 19
+          },
+          "selectable": false
+        }
+      ],
+      "status": "RANKED_CANDIDATES_NOT_SEMANTIC_OR_RUNTIME_APPROVAL"
+    },
+    {
+      "query": "Tropical forest environment",
+      "results": [
+        {
+          "asset_id": "V40-KENNEY-HEXAGON-KIT-GRASS-FOREST",
+          "score": 30.33,
+          "matched_terms": 2,
+          "title": "Grass forest",
+          "category": "environments",
+          "region": "International",
+          "license": "CC0-1.0",
+          "format": "GLB",
+          "metadata_record": {
+            "path": "records/environments/part-002.jsonl",
+            "line": 25
+          },
+          "selectable": false
+        },
+        {
+          "asset_id": "V24-MINT-TROPICAL-COCONUT-PALM",
+          "score": 27.33,
+          "matched_terms": 2,
+          "title": "Tropical Coconut Palm",
+          "category": "environments",
+          "region": "Indian",
+          "license": "CC0-1.0",
+          "format": "GLB",
+          "metadata_record": {
+            "path": "records/environments/part-001.jsonl",
+            "line": 32
+          },
+          "selectable": false
+        },
+        {
+          "asset_id": "V24-MINT-HIBISCUS-FLOWER",
+          "score": 19.33,
+          "matched_terms": 2,
+          "title": "Hibiscus Flower",
+          "category": "environments",
+          "region": "Indian",
+          "license": "CC0-1.0",
+          "format": "GLB",
+          "metadata_record": {
+            "path": "records/environments/part-001.jsonl",
+            "line": 31
+          },
+          "selectable": false
+        }
+      ],
+      "status": "RANKED_CANDIDATES_NOT_SEMANTIC_OR_RUNTIME_APPROVAL"
+    },
+    {
+      "query": "Indian traditional clothing",
+      "results": [
+        {
+          "asset_id": "V21-MINT-INDIAN-WEDDING-COUPLE",
+          "score": 44.0,
+          "matched_terms": 3,
+          "title": "Indian Wedding Couple",
+          "category": "modern humans",
+          "region": "Indian",
+          "license": "CC0-1.0",
+          "format": "GLB",
+          "metadata_record": {
+            "path": "records/modern-humans/part-001.jsonl",
+            "line": 32
+          },
+          "selectable": false
+        },
+        {
+          "asset_id": "V20-MINT-TRADITIONAL-KERALA-HOUSE",
+          "score": 36.33,
+          "matched_terms": 2,
+          "title": "Traditional Kerala House",
+          "category": "architecture",
+          "region": "Indian",
+          "license": "CC0-1.0",
+          "format": "GLB",
+          "metadata_record": {
+            "path": "records/architecture/part-001.jsonl",
+            "line": 24
+          },
+          "selectable": false
+        },
+        {
+          "asset_id": "V20-MINT-INDIAN-ANARKALI-DRESS",
+          "score": 35.33,
+          "matched_terms": 2,
+          "title": "Indian Anarkali Dress",
+          "category": "clothing",
+          "region": "Indian",
+          "license": "CC0-1.0",
+          "format": "GLB",
+          "metadata_record": {
+            "path": "records/clothing/part-001.jsonl",
+            "line": 1
+          },
+          "selectable": false
+        }
+      ],
+      "status": "RANKED_CANDIDATES_NOT_SEMANTIC_OR_RUNTIME_APPROVAL"
+    }
+  ],
+  "search_category_pass_count": 10
+}
