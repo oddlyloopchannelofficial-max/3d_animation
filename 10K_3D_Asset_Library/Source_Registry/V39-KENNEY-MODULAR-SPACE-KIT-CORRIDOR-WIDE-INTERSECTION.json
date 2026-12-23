@@ -1,0 +1,73 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "corridor-wide-intersection — Kenney, CC0-1.0 (https://creativecommons.org/publicdomain/zero/1.0/).\nOriginal creator pack: https://kenney.nl/assets/modular-space-kit\nUnchanged original GLB from https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/modular-space-kit/Models/GLB%20format/corridor-wide-intersection.glb\nLossless gzip package. Shared original texture Textures/colormap.png: V39-KENNEY-MODULAR-SPACE-KIT-COLORMAP.png.gz.part000. Attribution optional.\n",
+  "context": "International CC0 Kenney low-poly kit; creator license bundled in mirrored pack; no Indian provenance.",
+  "model_type": "GLB mesh",
+  "description": "corridor wide intersection — Kenney modular space kit low-poly model.",
+  "file_format": "GLB",
+  "regional_reference": "https://kenney.nl/assets/modular-space-kit",
+  "sha256": "61867258442de764a66f4af3a6d038284a321f05523de477b0d507bdd77fa513",
+  "files": [
+    {
+      "path": "Assets/International/V39-KENNEY-MODULAR-SPACE-KIT/V39-KENNEY-MODULAR-SPACE-KIT-CORRIDOR-WIDE-INTERSECTION.glb",
+      "bytes": 26808,
+      "sha256": "61867258442de764a66f4af3a6d038284a321f05523de477b0d507bdd77fa513",
+      "package": {
+        "path": "Delivery/V32/V39-KENNEY-MODULAR-SPACE-KIT-CORRIDOR-WIDE-INTERSECTION.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "42614ffab6c8d959851c7d362557358e6f37d4f7a253375166711f6518de25ad",
+        "bytes": 3894,
+        "parts": [
+          {
+            "path": "Delivery/V32/V39-KENNEY-MODULAR-SPACE-KIT-CORRIDOR-WIDE-INTERSECTION.glb.gz.part000",
+            "git_blob": "88ef73cecafaf6f687ee9f62dbb0f988f4ba439d",
+            "bytes": 3894,
+            "sha256": "42614ffab6c8d959851c7d362557358e6f37d4f7a253375166711f6518de25ad",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/88ef73cecafaf6f687ee9f62dbb0f988f4ba439d"
+          }
+        ]
+      }
+    },
+    {
+      "path": "Assets/International/V39-KENNEY-MODULAR-SPACE-KIT/Textures/colormap.png",
+      "bytes": 33547,
+      "sha256": "5aa7d186416e85310d99308c8e5510ededda181f3354ba9f4887cd56273f2b1e",
+      "package": {
+        "path": "Delivery/V32/V39-KENNEY-MODULAR-SPACE-KIT-COLORMAP.png.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "77a7e7783df07c08a9bfd734169020a555a0071953441f9377fd5da55d561e64",
+        "bytes": 32787,
+        "parts": [
+          {
+            "path": "Delivery/V32/V39-KENNEY-MODULAR-SPACE-KIT-COLORMAP.png.gz.part000",
+            "git_blob": "608a8fe8d66b91c6ddc90c1b748a66bbb460e73e",
+            "bytes": 32787,
+            "sha256": "77a7e7783df07c08a9bfd734169020a555a0071953441f9377fd5da55d561e64",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/608a8fe8d66b91c6ddc90c1b748a66bbb460e73e"
+          }
+        ]
+      },
+      "role": "shared_texture_dependency"
+    }
+  ],
+  "category": "architecture",
+  "batch": 105,
+  "asset_id": "V39-KENNEY-MODULAR-SPACE-KIT-CORRIDOR-WIDE-INTERSECTION",
+  "asset_name": "corridor-wide-intersection",
+  "classification": "International",
+  "original_source_url": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/modular-space-kit/Models/GLB%20format/corridor-wide-intersection.glb",
+  "original_creator": "Kenney",
+  "license_evidence": "https://github.com/OmniTender-Systems/game-3d-assets/blob/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/modular-space-kit/License.txt",
+  "primary_repository_path": "Assets/International/V39-KENNEY-MODULAR-SPACE-KIT/V39-KENNEY-MODULAR-SPACE-KIT-CORRIDOR-WIDE-INTERSECTION.glb",
+  "repository": "muse-3d-architecture",
+  "revision": "6d54920ea551bfc7e9c0da053eb6a4c83131a3cb",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V39-KENNEY-MODULAR-SPACE-KIT-CORRIDOR-WIDE-INTERSECTION",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": "b8984ce96e222b5d5ba5a7a17b9a5faa3be38995",
+  "source_git_blob": "586351d7559c257b88d2ff0201b5fef96199c702",
+  "source_pack_license": "Licenses/V39-KENNEY-MODULAR-SPACE-KIT.source.LICENSE.txt"
+}

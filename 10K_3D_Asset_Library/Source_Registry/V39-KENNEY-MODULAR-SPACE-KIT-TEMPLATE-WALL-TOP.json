@@ -1,0 +1,73 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "template-wall-top — Kenney, CC0-1.0 (https://creativecommons.org/publicdomain/zero/1.0/).\nOriginal creator pack: https://kenney.nl/assets/modular-space-kit\nUnchanged original GLB from https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/modular-space-kit/Models/GLB%20format/template-wall-top.glb\nLossless gzip package. Shared original texture Textures/colormap.png: V39-KENNEY-MODULAR-SPACE-KIT-COLORMAP.png.gz.part000. Attribution optional.\n",
+  "context": "International CC0 Kenney low-poly kit; creator license bundled in mirrored pack; no Indian provenance.",
+  "model_type": "GLB mesh",
+  "description": "template wall top — Kenney modular space kit low-poly model.",
+  "file_format": "GLB",
+  "regional_reference": "https://kenney.nl/assets/modular-space-kit",
+  "sha256": "06ec7991181f1068c45abd1c6be69fd372dfc3137727dcc363a9f85fc655d58e",
+  "files": [
+    {
+      "path": "Assets/International/V39-KENNEY-MODULAR-SPACE-KIT/V39-KENNEY-MODULAR-SPACE-KIT-TEMPLATE-WALL-TOP.glb",
+      "bytes": 31684,
+      "sha256": "06ec7991181f1068c45abd1c6be69fd372dfc3137727dcc363a9f85fc655d58e",
+      "package": {
+        "path": "Delivery/V32/V39-KENNEY-MODULAR-SPACE-KIT-TEMPLATE-WALL-TOP.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "4621866cf33735d831e27efea9363b5d265b3fa0f75d581c4cdc8b3161cb8e44",
+        "bytes": 4882,
+        "parts": [
+          {
+            "path": "Delivery/V32/V39-KENNEY-MODULAR-SPACE-KIT-TEMPLATE-WALL-TOP.glb.gz.part000",
+            "git_blob": "98b3184d68c24579992e7233bbc2100890ba47fe",
+            "bytes": 4882,
+            "sha256": "4621866cf33735d831e27efea9363b5d265b3fa0f75d581c4cdc8b3161cb8e44",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/98b3184d68c24579992e7233bbc2100890ba47fe"
+          }
+        ]
+      }
+    },
+    {
+      "path": "Assets/International/V39-KENNEY-MODULAR-SPACE-KIT/Textures/colormap.png",
+      "bytes": 33547,
+      "sha256": "5aa7d186416e85310d99308c8e5510ededda181f3354ba9f4887cd56273f2b1e",
+      "package": {
+        "path": "Delivery/V32/V39-KENNEY-MODULAR-SPACE-KIT-COLORMAP.png.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "77a7e7783df07c08a9bfd734169020a555a0071953441f9377fd5da55d561e64",
+        "bytes": 32787,
+        "parts": [
+          {
+            "path": "Delivery/V32/V39-KENNEY-MODULAR-SPACE-KIT-COLORMAP.png.gz.part000",
+            "git_blob": "608a8fe8d66b91c6ddc90c1b748a66bbb460e73e",
+            "bytes": 32787,
+            "sha256": "77a7e7783df07c08a9bfd734169020a555a0071953441f9377fd5da55d561e64",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/608a8fe8d66b91c6ddc90c1b748a66bbb460e73e"
+          }
+        ]
+      },
+      "role": "shared_texture_dependency"
+    }
+  ],
+  "category": "architecture",
+  "batch": 105,
+  "asset_id": "V39-KENNEY-MODULAR-SPACE-KIT-TEMPLATE-WALL-TOP",
+  "asset_name": "template-wall-top",
+  "classification": "International",
+  "original_source_url": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/modular-space-kit/Models/GLB%20format/template-wall-top.glb",
+  "original_creator": "Kenney",
+  "license_evidence": "https://github.com/OmniTender-Systems/game-3d-assets/blob/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/modular-space-kit/License.txt",
+  "primary_repository_path": "Assets/International/V39-KENNEY-MODULAR-SPACE-KIT/V39-KENNEY-MODULAR-SPACE-KIT-TEMPLATE-WALL-TOP.glb",
+  "repository": "muse-3d-architecture",
+  "revision": "6d54920ea551bfc7e9c0da053eb6a4c83131a3cb",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V39-KENNEY-MODULAR-SPACE-KIT-TEMPLATE-WALL-TOP",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": "b8984ce96e222b5d5ba5a7a17b9a5faa3be38995",
+  "source_git_blob": "e66e45b577e1b201caec0ed2d2f790c01b1dba81",
+  "source_pack_license": "Licenses/V39-KENNEY-MODULAR-SPACE-KIT.source.LICENSE.txt"
+}

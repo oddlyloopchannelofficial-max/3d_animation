@@ -1,0 +1,73 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "corridor-wide-corner — Kenney, CC0-1.0 (https://creativecommons.org/publicdomain/zero/1.0/).\nOriginal creator pack: https://kenney.nl/assets/modular-space-kit\nUnchanged original GLB from https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/modular-space-kit/Models/GLB%20format/corridor-wide-corner.glb\nLossless gzip package. Shared original texture Textures/colormap.png: V39-KENNEY-MODULAR-SPACE-KIT-COLORMAP.png.gz.part000. Attribution optional.\n",
+  "context": "International CC0 Kenney low-poly kit; creator license bundled in mirrored pack; no Indian provenance.",
+  "model_type": "GLB mesh",
+  "description": "corridor wide corner — Kenney modular space kit low-poly model.",
+  "file_format": "GLB",
+  "regional_reference": "https://kenney.nl/assets/modular-space-kit",
+  "sha256": "9691e1c3d2af8ec1bde1a17504a24fe61758a6efd2c453a74fae7a35403742b9",
+  "files": [
+    {
+      "path": "Assets/International/V39-KENNEY-MODULAR-SPACE-KIT/V39-KENNEY-MODULAR-SPACE-KIT-CORRIDOR-WIDE-CORNER.glb",
+      "bytes": 174800,
+      "sha256": "9691e1c3d2af8ec1bde1a17504a24fe61758a6efd2c453a74fae7a35403742b9",
+      "package": {
+        "path": "Delivery/V32/V39-KENNEY-MODULAR-SPACE-KIT-CORRIDOR-WIDE-CORNER.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "682903718d7ba5dab8685659ba3885c2f4f0421f4f330cc9f60f04bc1f73643e",
+        "bytes": 24635,
+        "parts": [
+          {
+            "path": "Delivery/V32/V39-KENNEY-MODULAR-SPACE-KIT-CORRIDOR-WIDE-CORNER.glb.gz.part000",
+            "git_blob": "c6b09f57e0582756c4657baad940e067af77c7e7",
+            "bytes": 24635,
+            "sha256": "682903718d7ba5dab8685659ba3885c2f4f0421f4f330cc9f60f04bc1f73643e",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/c6b09f57e0582756c4657baad940e067af77c7e7"
+          }
+        ]
+      }
+    },
+    {
+      "path": "Assets/International/V39-KENNEY-MODULAR-SPACE-KIT/Textures/colormap.png",
+      "bytes": 33547,
+      "sha256": "5aa7d186416e85310d99308c8e5510ededda181f3354ba9f4887cd56273f2b1e",
+      "package": {
+        "path": "Delivery/V32/V39-KENNEY-MODULAR-SPACE-KIT-COLORMAP.png.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "77a7e7783df07c08a9bfd734169020a555a0071953441f9377fd5da55d561e64",
+        "bytes": 32787,
+        "parts": [
+          {
+            "path": "Delivery/V32/V39-KENNEY-MODULAR-SPACE-KIT-COLORMAP.png.gz.part000",
+            "git_blob": "608a8fe8d66b91c6ddc90c1b748a66bbb460e73e",
+            "bytes": 32787,
+            "sha256": "77a7e7783df07c08a9bfd734169020a555a0071953441f9377fd5da55d561e64",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/608a8fe8d66b91c6ddc90c1b748a66bbb460e73e"
+          }
+        ]
+      },
+      "role": "shared_texture_dependency"
+    }
+  ],
+  "category": "architecture",
+  "batch": 105,
+  "asset_id": "V39-KENNEY-MODULAR-SPACE-KIT-CORRIDOR-WIDE-CORNER",
+  "asset_name": "corridor-wide-corner",
+  "classification": "International",
+  "original_source_url": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/modular-space-kit/Models/GLB%20format/corridor-wide-corner.glb",
+  "original_creator": "Kenney",
+  "license_evidence": "https://github.com/OmniTender-Systems/game-3d-assets/blob/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/modular-space-kit/License.txt",
+  "primary_repository_path": "Assets/International/V39-KENNEY-MODULAR-SPACE-KIT/V39-KENNEY-MODULAR-SPACE-KIT-CORRIDOR-WIDE-CORNER.glb",
+  "repository": "muse-3d-architecture",
+  "revision": "6d54920ea551bfc7e9c0da053eb6a4c83131a3cb",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V39-KENNEY-MODULAR-SPACE-KIT-CORRIDOR-WIDE-CORNER",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": "b8984ce96e222b5d5ba5a7a17b9a5faa3be38995",
+  "source_git_blob": "20339568cdabd4a3d83014a4dd2e7017c90f0b79",
+  "source_pack_license": "Licenses/V39-KENNEY-MODULAR-SPACE-KIT.source.LICENSE.txt"
+}

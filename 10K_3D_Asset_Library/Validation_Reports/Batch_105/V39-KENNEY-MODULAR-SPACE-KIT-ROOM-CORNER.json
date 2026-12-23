@@ -1,0 +1,37 @@
+{
+  "sha256": "713ce4656c6f87045e70b987f3c4030bbef8ef5bd73dc72f75f2e98c87b202dd",
+  "bytes": 537432,
+  "vertices": 10378,
+  "faces": 6234,
+  "small_faces": 42,
+  "geometry": "6a58eeefc7a4a7f657b6c13fd32ea488e55e577ee89f09c765c1770fc5a5bbf7",
+  "finite_vertices": true,
+  "images": [
+    {
+      "name": "colormap",
+      "loaded": true,
+      "size": [
+        512,
+        512
+      ],
+      "packed": true
+    }
+  ],
+  "exact_duplicate_matches": [],
+  "normalized_geometry_matches": [],
+  "bounds": [
+    12.000000476837158,
+    12.000000953674316,
+    4.250000000000017
+  ],
+  "blender": "4.3.2",
+  "basic_status": "PASS_MINIMUM_INTEGRITY",
+  "full_validation": "PENDING",
+  "production_approval": "PENDING",
+  "muse_runtime_compatibility": "PENDING",
+  "visual_review": "PENDING",
+  "topology_status": "PENDING",
+  "scale_status": "PENDING",
+  "remote_verification": "Pinned gzip part retrieved independently, compressed SHA-256 matched, decompressed original matched original bytes and SHA-256.",
+  "legacy_check": "Original SHA-256 and available current normalized geometry fingerprint index checked; source name from distinct named original pack file."
+}

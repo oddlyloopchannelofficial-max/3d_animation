@@ -1,0 +1,73 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "template-wall-stairs — Kenney, CC0-1.0 (https://creativecommons.org/publicdomain/zero/1.0/).\nOriginal creator pack: https://kenney.nl/assets/modular-space-kit\nUnchanged original GLB from https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/modular-space-kit/Models/GLB%20format/template-wall-stairs.glb\nLossless gzip package. Shared original texture Textures/colormap.png: V39-KENNEY-MODULAR-SPACE-KIT-COLORMAP.png.gz.part000. Attribution optional.\n",
+  "context": "International CC0 Kenney low-poly kit; creator license bundled in mirrored pack; no Indian provenance.",
+  "model_type": "GLB mesh",
+  "description": "template wall stairs — Kenney modular space kit low-poly model.",
+  "file_format": "GLB",
+  "regional_reference": "https://kenney.nl/assets/modular-space-kit",
+  "sha256": "a7d12c0d8f1d852045f95893615470f04108ae66b6df114df029c89c50b07335",
+  "files": [
+    {
+      "path": "Assets/International/V39-KENNEY-MODULAR-SPACE-KIT/V39-KENNEY-MODULAR-SPACE-KIT-TEMPLATE-WALL-STAIRS.glb",
+      "bytes": 22560,
+      "sha256": "a7d12c0d8f1d852045f95893615470f04108ae66b6df114df029c89c50b07335",
+      "package": {
+        "path": "Delivery/V32/V39-KENNEY-MODULAR-SPACE-KIT-TEMPLATE-WALL-STAIRS.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "466109628054dfd4cdb7f0ee6c1133db8b5f434d8f01b1d5fc158eb9fd30a0ec",
+        "bytes": 3732,
+        "parts": [
+          {
+            "path": "Delivery/V32/V39-KENNEY-MODULAR-SPACE-KIT-TEMPLATE-WALL-STAIRS.glb.gz.part000",
+            "git_blob": "b7a799fa563fe9515cb079120f3a4bbb2cd46f33",
+            "bytes": 3732,
+            "sha256": "466109628054dfd4cdb7f0ee6c1133db8b5f434d8f01b1d5fc158eb9fd30a0ec",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/b7a799fa563fe9515cb079120f3a4bbb2cd46f33"
+          }
+        ]
+      }
+    },
+    {
+      "path": "Assets/International/V39-KENNEY-MODULAR-SPACE-KIT/Textures/colormap.png",
+      "bytes": 33547,
+      "sha256": "5aa7d186416e85310d99308c8e5510ededda181f3354ba9f4887cd56273f2b1e",
+      "package": {
+        "path": "Delivery/V32/V39-KENNEY-MODULAR-SPACE-KIT-COLORMAP.png.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "77a7e7783df07c08a9bfd734169020a555a0071953441f9377fd5da55d561e64",
+        "bytes": 32787,
+        "parts": [
+          {
+            "path": "Delivery/V32/V39-KENNEY-MODULAR-SPACE-KIT-COLORMAP.png.gz.part000",
+            "git_blob": "608a8fe8d66b91c6ddc90c1b748a66bbb460e73e",
+            "bytes": 32787,
+            "sha256": "77a7e7783df07c08a9bfd734169020a555a0071953441f9377fd5da55d561e64",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/608a8fe8d66b91c6ddc90c1b748a66bbb460e73e"
+          }
+        ]
+      },
+      "role": "shared_texture_dependency"
+    }
+  ],
+  "category": "architecture",
+  "batch": 105,
+  "asset_id": "V39-KENNEY-MODULAR-SPACE-KIT-TEMPLATE-WALL-STAIRS",
+  "asset_name": "template-wall-stairs",
+  "classification": "International",
+  "original_source_url": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/modular-space-kit/Models/GLB%20format/template-wall-stairs.glb",
+  "original_creator": "Kenney",
+  "license_evidence": "https://github.com/OmniTender-Systems/game-3d-assets/blob/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/modular-space-kit/License.txt",
+  "primary_repository_path": "Assets/International/V39-KENNEY-MODULAR-SPACE-KIT/V39-KENNEY-MODULAR-SPACE-KIT-TEMPLATE-WALL-STAIRS.glb",
+  "repository": "muse-3d-architecture",
+  "revision": "6d54920ea551bfc7e9c0da053eb6a4c83131a3cb",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V39-KENNEY-MODULAR-SPACE-KIT-TEMPLATE-WALL-STAIRS",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": "b8984ce96e222b5d5ba5a7a17b9a5faa3be38995",
+  "source_git_blob": "8d0fa5b326db9cf372f8b107c8ca7423ada04f03",
+  "source_pack_license": "Licenses/V39-KENNEY-MODULAR-SPACE-KIT.source.LICENSE.txt"
+}

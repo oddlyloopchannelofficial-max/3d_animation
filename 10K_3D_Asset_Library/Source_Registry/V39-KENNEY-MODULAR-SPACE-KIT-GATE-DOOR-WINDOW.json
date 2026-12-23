@@ -1,0 +1,73 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "gate-door-window — Kenney, CC0-1.0 (https://creativecommons.org/publicdomain/zero/1.0/).\nOriginal creator pack: https://kenney.nl/assets/modular-space-kit\nUnchanged original GLB from https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/modular-space-kit/Models/GLB%20format/gate-door-window.glb\nLossless gzip package. Shared original texture Textures/colormap.png: V39-KENNEY-MODULAR-SPACE-KIT-COLORMAP.png.gz.part000. Attribution optional.\n",
+  "context": "International CC0 Kenney low-poly kit; creator license bundled in mirrored pack; no Indian provenance.",
+  "model_type": "GLB mesh",
+  "description": "gate door window — Kenney modular space kit low-poly model.",
+  "file_format": "GLB",
+  "regional_reference": "https://kenney.nl/assets/modular-space-kit",
+  "sha256": "3b881f23ef96ba51fd63b5f32ea095b8e26917b21f9b3908163b00234dc324fe",
+  "files": [
+    {
+      "path": "Assets/International/V39-KENNEY-MODULAR-SPACE-KIT/V39-KENNEY-MODULAR-SPACE-KIT-GATE-DOOR-WINDOW.glb",
+      "bytes": 147544,
+      "sha256": "3b881f23ef96ba51fd63b5f32ea095b8e26917b21f9b3908163b00234dc324fe",
+      "package": {
+        "path": "Delivery/V32/V39-KENNEY-MODULAR-SPACE-KIT-GATE-DOOR-WINDOW.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "76fc3660c7d948b329fe3c44dd0e4d5fdf641c7d6fd6218e72dbf4d7b3283af5",
+        "bytes": 18889,
+        "parts": [
+          {
+            "path": "Delivery/V32/V39-KENNEY-MODULAR-SPACE-KIT-GATE-DOOR-WINDOW.glb.gz.part000",
+            "git_blob": "88b6b07f903010b94c49a744d7b24e23ac9285e6",
+            "bytes": 18889,
+            "sha256": "76fc3660c7d948b329fe3c44dd0e4d5fdf641c7d6fd6218e72dbf4d7b3283af5",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/88b6b07f903010b94c49a744d7b24e23ac9285e6"
+          }
+        ]
+      }
+    },
+    {
+      "path": "Assets/International/V39-KENNEY-MODULAR-SPACE-KIT/Textures/colormap.png",
+      "bytes": 33547,
+      "sha256": "5aa7d186416e85310d99308c8e5510ededda181f3354ba9f4887cd56273f2b1e",
+      "package": {
+        "path": "Delivery/V32/V39-KENNEY-MODULAR-SPACE-KIT-COLORMAP.png.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "77a7e7783df07c08a9bfd734169020a555a0071953441f9377fd5da55d561e64",
+        "bytes": 32787,
+        "parts": [
+          {
+            "path": "Delivery/V32/V39-KENNEY-MODULAR-SPACE-KIT-COLORMAP.png.gz.part000",
+            "git_blob": "608a8fe8d66b91c6ddc90c1b748a66bbb460e73e",
+            "bytes": 32787,
+            "sha256": "77a7e7783df07c08a9bfd734169020a555a0071953441f9377fd5da55d561e64",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/608a8fe8d66b91c6ddc90c1b748a66bbb460e73e"
+          }
+        ]
+      },
+      "role": "shared_texture_dependency"
+    }
+  ],
+  "category": "architecture",
+  "batch": 105,
+  "asset_id": "V39-KENNEY-MODULAR-SPACE-KIT-GATE-DOOR-WINDOW",
+  "asset_name": "gate-door-window",
+  "classification": "International",
+  "original_source_url": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/modular-space-kit/Models/GLB%20format/gate-door-window.glb",
+  "original_creator": "Kenney",
+  "license_evidence": "https://github.com/OmniTender-Systems/game-3d-assets/blob/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/modular-space-kit/License.txt",
+  "primary_repository_path": "Assets/International/V39-KENNEY-MODULAR-SPACE-KIT/V39-KENNEY-MODULAR-SPACE-KIT-GATE-DOOR-WINDOW.glb",
+  "repository": "muse-3d-architecture",
+  "revision": "6d54920ea551bfc7e9c0da053eb6a4c83131a3cb",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V39-KENNEY-MODULAR-SPACE-KIT-GATE-DOOR-WINDOW",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": "b8984ce96e222b5d5ba5a7a17b9a5faa3be38995",
+  "source_git_blob": "59c978337dc20fb8a180c7a9c06396021b521027",
+  "source_pack_license": "Licenses/V39-KENNEY-MODULAR-SPACE-KIT.source.LICENSE.txt"
+}

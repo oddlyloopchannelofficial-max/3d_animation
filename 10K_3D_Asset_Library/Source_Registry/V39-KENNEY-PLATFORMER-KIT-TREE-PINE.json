@@ -1,0 +1,73 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "tree-pine — Kenney, CC0-1.0 (https://creativecommons.org/publicdomain/zero/1.0/).\nOriginal creator pack: https://kenney.nl/assets/platformer-kit\nUnchanged original GLB from https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/platformer-kit/Models/GLB%20format/tree-pine.glb\nLossless gzip package. Shared original texture Textures/colormap.png: V39-KENNEY-PLATFORMER-KIT-COLORMAP.png.gz.part000. Attribution optional.\n",
+  "context": "International CC0 Kenney low-poly kit; creator license bundled in mirrored pack; no Indian provenance.",
+  "model_type": "GLB mesh",
+  "description": "tree pine — Kenney platformer kit low-poly model.",
+  "file_format": "GLB",
+  "regional_reference": "https://kenney.nl/assets/platformer-kit",
+  "sha256": "520ddf910ae7904871fc906169d5e76364d5ff643a92cb983563c1a24d995ebb",
+  "files": [
+    {
+      "path": "Assets/International/V39-KENNEY-PLATFORMER-KIT/V39-KENNEY-PLATFORMER-KIT-TREE-PINE.glb",
+      "bytes": 22396,
+      "sha256": "520ddf910ae7904871fc906169d5e76364d5ff643a92cb983563c1a24d995ebb",
+      "package": {
+        "path": "Delivery/V32/V39-KENNEY-PLATFORMER-KIT-TREE-PINE.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "2d835d592bdb4bb220909c24cbee88e48341f78bdbf405ac70fa3cb9b97fae2d",
+        "bytes": 6301,
+        "parts": [
+          {
+            "path": "Delivery/V32/V39-KENNEY-PLATFORMER-KIT-TREE-PINE.glb.gz.part000",
+            "git_blob": "bb18c4ab924b316b6ad8b59f732ada3cf84f316b",
+            "bytes": 6301,
+            "sha256": "2d835d592bdb4bb220909c24cbee88e48341f78bdbf405ac70fa3cb9b97fae2d",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-environments/git/blobs/bb18c4ab924b316b6ad8b59f732ada3cf84f316b"
+          }
+        ]
+      }
+    },
+    {
+      "path": "Assets/International/V39-KENNEY-PLATFORMER-KIT/Textures/colormap.png",
+      "bytes": 11140,
+      "sha256": "439dfcac935cfd75dc16f28333a4c8284fffcc4b24f857c61cfb4c8a964a15bd",
+      "package": {
+        "path": "Delivery/V32/V39-KENNEY-PLATFORMER-KIT-COLORMAP.png.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "0bebbd1dd2ad44dd402de0f55cd26f2ac314b6ffeb534d1cba179554a7837023",
+        "bytes": 8915,
+        "parts": [
+          {
+            "path": "Delivery/V32/V39-KENNEY-PLATFORMER-KIT-COLORMAP.png.gz.part000",
+            "git_blob": "1d955f7a35ab74775a877544646f3985c9dacfea",
+            "bytes": 8915,
+            "sha256": "0bebbd1dd2ad44dd402de0f55cd26f2ac314b6ffeb534d1cba179554a7837023",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-environments/git/blobs/1d955f7a35ab74775a877544646f3985c9dacfea"
+          }
+        ]
+      },
+      "role": "shared_texture_dependency"
+    }
+  ],
+  "category": "environments",
+  "batch": 105,
+  "asset_id": "V39-KENNEY-PLATFORMER-KIT-TREE-PINE",
+  "asset_name": "tree-pine",
+  "classification": "International",
+  "original_source_url": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/platformer-kit/Models/GLB%20format/tree-pine.glb",
+  "original_creator": "Kenney",
+  "license_evidence": "https://github.com/OmniTender-Systems/game-3d-assets/blob/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/platformer-kit/License.txt",
+  "primary_repository_path": "Assets/International/V39-KENNEY-PLATFORMER-KIT/V39-KENNEY-PLATFORMER-KIT-TREE-PINE.glb",
+  "repository": "muse-3d-environments",
+  "revision": "9506f792f4a975eee55f06267834fbff3344b7b7",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V39-KENNEY-PLATFORMER-KIT-TREE-PINE",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": "b8984ce96e222b5d5ba5a7a17b9a5faa3be38995",
+  "source_git_blob": "8dafc43a64db4c02577640bc2ed464104c710f6f",
+  "source_pack_license": "Licenses/V39-KENNEY-PLATFORMER-KIT.source.LICENSE.txt"
+}

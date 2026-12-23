@@ -1,0 +1,73 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "poles — Kenney, CC0-1.0 (https://creativecommons.org/publicdomain/zero/1.0/).\nOriginal creator pack: https://kenney.nl/assets/platformer-kit\nUnchanged original GLB from https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/platformer-kit/Models/GLB%20format/poles.glb\nLossless gzip package. Shared original texture Textures/colormap.png: V39-KENNEY-PLATFORMER-KIT-COLORMAP.png.gz.part000. Attribution optional.\n",
+  "context": "International CC0 Kenney low-poly kit; creator license bundled in mirrored pack; no Indian provenance.",
+  "model_type": "GLB mesh",
+  "description": "poles — Kenney platformer kit low-poly model.",
+  "file_format": "GLB",
+  "regional_reference": "https://kenney.nl/assets/platformer-kit",
+  "sha256": "643472848441ae59737879cd52ae07056c50721797c7d113f20c65dd2dc7492b",
+  "files": [
+    {
+      "path": "Assets/International/V39-KENNEY-PLATFORMER-KIT/V39-KENNEY-PLATFORMER-KIT-POLES.glb",
+      "bytes": 24188,
+      "sha256": "643472848441ae59737879cd52ae07056c50721797c7d113f20c65dd2dc7492b",
+      "package": {
+        "path": "Delivery/V32/V39-KENNEY-PLATFORMER-KIT-POLES.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "133f0ad50fc938008f61e777ab07809819cfc9ec150eb8d859a856b50dbe0807",
+        "bytes": 4310,
+        "parts": [
+          {
+            "path": "Delivery/V32/V39-KENNEY-PLATFORMER-KIT-POLES.glb.gz.part000",
+            "git_blob": "0b95a64d546d8efec206feb710e2d3841b1948c4",
+            "bytes": 4310,
+            "sha256": "133f0ad50fc938008f61e777ab07809819cfc9ec150eb8d859a856b50dbe0807",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/0b95a64d546d8efec206feb710e2d3841b1948c4"
+          }
+        ]
+      }
+    },
+    {
+      "path": "Assets/International/V39-KENNEY-PLATFORMER-KIT/Textures/colormap.png",
+      "bytes": 11140,
+      "sha256": "439dfcac935cfd75dc16f28333a4c8284fffcc4b24f857c61cfb4c8a964a15bd",
+      "package": {
+        "path": "Delivery/V32/V39-KENNEY-PLATFORMER-KIT-COLORMAP.png.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "0bebbd1dd2ad44dd402de0f55cd26f2ac314b6ffeb534d1cba179554a7837023",
+        "bytes": 8915,
+        "parts": [
+          {
+            "path": "Delivery/V32/V39-KENNEY-PLATFORMER-KIT-COLORMAP.png.gz.part000",
+            "git_blob": "1d955f7a35ab74775a877544646f3985c9dacfea",
+            "bytes": 8915,
+            "sha256": "0bebbd1dd2ad44dd402de0f55cd26f2ac314b6ffeb534d1cba179554a7837023",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/1d955f7a35ab74775a877544646f3985c9dacfea"
+          }
+        ]
+      },
+      "role": "shared_texture_dependency"
+    }
+  ],
+  "category": "architecture",
+  "batch": 105,
+  "asset_id": "V39-KENNEY-PLATFORMER-KIT-POLES",
+  "asset_name": "poles",
+  "classification": "International",
+  "original_source_url": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/platformer-kit/Models/GLB%20format/poles.glb",
+  "original_creator": "Kenney",
+  "license_evidence": "https://github.com/OmniTender-Systems/game-3d-assets/blob/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/platformer-kit/License.txt",
+  "primary_repository_path": "Assets/International/V39-KENNEY-PLATFORMER-KIT/V39-KENNEY-PLATFORMER-KIT-POLES.glb",
+  "repository": "muse-3d-architecture",
+  "revision": "6d54920ea551bfc7e9c0da053eb6a4c83131a3cb",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V39-KENNEY-PLATFORMER-KIT-POLES",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": "b8984ce96e222b5d5ba5a7a17b9a5faa3be38995",
+  "source_git_blob": "c97231ae0c301ebf95f525ca59800d4e74c0dfe9",
+  "source_pack_license": "Licenses/V39-KENNEY-PLATFORMER-KIT.source.LICENSE.txt"
+}

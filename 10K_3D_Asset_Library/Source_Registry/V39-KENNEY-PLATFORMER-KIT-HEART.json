@@ -1,0 +1,73 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "heart — Kenney, CC0-1.0 (https://creativecommons.org/publicdomain/zero/1.0/).\nOriginal creator pack: https://kenney.nl/assets/platformer-kit\nUnchanged original GLB from https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/platformer-kit/Models/GLB%20format/heart.glb\nLossless gzip package. Shared original texture Textures/colormap.png: V39-KENNEY-PLATFORMER-KIT-COLORMAP.png.gz.part000. Attribution optional.\n",
+  "context": "International CC0 Kenney low-poly kit; creator license bundled in mirrored pack; no Indian provenance.",
+  "model_type": "GLB mesh",
+  "description": "heart — Kenney platformer kit low-poly model.",
+  "file_format": "GLB",
+  "regional_reference": "https://kenney.nl/assets/platformer-kit",
+  "sha256": "aa868143aad26fe325f884cd489e2b47a25752f98902416320ebef6702057a57",
+  "files": [
+    {
+      "path": "Assets/International/V39-KENNEY-PLATFORMER-KIT/V39-KENNEY-PLATFORMER-KIT-HEART.glb",
+      "bytes": 5828,
+      "sha256": "aa868143aad26fe325f884cd489e2b47a25752f98902416320ebef6702057a57",
+      "package": {
+        "path": "Delivery/V32/V39-KENNEY-PLATFORMER-KIT-HEART.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "739a1b5b91f659fb9f4e702eb514e09f43c7cea2abb9e2c368cd347f1a696edd",
+        "bytes": 2243,
+        "parts": [
+          {
+            "path": "Delivery/V32/V39-KENNEY-PLATFORMER-KIT-HEART.glb.gz.part000",
+            "git_blob": "fb4fe1e54a982d32d8af75f0963ada6646b3efcf",
+            "bytes": 2243,
+            "sha256": "739a1b5b91f659fb9f4e702eb514e09f43c7cea2abb9e2c368cd347f1a696edd",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/fb4fe1e54a982d32d8af75f0963ada6646b3efcf"
+          }
+        ]
+      }
+    },
+    {
+      "path": "Assets/International/V39-KENNEY-PLATFORMER-KIT/Textures/colormap.png",
+      "bytes": 11140,
+      "sha256": "439dfcac935cfd75dc16f28333a4c8284fffcc4b24f857c61cfb4c8a964a15bd",
+      "package": {
+        "path": "Delivery/V32/V39-KENNEY-PLATFORMER-KIT-COLORMAP.png.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "0bebbd1dd2ad44dd402de0f55cd26f2ac314b6ffeb534d1cba179554a7837023",
+        "bytes": 8915,
+        "parts": [
+          {
+            "path": "Delivery/V32/V39-KENNEY-PLATFORMER-KIT-COLORMAP.png.gz.part000",
+            "git_blob": "1d955f7a35ab74775a877544646f3985c9dacfea",
+            "bytes": 8915,
+            "sha256": "0bebbd1dd2ad44dd402de0f55cd26f2ac314b6ffeb534d1cba179554a7837023",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/1d955f7a35ab74775a877544646f3985c9dacfea"
+          }
+        ]
+      },
+      "role": "shared_texture_dependency"
+    }
+  ],
+  "category": "objects",
+  "batch": 105,
+  "asset_id": "V39-KENNEY-PLATFORMER-KIT-HEART",
+  "asset_name": "heart",
+  "classification": "International",
+  "original_source_url": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/platformer-kit/Models/GLB%20format/heart.glb",
+  "original_creator": "Kenney",
+  "license_evidence": "https://github.com/OmniTender-Systems/game-3d-assets/blob/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/platformer-kit/License.txt",
+  "primary_repository_path": "Assets/International/V39-KENNEY-PLATFORMER-KIT/V39-KENNEY-PLATFORMER-KIT-HEART.glb",
+  "repository": "muse-3d-objects",
+  "revision": "9fc1e6d540801fad20fe9dc17819f0796dd96683",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V39-KENNEY-PLATFORMER-KIT-HEART",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": "b8984ce96e222b5d5ba5a7a17b9a5faa3be38995",
+  "source_git_blob": "4a7a9eafce74ebeffe06b5c5d2551e8944682f6a",
+  "source_pack_license": "Licenses/V39-KENNEY-PLATFORMER-KIT.source.LICENSE.txt"
+}

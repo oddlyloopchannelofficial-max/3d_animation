@@ -1,0 +1,73 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "flowers — Kenney, CC0-1.0 (https://creativecommons.org/publicdomain/zero/1.0/).\nOriginal creator pack: https://kenney.nl/assets/platformer-kit\nUnchanged original GLB from https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/platformer-kit/Models/GLB%20format/flowers.glb\nLossless gzip package. Shared original texture Textures/colormap.png: V39-KENNEY-PLATFORMER-KIT-COLORMAP.png.gz.part000. Attribution optional.\n",
+  "context": "International CC0 Kenney low-poly kit; creator license bundled in mirrored pack; no Indian provenance.",
+  "model_type": "GLB mesh",
+  "description": "flowers — Kenney platformer kit low-poly model.",
+  "file_format": "GLB",
+  "regional_reference": "https://kenney.nl/assets/platformer-kit",
+  "sha256": "c4d459bf014a534a79a6763e59d9c548902600fe0e0e025654bd58a979139be6",
+  "files": [
+    {
+      "path": "Assets/International/V39-KENNEY-PLATFORMER-KIT/V39-KENNEY-PLATFORMER-KIT-FLOWERS.glb",
+      "bytes": 25928,
+      "sha256": "c4d459bf014a534a79a6763e59d9c548902600fe0e0e025654bd58a979139be6",
+      "package": {
+        "path": "Delivery/V32/V39-KENNEY-PLATFORMER-KIT-FLOWERS.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "79b66f9280202f9a6f1b423204b6ccac7813526ee71b0e76f73b4a53aae225ab",
+        "bytes": 6797,
+        "parts": [
+          {
+            "path": "Delivery/V32/V39-KENNEY-PLATFORMER-KIT-FLOWERS.glb.gz.part000",
+            "git_blob": "ef40a69517c0a207d894eab93020009acf2cda98",
+            "bytes": 6797,
+            "sha256": "79b66f9280202f9a6f1b423204b6ccac7813526ee71b0e76f73b4a53aae225ab",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-environments/git/blobs/ef40a69517c0a207d894eab93020009acf2cda98"
+          }
+        ]
+      }
+    },
+    {
+      "path": "Assets/International/V39-KENNEY-PLATFORMER-KIT/Textures/colormap.png",
+      "bytes": 11140,
+      "sha256": "439dfcac935cfd75dc16f28333a4c8284fffcc4b24f857c61cfb4c8a964a15bd",
+      "package": {
+        "path": "Delivery/V32/V39-KENNEY-PLATFORMER-KIT-COLORMAP.png.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "0bebbd1dd2ad44dd402de0f55cd26f2ac314b6ffeb534d1cba179554a7837023",
+        "bytes": 8915,
+        "parts": [
+          {
+            "path": "Delivery/V32/V39-KENNEY-PLATFORMER-KIT-COLORMAP.png.gz.part000",
+            "git_blob": "1d955f7a35ab74775a877544646f3985c9dacfea",
+            "bytes": 8915,
+            "sha256": "0bebbd1dd2ad44dd402de0f55cd26f2ac314b6ffeb534d1cba179554a7837023",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-environments/git/blobs/1d955f7a35ab74775a877544646f3985c9dacfea"
+          }
+        ]
+      },
+      "role": "shared_texture_dependency"
+    }
+  ],
+  "category": "environments",
+  "batch": 105,
+  "asset_id": "V39-KENNEY-PLATFORMER-KIT-FLOWERS",
+  "asset_name": "flowers",
+  "classification": "International",
+  "original_source_url": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/platformer-kit/Models/GLB%20format/flowers.glb",
+  "original_creator": "Kenney",
+  "license_evidence": "https://github.com/OmniTender-Systems/game-3d-assets/blob/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/platformer-kit/License.txt",
+  "primary_repository_path": "Assets/International/V39-KENNEY-PLATFORMER-KIT/V39-KENNEY-PLATFORMER-KIT-FLOWERS.glb",
+  "repository": "muse-3d-environments",
+  "revision": "9506f792f4a975eee55f06267834fbff3344b7b7",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V39-KENNEY-PLATFORMER-KIT-FLOWERS",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": "b8984ce96e222b5d5ba5a7a17b9a5faa3be38995",
+  "source_git_blob": "60da3e9f6ac33e63385a0af1315b08abc6b3fe09",
+  "source_pack_license": "Licenses/V39-KENNEY-PLATFORMER-KIT.source.LICENSE.txt"
+}
