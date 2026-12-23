@@ -1,15 +1,15 @@
 {
-  "checkpoint": "1b852a0f27e108b69834bd1e963b8e9beb2ed60e",
-  "assets": 2650,
-  "canonical_rows": 2650,
+  "checkpoint": "5a0caa0a73fe2bf5c54c1e87e32b6888ba4d00cc",
+  "assets": 2754,
+  "canonical_rows": 2754,
   "no_duplicate_ids": true,
   "no_orphan_metadata": true,
   "category_match": true,
   "original_sha256_preserved": true,
   "license_fields_preserved": true,
   "jsonl_csv_parse_pass": true,
-  "search_coverage": 2650,
-  "retrieval_reference_coverage": 2650,
+  "search_coverage": 2754,
+  "retrieval_reference_coverage": 2754,
   "fresh_remote_retrieval_samples": [
     {
       "id": "V38-KENNEY-HOLIDAY-KIT-REINDEER",
@@ -123,9 +123,9 @@
       "errors": []
     }
   ],
-  "existing_quality_measurement_coverage": 2650,
-  "fresh_original_parse_coverage": 1240,
-  "license_registry_consistent": 2650,
+  "existing_quality_measurement_coverage": 2754,
+  "fresh_original_parse_coverage": 1344,
+  "license_registry_consistent": 2754,
   "full_technical_validation": "PENDING",
   "connected_muse_runtime": "NOT_TESTED",
   "noncounted_reference_records": 7,
@@ -140,483 +140,759 @@
     "materials": 7,
     "modern humans": 83,
     "objects": 1055,
-    "vehicles machinery": 372
+    "vehicles machinery": 476
   },
-  "schema_validation_pass": 2650,
+  "schema_validation_pass": 2754,
   "json_schema_validation": {
     "status": "PASS",
-    "validated_records": 2650
+    "validated_records": 2754
   },
-  "previous_canonical_records_preserved_exactly": 2585,
-  "new_canonical_records": 65,
-  "new_pinned_remote_originals_verified": 65,
+  "previous_canonical_records_preserved_exactly": 2650,
+  "new_canonical_records": 104,
+  "new_pinned_remote_originals_verified": 104,
   "texture_placements_verified": 0,
   "vehicle_subtype_distribution": {
-    "Trains railway": 22,
-    "Cars SUVs taxis": 26,
-    "Trucks commercial": 13,
-    "Buses public transport": 1,
-    "Motorcycles scooters bicycles": 2,
-    "Emergency vehicles": 1
+    "Trains railway": 18,
+    "Motorcycles scooters bicycles": 23,
+    "Trucks commercial": 8,
+    "Agricultural vehicles": 24,
+    "Construction machinery": 19,
+    "Other special-purpose": 2,
+    "Cars SUVs taxis": 5,
+    "Emergency vehicles": 2,
+    "Buses public transport": 3
   },
   "vehicle_details_extension": "Optional additional field allowed by existing V42 schema; untested fields explicitly pending.",
   "prior_search_tests": null,
   "previous_remote_retrieval_samples_reused": true,
-  "prior_remote_retrieval_samples_note": "V42 10 pinned samples retained. All 65 newly admitted originals independently retrieved in this run.",
+  "prior_remote_retrieval_samples_note": "V42 10 pinned samples retained. All 104 newly admitted originals independently retrieved in this run.",
   "new_originals_remote_checks": [
     {
-      "id": "V44-3DASSETS-14721",
-      "commit": "332efaaaa229f20b4235ab7fa200eeb75d82554d",
-      "path": "Delivery/V32/V44-3DASSETS-14721.glb.gz.part000",
-      "original_sha256": "ee8640e6f6c33adacc7fbd2cd4f4d5181daffced96f87c24a029706113a2d3b6",
+      "id": "V44-3DASSETS-13675",
+      "commit": "c04feeb3373557062185f963e9efc72b8dfcb027",
+      "path": "Delivery/V32/V44-3DASSETS-13675.glb.gz.part000",
+      "original_sha256": "2baef8fb7a3848efa0db19c17269702c26628a464977d55888aed5605024328b",
       "verified": true
     },
     {
-      "id": "V44-3DASSETS-14716",
-      "commit": "332efaaaa229f20b4235ab7fa200eeb75d82554d",
-      "path": "Delivery/V32/V44-3DASSETS-14716.glb.gz.part000",
-      "original_sha256": "8181cf535396a137a62d0eec498d95ca716040ab6e50b3f1214546a9c931362c",
+      "id": "V44-3DASSETS-13670",
+      "commit": "c04feeb3373557062185f963e9efc72b8dfcb027",
+      "path": "Delivery/V32/V44-3DASSETS-13670.glb.gz.part000",
+      "original_sha256": "a13851dc3cd1d936338a48699573aad249a4c4f73af6eb3e2f2fb01da689b4b9",
       "verified": true
     },
     {
-      "id": "V44-3DASSETS-14718",
-      "commit": "332efaaaa229f20b4235ab7fa200eeb75d82554d",
-      "path": "Delivery/V32/V44-3DASSETS-14718.glb.gz.part000",
-      "original_sha256": "c5fae954b6f9b89a3746314b060450b949ced110427d738808d32f6980e47796",
+      "id": "V44-3DASSETS-13668",
+      "commit": "c04feeb3373557062185f963e9efc72b8dfcb027",
+      "path": "Delivery/V32/V44-3DASSETS-13668.glb.gz.part000",
+      "original_sha256": "f2c9f30a8f942b4934e1e00edc4d57d2a66684b785d61539b343533549a4e1fb",
       "verified": true
     },
     {
-      "id": "V44-3DASSETS-14715",
-      "commit": "332efaaaa229f20b4235ab7fa200eeb75d82554d",
-      "path": "Delivery/V32/V44-3DASSETS-14715.glb.gz.part000",
-      "original_sha256": "986a13cdddc92850e6fd4b852e13a27164f54d09df07a17e34fe561901be5aaf",
+      "id": "V44-3DASSETS-13672",
+      "commit": "c04feeb3373557062185f963e9efc72b8dfcb027",
+      "path": "Delivery/V32/V44-3DASSETS-13672.glb.gz.part000",
+      "original_sha256": "7902905ad8c3394dec235b93117b59db3f1622a4a9c4cfcb9ecfec1a5a39fec5",
       "verified": true
     },
     {
-      "id": "V44-3DASSETS-14720",
-      "commit": "332efaaaa229f20b4235ab7fa200eeb75d82554d",
-      "path": "Delivery/V32/V44-3DASSETS-14720.glb.gz.part000",
-      "original_sha256": "9723235b89668ad890bb011f7ec17397060107028ab07bca334a6b8713bcfc33",
+      "id": "V44-3DASSETS-13673",
+      "commit": "c04feeb3373557062185f963e9efc72b8dfcb027",
+      "path": "Delivery/V32/V44-3DASSETS-13673.glb.gz.part000",
+      "original_sha256": "8e019ccccee4a8c1ec6fb2bf5b9022fd15172ed38c1539d73d652254b6dcea02",
       "verified": true
     },
     {
-      "id": "V44-3DASSETS-14722",
-      "commit": "332efaaaa229f20b4235ab7fa200eeb75d82554d",
-      "path": "Delivery/V32/V44-3DASSETS-14722.glb.gz.part000",
-      "original_sha256": "674e8e79d87bb669f21af4fd1fea027050e1e8704e88903a5393ba726abfacc6",
+      "id": "V44-3DASSETS-13671",
+      "commit": "c04feeb3373557062185f963e9efc72b8dfcb027",
+      "path": "Delivery/V32/V44-3DASSETS-13671.glb.gz.part000",
+      "original_sha256": "8bc39ae138508497a0417a34d20525f76308f78e3781a52d640b8dab69d9dd89",
       "verified": true
     },
     {
-      "id": "V44-3DASSETS-14717",
-      "commit": "332efaaaa229f20b4235ab7fa200eeb75d82554d",
-      "path": "Delivery/V32/V44-3DASSETS-14717.glb.gz.part000",
-      "original_sha256": "430f3bae399e00d0a9fc6543a10d2e25b222fe8aba51c4428351128efbc01b65",
+      "id": "V44-3DASSETS-13669",
+      "commit": "c04feeb3373557062185f963e9efc72b8dfcb027",
+      "path": "Delivery/V32/V44-3DASSETS-13669.glb.gz.part000",
+      "original_sha256": "b8d781c56e5be98f5c61deef7c417794905f71f8a8b0be5fbfcd0623e3b368e4",
       "verified": true
     },
     {
-      "id": "V44-3DASSETS-14719",
-      "commit": "332efaaaa229f20b4235ab7fa200eeb75d82554d",
-      "path": "Delivery/V32/V44-3DASSETS-14719.glb.gz.part000",
-      "original_sha256": "57555d7982898982fb96ab689c096194125b8ce871992e69e4eee696081be309",
+      "id": "V44-3DASSETS-13674",
+      "commit": "c04feeb3373557062185f963e9efc72b8dfcb027",
+      "path": "Delivery/V32/V44-3DASSETS-13674.glb.gz.part000",
+      "original_sha256": "57ffe029d6068ee99afd19b010ca619ed2d174a73324ccf81ec25fd15579ae20",
       "verified": true
     },
     {
-      "id": "V44-3DASSETS-14725",
-      "commit": "332efaaaa229f20b4235ab7fa200eeb75d82554d",
-      "path": "Delivery/V32/V44-3DASSETS-14725.glb.gz.part000",
-      "original_sha256": "df594ee75f6f65d79f715689e2412e8c536a9acda61bbbd50026c1e07a7904d6",
+      "id": "V44-3DASSETS-13678",
+      "commit": "c04feeb3373557062185f963e9efc72b8dfcb027",
+      "path": "Delivery/V32/V44-3DASSETS-13678.glb.gz.part000",
+      "original_sha256": "4d2911769d5ffd813291ad5c424aceeae7f80e7b1114c3806234513dcea7f880",
       "verified": true
     },
     {
-      "id": "V44-3DASSETS-14726",
-      "commit": "332efaaaa229f20b4235ab7fa200eeb75d82554d",
-      "path": "Delivery/V32/V44-3DASSETS-14726.glb.gz.part000",
-      "original_sha256": "4f65e8eae8224cf9a10bff16110ef89f0e080bbf64bd35b17912d39d905480b5",
+      "id": "V44-3DASSETS-13680",
+      "commit": "c04feeb3373557062185f963e9efc72b8dfcb027",
+      "path": "Delivery/V32/V44-3DASSETS-13680.glb.gz.part000",
+      "original_sha256": "b3bc825c5a6c5d61ba2babcc9ee679234999a04160dc1852638bf7fba4712f08",
       "verified": true
     },
     {
-      "id": "V44-3DASSETS-14723",
-      "commit": "332efaaaa229f20b4235ab7fa200eeb75d82554d",
-      "path": "Delivery/V32/V44-3DASSETS-14723.glb.gz.part000",
-      "original_sha256": "4a2974a4a11061d02a24b98a7c6208b5089293d97034e6b1353f3acac11c3e4c",
+      "id": "V44-3DASSETS-13683",
+      "commit": "c04feeb3373557062185f963e9efc72b8dfcb027",
+      "path": "Delivery/V32/V44-3DASSETS-13683.glb.gz.part000",
+      "original_sha256": "20c71c88306e8255ecad90838ea336bd7f1d8bda02fa501b7eb24d5701c04b5e",
       "verified": true
     },
     {
-      "id": "V44-3DASSETS-14729",
-      "commit": "332efaaaa229f20b4235ab7fa200eeb75d82554d",
-      "path": "Delivery/V32/V44-3DASSETS-14729.glb.gz.part000",
-      "original_sha256": "1fdfb55eb7c384db82d5ee8980d0067706d36152b2b537790a969bc65945c087",
+      "id": "V44-3DASSETS-13677",
+      "commit": "c04feeb3373557062185f963e9efc72b8dfcb027",
+      "path": "Delivery/V32/V44-3DASSETS-13677.glb.gz.part000",
+      "original_sha256": "7371eeab6142db46ae8b621c0369bb4b453d43fe592f987df20b9f96a114009f",
       "verified": true
     },
     {
-      "id": "V44-3DASSETS-14730",
-      "commit": "332efaaaa229f20b4235ab7fa200eeb75d82554d",
-      "path": "Delivery/V32/V44-3DASSETS-14730.glb.gz.part000",
-      "original_sha256": "e00365a5da8e07627d1144556ff820e7612b999e70345b1b692fcd4dde6b4279",
+      "id": "V44-3DASSETS-13681",
+      "commit": "c04feeb3373557062185f963e9efc72b8dfcb027",
+      "path": "Delivery/V32/V44-3DASSETS-13681.glb.gz.part000",
+      "original_sha256": "1623b17d7f4c5246f7b97e674d4703e341cc9c782098d753df66c4217642d18d",
       "verified": true
     },
     {
-      "id": "V44-3DASSETS-14728",
-      "commit": "332efaaaa229f20b4235ab7fa200eeb75d82554d",
-      "path": "Delivery/V32/V44-3DASSETS-14728.glb.gz.part000",
-      "original_sha256": "97a33af6748a584ab83e6e80584ae25871e34a1af91ed653fa50ccc21382f0b1",
+      "id": "V44-3DASSETS-13682",
+      "commit": "c04feeb3373557062185f963e9efc72b8dfcb027",
+      "path": "Delivery/V32/V44-3DASSETS-13682.glb.gz.part000",
+      "original_sha256": "f1574261a8a1dc3450af601b7339a008507303b1fee0eabe8841591ca4ee2653",
       "verified": true
     },
     {
-      "id": "V44-3DASSETS-14727",
-      "commit": "332efaaaa229f20b4235ab7fa200eeb75d82554d",
-      "path": "Delivery/V32/V44-3DASSETS-14727.glb.gz.part000",
-      "original_sha256": "a9c7c9dac5535a129b2b12ede74b804ce565a740d26f0af11fc08443cfebf50c",
+      "id": "V44-3DASSETS-13679",
+      "commit": "c04feeb3373557062185f963e9efc72b8dfcb027",
+      "path": "Delivery/V32/V44-3DASSETS-13679.glb.gz.part000",
+      "original_sha256": "547e3191469e6937d7f0655b2a9d58603eb92d09a7ca849bc46bbbf69f01a774",
       "verified": true
     },
     {
-      "id": "V44-3DASSETS-14724",
-      "commit": "332efaaaa229f20b4235ab7fa200eeb75d82554d",
-      "path": "Delivery/V32/V44-3DASSETS-14724.glb.gz.part000",
-      "original_sha256": "9a26a0fea11500470d31104670d7e123be16e4aaa2c42170ed075ac1326641c6",
+      "id": "V44-3DASSETS-13676",
+      "commit": "c04feeb3373557062185f963e9efc72b8dfcb027",
+      "path": "Delivery/V32/V44-3DASSETS-13676.glb.gz.part000",
+      "original_sha256": "a9295e1ca9e1ac3efd7b0ceb7fe01fea592d4842437b35aa782f5182e316b21e",
       "verified": true
     },
     {
-      "id": "V44-3DASSETS-14732",
-      "commit": "332efaaaa229f20b4235ab7fa200eeb75d82554d",
-      "path": "Delivery/V32/V44-3DASSETS-14732.glb.gz.part000",
-      "original_sha256": "cf502f8269c0583ef2848140dbe8b498073b0c53b3c7ce41718631fbe99bed44",
+      "id": "V44-3DASSETS-15415",
+      "commit": "c04feeb3373557062185f963e9efc72b8dfcb027",
+      "path": "Delivery/V32/V44-3DASSETS-15415.glb.gz.part000",
+      "original_sha256": "4d617032ba76639330aac4e3977acc2be4c360ab6c7a902b21b2e3c529a9ce2c",
       "verified": true
     },
     {
-      "id": "V44-3DASSETS-14734",
-      "commit": "332efaaaa229f20b4235ab7fa200eeb75d82554d",
-      "path": "Delivery/V32/V44-3DASSETS-14734.glb.gz.part000",
-      "original_sha256": "3a9f6d2cc4c26ba1c563e4a7e21a9d3ab5096e84a7806abb5b3a552b52af4d4b",
+      "id": "V44-3DASSETS-15420",
+      "commit": "c04feeb3373557062185f963e9efc72b8dfcb027",
+      "path": "Delivery/V32/V44-3DASSETS-15420.glb.gz.part000",
+      "original_sha256": "03d3577b542c8655e3ec2ddc8d1cb88608177789ee6e5202ad68275d70f27d69",
       "verified": true
     },
     {
-      "id": "V44-3DASSETS-14736",
-      "commit": "332efaaaa229f20b4235ab7fa200eeb75d82554d",
-      "path": "Delivery/V32/V44-3DASSETS-14736.glb.gz.part000",
-      "original_sha256": "89c9f3febc7c94c30395941c9c37d52dc7a01e2e11f813f82f9e3e15b6854a10",
+      "id": "V44-3DASSETS-15419",
+      "commit": "c04feeb3373557062185f963e9efc72b8dfcb027",
+      "path": "Delivery/V32/V44-3DASSETS-15419.glb.gz.part000",
+      "original_sha256": "886db48e7b8f4ae87942db5ffd4c95807a1e652dbccdf6a6c0cd489d2d73778c",
       "verified": true
     },
     {
-      "id": "V44-3DASSETS-14733",
-      "commit": "332efaaaa229f20b4235ab7fa200eeb75d82554d",
-      "path": "Delivery/V32/V44-3DASSETS-14733.glb.gz.part000",
-      "original_sha256": "bdddd27a3c70e7922b6ef9625e666ed48231e7e117ab88b9c1ef4c4011dd2aa9",
+      "id": "V44-3DASSETS-15417",
+      "commit": "c04feeb3373557062185f963e9efc72b8dfcb027",
+      "path": "Delivery/V32/V44-3DASSETS-15417.glb.gz.part000",
+      "original_sha256": "43b3678f8f33b7fb8fda194e95036b560edbdf753210121ff562eefe7239e435",
       "verified": true
     },
     {
-      "id": "V44-3DASSETS-14731",
-      "commit": "332efaaaa229f20b4235ab7fa200eeb75d82554d",
-      "path": "Delivery/V32/V44-3DASSETS-14731.glb.gz.part000",
-      "original_sha256": "7d5228e91a168637d0c7ecc3f07c4ff466c13c389ae5d6eb02ecd5d801cf6981",
+      "id": "V44-3DASSETS-15421",
+      "commit": "c04feeb3373557062185f963e9efc72b8dfcb027",
+      "path": "Delivery/V32/V44-3DASSETS-15421.glb.gz.part000",
+      "original_sha256": "500470d2706bde665bbcf48dafaa3bd94722571a951ac96f0a75b22d961a65b6",
       "verified": true
     },
     {
-      "id": "V44-3DASSETS-14735",
-      "commit": "332efaaaa229f20b4235ab7fa200eeb75d82554d",
-      "path": "Delivery/V32/V44-3DASSETS-14735.glb.gz.part000",
-      "original_sha256": "abdbab8f88963392e7a98795e9f38a73f66cf3ef7b7d2c536e51b1f0b8603f2e",
+      "id": "V44-3DASSETS-15422",
+      "commit": "c04feeb3373557062185f963e9efc72b8dfcb027",
+      "path": "Delivery/V32/V44-3DASSETS-15422.glb.gz.part000",
+      "original_sha256": "0463dfd59acba504388d2a366b3d7c4bb3e7337497baba8daaeefee3752e63f9",
       "verified": true
     },
     {
-      "id": "V44-3DASSETS-32487",
-      "commit": "332efaaaa229f20b4235ab7fa200eeb75d82554d",
-      "path": "Delivery/V32/V44-3DASSETS-32487.glb.gz.part000",
-      "original_sha256": "6246ac14c89d41c31714cd3524c3e07d5270ad63038bfc38a8d7fbd6435c4877",
+      "id": "V44-3DASSETS-15416",
+      "commit": "c04feeb3373557062185f963e9efc72b8dfcb027",
+      "path": "Delivery/V32/V44-3DASSETS-15416.glb.gz.part000",
+      "original_sha256": "2713bafa78680d2c29a4d794299cbb4a6dcb4d5a24949a883512a27d49ae52d9",
       "verified": true
     },
     {
-      "id": "V44-3DASSETS-32486",
-      "commit": "332efaaaa229f20b4235ab7fa200eeb75d82554d",
-      "path": "Delivery/V32/V44-3DASSETS-32486.glb.gz.part000",
-      "original_sha256": "f3045b702b66b9deadde9c791a7efaff67b4ee4580c16427b3d9cb8c3a5d6b73",
+      "id": "V44-3DASSETS-15418",
+      "commit": "c04feeb3373557062185f963e9efc72b8dfcb027",
+      "path": "Delivery/V32/V44-3DASSETS-15418.glb.gz.part000",
+      "original_sha256": "623a337e57739200e5956f75541ba960067941aaa8606045335eb4e9e89dcdee",
       "verified": true
     },
     {
-      "id": "V44-3DASSETS-32488",
-      "commit": "332efaaaa229f20b4235ab7fa200eeb75d82554d",
-      "path": "Delivery/V32/V44-3DASSETS-32488.glb.gz.part000",
-      "original_sha256": "5aa4725791502d6bf3e730eb3c7eb648bc443a09cc2742857f4514ff1e13af61",
+      "id": "V44-3DASSETS-15426",
+      "commit": "c04feeb3373557062185f963e9efc72b8dfcb027",
+      "path": "Delivery/V32/V44-3DASSETS-15426.glb.gz.part000",
+      "original_sha256": "e6bd2b03c21fc4d7017e2d5eb6863b60c4190c1f66e79b7cfb31edc8e751ed9f",
       "verified": true
     },
     {
-      "id": "V44-3DASSETS-32489",
-      "commit": "332efaaaa229f20b4235ab7fa200eeb75d82554d",
-      "path": "Delivery/V32/V44-3DASSETS-32489.glb.gz.part000",
-      "original_sha256": "3bcf1c1d419060002714bd9525754a5000eb0ab4720643c3549759dc47cff0ee",
+      "id": "V44-3DASSETS-15429",
+      "commit": "c04feeb3373557062185f963e9efc72b8dfcb027",
+      "path": "Delivery/V32/V44-3DASSETS-15429.glb.gz.part000",
+      "original_sha256": "f4261e55434d00dd899eba8ae6ad37d07e540e82e693eb863e9c02bf2c3977c1",
       "verified": true
     },
     {
-      "id": "V44-3DASSETS-32493",
-      "commit": "332efaaaa229f20b4235ab7fa200eeb75d82554d",
-      "path": "Delivery/V32/V44-3DASSETS-32493.glb.gz.part000",
-      "original_sha256": "0f9b1622f208b8b893a8dcaffa2456be593827fcd3f2614d879c646c8e8d6339",
+      "id": "V44-3DASSETS-15430",
+      "commit": "c04feeb3373557062185f963e9efc72b8dfcb027",
+      "path": "Delivery/V32/V44-3DASSETS-15430.glb.gz.part000",
+      "original_sha256": "f2cf2dca93e602d4e2399122ecd45a2c93184451cd3c4c9a5ad445ec20c1e2dd",
       "verified": true
     },
     {
-      "id": "V44-3DASSETS-32492",
-      "commit": "332efaaaa229f20b4235ab7fa200eeb75d82554d",
-      "path": "Delivery/V32/V44-3DASSETS-32492.glb.gz.part000",
-      "original_sha256": "488643599d13b17995a850629c1c218ded6df4fd3fb103532ac3d32d341a8dfe",
+      "id": "V44-3DASSETS-15423",
+      "commit": "c04feeb3373557062185f963e9efc72b8dfcb027",
+      "path": "Delivery/V32/V44-3DASSETS-15423.glb.gz.part000",
+      "original_sha256": "9d2fec87cb7c9daae28f6629acfde5acd8965bd9861f700b16e7a64b4c114776",
       "verified": true
     },
     {
-      "id": "V44-3DASSETS-32490",
-      "commit": "332efaaaa229f20b4235ab7fa200eeb75d82554d",
-      "path": "Delivery/V32/V44-3DASSETS-32490.glb.gz.part000",
-      "original_sha256": "84a41ed86865353cf1e97dca9c240f05c4c4737e77886f893381b8b6be02d488",
+      "id": "V44-3DASSETS-15425",
+      "commit": "c04feeb3373557062185f963e9efc72b8dfcb027",
+      "path": "Delivery/V32/V44-3DASSETS-15425.glb.gz.part000",
+      "original_sha256": "6fab0c6b4657e91c745ef7ee7e06cd74d7f159f502e70b0fb59d82ddb14e6dff",
       "verified": true
     },
     {
-      "id": "V44-3DASSETS-32491",
-      "commit": "332efaaaa229f20b4235ab7fa200eeb75d82554d",
-      "path": "Delivery/V32/V44-3DASSETS-32491.glb.gz.part000",
-      "original_sha256": "d4d7e6b0a3d60790ad1cf9101ba1a5b8f1c5e9d5210a901c0c4d31d84604ca9a",
+      "id": "V44-3DASSETS-15428",
+      "commit": "c04feeb3373557062185f963e9efc72b8dfcb027",
+      "path": "Delivery/V32/V44-3DASSETS-15428.glb.gz.part000",
+      "original_sha256": "40610f912e8da22917804d58a229480e6d88785bf4e711b703dc476eba03e842",
       "verified": true
     },
     {
-      "id": "V44-3DASSETS-32495",
-      "commit": "332efaaaa229f20b4235ab7fa200eeb75d82554d",
-      "path": "Delivery/V32/V44-3DASSETS-32495.glb.gz.part000",
-      "original_sha256": "2fb61de9a5dfbd3350226c8310e4446efac50a50064a728705af99fb978a696e",
+      "id": "V44-3DASSETS-15427",
+      "commit": "c04feeb3373557062185f963e9efc72b8dfcb027",
+      "path": "Delivery/V32/V44-3DASSETS-15427.glb.gz.part000",
+      "original_sha256": "0780cff22d06fcfbde11a3437549ea659ce7973cd3e77742c6d7103733d6d4ff",
       "verified": true
     },
     {
-      "id": "V44-3DASSETS-32496",
-      "commit": "332efaaaa229f20b4235ab7fa200eeb75d82554d",
-      "path": "Delivery/V32/V44-3DASSETS-32496.glb.gz.part000",
-      "original_sha256": "066fe1dcc73e8ac41f39e230214a8c8046ac1d20dcdd11e1a94643b7698c7197",
+      "id": "V44-3DASSETS-15424",
+      "commit": "c04feeb3373557062185f963e9efc72b8dfcb027",
+      "path": "Delivery/V32/V44-3DASSETS-15424.glb.gz.part000",
+      "original_sha256": "a6de7d3b988e9f20cd456c09783c98b29b0bd27aa0782a6b06acdb9817fc9009",
       "verified": true
     },
     {
-      "id": "V44-3DASSETS-32504",
-      "commit": "332efaaaa229f20b4235ab7fa200eeb75d82554d",
-      "path": "Delivery/V32/V44-3DASSETS-32504.glb.gz.part000",
-      "original_sha256": "28619d4fc422384b8f01a8340fb8c5bc39975831204f457cb5f111747cf569d1",
+      "id": "V44-3DASSETS-16844",
+      "commit": "c04feeb3373557062185f963e9efc72b8dfcb027",
+      "path": "Delivery/V32/V44-3DASSETS-16844.glb.gz.part000",
+      "original_sha256": "a729e95f9c68f2a6e4a1de0977c6506db9d1ba7b3007af1f756889839dc53cf5",
       "verified": true
     },
     {
-      "id": "V44-3DASSETS-32500",
-      "commit": "332efaaaa229f20b4235ab7fa200eeb75d82554d",
-      "path": "Delivery/V32/V44-3DASSETS-32500.glb.gz.part000",
-      "original_sha256": "ac499385e7fc67f139b724abdb24daf1eccf1a0db0da2cb01dfa31cbd09a8249",
+      "id": "V44-3DASSETS-16839",
+      "commit": "c04feeb3373557062185f963e9efc72b8dfcb027",
+      "path": "Delivery/V32/V44-3DASSETS-16839.glb.gz.part000",
+      "original_sha256": "e3f1a182f74148b15ef8138e69b7508a76ddef66fe56a3e57fc8ac1eaf1d9c63",
       "verified": true
     },
     {
-      "id": "V44-3DASSETS-32499",
-      "commit": "332efaaaa229f20b4235ab7fa200eeb75d82554d",
-      "path": "Delivery/V32/V44-3DASSETS-32499.glb.gz.part000",
-      "original_sha256": "1fc53f2ba300dcc17a3b6e1514afaaab2aa0fb3b695fea0d780864b9fbf52fbb",
+      "id": "V44-3DASSETS-15432",
+      "commit": "c04feeb3373557062185f963e9efc72b8dfcb027",
+      "path": "Delivery/V32/V44-3DASSETS-15432.glb.gz.part000",
+      "original_sha256": "c75c9c90173f30e7ea08fac7564f872d5c0874ebc0ee1392f7b394a4a64af335",
       "verified": true
     },
     {
-      "id": "V44-3DASSETS-32503",
-      "commit": "332efaaaa229f20b4235ab7fa200eeb75d82554d",
-      "path": "Delivery/V32/V44-3DASSETS-32503.glb.gz.part000",
-      "original_sha256": "0dbc5f21dd7e4c95684cdc3e141d98be4b9e240fd95e9ef5ea49e79b0a7297cf",
+      "id": "V44-3DASSETS-15455",
+      "commit": "c04feeb3373557062185f963e9efc72b8dfcb027",
+      "path": "Delivery/V32/V44-3DASSETS-15455.glb.gz.part000",
+      "original_sha256": "062fc22789adad11776e2c1d8376006b43df79831a246081497ce3f955b412b0",
       "verified": true
     },
     {
-      "id": "V44-3DASSETS-32498",
-      "commit": "332efaaaa229f20b4235ab7fa200eeb75d82554d",
-      "path": "Delivery/V32/V44-3DASSETS-32498.glb.gz.part000",
-      "original_sha256": "53dc0d3b8f327eb4d3e918e929041ad53a9b6206bade1bb5e6a8faffe736003a",
+      "id": "V44-3DASSETS-16845",
+      "commit": "c04feeb3373557062185f963e9efc72b8dfcb027",
+      "path": "Delivery/V32/V44-3DASSETS-16845.glb.gz.part000",
+      "original_sha256": "f2543b0ee6850e7d5577550e6537da49fa4a1af9a1fccab8b592a63b975ecbfc",
       "verified": true
     },
     {
-      "id": "V44-3DASSETS-32497",
-      "commit": "332efaaaa229f20b4235ab7fa200eeb75d82554d",
-      "path": "Delivery/V32/V44-3DASSETS-32497.glb.gz.part000",
-      "original_sha256": "6d7fecd93036529a2cfff0e0e07ac125b3b8ae9714f8cf5c740365f06b3ef93c",
+      "id": "V44-3DASSETS-15431",
+      "commit": "c04feeb3373557062185f963e9efc72b8dfcb027",
+      "path": "Delivery/V32/V44-3DASSETS-15431.glb.gz.part000",
+      "original_sha256": "71d1952a187d9d947755b9d1103d72cf06aef86da5b79ddd2c42b3294cb8c6ab",
       "verified": true
     },
     {
-      "id": "V44-3DASSETS-32502",
-      "commit": "332efaaaa229f20b4235ab7fa200eeb75d82554d",
-      "path": "Delivery/V32/V44-3DASSETS-32502.glb.gz.part000",
-      "original_sha256": "c8d2c563c8e4e61f9d367c01861a99208d3726d67991e19f55f2219ca1205575",
+      "id": "V44-3DASSETS-16843",
+      "commit": "c04feeb3373557062185f963e9efc72b8dfcb027",
+      "path": "Delivery/V32/V44-3DASSETS-16843.glb.gz.part000",
+      "original_sha256": "375e777c3825625296428556317f5a89e92f195ae6e8b5c91451e0b47783097b",
       "verified": true
     },
     {
-      "id": "V44-3DASSETS-32501",
-      "commit": "332efaaaa229f20b4235ab7fa200eeb75d82554d",
-      "path": "Delivery/V32/V44-3DASSETS-32501.glb.gz.part000",
-      "original_sha256": "296ab3df1bfe5ab9bfed59179d980147926adfa8a8dacf6715a9eff3c76bce46",
+      "id": "V44-3DASSETS-16840",
+      "commit": "c04feeb3373557062185f963e9efc72b8dfcb027",
+      "path": "Delivery/V32/V44-3DASSETS-16840.glb.gz.part000",
+      "original_sha256": "796105e8897a9bd82b632cc7fb89ce8d67eee85ae784757625af402bcaf0c00c",
       "verified": true
     },
     {
-      "id": "V44-3DASSETS-32509",
-      "commit": "332efaaaa229f20b4235ab7fa200eeb75d82554d",
-      "path": "Delivery/V32/V44-3DASSETS-32509.glb.gz.part000",
-      "original_sha256": "e5fafbb8c1ef772e94fff7741af1bbc7f01fc96967e8445fe3a8ad59d591edf0",
+      "id": "V44-3DASSETS-16863",
+      "commit": "c04feeb3373557062185f963e9efc72b8dfcb027",
+      "path": "Delivery/V32/V44-3DASSETS-16863.glb.gz.part000",
+      "original_sha256": "dc9640815126866a1b97e05cbab2e247f60de9fcb26073f1ace331f42f95e443",
       "verified": true
     },
     {
-      "id": "V44-3DASSETS-32508",
-      "commit": "332efaaaa229f20b4235ab7fa200eeb75d82554d",
-      "path": "Delivery/V32/V44-3DASSETS-32508.glb.gz.part000",
-      "original_sha256": "1f51df1e4f17991c72aa19c9e6eba5d99319f57ae651cbfd422f6561180d0496",
+      "id": "V44-3DASSETS-16849",
+      "commit": "c04feeb3373557062185f963e9efc72b8dfcb027",
+      "path": "Delivery/V32/V44-3DASSETS-16849.glb.gz.part000",
+      "original_sha256": "29b5c41079125159e5e1d96fce7a9c94bc84f8d791632b9080eea82fd75d7b67",
       "verified": true
     },
     {
-      "id": "V44-3DASSETS-32505",
-      "commit": "332efaaaa229f20b4235ab7fa200eeb75d82554d",
-      "path": "Delivery/V32/V44-3DASSETS-32505.glb.gz.part000",
-      "original_sha256": "67ee2633a56f9f1f84542ce036ba3f9fbda427cec4d3584958fb0e680ab4166d",
+      "id": "V44-3DASSETS-16856",
+      "commit": "c04feeb3373557062185f963e9efc72b8dfcb027",
+      "path": "Delivery/V32/V44-3DASSETS-16856.glb.gz.part000",
+      "original_sha256": "8c740a242c75b44df4ba823c40cf8c8ac9eae3c708f74485381f3e0b5673a5ac",
       "verified": true
     },
     {
-      "id": "V44-3DASSETS-32506",
-      "commit": "332efaaaa229f20b4235ab7fa200eeb75d82554d",
-      "path": "Delivery/V32/V44-3DASSETS-32506.glb.gz.part000",
-      "original_sha256": "b3ba27156e306e7e8eec8289813b3050c2e10ec92500e6df41d032f36cc5ea76",
+      "id": "V44-3DASSETS-16860",
+      "commit": "c04feeb3373557062185f963e9efc72b8dfcb027",
+      "path": "Delivery/V32/V44-3DASSETS-16860.glb.gz.part000",
+      "original_sha256": "0e12265469afe535298a644ca750def9b04ef41ef2250cb2b7c74f0565319cd5",
       "verified": true
     },
     {
-      "id": "V44-3DASSETS-32512",
-      "commit": "332efaaaa229f20b4235ab7fa200eeb75d82554d",
-      "path": "Delivery/V32/V44-3DASSETS-32512.glb.gz.part000",
-      "original_sha256": "da504f1d86633614f0a1462f6c76ffcfd2ff56a2028c2eea4bfcfd73e450097a",
+      "id": "V44-3DASSETS-16861",
+      "commit": "c04feeb3373557062185f963e9efc72b8dfcb027",
+      "path": "Delivery/V32/V44-3DASSETS-16861.glb.gz.part000",
+      "original_sha256": "3bfabc65659c8d14adcc586797c5524ff6f8d2d1ce75af90fea11d2635039aa3",
       "verified": true
     },
     {
-      "id": "V44-3DASSETS-32507",
-      "commit": "332efaaaa229f20b4235ab7fa200eeb75d82554d",
-      "path": "Delivery/V32/V44-3DASSETS-32507.glb.gz.part000",
-      "original_sha256": "da9e14e767cdaa2539b7914763c9cff2fb909ed00be3fbd731ac3548fcbc0311",
+      "id": "V44-3DASSETS-16864",
+      "commit": "c04feeb3373557062185f963e9efc72b8dfcb027",
+      "path": "Delivery/V32/V44-3DASSETS-16864.glb.gz.part000",
+      "original_sha256": "518e3f676bcf4fa7ce6a5747109f39560e298e586ef84d96771053fb116904d0",
       "verified": true
     },
     {
-      "id": "V44-3DASSETS-32511",
-      "commit": "332efaaaa229f20b4235ab7fa200eeb75d82554d",
-      "path": "Delivery/V32/V44-3DASSETS-32511.glb.gz.part000",
-      "original_sha256": "7b73aded5f400a98c1768e5ec31f2f561909f95bd87c3d93036ab8d766c8b880",
+      "id": "V44-3DASSETS-16846",
+      "commit": "c04feeb3373557062185f963e9efc72b8dfcb027",
+      "path": "Delivery/V32/V44-3DASSETS-16846.glb.gz.part000",
+      "original_sha256": "a0aab6f3ca1dcebd4726319387e8b7a7e7bd7cc98e1dc9441dbae7cf7dc968af",
       "verified": true
     },
     {
-      "id": "V44-3DASSETS-32510",
-      "commit": "332efaaaa229f20b4235ab7fa200eeb75d82554d",
-      "path": "Delivery/V32/V44-3DASSETS-32510.glb.gz.part000",
-      "original_sha256": "e3fa3528cc5eadfc2a5ce40b8403c8bedb27fdba114bcc0773462f09371552f6",
+      "id": "V44-3DASSETS-16848",
+      "commit": "c04feeb3373557062185f963e9efc72b8dfcb027",
+      "path": "Delivery/V32/V44-3DASSETS-16848.glb.gz.part000",
+      "original_sha256": "ff9f9dadca09a7ba02dc0a7c931fc9ab6bf4960fe4311d31737c71f8e61f44c8",
       "verified": true
     },
     {
-      "id": "V44-3DASSETS-32519",
-      "commit": "332efaaaa229f20b4235ab7fa200eeb75d82554d",
-      "path": "Delivery/V32/V44-3DASSETS-32519.glb.gz.part000",
-      "original_sha256": "c199e0cec9246c67b9f74171a452d03ef61dc70d617190cb130a0e8fb22d4503",
+      "id": "V44-3DASSETS-24491",
+      "commit": "c04feeb3373557062185f963e9efc72b8dfcb027",
+      "path": "Delivery/V32/V44-3DASSETS-24491.glb.gz.part000",
+      "original_sha256": "e9d8f5d7a702b8cc4273b538ba4f6011eb72d462677daa7e8f8a863c7f106379",
       "verified": true
     },
     {
-      "id": "V44-3DASSETS-32515",
-      "commit": "332efaaaa229f20b4235ab7fa200eeb75d82554d",
-      "path": "Delivery/V32/V44-3DASSETS-32515.glb.gz.part000",
-      "original_sha256": "f2aacadbaa6923e3697b2ecbcd57e563fcd021d5dd67da4d07f033659abf28dd",
+      "id": "V44-3DASSETS-24494",
+      "commit": "c04feeb3373557062185f963e9efc72b8dfcb027",
+      "path": "Delivery/V32/V44-3DASSETS-24494.glb.gz.part000",
+      "original_sha256": "bc65a6d0d9c10bf22f95c17f80f0db63e3d7b3c60776b46c7e8689eaf90468f4",
       "verified": true
     },
     {
-      "id": "V44-3DASSETS-32514",
-      "commit": "332efaaaa229f20b4235ab7fa200eeb75d82554d",
-      "path": "Delivery/V32/V44-3DASSETS-32514.glb.gz.part000",
-      "original_sha256": "c420fceeb1c6eca8bc9ff188282ce08c46804814390aad8405dbe7941135347e",
+      "id": "V44-3DASSETS-16869",
+      "commit": "c04feeb3373557062185f963e9efc72b8dfcb027",
+      "path": "Delivery/V32/V44-3DASSETS-16869.glb.gz.part000",
+      "original_sha256": "bca50d8eaa54c551dc237c7abafc49b953c676c405bbe7509d285a755f44f0fd",
       "verified": true
     },
     {
-      "id": "V44-3DASSETS-32513",
-      "commit": "332efaaaa229f20b4235ab7fa200eeb75d82554d",
-      "path": "Delivery/V32/V44-3DASSETS-32513.glb.gz.part000",
-      "original_sha256": "0aaad2557f7a8088f447a8d70425d64452f6a8b2a02ea13028b7f1b8b5ae9d0a",
+      "id": "V44-3DASSETS-24493",
+      "commit": "c04feeb3373557062185f963e9efc72b8dfcb027",
+      "path": "Delivery/V32/V44-3DASSETS-24493.glb.gz.part000",
+      "original_sha256": "7ff85a2d727478ca73c3230f9c37e27ff203697bc553ff282884907e76113c9a",
       "verified": true
     },
     {
-      "id": "V44-3DASSETS-32533",
-      "commit": "332efaaaa229f20b4235ab7fa200eeb75d82554d",
-      "path": "Delivery/V32/V44-3DASSETS-32533.glb.gz.part000",
-      "original_sha256": "8b5a5ba170a14ec07b42480592ac64a4c395f10a92451c4aae32e564d77047e2",
+      "id": "V44-3DASSETS-24488",
+      "commit": "c04feeb3373557062185f963e9efc72b8dfcb027",
+      "path": "Delivery/V32/V44-3DASSETS-24488.glb.gz.part000",
+      "original_sha256": "43512b8c0d3966c6310569c0c2d8948cdb2caf27eaceab9d60a28332392825d9",
       "verified": true
     },
     {
-      "id": "V44-3DASSETS-32518",
-      "commit": "332efaaaa229f20b4235ab7fa200eeb75d82554d",
-      "path": "Delivery/V32/V44-3DASSETS-32518.glb.gz.part000",
-      "original_sha256": "59e169a99d3e909ebb83e26f6394ab888b1da795d339b6b56c77304e1839b209",
+      "id": "V44-3DASSETS-16865",
+      "commit": "c04feeb3373557062185f963e9efc72b8dfcb027",
+      "path": "Delivery/V32/V44-3DASSETS-16865.glb.gz.part000",
+      "original_sha256": "b293fb35c7fd2a9f414ea95ad2be0fc6085270d11011b6d26726dcc09b9304e7",
       "verified": true
     },
     {
-      "id": "V44-3DASSETS-32516",
-      "commit": "332efaaaa229f20b4235ab7fa200eeb75d82554d",
-      "path": "Delivery/V32/V44-3DASSETS-32516.glb.gz.part000",
-      "original_sha256": "882ce529ade3cc959a258bb9cce739dc66857d94b372179e2c81a0b3eeb97e5e",
+      "id": "V44-3DASSETS-16866",
+      "commit": "c04feeb3373557062185f963e9efc72b8dfcb027",
+      "path": "Delivery/V32/V44-3DASSETS-16866.glb.gz.part000",
+      "original_sha256": "e63f99293175d74c6056ff0038c57a57cc4b05fd79553acb9f6d780fe926df3c",
       "verified": true
     },
     {
-      "id": "V44-3DASSETS-32521",
-      "commit": "332efaaaa229f20b4235ab7fa200eeb75d82554d",
-      "path": "Delivery/V32/V44-3DASSETS-32521.glb.gz.part000",
-      "original_sha256": "7c9bb0fc79efcb2abe41ff2f70b2aa7948384c2e10b59f5c7c7b2e7261fa4e46",
+      "id": "V44-3DASSETS-24490",
+      "commit": "c04feeb3373557062185f963e9efc72b8dfcb027",
+      "path": "Delivery/V32/V44-3DASSETS-24490.glb.gz.part000",
+      "original_sha256": "e8137333d11db50d10b1a67d41d87665648f3c2636a0b140102e775b6f8cb2ac",
       "verified": true
     },
     {
-      "id": "V44-3DASSETS-32538",
-      "commit": "332efaaaa229f20b4235ab7fa200eeb75d82554d",
-      "path": "Delivery/V32/V44-3DASSETS-32538.glb.gz.part000",
-      "original_sha256": "92baa8da4b0a91b15cfbbd2dcef861ef020cbf0a33ed5b6faba71c5a9fe5fb2a",
+      "id": "V44-3DASSETS-24499",
+      "commit": "c04feeb3373557062185f963e9efc72b8dfcb027",
+      "path": "Delivery/V32/V44-3DASSETS-24499.glb.gz.part000",
+      "original_sha256": "3e8e9fb617412316be4473a368c00679f4e9a724b16db5bed29590a0f3620213",
       "verified": true
     },
     {
-      "id": "V44-3DASSETS-32534",
-      "commit": "332efaaaa229f20b4235ab7fa200eeb75d82554d",
-      "path": "Delivery/V32/V44-3DASSETS-32534.glb.gz.part000",
-      "original_sha256": "8827d87c301b0021c55b35390833e93e6b0a1a691dbfe373997725f431fb8957",
+      "id": "V44-3DASSETS-24897",
+      "commit": "c04feeb3373557062185f963e9efc72b8dfcb027",
+      "path": "Delivery/V32/V44-3DASSETS-24897.glb.gz.part000",
+      "original_sha256": "2132c926ff5946fbc0f1d7a7e916815b11ed0ad0e20fae3c04b50f1d97fa557e",
       "verified": true
     },
     {
-      "id": "V44-3DASSETS-32540",
-      "commit": "332efaaaa229f20b4235ab7fa200eeb75d82554d",
-      "path": "Delivery/V32/V44-3DASSETS-32540.glb.gz.part000",
-      "original_sha256": "f393a0a0e99fe9f920735c4f14501f9de38d412bf9cbceabec78a5b32a3b97bd",
+      "id": "V44-3DASSETS-24899",
+      "commit": "c04feeb3373557062185f963e9efc72b8dfcb027",
+      "path": "Delivery/V32/V44-3DASSETS-24899.glb.gz.part000",
+      "original_sha256": "34a69f8cf26a8eed4bb019703a9803d8bdb56bfd4a08e33809824825073d50a9",
       "verified": true
     },
     {
-      "id": "V44-3DASSETS-32539",
-      "commit": "332efaaaa229f20b4235ab7fa200eeb75d82554d",
-      "path": "Delivery/V32/V44-3DASSETS-32539.glb.gz.part000",
-      "original_sha256": "972a0e96b855aa87027380009943118f154c3b3b4ae5dbef248dc8efb3db586d",
+      "id": "V44-3DASSETS-24898",
+      "commit": "c04feeb3373557062185f963e9efc72b8dfcb027",
+      "path": "Delivery/V32/V44-3DASSETS-24898.glb.gz.part000",
+      "original_sha256": "5442e396c182f780934de1d7d40fe87bbadfed3d3db70d699a380a5925d46939",
       "verified": true
     },
     {
-      "id": "V44-3DASSETS-32536",
-      "commit": "332efaaaa229f20b4235ab7fa200eeb75d82554d",
-      "path": "Delivery/V32/V44-3DASSETS-32536.glb.gz.part000",
-      "original_sha256": "ec17a9bc040fc0d6f76d247cfa9375344827bd0c7de8bd98053fa5c531abea82",
+      "id": "V44-3DASSETS-24896",
+      "commit": "c04feeb3373557062185f963e9efc72b8dfcb027",
+      "path": "Delivery/V32/V44-3DASSETS-24896.glb.gz.part000",
+      "original_sha256": "23416312ca0bca339b7bf2db0faf2c349cbde45637a9d62b25be4c97e557c5f4",
       "verified": true
     },
     {
-      "id": "V44-3DASSETS-32537",
-      "commit": "332efaaaa229f20b4235ab7fa200eeb75d82554d",
-      "path": "Delivery/V32/V44-3DASSETS-32537.glb.gz.part000",
-      "original_sha256": "43ebcb23e702eba4876caac1e5ac2750c7532ab4a2e1c125b2c6b50e439cfc87",
+      "id": "V44-3DASSETS-24498",
+      "commit": "c04feeb3373557062185f963e9efc72b8dfcb027",
+      "path": "Delivery/V32/V44-3DASSETS-24498.glb.gz.part000",
+      "original_sha256": "bd50f6df4881ea72761c9fb72e78db347525f4161e52f1af8c01e2c153a1813b",
       "verified": true
     },
     {
-      "id": "V44-3DASSETS-32535",
-      "commit": "332efaaaa229f20b4235ab7fa200eeb75d82554d",
-      "path": "Delivery/V32/V44-3DASSETS-32535.glb.gz.part000",
-      "original_sha256": "7c9b383258a258e5dbb521afb3f1669b78e76eef77dab96ac17740f06b7a8f4b",
+      "id": "V44-3DASSETS-24496",
+      "commit": "c04feeb3373557062185f963e9efc72b8dfcb027",
+      "path": "Delivery/V32/V44-3DASSETS-24496.glb.gz.part000",
+      "original_sha256": "a90b6abd96a690b7daad2e830ab16b87d9ef0db36d503ea94da56e00e0e028b8",
       "verified": true
     },
     {
-      "id": "V44-3DASSETS-32541",
-      "commit": "332efaaaa229f20b4235ab7fa200eeb75d82554d",
-      "path": "Delivery/V32/V44-3DASSETS-32541.glb.gz.part000",
-      "original_sha256": "c84e0b70738a7ef7ce287c86f7ca4e347d10a1fb68837b61f6ccc2cfec7a6577",
+      "id": "V44-3DASSETS-24495",
+      "commit": "c04feeb3373557062185f963e9efc72b8dfcb027",
+      "path": "Delivery/V32/V44-3DASSETS-24495.glb.gz.part000",
+      "original_sha256": "f8af527338bc6646c94674d2f81f29ade647ba31e51b941e015b1260a9a70a6c",
       "verified": true
     },
     {
-      "id": "V44-3DASSETS-32542",
-      "commit": "332efaaaa229f20b4235ab7fa200eeb75d82554d",
-      "path": "Delivery/V32/V44-3DASSETS-32542.glb.gz.part000",
-      "original_sha256": "5cd3a5e2750f28abec13b41cbf4c84544a40d1506177bb6ac21288e8f592f558",
+      "id": "V44-3DASSETS-24900",
+      "commit": "c04feeb3373557062185f963e9efc72b8dfcb027",
+      "path": "Delivery/V32/V44-3DASSETS-24900.glb.gz.part000",
+      "original_sha256": "db82d3996027ac86976784c65ea86c513932282f7ded0cac3910ec35243283bd",
+      "verified": true
+    },
+    {
+      "id": "V44-3DASSETS-24906",
+      "commit": "c04feeb3373557062185f963e9efc72b8dfcb027",
+      "path": "Delivery/V32/V44-3DASSETS-24906.glb.gz.part000",
+      "original_sha256": "5d5ba8d062e1caa1b14ce5b3fce8aa590d259d00ef084d0d691386a55e8ef769",
+      "verified": true
+    },
+    {
+      "id": "V44-3DASSETS-24902",
+      "commit": "c04feeb3373557062185f963e9efc72b8dfcb027",
+      "path": "Delivery/V32/V44-3DASSETS-24902.glb.gz.part000",
+      "original_sha256": "d1f5c5113c327450a7702f3f85b51fed873481f8f98ce1203893343bb8ed3dc8",
+      "verified": true
+    },
+    {
+      "id": "V44-3DASSETS-24904",
+      "commit": "c04feeb3373557062185f963e9efc72b8dfcb027",
+      "path": "Delivery/V32/V44-3DASSETS-24904.glb.gz.part000",
+      "original_sha256": "c179f138b53e1234b05b3be89d0308ccab690dfba0c8ab4bb73bfc200c98ba93",
+      "verified": true
+    },
+    {
+      "id": "V44-3DASSETS-24901",
+      "commit": "c04feeb3373557062185f963e9efc72b8dfcb027",
+      "path": "Delivery/V32/V44-3DASSETS-24901.glb.gz.part000",
+      "original_sha256": "e0853ef8cdd7309f8b4cf88b93db035780dc1d2f2a011f1e35d0cfa7e0eebf8a",
+      "verified": true
+    },
+    {
+      "id": "V44-3DASSETS-24905",
+      "commit": "c04feeb3373557062185f963e9efc72b8dfcb027",
+      "path": "Delivery/V32/V44-3DASSETS-24905.glb.gz.part000",
+      "original_sha256": "5b14ff7a090648690d61f9261fd7377cd05c30220ba8cd804bfb09d2c814072c",
+      "verified": true
+    },
+    {
+      "id": "V44-3DASSETS-24907",
+      "commit": "c04feeb3373557062185f963e9efc72b8dfcb027",
+      "path": "Delivery/V32/V44-3DASSETS-24907.glb.gz.part000",
+      "original_sha256": "b53673b54e1c07368060ca3fb2d6a99e3240292027c4283f12c30aeca3b4467a",
+      "verified": true
+    },
+    {
+      "id": "V44-3DASSETS-24903",
+      "commit": "c04feeb3373557062185f963e9efc72b8dfcb027",
+      "path": "Delivery/V32/V44-3DASSETS-24903.glb.gz.part000",
+      "original_sha256": "420d776f137fc32b2dcbb74b56177ae07613c099f2b6d1d62f79f8c32af1754e",
+      "verified": true
+    },
+    {
+      "id": "V44-3DASSETS-29025",
+      "commit": "c04feeb3373557062185f963e9efc72b8dfcb027",
+      "path": "Delivery/V32/V44-3DASSETS-29025.glb.gz.part000",
+      "original_sha256": "8d49915d7300dc3ced5c675b7e8f4d74229c29a6f2557bcab7a4f3f08bf028cf",
+      "verified": true
+    },
+    {
+      "id": "V44-3DASSETS-24910",
+      "commit": "c04feeb3373557062185f963e9efc72b8dfcb027",
+      "path": "Delivery/V32/V44-3DASSETS-24910.glb.gz.part000",
+      "original_sha256": "0d691e1e16df12d5383ee31dd83da3fae6fefced1be8a0fbee6d5bb63586725a",
+      "verified": true
+    },
+    {
+      "id": "V44-3DASSETS-29027",
+      "commit": "c04feeb3373557062185f963e9efc72b8dfcb027",
+      "path": "Delivery/V32/V44-3DASSETS-29027.glb.gz.part000",
+      "original_sha256": "4b3bf7a01246d8bfe70533cb488c261841572da4d8bb21fc23105a493e76d52b",
+      "verified": true
+    },
+    {
+      "id": "V44-3DASSETS-24908",
+      "commit": "c04feeb3373557062185f963e9efc72b8dfcb027",
+      "path": "Delivery/V32/V44-3DASSETS-24908.glb.gz.part000",
+      "original_sha256": "108256082278869d204ffcf9a8e62662017f29411d25c75f8db3f3af9edf7d66",
+      "verified": true
+    },
+    {
+      "id": "V44-3DASSETS-24911",
+      "commit": "c04feeb3373557062185f963e9efc72b8dfcb027",
+      "path": "Delivery/V32/V44-3DASSETS-24911.glb.gz.part000",
+      "original_sha256": "f2eefd4a262d55c4f4fcbc606921d471cb36c1c8dc9a87a899cd6921d6fc50dc",
+      "verified": true
+    },
+    {
+      "id": "V44-3DASSETS-29024",
+      "commit": "c04feeb3373557062185f963e9efc72b8dfcb027",
+      "path": "Delivery/V32/V44-3DASSETS-29024.glb.gz.part000",
+      "original_sha256": "48d2b7b29720bf79993fbd8738b509ef2bca7ade26d66d8c6bcda386f24a3a24",
+      "verified": true
+    },
+    {
+      "id": "V44-3DASSETS-29028",
+      "commit": "c04feeb3373557062185f963e9efc72b8dfcb027",
+      "path": "Delivery/V32/V44-3DASSETS-29028.glb.gz.part000",
+      "original_sha256": "fdb959f1a80cf2b24a0b4b4578e64faf8066fc3797df6095c2b18b7157823884",
+      "verified": true
+    },
+    {
+      "id": "V44-3DASSETS-24909",
+      "commit": "c04feeb3373557062185f963e9efc72b8dfcb027",
+      "path": "Delivery/V32/V44-3DASSETS-24909.glb.gz.part000",
+      "original_sha256": "3ac7d6058773ba49ea128f14b83dfe137d2096dde077e4892b9ff143823b6978",
+      "verified": true
+    },
+    {
+      "id": "V44-3DASSETS-29112",
+      "commit": "c04feeb3373557062185f963e9efc72b8dfcb027",
+      "path": "Delivery/V32/V44-3DASSETS-29112.glb.gz.part000",
+      "original_sha256": "d622635bd5bf1c9ed7c282c9ab350f75ca26498f835f243f4d1a18cd277d425d",
+      "verified": true
+    },
+    {
+      "id": "V44-3DASSETS-29114",
+      "commit": "c04feeb3373557062185f963e9efc72b8dfcb027",
+      "path": "Delivery/V32/V44-3DASSETS-29114.glb.gz.part000",
+      "original_sha256": "e6afe7df0dbb7334939f963b008de577719d39fa9dfa0f17c29149711376bd39",
+      "verified": true
+    },
+    {
+      "id": "V44-3DASSETS-29030",
+      "commit": "c04feeb3373557062185f963e9efc72b8dfcb027",
+      "path": "Delivery/V32/V44-3DASSETS-29030.glb.gz.part000",
+      "original_sha256": "54f5f1617e3ad34e26faeebb0302c7b1d1da2dac14c6f869184ba9f3f1e57e05",
+      "verified": true
+    },
+    {
+      "id": "V44-3DASSETS-29029",
+      "commit": "c04feeb3373557062185f963e9efc72b8dfcb027",
+      "path": "Delivery/V32/V44-3DASSETS-29029.glb.gz.part000",
+      "original_sha256": "4d8c4d1e79b8452f3788abb0079488ce0c7d6cc6662dc28e0ae42bf3c7e78d30",
+      "verified": true
+    },
+    {
+      "id": "V44-3DASSETS-29111",
+      "commit": "c04feeb3373557062185f963e9efc72b8dfcb027",
+      "path": "Delivery/V32/V44-3DASSETS-29111.glb.gz.part000",
+      "original_sha256": "83e65d505dba17025e094c65a6017609f5cf9ef2c622031997a3ccc80d198aac",
+      "verified": true
+    },
+    {
+      "id": "V44-3DASSETS-29109",
+      "commit": "c04feeb3373557062185f963e9efc72b8dfcb027",
+      "path": "Delivery/V32/V44-3DASSETS-29109.glb.gz.part000",
+      "original_sha256": "b0b5bd2bd699a05339b5d1c4d9dc606f15879a714fc5eb7a22df971ca92f7262",
+      "verified": true
+    },
+    {
+      "id": "V44-3DASSETS-29031",
+      "commit": "c04feeb3373557062185f963e9efc72b8dfcb027",
+      "path": "Delivery/V32/V44-3DASSETS-29031.glb.gz.part000",
+      "original_sha256": "d29afb79c66036e25e55c560adcf1a86759ead13ec94b8da816f0a5ca407c5ec",
+      "verified": true
+    },
+    {
+      "id": "V44-3DASSETS-29113",
+      "commit": "c04feeb3373557062185f963e9efc72b8dfcb027",
+      "path": "Delivery/V32/V44-3DASSETS-29113.glb.gz.part000",
+      "original_sha256": "08d03f4f74e7d0a6593f7d64e83cdf95db9598f87f1c318037e39f22b4b2625f",
+      "verified": true
+    },
+    {
+      "id": "V44-3DASSETS-29115",
+      "commit": "c04feeb3373557062185f963e9efc72b8dfcb027",
+      "path": "Delivery/V32/V44-3DASSETS-29115.glb.gz.part000",
+      "original_sha256": "6c5f25fb6286fe8c2f0c781ce4837f7325c1a36a37729bcae2a6928297ba44e0",
+      "verified": true
+    },
+    {
+      "id": "V44-3DASSETS-29117",
+      "commit": "c04feeb3373557062185f963e9efc72b8dfcb027",
+      "path": "Delivery/V32/V44-3DASSETS-29117.glb.gz.part000",
+      "original_sha256": "9bcd0a06ea33494a8c177e69f5d760bd02a29a5d24d6b8e58cce556558f35a14",
+      "verified": true
+    },
+    {
+      "id": "V44-3DASSETS-29120",
+      "commit": "c04feeb3373557062185f963e9efc72b8dfcb027",
+      "path": "Delivery/V32/V44-3DASSETS-29120.glb.gz.part000",
+      "original_sha256": "830a86bd9b2d61192bd054e4a801650fb031f34cc8674b041bc863744ca63c3c",
+      "verified": true
+    },
+    {
+      "id": "V44-3DASSETS-29119",
+      "commit": "c04feeb3373557062185f963e9efc72b8dfcb027",
+      "path": "Delivery/V32/V44-3DASSETS-29119.glb.gz.part000",
+      "original_sha256": "a317eb28e9325ee8073778a943d699c7a006352f9db19ca1de6442d1a73f61a0",
+      "verified": true
+    },
+    {
+      "id": "V44-3DASSETS-29116",
+      "commit": "c04feeb3373557062185f963e9efc72b8dfcb027",
+      "path": "Delivery/V32/V44-3DASSETS-29116.glb.gz.part000",
+      "original_sha256": "aeab01e60652a111b4817662c592ab74b02f6ddbe0f4763e0573199391e5b9c2",
+      "verified": true
+    },
+    {
+      "id": "V44-3DASSETS-35688",
+      "commit": "c04feeb3373557062185f963e9efc72b8dfcb027",
+      "path": "Delivery/V32/V44-3DASSETS-35688.glb.gz.part000",
+      "original_sha256": "7d4b4c87a9f9a68ab7f40ed51da0bea632cd3f65bc889559b6cc970106b4b10d",
+      "verified": true
+    },
+    {
+      "id": "V44-3DASSETS-35686",
+      "commit": "c04feeb3373557062185f963e9efc72b8dfcb027",
+      "path": "Delivery/V32/V44-3DASSETS-35686.glb.gz.part000",
+      "original_sha256": "7a11bc9e8aa498237075260ac603d0e4344b14cc491d8bdfebdfa797120631ff",
+      "verified": true
+    },
+    {
+      "id": "V44-3DASSETS-35685",
+      "commit": "c04feeb3373557062185f963e9efc72b8dfcb027",
+      "path": "Delivery/V32/V44-3DASSETS-35685.glb.gz.part000",
+      "original_sha256": "cd56e6fe77c7066aaabc62cee77bc21662950825c708b355f452b35d5c6607ca",
+      "verified": true
+    },
+    {
+      "id": "V44-3DASSETS-35694",
+      "commit": "c04feeb3373557062185f963e9efc72b8dfcb027",
+      "path": "Delivery/V32/V44-3DASSETS-35694.glb.gz.part000",
+      "original_sha256": "ea68402e94d998a13c7c0676b0021988d20f28685e6bb2433bfc1b700a8d9d91",
+      "verified": true
+    },
+    {
+      "id": "V44-3DASSETS-35690",
+      "commit": "c04feeb3373557062185f963e9efc72b8dfcb027",
+      "path": "Delivery/V32/V44-3DASSETS-35690.glb.gz.part000",
+      "original_sha256": "066d35fbc2cd0ea5200c0023ad32ead009949d4c7cafd73ef8599e6be40c7af3",
+      "verified": true
+    },
+    {
+      "id": "V44-3DASSETS-35691",
+      "commit": "c04feeb3373557062185f963e9efc72b8dfcb027",
+      "path": "Delivery/V32/V44-3DASSETS-35691.glb.gz.part000",
+      "original_sha256": "eaef005fe164201282f8f8034990b89083a9b4f8b8b5a0b720f53f5778396277",
+      "verified": true
+    },
+    {
+      "id": "V44-3DASSETS-35689",
+      "commit": "c04feeb3373557062185f963e9efc72b8dfcb027",
+      "path": "Delivery/V32/V44-3DASSETS-35689.glb.gz.part000",
+      "original_sha256": "2bd4860eb76cd78bc06a95b6eb1b79f01ccfa5687a50ff3f97c91d448b901aa3",
+      "verified": true
+    },
+    {
+      "id": "V44-3DASSETS-35692",
+      "commit": "c04feeb3373557062185f963e9efc72b8dfcb027",
+      "path": "Delivery/V32/V44-3DASSETS-35692.glb.gz.part000",
+      "original_sha256": "312730868d037aec60580aa22746408e60f60eac69f63404ce2fb39727327a3a",
+      "verified": true
+    },
+    {
+      "id": "V44-3DASSETS-35693",
+      "commit": "c04feeb3373557062185f963e9efc72b8dfcb027",
+      "path": "Delivery/V32/V44-3DASSETS-35693.glb.gz.part000",
+      "original_sha256": "7fd559dfa5da60c07275975dfa2d0ecf088a96026d0a34e26f34d64a492aee5a",
+      "verified": true
+    },
+    {
+      "id": "V44-3DASSETS-35696",
+      "commit": "c04feeb3373557062185f963e9efc72b8dfcb027",
+      "path": "Delivery/V32/V44-3DASSETS-35696.glb.gz.part000",
+      "original_sha256": "a73a9e15a708fab9ffdc1d6eca33c39704f8d93d2fc283dd0e0f9f4625042da4",
+      "verified": true
+    },
+    {
+      "id": "V44-3DASSETS-35695",
+      "commit": "c04feeb3373557062185f963e9efc72b8dfcb027",
+      "path": "Delivery/V32/V44-3DASSETS-35695.glb.gz.part000",
+      "original_sha256": "59bc2f54b5a56106b08326bd0dff9c9853577d90f6b742e86106b6c8adcf55bd",
       "verified": true
     }
   ],
@@ -668,7 +944,7 @@
           "classification": "International"
         }
       ],
-      "status": "PASS",
+      "status": "PASS_SOURCE_TITLE_OR_DESCRIPTION",
       "note": "Returned a source-supported matching vehicle type; not a production or runtime test."
     },
     {
@@ -687,10 +963,10 @@
           "classification": "International"
         },
         {
-          "id": "V20-MINT-INDIAN-PASSENGER-TRAIN",
-          "title": "Indian Passenger Train",
-          "description": "A short train on dark track made of a red and white electric locomotive with a cream stripe and a gold pantograph on the roof, followed by two blue and white passenger coaches.",
-          "classification": "Indian"
+          "id": "V44-3DASSETS-13669",
+          "title": "Tram train unit",
+          "description": "A dual mode tram train that works both street tramways and heavy rail: two lofted sections on three bogies joined by concertina bellows, a 0.66 m floor line, wrap-around screens at both cab ends, four double doors a side, automatic couplers at modern coupler height, a single arm pantograph and collector shoegear on the leading bogie. Wheel flanges rest on y=0 so the rail plane sits at y=0.03; place the vehicle at y=0.57 over a track module to stand it on the railhead. Automatic coupler ports sit at each end at y=1.07. Bounding size 3.06 x 5.71 x 19.86 m (X x Y x Z). Metre units, +Y up, +Z forward, resting at y=0. Named pivot nodes: door-r1-a, door-r1-b, door-r2-a, door-r2-b, door-r3-a, door-r3-b, door-r4-a, door-r4-b, door-l1-a, door-l1-b and 21 more. Rigid node-transform clips: open, close and wheel-roll. No skinning. No collision or navigation data.",
+          "classification": "International"
         }
       ],
       "status": "PARTIAL",
@@ -743,7 +1019,7 @@
           "classification": "International"
         }
       ],
-      "status": "PASS",
+      "status": "PASS_SOURCE_TITLE_OR_DESCRIPTION",
       "note": "Returned a source-supported matching vehicle type; not a production or runtime test."
     },
     {
@@ -768,37 +1044,43 @@
           "classification": "Indian"
         }
       ],
-      "status": "PASS",
+      "status": "PASS_SOURCE_TITLE_OR_DESCRIPTION",
       "note": "Returned a source-supported matching vehicle type; not a production or runtime test."
     },
     {
       "query": "Agricultural tractor",
       "results": [
         {
-          "id": "V44-3DASSETS-20024",
-          "title": "Farm tractor",
-          "description": "Large rear wheels, small front wheels, glazed cab and rear drawbar. Dimensions 2.33 x 2.53 x 3.67 m (width, height, length). Metres, +Y up, +Z nose, footprint centred and lowest point at y=0. Pivot nodes: wheel-front-right, wheel-front-left, wheel-rear-right, wheel-rear-left. Static geometry; no animation, rig, collision or navigation data. Doors and control surfaces are fixed unless a pivot is listed. Watercraft use keel/skid baseline, not a waterline. Original generic design.",
+          "id": "V44-3DASSETS-16840",
+          "title": "Mid size row crop tractor",
+          "description": "A four-wheel-drive row-crop tractor of about 150 horsepower with a lofted bonnet, glazed four-post cab, agricultural lug tyres, rear fenders, exhaust and intake stacks, and a full rear three-point linkage with power take-off and drawbar. Measures 2.46 by 2.89 by 4.93 m (X by Y by Z), metre units, +Y up, +Z forward, resting on y=0. Named nodes with their own pivots: cab-door-left, cab-door-right, wheel-rear-right, wheel-rear-left, wheel-front-right, wheel-front-left. The rear hitch port marks the drawbar pin at 0.55 m. Rigid node-transform clips: open, close and wheel-roll. No skinning. No collision or navigation data.",
           "classification": "International"
         },
         {
-          "id": "V20-MINT-INDIAN-FARM-TRACTOR",
-          "title": "Indian Farm Tractor",
-          "description": "Vintage-style farm tractor with a blue hood and fenders, orange-red chassis and wheel rims, black rubber tires, a tall exhaust pipe, a steering wheel and a black seat back.",
-          "classification": "Indian"
+          "id": "V44-3DASSETS-16839",
+          "title": "Twin track rubber tracked tractor",
+          "description": "A tracked tractor running on two rubber belts over a drive sprocket, front idler and three mid rollers, with a lofted bonnet, glazed cab and rear three-point linkage. Measures 2.62 by 3.05 by 5.39 m (X by Y by Z), metre units, +Y up, +Z forward, resting on y=0. Named nodes with their own pivots: track-left, track-right, cab-door-left, cab-door-right. Rigid node-transform clips: open and close. No skinning. No collision or navigation data.",
+          "classification": "International"
         },
         {
-          "id": "V26-MINT-POWER-TILLER-WALKING-TRACTOR",
-          "title": "Power Tiller Walking Tractor",
-          "description": "Power Tiller Walking Tractor; vehicles machinery asset identified by source title. Visual characteristics not independently inspected.",
-          "classification": "Indian"
+          "id": "V44-3DASSETS-16844",
+          "title": "Compact utility tractor",
+          "description": "A small open-station utility tractor with a folding roll bar, exposed operator platform, seat and steering wheel, narrow lug tyres and a compact three-point linkage. Measures 1.80 by 1.98 by 3.81 m (X by Y by Z), metre units, +Y up, +Z forward, resting on y=0. Named nodes with their own pivots: steering-wheel, wheel-rear-right, wheel-rear-left, wheel-front-right, wheel-front-left. Rigid node-transform clips: steer and wheel-roll. No skinning. No collision or navigation data.",
+          "classification": "International"
         }
       ],
-      "status": "PASS",
+      "status": "PASS_SOURCE_TITLE_OR_DESCRIPTION",
       "note": "Returned a source-supported matching vehicle type; not a production or runtime test."
     },
     {
       "query": "Construction excavator",
       "results": [
+        {
+          "id": "V44-3DASSETS-35686",
+          "title": "Tracked excavator with digging bucket",
+          "description": "Twenty two tonne tracked excavator 9 m long: a yellow house with a glazed cab, a counterweight and a ribbed engine deck on a slew ring, a boom and dipper that raise on the foot pin and a toothed digging bucket parented to them, so the two travel together. Free 3D model for demolition, site clearance and construction game scenes in Unity, Godot, Unreal, three.js and Blender. Overall 2.76 by 4.11 by 8.29 m (X by Y by Z). Metre units, +Y up, the working face toward +Z, resting on y=0 with the origin on the footprint. The bucket hangs off the boom as a parented node, so raising the boom carries the bucket with it. Rigid node-transform clips: boom-open, boom-close, bucket-open and bucket-close. No skinning. The track belts, sprockets, idlers and rollers are modelled solid and never drive, and the boom, dipper and bucket rams are solid stubs that never extend; the dipper is part of the boom node, because a second free joint is not reachable with one rigid transform per node. No plant manufacturer name, badge or model number appears anywhere. No plant manufacturer, demolition contractor or equipment brand name, badge or artwork anywhere: every livery is invented and every sign face and plate is blank.",
+          "classification": "International"
+        },
         {
           "id": "V31-MINT-MINI-EXCAVATOR",
           "title": "Mini Excavator",
@@ -806,19 +1088,13 @@
           "classification": "International"
         },
         {
-          "id": "V31-MINT-ASPHALT-PAVER",
-          "title": "Asphalt Paver",
-          "description": "Asphalt Paver; vehicles machinery asset identified by source title. Visual characteristics not independently inspected.",
-          "classification": "International"
-        },
-        {
-          "id": "V31-MINT-BACKHOE-LOADER",
-          "title": "Backhoe Loader",
-          "description": "Backhoe Loader; vehicles machinery asset identified by source title. Visual characteristics not independently inspected.",
+          "id": "V44-3DASSETS-35688",
+          "title": "High reach demolition excavator",
+          "description": "High reach demolition machine 14 m tall on a widened tracked base: a yellow house with a tilting guarded cab and screens, a three piece boom standing up to the top of a building and a pulveriser jaw head parented to it, the machine that takes a structure down floor by floor. Free 3D model for demolition, site clearance and construction game scenes in Unity, Godot, Unreal, three.js and Blender. Overall 4.20 by 13.60 by 7.84 m (X by Y by Z). Metre units, +Y up, the working face toward +Z, resting on y=0 with the origin on the footprint. The pulveriser head hangs off the boom as a parented node, so raising the boom carries the head with it. Rigid node-transform clips: open and close. No skinning. The jaws never close and the cab never tilts: both are separate hydraulic circuits and neither is reachable with one rigid node transform on this node. The track belts, the outrigger pads, the rams and the guarding are modelled solid. No plant manufacturer name, badge or model number appears anywhere. No plant manufacturer, demolition contractor or equipment brand name, badge or artwork anywhere: every livery is invented and every sign face and plate is blank.",
           "classification": "International"
         }
       ],
-      "status": "PASS",
+      "status": "PASS_SOURCE_TITLE_OR_DESCRIPTION",
       "note": "Returned a source-supported matching vehicle type; not a production or runtime test."
     },
     {
@@ -843,7 +1119,7 @@
           "classification": "International"
         }
       ],
-      "status": "PASS",
+      "status": "PASS_SOURCE_TITLE_OR_DESCRIPTION",
       "note": "Returned a source-supported matching vehicle type; not a production or runtime test."
     },
     {
@@ -868,7 +1144,7 @@
           "classification": "Indian"
         }
       ],
-      "status": "PASS",
+      "status": "PASS_SOURCE_TITLE_OR_DESCRIPTION",
       "note": "Returned a source-supported matching vehicle type; not a production or runtime test."
     },
     {
@@ -893,7 +1169,7 @@
           "classification": "International"
         }
       ],
-      "status": "PASS",
+      "status": "PASS_SOURCE_TITLE_OR_DESCRIPTION",
       "note": "Returned a source-supported matching vehicle type; not a production or runtime test."
     },
     {
@@ -931,18 +1207,30 @@
           "classification": "International"
         },
         {
+          "id": "V44-3DASSETS-24905",
+          "title": "Ambulance",
+          "description": "Ambulance from the vehicles chapter. Solid cubic construction in metres, +Y up and +Z front. Dimensions 2.52 × 2.80 × 5.85 m. Cubic wheels turn on their own axles with a rigid wheel-roll clip; no skinning, collision or navigation data.",
+          "classification": "International"
+        },
+        {
           "id": "V44-CIDADE-AMBULANCIA",
           "title": "Ambulance",
           "description": "Ambulance — low-poly city kit model, creator-documented.",
           "classification": "International"
         }
       ],
-      "status": "PASS",
+      "status": "PASS_SOURCE_TITLE_OR_DESCRIPTION",
       "note": "Returned a source-supported matching vehicle type; not a production or runtime test."
     },
     {
       "query": "Fire engine",
       "results": [
+        {
+          "id": "V44-3DASSETS-24904",
+          "title": "Fire Engine",
+          "description": "Fire Engine from the vehicles chapter. Solid cubic construction in metres, +Y up and +Z front. Dimensions 2.82 × 3.20 × 7.35 m. Cubic wheels turn on their own axles with a rigid wheel-roll clip; no skinning, collision or navigation data.",
+          "classification": "International"
+        },
         {
           "id": "V31-MINT-AERIAL-LADDER-FIRE-TRUCK",
           "title": "Aerial Ladder Fire Truck",
@@ -954,15 +1242,9 @@
           "title": "Mid engine sports car",
           "description": "A mid engine two seat sports car: low nose, cab forward glasshouse, wide rear track and a slatted engine deck. Dimensions 2.14 x 1.33 x 4.62 m (X x Y x Z). Origin centred on the footprint with the tyres resting at ground level; metre units, +Y up, +Z forward, wheel axles along X. Named pivots: steering at (0.4, 0.64, 0.06); door-front-right at (1.02, 0.52, 0.43); door-front-left at (-1.02, 0.52, 0.43); bonnet at (0, 0.79, 0.48); boot at (0, 0.79, -0.76); wheel-front-right at (0.83, 0.38, 1.33); wheel-front-left at (-0.83, 0.38, 1.33); wheel-rear-right at (0.83, 0.38, -1.33); wheel-rear-left at (-0.83, 0.38, -1.33). Wiper arms, suspension travel and any convertible roof mechanism are static: none is reachable with a single rigid node transform. Rigid node-transform clips door-open, door-close, bonnet-open, bonnet-close, boot-open, boot-close, steer, wheel-roll drive named nodes on their own pivots. No skinning and no skeleton. Original generic design: no manufacturer, model, badge, grille signature or wheel design is referenced and every number plate is blank. Realistic road palette of silver, deep blue, signal red, fleet white and graphite paint over dark rubber and plastic trim, tinted glazing, bright alloy, structural steel, grey cabin cloth and poured concrete, with emissive white, red, amber, blue and green lamp surfaces. Free 3D model for Unity, Godot, Unreal, three.js and Blender. No collision or navigation data.",
           "classification": "International"
-        },
-        {
-          "id": "V44-CIDADE-CAMINHAO-BOMBEIROS",
-          "title": "Fire truck",
-          "description": "Fire truck — low-poly city kit model, creator-documented.",
-          "classification": "International"
         }
       ],
-      "status": "PASS",
+      "status": "PASS_SOURCE_TITLE_OR_DESCRIPTION",
       "note": "Returned a source-supported matching vehicle type; not a production or runtime test."
     },
     {
