@@ -1,0 +1,73 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "maki-roe — Kenney, CC0-1.0 (https://creativecommons.org/publicdomain/zero/1.0/).\nOriginal creator pack: https://kenney.nl/assets/food-kit\nUnchanged original GLB from https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/food-kit/Models/GLB%20format/maki-roe.glb\nLossless gzip package. Shared original texture Textures/colormap.png: V41-KENNEY-FOOD-KIT-COLORMAP.png.gz.part000. Attribution optional.\n",
+  "context": "International CC0 Kenney low-poly kit; creator license bundled in mirrored pack; no Indian provenance.",
+  "model_type": "GLB mesh",
+  "description": "maki roe — Kenney food kit low-poly model.",
+  "file_format": "GLB",
+  "regional_reference": "https://kenney.nl/assets/food-kit",
+  "sha256": "24ee96711ae6ae68f94fc3d78268c0e10a66e8757b60a733d7b3624e4f1d0acb",
+  "files": [
+    {
+      "path": "Assets/International/V41-KENNEY-FOOD-KIT/V41-KENNEY-FOOD-KIT-MAKI-ROE.glb",
+      "bytes": 6568,
+      "sha256": "24ee96711ae6ae68f94fc3d78268c0e10a66e8757b60a733d7b3624e4f1d0acb",
+      "package": {
+        "path": "Delivery/V32/V41-KENNEY-FOOD-KIT-MAKI-ROE.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "f584a5870fdfadda2883435ea286d6876aea0115c582e7e6b45b51852b39d78e",
+        "bytes": 1930,
+        "parts": [
+          {
+            "path": "Delivery/V32/V41-KENNEY-FOOD-KIT-MAKI-ROE.glb.gz.part000",
+            "git_blob": "56bda2fc704817d03d18a86e14e603caa7762914",
+            "bytes": 1930,
+            "sha256": "f584a5870fdfadda2883435ea286d6876aea0115c582e7e6b45b51852b39d78e",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/56bda2fc704817d03d18a86e14e603caa7762914"
+          }
+        ]
+      }
+    },
+    {
+      "path": "Assets/International/V41-KENNEY-FOOD-KIT/Textures/colormap.png",
+      "bytes": 10715,
+      "sha256": "75baf74d9483a0fc56ac21ceba346fbe16fc24a2a1bf0524c53e6bbe802e1153",
+      "package": {
+        "path": "Delivery/V32/V41-KENNEY-FOOD-KIT-COLORMAP.png.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "27beab9a4bcc53a0e10cf34969ac613741cbb065ee23b6ec847b6d791141174c",
+        "bytes": 10300,
+        "parts": [
+          {
+            "path": "Delivery/V32/V41-KENNEY-FOOD-KIT-COLORMAP.png.gz.part000",
+            "git_blob": "94a2d7122d2ac7a3eeac92a8bfc58194c0cdb4f9",
+            "bytes": 10300,
+            "sha256": "27beab9a4bcc53a0e10cf34969ac613741cbb065ee23b6ec847b6d791141174c",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/94a2d7122d2ac7a3eeac92a8bfc58194c0cdb4f9"
+          }
+        ]
+      },
+      "role": "shared_texture_dependency"
+    }
+  ],
+  "category": "objects",
+  "batch": 108,
+  "asset_id": "V41-KENNEY-FOOD-KIT-MAKI-ROE",
+  "asset_name": "maki-roe",
+  "classification": "International",
+  "original_source_url": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/food-kit/Models/GLB%20format/maki-roe.glb",
+  "original_creator": "Kenney",
+  "license_evidence": "https://github.com/OmniTender-Systems/game-3d-assets/blob/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/food-kit/License.txt",
+  "primary_repository_path": "Assets/International/V41-KENNEY-FOOD-KIT/V41-KENNEY-FOOD-KIT-MAKI-ROE.glb",
+  "repository": "muse-3d-objects",
+  "revision": "557b971b01a8bcdd2607673912a91b945f45a96b",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V41-KENNEY-FOOD-KIT-MAKI-ROE",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": "b8984ce96e222b5d5ba5a7a17b9a5faa3be38995",
+  "source_git_blob": "44666df3b77a6dfb903391702a7e2dc53290d43f",
+  "source_pack_license": "Licenses/V41-KENNEY-FOOD-KIT.source.LICENSE.txt"
+}

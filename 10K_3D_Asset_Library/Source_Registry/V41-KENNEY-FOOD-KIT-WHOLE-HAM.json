@@ -1,0 +1,73 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "whole-ham — Kenney, CC0-1.0 (https://creativecommons.org/publicdomain/zero/1.0/).\nOriginal creator pack: https://kenney.nl/assets/food-kit\nUnchanged original GLB from https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/food-kit/Models/GLB%20format/whole-ham.glb\nLossless gzip package. Shared original texture Textures/colormap.png: V41-KENNEY-FOOD-KIT-COLORMAP.png.gz.part000. Attribution optional.\n",
+  "context": "International CC0 Kenney low-poly kit; creator license bundled in mirrored pack; no Indian provenance.",
+  "model_type": "GLB mesh",
+  "description": "whole ham — Kenney food kit low-poly model.",
+  "file_format": "GLB",
+  "regional_reference": "https://kenney.nl/assets/food-kit",
+  "sha256": "a96903e780992a8036b4e98353999e8a527c493ddc2e3963bc070403ab273b6a",
+  "files": [
+    {
+      "path": "Assets/International/V41-KENNEY-FOOD-KIT/V41-KENNEY-FOOD-KIT-WHOLE-HAM.glb",
+      "bytes": 11752,
+      "sha256": "a96903e780992a8036b4e98353999e8a527c493ddc2e3963bc070403ab273b6a",
+      "package": {
+        "path": "Delivery/V32/V41-KENNEY-FOOD-KIT-WHOLE-HAM.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "c988c1251a38126ada75d07d5c0eb1d13d0ecfa423b13e2349379761986e0d6e",
+        "bytes": 3664,
+        "parts": [
+          {
+            "path": "Delivery/V32/V41-KENNEY-FOOD-KIT-WHOLE-HAM.glb.gz.part000",
+            "git_blob": "16eaad899924d285dfa499eb2e42c796f294cfbf",
+            "bytes": 3664,
+            "sha256": "c988c1251a38126ada75d07d5c0eb1d13d0ecfa423b13e2349379761986e0d6e",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/16eaad899924d285dfa499eb2e42c796f294cfbf"
+          }
+        ]
+      }
+    },
+    {
+      "path": "Assets/International/V41-KENNEY-FOOD-KIT/Textures/colormap.png",
+      "bytes": 10715,
+      "sha256": "75baf74d9483a0fc56ac21ceba346fbe16fc24a2a1bf0524c53e6bbe802e1153",
+      "package": {
+        "path": "Delivery/V32/V41-KENNEY-FOOD-KIT-COLORMAP.png.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "27beab9a4bcc53a0e10cf34969ac613741cbb065ee23b6ec847b6d791141174c",
+        "bytes": 10300,
+        "parts": [
+          {
+            "path": "Delivery/V32/V41-KENNEY-FOOD-KIT-COLORMAP.png.gz.part000",
+            "git_blob": "94a2d7122d2ac7a3eeac92a8bfc58194c0cdb4f9",
+            "bytes": 10300,
+            "sha256": "27beab9a4bcc53a0e10cf34969ac613741cbb065ee23b6ec847b6d791141174c",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/94a2d7122d2ac7a3eeac92a8bfc58194c0cdb4f9"
+          }
+        ]
+      },
+      "role": "shared_texture_dependency"
+    }
+  ],
+  "category": "objects",
+  "batch": 108,
+  "asset_id": "V41-KENNEY-FOOD-KIT-WHOLE-HAM",
+  "asset_name": "whole-ham",
+  "classification": "International",
+  "original_source_url": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/food-kit/Models/GLB%20format/whole-ham.glb",
+  "original_creator": "Kenney",
+  "license_evidence": "https://github.com/OmniTender-Systems/game-3d-assets/blob/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/food-kit/License.txt",
+  "primary_repository_path": "Assets/International/V41-KENNEY-FOOD-KIT/V41-KENNEY-FOOD-KIT-WHOLE-HAM.glb",
+  "repository": "muse-3d-objects",
+  "revision": "557b971b01a8bcdd2607673912a91b945f45a96b",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V41-KENNEY-FOOD-KIT-WHOLE-HAM",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": "b8984ce96e222b5d5ba5a7a17b9a5faa3be38995",
+  "source_git_blob": "6a119f842ed5779038b73826d332c0df7a95e2dd",
+  "source_pack_license": "Licenses/V41-KENNEY-FOOD-KIT.source.LICENSE.txt"
+}

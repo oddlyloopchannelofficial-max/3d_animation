@@ -1,0 +1,73 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "apple-half — Kenney, CC0-1.0 (https://creativecommons.org/publicdomain/zero/1.0/).\nOriginal creator pack: https://kenney.nl/assets/food-kit\nUnchanged original GLB from https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/food-kit/Models/GLB%20format/apple-half.glb\nLossless gzip package. Shared original texture Textures/colormap.png: V41-KENNEY-FOOD-KIT-COLORMAP.png.gz.part000. Attribution optional.\n",
+  "context": "International CC0 Kenney low-poly kit; creator license bundled in mirrored pack; no Indian provenance.",
+  "model_type": "GLB mesh",
+  "description": "apple half — Kenney food kit low-poly model.",
+  "file_format": "GLB",
+  "regional_reference": "https://kenney.nl/assets/food-kit",
+  "sha256": "3de1f55449761d8dd80444acfe0f941a179c10a69c8727086473b569787fd120",
+  "files": [
+    {
+      "path": "Assets/International/V41-KENNEY-FOOD-KIT/V41-KENNEY-FOOD-KIT-APPLE-HALF.glb",
+      "bytes": 10948,
+      "sha256": "3de1f55449761d8dd80444acfe0f941a179c10a69c8727086473b569787fd120",
+      "package": {
+        "path": "Delivery/V32/V41-KENNEY-FOOD-KIT-APPLE-HALF.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "6532897c5ad771fc81a0f0ca7b29d96ae01cc66752c67f69f62e3a7db237e781",
+        "bytes": 3304,
+        "parts": [
+          {
+            "path": "Delivery/V32/V41-KENNEY-FOOD-KIT-APPLE-HALF.glb.gz.part000",
+            "git_blob": "20224962761f2d4e4ac59e2b45af3ef03e09e782",
+            "bytes": 3304,
+            "sha256": "6532897c5ad771fc81a0f0ca7b29d96ae01cc66752c67f69f62e3a7db237e781",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/20224962761f2d4e4ac59e2b45af3ef03e09e782"
+          }
+        ]
+      }
+    },
+    {
+      "path": "Assets/International/V41-KENNEY-FOOD-KIT/Textures/colormap.png",
+      "bytes": 10715,
+      "sha256": "75baf74d9483a0fc56ac21ceba346fbe16fc24a2a1bf0524c53e6bbe802e1153",
+      "package": {
+        "path": "Delivery/V32/V41-KENNEY-FOOD-KIT-COLORMAP.png.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "27beab9a4bcc53a0e10cf34969ac613741cbb065ee23b6ec847b6d791141174c",
+        "bytes": 10300,
+        "parts": [
+          {
+            "path": "Delivery/V32/V41-KENNEY-FOOD-KIT-COLORMAP.png.gz.part000",
+            "git_blob": "94a2d7122d2ac7a3eeac92a8bfc58194c0cdb4f9",
+            "bytes": 10300,
+            "sha256": "27beab9a4bcc53a0e10cf34969ac613741cbb065ee23b6ec847b6d791141174c",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/94a2d7122d2ac7a3eeac92a8bfc58194c0cdb4f9"
+          }
+        ]
+      },
+      "role": "shared_texture_dependency"
+    }
+  ],
+  "category": "objects",
+  "batch": 108,
+  "asset_id": "V41-KENNEY-FOOD-KIT-APPLE-HALF",
+  "asset_name": "apple-half",
+  "classification": "International",
+  "original_source_url": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/food-kit/Models/GLB%20format/apple-half.glb",
+  "original_creator": "Kenney",
+  "license_evidence": "https://github.com/OmniTender-Systems/game-3d-assets/blob/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/food-kit/License.txt",
+  "primary_repository_path": "Assets/International/V41-KENNEY-FOOD-KIT/V41-KENNEY-FOOD-KIT-APPLE-HALF.glb",
+  "repository": "muse-3d-objects",
+  "revision": "557b971b01a8bcdd2607673912a91b945f45a96b",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V41-KENNEY-FOOD-KIT-APPLE-HALF",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": "b8984ce96e222b5d5ba5a7a17b9a5faa3be38995",
+  "source_git_blob": "63de30d2628865dfe36e8946f79489c77854b38b",
+  "source_pack_license": "Licenses/V41-KENNEY-FOOD-KIT.source.LICENSE.txt"
+}

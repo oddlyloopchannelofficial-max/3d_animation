@@ -1,0 +1,73 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "utensil-fork — Kenney, CC0-1.0 (https://creativecommons.org/publicdomain/zero/1.0/).\nOriginal creator pack: https://kenney.nl/assets/food-kit\nUnchanged original GLB from https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/food-kit/Models/GLB%20format/utensil-fork.glb\nLossless gzip package. Shared original texture Textures/colormap.png: V41-KENNEY-FOOD-KIT-COLORMAP.png.gz.part000. Attribution optional.\n",
+  "context": "International CC0 Kenney low-poly kit; creator license bundled in mirrored pack; no Indian provenance.",
+  "model_type": "GLB mesh",
+  "description": "utensil fork — Kenney food kit low-poly model.",
+  "file_format": "GLB",
+  "regional_reference": "https://kenney.nl/assets/food-kit",
+  "sha256": "9b470b64539caaa7f233171a7bda4555eee7688672efab8e1522cbfbae40c7b5",
+  "files": [
+    {
+      "path": "Assets/International/V41-KENNEY-FOOD-KIT/V41-KENNEY-FOOD-KIT-UTENSIL-FORK.glb",
+      "bytes": 4816,
+      "sha256": "9b470b64539caaa7f233171a7bda4555eee7688672efab8e1522cbfbae40c7b5",
+      "package": {
+        "path": "Delivery/V32/V41-KENNEY-FOOD-KIT-UTENSIL-FORK.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "c7144a759053e0aef287f74feddcabf7353f9684e62c2cf425165daad40c15c0",
+        "bytes": 1286,
+        "parts": [
+          {
+            "path": "Delivery/V32/V41-KENNEY-FOOD-KIT-UTENSIL-FORK.glb.gz.part000",
+            "git_blob": "2d06e9cc482445dd04d84be8b4de1f3e92f7a97a",
+            "bytes": 1286,
+            "sha256": "c7144a759053e0aef287f74feddcabf7353f9684e62c2cf425165daad40c15c0",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/2d06e9cc482445dd04d84be8b4de1f3e92f7a97a"
+          }
+        ]
+      }
+    },
+    {
+      "path": "Assets/International/V41-KENNEY-FOOD-KIT/Textures/colormap.png",
+      "bytes": 10715,
+      "sha256": "75baf74d9483a0fc56ac21ceba346fbe16fc24a2a1bf0524c53e6bbe802e1153",
+      "package": {
+        "path": "Delivery/V32/V41-KENNEY-FOOD-KIT-COLORMAP.png.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "27beab9a4bcc53a0e10cf34969ac613741cbb065ee23b6ec847b6d791141174c",
+        "bytes": 10300,
+        "parts": [
+          {
+            "path": "Delivery/V32/V41-KENNEY-FOOD-KIT-COLORMAP.png.gz.part000",
+            "git_blob": "94a2d7122d2ac7a3eeac92a8bfc58194c0cdb4f9",
+            "bytes": 10300,
+            "sha256": "27beab9a4bcc53a0e10cf34969ac613741cbb065ee23b6ec847b6d791141174c",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/94a2d7122d2ac7a3eeac92a8bfc58194c0cdb4f9"
+          }
+        ]
+      },
+      "role": "shared_texture_dependency"
+    }
+  ],
+  "category": "objects",
+  "batch": 108,
+  "asset_id": "V41-KENNEY-FOOD-KIT-UTENSIL-FORK",
+  "asset_name": "utensil-fork",
+  "classification": "International",
+  "original_source_url": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/food-kit/Models/GLB%20format/utensil-fork.glb",
+  "original_creator": "Kenney",
+  "license_evidence": "https://github.com/OmniTender-Systems/game-3d-assets/blob/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/food-kit/License.txt",
+  "primary_repository_path": "Assets/International/V41-KENNEY-FOOD-KIT/V41-KENNEY-FOOD-KIT-UTENSIL-FORK.glb",
+  "repository": "muse-3d-objects",
+  "revision": "557b971b01a8bcdd2607673912a91b945f45a96b",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V41-KENNEY-FOOD-KIT-UTENSIL-FORK",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": "b8984ce96e222b5d5ba5a7a17b9a5faa3be38995",
+  "source_git_blob": "5cfdba4f9ded1bf721ddd325dd1b1d39e0c121fe",
+  "source_pack_license": "Licenses/V41-KENNEY-FOOD-KIT.source.LICENSE.txt"
+}
