@@ -1,15 +1,15 @@
 {
-  "checkpoint": "5ddd49c6d32399e9f531207093a575935c8c677c",
-  "assets": 2497,
-  "canonical_rows": 2497,
+  "checkpoint": "d170a60ffdff1a745f9b97c09f9d558a1f9d65cd",
+  "assets": 2585,
+  "canonical_rows": 2585,
   "no_duplicate_ids": true,
   "no_orphan_metadata": true,
   "category_match": true,
   "original_sha256_preserved": true,
   "license_fields_preserved": true,
   "jsonl_csv_parse_pass": true,
-  "search_coverage": 2497,
-  "retrieval_reference_coverage": 2497,
+  "search_coverage": 2585,
+  "retrieval_reference_coverage": 2585,
   "fresh_remote_retrieval_samples": [
     {
       "id": "V38-KENNEY-HOLIDAY-KIT-REINDEER",
@@ -123,9 +123,9 @@
       "errors": []
     }
   ],
-  "existing_quality_measurement_coverage": 2497,
-  "fresh_original_parse_coverage": 1087,
-  "license_registry_consistent": 2497,
+  "existing_quality_measurement_coverage": 2585,
+  "fresh_original_parse_coverage": 1175,
+  "license_registry_consistent": 2585,
   "full_technical_validation": "PENDING",
   "connected_muse_runtime": "NOT_TESTED",
   "noncounted_reference_records": 7,
@@ -140,446 +140,31 @@
     "materials": 7,
     "modern humans": 83,
     "objects": 1055,
-    "vehicles machinery": 219
+    "vehicles machinery": 307
   },
-  "schema_validation_pass": 2497,
-  "previous_canonical_records_preserved_exactly": 2450,
-  "new_canonical_records": 47,
-  "batch109_new_pinned_remote_originals_verified": 47,
-  "batch109_texture_placements_verified": 6,
-  "previous_remote_retrieval_samples_reused": true,
-  "prior_remote_retrieval_samples_note": "10 V42 pinned sample results retained; this run independently retrieved all 47 newly verified originals and 6 dependency placements.",
-  "new_originals_remote_checks": [
-    {
-      "id": "V41-KENNEY-HOLIDAY-KIT-ROCKS-LARGE",
-      "original_sha256": "c00f2dfa322bb7a724f027f4f762e06c12488391c953e0dcd15251ae5e4362c3",
-      "repo": "muse-3d-environments",
-      "commit": "70f0bd2f2e48740d2b315924a09c3ec3189878b4",
-      "path": "Delivery/V32/V41-KENNEY-HOLIDAY-KIT-ROCKS-LARGE.glb.gz.part000",
-      "verified": true
-    },
-    {
-      "id": "V41-KENNEY-HOLIDAY-KIT-SNOW-BUNKER",
-      "original_sha256": "29ba05b4e0b593f31056118b8ce76d9cdaf0f8cb13ae505d6c58920cc2041bf2",
-      "repo": "muse-3d-environments",
-      "commit": "70f0bd2f2e48740d2b315924a09c3ec3189878b4",
-      "path": "Delivery/V32/V41-KENNEY-HOLIDAY-KIT-SNOW-BUNKER.glb.gz.part000",
-      "verified": true
-    },
-    {
-      "id": "V41-KENNEY-HOLIDAY-KIT-SNOW-FLAT",
-      "original_sha256": "ea050ec31a22d24fca5209dc87acf451d28d00431e8c7251ace54e9c099fdcf2",
-      "repo": "muse-3d-environments",
-      "commit": "70f0bd2f2e48740d2b315924a09c3ec3189878b4",
-      "path": "Delivery/V32/V41-KENNEY-HOLIDAY-KIT-SNOW-FLAT.glb.gz.part000",
-      "verified": true
-    },
-    {
-      "id": "V41-KENNEY-HOLIDAY-KIT-SNOW-PILE",
-      "original_sha256": "37ba917164564051371d63588489bb662444eba0327517546dd125ccd45b1007",
-      "repo": "muse-3d-environments",
-      "commit": "70f0bd2f2e48740d2b315924a09c3ec3189878b4",
-      "path": "Delivery/V32/V41-KENNEY-HOLIDAY-KIT-SNOW-PILE.glb.gz.part000",
-      "verified": true
-    },
-    {
-      "id": "V41-KENNEY-HOLIDAY-KIT-TREE-DECORATED",
-      "original_sha256": "152dc0bac97afaa34fbe1c2178d42e15fb725516b67ab690f4e6a219b761c1af",
-      "repo": "muse-3d-environments",
-      "commit": "70f0bd2f2e48740d2b315924a09c3ec3189878b4",
-      "path": "Delivery/V32/V41-KENNEY-HOLIDAY-KIT-TREE-DECORATED.glb.gz.part000",
-      "verified": true
-    },
-    {
-      "id": "V41-KENNEY-HOLIDAY-KIT-TREE-SNOW-A",
-      "original_sha256": "582c4c33e9833372afd0e63f55822006b005b4555dd2ae061fa1cef1813574de",
-      "repo": "muse-3d-environments",
-      "commit": "70f0bd2f2e48740d2b315924a09c3ec3189878b4",
-      "path": "Delivery/V32/V41-KENNEY-HOLIDAY-KIT-TREE-SNOW-A.glb.gz.part000",
-      "verified": true
-    },
-    {
-      "id": "V41-KENNEY-HOLIDAY-KIT-TREE",
-      "original_sha256": "05a6126b54444f9130a41a05fb133d10aaaa51d5c00741e2f8843cb777b00d24",
-      "repo": "muse-3d-environments",
-      "commit": "70f0bd2f2e48740d2b315924a09c3ec3189878b4",
-      "path": "Delivery/V32/V41-KENNEY-HOLIDAY-KIT-TREE.glb.gz.part000",
-      "verified": true
-    },
-    {
-      "id": "V41-KENNEY-PIRATE-KIT-GRASS-PATCH",
-      "original_sha256": "6458a2b3224bb709f3da175ef33833494357f425583b28c12eec2ca5df421c60",
-      "repo": "muse-3d-environments",
-      "commit": "70f0bd2f2e48740d2b315924a09c3ec3189878b4",
-      "path": "Delivery/V32/V41-KENNEY-PIRATE-KIT-GRASS-PATCH.glb.gz.part000",
-      "verified": true
-    },
-    {
-      "id": "V41-KENNEY-PIRATE-KIT-GRASS-PLANT",
-      "original_sha256": "f422f991fdf75df2b7bd7cd642d67f9ec884279590130e7a213e2ddaea5d0a54",
-      "repo": "muse-3d-environments",
-      "commit": "70f0bd2f2e48740d2b315924a09c3ec3189878b4",
-      "path": "Delivery/V32/V41-KENNEY-PIRATE-KIT-GRASS-PLANT.glb.gz.part000",
-      "verified": true
-    },
-    {
-      "id": "V41-KENNEY-PIRATE-KIT-HOLE",
-      "original_sha256": "700b45b6f97046298cd3936637f5ad3e484a742adf21bc7b7ca0c280b15c311d",
-      "repo": "muse-3d-environments",
-      "commit": "70f0bd2f2e48740d2b315924a09c3ec3189878b4",
-      "path": "Delivery/V32/V41-KENNEY-PIRATE-KIT-HOLE.glb.gz.part000",
-      "verified": true
-    },
-    {
-      "id": "V41-KENNEY-PIRATE-KIT-PALM-BEND",
-      "original_sha256": "8c5c6f119ca62b63d4a6e5e3e3b74b3a7415815a9e448fd1408a2858ae95d40f",
-      "repo": "muse-3d-environments",
-      "commit": "70f0bd2f2e48740d2b315924a09c3ec3189878b4",
-      "path": "Delivery/V32/V41-KENNEY-PIRATE-KIT-PALM-BEND.glb.gz.part000",
-      "verified": true
-    },
-    {
-      "id": "V41-KENNEY-PIRATE-KIT-PALM-DETAILED-BEND",
-      "original_sha256": "9bc339e2942d6fba9007caa9fa4301a6a08f4b134511bea65ce236ba2910e7f8",
-      "repo": "muse-3d-environments",
-      "commit": "70f0bd2f2e48740d2b315924a09c3ec3189878b4",
-      "path": "Delivery/V32/V41-KENNEY-PIRATE-KIT-PALM-DETAILED-BEND.glb.gz.part000",
-      "verified": true
-    },
-    {
-      "id": "V41-KENNEY-PIRATE-KIT-PALM-DETAILED-STRAIGHT",
-      "original_sha256": "cdc42b4bd02d01a5e15a5d69f1db83e1c77ca7d0a97ad2d9ae8f6a409fed8a36",
-      "repo": "muse-3d-environments",
-      "commit": "70f0bd2f2e48740d2b315924a09c3ec3189878b4",
-      "path": "Delivery/V32/V41-KENNEY-PIRATE-KIT-PALM-DETAILED-STRAIGHT.glb.gz.part000",
-      "verified": true
-    },
-    {
-      "id": "V41-KENNEY-PIRATE-KIT-PALM-STRAIGHT",
-      "original_sha256": "a4101242b8c825280dfb6152900285aacc091203ce7bf9c743579599f1496520",
-      "repo": "muse-3d-environments",
-      "commit": "70f0bd2f2e48740d2b315924a09c3ec3189878b4",
-      "path": "Delivery/V32/V41-KENNEY-PIRATE-KIT-PALM-STRAIGHT.glb.gz.part000",
-      "verified": true
-    },
-    {
-      "id": "V41-KENNEY-PIRATE-KIT-PATCH-GRASS-FOLIAGE",
-      "original_sha256": "b6915f81ab6ddb19b1e552b27f5a16a02e9650d7250e70b9e6e3147b47c680f4",
-      "repo": "muse-3d-environments",
-      "commit": "70f0bd2f2e48740d2b315924a09c3ec3189878b4",
-      "path": "Delivery/V32/V41-KENNEY-PIRATE-KIT-PATCH-GRASS-FOLIAGE.glb.gz.part000",
-      "verified": true
-    },
-    {
-      "id": "V41-KENNEY-PIRATE-KIT-PATCH-SAND-FOLIAGE",
-      "original_sha256": "35eea1e7ad6ef7c2349aa69f67824e4698ec1320f19b42bf1870013106e51680",
-      "repo": "muse-3d-environments",
-      "commit": "70f0bd2f2e48740d2b315924a09c3ec3189878b4",
-      "path": "Delivery/V32/V41-KENNEY-PIRATE-KIT-PATCH-SAND-FOLIAGE.glb.gz.part000",
-      "verified": true
-    },
-    {
-      "id": "V41-KENNEY-PIRATE-KIT-ROCKS-A",
-      "original_sha256": "df8f27bd88a9b624337b08adde53c73dd25ddabd52dbee1de9da412d68bb4f08",
-      "repo": "muse-3d-environments",
-      "commit": "70f0bd2f2e48740d2b315924a09c3ec3189878b4",
-      "path": "Delivery/V32/V41-KENNEY-PIRATE-KIT-ROCKS-A.glb.gz.part000",
-      "verified": true
-    },
-    {
-      "id": "V41-KENNEY-PIRATE-KIT-ROCKS-B",
-      "original_sha256": "218cf9bfbe51228c78c9fa48a8543bef1037a695024f8fd5f3c47eec4c3a26d4",
-      "repo": "muse-3d-environments",
-      "commit": "70f0bd2f2e48740d2b315924a09c3ec3189878b4",
-      "path": "Delivery/V32/V41-KENNEY-PIRATE-KIT-ROCKS-B.glb.gz.part000",
-      "verified": true
-    },
-    {
-      "id": "V41-KENNEY-HOLIDAY-KIT-COLORMAP",
-      "original_sha256": "015fcc1664be7576f468a98bc4f5f329ef8b3c9caef0d85b2a4dc0ca69516863",
-      "repo": "muse-3d-environments",
-      "commit": "70f0bd2f2e48740d2b315924a09c3ec3189878b4",
-      "path": "Delivery/V32/V41-KENNEY-HOLIDAY-KIT-COLORMAP.png.gz.part000",
-      "verified": true
-    },
-    {
-      "id": "V41-KENNEY-PIRATE-KIT-COLORMAP",
-      "original_sha256": "451e1d7a53b8e76f4b2ee58742e241509fee5f82cf2cee6e3f7aca86ba718abe",
-      "repo": "muse-3d-environments",
-      "commit": "70f0bd2f2e48740d2b315924a09c3ec3189878b4",
-      "path": "Delivery/V32/V41-KENNEY-PIRATE-KIT-COLORMAP.png.gz.part000",
-      "verified": true
-    },
-    {
-      "id": "V41-KENNEY-HOLIDAY-KIT-HANUKKAH-MENORAH-CANDLES",
-      "original_sha256": "5e497c7aad238ec96fcc6501ca2e9d5bb94d65134e845c4262ac7309b4723587",
-      "repo": "muse-3d-objects",
-      "commit": "d14e35398c34f45daeae7c0c5d226442dc938b2c",
-      "path": "Delivery/V32/V41-KENNEY-HOLIDAY-KIT-HANUKKAH-MENORAH-CANDLES.glb.gz.part000",
-      "verified": true
-    },
-    {
-      "id": "V41-KENNEY-HOLIDAY-KIT-KWANZAA-KINARA-ALTERNATIVE",
-      "original_sha256": "330267488f62818453ab518b383a27bfd54d3019c0fd28786539cb125c4dac2f",
-      "repo": "muse-3d-objects",
-      "commit": "d14e35398c34f45daeae7c0c5d226442dc938b2c",
-      "path": "Delivery/V32/V41-KENNEY-HOLIDAY-KIT-KWANZAA-KINARA-ALTERNATIVE.glb.gz.part000",
-      "verified": true
-    },
-    {
-      "id": "V41-KENNEY-HOLIDAY-KIT-LIGHTS-COLORED",
-      "original_sha256": "edaa6ff8c504257e6f58b7cf3c5498d35ebc11a7a3b1d81cd10abaef87c01dff",
-      "repo": "muse-3d-objects",
-      "commit": "d14e35398c34f45daeae7c0c5d226442dc938b2c",
-      "path": "Delivery/V32/V41-KENNEY-HOLIDAY-KIT-LIGHTS-COLORED.glb.gz.part000",
-      "verified": true
-    },
-    {
-      "id": "V41-KENNEY-HOLIDAY-KIT-PRESENT-A-RECTANGLE",
-      "original_sha256": "458eee7eaefc73a1e6eda1e114692296ea90329bc739ffdeea8f18e0e42e7d92",
-      "repo": "muse-3d-objects",
-      "commit": "d14e35398c34f45daeae7c0c5d226442dc938b2c",
-      "path": "Delivery/V32/V41-KENNEY-HOLIDAY-KIT-PRESENT-A-RECTANGLE.glb.gz.part000",
-      "verified": true
-    },
-    {
-      "id": "V41-KENNEY-HOLIDAY-KIT-SNOWFLAKE-B",
-      "original_sha256": "a6eb68723c15c10e913f61eba8aa566675e90d512142d5744c2cd5f8a5a768c9",
-      "repo": "muse-3d-objects",
-      "commit": "d14e35398c34f45daeae7c0c5d226442dc938b2c",
-      "path": "Delivery/V32/V41-KENNEY-HOLIDAY-KIT-SNOWFLAKE-B.glb.gz.part000",
-      "verified": true
-    },
-    {
-      "id": "V41-KENNEY-HOLIDAY-KIT-SNOWFLAKE-C",
-      "original_sha256": "09c37d768ddcf497282c18cd8d1deeb247d1c670e5c121f4c1939cb434832a51",
-      "repo": "muse-3d-objects",
-      "commit": "d14e35398c34f45daeae7c0c5d226442dc938b2c",
-      "path": "Delivery/V32/V41-KENNEY-HOLIDAY-KIT-SNOWFLAKE-C.glb.gz.part000",
-      "verified": true
-    },
-    {
-      "id": "V41-KENNEY-HOLIDAY-KIT-SNOWMAN-HAT",
-      "original_sha256": "3734abb86420eda3278012beccc7344afc39161415c10422a20a6ae5fa4e338f",
-      "repo": "muse-3d-objects",
-      "commit": "d14e35398c34f45daeae7c0c5d226442dc938b2c",
-      "path": "Delivery/V32/V41-KENNEY-HOLIDAY-KIT-SNOWMAN-HAT.glb.gz.part000",
-      "verified": true
-    },
-    {
-      "id": "V41-KENNEY-HOLIDAY-KIT-SOCK-GREEN-CANE",
-      "original_sha256": "9f6df4ebffe482db3d43f9d747c5b8d5512e1574f2ab8f59a71a7b084633905d",
-      "repo": "muse-3d-objects",
-      "commit": "d14e35398c34f45daeae7c0c5d226442dc938b2c",
-      "path": "Delivery/V32/V41-KENNEY-HOLIDAY-KIT-SOCK-GREEN-CANE.glb.gz.part000",
-      "verified": true
-    },
-    {
-      "id": "V41-KENNEY-HOLIDAY-KIT-SOCK-GREEN",
-      "original_sha256": "35d28b5b655b23f6d959aec6a6b7f540b3e59b868db1aadea3e4620eb71c6185",
-      "repo": "muse-3d-objects",
-      "commit": "d14e35398c34f45daeae7c0c5d226442dc938b2c",
-      "path": "Delivery/V32/V41-KENNEY-HOLIDAY-KIT-SOCK-GREEN.glb.gz.part000",
-      "verified": true
-    },
-    {
-      "id": "V41-KENNEY-HOLIDAY-KIT-WREATH",
-      "original_sha256": "e9e6dbfbb1c33c4ce1cb679ef475e3a841cfbf6f8fb178ac165eafb2f94b540b",
-      "repo": "muse-3d-objects",
-      "commit": "d14e35398c34f45daeae7c0c5d226442dc938b2c",
-      "path": "Delivery/V32/V41-KENNEY-HOLIDAY-KIT-WREATH.glb.gz.part000",
-      "verified": true
-    },
-    {
-      "id": "V41-KENNEY-PIRATE-KIT-BOTTLE",
-      "original_sha256": "b59ff617014ace27dacf2909bba94f3ad3a9a9d1660c6ae4d468b5e8561637ae",
-      "repo": "muse-3d-objects",
-      "commit": "d14e35398c34f45daeae7c0c5d226442dc938b2c",
-      "path": "Delivery/V32/V41-KENNEY-PIRATE-KIT-BOTTLE.glb.gz.part000",
-      "verified": true
-    },
-    {
-      "id": "V41-KENNEY-PIRATE-KIT-CRATE",
-      "original_sha256": "b525674e07c8b83667512a8dd93be0d7684358347d0e64d2bb16b156ac382ed1",
-      "repo": "muse-3d-objects",
-      "commit": "d14e35398c34f45daeae7c0c5d226442dc938b2c",
-      "path": "Delivery/V32/V41-KENNEY-PIRATE-KIT-CRATE.glb.gz.part000",
-      "verified": true
-    },
-    {
-      "id": "V41-KENNEY-PIRATE-KIT-FLAG-HIGH-PENNANT",
-      "original_sha256": "e322c06023b5cbc6a187cef12c296ae1c65ea3582c5b101b83756213d8a700e1",
-      "repo": "muse-3d-objects",
-      "commit": "d14e35398c34f45daeae7c0c5d226442dc938b2c",
-      "path": "Delivery/V32/V41-KENNEY-PIRATE-KIT-FLAG-HIGH-PENNANT.glb.gz.part000",
-      "verified": true
-    },
-    {
-      "id": "V41-KENNEY-PIRATE-KIT-FLAG-HIGH",
-      "original_sha256": "a82a944b7bf57a1329e4595fde4d076f3ac8bb650b6d212d47791ec90cb4f47a",
-      "repo": "muse-3d-objects",
-      "commit": "d14e35398c34f45daeae7c0c5d226442dc938b2c",
-      "path": "Delivery/V32/V41-KENNEY-PIRATE-KIT-FLAG-HIGH.glb.gz.part000",
-      "verified": true
-    },
-    {
-      "id": "V41-KENNEY-PIRATE-KIT-FLAG-PIRATE-PENNANT",
-      "original_sha256": "b08d6605b85e69e5541e9947bb59e7618b89f1e156f3a3f6d9aaccf69f04e224",
-      "repo": "muse-3d-objects",
-      "commit": "d14e35398c34f45daeae7c0c5d226442dc938b2c",
-      "path": "Delivery/V32/V41-KENNEY-PIRATE-KIT-FLAG-PIRATE-PENNANT.glb.gz.part000",
-      "verified": true
-    },
-    {
-      "id": "V41-KENNEY-HOLIDAY-KIT-COLORMAP",
-      "original_sha256": "015fcc1664be7576f468a98bc4f5f329ef8b3c9caef0d85b2a4dc0ca69516863",
-      "repo": "muse-3d-objects",
-      "commit": "d14e35398c34f45daeae7c0c5d226442dc938b2c",
-      "path": "Delivery/V32/V41-KENNEY-HOLIDAY-KIT-COLORMAP.png.gz.part000",
-      "verified": true
-    },
-    {
-      "id": "V41-KENNEY-PIRATE-KIT-COLORMAP",
-      "original_sha256": "451e1d7a53b8e76f4b2ee58742e241509fee5f82cf2cee6e3f7aca86ba718abe",
-      "repo": "muse-3d-objects",
-      "commit": "d14e35398c34f45daeae7c0c5d226442dc938b2c",
-      "path": "Delivery/V32/V41-KENNEY-PIRATE-KIT-COLORMAP.png.gz.part000",
-      "verified": true
-    },
-    {
-      "id": "V41-KENNEY-HOLIDAY-KIT-TRAIN-LOCOMOTIVE",
-      "original_sha256": "9d3457ce856a07f9793194d00042260fb215f9352889131aa9687fa1905e45c9",
-      "repo": "muse-3d-vehicles-machinery",
-      "commit": "9a6e53d4dd28939229c6c90155e6b72cefa99c74",
-      "path": "Delivery/V32/V41-KENNEY-HOLIDAY-KIT-TRAIN-LOCOMOTIVE.glb.gz.part000",
-      "verified": true
-    },
-    {
-      "id": "V41-KENNEY-HOLIDAY-KIT-TRAIN-TENDER",
-      "original_sha256": "084ec30cea55b6492e6a38848f8f352e5727c887a165384591b6ef5695d02af9",
-      "repo": "muse-3d-vehicles-machinery",
-      "commit": "9a6e53d4dd28939229c6c90155e6b72cefa99c74",
-      "path": "Delivery/V32/V41-KENNEY-HOLIDAY-KIT-TRAIN-TENDER.glb.gz.part000",
-      "verified": true
-    },
-    {
-      "id": "V41-KENNEY-HOLIDAY-KIT-TRAIN-WAGON-FLAT",
-      "original_sha256": "8acc2729d92b30e6593ddae5acd27775c5df20fec1353d1a8109b83d97a6c0c6",
-      "repo": "muse-3d-vehicles-machinery",
-      "commit": "9a6e53d4dd28939229c6c90155e6b72cefa99c74",
-      "path": "Delivery/V32/V41-KENNEY-HOLIDAY-KIT-TRAIN-WAGON-FLAT.glb.gz.part000",
-      "verified": true
-    },
-    {
-      "id": "V41-KENNEY-HOLIDAY-KIT-TRAIN-WAGON-LOGS",
-      "original_sha256": "aa823f961de34e37466044e915380aa5eb1d024a3eadba6149f448d8feb1c80f",
-      "repo": "muse-3d-vehicles-machinery",
-      "commit": "9a6e53d4dd28939229c6c90155e6b72cefa99c74",
-      "path": "Delivery/V32/V41-KENNEY-HOLIDAY-KIT-TRAIN-WAGON-LOGS.glb.gz.part000",
-      "verified": true
-    },
-    {
-      "id": "V41-KENNEY-HOLIDAY-KIT-TRAIN-WAGON",
-      "original_sha256": "585988fc3c6624b58cf01969cd3626234a521f416e4e7910a8409954175b8db1",
-      "repo": "muse-3d-vehicles-machinery",
-      "commit": "9a6e53d4dd28939229c6c90155e6b72cefa99c74",
-      "path": "Delivery/V32/V41-KENNEY-HOLIDAY-KIT-TRAIN-WAGON.glb.gz.part000",
-      "verified": true
-    },
-    {
-      "id": "V41-KENNEY-HOLIDAY-KIT-TRAINSET-RAIL-BEND",
-      "original_sha256": "778bf160a7254d9296a6975d7c4927ffcb40ef88e6f34aae595e40129b7f9d36",
-      "repo": "muse-3d-vehicles-machinery",
-      "commit": "9a6e53d4dd28939229c6c90155e6b72cefa99c74",
-      "path": "Delivery/V32/V41-KENNEY-HOLIDAY-KIT-TRAINSET-RAIL-BEND.glb.gz.part000",
-      "verified": true
-    },
-    {
-      "id": "V41-KENNEY-HOLIDAY-KIT-TRAINSET-RAIL-CORNER",
-      "original_sha256": "2f0a8b6ad4fcbbb5c1e90f8a1c2dec55f7f797f6001335c16c824c75830ad2dd",
-      "repo": "muse-3d-vehicles-machinery",
-      "commit": "9a6e53d4dd28939229c6c90155e6b72cefa99c74",
-      "path": "Delivery/V32/V41-KENNEY-HOLIDAY-KIT-TRAINSET-RAIL-CORNER.glb.gz.part000",
-      "verified": true
-    },
-    {
-      "id": "V41-KENNEY-HOLIDAY-KIT-TRAINSET-RAIL-DETAILED-STRAIGHT",
-      "original_sha256": "0a70fe3864d62b0b91ecec9354dd2a1dca798e9989839384ef7a40ba77b51f8b",
-      "repo": "muse-3d-vehicles-machinery",
-      "commit": "9a6e53d4dd28939229c6c90155e6b72cefa99c74",
-      "path": "Delivery/V32/V41-KENNEY-HOLIDAY-KIT-TRAINSET-RAIL-DETAILED-STRAIGHT.glb.gz.part000",
-      "verified": true
-    },
-    {
-      "id": "V41-KENNEY-PIRATE-KIT-CANNON-MOBILE",
-      "original_sha256": "0e8ae9889b35bb43c0da779a7eed3c2a7a204b80350516f7c4ad523a550d8867",
-      "repo": "muse-3d-vehicles-machinery",
-      "commit": "9a6e53d4dd28939229c6c90155e6b72cefa99c74",
-      "path": "Delivery/V32/V41-KENNEY-PIRATE-KIT-CANNON-MOBILE.glb.gz.part000",
-      "verified": true
-    },
-    {
-      "id": "V41-KENNEY-PIRATE-KIT-CANNON",
-      "original_sha256": "b2ea71475fa52de312a0fe3fb9085e1a3f83f9e6bb167668fb62f71383cbc41a",
-      "repo": "muse-3d-vehicles-machinery",
-      "commit": "9a6e53d4dd28939229c6c90155e6b72cefa99c74",
-      "path": "Delivery/V32/V41-KENNEY-PIRATE-KIT-CANNON.glb.gz.part000",
-      "verified": true
-    },
-    {
-      "id": "V41-KENNEY-PIRATE-KIT-SHIP-PIRATE-LARGE",
-      "original_sha256": "7c3959e0f039a13e5294904282ddc678dfc442fb8b055555cc45eae7a0d2adf8",
-      "repo": "muse-3d-vehicles-machinery",
-      "commit": "9a6e53d4dd28939229c6c90155e6b72cefa99c74",
-      "path": "Delivery/V32/V41-KENNEY-PIRATE-KIT-SHIP-PIRATE-LARGE.glb.gz.part000",
-      "verified": true
-    },
-    {
-      "id": "V41-KENNEY-PIRATE-KIT-SHIP-PIRATE-MEDIUM",
-      "original_sha256": "193590503ed533ace1260e4a4c6b30e13b13bf7c2ce6f5fad667cde5979859cc",
-      "repo": "muse-3d-vehicles-machinery",
-      "commit": "9a6e53d4dd28939229c6c90155e6b72cefa99c74",
-      "path": "Delivery/V32/V41-KENNEY-PIRATE-KIT-SHIP-PIRATE-MEDIUM.glb.gz.part000",
-      "verified": true
-    },
-    {
-      "id": "V41-KENNEY-PIRATE-KIT-SHIP-PIRATE-SMALL",
-      "original_sha256": "4b075cd7f90cc152acd477c2636b38dad08890391c5947b060a7ac0c6da8fcdb",
-      "repo": "muse-3d-vehicles-machinery",
-      "commit": "9a6e53d4dd28939229c6c90155e6b72cefa99c74",
-      "path": "Delivery/V32/V41-KENNEY-PIRATE-KIT-SHIP-PIRATE-SMALL.glb.gz.part000",
-      "verified": true
-    },
-    {
-      "id": "V41-KENNEY-PIRATE-KIT-SHIP-WRECK",
-      "original_sha256": "0b2cac74f23ffdc3bf5020880126338287a0a0317d6a98ce4250123d8821ad2b",
-      "repo": "muse-3d-vehicles-machinery",
-      "commit": "9a6e53d4dd28939229c6c90155e6b72cefa99c74",
-      "path": "Delivery/V32/V41-KENNEY-PIRATE-KIT-SHIP-WRECK.glb.gz.part000",
-      "verified": true
-    },
-    {
-      "id": "V41-KENNEY-HOLIDAY-KIT-COLORMAP",
-      "original_sha256": "015fcc1664be7576f468a98bc4f5f329ef8b3c9caef0d85b2a4dc0ca69516863",
-      "repo": "muse-3d-vehicles-machinery",
-      "commit": "9a6e53d4dd28939229c6c90155e6b72cefa99c74",
-      "path": "Delivery/V32/V41-KENNEY-HOLIDAY-KIT-COLORMAP.png.gz.part000",
-      "verified": true
-    },
-    {
-      "id": "V41-KENNEY-PIRATE-KIT-COLORMAP",
-      "original_sha256": "451e1d7a53b8e76f4b2ee58742e241509fee5f82cf2cee6e3f7aca86ba718abe",
-      "repo": "muse-3d-vehicles-machinery",
-      "commit": "9a6e53d4dd28939229c6c90155e6b72cefa99c74",
-      "path": "Delivery/V32/V41-KENNEY-PIRATE-KIT-COLORMAP.png.gz.part000",
-      "verified": true
-    }
-  ],
+  "schema_validation_pass": 2585,
   "json_schema_validation": {
-    "validated_records": 2497,
-    "status": "PASS"
+    "status": "PASS",
+    "validated_records": 2585
   },
-  "search_category_tests": [
+  "previous_canonical_records_preserved_exactly": 2497,
+  "new_canonical_records": 88,
+  "new_pinned_remote_originals_verified": 88,
+  "texture_placements_verified": 5,
+  "vehicle_subtype_distribution": {
+    "Trucks commercial": 5,
+    "Cars SUVs taxis": 18,
+    "Motorcycles scooters bicycles": 2,
+    "Aircraft helicopters": 19,
+    "Ships boats ferries": 27,
+    "Agricultural vehicles": 1,
+    "Buses public transport": 2,
+    "Emergency vehicles": 3,
+    "Other special-purpose": 4,
+    "Trains railway": 7
+  },
+  "vehicle_details_extension": "Optional additional field allowed by existing V42 schema; untested fields explicitly pending.",
+  "prior_search_tests": [
     {
       "category": "animals",
       "query": "African Elephant",
@@ -659,523 +244,1035 @@
       "status": "PASS"
     }
   ],
-  "search_category_pass_count": 13,
-  "previous_v42_search_tests": [
+  "previous_remote_retrieval_samples_reused": true,
+  "prior_remote_retrieval_samples_note": "V42 10 pinned samples retained. All 88 newly admitted originals and 5 unique texture dependencies independently retrieved in this run.",
+  "new_originals_remote_checks": [
     {
-      "query": "Reindeer",
-      "category": "animals",
-      "expected_id": "V38-KENNEY-HOLIDAY-KIT-REINDEER",
-      "top_results": [
-        "V38-KENNEY-HOLIDAY-KIT-REINDEER"
-      ],
-      "status": "PASS"
+      "id": "V44-3DASSETS-18680",
+      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
+      "path": "Delivery/V32/V44-3DASSETS-18680.glb.gz.part000",
+      "original_sha256": "62340291a2af7624b09c4168a82f1ae56c0a0e2ae2a42cb65b9abe795a428e0f",
+      "verified": true
     },
     {
-      "query": "Platform center",
-      "category": "architecture",
-      "expected_id": "V39-KENNEY-SPACE-KIT-PLATFORM_CENTER",
-      "top_results": [
-        "V39-KENNEY-SPACE-KIT-PLATFORM_CENTER",
-        "V38-KENNEY-PIRATE-KIT-PLATFORM-PLANKS",
-        "V38-KENNEY-PIRATE-KIT-STRUCTURE-PLATFORM-DOCK-SMALL"
-      ],
-      "status": "PASS"
+      "id": "V44-3DASSETS-18681",
+      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
+      "path": "Delivery/V32/V44-3DASSETS-18681.glb.gz.part000",
+      "original_sha256": "12263d23607d1617754e34f97021c46f0d04b9af7c6067f31e77209cd0a05477",
+      "verified": true
     },
     {
-      "query": "Blue Shark",
-      "category": "birds aquatic",
-      "expected_id": "V28-MINT-BLUE-SHARK",
-      "top_results": [
-        "V28-MINT-BLUE-SHARK",
-        "V24-MINT-WHALE-SHARK",
-        "V24-MINT-BLUE-JAY"
-      ],
-      "status": "PASS"
+      "id": "V44-3DASSETS-18682",
+      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
+      "path": "Delivery/V32/V44-3DASSETS-18682.glb.gz.part000",
+      "original_sha256": "ef93787b610253631029d69f064c9d3e09352f70f70fe4900d3f1bbe9f941f71",
+      "verified": true
     },
     {
-      "query": "Black Skinny Jeans",
-      "category": "clothing",
-      "expected_id": "V29-MINT-BLACK-SKINNY-JEANS",
-      "top_results": [
-        "V29-MINT-BLACK-SKINNY-JEANS",
-        "V24-MINT-BLACK-BOWLER-HAT",
-        "V24-MINT-BLACK-COMBAT-BOOTS"
-      ],
-      "status": "PASS"
+      "id": "V44-3DASSETS-18683",
+      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
+      "path": "Delivery/V32/V44-3DASSETS-18683.glb.gz.part000",
+      "original_sha256": "638aced9c461bf552fbeb278c5b240ae64541e313841b9c21f9b46394843a5e6",
+      "verified": true
     },
     {
-      "query": "Terrain",
-      "category": "environments",
-      "expected_id": "V39-KENNEY-SPACE-KIT-TERRAIN",
-      "top_results": [
-        "V39-KENNEY-SPACE-KIT-TERRAIN",
-        "V39-KENNEY-SPACE-KIT-TERRAIN_RAMP",
-        "V39-KENNEY-SPACE-KIT-TERRAIN_ROADCORNER"
-      ],
-      "status": "PASS"
+      "id": "V44-3DASSETS-18684",
+      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
+      "path": "Delivery/V32/V44-3DASSETS-18684.glb.gz.part000",
+      "original_sha256": "4e110f8fc8bb4ef270d08b33524349020b727b129ca94858d5030e7a75bdebaa",
+      "verified": true
     },
     {
-      "query": "Plague Doctor Character",
-      "category": "historical humans",
-      "expected_id": "V24-MINT-PLAGUE-DOCTOR-CHARACTER",
-      "top_results": [
-        "V24-MINT-PLAGUE-DOCTOR-CHARACTER",
-        "V24-MINT-MEDIEVAL-ARCHER-CHARACTER",
-        "V24-MINT-MEDIEVAL-KNIGHT-CHARACTER"
-      ],
-      "status": "PASS"
+      "id": "V44-3DASSETS-18685",
+      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
+      "path": "Delivery/V32/V44-3DASSETS-18685.glb.gz.part000",
+      "original_sha256": "a4bad78982ab13d752e0988282cc5066a710993cfa0cc869e3bb56c03a89838c",
+      "verified": true
     },
     {
-      "query": "Carbon Fibre",
-      "category": "materials",
-      "expected_id": "V37-KHR-CARBONFIBRE",
-      "top_results": [
-        "V37-KHR-CARBONFIBRE"
-      ],
-      "status": "PASS"
+      "id": "V44-3DASSETS-18686",
+      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
+      "path": "Delivery/V32/V44-3DASSETS-18686.glb.gz.part000",
+      "original_sha256": "790f4b97e3721c5b016b8a42bd48dff13362e98a76933f5067f807a0fdc0456a",
+      "verified": true
     },
     {
-      "query": "Rigged Figure",
-      "category": "modern humans",
-      "expected_id": "V36-KHR-RIGGEDFIGURE",
-      "top_results": [
-        "V36-KHR-RIGGEDFIGURE",
-        "V21-MINT-INDIAN-WOMAN-IN-SAREE",
-        "V24-MINT-CHEF-IN-WHITE-UNIFORM"
-      ],
-      "status": "PASS"
+      "id": "V44-3DASSETS-18687",
+      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
+      "path": "Delivery/V32/V44-3DASSETS-18687.glb.gz.part000",
+      "original_sha256": "a9d1c840d624a3f8237e51632af0cde987b864f1ff0366169e7406b18a51dbce",
+      "verified": true
     },
     {
-      "query": "Rug Rectangle",
-      "category": "objects",
-      "expected_id": "V41-KENNEY-FURNITURE-KIT-RUGRECTANGLE",
-      "top_results": [
-        "V41-KENNEY-FURNITURE-KIT-RUGRECTANGLE",
-        "V41-KENNEY-FOOD-KIT-PLATE-RECTANGLE",
-        "V38-KENNEY-FURNITURE-KIT-RUGDOORMAT"
-      ],
-      "status": "PASS"
+      "id": "V44-3DASSETS-18698",
+      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
+      "path": "Delivery/V32/V44-3DASSETS-18698.glb.gz.part000",
+      "original_sha256": "026b78f1e63a052e0e8b5867d20851c042704a754c29d8e594504edd000f7a6f",
+      "verified": true
     },
     {
-      "query": "Monorail track Straight",
-      "category": "vehicles machinery",
-      "expected_id": "V39-KENNEY-SPACE-KIT-MONORAIL_TRACKSTRAIGHT",
-      "top_results": [
-        "V39-KENNEY-SPACE-KIT-MONORAIL_TRACKSTRAIGHT",
-        "V39-KENNEY-SPACE-KIT-MONORAIL_TRACKCORNERLARGE",
-        "V39-KENNEY-SPACE-KIT-MONORAIL_TRACKSLOPE"
-      ],
-      "status": "PASS"
+      "id": "V44-3DASSETS-18699",
+      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
+      "path": "Delivery/V32/V44-3DASSETS-18699.glb.gz.part000",
+      "original_sha256": "be8ae85a46454a5f66f0f2d1780ad23a6604cb896efa1bd0cc55b6004b16d800",
+      "verified": true
+    },
+    {
+      "id": "V44-3DASSETS-18700",
+      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
+      "path": "Delivery/V32/V44-3DASSETS-18700.glb.gz.part000",
+      "original_sha256": "0adde50932c6585104f75429966972456b7d586b450c16d044d5397873b2bd3e",
+      "verified": true
+    },
+    {
+      "id": "V44-3DASSETS-18701",
+      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
+      "path": "Delivery/V32/V44-3DASSETS-18701.glb.gz.part000",
+      "original_sha256": "4d8a66058c90958bf96f87013f5f8ed5129c03e730dcef9b83f073b89e460c9b",
+      "verified": true
+    },
+    {
+      "id": "V44-3DASSETS-18702",
+      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
+      "path": "Delivery/V32/V44-3DASSETS-18702.glb.gz.part000",
+      "original_sha256": "ab646afee822f10cb09fc9275afcea3c8ae133bc2be694f053dddc465baf32b8",
+      "verified": true
+    },
+    {
+      "id": "V44-3DASSETS-18711",
+      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
+      "path": "Delivery/V32/V44-3DASSETS-18711.glb.gz.part000",
+      "original_sha256": "627c536c6e2de896b7116ea5a32f725839739817ad1fe0d34025d47008856e0c",
+      "verified": true
+    },
+    {
+      "id": "V44-3DASSETS-18712",
+      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
+      "path": "Delivery/V32/V44-3DASSETS-18712.glb.gz.part000",
+      "original_sha256": "343b1c0fcbbcfc020cb206638662dedc938f91ccb5b8d8fd8493f8a8c7c2ace7",
+      "verified": true
+    },
+    {
+      "id": "V44-3DASSETS-18713",
+      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
+      "path": "Delivery/V32/V44-3DASSETS-18713.glb.gz.part000",
+      "original_sha256": "f2f9e7c3e99128a87893cac92dd0405f10e8dfe519cf534dd68dab51264aed7c",
+      "verified": true
+    },
+    {
+      "id": "V44-3DASSETS-18716",
+      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
+      "path": "Delivery/V32/V44-3DASSETS-18716.glb.gz.part000",
+      "original_sha256": "db5c038ca1791db92748935443b39d7427511e6cfa636ee936fbeb48b656c32d",
+      "verified": true
+    },
+    {
+      "id": "V44-3DASSETS-18720",
+      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
+      "path": "Delivery/V32/V44-3DASSETS-18720.glb.gz.part000",
+      "original_sha256": "ef901e086e9db06c3d9a5d703fba61eb0b5f3374ccc59caba9ad09c7fba99853",
+      "verified": true
+    },
+    {
+      "id": "V44-3DASSETS-18723",
+      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
+      "path": "Delivery/V32/V44-3DASSETS-18723.glb.gz.part000",
+      "original_sha256": "2b0437433ea7ff366f2995342bb8b91e3991cdad007642a316410237d23679d7",
+      "verified": true
+    },
+    {
+      "id": "V44-3DASSETS-18727",
+      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
+      "path": "Delivery/V32/V44-3DASSETS-18727.glb.gz.part000",
+      "original_sha256": "f92985ad638b1dba12aa73b5df00ad40f41c125b688d96bd0526ee6d4629b21c",
+      "verified": true
+    },
+    {
+      "id": "V44-3DASSETS-18728",
+      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
+      "path": "Delivery/V32/V44-3DASSETS-18728.glb.gz.part000",
+      "original_sha256": "7d65664a54cd1c350fad4353a59bb77b6770efc988c4517e60df56b5cd4c9c41",
+      "verified": true
+    },
+    {
+      "id": "V44-3DASSETS-18729",
+      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
+      "path": "Delivery/V32/V44-3DASSETS-18729.glb.gz.part000",
+      "original_sha256": "921f60dcf966b3353363a0a4dfd46c5867f611d7f647c30c78c0a78f3e4f0cdc",
+      "verified": true
+    },
+    {
+      "id": "V44-3DASSETS-18730",
+      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
+      "path": "Delivery/V32/V44-3DASSETS-18730.glb.gz.part000",
+      "original_sha256": "3a0b702884950e0542af4f5d1e6db65b9b228ee9ddc59a1c859dc182da616970",
+      "verified": true
+    },
+    {
+      "id": "V44-3DASSETS-18732",
+      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
+      "path": "Delivery/V32/V44-3DASSETS-18732.glb.gz.part000",
+      "original_sha256": "6aee4a4c41cd39024c48cbd79c731bd61304cea39d9e5365e11b02f7ecf1b6d1",
+      "verified": true
+    },
+    {
+      "id": "V44-3DASSETS-20023",
+      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
+      "path": "Delivery/V32/V44-3DASSETS-20023.glb.gz.part000",
+      "original_sha256": "2b0ad2feb4623439a5b0a6afc5742cd8325665421e876041a2880bfbd3fa1b69",
+      "verified": true
+    },
+    {
+      "id": "V44-3DASSETS-20024",
+      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
+      "path": "Delivery/V32/V44-3DASSETS-20024.glb.gz.part000",
+      "original_sha256": "3005a1f6b1b4a432c0cb56771f3b6995f1a5a0f7c8a5ca8a40933807fb57092e",
+      "verified": true
+    },
+    {
+      "id": "V44-3DASSETS-20025",
+      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
+      "path": "Delivery/V32/V44-3DASSETS-20025.glb.gz.part000",
+      "original_sha256": "718f1bc26f744b99b918ba22ebf9fd8e1709ede9ed3a6dc17b4a082327767164",
+      "verified": true
+    },
+    {
+      "id": "V44-3DASSETS-20026",
+      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
+      "path": "Delivery/V32/V44-3DASSETS-20026.glb.gz.part000",
+      "original_sha256": "2450fd202dad41c1e28adee4bbfe10461b9b67d5e4231221f5c9d017240f7223",
+      "verified": true
+    },
+    {
+      "id": "V44-3DASSETS-20027",
+      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
+      "path": "Delivery/V32/V44-3DASSETS-20027.glb.gz.part000",
+      "original_sha256": "7507301d51615f5a5a52ed1a0a34626d5147fd450403d9d03593f265e5869730",
+      "verified": true
+    },
+    {
+      "id": "V44-3DASSETS-20028",
+      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
+      "path": "Delivery/V32/V44-3DASSETS-20028.glb.gz.part000",
+      "original_sha256": "5b01f318035776d9cc632d76dc25ac9a0447b94e37180f46850bdb154b8faff5",
+      "verified": true
+    },
+    {
+      "id": "V44-3DASSETS-20029",
+      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
+      "path": "Delivery/V32/V44-3DASSETS-20029.glb.gz.part000",
+      "original_sha256": "ac465905368fa538d8f2c2adf0bd52caeae1c994095386daf0f54831bb95f5ac",
+      "verified": true
+    },
+    {
+      "id": "V44-3DASSETS-20030",
+      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
+      "path": "Delivery/V32/V44-3DASSETS-20030.glb.gz.part000",
+      "original_sha256": "db952c8a9231f08e9c54ffe59ba7bc1f378a4601308265d1b1a1d5710d5c5862",
+      "verified": true
+    },
+    {
+      "id": "V44-3DASSETS-20031",
+      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
+      "path": "Delivery/V32/V44-3DASSETS-20031.glb.gz.part000",
+      "original_sha256": "fc374326e00a0b2c62cb478edcbd4ee79b039ab760aec476622e4e89b0991b7e",
+      "verified": true
+    },
+    {
+      "id": "V44-3DASSETS-20032",
+      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
+      "path": "Delivery/V32/V44-3DASSETS-20032.glb.gz.part000",
+      "original_sha256": "0fc50dc76a5def9733ecbe55583a1d9f06c0feb6dd66e128b902e307e5cde675",
+      "verified": true
+    },
+    {
+      "id": "V44-3DASSETS-20033",
+      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
+      "path": "Delivery/V32/V44-3DASSETS-20033.glb.gz.part000",
+      "original_sha256": "4248f071f96c782ced131cbdd4aebce35ab0a2a184730e5b8220b6c05dec965b",
+      "verified": true
+    },
+    {
+      "id": "V44-3DASSETS-20034",
+      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
+      "path": "Delivery/V32/V44-3DASSETS-20034.glb.gz.part000",
+      "original_sha256": "c270e7334e285e3d3ef2e80e2c2b8d1f8c9a8c936bbd4037159fa2b0a9ab5de9",
+      "verified": true
+    },
+    {
+      "id": "V44-CIDADE-AMBULANCIA",
+      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
+      "path": "Delivery/V32/V44-CIDADE-AMBULANCIA.glb.gz.part000",
+      "original_sha256": "01bbf2d25b4ec2d8ba61f03cb0043886608add2390bf5f80a47b4307b83c6056",
+      "verified": true
+    },
+    {
+      "id": "V44-CIDADE-BICICLETA",
+      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
+      "path": "Delivery/V32/V44-CIDADE-BICICLETA.glb.gz.part000",
+      "original_sha256": "1520bbe087339f2ab6153aac0558b9f495f4eb903f7b6828d79a49b1c923e9a3",
+      "verified": true
+    },
+    {
+      "id": "V44-CIDADE-CAMINHAO-BOMBEIROS",
+      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
+      "path": "Delivery/V32/V44-CIDADE-CAMINHAO-BOMBEIROS.glb.gz.part000",
+      "original_sha256": "570dbafde420f9408e8af9622cda7c742b36dba4a8a5fb91642be89f3ff1645e",
+      "verified": true
+    },
+    {
+      "id": "V44-CIDADE-CAMINHAO-LIXO",
+      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
+      "path": "Delivery/V32/V44-CIDADE-CAMINHAO-LIXO.glb.gz.part000",
+      "original_sha256": "7bb3f976c7b83c3f90e98add80bf3cb226d2611d1c6186960aa733152eda81c0",
+      "verified": true
+    },
+    {
+      "id": "V44-CIDADE-CAMINHAO-PIPA",
+      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
+      "path": "Delivery/V32/V44-CIDADE-CAMINHAO-PIPA.glb.gz.part000",
+      "original_sha256": "1b4ebe495e9f1029cf81f7aa4e98d940fca8f05c7820fa90c9036baa2005a24f",
+      "verified": true
+    },
+    {
+      "id": "V44-CIDADE-CAMINHAO",
+      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
+      "path": "Delivery/V32/V44-CIDADE-CAMINHAO.glb.gz.part000",
+      "original_sha256": "2c6204ddbfd19dcc358622ded1405c4e575bd6725f252318055e2c183ebc9e2c",
+      "verified": true
+    },
+    {
+      "id": "V44-CIDADE-CARRO-ELETRICO",
+      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
+      "path": "Delivery/V32/V44-CIDADE-CARRO-ELETRICO.glb.gz.part000",
+      "original_sha256": "575034a0b4cc5e44c63b7877ad45b0bc1c7647f41b3e79fdd599b5adc5391fdd",
+      "verified": true
+    },
+    {
+      "id": "V44-CIDADE-CARRO",
+      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
+      "path": "Delivery/V32/V44-CIDADE-CARRO.glb.gz.part000",
+      "original_sha256": "afa83ecff4816aa555eee328df47047e71816111bcb090a88502152341a481ca",
+      "verified": true
+    },
+    {
+      "id": "V44-CIDADE-ONIBUS",
+      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
+      "path": "Delivery/V32/V44-CIDADE-ONIBUS.glb.gz.part000",
+      "original_sha256": "68e48d3d9a555033a0713ee2ce024ab55f66ddb88c672f7e56f84732c05a980e",
+      "verified": true
+    },
+    {
+      "id": "V44-CIDADE-TAXI",
+      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
+      "path": "Delivery/V32/V44-CIDADE-TAXI.glb.gz.part000",
+      "original_sha256": "9f6d0071b80a59fddd2bf38f9ec350b6ad745150136c9c94198c6fcbc4cae708",
+      "verified": true
+    },
+    {
+      "id": "V44-KENNEY-CAR-KIT-SEDAN-SPORTS",
+      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
+      "path": "Delivery/V32/V44-KENNEY-CAR-KIT-SEDAN-SPORTS.glb.gz.part000",
+      "original_sha256": "2889c428ca1dd9c975c3ff760eb8757883490410555ab60b818f712f583826d6",
+      "verified": true
+    },
+    {
+      "id": "V44-KENNEY-CAR-KIT-SUV-LUXURY",
+      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
+      "path": "Delivery/V32/V44-KENNEY-CAR-KIT-SUV-LUXURY.glb.gz.part000",
+      "original_sha256": "9e2a79dc050189d4555a88d2e9da0f30ff946ba74f1d43b5b3bda3c193d1f7d7",
+      "verified": true
+    },
+    {
+      "id": "V44-KENNEY-CAR-KIT-TRACTOR-POLICE",
+      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
+      "path": "Delivery/V32/V44-KENNEY-CAR-KIT-TRACTOR-POLICE.glb.gz.part000",
+      "original_sha256": "25cd7801798fd1c81bb82cd8e9d5ec1ec1797b9fb720304efff5e6cbc7949142",
+      "verified": true
+    },
+    {
+      "id": "V44-KENNEY-HOLIDAY-KIT-SLED-LONG",
+      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
+      "path": "Delivery/V32/V44-KENNEY-HOLIDAY-KIT-SLED-LONG.glb.gz.part000",
+      "original_sha256": "ab8ffe424e2b577edb60ef8f7b73e01cf448276b532d72b6ff7640a6a49aa1d5",
+      "verified": true
+    },
+    {
+      "id": "V44-KENNEY-HOLIDAY-KIT-TRAIN-WAGON-FLAT-SHORT",
+      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
+      "path": "Delivery/V32/V44-KENNEY-HOLIDAY-KIT-TRAIN-WAGON-FLAT-SHORT.glb.gz.part000",
+      "original_sha256": "0430567fc638f3aa30607eb79467669f2e002927620b6c1a54aa82e97922fb7f",
+      "verified": true
+    },
+    {
+      "id": "V44-KENNEY-HOLIDAY-KIT-TRAIN-WAGON-SHORT",
+      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
+      "path": "Delivery/V32/V44-KENNEY-HOLIDAY-KIT-TRAIN-WAGON-SHORT.glb.gz.part000",
+      "original_sha256": "e47bfa67eb9c8a382c795d3e46e33c7df794a871fdd9bafa137b56dc60e0dc25",
+      "verified": true
+    },
+    {
+      "id": "V44-KENNEY-PIRATE-KIT-SHIP-SMALL",
+      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
+      "path": "Delivery/V32/V44-KENNEY-PIRATE-KIT-SHIP-SMALL.glb.gz.part000",
+      "original_sha256": "6fdabdfd358f345ad3dd0510af4165843ab3fffe46357395c94ca00db4f317b3",
+      "verified": true
+    },
+    {
+      "id": "V44-KENNEY-SPACE-KIT-CRAFT-CARGOB",
+      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
+      "path": "Delivery/V32/V44-KENNEY-SPACE-KIT-CRAFT-CARGOB.glb.gz.part000",
+      "original_sha256": "8da33a720ed3b208938a969864d6b0a64a51b7715f71d102ecad0a5f71412b8c",
+      "verified": true
+    },
+    {
+      "id": "V44-KENNEY-SPACE-KIT-CRAFT-SPEEDERB",
+      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
+      "path": "Delivery/V32/V44-KENNEY-SPACE-KIT-CRAFT-SPEEDERB.glb.gz.part000",
+      "original_sha256": "146aa14e340bf3d1884d184fe58dc65d367a8a8974faa8a953b8680abc310314",
+      "verified": true
+    },
+    {
+      "id": "V44-KENNEY-SPACE-KIT-CRAFT-SPEEDERD",
+      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
+      "path": "Delivery/V32/V44-KENNEY-SPACE-KIT-CRAFT-SPEEDERD.glb.gz.part000",
+      "original_sha256": "a5780b9f6cc40d6f348f4211bb43c9501fa199729197361be6bfb522a42c56ad",
+      "verified": true
+    },
+    {
+      "id": "V44-KENNEY-SPACE-KIT-MONORAIL-TRAINBOX",
+      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
+      "path": "Delivery/V32/V44-KENNEY-SPACE-KIT-MONORAIL-TRAINBOX.glb.gz.part000",
+      "original_sha256": "78d0a6b6616f6a4fce3f2c75d05c1e96afa2cce4e51d12fbe58f65c1abe4224a",
+      "verified": true
+    },
+    {
+      "id": "V44-KENNEY-SPACE-KIT-MONORAIL-TRAINEND",
+      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
+      "path": "Delivery/V32/V44-KENNEY-SPACE-KIT-MONORAIL-TRAINEND.glb.gz.part000",
+      "original_sha256": "6f254e6793df0671ca2e711cc85ecf33cc7a39803d2a3e36d78c4ccedbe95d7b",
+      "verified": true
+    },
+    {
+      "id": "V44-KENNEY-SPACE-KIT-MONORAIL-TRAINFLAT",
+      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
+      "path": "Delivery/V32/V44-KENNEY-SPACE-KIT-MONORAIL-TRAINFLAT.glb.gz.part000",
+      "original_sha256": "9267e20feebfb09bd2a56ee87f670b7fff52e5d717b5b535a3be2caf78875e60",
+      "verified": true
+    },
+    {
+      "id": "V44-KENNEY-TRAIN-KIT-TRAIN-CARRIAGE-FLATBED-WOOD",
+      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
+      "path": "Delivery/V32/V44-KENNEY-TRAIN-KIT-TRAIN-CARRIAGE-FLATBED-WOOD.glb.gz.part000",
+      "original_sha256": "a8e0e3d5c8c86414aa8531b0c728e0481f04df4e820edd554f3ac82292f4c18b",
+      "verified": true
+    },
+    {
+      "id": "V44-KENNEY-TRAIN-KIT-TRAIN-CARRIAGE-TANK",
+      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
+      "path": "Delivery/V32/V44-KENNEY-TRAIN-KIT-TRAIN-CARRIAGE-TANK.glb.gz.part000",
+      "original_sha256": "0de1d92587c0b4d79e6dd1dad7d4d2e8ef849330af07e2f1701b98b9e0cf4e6a",
+      "verified": true
+    },
+    {
+      "id": "V44-KENNEY-WATERCRAFT-KIT-BOAT-HOUSE-B",
+      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
+      "path": "Delivery/V32/V44-KENNEY-WATERCRAFT-KIT-BOAT-HOUSE-B.glb.gz.part000",
+      "original_sha256": "107c1eb7bcd5ce32c6a96b09cef402233f33619b7647a476aaab43b9c0c7581e",
+      "verified": true
+    },
+    {
+      "id": "V44-KENNEY-WATERCRAFT-KIT-BOAT-HOUSE-D",
+      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
+      "path": "Delivery/V32/V44-KENNEY-WATERCRAFT-KIT-BOAT-HOUSE-D.glb.gz.part000",
+      "original_sha256": "3af440cd1729d9d3633d34e99df5c52e173bc809c15fe2ae03a41236dbb57516",
+      "verified": true
+    },
+    {
+      "id": "V44-KENNEY-WATERCRAFT-KIT-BOAT-ROW-SMALL",
+      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
+      "path": "Delivery/V32/V44-KENNEY-WATERCRAFT-KIT-BOAT-ROW-SMALL.glb.gz.part000",
+      "original_sha256": "82e85f716f059b3e5cd90088a6e5b7c7722518ff93e1592afe3fff076b617830",
+      "verified": true
+    },
+    {
+      "id": "V44-KENNEY-WATERCRAFT-KIT-BOAT-SPEED-B",
+      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
+      "path": "Delivery/V32/V44-KENNEY-WATERCRAFT-KIT-BOAT-SPEED-B.glb.gz.part000",
+      "original_sha256": "64d4456f34d28cfd630e92e741d9145a63a8ddad88b0e8adf1c372e408305c49",
+      "verified": true
+    },
+    {
+      "id": "V44-KENNEY-WATERCRAFT-KIT-BOAT-SPEED-C",
+      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
+      "path": "Delivery/V32/V44-KENNEY-WATERCRAFT-KIT-BOAT-SPEED-C.glb.gz.part000",
+      "original_sha256": "6b63dbd0d76e8b5dc5685df15a5857950246ff9fe3e765f2739e8298327473e6",
+      "verified": true
+    },
+    {
+      "id": "V44-KENNEY-WATERCRAFT-KIT-BOAT-SPEED-E",
+      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
+      "path": "Delivery/V32/V44-KENNEY-WATERCRAFT-KIT-BOAT-SPEED-E.glb.gz.part000",
+      "original_sha256": "bf6956932dc0566725a60223b72be6571d05f81fa6c7b7665dbd1349d5fc374a",
+      "verified": true
+    },
+    {
+      "id": "V44-KENNEY-WATERCRAFT-KIT-BOAT-SPEED-F",
+      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
+      "path": "Delivery/V32/V44-KENNEY-WATERCRAFT-KIT-BOAT-SPEED-F.glb.gz.part000",
+      "original_sha256": "fdcfc255038cbb7bbd18ef4e6b709043c83aa1ad0810e012c82d358b1bc41b55",
+      "verified": true
+    },
+    {
+      "id": "V44-KENNEY-WATERCRAFT-KIT-BOAT-SPEED-H",
+      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
+      "path": "Delivery/V32/V44-KENNEY-WATERCRAFT-KIT-BOAT-SPEED-H.glb.gz.part000",
+      "original_sha256": "c37d62aefceeb146c2dd24ca3a138a9190e75ffd051fcde9eb82accf8d6aa6ad",
+      "verified": true
+    },
+    {
+      "id": "V44-KENNEY-WATERCRAFT-KIT-BOAT-SPEED-I",
+      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
+      "path": "Delivery/V32/V44-KENNEY-WATERCRAFT-KIT-BOAT-SPEED-I.glb.gz.part000",
+      "original_sha256": "b9af271c14a29205a14c8fb72315c0a3abeb262570935abfab244acbb7fc2d70",
+      "verified": true
+    },
+    {
+      "id": "V44-KENNEY-WATERCRAFT-KIT-BOAT-SPEED-J",
+      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
+      "path": "Delivery/V32/V44-KENNEY-WATERCRAFT-KIT-BOAT-SPEED-J.glb.gz.part000",
+      "original_sha256": "74e4961432343f18c9eaedb43595d497ccb7fe56eda04b693b48234225ea77b3",
+      "verified": true
+    },
+    {
+      "id": "V44-KENNEY-WATERCRAFT-KIT-BOAT-TOW-B",
+      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
+      "path": "Delivery/V32/V44-KENNEY-WATERCRAFT-KIT-BOAT-TOW-B.glb.gz.part000",
+      "original_sha256": "5de0b6a46e5679d651e673198256e8a369bea4970025c2c4e25da60d15ac85c5",
+      "verified": true
+    },
+    {
+      "id": "V44-KENNEY-WATERCRAFT-KIT-BOAT-TUG-B",
+      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
+      "path": "Delivery/V32/V44-KENNEY-WATERCRAFT-KIT-BOAT-TUG-B.glb.gz.part000",
+      "original_sha256": "cc9d64359eb1d3a68747d173f16a2ab4de8fd24b82742740c2634ab51b0c6a4b",
+      "verified": true
+    },
+    {
+      "id": "V44-KENNEY-WATERCRAFT-KIT-SHIP-CARGO-B",
+      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
+      "path": "Delivery/V32/V44-KENNEY-WATERCRAFT-KIT-SHIP-CARGO-B.glb.gz.part000",
+      "original_sha256": "ba6dbd398a5dc114993e9912004b43b4bee138afde2040a4d113c2bf7196c582",
+      "verified": true
+    },
+    {
+      "id": "V44-KENNEY-WATERCRAFT-KIT-SHIP-OCEAN-LINER-SMALL",
+      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
+      "path": "Delivery/V32/V44-KENNEY-WATERCRAFT-KIT-SHIP-OCEAN-LINER-SMALL.glb.gz.part000",
+      "original_sha256": "d1384d50769dc58260142f6115c307bf66cf307c42e7a39407c4e305e6ca7100",
+      "verified": true
+    },
+    {
+      "id": "V44-ZUUJIS-AIRCRAFT-A320",
+      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
+      "path": "Delivery/V32/V44-ZUUJIS-AIRCRAFT-A320.glb.gz.part000",
+      "original_sha256": "529e404858e1f9f3c7c7c493f80ae61f4a5201331ded1ba510c0da594dab0e56",
+      "verified": true
+    },
+    {
+      "id": "V44-ZUUJIS-AIRCRAFT-B738",
+      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
+      "path": "Delivery/V32/V44-ZUUJIS-AIRCRAFT-B738.glb.gz.part000",
+      "original_sha256": "cb5a01e178d1d3a0251b75d8213b9c053e25170b60798db56852bf07514182f2",
+      "verified": true
+    },
+    {
+      "id": "V44-ZUUJIS-AIRCRAFT-B744",
+      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
+      "path": "Delivery/V32/V44-ZUUJIS-AIRCRAFT-B744.glb.gz.part000",
+      "original_sha256": "ce5d2bc002e8a71244ee5afe2974797313042dcad6f25ba990153300922eda31",
+      "verified": true
+    },
+    {
+      "id": "V44-ZUUJIS-AIRCRAFT-C208B",
+      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
+      "path": "Delivery/V32/V44-ZUUJIS-AIRCRAFT-C208B.glb.gz.part000",
+      "original_sha256": "736908cec36e66deb34a68eab28a418ca1092fff042238f022291c776315df48",
+      "verified": true
+    },
+    {
+      "id": "V44-ZUUJIS-AIRCRAFT-CONCORDE",
+      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
+      "path": "Delivery/V32/V44-ZUUJIS-AIRCRAFT-CONCORDE.glb.gz.part000",
+      "original_sha256": "e907f926e2b56cfbb87d5e3882d5ba2869e8f388d5e8105e41cddca79c380321",
+      "verified": true
+    },
+    {
+      "id": "V44-ZUUJIS-AIRCRAFT-G650",
+      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
+      "path": "Delivery/V32/V44-ZUUJIS-AIRCRAFT-G650.glb.gz.part000",
+      "original_sha256": "3f088cf3ddf2673b2e6137b009967e109991a85fd9104d6413a195ad213732e3",
+      "verified": true
+    },
+    {
+      "id": "V44-ZUUJIS-AIRCRAFT-LJ45",
+      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
+      "path": "Delivery/V32/V44-ZUUJIS-AIRCRAFT-LJ45.glb.gz.part000",
+      "original_sha256": "7db8d71be6497f84bfd7332c639612914809e47b52c4fdae9b9ca1f453247ee0",
+      "verified": true
+    },
+    {
+      "id": "V44-ZUUJIS-CARS-BLUEHOUR",
+      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
+      "path": "Delivery/V32/V44-ZUUJIS-CARS-BLUEHOUR.glb.gz.part000",
+      "original_sha256": "a16f2a4f03c3cec31262fd47c472a5705e1d58425419bf084ca6f15ae930ee52",
+      "verified": true
+    },
+    {
+      "id": "V44-ZUUJIS-CARS-BROADSIDE",
+      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
+      "path": "Delivery/V32/V44-ZUUJIS-CARS-BROADSIDE.glb.gz.part000",
+      "original_sha256": "2426ff58aa28307df30eca8156ff637d846e3a687de178faebf495ee69f11134",
+      "verified": true
+    },
+    {
+      "id": "V44-ZUUJIS-CARS-LONGNOTE",
+      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
+      "path": "Delivery/V32/V44-ZUUJIS-CARS-LONGNOTE.glb.gz.part000",
+      "original_sha256": "f6c375fabf927ed82496d2ef697590c1ba1292206a0a297586619476b7b52e2b",
+      "verified": true
+    },
+    {
+      "id": "V44-ZUUJIS-CARS-QUICKSTEP",
+      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
+      "path": "Delivery/V32/V44-ZUUJIS-CARS-QUICKSTEP.glb.gz.part000",
+      "original_sha256": "0392d1fccdf581e1c2546883797cb238830d9970bd578074f8f6dfec56d25fcc",
+      "verified": true
+    },
+    {
+      "id": "V44-ZUUJIS-CARS-SKIPJACK",
+      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
+      "path": "Delivery/V32/V44-ZUUJIS-CARS-SKIPJACK.glb.gz.part000",
+      "original_sha256": "650148978bd247bfe869b95d69c4ef5480224de95f103467041f11d3d30e8cfb",
+      "verified": true
+    },
+    {
+      "id": "V44-ZUUJIS-CARS-WINDSHIFT",
+      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
+      "path": "Delivery/V32/V44-ZUUJIS-CARS-WINDSHIFT.glb.gz.part000",
+      "original_sha256": "f000681a7e63a8593e4c6482dc2270734074b9557bbfeb55fbc6b33211808807",
+      "verified": true
+    },
+    {
+      "id": "V44-VEHICLE-TEXTURE-F3622A03A20C6696",
+      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
+      "path": "Delivery/V32/V44-VEHICLE-TEXTURE-F3622A03A20C6696.png.gz.part000",
+      "original_sha256": "f3622a03a20c6696065cae9cbe391351be873508af190c2ebd1d420c055787a5",
+      "verified": true
+    },
+    {
+      "id": "V44-VEHICLE-TEXTURE-015FCC1664BE7576",
+      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
+      "path": "Delivery/V32/V44-VEHICLE-TEXTURE-015FCC1664BE7576.png.gz.part000",
+      "original_sha256": "015fcc1664be7576f468a98bc4f5f329ef8b3c9caef0d85b2a4dc0ca69516863",
+      "verified": true
+    },
+    {
+      "id": "V44-VEHICLE-TEXTURE-451E1D7A53B8E76F",
+      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
+      "path": "Delivery/V32/V44-VEHICLE-TEXTURE-451E1D7A53B8E76F.png.gz.part000",
+      "original_sha256": "451e1d7a53b8e76f4b2ee58742e241509fee5f82cf2cee6e3f7aca86ba718abe",
+      "verified": true
+    },
+    {
+      "id": "V44-VEHICLE-TEXTURE-E264660F3FC9ECBD",
+      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
+      "path": "Delivery/V32/V44-VEHICLE-TEXTURE-E264660F3FC9ECBD.png.gz.part000",
+      "original_sha256": "e264660f3fc9ecbd642bdb7fb7b7dc10755a061560a66651baf48274c729af09",
+      "verified": true
+    },
+    {
+      "id": "V44-VEHICLE-TEXTURE-311138350E74E35C",
+      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
+      "path": "Delivery/V32/V44-VEHICLE-TEXTURE-311138350E74E35C.png.gz.part000",
+      "original_sha256": "311138350e74e35c5497a1bd8076a01740b7c302bed11027639fa553459a68de",
+      "verified": true
     }
   ],
-  "previous_v42_natural_language_query_examples": [
+  "vehicle_search_tests": [
     {
-      "query": "Traditional Tamil Nadu village house",
+      "query": "Indian passenger train",
       "results": [
         {
-          "asset_id": "V20-MINT-INDIAN-VILLAGE-HOUSE",
-          "score": 46.0,
-          "matched_terms": 3,
-          "title": "Indian Village House",
-          "category": "architecture",
-          "region": "Indian",
-          "license": "CC0-1.0",
-          "format": "GLB",
-          "metadata_record": {
-            "path": "records/architecture/part-001.jsonl",
-            "line": 15
-          },
-          "selectable": false
+          "id": "V20-MINT-INDIAN-PASSENGER-TRAIN",
+          "title": "Indian Passenger Train",
+          "description": "A short train on dark track made of a red and white electric locomotive with a cream stripe and a gold pantograph on the roof, followed by two blue and white passenger coaches.",
+          "classification": "Indian"
         },
         {
-          "asset_id": "V20-MINT-TRADITIONAL-KERALA-HOUSE",
-          "score": 46.0,
-          "matched_terms": 3,
-          "title": "Traditional Kerala House",
-          "category": "architecture",
-          "region": "Indian",
-          "license": "CC0-1.0",
-          "format": "GLB",
-          "metadata_record": {
-            "path": "records/architecture/part-001.jsonl",
-            "line": 24
-          },
-          "selectable": false
+          "id": "V31-MINT-DOUBLE-DECKER-PASSENGER-TRAIN-CAR",
+          "title": "Double Decker Passenger Train Car",
+          "description": "Double Decker Passenger Train Car; vehicles machinery asset identified by source title. Visual characteristics not independently inspected.",
+          "classification": "International"
         },
         {
-          "asset_id": "V20-MINT-KERALA-STYLE-HOUSE",
-          "score": 33.0,
-          "matched_terms": 3,
-          "title": "Kerala Style House",
-          "category": "architecture",
-          "region": "Indian",
-          "license": "CC0-1.0",
-          "format": "GLB",
-          "metadata_record": {
-            "path": "records/architecture/part-001.jsonl",
-            "line": 18
-          },
-          "selectable": false
+          "id": "V38-KENNEY-SPACE-KIT-MONORAIL_TRAINPASSENGER",
+          "title": "Monorail train Passenger",
+          "description": "Monorail train Passenger; vehicles machinery asset identified by source title. Visual characteristics not independently inspected.",
+          "classification": "International"
         }
       ],
-      "status": "RANKED_CANDIDATES_NOT_SEMANTIC_OR_RUNTIME_APPROVAL"
+      "status": "PARTIAL",
+      "assessment": "Title and existing classification match; Indian geographic classification is provisional, authenticity not independently verified."
     },
     {
-      "query": "Ancient Indian bronze statue",
+      "query": "Steam locomotive",
       "results": [
         {
-          "asset_id": "V24-MINT-KAMAKURA-GREAT-BUDDHA-STATUE",
-          "score": 31.0,
-          "matched_terms": 2,
-          "title": "Kamakura Great Buddha Statue",
-          "category": "architecture",
-          "region": "International",
-          "license": "CC0-1.0",
-          "format": "GLB",
-          "metadata_record": {
-            "path": "records/architecture/part-001.jsonl",
-            "line": 70
-          },
-          "selectable": false
+          "id": "V24-MINT-BLACK-STEAM-LOCOMOTIVE",
+          "title": "Black Steam Locomotive",
+          "description": "Built in an old American style, this black steam locomotive has a tall flared smokestack, brass domes and bell, a front headlamp, and a slatted cowcatcher.",
+          "classification": "International"
         },
         {
-          "asset_id": "V36-SK-C4377B0209764BE4A3BAA10969D6CD01",
-          "score": 30.0,
-          "matched_terms": 3,
-          "title": "Somaskanda 14th or 15th C CE",
-          "category": "objects",
-          "region": "Indian",
-          "license": "CC0-1.0",
-          "format": "GLB",
-          "metadata_record": {
-            "path": "records/objects/part-004.jsonl",
-            "line": 76
-          },
-          "selectable": false
+          "id": "V24-MINT-NARROW-GAUGE-STEAM-LOCOMOTIVE",
+          "title": "Narrow Gauge Steam Locomotive",
+          "description": "Compact steam locomotive with a bright green boiler and cab trimmed in thin gold lines, a black smokebox, a flared black funnel and two brass domes.",
+          "classification": "Indian"
         },
         {
-          "asset_id": "V21-MINT-GANESHA-IDOL-STATUE",
-          "score": 30.0,
-          "matched_terms": 2,
-          "title": "Ganesha Idol Statue",
-          "category": "architecture",
-          "region": "Indian",
-          "license": "CC0-1.0",
-          "format": "GLB",
-          "metadata_record": {
-            "path": "records/architecture/part-001.jsonl",
-            "line": 35
-          },
-          "selectable": false
+          "id": "V29-MINT-STEAM-LOCOMOTIVE-COAL-TENDER",
+          "title": "Steam Locomotive Coal Tender",
+          "description": "Steam Locomotive Coal Tender; vehicles machinery asset identified by source title. Visual characteristics not independently inspected.",
+          "classification": "International"
         }
       ],
-      "status": "RANKED_CANDIDATES_NOT_SEMANTIC_OR_RUNTIME_APPROVAL"
+      "status": "PASS_SOURCE_TITLE_OR_DESCRIPTION",
+      "assessment": "Top result matches requested type or source-documented purpose; not runtime or visual verification."
     },
     {
-      "query": "Low-poly red sports car",
+      "query": "Modern metro train",
       "results": [
         {
-          "asset_id": "V38-KENNEY-HOLIDAY-KIT-CANDY-CANE-RED",
-          "score": 50.0,
-          "matched_terms": 3,
-          "title": "Candy cane red",
-          "category": "objects",
-          "region": "International",
-          "license": "CC0-1.0",
-          "format": "GLB",
-          "metadata_record": {
-            "path": "records/objects/part-005.jsonl",
-            "line": 9
-          },
-          "selectable": false
+          "id": "V31-MINT-BLUE-METRO-TRAIN-CAR",
+          "title": "Blue Metro Train Car",
+          "description": "Blue Metro Train Car; vehicles machinery asset identified by source title. Visual characteristics not independently inspected.",
+          "classification": "International"
         },
         {
-          "asset_id": "V40-KENNEY-RACING-KIT-RACECARGREEN",
-          "score": 45.0,
-          "matched_terms": 3,
-          "title": "Race Car Green",
-          "category": "vehicles machinery",
-          "region": "International",
-          "license": "CC0-1.0",
-          "format": "GLB",
-          "metadata_record": {
-            "path": "records/vehicles-machinery/part-001.jsonl",
-            "line": 195
-          },
-          "selectable": false
+          "id": "V38-KENNEY-TRAIN-KIT-TRAIN-TRAM-MODERN",
+          "title": "Train tram modern",
+          "description": "Train tram modern; vehicles machinery asset identified by source title. Visual characteristics not independently inspected.",
+          "classification": "International"
         },
         {
-          "asset_id": "V38-KENNEY-NATURE-KIT-MUSHROOM_RED",
-          "score": 44.0,
-          "matched_terms": 3,
-          "title": "Mushroom red",
-          "category": "environments",
-          "region": "International",
-          "license": "CC0-1.0",
-          "format": "GLB",
-          "metadata_record": {
-            "path": "records/environments/part-001.jsonl",
-            "line": 141
-          },
-          "selectable": false
+          "id": "V20-MINT-INDIAN-PASSENGER-TRAIN",
+          "title": "Indian Passenger Train",
+          "description": "A short train on dark track made of a red and white electric locomotive with a cream stripe and a gold pantograph on the roof, followed by two blue and white passenger coaches.",
+          "classification": "Indian"
         }
       ],
-      "status": "RANKED_CANDIDATES_NOT_SEMANTIC_OR_RUNTIME_APPROVAL"
+      "status": "PARTIAL",
+      "assessment": "Metro vehicle title matches; modern era unverified."
     },
     {
-      "query": "Wooden dining table",
+      "query": "Red sports car",
       "results": [
         {
-          "asset_id": "V29-MINT-WOODEN-CONSOLE-TABLE",
-          "score": 47.33,
-          "matched_terms": 2,
-          "title": "Wooden Console Table",
-          "category": "objects",
-          "region": "International",
-          "license": "CC0-1.0",
-          "format": "GLB",
-          "metadata_record": {
-            "path": "records/objects/part-003.jsonl",
-            "line": 126
-          },
-          "selectable": false
+          "id": "V44-CIDADE-CARRO",
+          "title": "Red hatchback car",
+          "description": "Red hatchback car — low-poly city kit model, creator-documented.",
+          "classification": "International"
         },
         {
-          "asset_id": "V21-MINT-BAR-HEIGHT-PUB-TABLE",
-          "score": 34.33,
-          "matched_terms": 2,
-          "title": "Bar Height Pub Table",
-          "category": "objects",
-          "region": "International",
-          "license": "CC0-1.0",
-          "format": "GLB",
-          "metadata_record": {
-            "path": "records/objects/part-001.jsonl",
-            "line": 17
-          },
-          "selectable": false
+          "id": "V21-MINT-INDIAN-POLICE-CAR",
+          "title": "Indian Police Car",
+          "description": "White SUV police car with a front bull bar, a roof light bar with blue and red sections, dark tinted windows, black wheels and a blue and red stripe along the side.",
+          "classification": "Indian"
         },
         {
-          "asset_id": "V24-MINT-WOODEN-SAILING-GALLEON",
-          "score": 24.67,
-          "matched_terms": 1,
-          "title": "Wooden Sailing Galleon",
-          "category": "vehicles machinery",
-          "region": "International",
-          "license": "CC0-1.0",
-          "format": "GLB",
-          "metadata_record": {
-            "path": "records/vehicles-machinery/part-001.jsonl",
-            "line": 48
-          },
-          "selectable": false
+          "id": "V24-MINT-FUNICULAR-RAILWAY-CAR",
+          "title": "Funicular Railway Car",
+          "description": "A red funicular railway car built in three stepped tiers, each level rising toward the back with rows of cream-framed windows and a flat roof.",
+          "classification": "International"
         }
       ],
-      "status": "RANKED_CANDIDATES_NOT_SEMANTIC_OR_RUNTIME_APPROVAL"
+      "status": "FAIL",
+      "assessment": "Top red hatchback result does not establish sports car."
     },
     {
-      "query": "Animated walking human character",
+      "query": "Electric city bus",
       "results": [
         {
-          "asset_id": "V21-MINT-HINDU-PRIEST-CHARACTER",
-          "score": 22.0,
-          "matched_terms": 1,
-          "title": "Hindu Priest Character",
-          "category": "modern humans",
-          "region": "Indian",
-          "license": "CC0-1.0",
-          "format": "GLB",
-          "metadata_record": {
-            "path": "records/modern-humans/part-001.jsonl",
-            "line": 21
-          },
-          "selectable": false
+          "id": "V24-MINT-ELECTRIC-CITY-BUS",
+          "title": "Electric City Bus",
+          "description": "Long and smooth-roofed, this electric city bus wears a white body over a bright green lower skirt, with a dark window band running its full length.",
+          "classification": "Indian"
         },
         {
-          "asset_id": "V26-MINT-CRICKET-BATSMAN-CHARACTER",
-          "score": 22.0,
-          "matched_terms": 1,
-          "title": "Cricket Batsman Character",
-          "category": "modern humans",
-          "region": "Indian",
-          "license": "CC0-1.0",
-          "format": "GLB",
-          "metadata_record": {
-            "path": "records/modern-humans/part-001.jsonl",
-            "line": 54
-          },
-          "selectable": false
+          "id": "V24-MINT-ARTICULATED-CITY-BUS",
+          "title": "Articulated City Bus",
+          "description": "An articulated city bus in white with bright green stripes along the sides and lower body, joined in the middle by a dark gray flexible section.",
+          "classification": "International"
         },
         {
-          "asset_id": "V26-MINT-CRICKET-BOWLER-CHARACTER",
-          "score": 22.0,
-          "matched_terms": 1,
-          "title": "Cricket Bowler Character",
-          "category": "modern humans",
-          "region": "Indian",
-          "license": "CC0-1.0",
-          "format": "GLB",
-          "metadata_record": {
-            "path": "records/modern-humans/part-001.jsonl",
-            "line": 56
-          },
-          "selectable": false
+          "id": "V38-KENNEY-TRAIN-KIT-TRAIN-ELECTRIC-CITY-A",
+          "title": "Train electric city a",
+          "description": "Train electric city a; vehicles machinery asset identified by source title. Visual characteristics not independently inspected.",
+          "classification": "International"
         }
       ],
-      "status": "RANKED_CANDIDATES_NOT_SEMANTIC_OR_RUNTIME_APPROVAL"
+      "status": "PASS_SOURCE_TITLE_OR_DESCRIPTION",
+      "assessment": "Top result matches requested type or source-documented purpose; not runtime or visual verification."
     },
     {
-      "query": "Medieval stone temple",
+      "query": "Auto-rickshaw",
       "results": [
         {
-          "asset_id": "V20-MINT-HAMPI-STONE-CHARIOT",
-          "score": 34.33,
-          "matched_terms": 2,
-          "title": "Hampi Stone Chariot",
-          "category": "architecture",
-          "region": "Indian",
-          "license": "CC0-1.0",
-          "format": "GLB",
-          "metadata_record": {
-            "path": "records/architecture/part-001.jsonl",
-            "line": 6
-          },
-          "selectable": false
+          "id": "V20-MINT-INDIAN-AUTO-RICKSHAW",
+          "title": "Indian Auto Rickshaw",
+          "description": "A three-wheeled auto rickshaw with a glossy black body, a single front wheel with a round chrome headlight, and a curved yellow canopy held up by thin metal posts.",
+          "classification": "Indian"
         },
         {
-          "asset_id": "V20-MINT-KEDARNATH-TEMPLE",
-          "score": 34.33,
-          "matched_terms": 2,
-          "title": "Kedarnath Temple",
-          "category": "architecture",
-          "region": "Indian",
-          "license": "CC0-1.0",
-          "format": "GLB",
-          "metadata_record": {
-            "path": "records/architecture/part-001.jsonl",
-            "line": 17
-          },
-          "selectable": false
+          "id": "V21-MINT-CARGO-AUTO-RICKSHAW",
+          "title": "Cargo Auto Rickshaw",
+          "description": "A three-wheeled cargo auto rickshaw with a rounded light blue cabin, a large front windshield, a round headlight and a single front wheel.",
+          "classification": "Indian"
         },
         {
-          "asset_id": "V20-MINT-KONARK-SUN-TEMPLE",
-          "score": 34.33,
-          "matched_terms": 2,
-          "title": "Konark Sun Temple",
-          "category": "architecture",
-          "region": "Indian",
-          "license": "CC0-1.0",
-          "format": "GLB",
-          "metadata_record": {
-            "path": "records/architecture/part-001.jsonl",
-            "line": 19
-          },
-          "selectable": false
+          "id": "V21-MINT-CARTOON-AUTO-RICKSHAW",
+          "title": "Cartoon Auto Rickshaw",
+          "description": "A cartoon auto rickshaw with three wheels, painted in yellow and green horizontal bands under a black rounded roof.",
+          "classification": "Indian"
         }
       ],
-      "status": "RANKED_CANDIDATES_NOT_SEMANTIC_OR_RUNTIME_APPROVAL"
+      "status": "PASS_SOURCE_TITLE_OR_DESCRIPTION",
+      "assessment": "Top result matches requested type or source-documented purpose; not runtime or visual verification."
     },
     {
-      "query": "Tropical forest environment",
+      "query": "Agricultural tractor",
       "results": [
         {
-          "asset_id": "V40-KENNEY-HEXAGON-KIT-GRASS-FOREST",
-          "score": 30.33,
-          "matched_terms": 2,
-          "title": "Grass forest",
-          "category": "environments",
-          "region": "International",
-          "license": "CC0-1.0",
-          "format": "GLB",
-          "metadata_record": {
-            "path": "records/environments/part-002.jsonl",
-            "line": 25
-          },
-          "selectable": false
+          "id": "V44-3DASSETS-20024",
+          "title": "Farm tractor",
+          "description": "Large rear wheels, small front wheels, glazed cab and rear drawbar. Dimensions 2.33 x 2.53 x 3.67 m (width, height, length). Metres, +Y up, +Z nose, footprint centred and lowest point at y=0. Pivot nodes: wheel-front-right, wheel-front-left, wheel-rear-right, wheel-rear-left. Static geometry; no animation, rig, collision or navigation data. Doors and control surfaces are fixed unless a pivot is listed. Watercraft use keel/skid baseline, not a waterline. Original generic design.",
+          "classification": "International"
         },
         {
-          "asset_id": "V24-MINT-TROPICAL-COCONUT-PALM",
-          "score": 27.33,
-          "matched_terms": 2,
-          "title": "Tropical Coconut Palm",
-          "category": "environments",
-          "region": "Indian",
-          "license": "CC0-1.0",
-          "format": "GLB",
-          "metadata_record": {
-            "path": "records/environments/part-001.jsonl",
-            "line": 32
-          },
-          "selectable": false
+          "id": "V20-MINT-INDIAN-FARM-TRACTOR",
+          "title": "Indian Farm Tractor",
+          "description": "Vintage-style farm tractor with a blue hood and fenders, orange-red chassis and wheel rims, black rubber tires, a tall exhaust pipe, a steering wheel and a black seat back.",
+          "classification": "Indian"
         },
         {
-          "asset_id": "V24-MINT-HIBISCUS-FLOWER",
-          "score": 19.33,
-          "matched_terms": 2,
-          "title": "Hibiscus Flower",
-          "category": "environments",
-          "region": "Indian",
-          "license": "CC0-1.0",
-          "format": "GLB",
-          "metadata_record": {
-            "path": "records/environments/part-001.jsonl",
-            "line": 31
-          },
-          "selectable": false
+          "id": "V26-MINT-POWER-TILLER-WALKING-TRACTOR",
+          "title": "Power Tiller Walking Tractor",
+          "description": "Power Tiller Walking Tractor; vehicles machinery asset identified by source title. Visual characteristics not independently inspected.",
+          "classification": "Indian"
         }
       ],
-      "status": "RANKED_CANDIDATES_NOT_SEMANTIC_OR_RUNTIME_APPROVAL"
+      "status": "PASS_SOURCE_TITLE_OR_DESCRIPTION",
+      "assessment": "Top result matches requested type or source-documented purpose; not runtime or visual verification."
     },
     {
-      "query": "Indian traditional clothing",
+      "query": "Construction excavator",
       "results": [
         {
-          "asset_id": "V21-MINT-INDIAN-WEDDING-COUPLE",
-          "score": 44.0,
-          "matched_terms": 3,
-          "title": "Indian Wedding Couple",
-          "category": "modern humans",
-          "region": "Indian",
-          "license": "CC0-1.0",
-          "format": "GLB",
-          "metadata_record": {
-            "path": "records/modern-humans/part-001.jsonl",
-            "line": 32
-          },
-          "selectable": false
+          "id": "V31-MINT-MINI-EXCAVATOR",
+          "title": "Mini Excavator",
+          "description": "Mini Excavator; vehicles machinery asset identified by source title. Visual characteristics not independently inspected.",
+          "classification": "International"
         },
         {
-          "asset_id": "V20-MINT-TRADITIONAL-KERALA-HOUSE",
-          "score": 36.33,
-          "matched_terms": 2,
-          "title": "Traditional Kerala House",
-          "category": "architecture",
-          "region": "Indian",
-          "license": "CC0-1.0",
-          "format": "GLB",
-          "metadata_record": {
-            "path": "records/architecture/part-001.jsonl",
-            "line": 24
-          },
-          "selectable": false
+          "id": "V31-MINT-ASPHALT-PAVER",
+          "title": "Asphalt Paver",
+          "description": "Asphalt Paver; vehicles machinery asset identified by source title. Visual characteristics not independently inspected.",
+          "classification": "International"
         },
         {
-          "asset_id": "V20-MINT-INDIAN-ANARKALI-DRESS",
-          "score": 35.33,
-          "matched_terms": 2,
-          "title": "Indian Anarkali Dress",
-          "category": "clothing",
-          "region": "Indian",
-          "license": "CC0-1.0",
-          "format": "GLB",
-          "metadata_record": {
-            "path": "records/clothing/part-001.jsonl",
-            "line": 1
-          },
-          "selectable": false
+          "id": "V31-MINT-BACKHOE-LOADER",
+          "title": "Backhoe Loader",
+          "description": "Backhoe Loader; vehicles machinery asset identified by source title. Visual characteristics not independently inspected.",
+          "classification": "International"
         }
       ],
-      "status": "RANKED_CANDIDATES_NOT_SEMANTIC_OR_RUNTIME_APPROVAL"
+      "status": "PASS_SOURCE_TITLE_OR_DESCRIPTION",
+      "assessment": "Top result matches requested type or source-documented purpose; not runtime or visual verification."
+    },
+    {
+      "query": "Cargo truck",
+      "results": [
+        {
+          "id": "V21-MINT-INDIAN-DECORATED-TRUCK",
+          "title": "Indian Decorated Truck",
+          "description": "A realistic cargo truck in a hand-painted style, with a red and blue cab, carved wooden ornament above the windshield, and a tall orange wooden cargo bed with plank panels.",
+          "classification": "Indian"
+        },
+        {
+          "id": "V21-MINT-CARGO-AUTO-RICKSHAW",
+          "title": "Cargo Auto Rickshaw",
+          "description": "A three-wheeled cargo auto rickshaw with a rounded light blue cabin, a large front windshield, a round headlight and a single front wheel.",
+          "classification": "Indian"
+        },
+        {
+          "id": "V26-MINT-WATER-TANKER-TRUCK",
+          "title": "Water Tanker Truck",
+          "description": "Water Tanker Truck; vehicles machinery asset identified by source title. Visual characteristics not independently inspected.",
+          "classification": "International"
+        }
+      ],
+      "status": "PASS_SOURCE_TITLE_OR_DESCRIPTION",
+      "assessment": "Top result matches requested type or source-documented purpose; not runtime or visual verification."
+    },
+    {
+      "query": "Fishing boat",
+      "results": [
+        {
+          "id": "V38-KENNEY-WATERCRAFT-KIT-BOAT-FISHING-SMALL",
+          "title": "Boat fishing small",
+          "description": "Boat fishing small; vehicles machinery asset identified by source title. Visual characteristics not independently inspected.",
+          "classification": "International"
+        },
+        {
+          "id": "V24-MINT-OUTBOARD-BOAT-MOTOR",
+          "title": "Outboard Boat Motor",
+          "description": "A small outboard boat motor in dark gray, with a boxy engine cowling on top, a tiller handle at the side and clamp screws for mounting to a transom.",
+          "classification": "Indian"
+        },
+        {
+          "id": "V24-MINT-WATER-TAXI-BOAT",
+          "title": "Water Taxi Boat",
+          "description": "A compact motor boat with a bright yellow hull, white gunwale and a boxy yellow wheelhouse with large framed windows and a white roof with rails.",
+          "classification": "Indian"
+        }
+      ],
+      "status": "PASS_SOURCE_TITLE_OR_DESCRIPTION",
+      "assessment": "Top result matches requested type or source-documented purpose; not runtime or visual verification."
+    },
+    {
+      "query": "Passenger aircraft",
+      "results": [
+        {
+          "id": "V44-ZUUJIS-AIRCRAFT-CONCORDE",
+          "title": "Concorde passenger aircraft",
+          "description": "Concorde passenger aircraft — creator-published original GLB.",
+          "classification": "International"
+        },
+        {
+          "id": "V44-3DASSETS-18699",
+          "title": "Twin prop commuter",
+          "description": "Twin-engine passenger aircraft with low wings, two nacelles, cabin windows and three-blade propellers. Dimensions 12.20 x 3.60 x 9.30 m (width, height, length). Metres, +Y up, nose toward +Z, footprint centred, lowest geometry at y=0. Mechanical pivot nodes: propeller--2.05/rubber, propeller--2.05/metal, propeller-2.05/rubber, propeller-2.05/metal, landing-main--1/rubber, landing-main--1/metal, landing-main-1/rubber, landing-main-1/metal, landing-nose/rubber, landing-nose/metal. Static geometry; no animation clips, skeletal rig, collision, navigation or simulation data. Interiors are limited to exposed seats and deck equipment. Other doors and control surfaces are fixed. Boats use keel/skirt baseline, not a waterline. Original generic design.",
+          "classification": "International"
+        },
+        {
+          "id": "V44-3DASSETS-18702",
+          "title": "Regional jet airliner",
+          "description": "Regional passenger jet with underwing turbofans, long window rows, winglets, door outlines and landing gear. Dimensions 22.87 x 6.60 x 26.73 m (width, height, length). Metres, +Y up, nose toward +Z, footprint centred, lowest geometry at y=0. Mechanical pivot nodes: landing-main--1/rubber, landing-main--1/metal, landing-main-1/rubber, landing-main-1/metal, landing-nose/rubber, landing-nose/metal. Static geometry; no animation clips, skeletal rig, collision, navigation or simulation data. Interiors are limited to exposed seats and deck equipment. Other doors and control surfaces are fixed. Boats use keel/skirt baseline, not a waterline. Original generic design.",
+          "classification": "International"
+        }
+      ],
+      "status": "PASS_SOURCE_TITLE_OR_DESCRIPTION",
+      "assessment": "Top result matches requested type or source-documented purpose; not runtime or visual verification."
+    },
+    {
+      "query": "Rescue helicopter",
+      "results": [
+        {
+          "id": "V31-MINT-COASTAL-RESCUE-BOAT",
+          "title": "Coastal Rescue Boat",
+          "description": "Coastal Rescue Boat; vehicles machinery asset identified by source title. Visual characteristics not independently inspected.",
+          "classification": "International"
+        },
+        {
+          "id": "V44-3DASSETS-18712",
+          "title": "Utility helicopter",
+          "description": "Sculpted helicopter cabin with curved glazing, exhausts, rotor mast links, skids and separate main and tail rotors. Dimensions 8.50 x 3.11 x 9.56 m (width, height, length). Metres, +Y up, nose toward +Z, footprint centred, lowest geometry at y=0. Mechanical pivot nodes: main-rotor/rubber, main-rotor/metal, tail-rotor/rubber, tail-rotor/metal. Static geometry; no animation clips, skeletal rig, collision, navigation or simulation data. Interiors are limited to exposed seats and deck equipment. Other doors and control surfaces are fixed. Boats use keel/skirt baseline, not a waterline. Original generic design.",
+          "classification": "International"
+        },
+        {
+          "id": "V44-3DASSETS-18711",
+          "title": "Tandem cargo helicopter",
+          "description": "Long cargo fuselage with two elevated rotor pylons, side sponsons and four landing wheels. Dimensions 6.71 x 4.00 x 13.99 m (width, height, length). Metres, +Y up, nose toward +Z, footprint centred, lowest geometry at y=0. Mechanical pivot nodes: landing--1--2.9/rubber, landing--1--2.9/metal, landing--1-2.6/rubber, landing--1-2.6/metal, landing-1--2.9/rubber, landing-1--2.9/metal, landing-1-2.6/rubber, landing-1-2.6/metal, rotor--3.5/rubber, rotor--3.5/metal, rotor-2.8/rubber, rotor-2.8/metal. Static geometry; no animation clips, skeletal rig, collision, navigation or simulation data. Interiors are limited to exposed seats and deck equipment. Other doors and control surfaces are fixed. Boats use keel/skirt baseline, not a waterline. Original generic design.",
+          "classification": "International"
+        }
+      ],
+      "status": "FAIL",
+      "assessment": "Top result is a boat, other results are generic transport helicopters."
+    },
+    {
+      "query": "Ambulance",
+      "results": [
+        {
+          "id": "V38-KENNEY-CAR-KIT-AMBULANCE",
+          "title": "Ambulance",
+          "description": "Ambulance; vehicles machinery asset identified by source title. Visual characteristics not independently inspected.",
+          "classification": "International"
+        },
+        {
+          "id": "V44-CIDADE-AMBULANCIA",
+          "title": "Ambulance",
+          "description": "Ambulance — low-poly city kit model, creator-documented.",
+          "classification": "International"
+        }
+      ],
+      "status": "PASS_SOURCE_TITLE_OR_DESCRIPTION",
+      "assessment": "Top result matches requested type or source-documented purpose; not runtime or visual verification."
+    },
+    {
+      "query": "Fire engine",
+      "results": [
+        {
+          "id": "V31-MINT-AERIAL-LADDER-FIRE-TRUCK",
+          "title": "Aerial Ladder Fire Truck",
+          "description": "Aerial Ladder Fire Truck; vehicles machinery asset identified by source title. Visual characteristics not independently inspected.",
+          "classification": "International"
+        },
+        {
+          "id": "V44-CIDADE-CAMINHAO-BOMBEIROS",
+          "title": "Fire truck",
+          "description": "Fire truck — low-poly city kit model, creator-documented.",
+          "classification": "International"
+        },
+        {
+          "id": "V44-3DASSETS-18700",
+          "title": "Radial engine biplane",
+          "description": "Two wing levels with interplane struts and bracing, radial cowling, tailwheel and propeller. Dimensions 8.10 x 2.66 x 5.84 m (width, height, length). Metres, +Y up, nose toward +Z, footprint centred, lowest geometry at y=0. Mechanical pivot nodes: propeller-0/rubber, propeller-0/metal, main-wheel--1/rubber, main-wheel--1/metal, main-wheel-1/rubber, main-wheel-1/metal, tail-wheel/rubber, tail-wheel/metal. Static geometry; no animation clips, skeletal rig, collision, navigation or simulation data. Interiors are limited to exposed seats and deck equipment. Other doors and control surfaces are fixed. Boats use keel/skirt baseline, not a waterline. Original generic design.",
+          "classification": "International"
+        }
+      ],
+      "status": "PASS_SOURCE_TITLE_OR_DESCRIPTION",
+      "assessment": "Top result matches requested type or source-documented purpose; not runtime or visual verification."
+    },
+    {
+      "query": "Vintage motorcycle",
+      "results": [
+        {
+          "id": "V44-3DASSETS-18683",
+          "title": "Road motorcycle",
+          "description": "Exposed-frame motorcycle with finned engine, fork, swingarm, exhaust, curved mudguards and handlebar pivot. Dimensions 0.83 x 1.33 x 2.25 m (width, height, length). Metres, +Y up, nose toward +Z, footprint centred, lowest geometry at y=0. Mechanical pivot nodes: wheel-rear/rubber, wheel-rear/metal, wheel-rear/accent, wheel-front/rubber, wheel-front/metal, wheel-front/accent, handlebars, headlight/metal. Static geometry; no animation clips, skeletal rig, collision, navigation or simulation data. Interiors are limited to exposed seats and deck equipment. Other doors and control surfaces are fixed. Boats use keel/skirt baseline, not a waterline. Original generic design.",
+          "classification": "International"
+        },
+        {
+          "id": "V24-MINT-VINTAGE-PASSENGER-RAILCAR",
+          "title": "Vintage Passenger Railcar",
+          "description": "Old-fashioned passenger railcar with dark green wooden sides, thin gold trim lines and a curved roof dotted with small vents.",
+          "classification": "Indian"
+        },
+        {
+          "id": "V24-MINT-VINTAGE-STEAM-TUGBOAT",
+          "title": "Vintage Steam Tugboat",
+          "description": "This compact steam tugboat has a rounded black hull with a white rim, a two-level wooden cabin with portholes and dark windows, and a tall red funnel with a black top.",
+          "classification": "International"
+        }
+      ],
+      "status": "FAIL",
+      "assessment": "Top motorcycle result does not establish vintage period."
     }
-  ]
+  ],
+  "vehicle_search_summary": {
+    "PARTIAL": 2,
+    "PASS_SOURCE_TITLE_OR_DESCRIPTION": 10,
+    "FAIL": 3
+  }
 }
