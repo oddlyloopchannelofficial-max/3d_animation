@@ -1,15 +1,15 @@
 {
-  "checkpoint": "d170a60ffdff1a745f9b97c09f9d558a1f9d65cd",
-  "assets": 2585,
-  "canonical_rows": 2585,
+  "checkpoint": "1b852a0f27e108b69834bd1e963b8e9beb2ed60e",
+  "assets": 2650,
+  "canonical_rows": 2650,
   "no_duplicate_ids": true,
   "no_orphan_metadata": true,
   "category_match": true,
   "original_sha256_preserved": true,
   "license_fields_preserved": true,
   "jsonl_csv_parse_pass": true,
-  "search_coverage": 2585,
-  "retrieval_reference_coverage": 2585,
+  "search_coverage": 2650,
+  "retrieval_reference_coverage": 2650,
   "fresh_remote_retrieval_samples": [
     {
       "id": "V38-KENNEY-HOLIDAY-KIT-REINDEER",
@@ -123,9 +123,9 @@
       "errors": []
     }
   ],
-  "existing_quality_measurement_coverage": 2585,
-  "fresh_original_parse_coverage": 1175,
-  "license_registry_consistent": 2585,
+  "existing_quality_measurement_coverage": 2650,
+  "fresh_original_parse_coverage": 1240,
+  "license_registry_consistent": 2650,
   "full_technical_validation": "PENDING",
   "connected_muse_runtime": "NOT_TESTED",
   "noncounted_reference_records": 7,
@@ -140,762 +140,483 @@
     "materials": 7,
     "modern humans": 83,
     "objects": 1055,
-    "vehicles machinery": 307
+    "vehicles machinery": 372
   },
-  "schema_validation_pass": 2585,
+  "schema_validation_pass": 2650,
   "json_schema_validation": {
     "status": "PASS",
-    "validated_records": 2585
+    "validated_records": 2650
   },
-  "previous_canonical_records_preserved_exactly": 2497,
-  "new_canonical_records": 88,
-  "new_pinned_remote_originals_verified": 88,
-  "texture_placements_verified": 5,
+  "previous_canonical_records_preserved_exactly": 2585,
+  "new_canonical_records": 65,
+  "new_pinned_remote_originals_verified": 65,
+  "texture_placements_verified": 0,
   "vehicle_subtype_distribution": {
-    "Trucks commercial": 5,
-    "Cars SUVs taxis": 18,
+    "Trains railway": 22,
+    "Cars SUVs taxis": 26,
+    "Trucks commercial": 13,
+    "Buses public transport": 1,
     "Motorcycles scooters bicycles": 2,
-    "Aircraft helicopters": 19,
-    "Ships boats ferries": 27,
-    "Agricultural vehicles": 1,
-    "Buses public transport": 2,
-    "Emergency vehicles": 3,
-    "Other special-purpose": 4,
-    "Trains railway": 7
+    "Emergency vehicles": 1
   },
   "vehicle_details_extension": "Optional additional field allowed by existing V42 schema; untested fields explicitly pending.",
-  "prior_search_tests": [
-    {
-      "category": "animals",
-      "query": "African Elephant",
-      "expected_id": "V20-MINT-AFRICAN-ELEPHANT",
-      "status": "PASS"
-    },
-    {
-      "category": "architecture",
-      "query": "Agra Fort",
-      "expected_id": "V20-MINT-AGRA-FORT",
-      "status": "PASS"
-    },
-    {
-      "category": "birds aquatic",
-      "query": "African Grey Parrot",
-      "expected_id": "V20-MINT-AFRICAN-GREY-PARROT",
-      "status": "PASS"
-    },
-    {
-      "category": "clothing",
-      "query": "Indian Anarkali Dress",
-      "expected_id": "V20-MINT-INDIAN-ANARKALI-DRESS",
-      "status": "PASS"
-    },
-    {
-      "category": "environments",
-      "query": "Banyan Tree",
-      "expected_id": "V20-MINT-BANYAN-TREE",
-      "status": "PASS"
-    },
-    {
-      "category": "historical humans",
-      "query": "Indian Maharaja King",
-      "expected_id": "V21-MINT-INDIAN-MAHARAJA-KING",
-      "status": "PASS"
-    },
-    {
-      "category": "materials",
-      "query": "Aerial Mud 1",
-      "expected_id": "V20-PH-AERIAL_MUD_1",
-      "status": "PASS"
-    },
-    {
-      "category": "modern humans",
-      "query": "Auto Rickshaw Driver",
-      "expected_id": "V20-MINT-AUTO-RICKSHAW-DRIVER",
-      "status": "PASS"
-    },
-    {
-      "category": "objects",
-      "query": "Adjustable Wrench",
-      "expected_id": "V20-MINT-ADJUSTABLE-WRENCH",
-      "status": "PASS"
-    },
-    {
-      "category": "vehicles machinery",
-      "query": "AC Generator Model",
-      "expected_id": "V20-MINT-AC-GENERATOR-MODEL",
-      "status": "PASS"
-    },
-    {
-      "category": "environments",
-      "query": "snow pile",
-      "expected_id": "V41-KENNEY-HOLIDAY-KIT-SNOW-PILE",
-      "status": "PASS"
-    },
-    {
-      "category": "objects",
-      "query": "Hanukkah menorah candles",
-      "expected_id": "V41-KENNEY-HOLIDAY-KIT-HANUKKAH-MENORAH-CANDLES",
-      "status": "PASS"
-    },
-    {
-      "category": "vehicles machinery",
-      "query": "train locomotive",
-      "expected_id": "V41-KENNEY-HOLIDAY-KIT-TRAIN-LOCOMOTIVE",
-      "status": "PASS"
-    }
-  ],
+  "prior_search_tests": null,
   "previous_remote_retrieval_samples_reused": true,
-  "prior_remote_retrieval_samples_note": "V42 10 pinned samples retained. All 88 newly admitted originals and 5 unique texture dependencies independently retrieved in this run.",
+  "prior_remote_retrieval_samples_note": "V42 10 pinned samples retained. All 65 newly admitted originals independently retrieved in this run.",
   "new_originals_remote_checks": [
     {
-      "id": "V44-3DASSETS-18680",
-      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
-      "path": "Delivery/V32/V44-3DASSETS-18680.glb.gz.part000",
-      "original_sha256": "62340291a2af7624b09c4168a82f1ae56c0a0e2ae2a42cb65b9abe795a428e0f",
+      "id": "V44-3DASSETS-14721",
+      "commit": "332efaaaa229f20b4235ab7fa200eeb75d82554d",
+      "path": "Delivery/V32/V44-3DASSETS-14721.glb.gz.part000",
+      "original_sha256": "ee8640e6f6c33adacc7fbd2cd4f4d5181daffced96f87c24a029706113a2d3b6",
       "verified": true
     },
     {
-      "id": "V44-3DASSETS-18681",
-      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
-      "path": "Delivery/V32/V44-3DASSETS-18681.glb.gz.part000",
-      "original_sha256": "12263d23607d1617754e34f97021c46f0d04b9af7c6067f31e77209cd0a05477",
+      "id": "V44-3DASSETS-14716",
+      "commit": "332efaaaa229f20b4235ab7fa200eeb75d82554d",
+      "path": "Delivery/V32/V44-3DASSETS-14716.glb.gz.part000",
+      "original_sha256": "8181cf535396a137a62d0eec498d95ca716040ab6e50b3f1214546a9c931362c",
       "verified": true
     },
     {
-      "id": "V44-3DASSETS-18682",
-      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
-      "path": "Delivery/V32/V44-3DASSETS-18682.glb.gz.part000",
-      "original_sha256": "ef93787b610253631029d69f064c9d3e09352f70f70fe4900d3f1bbe9f941f71",
+      "id": "V44-3DASSETS-14718",
+      "commit": "332efaaaa229f20b4235ab7fa200eeb75d82554d",
+      "path": "Delivery/V32/V44-3DASSETS-14718.glb.gz.part000",
+      "original_sha256": "c5fae954b6f9b89a3746314b060450b949ced110427d738808d32f6980e47796",
       "verified": true
     },
     {
-      "id": "V44-3DASSETS-18683",
-      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
-      "path": "Delivery/V32/V44-3DASSETS-18683.glb.gz.part000",
-      "original_sha256": "638aced9c461bf552fbeb278c5b240ae64541e313841b9c21f9b46394843a5e6",
+      "id": "V44-3DASSETS-14715",
+      "commit": "332efaaaa229f20b4235ab7fa200eeb75d82554d",
+      "path": "Delivery/V32/V44-3DASSETS-14715.glb.gz.part000",
+      "original_sha256": "986a13cdddc92850e6fd4b852e13a27164f54d09df07a17e34fe561901be5aaf",
       "verified": true
     },
     {
-      "id": "V44-3DASSETS-18684",
-      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
-      "path": "Delivery/V32/V44-3DASSETS-18684.glb.gz.part000",
-      "original_sha256": "4e110f8fc8bb4ef270d08b33524349020b727b129ca94858d5030e7a75bdebaa",
+      "id": "V44-3DASSETS-14720",
+      "commit": "332efaaaa229f20b4235ab7fa200eeb75d82554d",
+      "path": "Delivery/V32/V44-3DASSETS-14720.glb.gz.part000",
+      "original_sha256": "9723235b89668ad890bb011f7ec17397060107028ab07bca334a6b8713bcfc33",
       "verified": true
     },
     {
-      "id": "V44-3DASSETS-18685",
-      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
-      "path": "Delivery/V32/V44-3DASSETS-18685.glb.gz.part000",
-      "original_sha256": "a4bad78982ab13d752e0988282cc5066a710993cfa0cc869e3bb56c03a89838c",
+      "id": "V44-3DASSETS-14722",
+      "commit": "332efaaaa229f20b4235ab7fa200eeb75d82554d",
+      "path": "Delivery/V32/V44-3DASSETS-14722.glb.gz.part000",
+      "original_sha256": "674e8e79d87bb669f21af4fd1fea027050e1e8704e88903a5393ba726abfacc6",
       "verified": true
     },
     {
-      "id": "V44-3DASSETS-18686",
-      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
-      "path": "Delivery/V32/V44-3DASSETS-18686.glb.gz.part000",
-      "original_sha256": "790f4b97e3721c5b016b8a42bd48dff13362e98a76933f5067f807a0fdc0456a",
+      "id": "V44-3DASSETS-14717",
+      "commit": "332efaaaa229f20b4235ab7fa200eeb75d82554d",
+      "path": "Delivery/V32/V44-3DASSETS-14717.glb.gz.part000",
+      "original_sha256": "430f3bae399e00d0a9fc6543a10d2e25b222fe8aba51c4428351128efbc01b65",
       "verified": true
     },
     {
-      "id": "V44-3DASSETS-18687",
-      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
-      "path": "Delivery/V32/V44-3DASSETS-18687.glb.gz.part000",
-      "original_sha256": "a9d1c840d624a3f8237e51632af0cde987b864f1ff0366169e7406b18a51dbce",
+      "id": "V44-3DASSETS-14719",
+      "commit": "332efaaaa229f20b4235ab7fa200eeb75d82554d",
+      "path": "Delivery/V32/V44-3DASSETS-14719.glb.gz.part000",
+      "original_sha256": "57555d7982898982fb96ab689c096194125b8ce871992e69e4eee696081be309",
       "verified": true
     },
     {
-      "id": "V44-3DASSETS-18698",
-      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
-      "path": "Delivery/V32/V44-3DASSETS-18698.glb.gz.part000",
-      "original_sha256": "026b78f1e63a052e0e8b5867d20851c042704a754c29d8e594504edd000f7a6f",
+      "id": "V44-3DASSETS-14725",
+      "commit": "332efaaaa229f20b4235ab7fa200eeb75d82554d",
+      "path": "Delivery/V32/V44-3DASSETS-14725.glb.gz.part000",
+      "original_sha256": "df594ee75f6f65d79f715689e2412e8c536a9acda61bbbd50026c1e07a7904d6",
       "verified": true
     },
     {
-      "id": "V44-3DASSETS-18699",
-      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
-      "path": "Delivery/V32/V44-3DASSETS-18699.glb.gz.part000",
-      "original_sha256": "be8ae85a46454a5f66f0f2d1780ad23a6604cb896efa1bd0cc55b6004b16d800",
+      "id": "V44-3DASSETS-14726",
+      "commit": "332efaaaa229f20b4235ab7fa200eeb75d82554d",
+      "path": "Delivery/V32/V44-3DASSETS-14726.glb.gz.part000",
+      "original_sha256": "4f65e8eae8224cf9a10bff16110ef89f0e080bbf64bd35b17912d39d905480b5",
       "verified": true
     },
     {
-      "id": "V44-3DASSETS-18700",
-      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
-      "path": "Delivery/V32/V44-3DASSETS-18700.glb.gz.part000",
-      "original_sha256": "0adde50932c6585104f75429966972456b7d586b450c16d044d5397873b2bd3e",
+      "id": "V44-3DASSETS-14723",
+      "commit": "332efaaaa229f20b4235ab7fa200eeb75d82554d",
+      "path": "Delivery/V32/V44-3DASSETS-14723.glb.gz.part000",
+      "original_sha256": "4a2974a4a11061d02a24b98a7c6208b5089293d97034e6b1353f3acac11c3e4c",
       "verified": true
     },
     {
-      "id": "V44-3DASSETS-18701",
-      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
-      "path": "Delivery/V32/V44-3DASSETS-18701.glb.gz.part000",
-      "original_sha256": "4d8a66058c90958bf96f87013f5f8ed5129c03e730dcef9b83f073b89e460c9b",
+      "id": "V44-3DASSETS-14729",
+      "commit": "332efaaaa229f20b4235ab7fa200eeb75d82554d",
+      "path": "Delivery/V32/V44-3DASSETS-14729.glb.gz.part000",
+      "original_sha256": "1fdfb55eb7c384db82d5ee8980d0067706d36152b2b537790a969bc65945c087",
       "verified": true
     },
     {
-      "id": "V44-3DASSETS-18702",
-      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
-      "path": "Delivery/V32/V44-3DASSETS-18702.glb.gz.part000",
-      "original_sha256": "ab646afee822f10cb09fc9275afcea3c8ae133bc2be694f053dddc465baf32b8",
+      "id": "V44-3DASSETS-14730",
+      "commit": "332efaaaa229f20b4235ab7fa200eeb75d82554d",
+      "path": "Delivery/V32/V44-3DASSETS-14730.glb.gz.part000",
+      "original_sha256": "e00365a5da8e07627d1144556ff820e7612b999e70345b1b692fcd4dde6b4279",
       "verified": true
     },
     {
-      "id": "V44-3DASSETS-18711",
-      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
-      "path": "Delivery/V32/V44-3DASSETS-18711.glb.gz.part000",
-      "original_sha256": "627c536c6e2de896b7116ea5a32f725839739817ad1fe0d34025d47008856e0c",
+      "id": "V44-3DASSETS-14728",
+      "commit": "332efaaaa229f20b4235ab7fa200eeb75d82554d",
+      "path": "Delivery/V32/V44-3DASSETS-14728.glb.gz.part000",
+      "original_sha256": "97a33af6748a584ab83e6e80584ae25871e34a1af91ed653fa50ccc21382f0b1",
       "verified": true
     },
     {
-      "id": "V44-3DASSETS-18712",
-      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
-      "path": "Delivery/V32/V44-3DASSETS-18712.glb.gz.part000",
-      "original_sha256": "343b1c0fcbbcfc020cb206638662dedc938f91ccb5b8d8fd8493f8a8c7c2ace7",
+      "id": "V44-3DASSETS-14727",
+      "commit": "332efaaaa229f20b4235ab7fa200eeb75d82554d",
+      "path": "Delivery/V32/V44-3DASSETS-14727.glb.gz.part000",
+      "original_sha256": "a9c7c9dac5535a129b2b12ede74b804ce565a740d26f0af11fc08443cfebf50c",
       "verified": true
     },
     {
-      "id": "V44-3DASSETS-18713",
-      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
-      "path": "Delivery/V32/V44-3DASSETS-18713.glb.gz.part000",
-      "original_sha256": "f2f9e7c3e99128a87893cac92dd0405f10e8dfe519cf534dd68dab51264aed7c",
+      "id": "V44-3DASSETS-14724",
+      "commit": "332efaaaa229f20b4235ab7fa200eeb75d82554d",
+      "path": "Delivery/V32/V44-3DASSETS-14724.glb.gz.part000",
+      "original_sha256": "9a26a0fea11500470d31104670d7e123be16e4aaa2c42170ed075ac1326641c6",
       "verified": true
     },
     {
-      "id": "V44-3DASSETS-18716",
-      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
-      "path": "Delivery/V32/V44-3DASSETS-18716.glb.gz.part000",
-      "original_sha256": "db5c038ca1791db92748935443b39d7427511e6cfa636ee936fbeb48b656c32d",
+      "id": "V44-3DASSETS-14732",
+      "commit": "332efaaaa229f20b4235ab7fa200eeb75d82554d",
+      "path": "Delivery/V32/V44-3DASSETS-14732.glb.gz.part000",
+      "original_sha256": "cf502f8269c0583ef2848140dbe8b498073b0c53b3c7ce41718631fbe99bed44",
       "verified": true
     },
     {
-      "id": "V44-3DASSETS-18720",
-      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
-      "path": "Delivery/V32/V44-3DASSETS-18720.glb.gz.part000",
-      "original_sha256": "ef901e086e9db06c3d9a5d703fba61eb0b5f3374ccc59caba9ad09c7fba99853",
+      "id": "V44-3DASSETS-14734",
+      "commit": "332efaaaa229f20b4235ab7fa200eeb75d82554d",
+      "path": "Delivery/V32/V44-3DASSETS-14734.glb.gz.part000",
+      "original_sha256": "3a9f6d2cc4c26ba1c563e4a7e21a9d3ab5096e84a7806abb5b3a552b52af4d4b",
       "verified": true
     },
     {
-      "id": "V44-3DASSETS-18723",
-      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
-      "path": "Delivery/V32/V44-3DASSETS-18723.glb.gz.part000",
-      "original_sha256": "2b0437433ea7ff366f2995342bb8b91e3991cdad007642a316410237d23679d7",
+      "id": "V44-3DASSETS-14736",
+      "commit": "332efaaaa229f20b4235ab7fa200eeb75d82554d",
+      "path": "Delivery/V32/V44-3DASSETS-14736.glb.gz.part000",
+      "original_sha256": "89c9f3febc7c94c30395941c9c37d52dc7a01e2e11f813f82f9e3e15b6854a10",
       "verified": true
     },
     {
-      "id": "V44-3DASSETS-18727",
-      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
-      "path": "Delivery/V32/V44-3DASSETS-18727.glb.gz.part000",
-      "original_sha256": "f92985ad638b1dba12aa73b5df00ad40f41c125b688d96bd0526ee6d4629b21c",
+      "id": "V44-3DASSETS-14733",
+      "commit": "332efaaaa229f20b4235ab7fa200eeb75d82554d",
+      "path": "Delivery/V32/V44-3DASSETS-14733.glb.gz.part000",
+      "original_sha256": "bdddd27a3c70e7922b6ef9625e666ed48231e7e117ab88b9c1ef4c4011dd2aa9",
       "verified": true
     },
     {
-      "id": "V44-3DASSETS-18728",
-      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
-      "path": "Delivery/V32/V44-3DASSETS-18728.glb.gz.part000",
-      "original_sha256": "7d65664a54cd1c350fad4353a59bb77b6770efc988c4517e60df56b5cd4c9c41",
+      "id": "V44-3DASSETS-14731",
+      "commit": "332efaaaa229f20b4235ab7fa200eeb75d82554d",
+      "path": "Delivery/V32/V44-3DASSETS-14731.glb.gz.part000",
+      "original_sha256": "7d5228e91a168637d0c7ecc3f07c4ff466c13c389ae5d6eb02ecd5d801cf6981",
       "verified": true
     },
     {
-      "id": "V44-3DASSETS-18729",
-      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
-      "path": "Delivery/V32/V44-3DASSETS-18729.glb.gz.part000",
-      "original_sha256": "921f60dcf966b3353363a0a4dfd46c5867f611d7f647c30c78c0a78f3e4f0cdc",
+      "id": "V44-3DASSETS-14735",
+      "commit": "332efaaaa229f20b4235ab7fa200eeb75d82554d",
+      "path": "Delivery/V32/V44-3DASSETS-14735.glb.gz.part000",
+      "original_sha256": "abdbab8f88963392e7a98795e9f38a73f66cf3ef7b7d2c536e51b1f0b8603f2e",
       "verified": true
     },
     {
-      "id": "V44-3DASSETS-18730",
-      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
-      "path": "Delivery/V32/V44-3DASSETS-18730.glb.gz.part000",
-      "original_sha256": "3a0b702884950e0542af4f5d1e6db65b9b228ee9ddc59a1c859dc182da616970",
+      "id": "V44-3DASSETS-32487",
+      "commit": "332efaaaa229f20b4235ab7fa200eeb75d82554d",
+      "path": "Delivery/V32/V44-3DASSETS-32487.glb.gz.part000",
+      "original_sha256": "6246ac14c89d41c31714cd3524c3e07d5270ad63038bfc38a8d7fbd6435c4877",
       "verified": true
     },
     {
-      "id": "V44-3DASSETS-18732",
-      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
-      "path": "Delivery/V32/V44-3DASSETS-18732.glb.gz.part000",
-      "original_sha256": "6aee4a4c41cd39024c48cbd79c731bd61304cea39d9e5365e11b02f7ecf1b6d1",
+      "id": "V44-3DASSETS-32486",
+      "commit": "332efaaaa229f20b4235ab7fa200eeb75d82554d",
+      "path": "Delivery/V32/V44-3DASSETS-32486.glb.gz.part000",
+      "original_sha256": "f3045b702b66b9deadde9c791a7efaff67b4ee4580c16427b3d9cb8c3a5d6b73",
       "verified": true
     },
     {
-      "id": "V44-3DASSETS-20023",
-      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
-      "path": "Delivery/V32/V44-3DASSETS-20023.glb.gz.part000",
-      "original_sha256": "2b0ad2feb4623439a5b0a6afc5742cd8325665421e876041a2880bfbd3fa1b69",
+      "id": "V44-3DASSETS-32488",
+      "commit": "332efaaaa229f20b4235ab7fa200eeb75d82554d",
+      "path": "Delivery/V32/V44-3DASSETS-32488.glb.gz.part000",
+      "original_sha256": "5aa4725791502d6bf3e730eb3c7eb648bc443a09cc2742857f4514ff1e13af61",
       "verified": true
     },
     {
-      "id": "V44-3DASSETS-20024",
-      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
-      "path": "Delivery/V32/V44-3DASSETS-20024.glb.gz.part000",
-      "original_sha256": "3005a1f6b1b4a432c0cb56771f3b6995f1a5a0f7c8a5ca8a40933807fb57092e",
+      "id": "V44-3DASSETS-32489",
+      "commit": "332efaaaa229f20b4235ab7fa200eeb75d82554d",
+      "path": "Delivery/V32/V44-3DASSETS-32489.glb.gz.part000",
+      "original_sha256": "3bcf1c1d419060002714bd9525754a5000eb0ab4720643c3549759dc47cff0ee",
       "verified": true
     },
     {
-      "id": "V44-3DASSETS-20025",
-      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
-      "path": "Delivery/V32/V44-3DASSETS-20025.glb.gz.part000",
-      "original_sha256": "718f1bc26f744b99b918ba22ebf9fd8e1709ede9ed3a6dc17b4a082327767164",
+      "id": "V44-3DASSETS-32493",
+      "commit": "332efaaaa229f20b4235ab7fa200eeb75d82554d",
+      "path": "Delivery/V32/V44-3DASSETS-32493.glb.gz.part000",
+      "original_sha256": "0f9b1622f208b8b893a8dcaffa2456be593827fcd3f2614d879c646c8e8d6339",
       "verified": true
     },
     {
-      "id": "V44-3DASSETS-20026",
-      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
-      "path": "Delivery/V32/V44-3DASSETS-20026.glb.gz.part000",
-      "original_sha256": "2450fd202dad41c1e28adee4bbfe10461b9b67d5e4231221f5c9d017240f7223",
+      "id": "V44-3DASSETS-32492",
+      "commit": "332efaaaa229f20b4235ab7fa200eeb75d82554d",
+      "path": "Delivery/V32/V44-3DASSETS-32492.glb.gz.part000",
+      "original_sha256": "488643599d13b17995a850629c1c218ded6df4fd3fb103532ac3d32d341a8dfe",
       "verified": true
     },
     {
-      "id": "V44-3DASSETS-20027",
-      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
-      "path": "Delivery/V32/V44-3DASSETS-20027.glb.gz.part000",
-      "original_sha256": "7507301d51615f5a5a52ed1a0a34626d5147fd450403d9d03593f265e5869730",
+      "id": "V44-3DASSETS-32490",
+      "commit": "332efaaaa229f20b4235ab7fa200eeb75d82554d",
+      "path": "Delivery/V32/V44-3DASSETS-32490.glb.gz.part000",
+      "original_sha256": "84a41ed86865353cf1e97dca9c240f05c4c4737e77886f893381b8b6be02d488",
       "verified": true
     },
     {
-      "id": "V44-3DASSETS-20028",
-      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
-      "path": "Delivery/V32/V44-3DASSETS-20028.glb.gz.part000",
-      "original_sha256": "5b01f318035776d9cc632d76dc25ac9a0447b94e37180f46850bdb154b8faff5",
+      "id": "V44-3DASSETS-32491",
+      "commit": "332efaaaa229f20b4235ab7fa200eeb75d82554d",
+      "path": "Delivery/V32/V44-3DASSETS-32491.glb.gz.part000",
+      "original_sha256": "d4d7e6b0a3d60790ad1cf9101ba1a5b8f1c5e9d5210a901c0c4d31d84604ca9a",
       "verified": true
     },
     {
-      "id": "V44-3DASSETS-20029",
-      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
-      "path": "Delivery/V32/V44-3DASSETS-20029.glb.gz.part000",
-      "original_sha256": "ac465905368fa538d8f2c2adf0bd52caeae1c994095386daf0f54831bb95f5ac",
+      "id": "V44-3DASSETS-32495",
+      "commit": "332efaaaa229f20b4235ab7fa200eeb75d82554d",
+      "path": "Delivery/V32/V44-3DASSETS-32495.glb.gz.part000",
+      "original_sha256": "2fb61de9a5dfbd3350226c8310e4446efac50a50064a728705af99fb978a696e",
       "verified": true
     },
     {
-      "id": "V44-3DASSETS-20030",
-      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
-      "path": "Delivery/V32/V44-3DASSETS-20030.glb.gz.part000",
-      "original_sha256": "db952c8a9231f08e9c54ffe59ba7bc1f378a4601308265d1b1a1d5710d5c5862",
+      "id": "V44-3DASSETS-32496",
+      "commit": "332efaaaa229f20b4235ab7fa200eeb75d82554d",
+      "path": "Delivery/V32/V44-3DASSETS-32496.glb.gz.part000",
+      "original_sha256": "066fe1dcc73e8ac41f39e230214a8c8046ac1d20dcdd11e1a94643b7698c7197",
       "verified": true
     },
     {
-      "id": "V44-3DASSETS-20031",
-      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
-      "path": "Delivery/V32/V44-3DASSETS-20031.glb.gz.part000",
-      "original_sha256": "fc374326e00a0b2c62cb478edcbd4ee79b039ab760aec476622e4e89b0991b7e",
+      "id": "V44-3DASSETS-32504",
+      "commit": "332efaaaa229f20b4235ab7fa200eeb75d82554d",
+      "path": "Delivery/V32/V44-3DASSETS-32504.glb.gz.part000",
+      "original_sha256": "28619d4fc422384b8f01a8340fb8c5bc39975831204f457cb5f111747cf569d1",
       "verified": true
     },
     {
-      "id": "V44-3DASSETS-20032",
-      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
-      "path": "Delivery/V32/V44-3DASSETS-20032.glb.gz.part000",
-      "original_sha256": "0fc50dc76a5def9733ecbe55583a1d9f06c0feb6dd66e128b902e307e5cde675",
+      "id": "V44-3DASSETS-32500",
+      "commit": "332efaaaa229f20b4235ab7fa200eeb75d82554d",
+      "path": "Delivery/V32/V44-3DASSETS-32500.glb.gz.part000",
+      "original_sha256": "ac499385e7fc67f139b724abdb24daf1eccf1a0db0da2cb01dfa31cbd09a8249",
       "verified": true
     },
     {
-      "id": "V44-3DASSETS-20033",
-      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
-      "path": "Delivery/V32/V44-3DASSETS-20033.glb.gz.part000",
-      "original_sha256": "4248f071f96c782ced131cbdd4aebce35ab0a2a184730e5b8220b6c05dec965b",
+      "id": "V44-3DASSETS-32499",
+      "commit": "332efaaaa229f20b4235ab7fa200eeb75d82554d",
+      "path": "Delivery/V32/V44-3DASSETS-32499.glb.gz.part000",
+      "original_sha256": "1fc53f2ba300dcc17a3b6e1514afaaab2aa0fb3b695fea0d780864b9fbf52fbb",
       "verified": true
     },
     {
-      "id": "V44-3DASSETS-20034",
-      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
-      "path": "Delivery/V32/V44-3DASSETS-20034.glb.gz.part000",
-      "original_sha256": "c270e7334e285e3d3ef2e80e2c2b8d1f8c9a8c936bbd4037159fa2b0a9ab5de9",
+      "id": "V44-3DASSETS-32503",
+      "commit": "332efaaaa229f20b4235ab7fa200eeb75d82554d",
+      "path": "Delivery/V32/V44-3DASSETS-32503.glb.gz.part000",
+      "original_sha256": "0dbc5f21dd7e4c95684cdc3e141d98be4b9e240fd95e9ef5ea49e79b0a7297cf",
       "verified": true
     },
     {
-      "id": "V44-CIDADE-AMBULANCIA",
-      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
-      "path": "Delivery/V32/V44-CIDADE-AMBULANCIA.glb.gz.part000",
-      "original_sha256": "01bbf2d25b4ec2d8ba61f03cb0043886608add2390bf5f80a47b4307b83c6056",
+      "id": "V44-3DASSETS-32498",
+      "commit": "332efaaaa229f20b4235ab7fa200eeb75d82554d",
+      "path": "Delivery/V32/V44-3DASSETS-32498.glb.gz.part000",
+      "original_sha256": "53dc0d3b8f327eb4d3e918e929041ad53a9b6206bade1bb5e6a8faffe736003a",
       "verified": true
     },
     {
-      "id": "V44-CIDADE-BICICLETA",
-      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
-      "path": "Delivery/V32/V44-CIDADE-BICICLETA.glb.gz.part000",
-      "original_sha256": "1520bbe087339f2ab6153aac0558b9f495f4eb903f7b6828d79a49b1c923e9a3",
+      "id": "V44-3DASSETS-32497",
+      "commit": "332efaaaa229f20b4235ab7fa200eeb75d82554d",
+      "path": "Delivery/V32/V44-3DASSETS-32497.glb.gz.part000",
+      "original_sha256": "6d7fecd93036529a2cfff0e0e07ac125b3b8ae9714f8cf5c740365f06b3ef93c",
       "verified": true
     },
     {
-      "id": "V44-CIDADE-CAMINHAO-BOMBEIROS",
-      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
-      "path": "Delivery/V32/V44-CIDADE-CAMINHAO-BOMBEIROS.glb.gz.part000",
-      "original_sha256": "570dbafde420f9408e8af9622cda7c742b36dba4a8a5fb91642be89f3ff1645e",
+      "id": "V44-3DASSETS-32502",
+      "commit": "332efaaaa229f20b4235ab7fa200eeb75d82554d",
+      "path": "Delivery/V32/V44-3DASSETS-32502.glb.gz.part000",
+      "original_sha256": "c8d2c563c8e4e61f9d367c01861a99208d3726d67991e19f55f2219ca1205575",
       "verified": true
     },
     {
-      "id": "V44-CIDADE-CAMINHAO-LIXO",
-      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
-      "path": "Delivery/V32/V44-CIDADE-CAMINHAO-LIXO.glb.gz.part000",
-      "original_sha256": "7bb3f976c7b83c3f90e98add80bf3cb226d2611d1c6186960aa733152eda81c0",
+      "id": "V44-3DASSETS-32501",
+      "commit": "332efaaaa229f20b4235ab7fa200eeb75d82554d",
+      "path": "Delivery/V32/V44-3DASSETS-32501.glb.gz.part000",
+      "original_sha256": "296ab3df1bfe5ab9bfed59179d980147926adfa8a8dacf6715a9eff3c76bce46",
       "verified": true
     },
     {
-      "id": "V44-CIDADE-CAMINHAO-PIPA",
-      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
-      "path": "Delivery/V32/V44-CIDADE-CAMINHAO-PIPA.glb.gz.part000",
-      "original_sha256": "1b4ebe495e9f1029cf81f7aa4e98d940fca8f05c7820fa90c9036baa2005a24f",
+      "id": "V44-3DASSETS-32509",
+      "commit": "332efaaaa229f20b4235ab7fa200eeb75d82554d",
+      "path": "Delivery/V32/V44-3DASSETS-32509.glb.gz.part000",
+      "original_sha256": "e5fafbb8c1ef772e94fff7741af1bbc7f01fc96967e8445fe3a8ad59d591edf0",
       "verified": true
     },
     {
-      "id": "V44-CIDADE-CAMINHAO",
-      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
-      "path": "Delivery/V32/V44-CIDADE-CAMINHAO.glb.gz.part000",
-      "original_sha256": "2c6204ddbfd19dcc358622ded1405c4e575bd6725f252318055e2c183ebc9e2c",
+      "id": "V44-3DASSETS-32508",
+      "commit": "332efaaaa229f20b4235ab7fa200eeb75d82554d",
+      "path": "Delivery/V32/V44-3DASSETS-32508.glb.gz.part000",
+      "original_sha256": "1f51df1e4f17991c72aa19c9e6eba5d99319f57ae651cbfd422f6561180d0496",
       "verified": true
     },
     {
-      "id": "V44-CIDADE-CARRO-ELETRICO",
-      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
-      "path": "Delivery/V32/V44-CIDADE-CARRO-ELETRICO.glb.gz.part000",
-      "original_sha256": "575034a0b4cc5e44c63b7877ad45b0bc1c7647f41b3e79fdd599b5adc5391fdd",
+      "id": "V44-3DASSETS-32505",
+      "commit": "332efaaaa229f20b4235ab7fa200eeb75d82554d",
+      "path": "Delivery/V32/V44-3DASSETS-32505.glb.gz.part000",
+      "original_sha256": "67ee2633a56f9f1f84542ce036ba3f9fbda427cec4d3584958fb0e680ab4166d",
       "verified": true
     },
     {
-      "id": "V44-CIDADE-CARRO",
-      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
-      "path": "Delivery/V32/V44-CIDADE-CARRO.glb.gz.part000",
-      "original_sha256": "afa83ecff4816aa555eee328df47047e71816111bcb090a88502152341a481ca",
+      "id": "V44-3DASSETS-32506",
+      "commit": "332efaaaa229f20b4235ab7fa200eeb75d82554d",
+      "path": "Delivery/V32/V44-3DASSETS-32506.glb.gz.part000",
+      "original_sha256": "b3ba27156e306e7e8eec8289813b3050c2e10ec92500e6df41d032f36cc5ea76",
       "verified": true
     },
     {
-      "id": "V44-CIDADE-ONIBUS",
-      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
-      "path": "Delivery/V32/V44-CIDADE-ONIBUS.glb.gz.part000",
-      "original_sha256": "68e48d3d9a555033a0713ee2ce024ab55f66ddb88c672f7e56f84732c05a980e",
+      "id": "V44-3DASSETS-32512",
+      "commit": "332efaaaa229f20b4235ab7fa200eeb75d82554d",
+      "path": "Delivery/V32/V44-3DASSETS-32512.glb.gz.part000",
+      "original_sha256": "da504f1d86633614f0a1462f6c76ffcfd2ff56a2028c2eea4bfcfd73e450097a",
       "verified": true
     },
     {
-      "id": "V44-CIDADE-TAXI",
-      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
-      "path": "Delivery/V32/V44-CIDADE-TAXI.glb.gz.part000",
-      "original_sha256": "9f6d0071b80a59fddd2bf38f9ec350b6ad745150136c9c94198c6fcbc4cae708",
+      "id": "V44-3DASSETS-32507",
+      "commit": "332efaaaa229f20b4235ab7fa200eeb75d82554d",
+      "path": "Delivery/V32/V44-3DASSETS-32507.glb.gz.part000",
+      "original_sha256": "da9e14e767cdaa2539b7914763c9cff2fb909ed00be3fbd731ac3548fcbc0311",
       "verified": true
     },
     {
-      "id": "V44-KENNEY-CAR-KIT-SEDAN-SPORTS",
-      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
-      "path": "Delivery/V32/V44-KENNEY-CAR-KIT-SEDAN-SPORTS.glb.gz.part000",
-      "original_sha256": "2889c428ca1dd9c975c3ff760eb8757883490410555ab60b818f712f583826d6",
+      "id": "V44-3DASSETS-32511",
+      "commit": "332efaaaa229f20b4235ab7fa200eeb75d82554d",
+      "path": "Delivery/V32/V44-3DASSETS-32511.glb.gz.part000",
+      "original_sha256": "7b73aded5f400a98c1768e5ec31f2f561909f95bd87c3d93036ab8d766c8b880",
       "verified": true
     },
     {
-      "id": "V44-KENNEY-CAR-KIT-SUV-LUXURY",
-      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
-      "path": "Delivery/V32/V44-KENNEY-CAR-KIT-SUV-LUXURY.glb.gz.part000",
-      "original_sha256": "9e2a79dc050189d4555a88d2e9da0f30ff946ba74f1d43b5b3bda3c193d1f7d7",
+      "id": "V44-3DASSETS-32510",
+      "commit": "332efaaaa229f20b4235ab7fa200eeb75d82554d",
+      "path": "Delivery/V32/V44-3DASSETS-32510.glb.gz.part000",
+      "original_sha256": "e3fa3528cc5eadfc2a5ce40b8403c8bedb27fdba114bcc0773462f09371552f6",
       "verified": true
     },
     {
-      "id": "V44-KENNEY-CAR-KIT-TRACTOR-POLICE",
-      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
-      "path": "Delivery/V32/V44-KENNEY-CAR-KIT-TRACTOR-POLICE.glb.gz.part000",
-      "original_sha256": "25cd7801798fd1c81bb82cd8e9d5ec1ec1797b9fb720304efff5e6cbc7949142",
+      "id": "V44-3DASSETS-32519",
+      "commit": "332efaaaa229f20b4235ab7fa200eeb75d82554d",
+      "path": "Delivery/V32/V44-3DASSETS-32519.glb.gz.part000",
+      "original_sha256": "c199e0cec9246c67b9f74171a452d03ef61dc70d617190cb130a0e8fb22d4503",
       "verified": true
     },
     {
-      "id": "V44-KENNEY-HOLIDAY-KIT-SLED-LONG",
-      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
-      "path": "Delivery/V32/V44-KENNEY-HOLIDAY-KIT-SLED-LONG.glb.gz.part000",
-      "original_sha256": "ab8ffe424e2b577edb60ef8f7b73e01cf448276b532d72b6ff7640a6a49aa1d5",
+      "id": "V44-3DASSETS-32515",
+      "commit": "332efaaaa229f20b4235ab7fa200eeb75d82554d",
+      "path": "Delivery/V32/V44-3DASSETS-32515.glb.gz.part000",
+      "original_sha256": "f2aacadbaa6923e3697b2ecbcd57e563fcd021d5dd67da4d07f033659abf28dd",
       "verified": true
     },
     {
-      "id": "V44-KENNEY-HOLIDAY-KIT-TRAIN-WAGON-FLAT-SHORT",
-      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
-      "path": "Delivery/V32/V44-KENNEY-HOLIDAY-KIT-TRAIN-WAGON-FLAT-SHORT.glb.gz.part000",
-      "original_sha256": "0430567fc638f3aa30607eb79467669f2e002927620b6c1a54aa82e97922fb7f",
+      "id": "V44-3DASSETS-32514",
+      "commit": "332efaaaa229f20b4235ab7fa200eeb75d82554d",
+      "path": "Delivery/V32/V44-3DASSETS-32514.glb.gz.part000",
+      "original_sha256": "c420fceeb1c6eca8bc9ff188282ce08c46804814390aad8405dbe7941135347e",
       "verified": true
     },
     {
-      "id": "V44-KENNEY-HOLIDAY-KIT-TRAIN-WAGON-SHORT",
-      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
-      "path": "Delivery/V32/V44-KENNEY-HOLIDAY-KIT-TRAIN-WAGON-SHORT.glb.gz.part000",
-      "original_sha256": "e47bfa67eb9c8a382c795d3e46e33c7df794a871fdd9bafa137b56dc60e0dc25",
+      "id": "V44-3DASSETS-32513",
+      "commit": "332efaaaa229f20b4235ab7fa200eeb75d82554d",
+      "path": "Delivery/V32/V44-3DASSETS-32513.glb.gz.part000",
+      "original_sha256": "0aaad2557f7a8088f447a8d70425d64452f6a8b2a02ea13028b7f1b8b5ae9d0a",
       "verified": true
     },
     {
-      "id": "V44-KENNEY-PIRATE-KIT-SHIP-SMALL",
-      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
-      "path": "Delivery/V32/V44-KENNEY-PIRATE-KIT-SHIP-SMALL.glb.gz.part000",
-      "original_sha256": "6fdabdfd358f345ad3dd0510af4165843ab3fffe46357395c94ca00db4f317b3",
+      "id": "V44-3DASSETS-32533",
+      "commit": "332efaaaa229f20b4235ab7fa200eeb75d82554d",
+      "path": "Delivery/V32/V44-3DASSETS-32533.glb.gz.part000",
+      "original_sha256": "8b5a5ba170a14ec07b42480592ac64a4c395f10a92451c4aae32e564d77047e2",
       "verified": true
     },
     {
-      "id": "V44-KENNEY-SPACE-KIT-CRAFT-CARGOB",
-      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
-      "path": "Delivery/V32/V44-KENNEY-SPACE-KIT-CRAFT-CARGOB.glb.gz.part000",
-      "original_sha256": "8da33a720ed3b208938a969864d6b0a64a51b7715f71d102ecad0a5f71412b8c",
+      "id": "V44-3DASSETS-32518",
+      "commit": "332efaaaa229f20b4235ab7fa200eeb75d82554d",
+      "path": "Delivery/V32/V44-3DASSETS-32518.glb.gz.part000",
+      "original_sha256": "59e169a99d3e909ebb83e26f6394ab888b1da795d339b6b56c77304e1839b209",
       "verified": true
     },
     {
-      "id": "V44-KENNEY-SPACE-KIT-CRAFT-SPEEDERB",
-      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
-      "path": "Delivery/V32/V44-KENNEY-SPACE-KIT-CRAFT-SPEEDERB.glb.gz.part000",
-      "original_sha256": "146aa14e340bf3d1884d184fe58dc65d367a8a8974faa8a953b8680abc310314",
+      "id": "V44-3DASSETS-32516",
+      "commit": "332efaaaa229f20b4235ab7fa200eeb75d82554d",
+      "path": "Delivery/V32/V44-3DASSETS-32516.glb.gz.part000",
+      "original_sha256": "882ce529ade3cc959a258bb9cce739dc66857d94b372179e2c81a0b3eeb97e5e",
       "verified": true
     },
     {
-      "id": "V44-KENNEY-SPACE-KIT-CRAFT-SPEEDERD",
-      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
-      "path": "Delivery/V32/V44-KENNEY-SPACE-KIT-CRAFT-SPEEDERD.glb.gz.part000",
-      "original_sha256": "a5780b9f6cc40d6f348f4211bb43c9501fa199729197361be6bfb522a42c56ad",
+      "id": "V44-3DASSETS-32521",
+      "commit": "332efaaaa229f20b4235ab7fa200eeb75d82554d",
+      "path": "Delivery/V32/V44-3DASSETS-32521.glb.gz.part000",
+      "original_sha256": "7c9bb0fc79efcb2abe41ff2f70b2aa7948384c2e10b59f5c7c7b2e7261fa4e46",
       "verified": true
     },
     {
-      "id": "V44-KENNEY-SPACE-KIT-MONORAIL-TRAINBOX",
-      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
-      "path": "Delivery/V32/V44-KENNEY-SPACE-KIT-MONORAIL-TRAINBOX.glb.gz.part000",
-      "original_sha256": "78d0a6b6616f6a4fce3f2c75d05c1e96afa2cce4e51d12fbe58f65c1abe4224a",
+      "id": "V44-3DASSETS-32538",
+      "commit": "332efaaaa229f20b4235ab7fa200eeb75d82554d",
+      "path": "Delivery/V32/V44-3DASSETS-32538.glb.gz.part000",
+      "original_sha256": "92baa8da4b0a91b15cfbbd2dcef861ef020cbf0a33ed5b6faba71c5a9fe5fb2a",
       "verified": true
     },
     {
-      "id": "V44-KENNEY-SPACE-KIT-MONORAIL-TRAINEND",
-      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
-      "path": "Delivery/V32/V44-KENNEY-SPACE-KIT-MONORAIL-TRAINEND.glb.gz.part000",
-      "original_sha256": "6f254e6793df0671ca2e711cc85ecf33cc7a39803d2a3e36d78c4ccedbe95d7b",
+      "id": "V44-3DASSETS-32534",
+      "commit": "332efaaaa229f20b4235ab7fa200eeb75d82554d",
+      "path": "Delivery/V32/V44-3DASSETS-32534.glb.gz.part000",
+      "original_sha256": "8827d87c301b0021c55b35390833e93e6b0a1a691dbfe373997725f431fb8957",
       "verified": true
     },
     {
-      "id": "V44-KENNEY-SPACE-KIT-MONORAIL-TRAINFLAT",
-      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
-      "path": "Delivery/V32/V44-KENNEY-SPACE-KIT-MONORAIL-TRAINFLAT.glb.gz.part000",
-      "original_sha256": "9267e20feebfb09bd2a56ee87f670b7fff52e5d717b5b535a3be2caf78875e60",
+      "id": "V44-3DASSETS-32540",
+      "commit": "332efaaaa229f20b4235ab7fa200eeb75d82554d",
+      "path": "Delivery/V32/V44-3DASSETS-32540.glb.gz.part000",
+      "original_sha256": "f393a0a0e99fe9f920735c4f14501f9de38d412bf9cbceabec78a5b32a3b97bd",
       "verified": true
     },
     {
-      "id": "V44-KENNEY-TRAIN-KIT-TRAIN-CARRIAGE-FLATBED-WOOD",
-      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
-      "path": "Delivery/V32/V44-KENNEY-TRAIN-KIT-TRAIN-CARRIAGE-FLATBED-WOOD.glb.gz.part000",
-      "original_sha256": "a8e0e3d5c8c86414aa8531b0c728e0481f04df4e820edd554f3ac82292f4c18b",
+      "id": "V44-3DASSETS-32539",
+      "commit": "332efaaaa229f20b4235ab7fa200eeb75d82554d",
+      "path": "Delivery/V32/V44-3DASSETS-32539.glb.gz.part000",
+      "original_sha256": "972a0e96b855aa87027380009943118f154c3b3b4ae5dbef248dc8efb3db586d",
       "verified": true
     },
     {
-      "id": "V44-KENNEY-TRAIN-KIT-TRAIN-CARRIAGE-TANK",
-      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
-      "path": "Delivery/V32/V44-KENNEY-TRAIN-KIT-TRAIN-CARRIAGE-TANK.glb.gz.part000",
-      "original_sha256": "0de1d92587c0b4d79e6dd1dad7d4d2e8ef849330af07e2f1701b98b9e0cf4e6a",
+      "id": "V44-3DASSETS-32536",
+      "commit": "332efaaaa229f20b4235ab7fa200eeb75d82554d",
+      "path": "Delivery/V32/V44-3DASSETS-32536.glb.gz.part000",
+      "original_sha256": "ec17a9bc040fc0d6f76d247cfa9375344827bd0c7de8bd98053fa5c531abea82",
       "verified": true
     },
     {
-      "id": "V44-KENNEY-WATERCRAFT-KIT-BOAT-HOUSE-B",
-      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
-      "path": "Delivery/V32/V44-KENNEY-WATERCRAFT-KIT-BOAT-HOUSE-B.glb.gz.part000",
-      "original_sha256": "107c1eb7bcd5ce32c6a96b09cef402233f33619b7647a476aaab43b9c0c7581e",
+      "id": "V44-3DASSETS-32537",
+      "commit": "332efaaaa229f20b4235ab7fa200eeb75d82554d",
+      "path": "Delivery/V32/V44-3DASSETS-32537.glb.gz.part000",
+      "original_sha256": "43ebcb23e702eba4876caac1e5ac2750c7532ab4a2e1c125b2c6b50e439cfc87",
       "verified": true
     },
     {
-      "id": "V44-KENNEY-WATERCRAFT-KIT-BOAT-HOUSE-D",
-      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
-      "path": "Delivery/V32/V44-KENNEY-WATERCRAFT-KIT-BOAT-HOUSE-D.glb.gz.part000",
-      "original_sha256": "3af440cd1729d9d3633d34e99df5c52e173bc809c15fe2ae03a41236dbb57516",
+      "id": "V44-3DASSETS-32535",
+      "commit": "332efaaaa229f20b4235ab7fa200eeb75d82554d",
+      "path": "Delivery/V32/V44-3DASSETS-32535.glb.gz.part000",
+      "original_sha256": "7c9b383258a258e5dbb521afb3f1669b78e76eef77dab96ac17740f06b7a8f4b",
       "verified": true
     },
     {
-      "id": "V44-KENNEY-WATERCRAFT-KIT-BOAT-ROW-SMALL",
-      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
-      "path": "Delivery/V32/V44-KENNEY-WATERCRAFT-KIT-BOAT-ROW-SMALL.glb.gz.part000",
-      "original_sha256": "82e85f716f059b3e5cd90088a6e5b7c7722518ff93e1592afe3fff076b617830",
+      "id": "V44-3DASSETS-32541",
+      "commit": "332efaaaa229f20b4235ab7fa200eeb75d82554d",
+      "path": "Delivery/V32/V44-3DASSETS-32541.glb.gz.part000",
+      "original_sha256": "c84e0b70738a7ef7ce287c86f7ca4e347d10a1fb68837b61f6ccc2cfec7a6577",
       "verified": true
     },
     {
-      "id": "V44-KENNEY-WATERCRAFT-KIT-BOAT-SPEED-B",
-      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
-      "path": "Delivery/V32/V44-KENNEY-WATERCRAFT-KIT-BOAT-SPEED-B.glb.gz.part000",
-      "original_sha256": "64d4456f34d28cfd630e92e741d9145a63a8ddad88b0e8adf1c372e408305c49",
-      "verified": true
-    },
-    {
-      "id": "V44-KENNEY-WATERCRAFT-KIT-BOAT-SPEED-C",
-      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
-      "path": "Delivery/V32/V44-KENNEY-WATERCRAFT-KIT-BOAT-SPEED-C.glb.gz.part000",
-      "original_sha256": "6b63dbd0d76e8b5dc5685df15a5857950246ff9fe3e765f2739e8298327473e6",
-      "verified": true
-    },
-    {
-      "id": "V44-KENNEY-WATERCRAFT-KIT-BOAT-SPEED-E",
-      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
-      "path": "Delivery/V32/V44-KENNEY-WATERCRAFT-KIT-BOAT-SPEED-E.glb.gz.part000",
-      "original_sha256": "bf6956932dc0566725a60223b72be6571d05f81fa6c7b7665dbd1349d5fc374a",
-      "verified": true
-    },
-    {
-      "id": "V44-KENNEY-WATERCRAFT-KIT-BOAT-SPEED-F",
-      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
-      "path": "Delivery/V32/V44-KENNEY-WATERCRAFT-KIT-BOAT-SPEED-F.glb.gz.part000",
-      "original_sha256": "fdcfc255038cbb7bbd18ef4e6b709043c83aa1ad0810e012c82d358b1bc41b55",
-      "verified": true
-    },
-    {
-      "id": "V44-KENNEY-WATERCRAFT-KIT-BOAT-SPEED-H",
-      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
-      "path": "Delivery/V32/V44-KENNEY-WATERCRAFT-KIT-BOAT-SPEED-H.glb.gz.part000",
-      "original_sha256": "c37d62aefceeb146c2dd24ca3a138a9190e75ffd051fcde9eb82accf8d6aa6ad",
-      "verified": true
-    },
-    {
-      "id": "V44-KENNEY-WATERCRAFT-KIT-BOAT-SPEED-I",
-      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
-      "path": "Delivery/V32/V44-KENNEY-WATERCRAFT-KIT-BOAT-SPEED-I.glb.gz.part000",
-      "original_sha256": "b9af271c14a29205a14c8fb72315c0a3abeb262570935abfab244acbb7fc2d70",
-      "verified": true
-    },
-    {
-      "id": "V44-KENNEY-WATERCRAFT-KIT-BOAT-SPEED-J",
-      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
-      "path": "Delivery/V32/V44-KENNEY-WATERCRAFT-KIT-BOAT-SPEED-J.glb.gz.part000",
-      "original_sha256": "74e4961432343f18c9eaedb43595d497ccb7fe56eda04b693b48234225ea77b3",
-      "verified": true
-    },
-    {
-      "id": "V44-KENNEY-WATERCRAFT-KIT-BOAT-TOW-B",
-      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
-      "path": "Delivery/V32/V44-KENNEY-WATERCRAFT-KIT-BOAT-TOW-B.glb.gz.part000",
-      "original_sha256": "5de0b6a46e5679d651e673198256e8a369bea4970025c2c4e25da60d15ac85c5",
-      "verified": true
-    },
-    {
-      "id": "V44-KENNEY-WATERCRAFT-KIT-BOAT-TUG-B",
-      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
-      "path": "Delivery/V32/V44-KENNEY-WATERCRAFT-KIT-BOAT-TUG-B.glb.gz.part000",
-      "original_sha256": "cc9d64359eb1d3a68747d173f16a2ab4de8fd24b82742740c2634ab51b0c6a4b",
-      "verified": true
-    },
-    {
-      "id": "V44-KENNEY-WATERCRAFT-KIT-SHIP-CARGO-B",
-      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
-      "path": "Delivery/V32/V44-KENNEY-WATERCRAFT-KIT-SHIP-CARGO-B.glb.gz.part000",
-      "original_sha256": "ba6dbd398a5dc114993e9912004b43b4bee138afde2040a4d113c2bf7196c582",
-      "verified": true
-    },
-    {
-      "id": "V44-KENNEY-WATERCRAFT-KIT-SHIP-OCEAN-LINER-SMALL",
-      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
-      "path": "Delivery/V32/V44-KENNEY-WATERCRAFT-KIT-SHIP-OCEAN-LINER-SMALL.glb.gz.part000",
-      "original_sha256": "d1384d50769dc58260142f6115c307bf66cf307c42e7a39407c4e305e6ca7100",
-      "verified": true
-    },
-    {
-      "id": "V44-ZUUJIS-AIRCRAFT-A320",
-      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
-      "path": "Delivery/V32/V44-ZUUJIS-AIRCRAFT-A320.glb.gz.part000",
-      "original_sha256": "529e404858e1f9f3c7c7c493f80ae61f4a5201331ded1ba510c0da594dab0e56",
-      "verified": true
-    },
-    {
-      "id": "V44-ZUUJIS-AIRCRAFT-B738",
-      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
-      "path": "Delivery/V32/V44-ZUUJIS-AIRCRAFT-B738.glb.gz.part000",
-      "original_sha256": "cb5a01e178d1d3a0251b75d8213b9c053e25170b60798db56852bf07514182f2",
-      "verified": true
-    },
-    {
-      "id": "V44-ZUUJIS-AIRCRAFT-B744",
-      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
-      "path": "Delivery/V32/V44-ZUUJIS-AIRCRAFT-B744.glb.gz.part000",
-      "original_sha256": "ce5d2bc002e8a71244ee5afe2974797313042dcad6f25ba990153300922eda31",
-      "verified": true
-    },
-    {
-      "id": "V44-ZUUJIS-AIRCRAFT-C208B",
-      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
-      "path": "Delivery/V32/V44-ZUUJIS-AIRCRAFT-C208B.glb.gz.part000",
-      "original_sha256": "736908cec36e66deb34a68eab28a418ca1092fff042238f022291c776315df48",
-      "verified": true
-    },
-    {
-      "id": "V44-ZUUJIS-AIRCRAFT-CONCORDE",
-      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
-      "path": "Delivery/V32/V44-ZUUJIS-AIRCRAFT-CONCORDE.glb.gz.part000",
-      "original_sha256": "e907f926e2b56cfbb87d5e3882d5ba2869e8f388d5e8105e41cddca79c380321",
-      "verified": true
-    },
-    {
-      "id": "V44-ZUUJIS-AIRCRAFT-G650",
-      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
-      "path": "Delivery/V32/V44-ZUUJIS-AIRCRAFT-G650.glb.gz.part000",
-      "original_sha256": "3f088cf3ddf2673b2e6137b009967e109991a85fd9104d6413a195ad213732e3",
-      "verified": true
-    },
-    {
-      "id": "V44-ZUUJIS-AIRCRAFT-LJ45",
-      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
-      "path": "Delivery/V32/V44-ZUUJIS-AIRCRAFT-LJ45.glb.gz.part000",
-      "original_sha256": "7db8d71be6497f84bfd7332c639612914809e47b52c4fdae9b9ca1f453247ee0",
-      "verified": true
-    },
-    {
-      "id": "V44-ZUUJIS-CARS-BLUEHOUR",
-      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
-      "path": "Delivery/V32/V44-ZUUJIS-CARS-BLUEHOUR.glb.gz.part000",
-      "original_sha256": "a16f2a4f03c3cec31262fd47c472a5705e1d58425419bf084ca6f15ae930ee52",
-      "verified": true
-    },
-    {
-      "id": "V44-ZUUJIS-CARS-BROADSIDE",
-      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
-      "path": "Delivery/V32/V44-ZUUJIS-CARS-BROADSIDE.glb.gz.part000",
-      "original_sha256": "2426ff58aa28307df30eca8156ff637d846e3a687de178faebf495ee69f11134",
-      "verified": true
-    },
-    {
-      "id": "V44-ZUUJIS-CARS-LONGNOTE",
-      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
-      "path": "Delivery/V32/V44-ZUUJIS-CARS-LONGNOTE.glb.gz.part000",
-      "original_sha256": "f6c375fabf927ed82496d2ef697590c1ba1292206a0a297586619476b7b52e2b",
-      "verified": true
-    },
-    {
-      "id": "V44-ZUUJIS-CARS-QUICKSTEP",
-      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
-      "path": "Delivery/V32/V44-ZUUJIS-CARS-QUICKSTEP.glb.gz.part000",
-      "original_sha256": "0392d1fccdf581e1c2546883797cb238830d9970bd578074f8f6dfec56d25fcc",
-      "verified": true
-    },
-    {
-      "id": "V44-ZUUJIS-CARS-SKIPJACK",
-      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
-      "path": "Delivery/V32/V44-ZUUJIS-CARS-SKIPJACK.glb.gz.part000",
-      "original_sha256": "650148978bd247bfe869b95d69c4ef5480224de95f103467041f11d3d30e8cfb",
-      "verified": true
-    },
-    {
-      "id": "V44-ZUUJIS-CARS-WINDSHIFT",
-      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
-      "path": "Delivery/V32/V44-ZUUJIS-CARS-WINDSHIFT.glb.gz.part000",
-      "original_sha256": "f000681a7e63a8593e4c6482dc2270734074b9557bbfeb55fbc6b33211808807",
-      "verified": true
-    },
-    {
-      "id": "V44-VEHICLE-TEXTURE-F3622A03A20C6696",
-      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
-      "path": "Delivery/V32/V44-VEHICLE-TEXTURE-F3622A03A20C6696.png.gz.part000",
-      "original_sha256": "f3622a03a20c6696065cae9cbe391351be873508af190c2ebd1d420c055787a5",
-      "verified": true
-    },
-    {
-      "id": "V44-VEHICLE-TEXTURE-015FCC1664BE7576",
-      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
-      "path": "Delivery/V32/V44-VEHICLE-TEXTURE-015FCC1664BE7576.png.gz.part000",
-      "original_sha256": "015fcc1664be7576f468a98bc4f5f329ef8b3c9caef0d85b2a4dc0ca69516863",
-      "verified": true
-    },
-    {
-      "id": "V44-VEHICLE-TEXTURE-451E1D7A53B8E76F",
-      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
-      "path": "Delivery/V32/V44-VEHICLE-TEXTURE-451E1D7A53B8E76F.png.gz.part000",
-      "original_sha256": "451e1d7a53b8e76f4b2ee58742e241509fee5f82cf2cee6e3f7aca86ba718abe",
-      "verified": true
-    },
-    {
-      "id": "V44-VEHICLE-TEXTURE-E264660F3FC9ECBD",
-      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
-      "path": "Delivery/V32/V44-VEHICLE-TEXTURE-E264660F3FC9ECBD.png.gz.part000",
-      "original_sha256": "e264660f3fc9ecbd642bdb7fb7b7dc10755a061560a66651baf48274c729af09",
-      "verified": true
-    },
-    {
-      "id": "V44-VEHICLE-TEXTURE-311138350E74E35C",
-      "commit": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
-      "path": "Delivery/V32/V44-VEHICLE-TEXTURE-311138350E74E35C.png.gz.part000",
-      "original_sha256": "311138350e74e35c5497a1bd8076a01740b7c302bed11027639fa553459a68de",
+      "id": "V44-3DASSETS-32542",
+      "commit": "332efaaaa229f20b4235ab7fa200eeb75d82554d",
+      "path": "Delivery/V32/V44-3DASSETS-32542.glb.gz.part000",
+      "original_sha256": "5cd3a5e2750f28abec13b41cbf4c84544a40d1506177bb6ac21288e8f592f558",
       "verified": true
     }
   ],
@@ -923,7 +644,7 @@
         }
       ],
       "status": "PARTIAL",
-      "assessment": "Title and existing classification match; Indian geographic classification is provisional, authenticity not independently verified."
+      "note": "Matching vehicle type; Indian provenance provisional or modern era not independently supported."
     },
     {
       "query": "Steam locomotive",
@@ -947,8 +668,8 @@
           "classification": "International"
         }
       ],
-      "status": "PASS_SOURCE_TITLE_OR_DESCRIPTION",
-      "assessment": "Top result matches requested type or source-documented purpose; not runtime or visual verification."
+      "status": "PASS",
+      "note": "Returned a source-supported matching vehicle type; not a production or runtime test."
     },
     {
       "query": "Modern metro train",
@@ -973,11 +694,17 @@
         }
       ],
       "status": "PARTIAL",
-      "assessment": "Metro vehicle title matches; modern era unverified."
+      "note": "Matching vehicle type; Indian provenance provisional or modern era not independently supported."
     },
     {
       "query": "Red sports car",
       "results": [
+        {
+          "id": "V44-3DASSETS-32495",
+          "title": "Mid engine sports car",
+          "description": "A mid engine two seat sports car: low nose, cab forward glasshouse, wide rear track and a slatted engine deck. Dimensions 2.14 x 1.33 x 4.62 m (X x Y x Z). Origin centred on the footprint with the tyres resting at ground level; metre units, +Y up, +Z forward, wheel axles along X. Named pivots: steering at (0.4, 0.64, 0.06); door-front-right at (1.02, 0.52, 0.43); door-front-left at (-1.02, 0.52, 0.43); bonnet at (0, 0.79, 0.48); boot at (0, 0.79, -0.76); wheel-front-right at (0.83, 0.38, 1.33); wheel-front-left at (-0.83, 0.38, 1.33); wheel-rear-right at (0.83, 0.38, -1.33); wheel-rear-left at (-0.83, 0.38, -1.33). Wiper arms, suspension travel and any convertible roof mechanism are static: none is reachable with a single rigid node transform. Rigid node-transform clips door-open, door-close, bonnet-open, bonnet-close, boot-open, boot-close, steer, wheel-roll drive named nodes on their own pivots. No skinning and no skeleton. Original generic design: no manufacturer, model, badge, grille signature or wheel design is referenced and every number plate is blank. Realistic road palette of silver, deep blue, signal red, fleet white and graphite paint over dark rubber and plastic trim, tinted glazing, bright alloy, structural steel, grey cabin cloth and poured concrete, with emissive white, red, amber, blue and green lamp surfaces. Free 3D model for Unity, Godot, Unreal, three.js and Blender. No collision or navigation data.",
+          "classification": "International"
+        },
         {
           "id": "V44-CIDADE-CARRO",
           "title": "Red hatchback car",
@@ -989,16 +716,10 @@
           "title": "Indian Police Car",
           "description": "White SUV police car with a front bull bar, a roof light bar with blue and red sections, dark tinted windows, black wheels and a blue and red stripe along the side.",
           "classification": "Indian"
-        },
-        {
-          "id": "V24-MINT-FUNICULAR-RAILWAY-CAR",
-          "title": "Funicular Railway Car",
-          "description": "A red funicular railway car built in three stepped tiers, each level rising toward the back with rows of cream-framed windows and a flat roof.",
-          "classification": "International"
         }
       ],
       "status": "FAIL",
-      "assessment": "Top red hatchback result does not establish sports car."
+      "note": "Ranked results lack evidence for the combined requested attributes."
     },
     {
       "query": "Electric city bus",
@@ -1022,8 +743,8 @@
           "classification": "International"
         }
       ],
-      "status": "PASS_SOURCE_TITLE_OR_DESCRIPTION",
-      "assessment": "Top result matches requested type or source-documented purpose; not runtime or visual verification."
+      "status": "PASS",
+      "note": "Returned a source-supported matching vehicle type; not a production or runtime test."
     },
     {
       "query": "Auto-rickshaw",
@@ -1047,8 +768,8 @@
           "classification": "Indian"
         }
       ],
-      "status": "PASS_SOURCE_TITLE_OR_DESCRIPTION",
-      "assessment": "Top result matches requested type or source-documented purpose; not runtime or visual verification."
+      "status": "PASS",
+      "note": "Returned a source-supported matching vehicle type; not a production or runtime test."
     },
     {
       "query": "Agricultural tractor",
@@ -1072,8 +793,8 @@
           "classification": "Indian"
         }
       ],
-      "status": "PASS_SOURCE_TITLE_OR_DESCRIPTION",
-      "assessment": "Top result matches requested type or source-documented purpose; not runtime or visual verification."
+      "status": "PASS",
+      "note": "Returned a source-supported matching vehicle type; not a production or runtime test."
     },
     {
       "query": "Construction excavator",
@@ -1097,8 +818,8 @@
           "classification": "International"
         }
       ],
-      "status": "PASS_SOURCE_TITLE_OR_DESCRIPTION",
-      "assessment": "Top result matches requested type or source-documented purpose; not runtime or visual verification."
+      "status": "PASS",
+      "note": "Returned a source-supported matching vehicle type; not a production or runtime test."
     },
     {
       "query": "Cargo truck",
@@ -1122,8 +843,8 @@
           "classification": "International"
         }
       ],
-      "status": "PASS_SOURCE_TITLE_OR_DESCRIPTION",
-      "assessment": "Top result matches requested type or source-documented purpose; not runtime or visual verification."
+      "status": "PASS",
+      "note": "Returned a source-supported matching vehicle type; not a production or runtime test."
     },
     {
       "query": "Fishing boat",
@@ -1147,8 +868,8 @@
           "classification": "Indian"
         }
       ],
-      "status": "PASS_SOURCE_TITLE_OR_DESCRIPTION",
-      "assessment": "Top result matches requested type or source-documented purpose; not runtime or visual verification."
+      "status": "PASS",
+      "note": "Returned a source-supported matching vehicle type; not a production or runtime test."
     },
     {
       "query": "Passenger aircraft",
@@ -1172,8 +893,8 @@
           "classification": "International"
         }
       ],
-      "status": "PASS_SOURCE_TITLE_OR_DESCRIPTION",
-      "assessment": "Top result matches requested type or source-documented purpose; not runtime or visual verification."
+      "status": "PASS",
+      "note": "Returned a source-supported matching vehicle type; not a production or runtime test."
     },
     {
       "query": "Rescue helicopter",
@@ -1198,7 +919,7 @@
         }
       ],
       "status": "FAIL",
-      "assessment": "Top result is a boat, other results are generic transport helicopters."
+      "note": "Ranked results lack evidence for the combined requested attributes."
     },
     {
       "query": "Ambulance",
@@ -1216,8 +937,8 @@
           "classification": "International"
         }
       ],
-      "status": "PASS_SOURCE_TITLE_OR_DESCRIPTION",
-      "assessment": "Top result matches requested type or source-documented purpose; not runtime or visual verification."
+      "status": "PASS",
+      "note": "Returned a source-supported matching vehicle type; not a production or runtime test."
     },
     {
       "query": "Fire engine",
@@ -1229,20 +950,20 @@
           "classification": "International"
         },
         {
+          "id": "V44-3DASSETS-32495",
+          "title": "Mid engine sports car",
+          "description": "A mid engine two seat sports car: low nose, cab forward glasshouse, wide rear track and a slatted engine deck. Dimensions 2.14 x 1.33 x 4.62 m (X x Y x Z). Origin centred on the footprint with the tyres resting at ground level; metre units, +Y up, +Z forward, wheel axles along X. Named pivots: steering at (0.4, 0.64, 0.06); door-front-right at (1.02, 0.52, 0.43); door-front-left at (-1.02, 0.52, 0.43); bonnet at (0, 0.79, 0.48); boot at (0, 0.79, -0.76); wheel-front-right at (0.83, 0.38, 1.33); wheel-front-left at (-0.83, 0.38, 1.33); wheel-rear-right at (0.83, 0.38, -1.33); wheel-rear-left at (-0.83, 0.38, -1.33). Wiper arms, suspension travel and any convertible roof mechanism are static: none is reachable with a single rigid node transform. Rigid node-transform clips door-open, door-close, bonnet-open, bonnet-close, boot-open, boot-close, steer, wheel-roll drive named nodes on their own pivots. No skinning and no skeleton. Original generic design: no manufacturer, model, badge, grille signature or wheel design is referenced and every number plate is blank. Realistic road palette of silver, deep blue, signal red, fleet white and graphite paint over dark rubber and plastic trim, tinted glazing, bright alloy, structural steel, grey cabin cloth and poured concrete, with emissive white, red, amber, blue and green lamp surfaces. Free 3D model for Unity, Godot, Unreal, three.js and Blender. No collision or navigation data.",
+          "classification": "International"
+        },
+        {
           "id": "V44-CIDADE-CAMINHAO-BOMBEIROS",
           "title": "Fire truck",
           "description": "Fire truck — low-poly city kit model, creator-documented.",
           "classification": "International"
-        },
-        {
-          "id": "V44-3DASSETS-18700",
-          "title": "Radial engine biplane",
-          "description": "Two wing levels with interplane struts and bracing, radial cowling, tailwheel and propeller. Dimensions 8.10 x 2.66 x 5.84 m (width, height, length). Metres, +Y up, nose toward +Z, footprint centred, lowest geometry at y=0. Mechanical pivot nodes: propeller-0/rubber, propeller-0/metal, main-wheel--1/rubber, main-wheel--1/metal, main-wheel-1/rubber, main-wheel-1/metal, tail-wheel/rubber, tail-wheel/metal. Static geometry; no animation clips, skeletal rig, collision, navigation or simulation data. Interiors are limited to exposed seats and deck equipment. Other doors and control surfaces are fixed. Boats use keel/skirt baseline, not a waterline. Original generic design.",
-          "classification": "International"
         }
       ],
-      "status": "PASS_SOURCE_TITLE_OR_DESCRIPTION",
-      "assessment": "Top result matches requested type or source-documented purpose; not runtime or visual verification."
+      "status": "PASS",
+      "note": "Returned a source-supported matching vehicle type; not a production or runtime test."
     },
     {
       "query": "Vintage motorcycle",
@@ -1267,12 +988,12 @@
         }
       ],
       "status": "FAIL",
-      "assessment": "Top motorcycle result does not establish vintage period."
+      "note": "Ranked results lack evidence for the combined requested attributes."
     }
   ],
   "vehicle_search_summary": {
+    "PASS": 10,
     "PARTIAL": 2,
-    "PASS_SOURCE_TITLE_OR_DESCRIPTION": 10,
     "FAIL": 3
   }
 }

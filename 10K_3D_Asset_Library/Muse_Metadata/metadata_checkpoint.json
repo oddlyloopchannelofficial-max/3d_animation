@@ -1,15 +1,15 @@
 {
   "version": 44,
-  "source_acquisition_commit": "d170a60ffdff1a745f9b97c09f9d558a1f9d65cd",
-  "source_asset_count": 2585,
+  "source_acquisition_commit": "1b852a0f27e108b69834bd1e963b8e9beb2ed60e",
+  "source_asset_count": 2650,
   "state": "LOCAL_RECONCILIATION_COMPLETE_CANONICAL_SNAPSHOT",
   "next_metadata_batch": "append newly verified assets after current source commit",
   "canonical_records": "records/<category>/part-NNN.jsonl",
   "pending_reviews": "pending_metadata_review.jsonl",
   "acquisition_count_unchanged": true,
   "last_verified_metadata_commit": "resolve pinned commit containing this file after remote verification",
-  "previous_metadata_commit": "d6989e2e3947f0ef859f84e159edff9320f2135e",
-  "new_records": 88,
-  "prior_records_preserved": 2497,
+  "previous_metadata_commit": "5ce3b99217c44bc1e40d8161aae5e32c12b43bd9",
+  "new_records": 65,
+  "prior_records_preserved": 2585,
   "pending_unverified_architecture": 80
 }
