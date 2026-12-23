@@ -1,0 +1,55 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "Covered goods van — 3D Assets (provider-reported AI-assisted original); CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/\nOriginal binary: https://cdn.3dassets.dev/assets/14729/v1/model.glb\nLicense evidence: https://3dassets.dev/packs/steam-era-railway-and-rolling-stock\nLossless gzip package; attribution optional.\n",
+  "context": "International vehicle; source creator and CC0 license evidence preserved. No Indian provenance. Publisher reports AI-assisted model creation; actual original published GLB independently validated.",
+  "model_type": "GLB complete vehicle",
+  "description": "A 5.9 m four-wheel covered goods van: planked body with external ironwork, a sliding side door with a runner rail, an arched roof, a small side vent light and a brake lever. Wheel flanges rest on y=0, so the rail plane sits at y=0.03; place the vehicle at y=0.47 over a matching track module. Coupler ports sit on the buffer faces at y=1.09. Bounding size 2.43 x 3.64 x 5.90 m (X x Y x Z). Metre units, +Y up, +Z forward, resting at y=0. Named pivot nodes: wheel-1-right, wheel-1-left, wheel-2-right, wheel-2-left. Rigid node-transform clips: wheel-roll. No skinning. No collision or navigation data.",
+  "file_format": "GLB",
+  "regional_reference": "https://3dassets.dev/packs/steam-era-railway-and-rolling-stock",
+  "sha256": "1fdfb55eb7c384db82d5ee8980d0067706d36152b2b537790a969bc65945c087",
+  "files": [
+    {
+      "path": "Assets/International/V44-111/V44-3DASSETS-14729/steam-era-railway-and-rolling-stock-box-van-a71580fa.glb",
+      "bytes": 110420,
+      "sha256": "1fdfb55eb7c384db82d5ee8980d0067706d36152b2b537790a969bc65945c087",
+      "package": {
+        "path": "Delivery/V32/V44-3DASSETS-14729.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "aba450444f3a8255e9f20e6e3e5a7185cd4f96d4b2864f87444924543990aaaa",
+        "bytes": 18629,
+        "parts": [
+          {
+            "path": "Delivery/V32/V44-3DASSETS-14729.glb.gz.part000",
+            "git_blob": "34eded23d7898e246ad79dcd928bc1815ad11921",
+            "bytes": 18629,
+            "sha256": "aba450444f3a8255e9f20e6e3e5a7185cd4f96d4b2864f87444924543990aaaa",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/34eded23d7898e246ad79dcd928bc1815ad11921"
+          }
+        ]
+      }
+    }
+  ],
+  "category": "vehicles machinery",
+  "batch": 111,
+  "vehicle_subtype": "Trains railway",
+  "asset_id": "V44-3DASSETS-14729",
+  "asset_name": "Covered goods van",
+  "classification": "International",
+  "original_source_url": "https://3dassets.dev/assets/steam-era-railway-and-rolling-stock-box-van-a71580fa",
+  "original_creator": "3D Assets (provider-reported AI-assisted original)",
+  "license_evidence": "https://3dassets.dev/packs/steam-era-railway-and-rolling-stock",
+  "primary_repository_path": "Assets/International/V44-111/V44-3DASSETS-14729/steam-era-railway-and-rolling-stock-box-van-a71580fa.glb",
+  "repository": "muse-3d-vehicles-machinery",
+  "revision": "332efaaaa229f20b4235ab7fa200eeb75d82554d",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V44-3DASSETS-14729",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": null,
+  "source_git_blob": null,
+  "source_pack_license": "Licenses/V44-111-SOURCE-steam.json",
+  "provider_original_url": "https://cdn.3dassets.dev/assets/14729/v1/model.glb",
+  "provider_ai_generated": true
+}

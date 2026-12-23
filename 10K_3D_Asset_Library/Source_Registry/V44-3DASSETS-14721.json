@@ -1,0 +1,55 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "Steam mixed traffic locomotive 4-6-0 — 3D Assets (provider-reported AI-assisted original); CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/\nOriginal binary: https://cdn.3dassets.dev/assets/14721/v1/model.glb\nLicense evidence: https://3dassets.dev/packs/steam-era-railway-and-rolling-stock\nLossless gzip package; attribution optional.\n",
+  "context": "International vehicle; source creator and CC0 license evidence preserved. No Indian provenance. Publisher reports AI-assisted model creation; actual original published GLB independently validated.",
+  "model_type": "GLB complete vehicle",
+  "description": "A 12.4 m 4-6-0 mixed traffic locomotive with a two-axle leading bogie, three coupled axles on 1.84 m wheels, curved splashers over the running plate, tapered boiler, brass dome, side-window cab and outside cylinders with a full set of motion. Wheel flanges rest on y=0, so the rail plane sits at y=0.03; place the vehicle at y=0.47 over a matching track module. Coupler ports sit on the buffer faces at y=1.09. Bounding size 2.78 x 4.00 x 12.40 m (X x Y x Z). Metre units, +Y up, +Z forward, resting at y=0. Named pivot nodes: wheel-driver-1-right, wheel-driver-1-left, wheel-driver-2-right, wheel-driver-2-left, wheel-driver-3-right, wheel-driver-3-left, wheel-bogie-1-right, wheel-bogie-1-left, wheel-bogie-2-right, wheel-bogie-2-left and 4 more. Rigid node-transform clips: wheel-roll. No skinning. No collision or navigation data.",
+  "file_format": "GLB",
+  "regional_reference": "https://3dassets.dev/packs/steam-era-railway-and-rolling-stock",
+  "sha256": "ee8640e6f6c33adacc7fbd2cd4f4d5181daffced96f87c24a029706113a2d3b6",
+  "files": [
+    {
+      "path": "Assets/International/V44-111/V44-3DASSETS-14721/steam-era-railway-and-rolling-stock-mixed-traffic-4-6--f590c812.glb",
+      "bytes": 332632,
+      "sha256": "ee8640e6f6c33adacc7fbd2cd4f4d5181daffced96f87c24a029706113a2d3b6",
+      "package": {
+        "path": "Delivery/V32/V44-3DASSETS-14721.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "c1ee4c010976ae5bf5d83e83adb0fbf0818badc8680eb8acfd562f028aa786c6",
+        "bytes": 57990,
+        "parts": [
+          {
+            "path": "Delivery/V32/V44-3DASSETS-14721.glb.gz.part000",
+            "git_blob": "69f744dd55084941c4f7ec78057e7ea5f2d86d55",
+            "bytes": 57990,
+            "sha256": "c1ee4c010976ae5bf5d83e83adb0fbf0818badc8680eb8acfd562f028aa786c6",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/69f744dd55084941c4f7ec78057e7ea5f2d86d55"
+          }
+        ]
+      }
+    }
+  ],
+  "category": "vehicles machinery",
+  "batch": 111,
+  "vehicle_subtype": "Trains railway",
+  "asset_id": "V44-3DASSETS-14721",
+  "asset_name": "Steam mixed traffic locomotive 4-6-0",
+  "classification": "International",
+  "original_source_url": "https://3dassets.dev/assets/steam-era-railway-and-rolling-stock-mixed-traffic-4-6--f590c812",
+  "original_creator": "3D Assets (provider-reported AI-assisted original)",
+  "license_evidence": "https://3dassets.dev/packs/steam-era-railway-and-rolling-stock",
+  "primary_repository_path": "Assets/International/V44-111/V44-3DASSETS-14721/steam-era-railway-and-rolling-stock-mixed-traffic-4-6--f590c812.glb",
+  "repository": "muse-3d-vehicles-machinery",
+  "revision": "332efaaaa229f20b4235ab7fa200eeb75d82554d",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V44-3DASSETS-14721",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": null,
+  "source_git_blob": null,
+  "source_pack_license": "Licenses/V44-111-SOURCE-steam.json",
+  "provider_original_url": "https://cdn.3dassets.dev/assets/14721/v1/model.glb",
+  "provider_ai_generated": true
+}

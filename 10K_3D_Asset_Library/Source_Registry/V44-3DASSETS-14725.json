@@ -1,0 +1,55 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "Corridor carriage — 3D Assets (provider-reported AI-assisted original); CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/\nOriginal binary: https://cdn.3dassets.dev/assets/14725/v1/model.glb\nLicense evidence: https://3dassets.dev/packs/steam-era-railway-and-rolling-stock\nLossless gzip package; attribution optional.\n",
+  "context": "International vehicle; source creator and CC0 license evidence preserved. No Indian provenance. Publisher reports AI-assisted model creation; actual original published GLB independently validated.",
+  "model_type": "GLB complete vehicle",
+  "description": "A 15.0 m bogie corridor carriage: end gangway connections with bellows frames, four doors per side, a continuous run of saloon windows, arched roof with ventilators and a trussed underframe on two four-wheel bogies. Wheel flanges rest on y=0, so the rail plane sits at y=0.03; place the vehicle at y=0.47 over a matching track module. Coupler ports sit on the buffer faces at y=1.09. Bounding size 3.26 x 3.92 x 15.00 m (X x Y x Z). Metre units, +Y up, +Z forward, resting at y=0. Named pivot nodes: bogie-front-wheel-1-right, bogie-front-wheel-1-left, bogie-front-wheel-2-right, bogie-front-wheel-2-left, bogie-rear-wheel-1-right, bogie-rear-wheel-1-left, bogie-rear-wheel-2-right, bogie-rear-wheel-2-left. Rigid node-transform clips: wheel-roll. No skinning. No collision or navigation data.",
+  "file_format": "GLB",
+  "regional_reference": "https://3dassets.dev/packs/steam-era-railway-and-rolling-stock",
+  "sha256": "df594ee75f6f65d79f715689e2412e8c536a9acda61bbbd50026c1e07a7904d6",
+  "files": [
+    {
+      "path": "Assets/International/V44-111/V44-3DASSETS-14725/steam-era-railway-and-rolling-stock-corridor-coach-927e61fe.glb",
+      "bytes": 195936,
+      "sha256": "df594ee75f6f65d79f715689e2412e8c536a9acda61bbbd50026c1e07a7904d6",
+      "package": {
+        "path": "Delivery/V32/V44-3DASSETS-14725.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "3ad919597972583c955fba582028f1b19b4b82d77f97f812b677f15ddcb09cca",
+        "bytes": 30887,
+        "parts": [
+          {
+            "path": "Delivery/V32/V44-3DASSETS-14725.glb.gz.part000",
+            "git_blob": "723e664f08d2e2fa89281199da4d5e7de12dff94",
+            "bytes": 30887,
+            "sha256": "3ad919597972583c955fba582028f1b19b4b82d77f97f812b677f15ddcb09cca",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/723e664f08d2e2fa89281199da4d5e7de12dff94"
+          }
+        ]
+      }
+    }
+  ],
+  "category": "vehicles machinery",
+  "batch": 111,
+  "vehicle_subtype": "Trains railway",
+  "asset_id": "V44-3DASSETS-14725",
+  "asset_name": "Corridor carriage",
+  "classification": "International",
+  "original_source_url": "https://3dassets.dev/assets/steam-era-railway-and-rolling-stock-corridor-coach-927e61fe",
+  "original_creator": "3D Assets (provider-reported AI-assisted original)",
+  "license_evidence": "https://3dassets.dev/packs/steam-era-railway-and-rolling-stock",
+  "primary_repository_path": "Assets/International/V44-111/V44-3DASSETS-14725/steam-era-railway-and-rolling-stock-corridor-coach-927e61fe.glb",
+  "repository": "muse-3d-vehicles-machinery",
+  "revision": "332efaaaa229f20b4235ab7fa200eeb75d82554d",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V44-3DASSETS-14725",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": null,
+  "source_git_blob": null,
+  "source_pack_license": "Licenses/V44-111-SOURCE-steam.json",
+  "provider_original_url": "https://cdn.3dassets.dev/assets/14725/v1/model.glb",
+  "provider_ai_generated": true
+}

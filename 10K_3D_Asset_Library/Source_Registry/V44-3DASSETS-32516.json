@@ -1,0 +1,55 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "Camper van with a pop-top roof — 3D Assets (provider-reported AI-assisted original); CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/\nOriginal binary: https://cdn.3dassets.dev/assets/32516/v1/model.glb\nLicense evidence: https://3dassets.dev/packs/car-park-and-road-vehicle-fleet\nLossless gzip package; attribution optional.\n",
+  "context": "International vehicle; source creator and CC0 license evidence preserved. No Indian provenance. Publisher reports AI-assisted model creation; actual original published GLB independently validated.",
+  "model_type": "GLB complete vehicle",
+  "description": "A camper conversion on a medium panel van: a rising pop top roof, a window row along the living space and a side door on its rail. Dimensions 2.15 x 2.21 x 5.04 m (X x Y x Z). Origin centred on the footprint with the tyres resting at ground level; metre units, +Y up, +Z forward, wheel axles along X. Named pivots: steering at (0.4, 0.71, 0.44); door-front-right at (1.02, 0.59, 0.81); door-front-left at (-1.02, 0.59, 0.81); bonnet at (0, 0.86, 0.86); rear-door-right at (0.82, 0.86, -2.38); rear-door-left at (-0.82, 0.86, -2.38); wheel-front-right at (0.83, 0.34, 1.5); wheel-front-left at (-0.83, 0.34, 1.5); wheel-rear-right at (0.83, 0.34, -1.5); wheel-rear-left at (-0.83, 0.34, -1.5); poptop at (0, 2.1, -1.07); slide-door at (-1.02, 0.86, -0.78). Wiper arms, suspension travel and any convertible roof mechanism are static: none is reachable with a single rigid node transform. Rigid node-transform clips door-open, door-close, bonnet-open, bonnet-close, rear-open, rear-close, roof-open, roof-close, slide-open, slide-close, steer, wheel-roll drive named nodes on their own pivots. No skinning and no skeleton. Original generic design: no manufacturer, model, badge, grille signature or wheel design is referenced and every number plate is blank. Realistic road palette of silver, deep blue, signal red, fleet white and graphite paint over dark rubber and plastic trim, tinted glazing, bright alloy, structural steel, grey cabin cloth and poured concrete, with emissive white, red, amber, blue and green lamp surfaces. Free 3D model for Unity, Godot, Unreal, three.js and Blender. No collision or navigation data.",
+  "file_format": "GLB",
+  "regional_reference": "https://3dassets.dev/packs/car-park-and-road-vehicle-fleet",
+  "sha256": "882ce529ade3cc959a258bb9cce739dc66857d94b372179e2c81a0b3eeb97e5e",
+  "files": [
+    {
+      "path": "Assets/International/V44-111/V44-3DASSETS-32516/car-park-and-road-vehicle-fleet-camper-van-40d26940.glb",
+      "bytes": 1401084,
+      "sha256": "882ce529ade3cc959a258bb9cce739dc66857d94b372179e2c81a0b3eeb97e5e",
+      "package": {
+        "path": "Delivery/V32/V44-3DASSETS-32516.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "f6265ce5227f94b8c02cdb5ddc55664ae739d244e2c732fa2f116d06b66365e7",
+        "bytes": 366317,
+        "parts": [
+          {
+            "path": "Delivery/V32/V44-3DASSETS-32516.glb.gz.part000",
+            "git_blob": "01da9048013bda3164514d9f3ec2ad49bba70190",
+            "bytes": 366317,
+            "sha256": "f6265ce5227f94b8c02cdb5ddc55664ae739d244e2c732fa2f116d06b66365e7",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/01da9048013bda3164514d9f3ec2ad49bba70190"
+          }
+        ]
+      }
+    }
+  ],
+  "category": "vehicles machinery",
+  "batch": 111,
+  "vehicle_subtype": "Trucks commercial",
+  "asset_id": "V44-3DASSETS-32516",
+  "asset_name": "Camper van with a pop-top roof",
+  "classification": "International",
+  "original_source_url": "https://3dassets.dev/assets/car-park-and-road-vehicle-fleet-camper-van-40d26940",
+  "original_creator": "3D Assets (provider-reported AI-assisted original)",
+  "license_evidence": "https://3dassets.dev/packs/car-park-and-road-vehicle-fleet",
+  "primary_repository_path": "Assets/International/V44-111/V44-3DASSETS-32516/car-park-and-road-vehicle-fleet-camper-van-40d26940.glb",
+  "repository": "muse-3d-vehicles-machinery",
+  "revision": "332efaaaa229f20b4235ab7fa200eeb75d82554d",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V44-3DASSETS-32516",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": null,
+  "source_git_blob": null,
+  "source_pack_license": "Licenses/V44-111-SOURCE-road.json",
+  "provider_original_url": "https://cdn.3dassets.dev/assets/32516/v1/model.glb",
+  "provider_ai_generated": true
+}

@@ -1,0 +1,55 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "Six wheel locomotive tender — 3D Assets (provider-reported AI-assisted original); CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/\nOriginal binary: https://cdn.3dassets.dev/assets/14717/v1/model.glb\nLicense evidence: https://3dassets.dev/packs/steam-era-railway-and-rolling-stock\nLossless gzip package; attribution optional.\n",
+  "context": "International vehicle; source creator and CC0 license evidence preserved. No Indian provenance. Publisher reports AI-assisted model creation; actual original published GLB independently validated.",
+  "model_type": "GLB complete vehicle",
+  "description": "A 7.0 m six-wheel locomotive tender: a water tank wrapped around an open coal space, curved side coping, water filler dome, rear footsteps and grab rails, on three axles with journal axleboxes and leaf springs. Wheel flanges rest on y=0, so the rail plane sits at y=0.03; place the vehicle at y=0.47 over a matching track module. Coupler ports sit on the buffer faces at y=1.09. Bounding size 2.70 x 3.38 x 7.00 m (X x Y x Z). Metre units, +Y up, +Z forward, resting at y=0. Named pivot nodes: wheel-1-right, wheel-1-left, wheel-2-right, wheel-2-left, wheel-3-right, wheel-3-left. Rigid node-transform clips: wheel-roll. No skinning. No collision or navigation data.",
+  "file_format": "GLB",
+  "regional_reference": "https://3dassets.dev/packs/steam-era-railway-and-rolling-stock",
+  "sha256": "430f3bae399e00d0a9fc6543a10d2e25b222fe8aba51c4428351128efbc01b65",
+  "files": [
+    {
+      "path": "Assets/International/V44-111/V44-3DASSETS-14717/steam-era-railway-and-rolling-stock-six-wheel-tender-af17bb59.glb",
+      "bytes": 135292,
+      "sha256": "430f3bae399e00d0a9fc6543a10d2e25b222fe8aba51c4428351128efbc01b65",
+      "package": {
+        "path": "Delivery/V32/V44-3DASSETS-14717.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "81ba41604a16f2cc1c74e6e75cb019f625635220159e77c2ade4e2b21b9abdef",
+        "bytes": 22488,
+        "parts": [
+          {
+            "path": "Delivery/V32/V44-3DASSETS-14717.glb.gz.part000",
+            "git_blob": "eff1c92d537006ef19562695b35e3ee867ffde83",
+            "bytes": 22488,
+            "sha256": "81ba41604a16f2cc1c74e6e75cb019f625635220159e77c2ade4e2b21b9abdef",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/eff1c92d537006ef19562695b35e3ee867ffde83"
+          }
+        ]
+      }
+    }
+  ],
+  "category": "vehicles machinery",
+  "batch": 111,
+  "vehicle_subtype": "Trains railway",
+  "asset_id": "V44-3DASSETS-14717",
+  "asset_name": "Six wheel locomotive tender",
+  "classification": "International",
+  "original_source_url": "https://3dassets.dev/assets/steam-era-railway-and-rolling-stock-six-wheel-tender-af17bb59",
+  "original_creator": "3D Assets (provider-reported AI-assisted original)",
+  "license_evidence": "https://3dassets.dev/packs/steam-era-railway-and-rolling-stock",
+  "primary_repository_path": "Assets/International/V44-111/V44-3DASSETS-14717/steam-era-railway-and-rolling-stock-six-wheel-tender-af17bb59.glb",
+  "repository": "muse-3d-vehicles-machinery",
+  "revision": "332efaaaa229f20b4235ab7fa200eeb75d82554d",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V44-3DASSETS-14717",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": null,
+  "source_git_blob": null,
+  "source_pack_license": "Licenses/V44-111-SOURCE-steam.json",
+  "provider_original_url": "https://cdn.3dassets.dev/assets/14717/v1/model.glb",
+  "provider_ai_generated": true
+}

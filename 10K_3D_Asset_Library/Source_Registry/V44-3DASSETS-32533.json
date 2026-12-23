@@ -1,0 +1,55 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "Box truck with a roller shutter — 3D Assets (provider-reported AI-assisted original); CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/\nOriginal binary: https://cdn.3dassets.dev/assets/32533/v1/model.glb\nLicense evidence: https://3dassets.dev/packs/car-park-and-road-vehicle-fleet\nLossless gzip package; attribution optional.\n",
+  "context": "International vehicle; source creator and CC0 license evidence preserved. No Indian provenance. Publisher reports AI-assisted model creation; actual original published GLB independently validated.",
+  "model_type": "GLB complete vehicle",
+  "description": "A seven and a half tonne rigid box truck: a forward control cab, a closed box body on the chassis and a rear roller shutter that climbs into the roof. Dimensions 2.65 x 3.48 x 7.54 m (X x Y x Z). Origin centred on the footprint with the tyres resting at ground level; metre units, +Y up, +Z forward, wheel axles along X. Named pivots: door-front-right at (1.2, 1.4, 3.63); door-front-left at (-1.2, 1.4, 3.63); steering at (0.49, 1.97, 3.23); wheel-front-right at (1, 0.42, 2.55); wheel-rear-right at (1, 0.42, -1.35); wheel-rear-right-inner at (0.67, 0.42, -1.35); wheel-front-left at (-1, 0.42, 2.55); wheel-rear-left at (-1, 0.42, -1.35); wheel-rear-left-inner at (-0.67, 0.42, -1.35); shutter at (0, 1.1, -3.74). Suspension travel and the wiper linkage are static: neither is reachable with a single rigid node transform. Rigid node-transform clips door-open, door-close, shutter-open, shutter-close, steer, wheel-roll drive named nodes on their own pivots. No skinning and no skeleton. Original generic design: no manufacturer, model, badge, grille signature or wheel design is referenced and every number plate is blank. Realistic road palette of silver, deep blue, signal red, fleet white and graphite paint over dark rubber and plastic trim, tinted glazing, bright alloy, structural steel, grey cabin cloth and poured concrete, with emissive white, red, amber, blue and green lamp surfaces. Free 3D model for Unity, Godot, Unreal, three.js and Blender. No collision or navigation data.",
+  "file_format": "GLB",
+  "regional_reference": "https://3dassets.dev/packs/car-park-and-road-vehicle-fleet",
+  "sha256": "8b5a5ba170a14ec07b42480592ac64a4c395f10a92451c4aae32e564d77047e2",
+  "files": [
+    {
+      "path": "Assets/International/V44-111/V44-3DASSETS-32533/car-park-and-road-vehicle-fleet-box-truck-4574c765.glb",
+      "bytes": 580816,
+      "sha256": "8b5a5ba170a14ec07b42480592ac64a4c395f10a92451c4aae32e564d77047e2",
+      "package": {
+        "path": "Delivery/V32/V44-3DASSETS-32533.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "1a953037dfc6c9b24a958530bb48d390975c32b5db6a123148f785b5c21e4cd0",
+        "bytes": 142110,
+        "parts": [
+          {
+            "path": "Delivery/V32/V44-3DASSETS-32533.glb.gz.part000",
+            "git_blob": "f1a25d996df56059c4792aac30e7f7e7d3546cf2",
+            "bytes": 142110,
+            "sha256": "1a953037dfc6c9b24a958530bb48d390975c32b5db6a123148f785b5c21e4cd0",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/f1a25d996df56059c4792aac30e7f7e7d3546cf2"
+          }
+        ]
+      }
+    }
+  ],
+  "category": "vehicles machinery",
+  "batch": 111,
+  "vehicle_subtype": "Trucks commercial",
+  "asset_id": "V44-3DASSETS-32533",
+  "asset_name": "Box truck with a roller shutter",
+  "classification": "International",
+  "original_source_url": "https://3dassets.dev/assets/car-park-and-road-vehicle-fleet-box-truck-4574c765",
+  "original_creator": "3D Assets (provider-reported AI-assisted original)",
+  "license_evidence": "https://3dassets.dev/packs/car-park-and-road-vehicle-fleet",
+  "primary_repository_path": "Assets/International/V44-111/V44-3DASSETS-32533/car-park-and-road-vehicle-fleet-box-truck-4574c765.glb",
+  "repository": "muse-3d-vehicles-machinery",
+  "revision": "332efaaaa229f20b4235ab7fa200eeb75d82554d",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V44-3DASSETS-32533",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": null,
+  "source_git_blob": null,
+  "source_pack_license": "Licenses/V44-111-SOURCE-road.json",
+  "provider_original_url": "https://cdn.3dassets.dev/assets/32533/v1/model.glb",
+  "provider_ai_generated": true
+}

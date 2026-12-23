@@ -1,0 +1,55 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "Ladder-frame 4x4 — 3D Assets (provider-reported AI-assisted original); CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/\nOriginal binary: https://cdn.3dassets.dev/assets/32507/v1/model.glb\nLicense evidence: https://3dassets.dev/packs/car-park-and-road-vehicle-fleet\nLossless gzip package; attribution optional.\n",
+  "context": "International vehicle; source creator and CC0 license evidence preserved. No Indian provenance. Publisher reports AI-assisted model creation; actual original published GLB independently validated.",
+  "model_type": "GLB complete vehicle",
+  "description": "A ladder frame four wheel drive with a bull bar and recovery winch on the front cross member and a six pod light bar over the screen. Dimensions 2.15 x 2.19 x 5.05 m (X x Y x Z). Origin centred on the footprint with the tyres resting at ground level; metre units, +Y up, +Z forward, wheel axles along X. Named pivots: steering at (0.4, 0.93, 0.5); door-front-right at (1.02, 0.77, 0.87); door-rear-right at (1.02, 0.77, -0.37); door-front-left at (-1.02, 0.77, 0.87); door-rear-left at (-1.02, 0.77, -0.37); bonnet at (0, 1.08, 0.92); boot at (0, 1.96, -2.26); wheel-front-right at (0.83, 0.4, 1.44); wheel-front-left at (-0.83, 0.4, 1.44); wheel-rear-right at (0.83, 0.4, -1.44); wheel-rear-left at (-0.83, 0.4, -1.44); winch at (0, 0.69, 2.44). Wiper arms, suspension travel and any convertible roof mechanism are static: none is reachable with a single rigid node transform. Rigid node-transform clips door-open, door-close, bonnet-open, bonnet-close, boot-open, boot-close, steer, wheel-roll, winch-spin drive named nodes on their own pivots. No skinning and no skeleton. Original generic design: no manufacturer, model, badge, grille signature or wheel design is referenced and every number plate is blank. Realistic road palette of silver, deep blue, signal red, fleet white and graphite paint over dark rubber and plastic trim, tinted glazing, bright alloy, structural steel, grey cabin cloth and poured concrete, with emissive white, red, amber, blue and green lamp surfaces. Free 3D model for Unity, Godot, Unreal, three.js and Blender. No collision or navigation data.",
+  "file_format": "GLB",
+  "regional_reference": "https://3dassets.dev/packs/car-park-and-road-vehicle-fleet",
+  "sha256": "da9e14e767cdaa2539b7914763c9cff2fb909ed00be3fbd731ac3548fcbc0311",
+  "files": [
+    {
+      "path": "Assets/International/V44-111/V44-3DASSETS-32507/car-park-and-road-vehicle-fleet-ladder-frame-4x4-f380c525.glb",
+      "bytes": 1067652,
+      "sha256": "da9e14e767cdaa2539b7914763c9cff2fb909ed00be3fbd731ac3548fcbc0311",
+      "package": {
+        "path": "Delivery/V32/V44-3DASSETS-32507.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "6fa6649324d1e92937624c5cccab2210287ced6833c2cf718f63a281961d36f7",
+        "bytes": 272317,
+        "parts": [
+          {
+            "path": "Delivery/V32/V44-3DASSETS-32507.glb.gz.part000",
+            "git_blob": "c29a6c5a901a4a46d5e4aeb547859ecca0d76e47",
+            "bytes": 272317,
+            "sha256": "6fa6649324d1e92937624c5cccab2210287ced6833c2cf718f63a281961d36f7",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/c29a6c5a901a4a46d5e4aeb547859ecca0d76e47"
+          }
+        ]
+      }
+    }
+  ],
+  "category": "vehicles machinery",
+  "batch": 111,
+  "vehicle_subtype": "Cars SUVs taxis",
+  "asset_id": "V44-3DASSETS-32507",
+  "asset_name": "Ladder-frame 4x4",
+  "classification": "International",
+  "original_source_url": "https://3dassets.dev/assets/car-park-and-road-vehicle-fleet-ladder-frame-4x4-f380c525",
+  "original_creator": "3D Assets (provider-reported AI-assisted original)",
+  "license_evidence": "https://3dassets.dev/packs/car-park-and-road-vehicle-fleet",
+  "primary_repository_path": "Assets/International/V44-111/V44-3DASSETS-32507/car-park-and-road-vehicle-fleet-ladder-frame-4x4-f380c525.glb",
+  "repository": "muse-3d-vehicles-machinery",
+  "revision": "332efaaaa229f20b4235ab7fa200eeb75d82554d",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V44-3DASSETS-32507",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": null,
+  "source_git_blob": null,
+  "source_pack_license": "Licenses/V44-111-SOURCE-road.json",
+  "provider_original_url": "https://cdn.3dassets.dev/assets/32507/v1/model.glb",
+  "provider_ai_generated": true
+}

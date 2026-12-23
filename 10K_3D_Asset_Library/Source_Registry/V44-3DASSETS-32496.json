@@ -1,0 +1,55 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "Electric hatchback — 3D Assets (provider-reported AI-assisted original); CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/\nOriginal binary: https://cdn.3dassets.dev/assets/32496/v1/model.glb\nLicense evidence: https://3dassets.dev/packs/car-park-and-road-vehicle-fleet\nLossless gzip package; attribution optional.\n",
+  "context": "International vehicle; source creator and CC0 license evidence preserved. No Indian provenance. Publisher reports AI-assisted model creation; actual original published GLB independently validated.",
+  "model_type": "GLB complete vehicle",
+  "description": "A battery electric hatchback with a closed nose panel in place of a grille, aero wheels and a charging flap on the rear quarter. Dimensions 1.98 x 1.58 x 4.32 m (X x Y x Z). Origin centred on the footprint with the tyres resting at ground level; metre units, +Y up, +Z forward, wheel axles along X. Named pivots: steering at (0.38, 0.73, 0.12); door-front-right at (0.93, 0.57, 0.49); door-rear-right at (0.93, 0.57, -0.47); door-front-left at (-0.93, 0.57, 0.49); door-rear-left at (-0.93, 0.57, -0.47); bonnet at (0, 0.88, 0.54); boot at (0, 1.56, -1.65); wheel-front-right at (0.75, 0.32, 1.4); wheel-front-left at (-0.75, 0.32, 1.4); wheel-rear-right at (0.75, 0.32, -1.4); wheel-rear-left at (-0.75, 0.32, -1.4); flap at (-0.94, 0.62, -0.87). Wiper arms, suspension travel and any convertible roof mechanism are static: none is reachable with a single rigid node transform. Rigid node-transform clips door-open, door-close, bonnet-open, bonnet-close, boot-open, boot-close, flap-open, flap-close, steer, wheel-roll drive named nodes on their own pivots. No skinning and no skeleton. Original generic design: no manufacturer, model, badge, grille signature or wheel design is referenced and every number plate is blank. Realistic road palette of silver, deep blue, signal red, fleet white and graphite paint over dark rubber and plastic trim, tinted glazing, bright alloy, structural steel, grey cabin cloth and poured concrete, with emissive white, red, amber, blue and green lamp surfaces. Free 3D model for Unity, Godot, Unreal, three.js and Blender. No collision or navigation data.",
+  "file_format": "GLB",
+  "regional_reference": "https://3dassets.dev/packs/car-park-and-road-vehicle-fleet",
+  "sha256": "066fe1dcc73e8ac41f39e230214a8c8046ac1d20dcdd11e1a94643b7698c7197",
+  "files": [
+    {
+      "path": "Assets/International/V44-111/V44-3DASSETS-32496/car-park-and-road-vehicle-fleet-electric-hatchback-748be698.glb",
+      "bytes": 1065460,
+      "sha256": "066fe1dcc73e8ac41f39e230214a8c8046ac1d20dcdd11e1a94643b7698c7197",
+      "package": {
+        "path": "Delivery/V32/V44-3DASSETS-32496.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "16f7b51b1865c2dbe006334f7f17da7ca665fdc544e71ee92a395ff89241686f",
+        "bytes": 273865,
+        "parts": [
+          {
+            "path": "Delivery/V32/V44-3DASSETS-32496.glb.gz.part000",
+            "git_blob": "9c34df2a6e7aac4358a040edaf4f543e531b857a",
+            "bytes": 273865,
+            "sha256": "16f7b51b1865c2dbe006334f7f17da7ca665fdc544e71ee92a395ff89241686f",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/9c34df2a6e7aac4358a040edaf4f543e531b857a"
+          }
+        ]
+      }
+    }
+  ],
+  "category": "vehicles machinery",
+  "batch": 111,
+  "vehicle_subtype": "Cars SUVs taxis",
+  "asset_id": "V44-3DASSETS-32496",
+  "asset_name": "Electric hatchback",
+  "classification": "International",
+  "original_source_url": "https://3dassets.dev/assets/car-park-and-road-vehicle-fleet-electric-hatchback-748be698",
+  "original_creator": "3D Assets (provider-reported AI-assisted original)",
+  "license_evidence": "https://3dassets.dev/packs/car-park-and-road-vehicle-fleet",
+  "primary_repository_path": "Assets/International/V44-111/V44-3DASSETS-32496/car-park-and-road-vehicle-fleet-electric-hatchback-748be698.glb",
+  "repository": "muse-3d-vehicles-machinery",
+  "revision": "332efaaaa229f20b4235ab7fa200eeb75d82554d",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V44-3DASSETS-32496",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": null,
+  "source_git_blob": null,
+  "source_pack_license": "Licenses/V44-111-SOURCE-road.json",
+  "provider_original_url": "https://cdn.3dassets.dev/assets/32496/v1/model.glb",
+  "provider_ai_generated": true
+}

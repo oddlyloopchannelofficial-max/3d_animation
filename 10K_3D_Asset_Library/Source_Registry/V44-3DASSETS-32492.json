@@ -1,0 +1,55 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "Executive saloon — 3D Assets (provider-reported AI-assisted original); CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/\nOriginal binary: https://cdn.3dassets.dev/assets/32492/v1/model.glb\nLicense evidence: https://3dassets.dev/packs/car-park-and-road-vehicle-fleet\nLossless gzip package; attribution optional.\n",
+  "context": "International vehicle; source creator and CC0 license evidence preserved. No Indian provenance. Publisher reports AI-assisted model creation; actual original published GLB independently validated.",
+  "model_type": "GLB complete vehicle",
+  "description": "A long wheelbase executive saloon with a deep bonnet, wide track alloys and a rear bench set well back. Dimensions 2.08 x 1.42 x 5.19 m (X x Y x Z). Origin centred on the footprint with the tyres resting at ground level; metre units, +Y up, +Z forward, wheel axles along X. Named pivots: steering at (0.4, 0.65, 0.66); door-front-right at (0.98, 0.53, 1.03); door-rear-right at (0.98, 0.53, 0.09); door-front-left at (-0.98, 0.53, 1.03); door-rear-left at (-0.98, 0.53, 0.09); bonnet at (0, 0.8, 1.08); boot at (0, 0.8, -1.14); wheel-front-right at (0.8, 0.35, 1.54); wheel-front-left at (-0.8, 0.35, 1.54); wheel-rear-right at (0.8, 0.35, -1.54); wheel-rear-left at (-0.8, 0.35, -1.54). Wiper arms, suspension travel and any convertible roof mechanism are static: none is reachable with a single rigid node transform. Rigid node-transform clips door-open, door-close, bonnet-open, bonnet-close, boot-open, boot-close, steer, wheel-roll drive named nodes on their own pivots. No skinning and no skeleton. Original generic design: no manufacturer, model, badge, grille signature or wheel design is referenced and every number plate is blank. Realistic road palette of silver, deep blue, signal red, fleet white and graphite paint over dark rubber and plastic trim, tinted glazing, bright alloy, structural steel, grey cabin cloth and poured concrete, with emissive white, red, amber, blue and green lamp surfaces. Free 3D model for Unity, Godot, Unreal, three.js and Blender. No collision or navigation data.",
+  "file_format": "GLB",
+  "regional_reference": "https://3dassets.dev/packs/car-park-and-road-vehicle-fleet",
+  "sha256": "488643599d13b17995a850629c1c218ded6df4fd3fb103532ac3d32d341a8dfe",
+  "files": [
+    {
+      "path": "Assets/International/V44-111/V44-3DASSETS-32492/car-park-and-road-vehicle-fleet-executive-saloon-4895d629.glb",
+      "bytes": 974112,
+      "sha256": "488643599d13b17995a850629c1c218ded6df4fd3fb103532ac3d32d341a8dfe",
+      "package": {
+        "path": "Delivery/V32/V44-3DASSETS-32492.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "acbcbb6b9ad379e0642c242af6d827bfbc013db2fac7880f8f1aa53dbd2803f7",
+        "bytes": 251148,
+        "parts": [
+          {
+            "path": "Delivery/V32/V44-3DASSETS-32492.glb.gz.part000",
+            "git_blob": "0af2577959ec0cb68f78f2988f4e065886fb528b",
+            "bytes": 251148,
+            "sha256": "acbcbb6b9ad379e0642c242af6d827bfbc013db2fac7880f8f1aa53dbd2803f7",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/0af2577959ec0cb68f78f2988f4e065886fb528b"
+          }
+        ]
+      }
+    }
+  ],
+  "category": "vehicles machinery",
+  "batch": 111,
+  "vehicle_subtype": "Cars SUVs taxis",
+  "asset_id": "V44-3DASSETS-32492",
+  "asset_name": "Executive saloon",
+  "classification": "International",
+  "original_source_url": "https://3dassets.dev/assets/car-park-and-road-vehicle-fleet-executive-saloon-4895d629",
+  "original_creator": "3D Assets (provider-reported AI-assisted original)",
+  "license_evidence": "https://3dassets.dev/packs/car-park-and-road-vehicle-fleet",
+  "primary_repository_path": "Assets/International/V44-111/V44-3DASSETS-32492/car-park-and-road-vehicle-fleet-executive-saloon-4895d629.glb",
+  "repository": "muse-3d-vehicles-machinery",
+  "revision": "332efaaaa229f20b4235ab7fa200eeb75d82554d",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V44-3DASSETS-32492",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": null,
+  "source_git_blob": null,
+  "source_pack_license": "Licenses/V44-111-SOURCE-road.json",
+  "provider_original_url": "https://cdn.3dassets.dev/assets/32492/v1/model.glb",
+  "provider_ai_generated": true
+}

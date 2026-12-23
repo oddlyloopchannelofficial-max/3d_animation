@@ -1,0 +1,55 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "Large high-roof panel van — 3D Assets (provider-reported AI-assisted original); CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/\nOriginal binary: https://cdn.3dassets.dev/assets/32510/v1/model.glb\nLicense evidence: https://3dassets.dev/packs/car-park-and-road-vehicle-fleet\nLossless gzip package; attribution optional.\n",
+  "context": "International vehicle; source creator and CC0 license evidence preserved. No Indian provenance. Publisher reports AI-assisted model creation; actual original published GLB independently validated.",
+  "model_type": "GLB complete vehicle",
+  "description": "A long wheelbase high roof panel van: a tall load bay you can stand in, a sliding side door and full height rear doors. Dimensions 2.20 x 2.73 x 6.04 m (X x Y x Z). Origin centred on the footprint with the tyres resting at ground level; metre units, +Y up, +Z forward, wheel axles along X. Named pivots: steering at (0.4, 0.93, 0.72); door-front-right at (1.05, 0.7, 1.09); door-front-left at (-1.05, 0.7, 1.09); bonnet at (0, 1.08, 1.14); rear-door-right at (0.84, 1.08, -2.88); rear-door-left at (-0.84, 1.08, -2.88); wheel-front-right at (0.86, 0.36, 1.84); wheel-front-left at (-0.86, 0.36, 1.84); wheel-rear-right at (0.86, 0.36, -1.84); wheel-rear-left at (-0.86, 0.36, -1.84); slide-door at (-1.05, 1.08, -0.49). Wiper arms, suspension travel and any convertible roof mechanism are static: none is reachable with a single rigid node transform. Rigid node-transform clips door-open, door-close, bonnet-open, bonnet-close, rear-open, rear-close, slide-open, slide-close, steer, wheel-roll drive named nodes on their own pivots. No skinning and no skeleton. Original generic design: no manufacturer, model, badge, grille signature or wheel design is referenced and every number plate is blank. Realistic road palette of silver, deep blue, signal red, fleet white and graphite paint over dark rubber and plastic trim, tinted glazing, bright alloy, structural steel, grey cabin cloth and poured concrete, with emissive white, red, amber, blue and green lamp surfaces. Free 3D model for Unity, Godot, Unreal, three.js and Blender. No collision or navigation data.",
+  "file_format": "GLB",
+  "regional_reference": "https://3dassets.dev/packs/car-park-and-road-vehicle-fleet",
+  "sha256": "e3fa3528cc5eadfc2a5ce40b8403c8bedb27fdba114bcc0773462f09371552f6",
+  "files": [
+    {
+      "path": "Assets/International/V44-111/V44-3DASSETS-32510/car-park-and-road-vehicle-fleet-high-roof-van-933a819a.glb",
+      "bytes": 941340,
+      "sha256": "e3fa3528cc5eadfc2a5ce40b8403c8bedb27fdba114bcc0773462f09371552f6",
+      "package": {
+        "path": "Delivery/V32/V44-3DASSETS-32510.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "922d5b867252299644b5e03201b24cd4ced1635d4321f9a73d5302afa5bc5c9c",
+        "bytes": 239004,
+        "parts": [
+          {
+            "path": "Delivery/V32/V44-3DASSETS-32510.glb.gz.part000",
+            "git_blob": "77db28ded1dc8e43ace296362bf9f91d70add256",
+            "bytes": 239004,
+            "sha256": "922d5b867252299644b5e03201b24cd4ced1635d4321f9a73d5302afa5bc5c9c",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/77db28ded1dc8e43ace296362bf9f91d70add256"
+          }
+        ]
+      }
+    }
+  ],
+  "category": "vehicles machinery",
+  "batch": 111,
+  "vehicle_subtype": "Trucks commercial",
+  "asset_id": "V44-3DASSETS-32510",
+  "asset_name": "Large high-roof panel van",
+  "classification": "International",
+  "original_source_url": "https://3dassets.dev/assets/car-park-and-road-vehicle-fleet-high-roof-van-933a819a",
+  "original_creator": "3D Assets (provider-reported AI-assisted original)",
+  "license_evidence": "https://3dassets.dev/packs/car-park-and-road-vehicle-fleet",
+  "primary_repository_path": "Assets/International/V44-111/V44-3DASSETS-32510/car-park-and-road-vehicle-fleet-high-roof-van-933a819a.glb",
+  "repository": "muse-3d-vehicles-machinery",
+  "revision": "332efaaaa229f20b4235ab7fa200eeb75d82554d",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V44-3DASSETS-32510",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": null,
+  "source_git_blob": null,
+  "source_pack_license": "Licenses/V44-111-SOURCE-road.json",
+  "provider_original_url": "https://cdn.3dassets.dev/assets/32510/v1/model.glb",
+  "provider_ai_generated": true
+}

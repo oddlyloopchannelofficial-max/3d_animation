@@ -1,0 +1,55 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "Crew van with side windows — 3D Assets (provider-reported AI-assisted original); CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/\nOriginal binary: https://cdn.3dassets.dev/assets/32512/v1/model.glb\nLicense evidence: https://3dassets.dev/packs/car-park-and-road-vehicle-fleet\nLossless gzip package; attribution optional.\n",
+  "context": "International vehicle; source creator and CC0 license evidence preserved. No Indian provenance. Publisher reports AI-assisted model creation; actual original published GLB independently validated.",
+  "model_type": "GLB complete vehicle",
+  "description": "A crew van: a second row of seats behind the cab, a row of side windows over the load bay and a sliding side door. Dimensions 2.15 x 2.28 x 5.44 m (X x Y x Z). Origin centred on the footprint with the tyres resting at ground level; metre units, +Y up, +Z forward, wheel axles along X. Named pivots: steering at (0.4, 0.77, 0.48); door-front-right at (1.02, 0.62, 0.85); door-front-left at (-1.02, 0.62, 0.85); bonnet at (0, 0.92, 0.9); rear-door-right at (0.82, 0.92, -2.58); rear-door-left at (-0.82, 0.92, -2.58); wheel-front-right at (0.83, 0.35, 1.6); wheel-front-left at (-0.83, 0.35, 1.6); wheel-rear-right at (0.83, 0.35, -1.6); wheel-rear-left at (-0.83, 0.35, -1.6); slide-door at (-1.02, 0.92, -0.73). Wiper arms, suspension travel and any convertible roof mechanism are static: none is reachable with a single rigid node transform. Rigid node-transform clips door-open, door-close, bonnet-open, bonnet-close, rear-open, rear-close, slide-open, slide-close, steer, wheel-roll drive named nodes on their own pivots. No skinning and no skeleton. Original generic design: no manufacturer, model, badge, grille signature or wheel design is referenced and every number plate is blank. Realistic road palette of silver, deep blue, signal red, fleet white and graphite paint over dark rubber and plastic trim, tinted glazing, bright alloy, structural steel, grey cabin cloth and poured concrete, with emissive white, red, amber, blue and green lamp surfaces. Free 3D model for Unity, Godot, Unreal, three.js and Blender. No collision or navigation data.",
+  "file_format": "GLB",
+  "regional_reference": "https://3dassets.dev/packs/car-park-and-road-vehicle-fleet",
+  "sha256": "da504f1d86633614f0a1462f6c76ffcfd2ff56a2028c2eea4bfcfd73e450097a",
+  "files": [
+    {
+      "path": "Assets/International/V44-111/V44-3DASSETS-32512/car-park-and-road-vehicle-fleet-crew-van-c5794b3a.glb",
+      "bytes": 943564,
+      "sha256": "da504f1d86633614f0a1462f6c76ffcfd2ff56a2028c2eea4bfcfd73e450097a",
+      "package": {
+        "path": "Delivery/V32/V44-3DASSETS-32512.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "1496d0fdac4a5f7dd833bfea6ac27127416cade74e7ca3c6c7a07332a7399f25",
+        "bytes": 241190,
+        "parts": [
+          {
+            "path": "Delivery/V32/V44-3DASSETS-32512.glb.gz.part000",
+            "git_blob": "cbe8105dd74059986819dfab850c1dd27233f381",
+            "bytes": 241190,
+            "sha256": "1496d0fdac4a5f7dd833bfea6ac27127416cade74e7ca3c6c7a07332a7399f25",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/cbe8105dd74059986819dfab850c1dd27233f381"
+          }
+        ]
+      }
+    }
+  ],
+  "category": "vehicles machinery",
+  "batch": 111,
+  "vehicle_subtype": "Trucks commercial",
+  "asset_id": "V44-3DASSETS-32512",
+  "asset_name": "Crew van with side windows",
+  "classification": "International",
+  "original_source_url": "https://3dassets.dev/assets/car-park-and-road-vehicle-fleet-crew-van-c5794b3a",
+  "original_creator": "3D Assets (provider-reported AI-assisted original)",
+  "license_evidence": "https://3dassets.dev/packs/car-park-and-road-vehicle-fleet",
+  "primary_repository_path": "Assets/International/V44-111/V44-3DASSETS-32512/car-park-and-road-vehicle-fleet-crew-van-c5794b3a.glb",
+  "repository": "muse-3d-vehicles-machinery",
+  "revision": "332efaaaa229f20b4235ab7fa200eeb75d82554d",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V44-3DASSETS-32512",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": null,
+  "source_git_blob": null,
+  "source_pack_license": "Licenses/V44-111-SOURCE-road.json",
+  "provider_original_url": "https://cdn.3dassets.dev/assets/32512/v1/model.glb",
+  "provider_ai_generated": true
+}

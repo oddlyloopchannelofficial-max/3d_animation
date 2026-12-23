@@ -1,0 +1,55 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "Electric SUV — 3D Assets (provider-reported AI-assisted original); CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/\nOriginal binary: https://cdn.3dassets.dev/assets/32502/v1/model.glb\nLicense evidence: https://3dassets.dev/packs/car-park-and-road-vehicle-fleet\nLossless gzip package; attribution optional.\n",
+  "context": "International vehicle; source creator and CC0 license evidence preserved. No Indian provenance. Publisher reports AI-assisted model creation; actual original published GLB independently validated.",
+  "model_type": "GLB complete vehicle",
+  "description": "A battery electric sport utility with a sealed nose, flush aero wheels and a charge flap behind the front door. Dimensions 2.10 x 1.60 x 4.82 m (X x Y x Z). Origin centred on the footprint with the tyres resting at ground level; metre units, +Y up, +Z forward, wheel axles along X. Named pivots: steering at (0.4, 0.69, 0.3); door-front-right at (0.99, 0.58, 0.67); door-rear-right at (0.99, 0.58, -0.44); door-front-left at (-0.99, 0.58, 0.67); door-rear-left at (-0.99, 0.58, -0.44); bonnet at (0, 0.84, 0.72); boot at (0, 1.58, -1.66); wheel-front-right at (0.8, 0.34, 1.47); wheel-front-left at (-0.8, 0.34, 1.47); wheel-rear-right at (0.8, 0.34, -1.47); wheel-rear-left at (-0.8, 0.34, -1.47); flap at (-1, 0.58, -0.94). Wiper arms, suspension travel and any convertible roof mechanism are static: none is reachable with a single rigid node transform. Rigid node-transform clips door-open, door-close, bonnet-open, bonnet-close, boot-open, boot-close, flap-open, flap-close, steer, wheel-roll drive named nodes on their own pivots. No skinning and no skeleton. Original generic design: no manufacturer, model, badge, grille signature or wheel design is referenced and every number plate is blank. Realistic road palette of silver, deep blue, signal red, fleet white and graphite paint over dark rubber and plastic trim, tinted glazing, bright alloy, structural steel, grey cabin cloth and poured concrete, with emissive white, red, amber, blue and green lamp surfaces. Free 3D model for Unity, Godot, Unreal, three.js and Blender. No collision or navigation data.",
+  "file_format": "GLB",
+  "regional_reference": "https://3dassets.dev/packs/car-park-and-road-vehicle-fleet",
+  "sha256": "c8d2c563c8e4e61f9d367c01861a99208d3726d67991e19f55f2219ca1205575",
+  "files": [
+    {
+      "path": "Assets/International/V44-111/V44-3DASSETS-32502/car-park-and-road-vehicle-fleet-electric-suv-5b8ca4e5.glb",
+      "bytes": 977276,
+      "sha256": "c8d2c563c8e4e61f9d367c01861a99208d3726d67991e19f55f2219ca1205575",
+      "package": {
+        "path": "Delivery/V32/V44-3DASSETS-32502.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "c0fb93d54aaf0a72c2d3d57a3d338bf841d490d5d759491ae2625d1531e2b092",
+        "bytes": 251464,
+        "parts": [
+          {
+            "path": "Delivery/V32/V44-3DASSETS-32502.glb.gz.part000",
+            "git_blob": "5b09602c272c06d5abb26d2d65ca50dbf139a375",
+            "bytes": 251464,
+            "sha256": "c0fb93d54aaf0a72c2d3d57a3d338bf841d490d5d759491ae2625d1531e2b092",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/5b09602c272c06d5abb26d2d65ca50dbf139a375"
+          }
+        ]
+      }
+    }
+  ],
+  "category": "vehicles machinery",
+  "batch": 111,
+  "vehicle_subtype": "Cars SUVs taxis",
+  "asset_id": "V44-3DASSETS-32502",
+  "asset_name": "Electric SUV",
+  "classification": "International",
+  "original_source_url": "https://3dassets.dev/assets/car-park-and-road-vehicle-fleet-electric-suv-5b8ca4e5",
+  "original_creator": "3D Assets (provider-reported AI-assisted original)",
+  "license_evidence": "https://3dassets.dev/packs/car-park-and-road-vehicle-fleet",
+  "primary_repository_path": "Assets/International/V44-111/V44-3DASSETS-32502/car-park-and-road-vehicle-fleet-electric-suv-5b8ca4e5.glb",
+  "repository": "muse-3d-vehicles-machinery",
+  "revision": "332efaaaa229f20b4235ab7fa200eeb75d82554d",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V44-3DASSETS-32502",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": null,
+  "source_git_blob": null,
+  "source_pack_license": "Licenses/V44-111-SOURCE-road.json",
+  "provider_original_url": "https://cdn.3dassets.dev/assets/32502/v1/model.glb",
+  "provider_ai_generated": true
+}

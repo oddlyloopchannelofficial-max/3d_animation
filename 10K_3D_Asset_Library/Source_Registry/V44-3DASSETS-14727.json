@@ -1,0 +1,55 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "Four wheel branch line carriage — 3D Assets (provider-reported AI-assisted original); CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/\nOriginal binary: https://cdn.3dassets.dev/assets/14727/v1/model.glb\nLicense evidence: https://3dassets.dev/packs/steam-era-railway-and-rolling-stock\nLossless gzip package; attribution optional.\n",
+  "context": "International vehicle; source creator and CC0 license evidence preserved. No Indian provenance. Publisher reports AI-assisted model creation; actual original published GLB independently validated.",
+  "model_type": "GLB complete vehicle",
+  "description": "A 7.2 m four-wheel branch line carriage of an early design: three compartment doors per side, small quarterlights, a shallow arched roof, waist beading and a plain four-wheel underframe with leaf springs. Wheel flanges rest on y=0, so the rail plane sits at y=0.03; place the vehicle at y=0.47 over a matching track module. Coupler ports sit on the buffer faces at y=1.09. Bounding size 2.70 x 3.58 x 7.20 m (X x Y x Z). Metre units, +Y up, +Z forward, resting at y=0. Named pivot nodes: wheel-1-right, wheel-1-left, wheel-2-right, wheel-2-left. Rigid node-transform clips: wheel-roll. No skinning. No collision or navigation data.",
+  "file_format": "GLB",
+  "regional_reference": "https://3dassets.dev/packs/steam-era-railway-and-rolling-stock",
+  "sha256": "a9c7c9dac5535a129b2b12ede74b804ce565a740d26f0af11fc08443cfebf50c",
+  "files": [
+    {
+      "path": "Assets/International/V44-111/V44-3DASSETS-14727/steam-era-railway-and-rolling-stock-four-wheel-branch--08917d65.glb",
+      "bytes": 131916,
+      "sha256": "a9c7c9dac5535a129b2b12ede74b804ce565a740d26f0af11fc08443cfebf50c",
+      "package": {
+        "path": "Delivery/V32/V44-3DASSETS-14727.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "4f02ab534cc873d25355d5eb00ef5965b27efff4e6f0abf65a794ed1273c390a",
+        "bytes": 22103,
+        "parts": [
+          {
+            "path": "Delivery/V32/V44-3DASSETS-14727.glb.gz.part000",
+            "git_blob": "f5d280205258cf9c0291438908c4f1771283f506",
+            "bytes": 22103,
+            "sha256": "4f02ab534cc873d25355d5eb00ef5965b27efff4e6f0abf65a794ed1273c390a",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/f5d280205258cf9c0291438908c4f1771283f506"
+          }
+        ]
+      }
+    }
+  ],
+  "category": "vehicles machinery",
+  "batch": 111,
+  "vehicle_subtype": "Trains railway",
+  "asset_id": "V44-3DASSETS-14727",
+  "asset_name": "Four wheel branch line carriage",
+  "classification": "International",
+  "original_source_url": "https://3dassets.dev/assets/steam-era-railway-and-rolling-stock-four-wheel-branch--08917d65",
+  "original_creator": "3D Assets (provider-reported AI-assisted original)",
+  "license_evidence": "https://3dassets.dev/packs/steam-era-railway-and-rolling-stock",
+  "primary_repository_path": "Assets/International/V44-111/V44-3DASSETS-14727/steam-era-railway-and-rolling-stock-four-wheel-branch--08917d65.glb",
+  "repository": "muse-3d-vehicles-machinery",
+  "revision": "332efaaaa229f20b4235ab7fa200eeb75d82554d",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V44-3DASSETS-14727",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": null,
+  "source_git_blob": null,
+  "source_pack_license": "Licenses/V44-111-SOURCE-steam.json",
+  "provider_original_url": "https://cdn.3dassets.dev/assets/14727/v1/model.glb",
+  "provider_ai_generated": true
+}

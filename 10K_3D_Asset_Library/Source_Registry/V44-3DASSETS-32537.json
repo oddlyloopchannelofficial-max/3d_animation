@@ -1,0 +1,55 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "Refuse collection truck — 3D Assets (provider-reported AI-assisted original); CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/\nOriginal binary: https://cdn.3dassets.dev/assets/32537/v1/model.glb\nLicense evidence: https://3dassets.dev/packs/car-park-and-road-vehicle-fleet\nLossless gzip package; attribution optional.\n",
+  "context": "International vehicle; source creator and CC0 license evidence preserved. No Indian provenance. Publisher reports AI-assisted model creation; actual original published GLB independently validated.",
+  "model_type": "GLB complete vehicle",
+  "description": "A refuse collection truck with a compaction body, a rear hopper and a bin lift arm that swings a wheeled bin up over the loading edge. Dimensions 2.79 x 3.86 x 9.27 m (X x Y x Z). Origin centred on the footprint with the tyres resting at ground level; metre units, +Y up, +Z forward, wheel axles along X. Named pivots: door-front-right at (1.27, 1.45, 4.28); door-front-left at (-1.27, 1.45, 4.28); steering at (0.53, 2.02, 3.88); wheel-front-right at (1.07, 0.45, 3.05); wheel-rear-right at (1.07, 0.45, -1.9); wheel-rear-right-inner at (0.74, 0.45, -1.9); wheel-front-left at (-1.07, 0.45, 3.05); wheel-rear-left at (-1.07, 0.45, -1.9); wheel-rear-left-inner at (-0.74, 0.45, -1.9); bin-arm at (0, 2.52, -3.94). Suspension travel and the wiper linkage are static: neither is reachable with a single rigid node transform. Rigid node-transform clips door-open, door-close, arm-open, arm-close, steer, wheel-roll drive named nodes on their own pivots. No skinning and no skeleton. Original generic design: no manufacturer, model, badge, grille signature or wheel design is referenced and every number plate is blank. Realistic road palette of silver, deep blue, signal red, fleet white and graphite paint over dark rubber and plastic trim, tinted glazing, bright alloy, structural steel, grey cabin cloth and poured concrete, with emissive white, red, amber, blue and green lamp surfaces. Free 3D model for Unity, Godot, Unreal, three.js and Blender. No collision or navigation data.",
+  "file_format": "GLB",
+  "regional_reference": "https://3dassets.dev/packs/car-park-and-road-vehicle-fleet",
+  "sha256": "43ebcb23e702eba4876caac1e5ac2750c7532ab4a2e1c125b2c6b50e439cfc87",
+  "files": [
+    {
+      "path": "Assets/International/V44-111/V44-3DASSETS-32537/car-park-and-road-vehicle-fleet-refuse-truck-fd149173.glb",
+      "bytes": 1212880,
+      "sha256": "43ebcb23e702eba4876caac1e5ac2750c7532ab4a2e1c125b2c6b50e439cfc87",
+      "package": {
+        "path": "Delivery/V32/V44-3DASSETS-32537.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "795790a84a62d3edcfd693b2a4bb1a6febf426b5861e6e2a901683870755838d",
+        "bytes": 319659,
+        "parts": [
+          {
+            "path": "Delivery/V32/V44-3DASSETS-32537.glb.gz.part000",
+            "git_blob": "62bb2b37b0ae47c008a0a28f6849d33740b10eb7",
+            "bytes": 319659,
+            "sha256": "795790a84a62d3edcfd693b2a4bb1a6febf426b5861e6e2a901683870755838d",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/62bb2b37b0ae47c008a0a28f6849d33740b10eb7"
+          }
+        ]
+      }
+    }
+  ],
+  "category": "vehicles machinery",
+  "batch": 111,
+  "vehicle_subtype": "Trucks commercial",
+  "asset_id": "V44-3DASSETS-32537",
+  "asset_name": "Refuse collection truck",
+  "classification": "International",
+  "original_source_url": "https://3dassets.dev/assets/car-park-and-road-vehicle-fleet-refuse-truck-fd149173",
+  "original_creator": "3D Assets (provider-reported AI-assisted original)",
+  "license_evidence": "https://3dassets.dev/packs/car-park-and-road-vehicle-fleet",
+  "primary_repository_path": "Assets/International/V44-111/V44-3DASSETS-32537/car-park-and-road-vehicle-fleet-refuse-truck-fd149173.glb",
+  "repository": "muse-3d-vehicles-machinery",
+  "revision": "332efaaaa229f20b4235ab7fa200eeb75d82554d",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V44-3DASSETS-32537",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": null,
+  "source_git_blob": null,
+  "source_pack_license": "Licenses/V44-111-SOURCE-road.json",
+  "provider_original_url": "https://cdn.3dassets.dev/assets/32537/v1/model.glb",
+  "provider_ai_generated": true
+}

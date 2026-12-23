@@ -1,0 +1,55 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "Bogie locomotive tender — 3D Assets (provider-reported AI-assisted original); CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/\nOriginal binary: https://cdn.3dassets.dev/assets/14720/v1/model.glb\nLicense evidence: https://3dassets.dev/packs/steam-era-railway-and-rolling-stock\nLossless gzip package; attribution optional.\n",
+  "context": "International vehicle; source creator and CC0 license evidence preserved. No Indian provenance. Publisher reports AI-assisted model creation; actual original published GLB independently validated.",
+  "model_type": "GLB complete vehicle",
+  "description": "An 8.8 m bogie locomotive tender on two four-wheel bogies: deep water tank, tall coping sides, a coal space with a heaped load, rear ladder and steps. Suits the express pacific and the 4-6-0. Wheel flanges rest on y=0, so the rail plane sits at y=0.03; place the vehicle at y=0.47 over a matching track module. Coupler ports sit on the buffer faces at y=1.09. Bounding size 2.76 x 3.63 x 8.80 m (X x Y x Z). Metre units, +Y up, +Z forward, resting at y=0. Named pivot nodes: bogie-front-wheel-1-right, bogie-front-wheel-1-left, bogie-front-wheel-2-right, bogie-front-wheel-2-left, bogie-rear-wheel-1-right, bogie-rear-wheel-1-left, bogie-rear-wheel-2-right, bogie-rear-wheel-2-left. Rigid node-transform clips: wheel-roll. No skinning. No collision or navigation data.",
+  "file_format": "GLB",
+  "regional_reference": "https://3dassets.dev/packs/steam-era-railway-and-rolling-stock",
+  "sha256": "9723235b89668ad890bb011f7ec17397060107028ab07bca334a6b8713bcfc33",
+  "files": [
+    {
+      "path": "Assets/International/V44-111/V44-3DASSETS-14720/steam-era-railway-and-rolling-stock-bogie-tender-e8ef03f1.glb",
+      "bytes": 139408,
+      "sha256": "9723235b89668ad890bb011f7ec17397060107028ab07bca334a6b8713bcfc33",
+      "package": {
+        "path": "Delivery/V32/V44-3DASSETS-14720.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "15a917b55d69127ea517b4bdb40e80ec59b7e70edce8fbacdd117fb19df0c50f",
+        "bytes": 22570,
+        "parts": [
+          {
+            "path": "Delivery/V32/V44-3DASSETS-14720.glb.gz.part000",
+            "git_blob": "df4a9c32818255b96678419e7a9a19bcef8c6abf",
+            "bytes": 22570,
+            "sha256": "15a917b55d69127ea517b4bdb40e80ec59b7e70edce8fbacdd117fb19df0c50f",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/df4a9c32818255b96678419e7a9a19bcef8c6abf"
+          }
+        ]
+      }
+    }
+  ],
+  "category": "vehicles machinery",
+  "batch": 111,
+  "vehicle_subtype": "Trains railway",
+  "asset_id": "V44-3DASSETS-14720",
+  "asset_name": "Bogie locomotive tender",
+  "classification": "International",
+  "original_source_url": "https://3dassets.dev/assets/steam-era-railway-and-rolling-stock-bogie-tender-e8ef03f1",
+  "original_creator": "3D Assets (provider-reported AI-assisted original)",
+  "license_evidence": "https://3dassets.dev/packs/steam-era-railway-and-rolling-stock",
+  "primary_repository_path": "Assets/International/V44-111/V44-3DASSETS-14720/steam-era-railway-and-rolling-stock-bogie-tender-e8ef03f1.glb",
+  "repository": "muse-3d-vehicles-machinery",
+  "revision": "332efaaaa229f20b4235ab7fa200eeb75d82554d",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V44-3DASSETS-14720",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": null,
+  "source_git_blob": null,
+  "source_pack_license": "Licenses/V44-111-SOURCE-steam.json",
+  "provider_original_url": "https://cdn.3dassets.dev/assets/14720/v1/model.glb",
+  "provider_ai_generated": true
+}

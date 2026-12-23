@@ -1,0 +1,55 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "Steam express locomotive 4-6-2 — 3D Assets (provider-reported AI-assisted original); CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/\nOriginal binary: https://cdn.3dassets.dev/assets/14718/v1/model.glb\nLicense evidence: https://3dassets.dev/packs/steam-era-railway-and-rolling-stock\nLossless gzip package; attribution optional.\n",
+  "context": "International vehicle; source creator and CC0 license evidence preserved. No Indian provenance. Publisher reports AI-assisted model creation; actual original published GLB independently validated.",
+  "model_type": "GLB complete vehicle",
+  "description": "A 13.8 m 4-6-2 express passenger locomotive: leading bogie, three coupled axles on 2.04 m wheels, a trailing truck under a wide firebox, high running plate, short chimney and smoke deflectors either side of the smokebox. Outside cylinders drive the middle axle through a full outside motion. Wheel flanges rest on y=0, so the rail plane sits at y=0.03; place the vehicle at y=0.47 over a matching track module. Coupler ports sit on the buffer faces at y=1.09. Bounding size 2.86 x 4.06 x 13.80 m (X x Y x Z). Metre units, +Y up, +Z forward, resting at y=0. Named pivot nodes: wheel-driver-1-right, wheel-driver-1-left, wheel-driver-2-right, wheel-driver-2-left, wheel-driver-3-right, wheel-driver-3-left, wheel-bogie-1-right, wheel-bogie-1-left, wheel-bogie-2-right, wheel-bogie-2-left and 6 more. Rigid node-transform clips: wheel-roll. No skinning. No collision or navigation data.",
+  "file_format": "GLB",
+  "regional_reference": "https://3dassets.dev/packs/steam-era-railway-and-rolling-stock",
+  "sha256": "c5fae954b6f9b89a3746314b060450b949ced110427d738808d32f6980e47796",
+  "files": [
+    {
+      "path": "Assets/International/V44-111/V44-3DASSETS-14718/steam-era-railway-and-rolling-stock-express-pacific-4--e04974dc.glb",
+      "bytes": 339272,
+      "sha256": "c5fae954b6f9b89a3746314b060450b949ced110427d738808d32f6980e47796",
+      "package": {
+        "path": "Delivery/V32/V44-3DASSETS-14718.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "9a7c414689e9036717c8dd2ec3c01fc7765a2ee0a133248fce02a8de1dbf65e6",
+        "bytes": 59012,
+        "parts": [
+          {
+            "path": "Delivery/V32/V44-3DASSETS-14718.glb.gz.part000",
+            "git_blob": "01847bf3116d0b0911d601728ca38690f7a1d121",
+            "bytes": 59012,
+            "sha256": "9a7c414689e9036717c8dd2ec3c01fc7765a2ee0a133248fce02a8de1dbf65e6",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/01847bf3116d0b0911d601728ca38690f7a1d121"
+          }
+        ]
+      }
+    }
+  ],
+  "category": "vehicles machinery",
+  "batch": 111,
+  "vehicle_subtype": "Trains railway",
+  "asset_id": "V44-3DASSETS-14718",
+  "asset_name": "Steam express locomotive 4-6-2",
+  "classification": "International",
+  "original_source_url": "https://3dassets.dev/assets/steam-era-railway-and-rolling-stock-express-pacific-4--e04974dc",
+  "original_creator": "3D Assets (provider-reported AI-assisted original)",
+  "license_evidence": "https://3dassets.dev/packs/steam-era-railway-and-rolling-stock",
+  "primary_repository_path": "Assets/International/V44-111/V44-3DASSETS-14718/steam-era-railway-and-rolling-stock-express-pacific-4--e04974dc.glb",
+  "repository": "muse-3d-vehicles-machinery",
+  "revision": "332efaaaa229f20b4235ab7fa200eeb75d82554d",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V44-3DASSETS-14718",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": null,
+  "source_git_blob": null,
+  "source_pack_license": "Licenses/V44-111-SOURCE-steam.json",
+  "provider_original_url": "https://cdn.3dassets.dev/assets/14718/v1/model.glb",
+  "provider_ai_generated": true
+}

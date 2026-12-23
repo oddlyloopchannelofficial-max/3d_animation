@@ -1,0 +1,55 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "Vertical boiler industrial locomotive — 3D Assets (provider-reported AI-assisted original); CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/\nOriginal binary: https://cdn.3dassets.dev/assets/14719/v1/model.glb\nLicense evidence: https://3dassets.dev/packs/steam-era-railway-and-rolling-stock\nLossless gzip package; attribution optional.\n",
+  "context": "International vehicle; source creator and CC0 license evidence preserved. No Indian provenance. Publisher reports AI-assisted model creation; actual original published GLB independently validated.",
+  "model_type": "GLB complete vehicle",
+  "description": "A 3.9 m standard gauge industrial locomotive of the vertical-boiler type: a lagged vertical boiler with a tall chimney, two vertical cylinders driving a crankshaft through an exposed flywheel, an open canopy on four corner posts and coupling rods between the axles. Wheel flanges rest on y=0, so the rail plane sits at y=0.03; place the vehicle at y=0.47 over a matching track module. Coupler ports sit on the buffer faces at y=1.09. Bounding size 2.14 x 2.96 x 3.90 m (X x Y x Z). Metre units, +Y up, +Z forward, resting at y=0. Named pivot nodes: wheel-driver-1-right, wheel-driver-1-left, wheel-driver-2-right, wheel-driver-2-left, coupling-rod-right, coupling-rod-left. Rigid node-transform clips: wheel-roll. No skinning. No collision or navigation data.",
+  "file_format": "GLB",
+  "regional_reference": "https://3dassets.dev/packs/steam-era-railway-and-rolling-stock",
+  "sha256": "57555d7982898982fb96ab689c096194125b8ce871992e69e4eee696081be309",
+  "files": [
+    {
+      "path": "Assets/International/V44-111/V44-3DASSETS-14719/steam-era-railway-and-rolling-stock-vertical-boiler-in-a7556426.glb",
+      "bytes": 174164,
+      "sha256": "57555d7982898982fb96ab689c096194125b8ce871992e69e4eee696081be309",
+      "package": {
+        "path": "Delivery/V32/V44-3DASSETS-14719.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "08bd25c5a87bb617dfbedd67c8f9a168b410dc5171227eb8479b2a108ffb6dad",
+        "bytes": 30805,
+        "parts": [
+          {
+            "path": "Delivery/V32/V44-3DASSETS-14719.glb.gz.part000",
+            "git_blob": "fe91a37108326e0526e76c5739a90c9c2b596cea",
+            "bytes": 30805,
+            "sha256": "08bd25c5a87bb617dfbedd67c8f9a168b410dc5171227eb8479b2a108ffb6dad",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/fe91a37108326e0526e76c5739a90c9c2b596cea"
+          }
+        ]
+      }
+    }
+  ],
+  "category": "vehicles machinery",
+  "batch": 111,
+  "vehicle_subtype": "Trains railway",
+  "asset_id": "V44-3DASSETS-14719",
+  "asset_name": "Vertical boiler industrial locomotive",
+  "classification": "International",
+  "original_source_url": "https://3dassets.dev/assets/steam-era-railway-and-rolling-stock-vertical-boiler-in-a7556426",
+  "original_creator": "3D Assets (provider-reported AI-assisted original)",
+  "license_evidence": "https://3dassets.dev/packs/steam-era-railway-and-rolling-stock",
+  "primary_repository_path": "Assets/International/V44-111/V44-3DASSETS-14719/steam-era-railway-and-rolling-stock-vertical-boiler-in-a7556426.glb",
+  "repository": "muse-3d-vehicles-machinery",
+  "revision": "332efaaaa229f20b4235ab7fa200eeb75d82554d",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V44-3DASSETS-14719",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": null,
+  "source_git_blob": null,
+  "source_pack_license": "Licenses/V44-111-SOURCE-steam.json",
+  "provider_original_url": "https://cdn.3dassets.dev/assets/14719/v1/model.glb",
+  "provider_ai_generated": true
+}

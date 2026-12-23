@@ -1,0 +1,55 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "Convertible with the roof up — 3D Assets (provider-reported AI-assisted original); CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/\nOriginal binary: https://cdn.3dassets.dev/assets/32491/v1/model.glb\nLicense evidence: https://3dassets.dev/packs/car-park-and-road-vehicle-fleet\nLossless gzip package; attribution optional.\n",
+  "context": "International vehicle; source creator and CC0 license evidence preserved. No Indian provenance. Publisher reports AI-assisted model creation; actual original published GLB independently validated.",
+  "model_type": "GLB complete vehicle",
+  "description": "A four seat convertible with the fabric roof raised: a two door body, short cabin and a deep boot for the stowed hood. Dimensions 1.99 x 1.34 x 4.46 m (X x Y x Z). Origin centred on the footprint with the tyres resting at ground level; metre units, +Y up, +Z forward, wheel axles along X. Named pivots: steering at (0.38, 0.61, 0.24); door-front-right at (0.94, 0.51, 0.61); door-front-left at (-0.94, 0.51, 0.61); bonnet at (0, 0.76, 0.66); boot at (0, 0.76, -0.82); wheel-front-right at (0.76, 0.32, 1.33); wheel-front-left at (-0.76, 0.32, 1.33); wheel-rear-right at (0.76, 0.32, -1.33); wheel-rear-left at (-0.76, 0.32, -1.33). Wiper arms, suspension travel and any convertible roof mechanism are static: none is reachable with a single rigid node transform. Rigid node-transform clips door-open, door-close, bonnet-open, bonnet-close, boot-open, boot-close, steer, wheel-roll drive named nodes on their own pivots. No skinning and no skeleton. Original generic design: no manufacturer, model, badge, grille signature or wheel design is referenced and every number plate is blank. Realistic road palette of silver, deep blue, signal red, fleet white and graphite paint over dark rubber and plastic trim, tinted glazing, bright alloy, structural steel, grey cabin cloth and poured concrete, with emissive white, red, amber, blue and green lamp surfaces. Free 3D model for Unity, Godot, Unreal, three.js and Blender. No collision or navigation data.",
+  "file_format": "GLB",
+  "regional_reference": "https://3dassets.dev/packs/car-park-and-road-vehicle-fleet",
+  "sha256": "d4d7e6b0a3d60790ad1cf9101ba1a5b8f1c5e9d5210a901c0c4d31d84604ca9a",
+  "files": [
+    {
+      "path": "Assets/International/V44-111/V44-3DASSETS-32491/car-park-and-road-vehicle-fleet-convertible-c109cc89.glb",
+      "bytes": 999160,
+      "sha256": "d4d7e6b0a3d60790ad1cf9101ba1a5b8f1c5e9d5210a901c0c4d31d84604ca9a",
+      "package": {
+        "path": "Delivery/V32/V44-3DASSETS-32491.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "3457e223cfc88ae1971ba22bbf70e77c268b515bbe6ca183799fb122736fdf2a",
+        "bytes": 256022,
+        "parts": [
+          {
+            "path": "Delivery/V32/V44-3DASSETS-32491.glb.gz.part000",
+            "git_blob": "9a608b8158a79c2a33a7f3f299c5756fb2fabdc1",
+            "bytes": 256022,
+            "sha256": "3457e223cfc88ae1971ba22bbf70e77c268b515bbe6ca183799fb122736fdf2a",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/9a608b8158a79c2a33a7f3f299c5756fb2fabdc1"
+          }
+        ]
+      }
+    }
+  ],
+  "category": "vehicles machinery",
+  "batch": 111,
+  "vehicle_subtype": "Cars SUVs taxis",
+  "asset_id": "V44-3DASSETS-32491",
+  "asset_name": "Convertible with the roof up",
+  "classification": "International",
+  "original_source_url": "https://3dassets.dev/assets/car-park-and-road-vehicle-fleet-convertible-c109cc89",
+  "original_creator": "3D Assets (provider-reported AI-assisted original)",
+  "license_evidence": "https://3dassets.dev/packs/car-park-and-road-vehicle-fleet",
+  "primary_repository_path": "Assets/International/V44-111/V44-3DASSETS-32491/car-park-and-road-vehicle-fleet-convertible-c109cc89.glb",
+  "repository": "muse-3d-vehicles-machinery",
+  "revision": "332efaaaa229f20b4235ab7fa200eeb75d82554d",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V44-3DASSETS-32491",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": null,
+  "source_git_blob": null,
+  "source_pack_license": "Licenses/V44-111-SOURCE-road.json",
+  "provider_original_url": "https://cdn.3dassets.dev/assets/32491/v1/model.glb",
+  "provider_ai_generated": true
+}

@@ -1,0 +1,55 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "Dropside flatbed van — 3D Assets (provider-reported AI-assisted original); CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/\nOriginal binary: https://cdn.3dassets.dev/assets/32541/v1/model.glb\nLicense evidence: https://3dassets.dev/packs/car-park-and-road-vehicle-fleet\nLossless gzip package; attribution optional.\n",
+  "context": "International vehicle; source creator and CC0 license evidence preserved. No Indian provenance. Publisher reports AI-assisted model creation; actual original published GLB independently validated.",
+  "model_type": "GLB complete vehicle",
+  "description": "A dropside flat bed on a van chassis cab: a timber deck on steel bearers with hinged aluminium sides and a full height headboard. Dimensions 2.47 x 2.05 x 6.24 m (X x Y x Z). Origin centred on the footprint with the tyres resting at ground level; metre units, +Y up, +Z forward, wheel axles along X. Named pivots: door-front-right at (1.1, 1.17, 2.98); door-front-left at (-1.1, 1.17, 2.98); steering at (0.45, 1.56, 2.58); wheel-front-right at (0.89, 0.35, 2.05); wheel-rear-right at (0.89, 0.35, -1.3); wheel-front-left at (-0.89, 0.35, 2.05); wheel-rear-left at (-0.89, 0.35, -1.3). The drop sides are modelled latched and do not hinge: each side is a single leaf with no hinge line modelled behind it. Rigid node-transform clips open, close, steer, wheel-roll drive named nodes on their own pivots. No skinning and no skeleton. Original generic design: no manufacturer, model, badge, grille signature or wheel design is referenced and every number plate is blank. Realistic road palette of silver, deep blue, signal red, fleet white and graphite paint over dark rubber and plastic trim, tinted glazing, bright alloy, structural steel, grey cabin cloth and poured concrete, with emissive white, red, amber, blue and green lamp surfaces. Free 3D model for Unity, Godot, Unreal, three.js and Blender. No collision or navigation data.",
+  "file_format": "GLB",
+  "regional_reference": "https://3dassets.dev/packs/car-park-and-road-vehicle-fleet",
+  "sha256": "c84e0b70738a7ef7ce287c86f7ca4e347d10a1fb68837b61f6ccc2cfec7a6577",
+  "files": [
+    {
+      "path": "Assets/International/V44-111/V44-3DASSETS-32541/car-park-and-road-vehicle-fleet-dropside-flatbed-van-978c424f.glb",
+      "bytes": 754252,
+      "sha256": "c84e0b70738a7ef7ce287c86f7ca4e347d10a1fb68837b61f6ccc2cfec7a6577",
+      "package": {
+        "path": "Delivery/V32/V44-3DASSETS-32541.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "f38d7d9d6701ef77025d1fa21bfb79aa6a409af329d408d1baada0cf02198f21",
+        "bytes": 185244,
+        "parts": [
+          {
+            "path": "Delivery/V32/V44-3DASSETS-32541.glb.gz.part000",
+            "git_blob": "e47bcf1be6cf54561507b679a299e0d2dbc1cd17",
+            "bytes": 185244,
+            "sha256": "f38d7d9d6701ef77025d1fa21bfb79aa6a409af329d408d1baada0cf02198f21",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/e47bcf1be6cf54561507b679a299e0d2dbc1cd17"
+          }
+        ]
+      }
+    }
+  ],
+  "category": "vehicles machinery",
+  "batch": 111,
+  "vehicle_subtype": "Trucks commercial",
+  "asset_id": "V44-3DASSETS-32541",
+  "asset_name": "Dropside flatbed van",
+  "classification": "International",
+  "original_source_url": "https://3dassets.dev/assets/car-park-and-road-vehicle-fleet-dropside-flatbed-van-978c424f",
+  "original_creator": "3D Assets (provider-reported AI-assisted original)",
+  "license_evidence": "https://3dassets.dev/packs/car-park-and-road-vehicle-fleet",
+  "primary_repository_path": "Assets/International/V44-111/V44-3DASSETS-32541/car-park-and-road-vehicle-fleet-dropside-flatbed-van-978c424f.glb",
+  "repository": "muse-3d-vehicles-machinery",
+  "revision": "332efaaaa229f20b4235ab7fa200eeb75d82554d",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V44-3DASSETS-32541",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": null,
+  "source_git_blob": null,
+  "source_pack_license": "Licenses/V44-111-SOURCE-road.json",
+  "provider_original_url": "https://cdn.3dassets.dev/assets/32541/v1/model.glb",
+  "provider_ai_generated": true
+}
