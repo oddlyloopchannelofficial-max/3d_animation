@@ -1,0 +1,55 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "Towable dust suppression bowser — 3D Assets (provider-reported AI-assisted original); CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/\nOriginal binary: https://cdn.3dassets.dev/assets/35694/v1/model.glb\nLicense evidence: https://3dassets.dev/packs/demolition-and-site-clearance\nLossless gzip package; attribution optional.\n",
+  "context": "International vehicle; source creator and CC0 license evidence preserved. No Indian provenance. Publisher reports AI-assisted model creation; actual original published GLB independently validated.",
+  "model_type": "GLB complete vehicle",
+  "description": "Site water bowser 3 m long on a two wheel chassis: a blue tank with steel bands, a filler hatch and a walkway, a pump set in a charcoal cabinet, a damping down hose on a reel that turns, a spray lance in its holster and red warning plates. Free 3D model for demolition, site clearance and construction game scenes in Unity, Godot, Unreal, three.js and Blender. Overall 1.81 by 2.13 by 3.27 m (X by Y by Z). Metre units, +Y up, the working face toward +Z, resting on y=0 with the origin on the footprint. Rigid node-transform clips: spin and wheel-roll. No skinning. The pump, the filter bowl and the lance are modelled solid, the cabinet does not open and the hose is modelled as a solid coil that travels with the reel; the reel and the road wheels turn. No plant manufacturer name or plate text appears anywhere. No plant manufacturer, demolition contractor or equipment brand name, badge or artwork anywhere: every livery is invented and every sign face and plate is blank.",
+  "file_format": "GLB",
+  "regional_reference": "https://3dassets.dev/packs/demolition-and-site-clearance",
+  "sha256": "ea68402e94d998a13c7c0676b0021988d20f28685e6bb2433bfc1b700a8d9d91",
+  "files": [
+    {
+      "path": "Assets/International/V44-112/V44-3DASSETS-35694/demolition-and-site-clearance-demolition-and-site-clea-d761498c.glb",
+      "bytes": 63988,
+      "sha256": "ea68402e94d998a13c7c0676b0021988d20f28685e6bb2433bfc1b700a8d9d91",
+      "package": {
+        "path": "Delivery/V32/V44-3DASSETS-35694.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "a3b4edf55fe6cb5b1c782df992d1f78b2884f1c708b8974288d4ac64e78b52d2",
+        "bytes": 15343,
+        "parts": [
+          {
+            "path": "Delivery/V32/V44-3DASSETS-35694.glb.gz.part000",
+            "git_blob": "3372c4ad484aae6f153bb222daac0d31fd20c176",
+            "bytes": 15343,
+            "sha256": "a3b4edf55fe6cb5b1c782df992d1f78b2884f1c708b8974288d4ac64e78b52d2",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/3372c4ad484aae6f153bb222daac0d31fd20c176"
+          }
+        ]
+      }
+    }
+  ],
+  "category": "vehicles machinery",
+  "batch": 112,
+  "vehicle_subtype": "Construction machinery",
+  "asset_id": "V44-3DASSETS-35694",
+  "asset_name": "Towable dust suppression bowser",
+  "classification": "International",
+  "original_source_url": "https://3dassets.dev/assets/demolition-and-site-clearance-demolition-and-site-clea-d761498c",
+  "original_creator": "3D Assets (provider-reported AI-assisted original)",
+  "license_evidence": "https://3dassets.dev/packs/demolition-and-site-clearance",
+  "primary_repository_path": "Assets/International/V44-112/V44-3DASSETS-35694/demolition-and-site-clearance-demolition-and-site-clea-d761498c.glb",
+  "repository": "muse-3d-vehicles-machinery",
+  "revision": "c04feeb3373557062185f963e9efc72b8dfcb027",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V44-3DASSETS-35694",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": null,
+  "source_git_blob": null,
+  "source_pack_license": "Licenses/V44-112-SOURCE-demolition-and-site-clearance.json",
+  "provider_original_url": "https://cdn.3dassets.dev/assets/35694/v1/model.glb",
+  "provider_ai_generated": true
+}

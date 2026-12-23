@@ -1,0 +1,55 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "Tipping Trailer — 3D Assets (provider-reported AI-assisted original); CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/\nOriginal binary: https://cdn.3dassets.dev/assets/29119/v1/model.glb\nLicense evidence: https://3dassets.dev/packs/pixel-modern-farm\nLossless gzip package; attribution optional.\n",
+  "context": "International vehicle; source creator and CC0 license evidence preserved. No Indian provenance. Publisher reports AI-assisted model creation; actual original published GLB independently validated.",
+  "model_type": "GLB complete vehicle",
+  "description": "Grain tipping trailer on four wheels, with a body that lifts on its rear pivot to tip a load out. Dimensions 2.77 × 2.43 × 7.08 m (X × Y × Z). Footprint centred origin resting at ground level. Metres, +Y up, +Z front. Named pivot nodes: tip at 0.00, 1.08, -2.50; wheel-fl at -1.20, 0.50, -0.50; wheel-fr at 1.20, 0.50, -0.50; wheel-rl at -1.20, 0.50, 0.85; wheel-rr at 1.20, 0.50, 0.85. 2.52 m wide and 6.2 m long. The body is an animated node that tips about the rear cross member, and the four wheels roll. The tailgate is fixed to the body and no grain is simulated. Rigid node-transform clips: open, close and roll. No skinning. Pixel Modern family palette (warm white, light oak, soil brown, charcoal, slate blue, sage, coral, mustard and a screen cyan) with 32 px nearest filtered maps on every surface. Free 3D model for a modern farming game: pixel art 3D built low poly, CC0 and ready for Unity, Godot, Unreal, three.js and Blender. Original design with blank painted panels; no brands, logos or copied artwork.",
+  "file_format": "GLB",
+  "regional_reference": "https://3dassets.dev/packs/pixel-modern-farm",
+  "sha256": "a317eb28e9325ee8073778a943d699c7a006352f9db19ca1de6442d1a73f61a0",
+  "files": [
+    {
+      "path": "Assets/International/V44-112/V44-3DASSETS-29119/pixel-modern-farm-tipping-trailer-64c54afe.glb",
+      "bytes": 36124,
+      "sha256": "a317eb28e9325ee8073778a943d699c7a006352f9db19ca1de6442d1a73f61a0",
+      "package": {
+        "path": "Delivery/V32/V44-3DASSETS-29119.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "e48d283f3895d9395235305b7fcfad75e50efcc65ceef81854f6064e2eaf94f0",
+        "bytes": 6435,
+        "parts": [
+          {
+            "path": "Delivery/V32/V44-3DASSETS-29119.glb.gz.part000",
+            "git_blob": "733780e588029aad729a4d2e2f26cbfad2c867ac",
+            "bytes": 6435,
+            "sha256": "e48d283f3895d9395235305b7fcfad75e50efcc65ceef81854f6064e2eaf94f0",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/733780e588029aad729a4d2e2f26cbfad2c867ac"
+          }
+        ]
+      }
+    }
+  ],
+  "category": "vehicles machinery",
+  "batch": 112,
+  "vehicle_subtype": "Agricultural vehicles",
+  "asset_id": "V44-3DASSETS-29119",
+  "asset_name": "Tipping Trailer",
+  "classification": "International",
+  "original_source_url": "https://3dassets.dev/assets/pixel-modern-farm-tipping-trailer-64c54afe",
+  "original_creator": "3D Assets (provider-reported AI-assisted original)",
+  "license_evidence": "https://3dassets.dev/packs/pixel-modern-farm",
+  "primary_repository_path": "Assets/International/V44-112/V44-3DASSETS-29119/pixel-modern-farm-tipping-trailer-64c54afe.glb",
+  "repository": "muse-3d-vehicles-machinery",
+  "revision": "c04feeb3373557062185f963e9efc72b8dfcb027",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V44-3DASSETS-29119",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": null,
+  "source_git_blob": null,
+  "source_pack_license": "Licenses/V44-112-SOURCE-pixel-modern-farm.json",
+  "provider_original_url": "https://cdn.3dassets.dev/assets/29119/v1/model.glb",
+  "provider_ai_generated": true
+}

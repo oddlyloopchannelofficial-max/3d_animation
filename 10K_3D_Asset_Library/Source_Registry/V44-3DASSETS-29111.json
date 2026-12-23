@@ -1,0 +1,55 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "Combine Harvester — 3D Assets (provider-reported AI-assisted original); CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/\nOriginal binary: https://cdn.3dassets.dev/assets/29111/v1/model.glb\nLicense evidence: https://3dassets.dev/packs/pixel-modern-farm\nLossless gzip package; attribution optional.\n",
+  "context": "International vehicle; source creator and CC0 license evidence preserved. No Indian provenance. Publisher reports AI-assisted model creation; actual original published GLB independently validated.",
+  "model_type": "GLB complete vehicle",
+  "description": "Combine harvester with a wide cutting header, a reel that turns and an unloading auger. Dimensions 4.06 × 4.06 × 7.55 m (X × Y × Z). Footprint centred origin resting at ground level. Metres, +Y up, +Z front. Named pivot nodes: reel at 0.00, 1.50, 3.20; door-l at -1.07, 0.00, 1.72; wheel-l at -1.10, 0.95, -0.40; wheel-r at 1.10, 0.95, -0.40; wheel-bl at -0.85, 0.50, -3.10; wheel-br at 0.85, 0.50, -3.10. 3.9 m across the header, 9.1 m long and 4.06 m to the cab roof. The reel spins, the four wheels roll and the cab door opens. The auger, header knife and grain tank do not move. Rigid node-transform clips: open, close, spin and roll. No skinning. Pixel Modern family palette (warm white, light oak, soil brown, charcoal, slate blue, sage, coral, mustard and a screen cyan) with 32 px nearest filtered maps on every surface. Free 3D model for a modern farming game: pixel art 3D built low poly, CC0 and ready for Unity, Godot, Unreal, three.js and Blender. Original design with blank painted panels; no brands, logos or copied artwork.",
+  "file_format": "GLB",
+  "regional_reference": "https://3dassets.dev/packs/pixel-modern-farm",
+  "sha256": "83e65d505dba17025e094c65a6017609f5cf9ef2c622031997a3ccc80d198aac",
+  "files": [
+    {
+      "path": "Assets/International/V44-112/V44-3DASSETS-29111/pixel-modern-farm-combine-harvester-69ce64e5.glb",
+      "bytes": 69428,
+      "sha256": "83e65d505dba17025e094c65a6017609f5cf9ef2c622031997a3ccc80d198aac",
+      "package": {
+        "path": "Delivery/V32/V44-3DASSETS-29111.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "4a75da018aa335c85800399bf388c69749cdfd15e15a4bf734359edce3ea346f",
+        "bytes": 12461,
+        "parts": [
+          {
+            "path": "Delivery/V32/V44-3DASSETS-29111.glb.gz.part000",
+            "git_blob": "73ed18e70d77cb36856e45be8c1da9a2f34064e3",
+            "bytes": 12461,
+            "sha256": "4a75da018aa335c85800399bf388c69749cdfd15e15a4bf734359edce3ea346f",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/73ed18e70d77cb36856e45be8c1da9a2f34064e3"
+          }
+        ]
+      }
+    }
+  ],
+  "category": "vehicles machinery",
+  "batch": 112,
+  "vehicle_subtype": "Agricultural vehicles",
+  "asset_id": "V44-3DASSETS-29111",
+  "asset_name": "Combine Harvester",
+  "classification": "International",
+  "original_source_url": "https://3dassets.dev/assets/pixel-modern-farm-combine-harvester-69ce64e5",
+  "original_creator": "3D Assets (provider-reported AI-assisted original)",
+  "license_evidence": "https://3dassets.dev/packs/pixel-modern-farm",
+  "primary_repository_path": "Assets/International/V44-112/V44-3DASSETS-29111/pixel-modern-farm-combine-harvester-69ce64e5.glb",
+  "repository": "muse-3d-vehicles-machinery",
+  "revision": "c04feeb3373557062185f963e9efc72b8dfcb027",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V44-3DASSETS-29111",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": null,
+  "source_git_blob": null,
+  "source_pack_license": "Licenses/V44-112-SOURCE-pixel-modern-farm.json",
+  "provider_original_url": "https://cdn.3dassets.dev/assets/29111/v1/model.glb",
+  "provider_ai_generated": true
+}

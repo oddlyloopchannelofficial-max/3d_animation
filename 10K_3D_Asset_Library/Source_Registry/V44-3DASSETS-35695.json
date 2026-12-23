@@ -1,0 +1,55 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "Tracked jaw crusher — 3D Assets (provider-reported AI-assisted original); CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/\nOriginal binary: https://cdn.3dassets.dev/assets/35695/v1/model.glb\nLicense evidence: https://3dassets.dev/packs/demolition-and-site-clearance\nLossless gzip package; attribution optional.\n",
+  "context": "International vehicle; source creator and CC0 license evidence preserved. No Indian provenance. Publisher reports AI-assisted model creation; actual original published GLB independently validated.",
+  "model_type": "GLB complete vehicle",
+  "description": "Tracked mobile jaw crusher 12 m long: a grey chassis on wide crawler tracks, a yellow feed hopper with folding walls and a vibrating grizzly feeder, the jaw box and its flywheel guard, a power unit, and a product conveyor with an overband magnet over its head drum. Free 3D model for demolition, site clearance and construction game scenes in Unity, Godot, Unreal, three.js and Blender. Overall 3.70 by 5.24 by 12.60 m (X by Y by Z). Metre units, +Y up, the working face toward +Z, resting on y=0 with the origin on the footprint. Static geometry; no rig, collision or navigation data. Nothing on the crusher moves: the jaws, the feeder, the conveyor belt, the flywheels and the overband magnet are all continuous mechanisms or flexible belts, and none of them is reachable with one rigid node transform, so all of them are modelled solid. The track belts are modelled solid too. No plant manufacturer name, badge or model number appears anywhere. No plant manufacturer, demolition contractor or equipment brand name, badge or artwork anywhere: every livery is invented and every sign face and plate is blank.",
+  "file_format": "GLB",
+  "regional_reference": "https://3dassets.dev/packs/demolition-and-site-clearance",
+  "sha256": "59bc2f54b5a56106b08326bd0dff9c9853577d90f6b742e86106b6c8adcf55bd",
+  "files": [
+    {
+      "path": "Assets/International/V44-112/V44-3DASSETS-35695/demolition-and-site-clearance-demolition-and-site-clea-d649636e.glb",
+      "bytes": 160204,
+      "sha256": "59bc2f54b5a56106b08326bd0dff9c9853577d90f6b742e86106b6c8adcf55bd",
+      "package": {
+        "path": "Delivery/V32/V44-3DASSETS-35695.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "6128769e0794593f262d4b7ee3ffbdd354f2a2bc6ad3d4264b73b46f8d7c9473",
+        "bytes": 76241,
+        "parts": [
+          {
+            "path": "Delivery/V32/V44-3DASSETS-35695.glb.gz.part000",
+            "git_blob": "2cac2ddbf0e74470ab931a1ba35edb96e0191d2f",
+            "bytes": 76241,
+            "sha256": "6128769e0794593f262d4b7ee3ffbdd354f2a2bc6ad3d4264b73b46f8d7c9473",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/2cac2ddbf0e74470ab931a1ba35edb96e0191d2f"
+          }
+        ]
+      }
+    }
+  ],
+  "category": "vehicles machinery",
+  "batch": 112,
+  "vehicle_subtype": "Construction machinery",
+  "asset_id": "V44-3DASSETS-35695",
+  "asset_name": "Tracked jaw crusher",
+  "classification": "International",
+  "original_source_url": "https://3dassets.dev/assets/demolition-and-site-clearance-demolition-and-site-clea-d649636e",
+  "original_creator": "3D Assets (provider-reported AI-assisted original)",
+  "license_evidence": "https://3dassets.dev/packs/demolition-and-site-clearance",
+  "primary_repository_path": "Assets/International/V44-112/V44-3DASSETS-35695/demolition-and-site-clearance-demolition-and-site-clea-d649636e.glb",
+  "repository": "muse-3d-vehicles-machinery",
+  "revision": "c04feeb3373557062185f963e9efc72b8dfcb027",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V44-3DASSETS-35695",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": null,
+  "source_git_blob": null,
+  "source_pack_license": "Licenses/V44-112-SOURCE-demolition-and-site-clearance.json",
+  "provider_original_url": "https://cdn.3dassets.dev/assets/35695/v1/model.glb",
+  "provider_ai_generated": true
+}

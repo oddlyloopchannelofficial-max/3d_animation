@@ -1,0 +1,55 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "Load haul dump loader — 3D Assets (provider-reported AI-assisted original); CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/\nOriginal binary: https://cdn.3dassets.dev/assets/24493/v1/model.glb\nLicense evidence: https://3dassets.dev/packs/underground-mine-and-shaft-works\nLossless gzip package; attribution optional.\n",
+  "context": "International vehicle; source creator and CC0 license evidence preserved. No Indian provenance. Publisher reports AI-assisted model creation; actual original published GLB independently validated.",
+  "model_type": "GLB complete vehicle",
+  "description": "An articulated low profile load haul dump loader with a named lift boom, a named toothed bucket, a transverse operator compartment under a canopy and four low profile mine tyres. Dimensions 5.65 by 2.55 by 7.01 m (X by Y by Z), metre units, +Y up, +Z forward, resting on y=0. Named pivot nodes: wheel-front-right/dark, wheel-front-right/steel, wheel-front-left/dark, wheel-front-left/steel, wheel-rear-right/dark, wheel-rear-right/steel, wheel-rear-left/dark, wheel-rear-left/steel, boom/paint, boom/steel, bucket/paint, bucket/steel. Rigid node-transform clips: wheel-roll and tilt. No skinning. No collision or navigation data.",
+  "file_format": "GLB",
+  "regional_reference": "https://3dassets.dev/packs/underground-mine-and-shaft-works",
+  "sha256": "7ff85a2d727478ca73c3230f9c37e27ff203697bc553ff282884907e76113c9a",
+  "files": [
+    {
+      "path": "Assets/International/V44-112/V44-3DASSETS-24493/underground-mine-and-shaft-works-lhd-loader-fd3ac2b4.glb",
+      "bytes": 144624,
+      "sha256": "7ff85a2d727478ca73c3230f9c37e27ff203697bc553ff282884907e76113c9a",
+      "package": {
+        "path": "Delivery/V32/V44-3DASSETS-24493.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "de04be8fca54a752caf84baa095678310ac470e820f947e2f8c5bab8897231f7",
+        "bytes": 25515,
+        "parts": [
+          {
+            "path": "Delivery/V32/V44-3DASSETS-24493.glb.gz.part000",
+            "git_blob": "ce5b4f5c94cb9fd4f34898136fae399cf4faa235",
+            "bytes": 25515,
+            "sha256": "de04be8fca54a752caf84baa095678310ac470e820f947e2f8c5bab8897231f7",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/ce5b4f5c94cb9fd4f34898136fae399cf4faa235"
+          }
+        ]
+      }
+    }
+  ],
+  "category": "vehicles machinery",
+  "batch": 112,
+  "vehicle_subtype": "Construction machinery",
+  "asset_id": "V44-3DASSETS-24493",
+  "asset_name": "Load haul dump loader",
+  "classification": "International",
+  "original_source_url": "https://3dassets.dev/assets/underground-mine-and-shaft-works-lhd-loader-fd3ac2b4",
+  "original_creator": "3D Assets (provider-reported AI-assisted original)",
+  "license_evidence": "https://3dassets.dev/packs/underground-mine-and-shaft-works",
+  "primary_repository_path": "Assets/International/V44-112/V44-3DASSETS-24493/underground-mine-and-shaft-works-lhd-loader-fd3ac2b4.glb",
+  "repository": "muse-3d-vehicles-machinery",
+  "revision": "c04feeb3373557062185f963e9efc72b8dfcb027",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V44-3DASSETS-24493",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": null,
+  "source_git_blob": null,
+  "source_pack_license": "Licenses/V44-112-SOURCE-underground-mine-and-shaft-works.json",
+  "provider_original_url": "https://cdn.3dassets.dev/assets/24493/v1/model.glb",
+  "provider_ai_generated": true
+}

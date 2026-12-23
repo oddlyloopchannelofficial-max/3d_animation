@@ -1,0 +1,55 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "Long-fork cruiser — 3D Assets (provider-reported AI-assisted original); CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/\nOriginal binary: https://cdn.3dassets.dev/assets/15427/v1/model.glb\nLicense evidence: https://3dassets.dev/packs/motorcycle-racing-and-street-bikes\nLossless gzip package; attribution optional.\n",
+  "context": "International vehicle; source creator and CC0 license evidence preserved. No Indian provenance. Publisher reports AI-assisted model creation; actual original published GLB independently validated.",
+  "model_type": "GLB complete vehicle",
+  "description": "Long-fork cruiser. Bounds 0.760 x 1.110 x 2.494 metres (X/Y/Z). +Y up, nose +Z, wheel axles X. Wheels, handlebar and side stand have named pivots when present. Clips: wheel-roll, steer, side-stand-up. Rigid node transforms, no skinning. No collision or navigation data. Ground origin at y=0. Blank signage has no manufacturer or sponsor branding.",
+  "file_format": "GLB",
+  "regional_reference": "https://3dassets.dev/packs/motorcycle-racing-and-street-bikes",
+  "sha256": "0780cff22d06fcfbde11a3437549ea659ce7973cd3e77742c6d7103733d6d4ff",
+  "files": [
+    {
+      "path": "Assets/International/V44-112/V44-3DASSETS-15427/motorcycle-racing-and-street-bikes-cruiser-673586a0.glb",
+      "bytes": 315952,
+      "sha256": "0780cff22d06fcfbde11a3437549ea659ce7973cd3e77742c6d7103733d6d4ff",
+      "package": {
+        "path": "Delivery/V32/V44-3DASSETS-15427.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "a98d95064b1f795707665e0d042a4d4b3eb2bd41e184ed726ad82d9f379dbb90",
+        "bytes": 62079,
+        "parts": [
+          {
+            "path": "Delivery/V32/V44-3DASSETS-15427.glb.gz.part000",
+            "git_blob": "792fcef7f06fe3929b39499a9d91e0935eada27e",
+            "bytes": 62079,
+            "sha256": "a98d95064b1f795707665e0d042a4d4b3eb2bd41e184ed726ad82d9f379dbb90",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/792fcef7f06fe3929b39499a9d91e0935eada27e"
+          }
+        ]
+      }
+    }
+  ],
+  "category": "vehicles machinery",
+  "batch": 112,
+  "vehicle_subtype": "Motorcycles scooters bicycles",
+  "asset_id": "V44-3DASSETS-15427",
+  "asset_name": "Long-fork cruiser",
+  "classification": "International",
+  "original_source_url": "https://3dassets.dev/assets/motorcycle-racing-and-street-bikes-cruiser-673586a0",
+  "original_creator": "3D Assets (provider-reported AI-assisted original)",
+  "license_evidence": "https://3dassets.dev/packs/motorcycle-racing-and-street-bikes",
+  "primary_repository_path": "Assets/International/V44-112/V44-3DASSETS-15427/motorcycle-racing-and-street-bikes-cruiser-673586a0.glb",
+  "repository": "muse-3d-vehicles-machinery",
+  "revision": "c04feeb3373557062185f963e9efc72b8dfcb027",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V44-3DASSETS-15427",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": null,
+  "source_git_blob": null,
+  "source_pack_license": "Licenses/V44-112-SOURCE-motorcycle-racing-and-street-bikes.json",
+  "provider_original_url": "https://cdn.3dassets.dev/assets/15427/v1/model.glb",
+  "provider_ai_generated": true
+}

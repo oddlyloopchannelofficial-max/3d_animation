@@ -1,0 +1,55 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "Loaded Bale Trailer — 3D Assets (provider-reported AI-assisted original); CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/\nOriginal binary: https://cdn.3dassets.dev/assets/29114/v1/model.glb\nLicense evidence: https://3dassets.dev/packs/pixel-modern-farm\nLossless gzip package; attribution optional.\n",
+  "context": "International vehicle; source creator and CC0 license evidence preserved. No Indian provenance. Publisher reports AI-assisted model creation; actual original published GLB independently validated.",
+  "model_type": "GLB complete vehicle",
+  "description": "Flatbed bale trailer carrying six round bales behind headboards, ready to be towed in from the field. Dimensions 2.93 × 2.39 × 7.89 m (X × Y × Z). Footprint centred origin resting at ground level. Metres, +Y up, +Z front. Named pivot nodes: wheel-fl at -1.30, 0.48, -1.10; wheel-fr at 1.30, 0.48, -1.10; wheel-rl at -1.30, 0.48, 0.30; wheel-rr at 1.30, 0.48, 0.30. 2.4 m wide and 6.2 m long. The four wheels roll on their own axles. The bales are part of the static load and cannot be unloaded. Rigid node-transform clips: roll. No skinning. Pixel Modern family palette (warm white, light oak, soil brown, charcoal, slate blue, sage, coral, mustard and a screen cyan) with 32 px nearest filtered maps on every surface. Free 3D model for a modern farming game: pixel art 3D built low poly, CC0 and ready for Unity, Godot, Unreal, three.js and Blender. Original design with blank painted panels; no brands, logos or copied artwork.",
+  "file_format": "GLB",
+  "regional_reference": "https://3dassets.dev/packs/pixel-modern-farm",
+  "sha256": "e6afe7df0dbb7334939f963b008de577719d39fa9dfa0f17c29149711376bd39",
+  "files": [
+    {
+      "path": "Assets/International/V44-112/V44-3DASSETS-29114/pixel-modern-farm-loaded-bale-trailer-dc47ca5c.glb",
+      "bytes": 62536,
+      "sha256": "e6afe7df0dbb7334939f963b008de577719d39fa9dfa0f17c29149711376bd39",
+      "package": {
+        "path": "Delivery/V32/V44-3DASSETS-29114.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "1a530a0257e136612824c40a1d65bfdcd680b415b75e477cbf9c344c271f2c44",
+        "bytes": 10248,
+        "parts": [
+          {
+            "path": "Delivery/V32/V44-3DASSETS-29114.glb.gz.part000",
+            "git_blob": "df13f5a6b8ffa56a1fc668a45b6a1d6bb4763b15",
+            "bytes": 10248,
+            "sha256": "1a530a0257e136612824c40a1d65bfdcd680b415b75e477cbf9c344c271f2c44",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/df13f5a6b8ffa56a1fc668a45b6a1d6bb4763b15"
+          }
+        ]
+      }
+    }
+  ],
+  "category": "vehicles machinery",
+  "batch": 112,
+  "vehicle_subtype": "Agricultural vehicles",
+  "asset_id": "V44-3DASSETS-29114",
+  "asset_name": "Loaded Bale Trailer",
+  "classification": "International",
+  "original_source_url": "https://3dassets.dev/assets/pixel-modern-farm-loaded-bale-trailer-dc47ca5c",
+  "original_creator": "3D Assets (provider-reported AI-assisted original)",
+  "license_evidence": "https://3dassets.dev/packs/pixel-modern-farm",
+  "primary_repository_path": "Assets/International/V44-112/V44-3DASSETS-29114/pixel-modern-farm-loaded-bale-trailer-dc47ca5c.glb",
+  "repository": "muse-3d-vehicles-machinery",
+  "revision": "c04feeb3373557062185f963e9efc72b8dfcb027",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V44-3DASSETS-29114",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": null,
+  "source_git_blob": null,
+  "source_pack_license": "Licenses/V44-112-SOURCE-pixel-modern-farm.json",
+  "provider_original_url": "https://cdn.3dassets.dev/assets/29114/v1/model.glb",
+  "provider_ai_generated": true
+}

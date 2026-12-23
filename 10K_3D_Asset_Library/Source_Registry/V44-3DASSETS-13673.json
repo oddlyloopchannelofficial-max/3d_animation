@@ -1,0 +1,55 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "Commuter electric multiple unit driving car — 3D Assets (provider-reported AI-assisted original); CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/\nOriginal binary: https://cdn.3dassets.dev/assets/13673/v1/model.glb\nLicense evidence: https://3dassets.dev/packs/modern-rail-and-metro-network\nLossless gzip package; attribution optional.\n",
+  "context": "International vehicle; source creator and CC0 license evidence preserved. No Indian provenance. Publisher reports AI-assisted model creation; actual original published GLB independently validated.",
+  "model_type": "GLB complete vehicle",
+  "description": "A dual supply commuter electric multiple unit driving car: a 20.5 m lofted body with a flat cab front, an emergency end door, a route display and a wrap-around screen, four double leaf sliding doors on each side and a dark glazing band. A single arm pantograph with named hinge nodes, roof air conditioning and a high voltage run, third rail collector shoegear on the trailing bogie and an underfloor equipment raft. Wheel flanges rest on y=0 so the rail plane sits at y=0.03; place the vehicle at y=0.57 over a track module to stand it on the railhead. Automatic coupler ports sit at each end at y=1.07. Bounding size 3.06 x 5.91 x 20.53 m (X x Y x Z). Metre units, +Y up, +Z forward, resting at y=0. Named pivot nodes: door-r1-a, door-r1-b, door-r2-a, door-r2-b, door-r3-a, door-r3-b, door-r4-a, door-r4-b, door-l1-a, door-l1-b and 17 more. Rigid node-transform clips: open, close and wheel-roll. No skinning. No collision or navigation data.",
+  "file_format": "GLB",
+  "regional_reference": "https://3dassets.dev/packs/modern-rail-and-metro-network",
+  "sha256": "8e019ccccee4a8c1ec6fb2bf5b9022fd15172ed38c1539d73d652254b6dcea02",
+  "files": [
+    {
+      "path": "Assets/International/V44-112/V44-3DASSETS-13673/modern-rail-and-metro-network-commuter-emu-driving-car-8934b654.glb",
+      "bytes": 387536,
+      "sha256": "8e019ccccee4a8c1ec6fb2bf5b9022fd15172ed38c1539d73d652254b6dcea02",
+      "package": {
+        "path": "Delivery/V32/V44-3DASSETS-13673.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "7f1d2b846b92fd5f1cd08e79d5c836c376f9639aff495098b00e578233427bdd",
+        "bytes": 66710,
+        "parts": [
+          {
+            "path": "Delivery/V32/V44-3DASSETS-13673.glb.gz.part000",
+            "git_blob": "a9ab9b261a3694669b55dae3ba73a4a38b7ec58c",
+            "bytes": 66710,
+            "sha256": "7f1d2b846b92fd5f1cd08e79d5c836c376f9639aff495098b00e578233427bdd",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/a9ab9b261a3694669b55dae3ba73a4a38b7ec58c"
+          }
+        ]
+      }
+    }
+  ],
+  "category": "vehicles machinery",
+  "batch": 112,
+  "vehicle_subtype": "Trains railway",
+  "asset_id": "V44-3DASSETS-13673",
+  "asset_name": "Commuter electric multiple unit driving car",
+  "classification": "International",
+  "original_source_url": "https://3dassets.dev/assets/modern-rail-and-metro-network-commuter-emu-driving-car-8934b654",
+  "original_creator": "3D Assets (provider-reported AI-assisted original)",
+  "license_evidence": "https://3dassets.dev/packs/modern-rail-and-metro-network",
+  "primary_repository_path": "Assets/International/V44-112/V44-3DASSETS-13673/modern-rail-and-metro-network-commuter-emu-driving-car-8934b654.glb",
+  "repository": "muse-3d-vehicles-machinery",
+  "revision": "c04feeb3373557062185f963e9efc72b8dfcb027",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V44-3DASSETS-13673",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": null,
+  "source_git_blob": null,
+  "source_pack_license": "Licenses/V44-112-SOURCE-modern-rail-and-metro-network.json",
+  "provider_original_url": "https://cdn.3dassets.dev/assets/13673/v1/model.glb",
+  "provider_ai_generated": true
+}

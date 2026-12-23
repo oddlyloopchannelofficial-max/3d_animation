@@ -1,0 +1,55 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "Cargo Bike — 3D Assets (provider-reported AI-assisted original); CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/\nOriginal binary: https://cdn.3dassets.dev/assets/29031/v1/model.glb\nLicense evidence: https://3dassets.dev/packs/pixel-modern-city-street\nLossless gzip package; attribution optional.\n",
+  "context": "International vehicle; source creator and CC0 license evidence preserved. No Indian provenance. Publisher reports AI-assisted model creation; actual original published GLB independently validated.",
+  "model_type": "GLB complete vehicle",
+  "description": "Front loading cargo bike with an oak box over the small front wheel, for deliveries and market runs in a modern city street. Dimensions 0.62 by 1.09 by 2.76 m (X by Y by Z). Metre units, +Y up, +Z front, origin on the footprint at ground level. Animated pivot nodes: wheel-front at (0.00, 0.26, 1.18) m; wheel-rear at (0.00, 0.34, -0.98) m. Faces +Z. Both wheels roll; the cargo box lid is modelled shut and does not open. Pixel Modern palette: warm white render, light oak, charcoal, slate blue, sage, coral, a mustard glow and a screen cyan, every one of them a 32 px nearest-filtered pixel map. Rigid node-transform clips: roll. No skinning. No collision or navigation data.",
+  "file_format": "GLB",
+  "regional_reference": "https://3dassets.dev/packs/pixel-modern-city-street",
+  "sha256": "d29afb79c66036e25e55c560adcf1a86759ead13ec94b8da816f0a5ca407c5ec",
+  "files": [
+    {
+      "path": "Assets/International/V44-112/V44-3DASSETS-29031/pixel-modern-city-street-cargo-bike-a1d10021.glb",
+      "bytes": 16040,
+      "sha256": "d29afb79c66036e25e55c560adcf1a86759ead13ec94b8da816f0a5ca407c5ec",
+      "package": {
+        "path": "Delivery/V32/V44-3DASSETS-29031.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "136f846bf6782b05ae996216e651692494715338490f7b99dbaf2dfba18e5e36",
+        "bytes": 3449,
+        "parts": [
+          {
+            "path": "Delivery/V32/V44-3DASSETS-29031.glb.gz.part000",
+            "git_blob": "87e7a4b55c7a23260b7152041782e9d49bdb42be",
+            "bytes": 3449,
+            "sha256": "136f846bf6782b05ae996216e651692494715338490f7b99dbaf2dfba18e5e36",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/87e7a4b55c7a23260b7152041782e9d49bdb42be"
+          }
+        ]
+      }
+    }
+  ],
+  "category": "vehicles machinery",
+  "batch": 112,
+  "vehicle_subtype": "Motorcycles scooters bicycles",
+  "asset_id": "V44-3DASSETS-29031",
+  "asset_name": "Cargo Bike",
+  "classification": "International",
+  "original_source_url": "https://3dassets.dev/assets/pixel-modern-city-street-cargo-bike-a1d10021",
+  "original_creator": "3D Assets (provider-reported AI-assisted original)",
+  "license_evidence": "https://3dassets.dev/packs/pixel-modern-city-street",
+  "primary_repository_path": "Assets/International/V44-112/V44-3DASSETS-29031/pixel-modern-city-street-cargo-bike-a1d10021.glb",
+  "repository": "muse-3d-vehicles-machinery",
+  "revision": "c04feeb3373557062185f963e9efc72b8dfcb027",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V44-3DASSETS-29031",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": null,
+  "source_git_blob": null,
+  "source_pack_license": "Licenses/V44-112-SOURCE-pixel-modern-city-street.json",
+  "provider_original_url": "https://cdn.3dassets.dev/assets/29031/v1/model.glb",
+  "provider_ai_generated": true
+}

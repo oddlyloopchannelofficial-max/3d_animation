@@ -1,0 +1,55 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "Farm Pickup Truck — 3D Assets (provider-reported AI-assisted original); CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/\nOriginal binary: https://cdn.3dassets.dev/assets/29116/v1/model.glb\nLicense evidence: https://3dassets.dev/packs/pixel-modern-farm\nLossless gzip package; attribution optional.\n",
+  "context": "International vehicle; source creator and CC0 license evidence preserved. No Indian provenance. Publisher reports AI-assisted model creation; actual original published GLB independently validated.",
+  "model_type": "GLB complete vehicle",
+  "description": "Four wheel drive farm pickup with a load bed, a roll bar and two opening cab doors. Dimensions 2.23 × 2.14 × 5.63 m (X × Y × Z). Footprint centred origin resting at ground level. Metres, +Y up, +Z front. Named pivot nodes: door-l at -1.05, 0.00, 0.66; door-r at 1.05, 0.00, 0.66; wheel-fl at -0.94, 0.46, 1.60; wheel-fr at 0.94, 0.46, 1.60; wheel-rl at -0.94, 0.46, -1.75; wheel-rr at 0.94, 0.46, -1.75. 2.24 m wide, 5.4 m long and 2.14 m tall. Both cab doors are animated nodes hinged on their front edges, and the four wheels roll. The tailgate is fixed shut. Rigid node-transform clips: open, close and roll. No skinning. Pixel Modern family palette (warm white, light oak, soil brown, charcoal, slate blue, sage, coral, mustard and a screen cyan) with 32 px nearest filtered maps on every surface. Free 3D model for a modern farming game: pixel art 3D built low poly, CC0 and ready for Unity, Godot, Unreal, three.js and Blender. Original design with blank painted panels; no brands, logos or copied artwork.",
+  "file_format": "GLB",
+  "regional_reference": "https://3dassets.dev/packs/pixel-modern-farm",
+  "sha256": "aeab01e60652a111b4817662c592ab74b02f6ddbe0f4763e0573199391e5b9c2",
+  "files": [
+    {
+      "path": "Assets/International/V44-112/V44-3DASSETS-29116/pixel-modern-farm-farm-pickup-truck-882f8434.glb",
+      "bytes": 44680,
+      "sha256": "aeab01e60652a111b4817662c592ab74b02f6ddbe0f4763e0573199391e5b9c2",
+      "package": {
+        "path": "Delivery/V32/V44-3DASSETS-29116.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "9f385ba8853b08e28dbaede565f61a27e4f56e111c2bd57dced4a532b58d5f69",
+        "bytes": 8105,
+        "parts": [
+          {
+            "path": "Delivery/V32/V44-3DASSETS-29116.glb.gz.part000",
+            "git_blob": "15cb61131f087b78628b9dc271c7854aa6a4bc60",
+            "bytes": 8105,
+            "sha256": "9f385ba8853b08e28dbaede565f61a27e4f56e111c2bd57dced4a532b58d5f69",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/15cb61131f087b78628b9dc271c7854aa6a4bc60"
+          }
+        ]
+      }
+    }
+  ],
+  "category": "vehicles machinery",
+  "batch": 112,
+  "vehicle_subtype": "Trucks commercial",
+  "asset_id": "V44-3DASSETS-29116",
+  "asset_name": "Farm Pickup Truck",
+  "classification": "International",
+  "original_source_url": "https://3dassets.dev/assets/pixel-modern-farm-farm-pickup-truck-882f8434",
+  "original_creator": "3D Assets (provider-reported AI-assisted original)",
+  "license_evidence": "https://3dassets.dev/packs/pixel-modern-farm",
+  "primary_repository_path": "Assets/International/V44-112/V44-3DASSETS-29116/pixel-modern-farm-farm-pickup-truck-882f8434.glb",
+  "repository": "muse-3d-vehicles-machinery",
+  "revision": "c04feeb3373557062185f963e9efc72b8dfcb027",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V44-3DASSETS-29116",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": null,
+  "source_git_blob": null,
+  "source_pack_license": "Licenses/V44-112-SOURCE-pixel-modern-farm.json",
+  "provider_original_url": "https://cdn.3dassets.dev/assets/29116/v1/model.glb",
+  "provider_ai_generated": true
+}

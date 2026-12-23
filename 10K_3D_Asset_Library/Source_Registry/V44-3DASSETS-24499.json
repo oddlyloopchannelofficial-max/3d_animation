@@ -1,0 +1,55 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "Mechanical scaling rig — 3D Assets (provider-reported AI-assisted original); CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/\nOriginal binary: https://cdn.3dassets.dev/assets/24499/v1/model.glb\nLicense evidence: https://3dassets.dev/packs/underground-mine-and-shaft-works\nLossless gzip package; attribution optional.\n",
+  "context": "International vehicle; source creator and CC0 license evidence preserved. No Indian provenance. Publisher reports AI-assisted model creation; actual original published GLB independently validated.",
+  "model_type": "GLB complete vehicle",
+  "description": "An articulated scaling rig with a long two stage named boom carrying a hydraulic breaker for barring down loose ground, and a guarded operator compartment. Dimensions 2.88 by 2.91 by 10.87 m (X by Y by Z), metre units, +Y up, +Z forward, resting on y=0. Named pivot nodes: wheel-front-right/dark, wheel-front-right/steel, wheel-front-left/dark, wheel-front-left/steel, wheel-rear-right/dark, wheel-rear-right/steel, wheel-rear-left/dark, wheel-rear-left/steel, boom/steel, boom/paint, boom/hiVis, boom/dark. Rigid node-transform clips: wheel-roll and tilt. No skinning. No collision or navigation data.",
+  "file_format": "GLB",
+  "regional_reference": "https://3dassets.dev/packs/underground-mine-and-shaft-works",
+  "sha256": "3e8e9fb617412316be4473a368c00679f4e9a724b16db5bed29590a0f3620213",
+  "files": [
+    {
+      "path": "Assets/International/V44-112/V44-3DASSETS-24499/underground-mine-and-shaft-works-scaling-rig-0c8fe503.glb",
+      "bytes": 136364,
+      "sha256": "3e8e9fb617412316be4473a368c00679f4e9a724b16db5bed29590a0f3620213",
+      "package": {
+        "path": "Delivery/V32/V44-3DASSETS-24499.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "467e68910f992b8b4f98f0be00fa072f250eebe918c72bbf8e3dc08efb3772a4",
+        "bytes": 24596,
+        "parts": [
+          {
+            "path": "Delivery/V32/V44-3DASSETS-24499.glb.gz.part000",
+            "git_blob": "a18cf95ed32adc25308c56908831ef69d47a1866",
+            "bytes": 24596,
+            "sha256": "467e68910f992b8b4f98f0be00fa072f250eebe918c72bbf8e3dc08efb3772a4",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/a18cf95ed32adc25308c56908831ef69d47a1866"
+          }
+        ]
+      }
+    }
+  ],
+  "category": "vehicles machinery",
+  "batch": 112,
+  "vehicle_subtype": "Construction machinery",
+  "asset_id": "V44-3DASSETS-24499",
+  "asset_name": "Mechanical scaling rig",
+  "classification": "International",
+  "original_source_url": "https://3dassets.dev/assets/underground-mine-and-shaft-works-scaling-rig-0c8fe503",
+  "original_creator": "3D Assets (provider-reported AI-assisted original)",
+  "license_evidence": "https://3dassets.dev/packs/underground-mine-and-shaft-works",
+  "primary_repository_path": "Assets/International/V44-112/V44-3DASSETS-24499/underground-mine-and-shaft-works-scaling-rig-0c8fe503.glb",
+  "repository": "muse-3d-vehicles-machinery",
+  "revision": "c04feeb3373557062185f963e9efc72b8dfcb027",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V44-3DASSETS-24499",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": null,
+  "source_git_blob": null,
+  "source_pack_license": "Licenses/V44-112-SOURCE-underground-mine-and-shaft-works.json",
+  "provider_original_url": "https://cdn.3dassets.dev/assets/24499/v1/model.glb",
+  "provider_ai_generated": true
+}

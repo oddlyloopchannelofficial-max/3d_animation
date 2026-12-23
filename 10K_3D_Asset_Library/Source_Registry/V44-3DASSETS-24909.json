@@ -1,0 +1,55 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "Street Sweeper — 3D Assets (provider-reported AI-assisted original); CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/\nOriginal binary: https://cdn.3dassets.dev/assets/24909/v1/model.glb\nLicense evidence: https://3dassets.dev/packs/voxel-city-districts\nLossless gzip package; attribution optional.\n",
+  "context": "International vehicle; source creator and CC0 license evidence preserved. No Indian provenance. Publisher reports AI-assisted model creation; actual original published GLB independently validated.",
+  "model_type": "GLB complete vehicle",
+  "description": "Street Sweeper from the vehicles chapter. Solid cubic construction in metres, +Y up and +Z front. Dimensions 2.80 × 2.00 × 4.35 m. Cubic wheels turn on their own axles with a rigid wheel-roll clip; no skinning, collision or navigation data.",
+  "file_format": "GLB",
+  "regional_reference": "https://3dassets.dev/packs/voxel-city-districts",
+  "sha256": "3ac7d6058773ba49ea128f14b83dfe137d2096dde077e4892b9ff143823b6978",
+  "files": [
+    {
+      "path": "Assets/International/V44-112/V44-3DASSETS-24909/voxel-city-districts-street-sweeper-a25bcf88.glb",
+      "bytes": 12420,
+      "sha256": "3ac7d6058773ba49ea128f14b83dfe137d2096dde077e4892b9ff143823b6978",
+      "package": {
+        "path": "Delivery/V32/V44-3DASSETS-24909.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "90afdee44a48aa8fd8de98658e3a75c534ecd3bd5868835fbc5071b90f90984d",
+        "bytes": 2489,
+        "parts": [
+          {
+            "path": "Delivery/V32/V44-3DASSETS-24909.glb.gz.part000",
+            "git_blob": "90e7edd5612a883c01cade3537479270cffcbc79",
+            "bytes": 2489,
+            "sha256": "90afdee44a48aa8fd8de98658e3a75c534ecd3bd5868835fbc5071b90f90984d",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/90e7edd5612a883c01cade3537479270cffcbc79"
+          }
+        ]
+      }
+    }
+  ],
+  "category": "vehicles machinery",
+  "batch": 112,
+  "vehicle_subtype": "Other special-purpose",
+  "asset_id": "V44-3DASSETS-24909",
+  "asset_name": "Street Sweeper",
+  "classification": "International",
+  "original_source_url": "https://3dassets.dev/assets/voxel-city-districts-street-sweeper-a25bcf88",
+  "original_creator": "3D Assets (provider-reported AI-assisted original)",
+  "license_evidence": "https://3dassets.dev/packs/voxel-city-districts",
+  "primary_repository_path": "Assets/International/V44-112/V44-3DASSETS-24909/voxel-city-districts-street-sweeper-a25bcf88.glb",
+  "repository": "muse-3d-vehicles-machinery",
+  "revision": "c04feeb3373557062185f963e9efc72b8dfcb027",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V44-3DASSETS-24909",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": null,
+  "source_git_blob": null,
+  "source_pack_license": "Licenses/V44-112-SOURCE-voxel-city-districts.json",
+  "provider_original_url": "https://cdn.3dassets.dev/assets/24909/v1/model.glb",
+  "provider_ai_generated": true
+}

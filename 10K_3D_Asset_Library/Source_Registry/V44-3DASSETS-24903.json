@@ -1,0 +1,55 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "Flatbed Truck — 3D Assets (provider-reported AI-assisted original); CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/\nOriginal binary: https://cdn.3dassets.dev/assets/24903/v1/model.glb\nLicense evidence: https://3dassets.dev/packs/voxel-city-districts\nLossless gzip package; attribution optional.\n",
+  "context": "International vehicle; source creator and CC0 license evidence preserved. No Indian provenance. Publisher reports AI-assisted model creation; actual original published GLB independently validated.",
+  "model_type": "GLB complete vehicle",
+  "description": "Flatbed Truck from the vehicles chapter. Solid cubic construction in metres, +Y up and +Z front. Dimensions 2.72 × 2.50 × 6.35 m. Cubic wheels turn on their own axles with a rigid wheel-roll clip; no skinning, collision or navigation data.",
+  "file_format": "GLB",
+  "regional_reference": "https://3dassets.dev/packs/voxel-city-districts",
+  "sha256": "420d776f137fc32b2dcbb74b56177ae07613c099f2b6d1d62f79f8c32af1754e",
+  "files": [
+    {
+      "path": "Assets/International/V44-112/V44-3DASSETS-24903/voxel-city-districts-flatbed-truck-8029d7e2.glb",
+      "bytes": 14268,
+      "sha256": "420d776f137fc32b2dcbb74b56177ae07613c099f2b6d1d62f79f8c32af1754e",
+      "package": {
+        "path": "Delivery/V32/V44-3DASSETS-24903.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "a18b664b5b7b8aee6861e4c52764e70191427aae0ce693695f197d51cd6b3552",
+        "bytes": 2727,
+        "parts": [
+          {
+            "path": "Delivery/V32/V44-3DASSETS-24903.glb.gz.part000",
+            "git_blob": "5d567652a4f2ee5568875fdd2cf6befbe9803a8e",
+            "bytes": 2727,
+            "sha256": "a18b664b5b7b8aee6861e4c52764e70191427aae0ce693695f197d51cd6b3552",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/5d567652a4f2ee5568875fdd2cf6befbe9803a8e"
+          }
+        ]
+      }
+    }
+  ],
+  "category": "vehicles machinery",
+  "batch": 112,
+  "vehicle_subtype": "Trucks commercial",
+  "asset_id": "V44-3DASSETS-24903",
+  "asset_name": "Flatbed Truck",
+  "classification": "International",
+  "original_source_url": "https://3dassets.dev/assets/voxel-city-districts-flatbed-truck-8029d7e2",
+  "original_creator": "3D Assets (provider-reported AI-assisted original)",
+  "license_evidence": "https://3dassets.dev/packs/voxel-city-districts",
+  "primary_repository_path": "Assets/International/V44-112/V44-3DASSETS-24903/voxel-city-districts-flatbed-truck-8029d7e2.glb",
+  "repository": "muse-3d-vehicles-machinery",
+  "revision": "c04feeb3373557062185f963e9efc72b8dfcb027",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V44-3DASSETS-24903",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": null,
+  "source_git_blob": null,
+  "source_pack_license": "Licenses/V44-112-SOURCE-voxel-city-districts.json",
+  "provider_original_url": "https://cdn.3dassets.dev/assets/24903/v1/model.glb",
+  "provider_ai_generated": true
+}

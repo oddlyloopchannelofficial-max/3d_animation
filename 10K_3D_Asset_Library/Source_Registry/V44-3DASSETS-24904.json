@@ -1,0 +1,55 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "Fire Engine — 3D Assets (provider-reported AI-assisted original); CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/\nOriginal binary: https://cdn.3dassets.dev/assets/24904/v1/model.glb\nLicense evidence: https://3dassets.dev/packs/voxel-city-districts\nLossless gzip package; attribution optional.\n",
+  "context": "International vehicle; source creator and CC0 license evidence preserved. No Indian provenance. Publisher reports AI-assisted model creation; actual original published GLB independently validated.",
+  "model_type": "GLB complete vehicle",
+  "description": "Fire Engine from the vehicles chapter. Solid cubic construction in metres, +Y up and +Z front. Dimensions 2.82 × 3.20 × 7.35 m. Cubic wheels turn on their own axles with a rigid wheel-roll clip; no skinning, collision or navigation data.",
+  "file_format": "GLB",
+  "regional_reference": "https://3dassets.dev/packs/voxel-city-districts",
+  "sha256": "c179f138b53e1234b05b3be89d0308ccab690dfba0c8ab4bb73bfc200c98ba93",
+  "files": [
+    {
+      "path": "Assets/International/V44-112/V44-3DASSETS-24904/voxel-city-districts-fire-engine-43262943.glb",
+      "bytes": 22228,
+      "sha256": "c179f138b53e1234b05b3be89d0308ccab690dfba0c8ab4bb73bfc200c98ba93",
+      "package": {
+        "path": "Delivery/V32/V44-3DASSETS-24904.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "cb004de9002e4386c9288f37d2b4c19dd88ba40fa696393a5b690eebdc4e0d9a",
+        "bytes": 3918,
+        "parts": [
+          {
+            "path": "Delivery/V32/V44-3DASSETS-24904.glb.gz.part000",
+            "git_blob": "e75617d94ab592bc1dabe0120cbcbfc7d9887e99",
+            "bytes": 3918,
+            "sha256": "cb004de9002e4386c9288f37d2b4c19dd88ba40fa696393a5b690eebdc4e0d9a",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/e75617d94ab592bc1dabe0120cbcbfc7d9887e99"
+          }
+        ]
+      }
+    }
+  ],
+  "category": "vehicles machinery",
+  "batch": 112,
+  "vehicle_subtype": "Emergency vehicles",
+  "asset_id": "V44-3DASSETS-24904",
+  "asset_name": "Fire Engine",
+  "classification": "International",
+  "original_source_url": "https://3dassets.dev/assets/voxel-city-districts-fire-engine-43262943",
+  "original_creator": "3D Assets (provider-reported AI-assisted original)",
+  "license_evidence": "https://3dassets.dev/packs/voxel-city-districts",
+  "primary_repository_path": "Assets/International/V44-112/V44-3DASSETS-24904/voxel-city-districts-fire-engine-43262943.glb",
+  "repository": "muse-3d-vehicles-machinery",
+  "revision": "c04feeb3373557062185f963e9efc72b8dfcb027",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V44-3DASSETS-24904",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": null,
+  "source_git_blob": null,
+  "source_pack_license": "Licenses/V44-112-SOURCE-voxel-city-districts.json",
+  "provider_original_url": "https://cdn.3dassets.dev/assets/24904/v1/model.glb",
+  "provider_ai_generated": true
+}

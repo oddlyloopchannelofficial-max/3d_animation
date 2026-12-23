@@ -1,0 +1,55 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "Sprayer Boom Trailer — 3D Assets (provider-reported AI-assisted original); CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/\nOriginal binary: https://cdn.3dassets.dev/assets/29115/v1/model.glb\nLicense evidence: https://3dassets.dev/packs/pixel-modern-farm\nLossless gzip package; attribution optional.\n",
+  "context": "International vehicle; source creator and CC0 license evidence preserved. No Indian provenance. Publisher reports AI-assisted model creation; actual original published GLB independently validated.",
+  "model_type": "GLB complete vehicle",
+  "description": "Trailed crop sprayer with a banded tank and folding style booms out to eleven metres. Dimensions 11.20 × 3.20 × 5.59 m (X × Y × Z). Footprint centred origin resting at ground level. Metres, +Y up, +Z front. Named pivot nodes: wheel-l at -1.15, 0.52, -0.20; wheel-r at 1.15, 0.52, -0.20. 11.4 m across the booms and 4.4 m long. The two wheels roll. The booms are fixed in the working position and do not fold, and no spray effect is included. Rigid node-transform clips: roll. No skinning. Pixel Modern family palette (warm white, light oak, soil brown, charcoal, slate blue, sage, coral, mustard and a screen cyan) with 32 px nearest filtered maps on every surface. Free 3D model for a modern farming game: pixel art 3D built low poly, CC0 and ready for Unity, Godot, Unreal, three.js and Blender. Original design with blank painted panels; no brands, logos or copied artwork.",
+  "file_format": "GLB",
+  "regional_reference": "https://3dassets.dev/packs/pixel-modern-farm",
+  "sha256": "6c5f25fb6286fe8c2f0c781ce4837f7325c1a36a37729bcae2a6928297ba44e0",
+  "files": [
+    {
+      "path": "Assets/International/V44-112/V44-3DASSETS-29115/pixel-modern-farm-sprayer-boom-trailer-21c260f8.glb",
+      "bytes": 38036,
+      "sha256": "6c5f25fb6286fe8c2f0c781ce4837f7325c1a36a37729bcae2a6928297ba44e0",
+      "package": {
+        "path": "Delivery/V32/V44-3DASSETS-29115.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "125a16d9d15ae553a624631d9fa825034a4a8a16d07362c5d95bc58b20a3d70b",
+        "bytes": 6966,
+        "parts": [
+          {
+            "path": "Delivery/V32/V44-3DASSETS-29115.glb.gz.part000",
+            "git_blob": "19127e5366ed176c644a306060be53f34304dc26",
+            "bytes": 6966,
+            "sha256": "125a16d9d15ae553a624631d9fa825034a4a8a16d07362c5d95bc58b20a3d70b",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/19127e5366ed176c644a306060be53f34304dc26"
+          }
+        ]
+      }
+    }
+  ],
+  "category": "vehicles machinery",
+  "batch": 112,
+  "vehicle_subtype": "Agricultural vehicles",
+  "asset_id": "V44-3DASSETS-29115",
+  "asset_name": "Sprayer Boom Trailer",
+  "classification": "International",
+  "original_source_url": "https://3dassets.dev/assets/pixel-modern-farm-sprayer-boom-trailer-21c260f8",
+  "original_creator": "3D Assets (provider-reported AI-assisted original)",
+  "license_evidence": "https://3dassets.dev/packs/pixel-modern-farm",
+  "primary_repository_path": "Assets/International/V44-112/V44-3DASSETS-29115/pixel-modern-farm-sprayer-boom-trailer-21c260f8.glb",
+  "repository": "muse-3d-vehicles-machinery",
+  "revision": "c04feeb3373557062185f963e9efc72b8dfcb027",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V44-3DASSETS-29115",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": null,
+  "source_git_blob": null,
+  "source_pack_license": "Licenses/V44-112-SOURCE-pixel-modern-farm.json",
+  "provider_original_url": "https://cdn.3dassets.dev/assets/29115/v1/model.glb",
+  "provider_ai_generated": true
+}

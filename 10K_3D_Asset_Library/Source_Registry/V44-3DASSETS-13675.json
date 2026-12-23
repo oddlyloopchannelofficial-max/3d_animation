@@ -1,0 +1,55 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "High speed power car — 3D Assets (provider-reported AI-assisted original); CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/\nOriginal binary: https://cdn.3dassets.dev/assets/13675/v1/model.glb\nLicense evidence: https://3dassets.dev/packs/modern-rail-and-metro-network\nLossless gzip package; attribution optional.\n",
+  "context": "International vehicle; source creator and CC0 license evidence preserved. No Indian provenance. Publisher reports AI-assisted model creation; actual original published GLB independently validated.",
+  "model_type": "GLB complete vehicle",
+  "description": "An original high speed power car for a fixed formation train: a single smooth loft carries the body from the gangway end through a 5.9 m nose that drops and narrows to a fine tip, with wrap-around cab glazing, a deep livery skirt and a dark glazing band that follow the taper. Two motor bogies with disc-braked wheelsets, a single arm pantograph with hinged lower arm, upper arm and pan head, roof air conditioning, a high voltage cable run, an underfloor equipment raft, a hinged nose coupler cover and an obstacle deflector. Wheel flanges rest on y=0 so the rail plane sits at y=0.03; place the vehicle at y=0.57 over a track module to stand it on the railhead. Automatic coupler ports sit at each end at y=1.07. Bounding size 3.49 x 5.91 x 20.40 m (X x Y x Z). Metre units, +Y up, +Z forward, resting at y=0. Named pivot nodes: door-r1-a, door-r1-b, door-l1-a, door-l1-b, coupler-cover, bogie-front-axle-1-right, bogie-front-axle-1-left, bogie-front-axle-2-right, bogie-front-axle-2-left, bogie-rear-axle-1-right and 6 more. Rigid node-transform clips: open, close and wheel-roll. No skinning. No collision or navigation data.",
+  "file_format": "GLB",
+  "regional_reference": "https://3dassets.dev/packs/modern-rail-and-metro-network",
+  "sha256": "2baef8fb7a3848efa0db19c17269702c26628a464977d55888aed5605024328b",
+  "files": [
+    {
+      "path": "Assets/International/V44-112/V44-3DASSETS-13675/modern-rail-and-metro-network-high-speed-power-car-a6dc258e.glb",
+      "bytes": 398228,
+      "sha256": "2baef8fb7a3848efa0db19c17269702c26628a464977d55888aed5605024328b",
+      "package": {
+        "path": "Delivery/V32/V44-3DASSETS-13675.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "5eeb290c7845df9fbbd664ee7d85f4e7ad8b43697454292b234202c82e76b430",
+        "bytes": 71107,
+        "parts": [
+          {
+            "path": "Delivery/V32/V44-3DASSETS-13675.glb.gz.part000",
+            "git_blob": "f36d529d46426807c6fbf0d4518215907a385553",
+            "bytes": 71107,
+            "sha256": "5eeb290c7845df9fbbd664ee7d85f4e7ad8b43697454292b234202c82e76b430",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/f36d529d46426807c6fbf0d4518215907a385553"
+          }
+        ]
+      }
+    }
+  ],
+  "category": "vehicles machinery",
+  "batch": 112,
+  "vehicle_subtype": "Trains railway",
+  "asset_id": "V44-3DASSETS-13675",
+  "asset_name": "High speed power car",
+  "classification": "International",
+  "original_source_url": "https://3dassets.dev/assets/modern-rail-and-metro-network-high-speed-power-car-a6dc258e",
+  "original_creator": "3D Assets (provider-reported AI-assisted original)",
+  "license_evidence": "https://3dassets.dev/packs/modern-rail-and-metro-network",
+  "primary_repository_path": "Assets/International/V44-112/V44-3DASSETS-13675/modern-rail-and-metro-network-high-speed-power-car-a6dc258e.glb",
+  "repository": "muse-3d-vehicles-machinery",
+  "revision": "c04feeb3373557062185f963e9efc72b8dfcb027",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V44-3DASSETS-13675",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": null,
+  "source_git_blob": null,
+  "source_pack_license": "Licenses/V44-112-SOURCE-modern-rail-and-metro-network.json",
+  "provider_original_url": "https://cdn.3dassets.dev/assets/13675/v1/model.glb",
+  "provider_ai_generated": true
+}

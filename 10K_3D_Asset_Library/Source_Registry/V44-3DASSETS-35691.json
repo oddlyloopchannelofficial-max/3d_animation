@@ -1,0 +1,55 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "Site dumper with tipping skip — 3D Assets (provider-reported AI-assisted original); CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/\nOriginal binary: https://cdn.3dassets.dev/assets/35691/v1/model.glb\nLicense evidence: https://3dassets.dev/packs/demolition-and-site-clearance\nLossless gzip package; attribution optional.\n",
+  "context": "International vehicle; source creator and CC0 license evidence preserved. No Indian provenance. Publisher reports AI-assisted model creation; actual original published GLB independently validated.",
+  "model_type": "GLB complete vehicle",
+  "description": "Front tip site dumper 3.6 m long on four chunky tyres: an orange chassis with a charcoal engine bay, a roll bar over the operator seat with a steering wheel and control lever, and a steel skip that tips forward on its front pivot to shed rubble. Free 3D model for demolition, site clearance and construction game scenes in Unity, Godot, Unreal, three.js and Blender. Overall 2.15 by 3.14 by 2.71 m (X by Y by Z). Metre units, +Y up, the working face toward +Z, resting on y=0 with the origin on the footprint. Rigid node-transform clips: open, close and wheel-roll. No skinning. The tipping ram is a solid stub under the skip and never extends, the roll bar does not fold and the articulation joint never steers; the skip tips and the four wheels roll. No plant manufacturer name, badge or model number appears anywhere. No plant manufacturer, demolition contractor or equipment brand name, badge or artwork anywhere: every livery is invented and every sign face and plate is blank.",
+  "file_format": "GLB",
+  "regional_reference": "https://3dassets.dev/packs/demolition-and-site-clearance",
+  "sha256": "eaef005fe164201282f8f8034990b89083a9b4f8b8b5a0b720f53f5778396277",
+  "files": [
+    {
+      "path": "Assets/International/V44-112/V44-3DASSETS-35691/demolition-and-site-clearance-demolition-and-site-clea-75ae5416.glb",
+      "bytes": 45708,
+      "sha256": "eaef005fe164201282f8f8034990b89083a9b4f8b8b5a0b720f53f5778396277",
+      "package": {
+        "path": "Delivery/V32/V44-3DASSETS-35691.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "620c91761d82ae6468018f09efce2fab2363d20dc7bdbb163b546c198035ff72",
+        "bytes": 10900,
+        "parts": [
+          {
+            "path": "Delivery/V32/V44-3DASSETS-35691.glb.gz.part000",
+            "git_blob": "f5b1ee7391fbf5f8097a04a904f22acf7c2143df",
+            "bytes": 10900,
+            "sha256": "620c91761d82ae6468018f09efce2fab2363d20dc7bdbb163b546c198035ff72",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/f5b1ee7391fbf5f8097a04a904f22acf7c2143df"
+          }
+        ]
+      }
+    }
+  ],
+  "category": "vehicles machinery",
+  "batch": 112,
+  "vehicle_subtype": "Construction machinery",
+  "asset_id": "V44-3DASSETS-35691",
+  "asset_name": "Site dumper with tipping skip",
+  "classification": "International",
+  "original_source_url": "https://3dassets.dev/assets/demolition-and-site-clearance-demolition-and-site-clea-75ae5416",
+  "original_creator": "3D Assets (provider-reported AI-assisted original)",
+  "license_evidence": "https://3dassets.dev/packs/demolition-and-site-clearance",
+  "primary_repository_path": "Assets/International/V44-112/V44-3DASSETS-35691/demolition-and-site-clearance-demolition-and-site-clea-75ae5416.glb",
+  "repository": "muse-3d-vehicles-machinery",
+  "revision": "c04feeb3373557062185f963e9efc72b8dfcb027",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V44-3DASSETS-35691",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": null,
+  "source_git_blob": null,
+  "source_pack_license": "Licenses/V44-112-SOURCE-demolition-and-site-clearance.json",
+  "provider_original_url": "https://cdn.3dassets.dev/assets/35691/v1/model.glb",
+  "provider_ai_generated": true
+}

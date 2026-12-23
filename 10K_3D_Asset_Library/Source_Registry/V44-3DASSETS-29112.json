@@ -1,0 +1,55 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "Seed Drill Trailer — 3D Assets (provider-reported AI-assisted original); CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/\nOriginal binary: https://cdn.3dassets.dev/assets/29112/v1/model.glb\nLicense evidence: https://3dassets.dev/packs/pixel-modern-farm\nLossless gzip package; attribution optional.\n",
+  "context": "International vehicle; source creator and CC0 license evidence preserved. No Indian provenance. Publisher reports AI-assisted model creation; actual original published GLB independently validated.",
+  "model_type": "GLB complete vehicle",
+  "description": "Trailed seed drill with a hopper, coulter tines and a drawbar, for planting a field tile by tile. Dimensions 3.11 × 2.08 × 4.02 m (X × Y × Z). Footprint centred origin resting at ground level. Metres, +Y up, +Z front. Named pivot nodes: wheel-l at -1.40, 0.46, -0.10; wheel-r at 1.40, 0.46, -0.10. 2.8 m wide and 4.3 m long. The two wheels roll on their own axles. The hopper, coulters and drawbar are static, and there is no seed particle effect. Rigid node-transform clips: roll. No skinning. Pixel Modern family palette (warm white, light oak, soil brown, charcoal, slate blue, sage, coral, mustard and a screen cyan) with 32 px nearest filtered maps on every surface. Free 3D model for a modern farming game: pixel art 3D built low poly, CC0 and ready for Unity, Godot, Unreal, three.js and Blender. Original design with blank painted panels; no brands, logos or copied artwork.",
+  "file_format": "GLB",
+  "regional_reference": "https://3dassets.dev/packs/pixel-modern-farm",
+  "sha256": "d622635bd5bf1c9ed7c282c9ab350f75ca26498f835f243f4d1a18cd277d425d",
+  "files": [
+    {
+      "path": "Assets/International/V44-112/V44-3DASSETS-29112/pixel-modern-farm-seed-drill-trailer-d9d799fa.glb",
+      "bytes": 38196,
+      "sha256": "d622635bd5bf1c9ed7c282c9ab350f75ca26498f835f243f4d1a18cd277d425d",
+      "package": {
+        "path": "Delivery/V32/V44-3DASSETS-29112.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "4c6dcb3ca4657903c1fbf8d011b34cc49bee30a8bc0f67e3bce844271c05ae1b",
+        "bytes": 6943,
+        "parts": [
+          {
+            "path": "Delivery/V32/V44-3DASSETS-29112.glb.gz.part000",
+            "git_blob": "380dfd411d6fb11e2d866c5811f984eed072f366",
+            "bytes": 6943,
+            "sha256": "4c6dcb3ca4657903c1fbf8d011b34cc49bee30a8bc0f67e3bce844271c05ae1b",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/380dfd411d6fb11e2d866c5811f984eed072f366"
+          }
+        ]
+      }
+    }
+  ],
+  "category": "vehicles machinery",
+  "batch": 112,
+  "vehicle_subtype": "Agricultural vehicles",
+  "asset_id": "V44-3DASSETS-29112",
+  "asset_name": "Seed Drill Trailer",
+  "classification": "International",
+  "original_source_url": "https://3dassets.dev/assets/pixel-modern-farm-seed-drill-trailer-d9d799fa",
+  "original_creator": "3D Assets (provider-reported AI-assisted original)",
+  "license_evidence": "https://3dassets.dev/packs/pixel-modern-farm",
+  "primary_repository_path": "Assets/International/V44-112/V44-3DASSETS-29112/pixel-modern-farm-seed-drill-trailer-d9d799fa.glb",
+  "repository": "muse-3d-vehicles-machinery",
+  "revision": "c04feeb3373557062185f963e9efc72b8dfcb027",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V44-3DASSETS-29112",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": null,
+  "source_git_blob": null,
+  "source_pack_license": "Licenses/V44-112-SOURCE-pixel-modern-farm.json",
+  "provider_original_url": "https://cdn.3dassets.dev/assets/29112/v1/model.glb",
+  "provider_ai_generated": true
+}

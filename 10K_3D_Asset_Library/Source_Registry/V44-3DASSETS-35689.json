@@ -1,0 +1,55 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "Wheeled loader with tipping bucket — 3D Assets (provider-reported AI-assisted original); CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/\nOriginal binary: https://cdn.3dassets.dev/assets/35689/v1/model.glb\nLicense evidence: https://3dassets.dev/packs/demolition-and-site-clearance\nLossless gzip package; attribution optional.\n",
+  "context": "International vehicle; source creator and CC0 license evidence preserved. No Indian provenance. Publisher reports AI-assisted model creation; actual original published GLB independently validated.",
+  "model_type": "GLB complete vehicle",
+  "description": "Articulated wheeled loader 7.4 m long: a yellow rear body with the engine hood, counterweight and exhaust, a glazed cab on the articulation joint, four wheels that roll, a boom that raises and a toothed rehandling bucket that tips, the machine that feeds the crusher. Free 3D model for demolition, site clearance and construction game scenes in Unity, Godot, Unreal, three.js and Blender. Overall 2.74 by 3.09 by 8.80 m (X by Y by Z). Metre units, +Y up, the working face toward +Z, resting on y=0 with the origin on the footprint. The bucket hangs off the boom as a parented node, so raising the boom carries the bucket with it. Rigid node-transform clips: boom-open, boom-close, bucket-open, bucket-close and wheel-roll. No skinning. The lift and tilt rams are solid stubs on the boom and never extend, the articulation joint never steers and the mirrors and lights are modelled solid; the boom raises, the bucket tips and the four wheels roll. No plant manufacturer name, badge or model number appears anywhere. No plant manufacturer, demolition contractor or equipment brand name, badge or artwork anywhere: every livery is invented and every sign face and plate is blank.",
+  "file_format": "GLB",
+  "regional_reference": "https://3dassets.dev/packs/demolition-and-site-clearance",
+  "sha256": "2bd4860eb76cd78bc06a95b6eb1b79f01ccfa5687a50ff3f97c91d448b901aa3",
+  "files": [
+    {
+      "path": "Assets/International/V44-112/V44-3DASSETS-35689/demolition-and-site-clearance-demolition-and-site-clea-674f24f9.glb",
+      "bytes": 66780,
+      "sha256": "2bd4860eb76cd78bc06a95b6eb1b79f01ccfa5687a50ff3f97c91d448b901aa3",
+      "package": {
+        "path": "Delivery/V32/V44-3DASSETS-35689.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "eb23329d76ad460f680610e92e649a91dff6a99ad1c7bd81c0840552cbffcd2e",
+        "bytes": 15231,
+        "parts": [
+          {
+            "path": "Delivery/V32/V44-3DASSETS-35689.glb.gz.part000",
+            "git_blob": "bc63227e2be3b0fd912479c83c2cd9943fa1fd0b",
+            "bytes": 15231,
+            "sha256": "eb23329d76ad460f680610e92e649a91dff6a99ad1c7bd81c0840552cbffcd2e",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/bc63227e2be3b0fd912479c83c2cd9943fa1fd0b"
+          }
+        ]
+      }
+    }
+  ],
+  "category": "vehicles machinery",
+  "batch": 112,
+  "vehicle_subtype": "Construction machinery",
+  "asset_id": "V44-3DASSETS-35689",
+  "asset_name": "Wheeled loader with tipping bucket",
+  "classification": "International",
+  "original_source_url": "https://3dassets.dev/assets/demolition-and-site-clearance-demolition-and-site-clea-674f24f9",
+  "original_creator": "3D Assets (provider-reported AI-assisted original)",
+  "license_evidence": "https://3dassets.dev/packs/demolition-and-site-clearance",
+  "primary_repository_path": "Assets/International/V44-112/V44-3DASSETS-35689/demolition-and-site-clearance-demolition-and-site-clea-674f24f9.glb",
+  "repository": "muse-3d-vehicles-machinery",
+  "revision": "c04feeb3373557062185f963e9efc72b8dfcb027",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V44-3DASSETS-35689",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": null,
+  "source_git_blob": null,
+  "source_pack_license": "Licenses/V44-112-SOURCE-demolition-and-site-clearance.json",
+  "provider_original_url": "https://cdn.3dassets.dev/assets/35689/v1/model.glb",
+  "provider_ai_generated": true
+}

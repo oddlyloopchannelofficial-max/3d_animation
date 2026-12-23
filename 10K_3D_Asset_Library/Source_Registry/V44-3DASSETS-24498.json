@@ -1,0 +1,55 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "Underground personnel carrier — 3D Assets (provider-reported AI-assisted original); CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/\nOriginal binary: https://cdn.3dassets.dev/assets/24498/v1/model.glb\nLicense evidence: https://3dassets.dev/packs/underground-mine-and-shaft-works\nLossless gzip package; attribution optional.\n",
+  "context": "International vehicle; source creator and CC0 license evidence preserved. No Indian provenance. Publisher reports AI-assisted model creation; actual original published GLB independently validated.",
+  "model_type": "GLB complete vehicle",
+  "description": "A low profile underground personnel carrier with a driving position, two transverse bench rows under a canopy, side guards and four mine tyres. Dimensions 2.48 by 2.29 by 5.48 m (X by Y by Z), metre units, +Y up, +Z forward, resting on y=0. Named pivot nodes: wheel-front-right/dark, wheel-front-right/steel, wheel-front-left/dark, wheel-front-left/steel, wheel-rear-right/dark, wheel-rear-right/steel, wheel-rear-left/dark, wheel-rear-left/steel. Rigid node-transform clips: wheel-roll. No skinning. No collision or navigation data.",
+  "file_format": "GLB",
+  "regional_reference": "https://3dassets.dev/packs/underground-mine-and-shaft-works",
+  "sha256": "bd50f6df4881ea72761c9fb72e78db347525f4161e52f1af8c01e2c153a1813b",
+  "files": [
+    {
+      "path": "Assets/International/V44-112/V44-3DASSETS-24498/underground-mine-and-shaft-works-personnel-carrier-2e9e00f9.glb",
+      "bytes": 105052,
+      "sha256": "bd50f6df4881ea72761c9fb72e78db347525f4161e52f1af8c01e2c153a1813b",
+      "package": {
+        "path": "Delivery/V32/V44-3DASSETS-24498.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "5bb9c1393d9387c57c7c372ffe5c5909d5bbe0dbdc4835fca901eb514eebf53b",
+        "bytes": 17654,
+        "parts": [
+          {
+            "path": "Delivery/V32/V44-3DASSETS-24498.glb.gz.part000",
+            "git_blob": "76f950716e8a8b1d3a80a6e4a201274aeddbe5ff",
+            "bytes": 17654,
+            "sha256": "5bb9c1393d9387c57c7c372ffe5c5909d5bbe0dbdc4835fca901eb514eebf53b",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/76f950716e8a8b1d3a80a6e4a201274aeddbe5ff"
+          }
+        ]
+      }
+    }
+  ],
+  "category": "vehicles machinery",
+  "batch": 112,
+  "vehicle_subtype": "Other special-purpose",
+  "asset_id": "V44-3DASSETS-24498",
+  "asset_name": "Underground personnel carrier",
+  "classification": "International",
+  "original_source_url": "https://3dassets.dev/assets/underground-mine-and-shaft-works-personnel-carrier-2e9e00f9",
+  "original_creator": "3D Assets (provider-reported AI-assisted original)",
+  "license_evidence": "https://3dassets.dev/packs/underground-mine-and-shaft-works",
+  "primary_repository_path": "Assets/International/V44-112/V44-3DASSETS-24498/underground-mine-and-shaft-works-personnel-carrier-2e9e00f9.glb",
+  "repository": "muse-3d-vehicles-machinery",
+  "revision": "c04feeb3373557062185f963e9efc72b8dfcb027",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V44-3DASSETS-24498",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": null,
+  "source_git_blob": null,
+  "source_pack_license": "Licenses/V44-112-SOURCE-underground-mine-and-shaft-works.json",
+  "provider_original_url": "https://cdn.3dassets.dev/assets/24498/v1/model.glb",
+  "provider_ai_generated": true
+}

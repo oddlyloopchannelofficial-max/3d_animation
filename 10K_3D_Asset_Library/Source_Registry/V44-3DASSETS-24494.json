@@ -1,0 +1,55 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "Two boom face drilling jumbo — 3D Assets (provider-reported AI-assisted original); CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/\nOriginal binary: https://cdn.3dassets.dev/assets/24494/v1/model.glb\nLicense evidence: https://3dassets.dev/packs/underground-mine-and-shaft-works\nLossless gzip package; attribution optional.\n",
+  "context": "International vehicle; source creator and CC0 license evidence preserved. No Indian provenance. Publisher reports AI-assisted model creation; actual original published GLB independently validated.",
+  "model_type": "GLB complete vehicle",
+  "description": "An articulated two boom face drilling jumbo with named left and right booms carrying feed beams, drill carriages, rods and centralisers, a covered operator platform, a cable reel and a water tank. Dimensions 2.88 by 2.55 by 12.57 m (X by Y by Z), metre units, +Y up, +Z forward, resting on y=0. Named pivot nodes: wheel-front-right/dark, wheel-front-right/steel, wheel-front-left/dark, wheel-front-left/steel, wheel-rear-right/dark, wheel-rear-right/steel, wheel-rear-left/dark, wheel-rear-left/steel, boom-left/paint, boom-left/steel, boom-left/hiVis, boom-left/dark, boom-right/paint, boom-right/steel, boom-right/hiVis, boom-right/dark. Rigid node-transform clips: wheel-roll and tilt. No skinning. No collision or navigation data.",
+  "file_format": "GLB",
+  "regional_reference": "https://3dassets.dev/packs/underground-mine-and-shaft-works",
+  "sha256": "bc65a6d0d9c10bf22f95c17f80f0db63e3d7b3c60776b46c7e8689eaf90468f4",
+  "files": [
+    {
+      "path": "Assets/International/V44-112/V44-3DASSETS-24494/underground-mine-and-shaft-works-drill-jumbo-two-boom-6f3a6280.glb",
+      "bytes": 179320,
+      "sha256": "bc65a6d0d9c10bf22f95c17f80f0db63e3d7b3c60776b46c7e8689eaf90468f4",
+      "package": {
+        "path": "Delivery/V32/V44-3DASSETS-24494.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "343dbbb4183428b1b39573d9c964532eeb0200d472f6c89a00687d7996e84aa1",
+        "bytes": 31829,
+        "parts": [
+          {
+            "path": "Delivery/V32/V44-3DASSETS-24494.glb.gz.part000",
+            "git_blob": "546433f407ff4dc9577aba12a96a0a67f9fb39f4",
+            "bytes": 31829,
+            "sha256": "343dbbb4183428b1b39573d9c964532eeb0200d472f6c89a00687d7996e84aa1",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/546433f407ff4dc9577aba12a96a0a67f9fb39f4"
+          }
+        ]
+      }
+    }
+  ],
+  "category": "vehicles machinery",
+  "batch": 112,
+  "vehicle_subtype": "Construction machinery",
+  "asset_id": "V44-3DASSETS-24494",
+  "asset_name": "Two boom face drilling jumbo",
+  "classification": "International",
+  "original_source_url": "https://3dassets.dev/assets/underground-mine-and-shaft-works-drill-jumbo-two-boom-6f3a6280",
+  "original_creator": "3D Assets (provider-reported AI-assisted original)",
+  "license_evidence": "https://3dassets.dev/packs/underground-mine-and-shaft-works",
+  "primary_repository_path": "Assets/International/V44-112/V44-3DASSETS-24494/underground-mine-and-shaft-works-drill-jumbo-two-boom-6f3a6280.glb",
+  "repository": "muse-3d-vehicles-machinery",
+  "revision": "c04feeb3373557062185f963e9efc72b8dfcb027",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V44-3DASSETS-24494",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": null,
+  "source_git_blob": null,
+  "source_pack_license": "Licenses/V44-112-SOURCE-underground-mine-and-shaft-works.json",
+  "provider_original_url": "https://cdn.3dassets.dev/assets/24494/v1/model.glb",
+  "provider_ai_generated": true
+}

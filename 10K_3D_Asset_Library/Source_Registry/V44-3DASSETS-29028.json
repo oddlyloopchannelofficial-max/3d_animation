@@ -1,0 +1,55 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "Scooter — 3D Assets (provider-reported AI-assisted original); CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/\nOriginal binary: https://cdn.3dassets.dev/assets/29028/v1/model.glb\nLicense evidence: https://3dassets.dev/packs/pixel-modern-city-street\nLossless gzip package; attribution optional.\n",
+  "context": "International vehicle; source creator and CC0 license evidence preserved. No Indian provenance. Publisher reports AI-assisted model creation; actual original published GLB independently validated.",
+  "model_type": "GLB complete vehicle",
+  "description": "Small city scooter, 1.9 m long, with a legshield, an oak seat and two rolling wheels. Pixel art 3D model for street scenes. Dimensions 0.66 by 1.41 by 1.84 m (X by Y by Z). Metre units, +Y up, +Z front, origin on the footprint at ground level. Animated pivot nodes: wheel-front at (0.00, 0.26, 0.66) m; wheel-rear at (0.00, 0.26, -0.62) m. Faces +Z. The wheels roll; the handlebars and stand are fixed and there is no rider. Pixel Modern palette: warm white render, light oak, charcoal, slate blue, sage, coral, a mustard glow and a screen cyan, every one of them a 32 px nearest-filtered pixel map. Rigid node-transform clips: roll. No skinning. No collision or navigation data.",
+  "file_format": "GLB",
+  "regional_reference": "https://3dassets.dev/packs/pixel-modern-city-street",
+  "sha256": "fdb959f1a80cf2b24a0b4b4578e64faf8066fc3797df6095c2b18b7157823884",
+  "files": [
+    {
+      "path": "Assets/International/V44-112/V44-3DASSETS-29028/pixel-modern-city-street-scooter-a82b56af.glb",
+      "bytes": 16100,
+      "sha256": "fdb959f1a80cf2b24a0b4b4578e64faf8066fc3797df6095c2b18b7157823884",
+      "package": {
+        "path": "Delivery/V32/V44-3DASSETS-29028.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "80be78d328fc02413a99b8cb5ef266c75715cd3eda2b07e80a0de9a444816187",
+        "bytes": 3417,
+        "parts": [
+          {
+            "path": "Delivery/V32/V44-3DASSETS-29028.glb.gz.part000",
+            "git_blob": "911866ea932431f76b32b98b2bab1add55436a25",
+            "bytes": 3417,
+            "sha256": "80be78d328fc02413a99b8cb5ef266c75715cd3eda2b07e80a0de9a444816187",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/911866ea932431f76b32b98b2bab1add55436a25"
+          }
+        ]
+      }
+    }
+  ],
+  "category": "vehicles machinery",
+  "batch": 112,
+  "vehicle_subtype": "Motorcycles scooters bicycles",
+  "asset_id": "V44-3DASSETS-29028",
+  "asset_name": "Scooter",
+  "classification": "International",
+  "original_source_url": "https://3dassets.dev/assets/pixel-modern-city-street-scooter-a82b56af",
+  "original_creator": "3D Assets (provider-reported AI-assisted original)",
+  "license_evidence": "https://3dassets.dev/packs/pixel-modern-city-street",
+  "primary_repository_path": "Assets/International/V44-112/V44-3DASSETS-29028/pixel-modern-city-street-scooter-a82b56af.glb",
+  "repository": "muse-3d-vehicles-machinery",
+  "revision": "c04feeb3373557062185f963e9efc72b8dfcb027",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V44-3DASSETS-29028",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": null,
+  "source_git_blob": null,
+  "source_pack_license": "Licenses/V44-112-SOURCE-pixel-modern-city-street.json",
+  "provider_original_url": "https://cdn.3dassets.dev/assets/29028/v1/model.glb",
+  "provider_ai_generated": true
+}

@@ -1,0 +1,55 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "Compact utility tractor — 3D Assets (provider-reported AI-assisted original); CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/\nOriginal binary: https://cdn.3dassets.dev/assets/16844/v1/model.glb\nLicense evidence: https://3dassets.dev/packs/arable-fields-and-farm-machinery\nLossless gzip package; attribution optional.\n",
+  "context": "International vehicle; source creator and CC0 license evidence preserved. No Indian provenance. Publisher reports AI-assisted model creation; actual original published GLB independently validated.",
+  "model_type": "GLB complete vehicle",
+  "description": "A small open-station utility tractor with a folding roll bar, exposed operator platform, seat and steering wheel, narrow lug tyres and a compact three-point linkage. Measures 1.80 by 1.98 by 3.81 m (X by Y by Z), metre units, +Y up, +Z forward, resting on y=0. Named nodes with their own pivots: steering-wheel, wheel-rear-right, wheel-rear-left, wheel-front-right, wheel-front-left. Rigid node-transform clips: steer and wheel-roll. No skinning. No collision or navigation data.",
+  "file_format": "GLB",
+  "regional_reference": "https://3dassets.dev/packs/arable-fields-and-farm-machinery",
+  "sha256": "a729e95f9c68f2a6e4a1de0977c6506db9d1ba7b3007af1f756889839dc53cf5",
+  "files": [
+    {
+      "path": "Assets/International/V44-112/V44-3DASSETS-16844/arable-fields-and-farm-machinery-compact-utility-tract-ba4f3e71.glb",
+      "bytes": 254448,
+      "sha256": "a729e95f9c68f2a6e4a1de0977c6506db9d1ba7b3007af1f756889839dc53cf5",
+      "package": {
+        "path": "Delivery/V32/V44-3DASSETS-16844.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "1daf8041ff579e591d246eabb1215e87c26ba2a7801e5617e804c07c4952d805",
+        "bytes": 48825,
+        "parts": [
+          {
+            "path": "Delivery/V32/V44-3DASSETS-16844.glb.gz.part000",
+            "git_blob": "3064db795eb28445447f696ea886aa626c9d61f0",
+            "bytes": 48825,
+            "sha256": "1daf8041ff579e591d246eabb1215e87c26ba2a7801e5617e804c07c4952d805",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/3064db795eb28445447f696ea886aa626c9d61f0"
+          }
+        ]
+      }
+    }
+  ],
+  "category": "vehicles machinery",
+  "batch": 112,
+  "vehicle_subtype": "Agricultural vehicles",
+  "asset_id": "V44-3DASSETS-16844",
+  "asset_name": "Compact utility tractor",
+  "classification": "International",
+  "original_source_url": "https://3dassets.dev/assets/arable-fields-and-farm-machinery-compact-utility-tract-ba4f3e71",
+  "original_creator": "3D Assets (provider-reported AI-assisted original)",
+  "license_evidence": "https://3dassets.dev/packs/arable-fields-and-farm-machinery",
+  "primary_repository_path": "Assets/International/V44-112/V44-3DASSETS-16844/arable-fields-and-farm-machinery-compact-utility-tract-ba4f3e71.glb",
+  "repository": "muse-3d-vehicles-machinery",
+  "revision": "c04feeb3373557062185f963e9efc72b8dfcb027",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V44-3DASSETS-16844",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": null,
+  "source_git_blob": null,
+  "source_pack_license": "Licenses/V44-112-SOURCE-arable-fields-and-farm-machinery.json",
+  "provider_original_url": "https://cdn.3dassets.dev/assets/16844/v1/model.glb",
+  "provider_ai_generated": true
+}

@@ -1,0 +1,55 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "Modern Tractor — 3D Assets (provider-reported AI-assisted original); CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/\nOriginal binary: https://cdn.3dassets.dev/assets/29109/v1/model.glb\nLicense evidence: https://3dassets.dev/packs/pixel-modern-farm\nLossless gzip package; attribution optional.\n",
+  "context": "International vehicle; source creator and CC0 license evidence preserved. No Indian provenance. Publisher reports AI-assisted model creation; actual original published GLB independently validated.",
+  "model_type": "GLB complete vehicle",
+  "description": "Modern farm tractor with a glazed cab, big rear tyres, work lights and a rear linkage. Dimensions 2.39 × 3.29 × 4.58 m (X × Y × Z). Footprint centred origin resting at ground level. Metres, +Y up, +Z front. Named pivot nodes: door-l at -0.89, 0.00, 0.22; wheel-rl at -0.95, 0.82, -0.62; wheel-rr at 0.95, 0.82, -0.62; wheel-fl at -0.85, 0.52, 1.50; wheel-fr at 0.85, 0.52, 1.50. 2.34 m wide, 4.4 m long and 3.29 m to the cab roof. The cab door is an animated node and all four wheels roll on their own axles. The linkage, exhaust and lights do not move. Rigid node-transform clips: open, close and roll. No skinning. Pixel Modern family palette (warm white, light oak, soil brown, charcoal, slate blue, sage, coral, mustard and a screen cyan) with 32 px nearest filtered maps on every surface. Free 3D model for a modern farming game: pixel art 3D built low poly, CC0 and ready for Unity, Godot, Unreal, three.js and Blender. Original design with blank painted panels; no brands, logos or copied artwork.",
+  "file_format": "GLB",
+  "regional_reference": "https://3dassets.dev/packs/pixel-modern-farm",
+  "sha256": "b0b5bd2bd699a05339b5d1c4d9dc606f15879a714fc5eb7a22df971ca92f7262",
+  "files": [
+    {
+      "path": "Assets/International/V44-112/V44-3DASSETS-29109/pixel-modern-farm-modern-tractor-530ac005.glb",
+      "bytes": 44672,
+      "sha256": "b0b5bd2bd699a05339b5d1c4d9dc606f15879a714fc5eb7a22df971ca92f7262",
+      "package": {
+        "path": "Delivery/V32/V44-3DASSETS-29109.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "c408af43b4a53ae6eba11d8a7728b093b87bb3504166f8c1c884676930bf0eab",
+        "bytes": 8405,
+        "parts": [
+          {
+            "path": "Delivery/V32/V44-3DASSETS-29109.glb.gz.part000",
+            "git_blob": "91feb4d57c0a122d0ab95de1d655cb3c626e8dc9",
+            "bytes": 8405,
+            "sha256": "c408af43b4a53ae6eba11d8a7728b093b87bb3504166f8c1c884676930bf0eab",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/91feb4d57c0a122d0ab95de1d655cb3c626e8dc9"
+          }
+        ]
+      }
+    }
+  ],
+  "category": "vehicles machinery",
+  "batch": 112,
+  "vehicle_subtype": "Agricultural vehicles",
+  "asset_id": "V44-3DASSETS-29109",
+  "asset_name": "Modern Tractor",
+  "classification": "International",
+  "original_source_url": "https://3dassets.dev/assets/pixel-modern-farm-modern-tractor-530ac005",
+  "original_creator": "3D Assets (provider-reported AI-assisted original)",
+  "license_evidence": "https://3dassets.dev/packs/pixel-modern-farm",
+  "primary_repository_path": "Assets/International/V44-112/V44-3DASSETS-29109/pixel-modern-farm-modern-tractor-530ac005.glb",
+  "repository": "muse-3d-vehicles-machinery",
+  "revision": "c04feeb3373557062185f963e9efc72b8dfcb027",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V44-3DASSETS-29109",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": null,
+  "source_git_blob": null,
+  "source_pack_license": "Licenses/V44-112-SOURCE-pixel-modern-farm.json",
+  "provider_original_url": "https://cdn.3dassets.dev/assets/29109/v1/model.glb",
+  "provider_ai_generated": true
+}

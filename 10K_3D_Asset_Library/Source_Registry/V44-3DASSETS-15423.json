@@ -1,0 +1,55 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "Supermoto single — 3D Assets (provider-reported AI-assisted original); CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/\nOriginal binary: https://cdn.3dassets.dev/assets/15423/v1/model.glb\nLicense evidence: https://3dassets.dev/packs/motorcycle-racing-and-street-bikes\nLossless gzip package; attribution optional.\n",
+  "context": "International vehicle; source creator and CC0 license evidence preserved. No Indian provenance. Publisher reports AI-assisted model creation; actual original published GLB independently validated.",
+  "model_type": "GLB complete vehicle",
+  "description": "Supermoto single. Bounds 0.760 x 1.320 x 2.195 metres (X/Y/Z). +Y up, nose +Z, wheel axles X. Wheels, handlebar and side stand have named pivots when present. Clips: wheel-roll, steer, side-stand-up. Rigid node transforms, no skinning. No collision or navigation data. Ground origin at y=0. Blank signage has no manufacturer or sponsor branding.",
+  "file_format": "GLB",
+  "regional_reference": "https://3dassets.dev/packs/motorcycle-racing-and-street-bikes",
+  "sha256": "9d2fec87cb7c9daae28f6629acfde5acd8965bd9861f700b16e7a64b4c114776",
+  "files": [
+    {
+      "path": "Assets/International/V44-112/V44-3DASSETS-15423/motorcycle-racing-and-street-bikes-supermoto-dda61d95.glb",
+      "bytes": 245348,
+      "sha256": "9d2fec87cb7c9daae28f6629acfde5acd8965bd9861f700b16e7a64b4c114776",
+      "package": {
+        "path": "Delivery/V32/V44-3DASSETS-15423.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "3c40d8b3f2e81f7ca36ae6665ae85f2b23e98de9c6897fa7fa47443dbdf7a4b2",
+        "bytes": 47581,
+        "parts": [
+          {
+            "path": "Delivery/V32/V44-3DASSETS-15423.glb.gz.part000",
+            "git_blob": "b9fa5a885907db6061b384986a8b7c895cf0fd43",
+            "bytes": 47581,
+            "sha256": "3c40d8b3f2e81f7ca36ae6665ae85f2b23e98de9c6897fa7fa47443dbdf7a4b2",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/b9fa5a885907db6061b384986a8b7c895cf0fd43"
+          }
+        ]
+      }
+    }
+  ],
+  "category": "vehicles machinery",
+  "batch": 112,
+  "vehicle_subtype": "Motorcycles scooters bicycles",
+  "asset_id": "V44-3DASSETS-15423",
+  "asset_name": "Supermoto single",
+  "classification": "International",
+  "original_source_url": "https://3dassets.dev/assets/motorcycle-racing-and-street-bikes-supermoto-dda61d95",
+  "original_creator": "3D Assets (provider-reported AI-assisted original)",
+  "license_evidence": "https://3dassets.dev/packs/motorcycle-racing-and-street-bikes",
+  "primary_repository_path": "Assets/International/V44-112/V44-3DASSETS-15423/motorcycle-racing-and-street-bikes-supermoto-dda61d95.glb",
+  "repository": "muse-3d-vehicles-machinery",
+  "revision": "c04feeb3373557062185f963e9efc72b8dfcb027",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V44-3DASSETS-15423",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": null,
+  "source_git_blob": null,
+  "source_pack_license": "Licenses/V44-112-SOURCE-motorcycle-racing-and-street-bikes.json",
+  "provider_original_url": "https://cdn.3dassets.dev/assets/15423/v1/model.glb",
+  "provider_ai_generated": true
+}

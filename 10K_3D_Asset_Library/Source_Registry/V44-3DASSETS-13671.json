@@ -1,0 +1,55 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "Articulated low floor tram — 3D Assets (provider-reported AI-assisted original); CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/\nOriginal binary: https://cdn.3dassets.dev/assets/13671/v1/model.glb\nLicense evidence: https://3dassets.dev/packs/modern-rail-and-metro-network\nLossless gzip package; attribution optional.\n",
+  "context": "International vehicle; source creator and CC0 license evidence preserved. No Indian provenance. Publisher reports AI-assisted model creation; actual original published GLB independently validated.",
+  "model_type": "GLB complete vehicle",
+  "description": "A three section articulated low floor tram: two long cab modules and a short centre module joined by concertina bellows, a 0.38 m floor line, raked cab ends with wrap-around screens and route displays, five double doors on each side with step boards, three small wheel bogies and a single arm pantograph. Wheel flanges rest on y=0 so the rail plane sits at y=0.03; place the unit at y=0.57 over a track module. The unit is a fixed formation and carries no coupler ports. Bounding size 2.56 x 5.51 x 24.75 m (X x Y x Z). Metre units, +Y up, +Z forward, resting at y=0. Named pivot nodes: door-r1-a, door-r1-b, door-r2-a, door-r2-b, door-r3-a, door-r3-b, door-r4-a, door-r4-b, door-r5-a, door-r5-b and 25 more. Rigid node-transform clips: open, close and wheel-roll. No skinning. No collision or navigation data.",
+  "file_format": "GLB",
+  "regional_reference": "https://3dassets.dev/packs/modern-rail-and-metro-network",
+  "sha256": "8bc39ae138508497a0417a34d20525f76308f78e3781a52d640b8dab69d9dd89",
+  "files": [
+    {
+      "path": "Assets/International/V44-112/V44-3DASSETS-13671/modern-rail-and-metro-network-low-floor-tram-127edad7.glb",
+      "bytes": 425196,
+      "sha256": "8bc39ae138508497a0417a34d20525f76308f78e3781a52d640b8dab69d9dd89",
+      "package": {
+        "path": "Delivery/V32/V44-3DASSETS-13671.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "560365b01dbe8a15e48c1507720170b44b9a8538dab4ce49f3e85d360a00eb3a",
+        "bytes": 73384,
+        "parts": [
+          {
+            "path": "Delivery/V32/V44-3DASSETS-13671.glb.gz.part000",
+            "git_blob": "ad6857ce38fc33f355610172a1caf9e762373d57",
+            "bytes": 73384,
+            "sha256": "560365b01dbe8a15e48c1507720170b44b9a8538dab4ce49f3e85d360a00eb3a",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/ad6857ce38fc33f355610172a1caf9e762373d57"
+          }
+        ]
+      }
+    }
+  ],
+  "category": "vehicles machinery",
+  "batch": 112,
+  "vehicle_subtype": "Trains railway",
+  "asset_id": "V44-3DASSETS-13671",
+  "asset_name": "Articulated low floor tram",
+  "classification": "International",
+  "original_source_url": "https://3dassets.dev/assets/modern-rail-and-metro-network-low-floor-tram-127edad7",
+  "original_creator": "3D Assets (provider-reported AI-assisted original)",
+  "license_evidence": "https://3dassets.dev/packs/modern-rail-and-metro-network",
+  "primary_repository_path": "Assets/International/V44-112/V44-3DASSETS-13671/modern-rail-and-metro-network-low-floor-tram-127edad7.glb",
+  "repository": "muse-3d-vehicles-machinery",
+  "revision": "c04feeb3373557062185f963e9efc72b8dfcb027",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V44-3DASSETS-13671",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": null,
+  "source_git_blob": null,
+  "source_pack_license": "Licenses/V44-112-SOURCE-modern-rail-and-metro-network.json",
+  "provider_original_url": "https://cdn.3dassets.dev/assets/13671/v1/model.glb",
+  "provider_ai_generated": true
+}

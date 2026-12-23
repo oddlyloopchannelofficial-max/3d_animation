@@ -1,0 +1,55 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "Skid steer loader with sorting grapple — 3D Assets (provider-reported AI-assisted original); CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/\nOriginal binary: https://cdn.3dassets.dev/assets/35690/v1/model.glb\nLicense evidence: https://3dassets.dev/packs/demolition-and-site-clearance\nLossless gzip package; attribution optional.\n",
+  "context": "International vehicle; source creator and CC0 license evidence preserved. No Indian provenance. Publisher reports AI-assisted model creation; actual original published GLB independently validated.",
+  "model_type": "GLB complete vehicle",
+  "description": "Compact skid steer 3.4 m long on four solid tyres: an orange body with a guarded glazed cab, side lift arms that raise and a sorting grapple on the coupler whose top jaw opens, the machine that picks salvage out of a pile. Free 3D model for demolition, site clearance and construction game scenes in Unity, Godot, Unreal, three.js and Blender. Overall 1.86 by 2.73 by 4.31 m (X by Y by Z). Metre units, +Y up, the working face toward +Z, resting on y=0 with the origin on the footprint. The grapple hangs off the lift arms as a parented node, so raising the arms carries the grapple with it. Rigid node-transform clips: boom-open, boom-close, grapple-open, grapple-close and wheel-roll. No skinning. The lift and tilt rams are solid stubs, the lower grapple tines are fixed to the head and only the top jaw opens, and the hoses are modelled solid; the arms raise, the jaw opens and the four wheels roll. No plant manufacturer name, badge or model number appears anywhere. No plant manufacturer, demolition contractor or equipment brand name, badge or artwork anywhere: every livery is invented and every sign face and plate is blank.",
+  "file_format": "GLB",
+  "regional_reference": "https://3dassets.dev/packs/demolition-and-site-clearance",
+  "sha256": "066d35fbc2cd0ea5200c0023ad32ead009949d4c7cafd73ef8599e6be40c7af3",
+  "files": [
+    {
+      "path": "Assets/International/V44-112/V44-3DASSETS-35690/demolition-and-site-clearance-demolition-and-site-clea-9ee005cd.glb",
+      "bytes": 66404,
+      "sha256": "066d35fbc2cd0ea5200c0023ad32ead009949d4c7cafd73ef8599e6be40c7af3",
+      "package": {
+        "path": "Delivery/V32/V44-3DASSETS-35690.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "a6cd1fa3df90197b2559dbf43163c6e3059227eb8c04d2d43d12ae11c02c67c6",
+        "bytes": 14804,
+        "parts": [
+          {
+            "path": "Delivery/V32/V44-3DASSETS-35690.glb.gz.part000",
+            "git_blob": "6e756abe8109dc3c76bd9dc8017a94f836d3cbc3",
+            "bytes": 14804,
+            "sha256": "a6cd1fa3df90197b2559dbf43163c6e3059227eb8c04d2d43d12ae11c02c67c6",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/6e756abe8109dc3c76bd9dc8017a94f836d3cbc3"
+          }
+        ]
+      }
+    }
+  ],
+  "category": "vehicles machinery",
+  "batch": 112,
+  "vehicle_subtype": "Construction machinery",
+  "asset_id": "V44-3DASSETS-35690",
+  "asset_name": "Skid steer loader with sorting grapple",
+  "classification": "International",
+  "original_source_url": "https://3dassets.dev/assets/demolition-and-site-clearance-demolition-and-site-clea-9ee005cd",
+  "original_creator": "3D Assets (provider-reported AI-assisted original)",
+  "license_evidence": "https://3dassets.dev/packs/demolition-and-site-clearance",
+  "primary_repository_path": "Assets/International/V44-112/V44-3DASSETS-35690/demolition-and-site-clearance-demolition-and-site-clea-9ee005cd.glb",
+  "repository": "muse-3d-vehicles-machinery",
+  "revision": "c04feeb3373557062185f963e9efc72b8dfcb027",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V44-3DASSETS-35690",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": null,
+  "source_git_blob": null,
+  "source_pack_license": "Licenses/V44-112-SOURCE-demolition-and-site-clearance.json",
+  "provider_original_url": "https://cdn.3dassets.dev/assets/35690/v1/model.glb",
+  "provider_ai_generated": true
+}

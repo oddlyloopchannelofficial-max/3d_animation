@@ -1,0 +1,55 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "Supersport middleweight — 3D Assets (provider-reported AI-assisted original); CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/\nOriginal binary: https://cdn.3dassets.dev/assets/15422/v1/model.glb\nLicense evidence: https://3dassets.dev/packs/motorcycle-racing-and-street-bikes\nLossless gzip package; attribution optional.\n",
+  "context": "International vehicle; source creator and CC0 license evidence preserved. No Indian provenance. Publisher reports AI-assisted model creation; actual original published GLB independently validated.",
+  "model_type": "GLB complete vehicle",
+  "description": "Supersport middleweight. Bounds 0.760 x 1.190 x 2.085 metres (X/Y/Z). +Y up, nose +Z, wheel axles X. Wheels, handlebar and side stand have named pivots when present. Clips: wheel-roll, steer, side-stand-up. Rigid node transforms, no skinning. No collision or navigation data. Ground origin at y=0. Blank signage has no manufacturer or sponsor branding.",
+  "file_format": "GLB",
+  "regional_reference": "https://3dassets.dev/packs/motorcycle-racing-and-street-bikes",
+  "sha256": "0463dfd59acba504388d2a366b3d7c4bb3e7337497baba8daaeefee3752e63f9",
+  "files": [
+    {
+      "path": "Assets/International/V44-112/V44-3DASSETS-15422/motorcycle-racing-and-street-bikes-supersport-middlewe-85dc68e0.glb",
+      "bytes": 259736,
+      "sha256": "0463dfd59acba504388d2a366b3d7c4bb3e7337497baba8daaeefee3752e63f9",
+      "package": {
+        "path": "Delivery/V32/V44-3DASSETS-15422.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "d908afbea77cab0c59fc695a506619f9d3d197cdb164416093eb8d7db1b8b668",
+        "bytes": 50496,
+        "parts": [
+          {
+            "path": "Delivery/V32/V44-3DASSETS-15422.glb.gz.part000",
+            "git_blob": "28e81d2319a1755aa177861c79f60b0e25962a6b",
+            "bytes": 50496,
+            "sha256": "d908afbea77cab0c59fc695a506619f9d3d197cdb164416093eb8d7db1b8b668",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/28e81d2319a1755aa177861c79f60b0e25962a6b"
+          }
+        ]
+      }
+    }
+  ],
+  "category": "vehicles machinery",
+  "batch": 112,
+  "vehicle_subtype": "Motorcycles scooters bicycles",
+  "asset_id": "V44-3DASSETS-15422",
+  "asset_name": "Supersport middleweight",
+  "classification": "International",
+  "original_source_url": "https://3dassets.dev/assets/motorcycle-racing-and-street-bikes-supersport-middlewe-85dc68e0",
+  "original_creator": "3D Assets (provider-reported AI-assisted original)",
+  "license_evidence": "https://3dassets.dev/packs/motorcycle-racing-and-street-bikes",
+  "primary_repository_path": "Assets/International/V44-112/V44-3DASSETS-15422/motorcycle-racing-and-street-bikes-supersport-middlewe-85dc68e0.glb",
+  "repository": "muse-3d-vehicles-machinery",
+  "revision": "c04feeb3373557062185f963e9efc72b8dfcb027",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V44-3DASSETS-15422",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": null,
+  "source_git_blob": null,
+  "source_pack_license": "Licenses/V44-112-SOURCE-motorcycle-racing-and-street-bikes.json",
+  "provider_original_url": "https://cdn.3dassets.dev/assets/15422/v1/model.glb",
+  "provider_ai_generated": true
+}

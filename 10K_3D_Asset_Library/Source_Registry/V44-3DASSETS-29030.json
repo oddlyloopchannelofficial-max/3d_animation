@@ -1,0 +1,55 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "Bicycle — 3D Assets (provider-reported AI-assisted original); CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/\nOriginal binary: https://cdn.3dassets.dev/assets/29030/v1/model.glb\nLicense evidence: https://3dassets.dev/packs/pixel-modern-city-street\nLossless gzip package; attribution optional.\n",
+  "context": "International vehicle; source creator and CC0 license evidence preserved. No Indian provenance. Publisher reports AI-assisted model creation; actual original published GLB independently validated.",
+  "model_type": "GLB complete vehicle",
+  "description": "City bicycle with a diamond frame, an oak saddle and a rear rack. Both wheels roll on their own nodes. Dimensions 0.50 by 1.03 by 1.78 m (X by Y by Z). Metre units, +Y up, +Z front, origin on the footprint at ground level. Animated pivot nodes: wheel-front at (0.00, 0.34, 0.55) m; wheel-rear at (0.00, 0.34, -0.55) m. Faces +Z and stands upright without a stand, so place it against a rack or a wall. Handlebars and pedals are fixed. Pixel Modern palette: warm white render, light oak, charcoal, slate blue, sage, coral, a mustard glow and a screen cyan, every one of them a 32 px nearest-filtered pixel map. Rigid node-transform clips: roll. No skinning. No collision or navigation data.",
+  "file_format": "GLB",
+  "regional_reference": "https://3dassets.dev/packs/pixel-modern-city-street",
+  "sha256": "54f5f1617e3ad34e26faeebb0302c7b1d1da2dac14c6f869184ba9f3f1e57e05",
+  "files": [
+    {
+      "path": "Assets/International/V44-112/V44-3DASSETS-29030/pixel-modern-city-street-bicycle-ecfb4c16.glb",
+      "bytes": 13292,
+      "sha256": "54f5f1617e3ad34e26faeebb0302c7b1d1da2dac14c6f869184ba9f3f1e57e05",
+      "package": {
+        "path": "Delivery/V32/V44-3DASSETS-29030.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "a8c3cbcc1aee8a2f79ae97a0c17e7157a47a2feb0493d94063e7e3067c94a5a8",
+        "bytes": 3028,
+        "parts": [
+          {
+            "path": "Delivery/V32/V44-3DASSETS-29030.glb.gz.part000",
+            "git_blob": "cba674482353ad37ca15e97b7a52f4b033622cdb",
+            "bytes": 3028,
+            "sha256": "a8c3cbcc1aee8a2f79ae97a0c17e7157a47a2feb0493d94063e7e3067c94a5a8",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/cba674482353ad37ca15e97b7a52f4b033622cdb"
+          }
+        ]
+      }
+    }
+  ],
+  "category": "vehicles machinery",
+  "batch": 112,
+  "vehicle_subtype": "Motorcycles scooters bicycles",
+  "asset_id": "V44-3DASSETS-29030",
+  "asset_name": "Bicycle",
+  "classification": "International",
+  "original_source_url": "https://3dassets.dev/assets/pixel-modern-city-street-bicycle-ecfb4c16",
+  "original_creator": "3D Assets (provider-reported AI-assisted original)",
+  "license_evidence": "https://3dassets.dev/packs/pixel-modern-city-street",
+  "primary_repository_path": "Assets/International/V44-112/V44-3DASSETS-29030/pixel-modern-city-street-bicycle-ecfb4c16.glb",
+  "repository": "muse-3d-vehicles-machinery",
+  "revision": "c04feeb3373557062185f963e9efc72b8dfcb027",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V44-3DASSETS-29030",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": null,
+  "source_git_blob": null,
+  "source_pack_license": "Licenses/V44-112-SOURCE-pixel-modern-city-street.json",
+  "provider_original_url": "https://cdn.3dassets.dev/assets/29030/v1/model.glb",
+  "provider_ai_generated": true
+}

@@ -1,0 +1,55 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "Full-fairing sport tourer — 3D Assets (provider-reported AI-assisted original); CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/\nOriginal binary: https://cdn.3dassets.dev/assets/15428/v1/model.glb\nLicense evidence: https://3dassets.dev/packs/motorcycle-racing-and-street-bikes\nLossless gzip package; attribution optional.\n",
+  "context": "International vehicle; source creator and CC0 license evidence preserved. No Indian provenance. Publisher reports AI-assisted model creation; actual original published GLB independently validated.",
+  "model_type": "GLB complete vehicle",
+  "description": "Full-fairing sport tourer. Bounds 1.010 x 1.300 x 2.315 metres (X/Y/Z). +Y up, nose +Z, wheel axles X. Wheels, handlebar and side stand have named pivots when present. Clips: wheel-roll, steer, side-stand-up. Rigid node transforms, no skinning. No collision or navigation data. Ground origin at y=0. Blank signage has no manufacturer or sponsor branding.",
+  "file_format": "GLB",
+  "regional_reference": "https://3dassets.dev/packs/motorcycle-racing-and-street-bikes",
+  "sha256": "40610f912e8da22917804d58a229480e6d88785bf4e711b703dc476eba03e842",
+  "files": [
+    {
+      "path": "Assets/International/V44-112/V44-3DASSETS-15428/motorcycle-racing-and-street-bikes-sport-tourer-2a48833e.glb",
+      "bytes": 283280,
+      "sha256": "40610f912e8da22917804d58a229480e6d88785bf4e711b703dc476eba03e842",
+      "package": {
+        "path": "Delivery/V32/V44-3DASSETS-15428.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "7caad5d6343d5df51faa2fd214b307a27bea925b58b642d9f89363d1b3463dea",
+        "bytes": 55455,
+        "parts": [
+          {
+            "path": "Delivery/V32/V44-3DASSETS-15428.glb.gz.part000",
+            "git_blob": "f8e9155542a5501155101be8513110da8a6a519c",
+            "bytes": 55455,
+            "sha256": "7caad5d6343d5df51faa2fd214b307a27bea925b58b642d9f89363d1b3463dea",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/f8e9155542a5501155101be8513110da8a6a519c"
+          }
+        ]
+      }
+    }
+  ],
+  "category": "vehicles machinery",
+  "batch": 112,
+  "vehicle_subtype": "Motorcycles scooters bicycles",
+  "asset_id": "V44-3DASSETS-15428",
+  "asset_name": "Full-fairing sport tourer",
+  "classification": "International",
+  "original_source_url": "https://3dassets.dev/assets/motorcycle-racing-and-street-bikes-sport-tourer-2a48833e",
+  "original_creator": "3D Assets (provider-reported AI-assisted original)",
+  "license_evidence": "https://3dassets.dev/packs/motorcycle-racing-and-street-bikes",
+  "primary_repository_path": "Assets/International/V44-112/V44-3DASSETS-15428/motorcycle-racing-and-street-bikes-sport-tourer-2a48833e.glb",
+  "repository": "muse-3d-vehicles-machinery",
+  "revision": "c04feeb3373557062185f963e9efc72b8dfcb027",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V44-3DASSETS-15428",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": null,
+  "source_git_blob": null,
+  "source_pack_license": "Licenses/V44-112-SOURCE-motorcycle-racing-and-street-bikes.json",
+  "provider_original_url": "https://cdn.3dassets.dev/assets/15428/v1/model.glb",
+  "provider_ai_generated": true
+}

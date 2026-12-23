@@ -1,0 +1,55 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "Low racing sidecar outfit — 3D Assets (provider-reported AI-assisted original); CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/\nOriginal binary: https://cdn.3dassets.dev/assets/15419/v1/model.glb\nLicense evidence: https://3dassets.dev/packs/motorcycle-racing-and-street-bikes\nLossless gzip package; attribution optional.\n",
+  "context": "International vehicle; source creator and CC0 license evidence preserved. No Indian provenance. Publisher reports AI-assisted model creation; actual original published GLB independently validated.",
+  "model_type": "GLB complete vehicle",
+  "description": "Low racing sidecar outfit. Bounds 1.472 x 0.930 x 2.326 metres (X/Y/Z). +Y up, nose +Z, wheel axles X. Wheels, handlebar and side stand have named pivots when present. Clips: wheel-roll, steer, side-stand-up. Rigid node transforms, no skinning. No collision or navigation data. Ground origin at y=0. Blank signage has no manufacturer or sponsor branding.",
+  "file_format": "GLB",
+  "regional_reference": "https://3dassets.dev/packs/motorcycle-racing-and-street-bikes",
+  "sha256": "886db48e7b8f4ae87942db5ffd4c95807a1e652dbccdf6a6c0cd489d2d73778c",
+  "files": [
+    {
+      "path": "Assets/International/V44-112/V44-3DASSETS-15419/motorcycle-racing-and-street-bikes-sidecar-outfit-5cd7c32b.glb",
+      "bytes": 302960,
+      "sha256": "886db48e7b8f4ae87942db5ffd4c95807a1e652dbccdf6a6c0cd489d2d73778c",
+      "package": {
+        "path": "Delivery/V32/V44-3DASSETS-15419.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "4e7ed6320a7eb60bbbeb639f2cf64dbd7f2c8af4ef07ec5a63bccd84f8bcef08",
+        "bytes": 60189,
+        "parts": [
+          {
+            "path": "Delivery/V32/V44-3DASSETS-15419.glb.gz.part000",
+            "git_blob": "b7fdb1869aa313eb41c49e71b19059e3b9f4a054",
+            "bytes": 60189,
+            "sha256": "4e7ed6320a7eb60bbbeb639f2cf64dbd7f2c8af4ef07ec5a63bccd84f8bcef08",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/b7fdb1869aa313eb41c49e71b19059e3b9f4a054"
+          }
+        ]
+      }
+    }
+  ],
+  "category": "vehicles machinery",
+  "batch": 112,
+  "vehicle_subtype": "Motorcycles scooters bicycles",
+  "asset_id": "V44-3DASSETS-15419",
+  "asset_name": "Low racing sidecar outfit",
+  "classification": "International",
+  "original_source_url": "https://3dassets.dev/assets/motorcycle-racing-and-street-bikes-sidecar-outfit-5cd7c32b",
+  "original_creator": "3D Assets (provider-reported AI-assisted original)",
+  "license_evidence": "https://3dassets.dev/packs/motorcycle-racing-and-street-bikes",
+  "primary_repository_path": "Assets/International/V44-112/V44-3DASSETS-15419/motorcycle-racing-and-street-bikes-sidecar-outfit-5cd7c32b.glb",
+  "repository": "muse-3d-vehicles-machinery",
+  "revision": "c04feeb3373557062185f963e9efc72b8dfcb027",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V44-3DASSETS-15419",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": null,
+  "source_git_blob": null,
+  "source_pack_license": "Licenses/V44-112-SOURCE-motorcycle-racing-and-street-bikes.json",
+  "provider_original_url": "https://cdn.3dassets.dev/assets/15419/v1/model.glb",
+  "provider_ai_generated": true
+}

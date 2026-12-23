@@ -1,0 +1,55 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "Hatchback — 3D Assets (provider-reported AI-assisted original); CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/\nOriginal binary: https://cdn.3dassets.dev/assets/24896/v1/model.glb\nLicense evidence: https://3dassets.dev/packs/voxel-city-districts\nLossless gzip package; attribution optional.\n",
+  "context": "International vehicle; source creator and CC0 license evidence preserved. No Indian provenance. Publisher reports AI-assisted model creation; actual original published GLB independently validated.",
+  "model_type": "GLB complete vehicle",
+  "description": "Hatchback from the vehicles chapter. Solid cubic construction in metres, +Y up and +Z front. Dimensions 2.12 × 1.85 × 3.85 m. Cubic wheels turn on their own axles with a rigid wheel-roll clip; no skinning, collision or navigation data.",
+  "file_format": "GLB",
+  "regional_reference": "https://3dassets.dev/packs/voxel-city-districts",
+  "sha256": "23416312ca0bca339b7bf2db0faf2c349cbde45637a9d62b25be4c97e557c5f4",
+  "files": [
+    {
+      "path": "Assets/International/V44-112/V44-3DASSETS-24896/voxel-city-districts-hatchback-8e9ef3ee.glb",
+      "bytes": 10792,
+      "sha256": "23416312ca0bca339b7bf2db0faf2c349cbde45637a9d62b25be4c97e557c5f4",
+      "package": {
+        "path": "Delivery/V32/V44-3DASSETS-24896.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "961ddde8245c192117fec2e2b2fd7f560b7eaca838e93bc44b0b27854468fe92",
+        "bytes": 2176,
+        "parts": [
+          {
+            "path": "Delivery/V32/V44-3DASSETS-24896.glb.gz.part000",
+            "git_blob": "47d31c582d50305b78b64aad96496080899e3433",
+            "bytes": 2176,
+            "sha256": "961ddde8245c192117fec2e2b2fd7f560b7eaca838e93bc44b0b27854468fe92",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/47d31c582d50305b78b64aad96496080899e3433"
+          }
+        ]
+      }
+    }
+  ],
+  "category": "vehicles machinery",
+  "batch": 112,
+  "vehicle_subtype": "Cars SUVs taxis",
+  "asset_id": "V44-3DASSETS-24896",
+  "asset_name": "Hatchback",
+  "classification": "International",
+  "original_source_url": "https://3dassets.dev/assets/voxel-city-districts-hatchback-8e9ef3ee",
+  "original_creator": "3D Assets (provider-reported AI-assisted original)",
+  "license_evidence": "https://3dassets.dev/packs/voxel-city-districts",
+  "primary_repository_path": "Assets/International/V44-112/V44-3DASSETS-24896/voxel-city-districts-hatchback-8e9ef3ee.glb",
+  "repository": "muse-3d-vehicles-machinery",
+  "revision": "c04feeb3373557062185f963e9efc72b8dfcb027",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V44-3DASSETS-24896",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": null,
+  "source_git_blob": null,
+  "source_pack_license": "Licenses/V44-112-SOURCE-voxel-city-districts.json",
+  "provider_original_url": "https://cdn.3dassets.dev/assets/24896/v1/model.glb",
+  "provider_ai_generated": true
+}

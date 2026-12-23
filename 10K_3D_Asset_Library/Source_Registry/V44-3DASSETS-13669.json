@@ -1,0 +1,55 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "Tram train unit — 3D Assets (provider-reported AI-assisted original); CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/\nOriginal binary: https://cdn.3dassets.dev/assets/13669/v1/model.glb\nLicense evidence: https://3dassets.dev/packs/modern-rail-and-metro-network\nLossless gzip package; attribution optional.\n",
+  "context": "International vehicle; source creator and CC0 license evidence preserved. No Indian provenance. Publisher reports AI-assisted model creation; actual original published GLB independently validated.",
+  "model_type": "GLB complete vehicle",
+  "description": "A dual mode tram train that works both street tramways and heavy rail: two lofted sections on three bogies joined by concertina bellows, a 0.66 m floor line, wrap-around screens at both cab ends, four double doors a side, automatic couplers at modern coupler height, a single arm pantograph and collector shoegear on the leading bogie. Wheel flanges rest on y=0 so the rail plane sits at y=0.03; place the vehicle at y=0.57 over a track module to stand it on the railhead. Automatic coupler ports sit at each end at y=1.07. Bounding size 3.06 x 5.71 x 19.86 m (X x Y x Z). Metre units, +Y up, +Z forward, resting at y=0. Named pivot nodes: door-r1-a, door-r1-b, door-r2-a, door-r2-b, door-r3-a, door-r3-b, door-r4-a, door-r4-b, door-l1-a, door-l1-b and 21 more. Rigid node-transform clips: open, close and wheel-roll. No skinning. No collision or navigation data.",
+  "file_format": "GLB",
+  "regional_reference": "https://3dassets.dev/packs/modern-rail-and-metro-network",
+  "sha256": "b8d781c56e5be98f5c61deef7c417794905f71f8a8b0be5fbfcd0623e3b368e4",
+  "files": [
+    {
+      "path": "Assets/International/V44-112/V44-3DASSETS-13669/modern-rail-and-metro-network-tram-train-47d65a98.glb",
+      "bytes": 406956,
+      "sha256": "b8d781c56e5be98f5c61deef7c417794905f71f8a8b0be5fbfcd0623e3b368e4",
+      "package": {
+        "path": "Delivery/V32/V44-3DASSETS-13669.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "247e1ac903ee179e18459ca618ba2d386d737ec4f06ed7741b398d3b509bd6de",
+        "bytes": 70650,
+        "parts": [
+          {
+            "path": "Delivery/V32/V44-3DASSETS-13669.glb.gz.part000",
+            "git_blob": "9c3d8cfefe11edb298714b37ae372a88e1879984",
+            "bytes": 70650,
+            "sha256": "247e1ac903ee179e18459ca618ba2d386d737ec4f06ed7741b398d3b509bd6de",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/9c3d8cfefe11edb298714b37ae372a88e1879984"
+          }
+        ]
+      }
+    }
+  ],
+  "category": "vehicles machinery",
+  "batch": 112,
+  "vehicle_subtype": "Trains railway",
+  "asset_id": "V44-3DASSETS-13669",
+  "asset_name": "Tram train unit",
+  "classification": "International",
+  "original_source_url": "https://3dassets.dev/assets/modern-rail-and-metro-network-tram-train-47d65a98",
+  "original_creator": "3D Assets (provider-reported AI-assisted original)",
+  "license_evidence": "https://3dassets.dev/packs/modern-rail-and-metro-network",
+  "primary_repository_path": "Assets/International/V44-112/V44-3DASSETS-13669/modern-rail-and-metro-network-tram-train-47d65a98.glb",
+  "repository": "muse-3d-vehicles-machinery",
+  "revision": "c04feeb3373557062185f963e9efc72b8dfcb027",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V44-3DASSETS-13669",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": null,
+  "source_git_blob": null,
+  "source_pack_license": "Licenses/V44-112-SOURCE-modern-rail-and-metro-network.json",
+  "provider_original_url": "https://cdn.3dassets.dev/assets/13669/v1/model.glb",
+  "provider_ai_generated": true
+}

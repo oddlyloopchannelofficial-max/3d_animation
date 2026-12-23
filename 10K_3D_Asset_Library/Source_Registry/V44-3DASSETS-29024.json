@@ -1,0 +1,55 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "Hatchback — 3D Assets (provider-reported AI-assisted original); CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/\nOriginal binary: https://cdn.3dassets.dev/assets/29024/v1/model.glb\nLicense evidence: https://3dassets.dev/packs/pixel-modern-city-street\nLossless gzip package; attribution optional.\n",
+  "context": "International vehicle; source creator and CC0 license evidence preserved. No Indian provenance. Publisher reports AI-assisted model creation; actual original published GLB independently validated.",
+  "model_type": "GLB complete vehicle",
+  "description": "Compact three door hatchback, 3.9 m long, with hinged front doors and four rolling wheels. Free CC0 low poly game asset for modern city scenes. Dimensions 2.01 by 1.66 by 4.16 m (X by Y by Z). Metre units, +Y up, +Z front, origin on the footprint at ground level. Animated pivot nodes: door-left at (-0.95, 0.00, 1.00) m; door-right at (0.95, 0.00, 1.00) m; wheel-left-front at (-0.78, 0.32, 1.28) m; wheel-right-front at (0.78, 0.32, 1.28) m; wheel-left-rear at (-0.78, 0.32, -1.28) m; wheel-right-rear at (0.78, 0.32, -1.28) m. Faces +Z with the origin between the wheels at ground level. Bonnet, boot and mirrors are fixed; only the doors and wheels move. Pixel Modern palette: warm white render, light oak, charcoal, slate blue, sage, coral, a mustard glow and a screen cyan, every one of them a 32 px nearest-filtered pixel map. Rigid node-transform clips: open, close and roll. No skinning. No collision or navigation data.",
+  "file_format": "GLB",
+  "regional_reference": "https://3dassets.dev/packs/pixel-modern-city-street",
+  "sha256": "48d2b7b29720bf79993fbd8738b509ef2bca7ade26d66d8c6bcda386f24a3a24",
+  "files": [
+    {
+      "path": "Assets/International/V44-112/V44-3DASSETS-29024/pixel-modern-city-street-hatchback-2a09bf64.glb",
+      "bytes": 23428,
+      "sha256": "48d2b7b29720bf79993fbd8738b509ef2bca7ade26d66d8c6bcda386f24a3a24",
+      "package": {
+        "path": "Delivery/V32/V44-3DASSETS-29024.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "c468e7d782594b64c87c36f78ff3801230e87217670e81e59cf873fab6ccf0e4",
+        "bytes": 4433,
+        "parts": [
+          {
+            "path": "Delivery/V32/V44-3DASSETS-29024.glb.gz.part000",
+            "git_blob": "0e14dbad0769e79b7d70d72299057d7a417c6ba1",
+            "bytes": 4433,
+            "sha256": "c468e7d782594b64c87c36f78ff3801230e87217670e81e59cf873fab6ccf0e4",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/0e14dbad0769e79b7d70d72299057d7a417c6ba1"
+          }
+        ]
+      }
+    }
+  ],
+  "category": "vehicles machinery",
+  "batch": 112,
+  "vehicle_subtype": "Cars SUVs taxis",
+  "asset_id": "V44-3DASSETS-29024",
+  "asset_name": "Hatchback",
+  "classification": "International",
+  "original_source_url": "https://3dassets.dev/assets/pixel-modern-city-street-hatchback-2a09bf64",
+  "original_creator": "3D Assets (provider-reported AI-assisted original)",
+  "license_evidence": "https://3dassets.dev/packs/pixel-modern-city-street",
+  "primary_repository_path": "Assets/International/V44-112/V44-3DASSETS-29024/pixel-modern-city-street-hatchback-2a09bf64.glb",
+  "repository": "muse-3d-vehicles-machinery",
+  "revision": "c04feeb3373557062185f963e9efc72b8dfcb027",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V44-3DASSETS-29024",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": null,
+  "source_git_blob": null,
+  "source_pack_license": "Licenses/V44-112-SOURCE-pixel-modern-city-street.json",
+  "provider_original_url": "https://cdn.3dassets.dev/assets/29024/v1/model.glb",
+  "provider_ai_generated": true
+}

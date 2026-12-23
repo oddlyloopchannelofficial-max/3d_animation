@@ -1,0 +1,55 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "Articulated Bus — 3D Assets (provider-reported AI-assisted original); CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/\nOriginal binary: https://cdn.3dassets.dev/assets/24907/v1/model.glb\nLicense evidence: https://3dassets.dev/packs/voxel-city-districts\nLossless gzip package; attribution optional.\n",
+  "context": "International vehicle; source creator and CC0 license evidence preserved. No Indian provenance. Publisher reports AI-assisted model creation; actual original published GLB independently validated.",
+  "model_type": "GLB complete vehicle",
+  "description": "Articulated Bus from the vehicles chapter. Solid cubic construction in metres, +Y up and +Z front. Dimensions 2.82 × 3.00 × 14.35 m. Cubic wheels turn on their own axles with a rigid wheel-roll clip; no skinning, collision or navigation data.",
+  "file_format": "GLB",
+  "regional_reference": "https://3dassets.dev/packs/voxel-city-districts",
+  "sha256": "b53673b54e1c07368060ca3fb2d6a99e3240292027c4283f12c30aeca3b4467a",
+  "files": [
+    {
+      "path": "Assets/International/V44-112/V44-3DASSETS-24907/voxel-city-districts-articulated-bus-6b349922.glb",
+      "bytes": 27240,
+      "sha256": "b53673b54e1c07368060ca3fb2d6a99e3240292027c4283f12c30aeca3b4467a",
+      "package": {
+        "path": "Delivery/V32/V44-3DASSETS-24907.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "693c7f250b29895ae15389a017ef707e9b962263bae160cc4b6ef45bf645591f",
+        "bytes": 4654,
+        "parts": [
+          {
+            "path": "Delivery/V32/V44-3DASSETS-24907.glb.gz.part000",
+            "git_blob": "8192b7bc39fdfec87d35bfaf2f5d7cdde51585c4",
+            "bytes": 4654,
+            "sha256": "693c7f250b29895ae15389a017ef707e9b962263bae160cc4b6ef45bf645591f",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/8192b7bc39fdfec87d35bfaf2f5d7cdde51585c4"
+          }
+        ]
+      }
+    }
+  ],
+  "category": "vehicles machinery",
+  "batch": 112,
+  "vehicle_subtype": "Buses public transport",
+  "asset_id": "V44-3DASSETS-24907",
+  "asset_name": "Articulated Bus",
+  "classification": "International",
+  "original_source_url": "https://3dassets.dev/assets/voxel-city-districts-articulated-bus-6b349922",
+  "original_creator": "3D Assets (provider-reported AI-assisted original)",
+  "license_evidence": "https://3dassets.dev/packs/voxel-city-districts",
+  "primary_repository_path": "Assets/International/V44-112/V44-3DASSETS-24907/voxel-city-districts-articulated-bus-6b349922.glb",
+  "repository": "muse-3d-vehicles-machinery",
+  "revision": "c04feeb3373557062185f963e9efc72b8dfcb027",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V44-3DASSETS-24907",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": null,
+  "source_git_blob": null,
+  "source_pack_license": "Licenses/V44-112-SOURCE-voxel-city-districts.json",
+  "provider_original_url": "https://cdn.3dassets.dev/assets/24907/v1/model.glb",
+  "provider_ai_generated": true
+}

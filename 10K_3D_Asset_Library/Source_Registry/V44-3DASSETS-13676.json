@@ -1,0 +1,55 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "Electric freight locomotive — 3D Assets (provider-reported AI-assisted original); CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/\nOriginal binary: https://cdn.3dassets.dev/assets/13676/v1/model.glb\nLicense evidence: https://3dassets.dev/packs/modern-rail-and-metro-network\nLossless gzip package; attribution optional.\n",
+  "context": "International vehicle; source creator and CC0 license evidence preserved. No Indian provenance. Publisher reports AI-assisted model creation; actual original published GLB independently validated.",
+  "model_type": "GLB complete vehicle",
+  "description": "A four axle electric freight locomotive: a 20.9 m lofted body with raked cab ends and wrap-around screens, machine room louvre bands along both sides, a warning panel and headlight clusters at each end, cab access steps and grab handles. Two motor bogies with named wheelsets, an underslung transformer, roof insulators with a high voltage bus, a circuit breaker and two single arm pantographs, one raised and one folded. Wheel flanges rest on y=0 so the rail plane sits at y=0.03; place the vehicle at y=0.57 over a track module to stand it on the railhead. Automatic coupler ports sit at each end at y=1.07. Bounding size 3.53 x 5.91 x 20.88 m (X x Y x Z). Metre units, +Y up, +Z forward, resting at y=0. Named pivot nodes: pantograph-front-lower-arm, pantograph-front-upper-arm, pantograph-front-head, pantograph-rear-lower-arm, pantograph-rear-upper-arm, pantograph-rear-head, bogie-front-axle-1-right, bogie-front-axle-1-left, bogie-front-axle-2-right, bogie-front-axle-2-left and 4 more. Rigid node-transform clips: wheel-roll. No skinning. No collision or navigation data.",
+  "file_format": "GLB",
+  "regional_reference": "https://3dassets.dev/packs/modern-rail-and-metro-network",
+  "sha256": "a9295e1ca9e1ac3efd7b0ceb7fe01fea592d4842437b35aa782f5182e316b21e",
+  "files": [
+    {
+      "path": "Assets/International/V44-112/V44-3DASSETS-13676/modern-rail-and-metro-network-electric-freight-locomot-80264a6e.glb",
+      "bytes": 400472,
+      "sha256": "a9295e1ca9e1ac3efd7b0ceb7fe01fea592d4842437b35aa782f5182e316b21e",
+      "package": {
+        "path": "Delivery/V32/V44-3DASSETS-13676.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "c92c9365db575854f83691bb745f5d48e6487e3b339295416509d14e432d5fa2",
+        "bytes": 71574,
+        "parts": [
+          {
+            "path": "Delivery/V32/V44-3DASSETS-13676.glb.gz.part000",
+            "git_blob": "ce218f9eb14bec95c76867a9fb7e231daa852491",
+            "bytes": 71574,
+            "sha256": "c92c9365db575854f83691bb745f5d48e6487e3b339295416509d14e432d5fa2",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/ce218f9eb14bec95c76867a9fb7e231daa852491"
+          }
+        ]
+      }
+    }
+  ],
+  "category": "vehicles machinery",
+  "batch": 112,
+  "vehicle_subtype": "Trains railway",
+  "asset_id": "V44-3DASSETS-13676",
+  "asset_name": "Electric freight locomotive",
+  "classification": "International",
+  "original_source_url": "https://3dassets.dev/assets/modern-rail-and-metro-network-electric-freight-locomot-80264a6e",
+  "original_creator": "3D Assets (provider-reported AI-assisted original)",
+  "license_evidence": "https://3dassets.dev/packs/modern-rail-and-metro-network",
+  "primary_repository_path": "Assets/International/V44-112/V44-3DASSETS-13676/modern-rail-and-metro-network-electric-freight-locomot-80264a6e.glb",
+  "repository": "muse-3d-vehicles-machinery",
+  "revision": "c04feeb3373557062185f963e9efc72b8dfcb027",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V44-3DASSETS-13676",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": null,
+  "source_git_blob": null,
+  "source_pack_license": "Licenses/V44-112-SOURCE-modern-rail-and-metro-network.json",
+  "provider_original_url": "https://cdn.3dassets.dev/assets/13676/v1/model.glb",
+  "provider_ai_generated": true
+}

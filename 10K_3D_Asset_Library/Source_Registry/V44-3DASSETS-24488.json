@@ -1,0 +1,55 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "Side tipping ore cart — 3D Assets (provider-reported AI-assisted original); CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/\nOriginal binary: https://cdn.3dassets.dev/assets/24488/v1/model.glb\nLicense evidence: https://3dassets.dev/packs/underground-mine-and-shaft-works\nLossless gzip package; attribution optional.\n",
+  "context": "International vehicle; source creator and CC0 license evidence preserved. No Indian provenance. Publisher reports AI-assisted model creation; actual original published GLB independently validated.",
+  "model_type": "GLB complete vehicle",
+  "description": "A side tipping mine car of about one cubic metre on four flanged wheels, with a named tipping body, drawbars and buffers. Dimensions 1.80 by 1.49 by 2.48 m (X by Y by Z), metre units, +Y up, +Z forward, resting on y=0. Named pivot nodes: body/paint, body/steel, wheel-front-right, wheel-front-left, wheel-rear-right, wheel-rear-left. Rigid node-transform clips: tilt and wheel-roll. No skinning. No collision or navigation data.",
+  "file_format": "GLB",
+  "regional_reference": "https://3dassets.dev/packs/underground-mine-and-shaft-works",
+  "sha256": "43512b8c0d3966c6310569c0c2d8948cdb2caf27eaceab9d60a28332392825d9",
+  "files": [
+    {
+      "path": "Assets/International/V44-112/V44-3DASSETS-24488/underground-mine-and-shaft-works-ore-cart-3f953fa4.glb",
+      "bytes": 51404,
+      "sha256": "43512b8c0d3966c6310569c0c2d8948cdb2caf27eaceab9d60a28332392825d9",
+      "package": {
+        "path": "Delivery/V32/V44-3DASSETS-24488.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "37a5ceafacb81c5d27bd380aafe6725cc1729fa0a7390222c809f7a074ac0d41",
+        "bytes": 8367,
+        "parts": [
+          {
+            "path": "Delivery/V32/V44-3DASSETS-24488.glb.gz.part000",
+            "git_blob": "2a643daa4ce2bab794640d8c4677f643dd7380a9",
+            "bytes": 8367,
+            "sha256": "37a5ceafacb81c5d27bd380aafe6725cc1729fa0a7390222c809f7a074ac0d41",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/2a643daa4ce2bab794640d8c4677f643dd7380a9"
+          }
+        ]
+      }
+    }
+  ],
+  "category": "vehicles machinery",
+  "batch": 112,
+  "vehicle_subtype": "Construction machinery",
+  "asset_id": "V44-3DASSETS-24488",
+  "asset_name": "Side tipping ore cart",
+  "classification": "International",
+  "original_source_url": "https://3dassets.dev/assets/underground-mine-and-shaft-works-ore-cart-3f953fa4",
+  "original_creator": "3D Assets (provider-reported AI-assisted original)",
+  "license_evidence": "https://3dassets.dev/packs/underground-mine-and-shaft-works",
+  "primary_repository_path": "Assets/International/V44-112/V44-3DASSETS-24488/underground-mine-and-shaft-works-ore-cart-3f953fa4.glb",
+  "repository": "muse-3d-vehicles-machinery",
+  "revision": "c04feeb3373557062185f963e9efc72b8dfcb027",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V44-3DASSETS-24488",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": null,
+  "source_git_blob": null,
+  "source_pack_license": "Licenses/V44-112-SOURCE-underground-mine-and-shaft-works.json",
+  "provider_original_url": "https://cdn.3dassets.dev/assets/24488/v1/model.glb",
+  "provider_ai_generated": true
+}

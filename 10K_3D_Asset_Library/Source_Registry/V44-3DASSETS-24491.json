@@ -1,0 +1,55 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "Battery haulage locomotive — 3D Assets (provider-reported AI-assisted original); CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/\nOriginal binary: https://cdn.3dassets.dev/assets/24491/v1/model.glb\nLicense evidence: https://3dassets.dev/packs/underground-mine-and-shaft-works\nLossless gzip package; attribution optional.\n",
+  "context": "International vehicle; source creator and CC0 license evidence preserved. No Indian provenance. Publisher reports AI-assisted model creation; actual original published GLB independently validated.",
+  "model_type": "GLB complete vehicle",
+  "description": "A four wheel battery haulage locomotive for 750 mm gauge, with a battery box, a canopied operator bay, controllers, buffers and named wheels. Dimensions 1.50 by 1.98 by 4.80 m (X by Y by Z), metre units, +Y up, +Z forward, resting on y=0. Named pivot nodes: wheel-front-right, wheel-front-left, wheel-rear-right, wheel-rear-left. Rigid node-transform clips: wheel-roll. No skinning. No collision or navigation data.",
+  "file_format": "GLB",
+  "regional_reference": "https://3dassets.dev/packs/underground-mine-and-shaft-works",
+  "sha256": "e9d8f5d7a702b8cc4273b538ba4f6011eb72d462677daa7e8f8a863c7f106379",
+  "files": [
+    {
+      "path": "Assets/International/V44-112/V44-3DASSETS-24491/underground-mine-and-shaft-works-battery-locomotive-96292f16.glb",
+      "bytes": 98992,
+      "sha256": "e9d8f5d7a702b8cc4273b538ba4f6011eb72d462677daa7e8f8a863c7f106379",
+      "package": {
+        "path": "Delivery/V32/V44-3DASSETS-24491.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "85156bf78bbb4315e12b74e0243e799677ebbf2ae01ed01c24c6305c716f05ed",
+        "bytes": 15911,
+        "parts": [
+          {
+            "path": "Delivery/V32/V44-3DASSETS-24491.glb.gz.part000",
+            "git_blob": "e2adbdaa5107ce8a4c489d46f75ad0344198f6e8",
+            "bytes": 15911,
+            "sha256": "85156bf78bbb4315e12b74e0243e799677ebbf2ae01ed01c24c6305c716f05ed",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/e2adbdaa5107ce8a4c489d46f75ad0344198f6e8"
+          }
+        ]
+      }
+    }
+  ],
+  "category": "vehicles machinery",
+  "batch": 112,
+  "vehicle_subtype": "Trains railway",
+  "asset_id": "V44-3DASSETS-24491",
+  "asset_name": "Battery haulage locomotive",
+  "classification": "International",
+  "original_source_url": "https://3dassets.dev/assets/underground-mine-and-shaft-works-battery-locomotive-96292f16",
+  "original_creator": "3D Assets (provider-reported AI-assisted original)",
+  "license_evidence": "https://3dassets.dev/packs/underground-mine-and-shaft-works",
+  "primary_repository_path": "Assets/International/V44-112/V44-3DASSETS-24491/underground-mine-and-shaft-works-battery-locomotive-96292f16.glb",
+  "repository": "muse-3d-vehicles-machinery",
+  "revision": "c04feeb3373557062185f963e9efc72b8dfcb027",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V44-3DASSETS-24491",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": null,
+  "source_git_blob": null,
+  "source_pack_license": "Licenses/V44-112-SOURCE-underground-mine-and-shaft-works.json",
+  "provider_original_url": "https://cdn.3dassets.dev/assets/24491/v1/model.glb",
+  "provider_ai_generated": true
+}

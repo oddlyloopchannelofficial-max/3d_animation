@@ -1,0 +1,55 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "Mid-size row-crop tractor — 3D Assets (provider-reported AI-assisted original); CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/\nOriginal binary: https://cdn.3dassets.dev/assets/16840/v1/model.glb\nLicense evidence: https://3dassets.dev/packs/arable-fields-and-farm-machinery\nLossless gzip package; attribution optional.\n",
+  "context": "International vehicle; source creator and CC0 license evidence preserved. No Indian provenance. Publisher reports AI-assisted model creation; actual original published GLB independently validated.",
+  "model_type": "GLB complete vehicle",
+  "description": "A four-wheel-drive row-crop tractor of about 150 horsepower with a lofted bonnet, glazed four-post cab, agricultural lug tyres, rear fenders, exhaust and intake stacks, and a full rear three-point linkage with power take-off and drawbar. Measures 2.46 by 2.89 by 4.93 m (X by Y by Z), metre units, +Y up, +Z forward, resting on y=0. Named nodes with their own pivots: cab-door-left, cab-door-right, wheel-rear-right, wheel-rear-left, wheel-front-right, wheel-front-left. The rear hitch port marks the drawbar pin at 0.55 m. Rigid node-transform clips: open, close and wheel-roll. No skinning. No collision or navigation data.",
+  "file_format": "GLB",
+  "regional_reference": "https://3dassets.dev/packs/arable-fields-and-farm-machinery",
+  "sha256": "796105e8897a9bd82b632cc7fb89ce8d67eee85ae784757625af402bcaf0c00c",
+  "files": [
+    {
+      "path": "Assets/International/V44-112/V44-3DASSETS-16840/arable-fields-and-farm-machinery-row-crop-tractor-eefceb01.glb",
+      "bytes": 318132,
+      "sha256": "796105e8897a9bd82b632cc7fb89ce8d67eee85ae784757625af402bcaf0c00c",
+      "package": {
+        "path": "Delivery/V32/V44-3DASSETS-16840.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "719da019ef116c5d8301adcb732984a63b01197119bf27e722db95e25cfd4065",
+        "bytes": 61360,
+        "parts": [
+          {
+            "path": "Delivery/V32/V44-3DASSETS-16840.glb.gz.part000",
+            "git_blob": "585f637b0d895b535b0655d99e667e7208e61f88",
+            "bytes": 61360,
+            "sha256": "719da019ef116c5d8301adcb732984a63b01197119bf27e722db95e25cfd4065",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/585f637b0d895b535b0655d99e667e7208e61f88"
+          }
+        ]
+      }
+    }
+  ],
+  "category": "vehicles machinery",
+  "batch": 112,
+  "vehicle_subtype": "Agricultural vehicles",
+  "asset_id": "V44-3DASSETS-16840",
+  "asset_name": "Mid-size row-crop tractor",
+  "classification": "International",
+  "original_source_url": "https://3dassets.dev/assets/arable-fields-and-farm-machinery-row-crop-tractor-eefceb01",
+  "original_creator": "3D Assets (provider-reported AI-assisted original)",
+  "license_evidence": "https://3dassets.dev/packs/arable-fields-and-farm-machinery",
+  "primary_repository_path": "Assets/International/V44-112/V44-3DASSETS-16840/arable-fields-and-farm-machinery-row-crop-tractor-eefceb01.glb",
+  "repository": "muse-3d-vehicles-machinery",
+  "revision": "c04feeb3373557062185f963e9efc72b8dfcb027",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V44-3DASSETS-16840",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": null,
+  "source_git_blob": null,
+  "source_pack_license": "Licenses/V44-112-SOURCE-arable-fields-and-farm-machinery.json",
+  "provider_original_url": "https://cdn.3dassets.dev/assets/16840/v1/model.glb",
+  "provider_ai_generated": true
+}

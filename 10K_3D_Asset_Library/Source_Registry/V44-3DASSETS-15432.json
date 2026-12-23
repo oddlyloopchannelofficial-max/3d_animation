@@ -1,0 +1,55 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "Compact minibike — 3D Assets (provider-reported AI-assisted original); CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/\nOriginal binary: https://cdn.3dassets.dev/assets/15432/v1/model.glb\nLicense evidence: https://3dassets.dev/packs/motorcycle-racing-and-street-bikes\nLossless gzip package; attribution optional.\n",
+  "context": "International vehicle; source creator and CC0 license evidence preserved. No Indian provenance. Publisher reports AI-assisted model creation; actual original published GLB independently validated.",
+  "model_type": "GLB complete vehicle",
+  "description": "Compact minibike. Bounds 0.760 x 1.000 x 1.497 metres (X/Y/Z). +Y up, nose +Z, wheel axles X. Wheels, handlebar and side stand have named pivots when present. Clips: wheel-roll, steer, side-stand-up. Rigid node transforms, no skinning. No collision or navigation data. Ground origin at y=0. Blank signage has no manufacturer or sponsor branding.",
+  "file_format": "GLB",
+  "regional_reference": "https://3dassets.dev/packs/motorcycle-racing-and-street-bikes",
+  "sha256": "c75c9c90173f30e7ea08fac7564f872d5c0874ebc0ee1392f7b394a4a64af335",
+  "files": [
+    {
+      "path": "Assets/International/V44-112/V44-3DASSETS-15432/motorcycle-racing-and-street-bikes-minibike-43416fe5.glb",
+      "bytes": 245348,
+      "sha256": "c75c9c90173f30e7ea08fac7564f872d5c0874ebc0ee1392f7b394a4a64af335",
+      "package": {
+        "path": "Delivery/V32/V44-3DASSETS-15432.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "64d342ce1a955694b989f25ec35c4f199f92bbabb0f3d960b223d1fab2ee8dda",
+        "bytes": 47536,
+        "parts": [
+          {
+            "path": "Delivery/V32/V44-3DASSETS-15432.glb.gz.part000",
+            "git_blob": "df8c6fa7f64009baa543230bca9598b0f1ac8015",
+            "bytes": 47536,
+            "sha256": "64d342ce1a955694b989f25ec35c4f199f92bbabb0f3d960b223d1fab2ee8dda",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/df8c6fa7f64009baa543230bca9598b0f1ac8015"
+          }
+        ]
+      }
+    }
+  ],
+  "category": "vehicles machinery",
+  "batch": 112,
+  "vehicle_subtype": "Motorcycles scooters bicycles",
+  "asset_id": "V44-3DASSETS-15432",
+  "asset_name": "Compact minibike",
+  "classification": "International",
+  "original_source_url": "https://3dassets.dev/assets/motorcycle-racing-and-street-bikes-minibike-43416fe5",
+  "original_creator": "3D Assets (provider-reported AI-assisted original)",
+  "license_evidence": "https://3dassets.dev/packs/motorcycle-racing-and-street-bikes",
+  "primary_repository_path": "Assets/International/V44-112/V44-3DASSETS-15432/motorcycle-racing-and-street-bikes-minibike-43416fe5.glb",
+  "repository": "muse-3d-vehicles-machinery",
+  "revision": "c04feeb3373557062185f963e9efc72b8dfcb027",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V44-3DASSETS-15432",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": null,
+  "source_git_blob": null,
+  "source_pack_license": "Licenses/V44-112-SOURCE-motorcycle-racing-and-street-bikes.json",
+  "provider_original_url": "https://cdn.3dassets.dev/assets/15432/v1/model.glb",
+  "provider_ai_generated": true
+}

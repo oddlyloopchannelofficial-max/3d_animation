@@ -1,0 +1,55 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "Agricultural telehandler — 3D Assets (provider-reported AI-assisted original); CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/\nOriginal binary: https://cdn.3dassets.dev/assets/16866/v1/model.glb\nLicense evidence: https://3dassets.dev/packs/arable-fields-and-farm-machinery\nLossless gzip package; attribution optional.\n",
+  "context": "International vehicle; source creator and CC0 license evidence preserved. No Indian provenance. Publisher reports AI-assisted model creation; actual original published GLB independently validated.",
+  "model_type": "GLB complete vehicle",
+  "description": "A rigid-frame agricultural telehandler: chassis with a side engine pod, narrow left-hand glazed cab, a two-stage telescopic boom on its own pivot, a carriage with pallet forks on a second pivot and lug tyres on both axles. Measures 2.87 by 2.71 by 6.83 m (X by Y by Z), metre units, +Y up, +Z forward, resting on y=0. Named nodes with their own pivots: cab-door-left, cab-door-right, boom, carriage, wheel-front-right, wheel-front-left, wheel-rear-right, wheel-rear-left. Rigid node-transform clips: door-open, door-close, carriage-open, carriage-close, tilt and wheel-roll. No skinning. No collision or navigation data.",
+  "file_format": "GLB",
+  "regional_reference": "https://3dassets.dev/packs/arable-fields-and-farm-machinery",
+  "sha256": "e63f99293175d74c6056ff0038c57a57cc4b05fd79553acb9f6d780fe926df3c",
+  "files": [
+    {
+      "path": "Assets/International/V44-112/V44-3DASSETS-16866/arable-fields-and-farm-machinery-telehandler-7248dc4b.glb",
+      "bytes": 188188,
+      "sha256": "e63f99293175d74c6056ff0038c57a57cc4b05fd79553acb9f6d780fe926df3c",
+      "package": {
+        "path": "Delivery/V32/V44-3DASSETS-16866.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "ddec4e0a5d8aa8f6c4d661ef964decb1660f2c4834dc5ed35520d780b3e7b4ec",
+        "bytes": 36690,
+        "parts": [
+          {
+            "path": "Delivery/V32/V44-3DASSETS-16866.glb.gz.part000",
+            "git_blob": "405a4c8cd84729438675052a8b110567c6d60cc9",
+            "bytes": 36690,
+            "sha256": "ddec4e0a5d8aa8f6c4d661ef964decb1660f2c4834dc5ed35520d780b3e7b4ec",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/405a4c8cd84729438675052a8b110567c6d60cc9"
+          }
+        ]
+      }
+    }
+  ],
+  "category": "vehicles machinery",
+  "batch": 112,
+  "vehicle_subtype": "Agricultural vehicles",
+  "asset_id": "V44-3DASSETS-16866",
+  "asset_name": "Agricultural telehandler",
+  "classification": "International",
+  "original_source_url": "https://3dassets.dev/assets/arable-fields-and-farm-machinery-telehandler-7248dc4b",
+  "original_creator": "3D Assets (provider-reported AI-assisted original)",
+  "license_evidence": "https://3dassets.dev/packs/arable-fields-and-farm-machinery",
+  "primary_repository_path": "Assets/International/V44-112/V44-3DASSETS-16866/arable-fields-and-farm-machinery-telehandler-7248dc4b.glb",
+  "repository": "muse-3d-vehicles-machinery",
+  "revision": "c04feeb3373557062185f963e9efc72b8dfcb027",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V44-3DASSETS-16866",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": null,
+  "source_git_blob": null,
+  "source_pack_license": "Licenses/V44-112-SOURCE-arable-fields-and-farm-machinery.json",
+  "provider_original_url": "https://cdn.3dassets.dev/assets/16866/v1/model.glb",
+  "provider_ai_generated": true
+}

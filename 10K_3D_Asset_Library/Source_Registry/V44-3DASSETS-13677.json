@@ -1,0 +1,55 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "Diesel electric freight locomotive — 3D Assets (provider-reported AI-assisted original); CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/\nOriginal binary: https://cdn.3dassets.dev/assets/13677/v1/model.glb\nLicense evidence: https://3dassets.dev/packs/modern-rail-and-metro-network\nLossless gzip package; attribution optional.\n",
+  "context": "International vehicle; source creator and CC0 license evidence preserved. No Indian provenance. Publisher reports AI-assisted model creation; actual original published GLB independently validated.",
+  "model_type": "GLB complete vehicle",
+  "description": "A six axle diesel electric freight locomotive on the North American pattern: a full width running board carrying a long engine hood with a flared radiator section, a cab set back behind it, a lower short hood, two roof radiator fans, an exhaust stack, walkway handrails, end steps, a slung fuel tank and two three axle bogies with named wheelsets. Wheel flanges rest on y=0 so the rail plane sits at y=0.03; place the vehicle at y=0.57 over a track module to stand it on the railhead. Automatic coupler ports sit at each end at y=1.07. Bounding size 2.91 x 4.56 x 22.76 m (X x Y x Z). Metre units, +Y up, +Z forward, resting at y=0. Named pivot nodes: bogie-front-axle-1-right, bogie-front-axle-1-left, bogie-front-axle-2-right, bogie-front-axle-2-left, bogie-front-axle-3-right, bogie-front-axle-3-left, bogie-rear-axle-1-right, bogie-rear-axle-1-left, bogie-rear-axle-2-right, bogie-rear-axle-2-left and 2 more. Rigid node-transform clips: wheel-roll. No skinning. No collision or navigation data.",
+  "file_format": "GLB",
+  "regional_reference": "https://3dassets.dev/packs/modern-rail-and-metro-network",
+  "sha256": "7371eeab6142db46ae8b621c0369bb4b453d43fe592f987df20b9f96a114009f",
+  "files": [
+    {
+      "path": "Assets/International/V44-112/V44-3DASSETS-13677/modern-rail-and-metro-network-diesel-freight-locomotiv-6e7133d1.glb",
+      "bytes": 342228,
+      "sha256": "7371eeab6142db46ae8b621c0369bb4b453d43fe592f987df20b9f96a114009f",
+      "package": {
+        "path": "Delivery/V32/V44-3DASSETS-13677.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "74ab73a1acfa00bb358ebd9a013a0d9f801d6e12e8b19b891b679161dddcce37",
+        "bytes": 59008,
+        "parts": [
+          {
+            "path": "Delivery/V32/V44-3DASSETS-13677.glb.gz.part000",
+            "git_blob": "437da22ba188d0305d0a77bb6031adc5ff3b34e2",
+            "bytes": 59008,
+            "sha256": "74ab73a1acfa00bb358ebd9a013a0d9f801d6e12e8b19b891b679161dddcce37",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/437da22ba188d0305d0a77bb6031adc5ff3b34e2"
+          }
+        ]
+      }
+    }
+  ],
+  "category": "vehicles machinery",
+  "batch": 112,
+  "vehicle_subtype": "Trains railway",
+  "asset_id": "V44-3DASSETS-13677",
+  "asset_name": "Diesel electric freight locomotive",
+  "classification": "International",
+  "original_source_url": "https://3dassets.dev/assets/modern-rail-and-metro-network-diesel-freight-locomotiv-6e7133d1",
+  "original_creator": "3D Assets (provider-reported AI-assisted original)",
+  "license_evidence": "https://3dassets.dev/packs/modern-rail-and-metro-network",
+  "primary_repository_path": "Assets/International/V44-112/V44-3DASSETS-13677/modern-rail-and-metro-network-diesel-freight-locomotiv-6e7133d1.glb",
+  "repository": "muse-3d-vehicles-machinery",
+  "revision": "c04feeb3373557062185f963e9efc72b8dfcb027",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V44-3DASSETS-13677",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": null,
+  "source_git_blob": null,
+  "source_pack_license": "Licenses/V44-112-SOURCE-modern-rail-and-metro-network.json",
+  "provider_original_url": "https://cdn.3dassets.dev/assets/13677/v1/model.glb",
+  "provider_ai_generated": true
+}

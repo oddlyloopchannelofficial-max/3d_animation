@@ -1,0 +1,55 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "Twin-track rubber-tracked tractor — 3D Assets (provider-reported AI-assisted original); CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/\nOriginal binary: https://cdn.3dassets.dev/assets/16839/v1/model.glb\nLicense evidence: https://3dassets.dev/packs/arable-fields-and-farm-machinery\nLossless gzip package; attribution optional.\n",
+  "context": "International vehicle; source creator and CC0 license evidence preserved. No Indian provenance. Publisher reports AI-assisted model creation; actual original published GLB independently validated.",
+  "model_type": "GLB complete vehicle",
+  "description": "A tracked tractor running on two rubber belts over a drive sprocket, front idler and three mid rollers, with a lofted bonnet, glazed cab and rear three-point linkage. Measures 2.62 by 3.05 by 5.39 m (X by Y by Z), metre units, +Y up, +Z forward, resting on y=0. Named nodes with their own pivots: track-left, track-right, cab-door-left, cab-door-right. Rigid node-transform clips: open and close. No skinning. No collision or navigation data.",
+  "file_format": "GLB",
+  "regional_reference": "https://3dassets.dev/packs/arable-fields-and-farm-machinery",
+  "sha256": "e3f1a182f74148b15ef8138e69b7508a76ddef66fe56a3e57fc8ac1eaf1d9c63",
+  "files": [
+    {
+      "path": "Assets/International/V44-112/V44-3DASSETS-16839/arable-fields-and-farm-machinery-tracked-tractor-f59c2454.glb",
+      "bytes": 175424,
+      "sha256": "e3f1a182f74148b15ef8138e69b7508a76ddef66fe56a3e57fc8ac1eaf1d9c63",
+      "package": {
+        "path": "Delivery/V32/V44-3DASSETS-16839.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "d687decc1a88abbcb7449cc9a3a166e0976f09fff647b84330fc9faa2779b465",
+        "bytes": 31068,
+        "parts": [
+          {
+            "path": "Delivery/V32/V44-3DASSETS-16839.glb.gz.part000",
+            "git_blob": "9029ccafb97bbcb78dc8d5497ac1867e36e152ec",
+            "bytes": 31068,
+            "sha256": "d687decc1a88abbcb7449cc9a3a166e0976f09fff647b84330fc9faa2779b465",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/9029ccafb97bbcb78dc8d5497ac1867e36e152ec"
+          }
+        ]
+      }
+    }
+  ],
+  "category": "vehicles machinery",
+  "batch": 112,
+  "vehicle_subtype": "Agricultural vehicles",
+  "asset_id": "V44-3DASSETS-16839",
+  "asset_name": "Twin-track rubber-tracked tractor",
+  "classification": "International",
+  "original_source_url": "https://3dassets.dev/assets/arable-fields-and-farm-machinery-tracked-tractor-f59c2454",
+  "original_creator": "3D Assets (provider-reported AI-assisted original)",
+  "license_evidence": "https://3dassets.dev/packs/arable-fields-and-farm-machinery",
+  "primary_repository_path": "Assets/International/V44-112/V44-3DASSETS-16839/arable-fields-and-farm-machinery-tracked-tractor-f59c2454.glb",
+  "repository": "muse-3d-vehicles-machinery",
+  "revision": "c04feeb3373557062185f963e9efc72b8dfcb027",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V44-3DASSETS-16839",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": null,
+  "source_git_blob": null,
+  "source_pack_license": "Licenses/V44-112-SOURCE-arable-fields-and-farm-machinery.json",
+  "provider_original_url": "https://cdn.3dassets.dev/assets/16839/v1/model.glb",
+  "provider_ai_generated": true
+}

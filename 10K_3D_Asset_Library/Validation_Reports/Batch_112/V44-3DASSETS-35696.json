@@ -1,0 +1,37 @@
+{
+  "sha256": "a73a9e15a708fab9ffdc1d6eca33c39704f8d93d2fc283dd0e0f9f4625042da4",
+  "bytes": 159544,
+  "vertices": 5500,
+  "faces": 2444,
+  "small_faces": 0,
+  "geometry": "094992f2a49745d53a2fc1981d35384d577ed1e746b95ea509aeff4d9e440777",
+  "finite_vertices": true,
+  "images": [
+    {
+      "name": "concrete",
+      "loaded": true,
+      "size": [
+        512,
+        512
+      ],
+      "packed": true
+    }
+  ],
+  "exact_duplicate_matches": [],
+  "normalized_geometry_matches": [],
+  "bounds": [
+    4.099999904632568,
+    14.362391471862793,
+    3.882934331893921
+  ],
+  "blender": "4.3.2",
+  "basic_status": "PASS_MINIMUM_INTEGRITY",
+  "full_validation": "PENDING",
+  "production_approval": "PENDING",
+  "muse_runtime_compatibility": "PENDING",
+  "visual_review": "PENDING",
+  "topology_status": "PENDING",
+  "scale_status": "PENDING",
+  "remote_verification": "Pinned gzip part retrieved independently, compressed SHA-256 matched, decompressed original matched original bytes and SHA-256.",
+  "legacy_check": "Original SHA-256 and available normalized geometry fingerprint index checked; distinct complete vehicle, source identity checked."
+}

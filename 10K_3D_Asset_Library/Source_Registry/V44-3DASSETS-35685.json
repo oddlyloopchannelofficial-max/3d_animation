@@ -1,0 +1,55 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "Tracked bulldozer with raising and angling blade — 3D Assets (provider-reported AI-assisted original); CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/\nOriginal binary: https://cdn.3dassets.dev/assets/35685/v1/model.glb\nLicense evidence: https://3dassets.dev/packs/demolition-and-site-clearance\nLossless gzip package; attribution optional.\n",
+  "context": "International vehicle; source creator and CC0 license evidence preserved. No Indian provenance. Publisher reports AI-assisted model creation; actual original published GLB independently validated.",
+  "model_type": "GLB complete vehicle",
+  "description": "Twenty tonne tracked bulldozer 6.2 m long: an orange body with a glazed cab and a ribbed engine hood, a straight moldboard 3.8 m wide on push arms that raise, a moldboard that angles on its centre ball, a three shank ripper at the back and modelled crawler tracks. Free 3D model for demolition, site clearance and construction game scenes in Unity, Godot, Unreal, three.js and Blender. Overall 3.86 by 3.09 by 5.45 m (X by Y by Z). Metre units, +Y up, the working face toward +Z, resting on y=0 with the origin on the footprint. The moldboard hangs off the push arms as a parented node, so raising the blade carries the moldboard with it and the angle clip turns the moldboard alone. Rigid node-transform clips: blade-open, blade-close, angle-open and angle-close. No skinning. The track belts, idlers, sprockets and rollers are modelled solid and never drive, because a track is a flexible loop and no rigid node transform can move one. The lift and tilt rams are solid stubs that never extend, the ripper shanks are fixed in the raised carry position and the winch and drawbar do not move. No plant manufacturer name, badge or model number appears anywhere. No plant manufacturer, demolition contractor or equipment brand name, badge or artwork anywhere: every livery is invented and every sign face and plate is blank.",
+  "file_format": "GLB",
+  "regional_reference": "https://3dassets.dev/packs/demolition-and-site-clearance",
+  "sha256": "cd56e6fe77c7066aaabc62cee77bc21662950825c708b355f452b35d5c6607ca",
+  "files": [
+    {
+      "path": "Assets/International/V44-112/V44-3DASSETS-35685/demolition-and-site-clearance-demolition-and-site-clea-b80ffe3a.glb",
+      "bytes": 104960,
+      "sha256": "cd56e6fe77c7066aaabc62cee77bc21662950825c708b355f452b35d5c6607ca",
+      "package": {
+        "path": "Delivery/V32/V44-3DASSETS-35685.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "f5c835f051586288f653dd1fc6c950f02be0ad61136862213a2a973430a93ce7",
+        "bytes": 25545,
+        "parts": [
+          {
+            "path": "Delivery/V32/V44-3DASSETS-35685.glb.gz.part000",
+            "git_blob": "2cb7f08dbe84a2a2747162fcff6b41b9aa7df0d8",
+            "bytes": 25545,
+            "sha256": "f5c835f051586288f653dd1fc6c950f02be0ad61136862213a2a973430a93ce7",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/2cb7f08dbe84a2a2747162fcff6b41b9aa7df0d8"
+          }
+        ]
+      }
+    }
+  ],
+  "category": "vehicles machinery",
+  "batch": 112,
+  "vehicle_subtype": "Construction machinery",
+  "asset_id": "V44-3DASSETS-35685",
+  "asset_name": "Tracked bulldozer with raising and angling blade",
+  "classification": "International",
+  "original_source_url": "https://3dassets.dev/assets/demolition-and-site-clearance-demolition-and-site-clea-b80ffe3a",
+  "original_creator": "3D Assets (provider-reported AI-assisted original)",
+  "license_evidence": "https://3dassets.dev/packs/demolition-and-site-clearance",
+  "primary_repository_path": "Assets/International/V44-112/V44-3DASSETS-35685/demolition-and-site-clearance-demolition-and-site-clea-b80ffe3a.glb",
+  "repository": "muse-3d-vehicles-machinery",
+  "revision": "c04feeb3373557062185f963e9efc72b8dfcb027",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V44-3DASSETS-35685",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": null,
+  "source_git_blob": null,
+  "source_pack_license": "Licenses/V44-112-SOURCE-demolition-and-site-clearance.json",
+  "provider_original_url": "https://cdn.3dassets.dev/assets/35685/v1/model.glb",
+  "provider_ai_generated": true
+}

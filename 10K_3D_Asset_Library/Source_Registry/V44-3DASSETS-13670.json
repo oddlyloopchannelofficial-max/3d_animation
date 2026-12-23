@@ -1,0 +1,55 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "High speed trailer car — 3D Assets (provider-reported AI-assisted original); CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/\nOriginal binary: https://cdn.3dassets.dev/assets/13670/v1/model.glb\nLicense evidence: https://3dassets.dev/packs/modern-rail-and-metro-network\nLossless gzip package; attribution optional.\n",
+  "context": "International vehicle; source creator and CC0 license evidence preserved. No Indian provenance. Publisher reports AI-assisted model creation; actual original published GLB independently validated.",
+  "model_type": "GLB complete vehicle",
+  "description": "The intermediate trailer car for the high speed formation: a 25.7 m lofted body with tapered ends, a matching skirt and glazing band, eight saloon window bays, a plug door at each end of each side and rubber gangway bellows on both ends. Two trailer bogies with three brake discs on each axle, an underfloor equipment raft and two roof air conditioning packs. Wheel flanges rest on y=0 so the rail plane sits at y=0.03; place the vehicle at y=0.57 over a track module to stand it on the railhead. Automatic coupler ports sit at each end at y=1.07. Bounding size 2.93 x 4.31 x 25.66 m (X x Y x Z). Metre units, +Y up, +Z forward, resting at y=0. Named pivot nodes: door-r1-a, door-r1-b, door-r2-a, door-r2-b, door-l1-a, door-l1-b, door-l2-a, door-l2-b, bogie-front-axle-1-right, bogie-front-axle-1-left and 6 more. Rigid node-transform clips: open, close and wheel-roll. No skinning. No collision or navigation data.",
+  "file_format": "GLB",
+  "regional_reference": "https://3dassets.dev/packs/modern-rail-and-metro-network",
+  "sha256": "a13851dc3cd1d936338a48699573aad249a4c4f73af6eb3e2f2fb01da689b4b9",
+  "files": [
+    {
+      "path": "Assets/International/V44-112/V44-3DASSETS-13670/modern-rail-and-metro-network-high-speed-trailer-car-e82de8c5.glb",
+      "bytes": 298216,
+      "sha256": "a13851dc3cd1d936338a48699573aad249a4c4f73af6eb3e2f2fb01da689b4b9",
+      "package": {
+        "path": "Delivery/V32/V44-3DASSETS-13670.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "54e33be6f7dd555312a61b9ae3a3d3b42f04662aa1860ca215cd80dcec8ee58a",
+        "bytes": 50688,
+        "parts": [
+          {
+            "path": "Delivery/V32/V44-3DASSETS-13670.glb.gz.part000",
+            "git_blob": "6e1fb63ce6c1fd0fc28d15c1dd121bde569adfe8",
+            "bytes": 50688,
+            "sha256": "54e33be6f7dd555312a61b9ae3a3d3b42f04662aa1860ca215cd80dcec8ee58a",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/6e1fb63ce6c1fd0fc28d15c1dd121bde569adfe8"
+          }
+        ]
+      }
+    }
+  ],
+  "category": "vehicles machinery",
+  "batch": 112,
+  "vehicle_subtype": "Trains railway",
+  "asset_id": "V44-3DASSETS-13670",
+  "asset_name": "High speed trailer car",
+  "classification": "International",
+  "original_source_url": "https://3dassets.dev/assets/modern-rail-and-metro-network-high-speed-trailer-car-e82de8c5",
+  "original_creator": "3D Assets (provider-reported AI-assisted original)",
+  "license_evidence": "https://3dassets.dev/packs/modern-rail-and-metro-network",
+  "primary_repository_path": "Assets/International/V44-112/V44-3DASSETS-13670/modern-rail-and-metro-network-high-speed-trailer-car-e82de8c5.glb",
+  "repository": "muse-3d-vehicles-machinery",
+  "revision": "c04feeb3373557062185f963e9efc72b8dfcb027",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V44-3DASSETS-13670",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": null,
+  "source_git_blob": null,
+  "source_pack_license": "Licenses/V44-112-SOURCE-modern-rail-and-metro-network.json",
+  "provider_original_url": "https://cdn.3dassets.dev/assets/13670/v1/model.glb",
+  "provider_ai_generated": true
+}

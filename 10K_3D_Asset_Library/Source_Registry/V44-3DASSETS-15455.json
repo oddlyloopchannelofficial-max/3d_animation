@@ -1,0 +1,55 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "Two-bike transport trailer — 3D Assets (provider-reported AI-assisted original); CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/\nOriginal binary: https://cdn.3dassets.dev/assets/15455/v1/model.glb\nLicense evidence: https://3dassets.dev/packs/motorcycle-racing-and-street-bikes\nLossless gzip package; attribution optional.\n",
+  "context": "International vehicle; source creator and CC0 license evidence preserved. No Indian provenance. Publisher reports AI-assisted model creation; actual original published GLB independently validated.",
+  "model_type": "GLB complete vehicle",
+  "description": "Two-bike transport trailer. Bounds 1.804 x 0.530 x 3.360 metres (X/Y/Z). +Y up, nose +Z, wheel axles X. Wheels, handlebar and side stand have named pivots when present. Static geometry; no rig. No collision or navigation data. Ground origin at y=0. Blank signage has no manufacturer or sponsor branding.",
+  "file_format": "GLB",
+  "regional_reference": "https://3dassets.dev/packs/motorcycle-racing-and-street-bikes",
+  "sha256": "062fc22789adad11776e2c1d8376006b43df79831a246081497ce3f955b412b0",
+  "files": [
+    {
+      "path": "Assets/International/V44-112/V44-3DASSETS-15455/motorcycle-racing-and-street-bikes-bike-trailer-443ce2a9.glb",
+      "bytes": 81524,
+      "sha256": "062fc22789adad11776e2c1d8376006b43df79831a246081497ce3f955b412b0",
+      "package": {
+        "path": "Delivery/V32/V44-3DASSETS-15455.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "783ed79ba98024376e1d48fbf111b43c3b281ed416a69b53e5e677768e24a341",
+        "bytes": 16026,
+        "parts": [
+          {
+            "path": "Delivery/V32/V44-3DASSETS-15455.glb.gz.part000",
+            "git_blob": "4a3780644c0aa0373e73be885e2b006cb266693a",
+            "bytes": 16026,
+            "sha256": "783ed79ba98024376e1d48fbf111b43c3b281ed416a69b53e5e677768e24a341",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/4a3780644c0aa0373e73be885e2b006cb266693a"
+          }
+        ]
+      }
+    }
+  ],
+  "category": "vehicles machinery",
+  "batch": 112,
+  "vehicle_subtype": "Trucks commercial",
+  "asset_id": "V44-3DASSETS-15455",
+  "asset_name": "Two-bike transport trailer",
+  "classification": "International",
+  "original_source_url": "https://3dassets.dev/assets/motorcycle-racing-and-street-bikes-bike-trailer-443ce2a9",
+  "original_creator": "3D Assets (provider-reported AI-assisted original)",
+  "license_evidence": "https://3dassets.dev/packs/motorcycle-racing-and-street-bikes",
+  "primary_repository_path": "Assets/International/V44-112/V44-3DASSETS-15455/motorcycle-racing-and-street-bikes-bike-trailer-443ce2a9.glb",
+  "repository": "muse-3d-vehicles-machinery",
+  "revision": "c04feeb3373557062185f963e9efc72b8dfcb027",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V44-3DASSETS-15455",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": null,
+  "source_git_blob": null,
+  "source_pack_license": "Licenses/V44-112-SOURCE-motorcycle-racing-and-street-bikes.json",
+  "provider_original_url": "https://cdn.3dassets.dev/assets/15455/v1/model.glb",
+  "provider_ai_generated": true
+}

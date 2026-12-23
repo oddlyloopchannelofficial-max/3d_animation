@@ -1,0 +1,55 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "High reach demolition excavator — 3D Assets (provider-reported AI-assisted original); CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/\nOriginal binary: https://cdn.3dassets.dev/assets/35688/v1/model.glb\nLicense evidence: https://3dassets.dev/packs/demolition-and-site-clearance\nLossless gzip package; attribution optional.\n",
+  "context": "International vehicle; source creator and CC0 license evidence preserved. No Indian provenance. Publisher reports AI-assisted model creation; actual original published GLB independently validated.",
+  "model_type": "GLB complete vehicle",
+  "description": "High reach demolition machine 14 m tall on a widened tracked base: a yellow house with a tilting guarded cab and screens, a three piece boom standing up to the top of a building and a pulveriser jaw head parented to it, the machine that takes a structure down floor by floor. Free 3D model for demolition, site clearance and construction game scenes in Unity, Godot, Unreal, three.js and Blender. Overall 4.20 by 13.60 by 7.84 m (X by Y by Z). Metre units, +Y up, the working face toward +Z, resting on y=0 with the origin on the footprint. The pulveriser head hangs off the boom as a parented node, so raising the boom carries the head with it. Rigid node-transform clips: open and close. No skinning. The jaws never close and the cab never tilts: both are separate hydraulic circuits and neither is reachable with one rigid node transform on this node. The track belts, the outrigger pads, the rams and the guarding are modelled solid. No plant manufacturer name, badge or model number appears anywhere. No plant manufacturer, demolition contractor or equipment brand name, badge or artwork anywhere: every livery is invented and every sign face and plate is blank.",
+  "file_format": "GLB",
+  "regional_reference": "https://3dassets.dev/packs/demolition-and-site-clearance",
+  "sha256": "7d4b4c87a9f9a68ab7f40ed51da0bea632cd3f65bc889559b6cc970106b4b10d",
+  "files": [
+    {
+      "path": "Assets/International/V44-112/V44-3DASSETS-35688/demolition-and-site-clearance-demolition-and-site-clea-2f21f1bf.glb",
+      "bytes": 113660,
+      "sha256": "7d4b4c87a9f9a68ab7f40ed51da0bea632cd3f65bc889559b6cc970106b4b10d",
+      "package": {
+        "path": "Delivery/V32/V44-3DASSETS-35688.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "e6e2a5f148f5d3785085a90bc1aff3aec55e511aac99bde6baf69b69d7dc0c4e",
+        "bytes": 27678,
+        "parts": [
+          {
+            "path": "Delivery/V32/V44-3DASSETS-35688.glb.gz.part000",
+            "git_blob": "37493eac77bbdab338e94ee1617715181505a7d5",
+            "bytes": 27678,
+            "sha256": "e6e2a5f148f5d3785085a90bc1aff3aec55e511aac99bde6baf69b69d7dc0c4e",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/37493eac77bbdab338e94ee1617715181505a7d5"
+          }
+        ]
+      }
+    }
+  ],
+  "category": "vehicles machinery",
+  "batch": 112,
+  "vehicle_subtype": "Construction machinery",
+  "asset_id": "V44-3DASSETS-35688",
+  "asset_name": "High reach demolition excavator",
+  "classification": "International",
+  "original_source_url": "https://3dassets.dev/assets/demolition-and-site-clearance-demolition-and-site-clea-2f21f1bf",
+  "original_creator": "3D Assets (provider-reported AI-assisted original)",
+  "license_evidence": "https://3dassets.dev/packs/demolition-and-site-clearance",
+  "primary_repository_path": "Assets/International/V44-112/V44-3DASSETS-35688/demolition-and-site-clearance-demolition-and-site-clea-2f21f1bf.glb",
+  "repository": "muse-3d-vehicles-machinery",
+  "revision": "c04feeb3373557062185f963e9efc72b8dfcb027",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V44-3DASSETS-35688",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": null,
+  "source_git_blob": null,
+  "source_pack_license": "Licenses/V44-112-SOURCE-demolition-and-site-clearance.json",
+  "provider_original_url": "https://cdn.3dassets.dev/assets/35688/v1/model.glb",
+  "provider_ai_generated": true
+}

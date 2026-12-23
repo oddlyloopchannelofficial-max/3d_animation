@@ -1,0 +1,55 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "Articulated dump truck — 3D Assets (provider-reported AI-assisted original); CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/\nOriginal binary: https://cdn.3dassets.dev/assets/35692/v1/model.glb\nLicense evidence: https://3dassets.dev/packs/demolition-and-site-clearance\nLossless gzip package; attribution optional.\n",
+  "context": "International vehicle; source creator and CC0 license evidence preserved. No Indian provenance. Publisher reports AI-assisted model creation; actual original published GLB independently validated.",
+  "model_type": "GLB complete vehicle",
+  "description": "Six wheel articulated hauler 10.5 m long: an orange tractor unit with a glazed cab, an exhaust stack and a hitch, a charcoal chassis carrying a steel body with a ribbed floor and a canopy, six wheels that roll and a body that tips on its rear pivot. Free 3D model for demolition, site clearance and construction game scenes in Unity, Godot, Unreal, three.js and Blender. Overall 3.35 by 4.23 by 10.82 m (X by Y by Z). Metre units, +Y up, the working face toward +Z, resting on y=0 with the origin on the footprint. Rigid node-transform clips: open, close and wheel-roll. No skinning. The tipping rams are solid stubs and never extend, the articulation and oscillation joints never move and the mudguards and ladder are modelled solid; the body tips and the six wheels roll. No plant manufacturer name, badge or model number appears anywhere. No plant manufacturer, demolition contractor or equipment brand name, badge or artwork anywhere: every livery is invented and every sign face and plate is blank.",
+  "file_format": "GLB",
+  "regional_reference": "https://3dassets.dev/packs/demolition-and-site-clearance",
+  "sha256": "312730868d037aec60580aa22746408e60f60eac69f63404ce2fb39727327a3a",
+  "files": [
+    {
+      "path": "Assets/International/V44-112/V44-3DASSETS-35692/demolition-and-site-clearance-demolition-and-site-clea-9b0045f7.glb",
+      "bytes": 67492,
+      "sha256": "312730868d037aec60580aa22746408e60f60eac69f63404ce2fb39727327a3a",
+      "package": {
+        "path": "Delivery/V32/V44-3DASSETS-35692.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "702c00a310f835ae221faae34933a58a5d76e75c00801443294d7d67ac48b28b",
+        "bytes": 15287,
+        "parts": [
+          {
+            "path": "Delivery/V32/V44-3DASSETS-35692.glb.gz.part000",
+            "git_blob": "ef07bda083480e84c8f682a65b193b6479a928e7",
+            "bytes": 15287,
+            "sha256": "702c00a310f835ae221faae34933a58a5d76e75c00801443294d7d67ac48b28b",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/ef07bda083480e84c8f682a65b193b6479a928e7"
+          }
+        ]
+      }
+    }
+  ],
+  "category": "vehicles machinery",
+  "batch": 112,
+  "vehicle_subtype": "Construction machinery",
+  "asset_id": "V44-3DASSETS-35692",
+  "asset_name": "Articulated dump truck",
+  "classification": "International",
+  "original_source_url": "https://3dassets.dev/assets/demolition-and-site-clearance-demolition-and-site-clea-9b0045f7",
+  "original_creator": "3D Assets (provider-reported AI-assisted original)",
+  "license_evidence": "https://3dassets.dev/packs/demolition-and-site-clearance",
+  "primary_repository_path": "Assets/International/V44-112/V44-3DASSETS-35692/demolition-and-site-clearance-demolition-and-site-clea-9b0045f7.glb",
+  "repository": "muse-3d-vehicles-machinery",
+  "revision": "c04feeb3373557062185f963e9efc72b8dfcb027",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V44-3DASSETS-35692",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": null,
+  "source_git_blob": null,
+  "source_pack_license": "Licenses/V44-112-SOURCE-demolition-and-site-clearance.json",
+  "provider_original_url": "https://cdn.3dassets.dev/assets/35692/v1/model.glb",
+  "provider_ai_generated": true
+}

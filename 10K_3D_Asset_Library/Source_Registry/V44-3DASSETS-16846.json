@@ -1,0 +1,55 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "Vintage two-cylinder row-crop tractor — 3D Assets (provider-reported AI-assisted original); CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/\nOriginal binary: https://cdn.3dassets.dev/assets/16846/v1/model.glb\nLicense evidence: https://3dassets.dev/packs/arable-fields-and-farm-machinery\nLossless gzip package; attribution optional.\n",
+  "context": "International vehicle; source creator and CC0 license evidence preserved. No Indian provenance. Publisher reports AI-assisted model creation; actual original published GLB independently validated.",
+  "model_type": "GLB complete vehicle",
+  "description": "A mid-century two-cylinder row-crop tractor with a horizontal twin engine, cast frame, cylindrical fuel tank, vertical exhaust and intake stacks, narrow twin front wheels and spoked rear wheels. Measures 1.84 by 2.19 by 3.26 m (X by Y by Z), metre units, +Y up, +Z forward, resting on y=0. Named nodes with their own pivots: steering-wheel, wheel-rear-right, wheel-rear-left, wheel-front-right, wheel-front-left. Rigid node-transform clips: steer and wheel-roll. No skinning. No collision or navigation data.",
+  "file_format": "GLB",
+  "regional_reference": "https://3dassets.dev/packs/arable-fields-and-farm-machinery",
+  "sha256": "a0aab6f3ca1dcebd4726319387e8b7a7e7bd7cc98e1dc9441dbae7cf7dc968af",
+  "files": [
+    {
+      "path": "Assets/International/V44-112/V44-3DASSETS-16846/arable-fields-and-farm-machinery-vintage-two-cylinder--d77d88b4.glb",
+      "bytes": 251248,
+      "sha256": "a0aab6f3ca1dcebd4726319387e8b7a7e7bd7cc98e1dc9441dbae7cf7dc968af",
+      "package": {
+        "path": "Delivery/V32/V44-3DASSETS-16846.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "b3a436199b5a08d9d2f6c3256378f25eadcb92abb97df90d5b19d681bb845884",
+        "bytes": 47501,
+        "parts": [
+          {
+            "path": "Delivery/V32/V44-3DASSETS-16846.glb.gz.part000",
+            "git_blob": "981f5294699667b427f23d838b7aef7ae9f26f40",
+            "bytes": 47501,
+            "sha256": "b3a436199b5a08d9d2f6c3256378f25eadcb92abb97df90d5b19d681bb845884",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/981f5294699667b427f23d838b7aef7ae9f26f40"
+          }
+        ]
+      }
+    }
+  ],
+  "category": "vehicles machinery",
+  "batch": 112,
+  "vehicle_subtype": "Agricultural vehicles",
+  "asset_id": "V44-3DASSETS-16846",
+  "asset_name": "Vintage two-cylinder row-crop tractor",
+  "classification": "International",
+  "original_source_url": "https://3dassets.dev/assets/arable-fields-and-farm-machinery-vintage-two-cylinder--d77d88b4",
+  "original_creator": "3D Assets (provider-reported AI-assisted original)",
+  "license_evidence": "https://3dassets.dev/packs/arable-fields-and-farm-machinery",
+  "primary_repository_path": "Assets/International/V44-112/V44-3DASSETS-16846/arable-fields-and-farm-machinery-vintage-two-cylinder--d77d88b4.glb",
+  "repository": "muse-3d-vehicles-machinery",
+  "revision": "c04feeb3373557062185f963e9efc72b8dfcb027",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V44-3DASSETS-16846",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": null,
+  "source_git_blob": null,
+  "source_pack_license": "Licenses/V44-112-SOURCE-arable-fields-and-farm-machinery.json",
+  "provider_original_url": "https://cdn.3dassets.dev/assets/16846/v1/model.glb",
+  "provider_ai_generated": true
+}
