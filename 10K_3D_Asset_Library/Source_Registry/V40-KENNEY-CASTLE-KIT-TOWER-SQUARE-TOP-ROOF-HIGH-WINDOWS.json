@@ -1,0 +1,73 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "tower-square-top-roof-high-windows — Kenney, CC0-1.0 (https://creativecommons.org/publicdomain/zero/1.0/).\nOriginal creator pack: https://kenney.nl/assets/castle-kit\nUnchanged original GLB from https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/castle-kit/Models/GLB%20format/tower-square-top-roof-high-windows.glb\nLossless gzip package. Shared original texture Textures/colormap.png: V40-KENNEY-CASTLE-KIT-COLORMAP.png.gz.part000. Attribution optional.\n",
+  "context": "International CC0 Kenney low-poly kit; creator license bundled in mirrored pack; no Indian provenance.",
+  "model_type": "GLB mesh",
+  "description": "tower square top roof high windows — Kenney castle kit low-poly model.",
+  "file_format": "GLB",
+  "regional_reference": "https://kenney.nl/assets/castle-kit",
+  "sha256": "8e673350705e369a25afd6e8706946f0e41abeaf01b94abfe06c358e2e31876b",
+  "files": [
+    {
+      "path": "Assets/International/V40-KENNEY-CASTLE-KIT/V40-KENNEY-CASTLE-KIT-TOWER-SQUARE-TOP-ROOF-HIGH-WINDOWS.glb",
+      "bytes": 22788,
+      "sha256": "8e673350705e369a25afd6e8706946f0e41abeaf01b94abfe06c358e2e31876b",
+      "package": {
+        "path": "Delivery/V32/V40-KENNEY-CASTLE-KIT-TOWER-SQUARE-TOP-ROOF-HIGH-WINDOWS.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "c08edb2ae73aa28b67a12b9f2cb1871cad22f6f35f88c6a98da4f939c7ed4611",
+        "bytes": 3948,
+        "parts": [
+          {
+            "path": "Delivery/V32/V40-KENNEY-CASTLE-KIT-TOWER-SQUARE-TOP-ROOF-HIGH-WINDOWS.glb.gz.part000",
+            "git_blob": "b565a49c80b40a4717687ed8112585beb05efdc2",
+            "bytes": 3948,
+            "sha256": "c08edb2ae73aa28b67a12b9f2cb1871cad22f6f35f88c6a98da4f939c7ed4611",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/b565a49c80b40a4717687ed8112585beb05efdc2"
+          }
+        ]
+      }
+    },
+    {
+      "path": "Assets/International/V40-KENNEY-CASTLE-KIT/Textures/colormap.png",
+      "bytes": 7529,
+      "sha256": "66fd49be148f32e88f6c8cace67120250d1943a7856601158ad0ff24651db0b0",
+      "package": {
+        "path": "Delivery/V32/V40-KENNEY-CASTLE-KIT-COLORMAP.png.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "bff1bf5200d40b2f37052503445bc8e80f745ff5c86a16526fbf785c2beab2f4",
+        "bytes": 7112,
+        "parts": [
+          {
+            "path": "Delivery/V32/V40-KENNEY-CASTLE-KIT-COLORMAP.png.gz.part000",
+            "git_blob": "b864636e478b235523ea33a70b4852b8aef9d896",
+            "bytes": 7112,
+            "sha256": "bff1bf5200d40b2f37052503445bc8e80f745ff5c86a16526fbf785c2beab2f4",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/b864636e478b235523ea33a70b4852b8aef9d896"
+          }
+        ]
+      },
+      "role": "shared_texture_dependency"
+    }
+  ],
+  "category": "architecture",
+  "batch": 107,
+  "asset_id": "V40-KENNEY-CASTLE-KIT-TOWER-SQUARE-TOP-ROOF-HIGH-WINDOWS",
+  "asset_name": "tower-square-top-roof-high-windows",
+  "classification": "International",
+  "original_source_url": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/castle-kit/Models/GLB%20format/tower-square-top-roof-high-windows.glb",
+  "original_creator": "Kenney",
+  "license_evidence": "https://github.com/OmniTender-Systems/game-3d-assets/blob/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/castle-kit/License.txt",
+  "primary_repository_path": "Assets/International/V40-KENNEY-CASTLE-KIT/V40-KENNEY-CASTLE-KIT-TOWER-SQUARE-TOP-ROOF-HIGH-WINDOWS.glb",
+  "repository": "muse-3d-architecture",
+  "revision": "a4d925bab50bb80605a0353ec6afc1ebae6495ea",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V40-KENNEY-CASTLE-KIT-TOWER-SQUARE-TOP-ROOF-HIGH-WINDOWS",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": "b8984ce96e222b5d5ba5a7a17b9a5faa3be38995",
+  "source_git_blob": "135be808965bb871f41619cadede4a40fa49c567",
+  "source_pack_license": "Licenses/V40-KENNEY-CASTLE-KIT.source.LICENSE.txt"
+}

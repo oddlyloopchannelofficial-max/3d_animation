@@ -1,0 +1,73 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "tile-slope — Kenney, CC0-1.0 (https://creativecommons.org/publicdomain/zero/1.0/).\nOriginal creator pack: https://kenney.nl/assets/tower-defense-kit\nUnchanged original GLB from https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/tower-defense-kit/Models/GLB%20format/tile-slope.glb\nLossless gzip package. Shared original texture Textures/colormap.png: V40-KENNEY-TOWER-DEFENSE-KIT-COLORMAP.png.gz.part000. Attribution optional.\n",
+  "context": "International CC0 Kenney low-poly kit; creator license bundled in mirrored pack; no Indian provenance.",
+  "model_type": "GLB mesh",
+  "description": "tile slope — Kenney tower defense kit low-poly model.",
+  "file_format": "GLB",
+  "regional_reference": "https://kenney.nl/assets/tower-defense-kit",
+  "sha256": "724addee5c71ea9831f90595428203a396fc101b666180ea8656a3f07e2f898e",
+  "files": [
+    {
+      "path": "Assets/International/V40-KENNEY-TOWER-DEFENSE-KIT/V40-KENNEY-TOWER-DEFENSE-KIT-TILE-SLOPE.glb",
+      "bytes": 4040,
+      "sha256": "724addee5c71ea9831f90595428203a396fc101b666180ea8656a3f07e2f898e",
+      "package": {
+        "path": "Delivery/V32/V40-KENNEY-TOWER-DEFENSE-KIT-TILE-SLOPE.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "68508a0b69ac91419c2dc1a1ad6577c7d6b711201916616f12ed440e61d0e0dd",
+        "bytes": 1030,
+        "parts": [
+          {
+            "path": "Delivery/V32/V40-KENNEY-TOWER-DEFENSE-KIT-TILE-SLOPE.glb.gz.part000",
+            "git_blob": "329bf34dbf1d18d5555a7aba04773cc4ca874bd1",
+            "bytes": 1030,
+            "sha256": "68508a0b69ac91419c2dc1a1ad6577c7d6b711201916616f12ed440e61d0e0dd",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-environments/git/blobs/329bf34dbf1d18d5555a7aba04773cc4ca874bd1"
+          }
+        ]
+      }
+    },
+    {
+      "path": "Assets/International/V40-KENNEY-TOWER-DEFENSE-KIT/Textures/colormap.png",
+      "bytes": 11787,
+      "sha256": "cbd2f95976ed3f18070769ce32a819527d9bc00d74253844e3882f747b5d76b6",
+      "package": {
+        "path": "Delivery/V32/V40-KENNEY-TOWER-DEFENSE-KIT-COLORMAP.png.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "6b0ecbe927eb57d6660480d901ef671a83fe5ce8ae79bc71699aded9ca822c03",
+        "bytes": 11335,
+        "parts": [
+          {
+            "path": "Delivery/V32/V40-KENNEY-TOWER-DEFENSE-KIT-COLORMAP.png.gz.part000",
+            "git_blob": "9fd20b291a74659a5884db88c584d982a49fad43",
+            "bytes": 11335,
+            "sha256": "6b0ecbe927eb57d6660480d901ef671a83fe5ce8ae79bc71699aded9ca822c03",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-environments/git/blobs/9fd20b291a74659a5884db88c584d982a49fad43"
+          }
+        ]
+      },
+      "role": "shared_texture_dependency"
+    }
+  ],
+  "category": "environments",
+  "batch": 107,
+  "asset_id": "V40-KENNEY-TOWER-DEFENSE-KIT-TILE-SLOPE",
+  "asset_name": "tile-slope",
+  "classification": "International",
+  "original_source_url": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/tower-defense-kit/Models/GLB%20format/tile-slope.glb",
+  "original_creator": "Kenney",
+  "license_evidence": "https://github.com/OmniTender-Systems/game-3d-assets/blob/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/tower-defense-kit/License.txt",
+  "primary_repository_path": "Assets/International/V40-KENNEY-TOWER-DEFENSE-KIT/V40-KENNEY-TOWER-DEFENSE-KIT-TILE-SLOPE.glb",
+  "repository": "muse-3d-environments",
+  "revision": "2e09b9b7d6234985d77d4ff784637fa0d5fb8750",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V40-KENNEY-TOWER-DEFENSE-KIT-TILE-SLOPE",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": "b8984ce96e222b5d5ba5a7a17b9a5faa3be38995",
+  "source_git_blob": "31c7b72edf28f99b41abb17ea97ac9c31f8ffe45",
+  "source_pack_license": "Licenses/V40-KENNEY-TOWER-DEFENSE-KIT.source.LICENSE.txt"
+}

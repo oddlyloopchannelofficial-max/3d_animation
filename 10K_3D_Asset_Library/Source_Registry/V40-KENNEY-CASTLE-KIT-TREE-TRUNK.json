@@ -1,0 +1,73 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "tree-trunk — Kenney, CC0-1.0 (https://creativecommons.org/publicdomain/zero/1.0/).\nOriginal creator pack: https://kenney.nl/assets/castle-kit\nUnchanged original GLB from https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/castle-kit/Models/GLB%20format/tree-trunk.glb\nLossless gzip package. Shared original texture Textures/colormap.png: V40-KENNEY-CASTLE-KIT-COLORMAP.png.gz.part000. Attribution optional.\n",
+  "context": "International CC0 Kenney low-poly kit; creator license bundled in mirrored pack; no Indian provenance.",
+  "model_type": "GLB mesh",
+  "description": "tree trunk — Kenney castle kit low-poly model.",
+  "file_format": "GLB",
+  "regional_reference": "https://kenney.nl/assets/castle-kit",
+  "sha256": "f07a2ed87d6a636aba46a0ec1e9ffae27b17b4c6ae019e77924bdb9b8f6fe28f",
+  "files": [
+    {
+      "path": "Assets/International/V40-KENNEY-CASTLE-KIT/V40-KENNEY-CASTLE-KIT-TREE-TRUNK.glb",
+      "bytes": 5684,
+      "sha256": "f07a2ed87d6a636aba46a0ec1e9ffae27b17b4c6ae019e77924bdb9b8f6fe28f",
+      "package": {
+        "path": "Delivery/V32/V40-KENNEY-CASTLE-KIT-TREE-TRUNK.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "5707ae702a68774a3cc441418784bf42f781d0134b1f3fb9754771095e1db446",
+        "bytes": 1718,
+        "parts": [
+          {
+            "path": "Delivery/V32/V40-KENNEY-CASTLE-KIT-TREE-TRUNK.glb.gz.part000",
+            "git_blob": "25a03e843d7046047d71cc9e9f5c5c4edea6429c",
+            "bytes": 1718,
+            "sha256": "5707ae702a68774a3cc441418784bf42f781d0134b1f3fb9754771095e1db446",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-environments/git/blobs/25a03e843d7046047d71cc9e9f5c5c4edea6429c"
+          }
+        ]
+      }
+    },
+    {
+      "path": "Assets/International/V40-KENNEY-CASTLE-KIT/Textures/colormap.png",
+      "bytes": 7529,
+      "sha256": "66fd49be148f32e88f6c8cace67120250d1943a7856601158ad0ff24651db0b0",
+      "package": {
+        "path": "Delivery/V32/V40-KENNEY-CASTLE-KIT-COLORMAP.png.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "bff1bf5200d40b2f37052503445bc8e80f745ff5c86a16526fbf785c2beab2f4",
+        "bytes": 7112,
+        "parts": [
+          {
+            "path": "Delivery/V32/V40-KENNEY-CASTLE-KIT-COLORMAP.png.gz.part000",
+            "git_blob": "b864636e478b235523ea33a70b4852b8aef9d896",
+            "bytes": 7112,
+            "sha256": "bff1bf5200d40b2f37052503445bc8e80f745ff5c86a16526fbf785c2beab2f4",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-environments/git/blobs/b864636e478b235523ea33a70b4852b8aef9d896"
+          }
+        ]
+      },
+      "role": "shared_texture_dependency"
+    }
+  ],
+  "category": "environments",
+  "batch": 107,
+  "asset_id": "V40-KENNEY-CASTLE-KIT-TREE-TRUNK",
+  "asset_name": "tree-trunk",
+  "classification": "International",
+  "original_source_url": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/castle-kit/Models/GLB%20format/tree-trunk.glb",
+  "original_creator": "Kenney",
+  "license_evidence": "https://github.com/OmniTender-Systems/game-3d-assets/blob/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/castle-kit/License.txt",
+  "primary_repository_path": "Assets/International/V40-KENNEY-CASTLE-KIT/V40-KENNEY-CASTLE-KIT-TREE-TRUNK.glb",
+  "repository": "muse-3d-environments",
+  "revision": "2e09b9b7d6234985d77d4ff784637fa0d5fb8750",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V40-KENNEY-CASTLE-KIT-TREE-TRUNK",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": "b8984ce96e222b5d5ba5a7a17b9a5faa3be38995",
+  "source_git_blob": "5abb763805f439d70ec3a8b96b271d0b3a6ae282",
+  "source_pack_license": "Licenses/V40-KENNEY-CASTLE-KIT.source.LICENSE.txt"
+}

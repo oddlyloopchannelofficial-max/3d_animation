@@ -1,0 +1,73 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "wood-structure — Kenney, CC0-1.0 (https://creativecommons.org/publicdomain/zero/1.0/).\nOriginal creator pack: https://kenney.nl/assets/tower-defense-kit\nUnchanged original GLB from https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/tower-defense-kit/Models/GLB%20format/wood-structure.glb\nLossless gzip package. Shared original texture Textures/colormap.png: V40-KENNEY-TOWER-DEFENSE-KIT-COLORMAP.png.gz.part000. Attribution optional.\n",
+  "context": "International CC0 Kenney low-poly kit; creator license bundled in mirrored pack; no Indian provenance.",
+  "model_type": "GLB mesh",
+  "description": "wood structure — Kenney tower defense kit low-poly model.",
+  "file_format": "GLB",
+  "regional_reference": "https://kenney.nl/assets/tower-defense-kit",
+  "sha256": "e9221f34caf241007e62ca564a91eee3b3cfe8ae8b4b650ca72c88ea38f7eee6",
+  "files": [
+    {
+      "path": "Assets/International/V40-KENNEY-TOWER-DEFENSE-KIT/V40-KENNEY-TOWER-DEFENSE-KIT-WOOD-STRUCTURE.glb",
+      "bytes": 17996,
+      "sha256": "e9221f34caf241007e62ca564a91eee3b3cfe8ae8b4b650ca72c88ea38f7eee6",
+      "package": {
+        "path": "Delivery/V32/V40-KENNEY-TOWER-DEFENSE-KIT-WOOD-STRUCTURE.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "c0a2aaa6e3f2cf541a77b9b2ec205a87eedfe12fc109f04effca88fd82c19bd3",
+        "bytes": 2293,
+        "parts": [
+          {
+            "path": "Delivery/V32/V40-KENNEY-TOWER-DEFENSE-KIT-WOOD-STRUCTURE.glb.gz.part000",
+            "git_blob": "21d6fb885e4b13c3bdcd54aa6113dc65f3cf12eb",
+            "bytes": 2293,
+            "sha256": "c0a2aaa6e3f2cf541a77b9b2ec205a87eedfe12fc109f04effca88fd82c19bd3",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/21d6fb885e4b13c3bdcd54aa6113dc65f3cf12eb"
+          }
+        ]
+      }
+    },
+    {
+      "path": "Assets/International/V40-KENNEY-TOWER-DEFENSE-KIT/Textures/colormap.png",
+      "bytes": 11787,
+      "sha256": "cbd2f95976ed3f18070769ce32a819527d9bc00d74253844e3882f747b5d76b6",
+      "package": {
+        "path": "Delivery/V32/V40-KENNEY-TOWER-DEFENSE-KIT-COLORMAP.png.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "6b0ecbe927eb57d6660480d901ef671a83fe5ce8ae79bc71699aded9ca822c03",
+        "bytes": 11335,
+        "parts": [
+          {
+            "path": "Delivery/V32/V40-KENNEY-TOWER-DEFENSE-KIT-COLORMAP.png.gz.part000",
+            "git_blob": "9fd20b291a74659a5884db88c584d982a49fad43",
+            "bytes": 11335,
+            "sha256": "6b0ecbe927eb57d6660480d901ef671a83fe5ce8ae79bc71699aded9ca822c03",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/9fd20b291a74659a5884db88c584d982a49fad43"
+          }
+        ]
+      },
+      "role": "shared_texture_dependency"
+    }
+  ],
+  "category": "architecture",
+  "batch": 107,
+  "asset_id": "V40-KENNEY-TOWER-DEFENSE-KIT-WOOD-STRUCTURE",
+  "asset_name": "wood-structure",
+  "classification": "International",
+  "original_source_url": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/tower-defense-kit/Models/GLB%20format/wood-structure.glb",
+  "original_creator": "Kenney",
+  "license_evidence": "https://github.com/OmniTender-Systems/game-3d-assets/blob/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/tower-defense-kit/License.txt",
+  "primary_repository_path": "Assets/International/V40-KENNEY-TOWER-DEFENSE-KIT/V40-KENNEY-TOWER-DEFENSE-KIT-WOOD-STRUCTURE.glb",
+  "repository": "muse-3d-architecture",
+  "revision": "a4d925bab50bb80605a0353ec6afc1ebae6495ea",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V40-KENNEY-TOWER-DEFENSE-KIT-WOOD-STRUCTURE",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": "b8984ce96e222b5d5ba5a7a17b9a5faa3be38995",
+  "source_git_blob": "ebbb59a974162963c1b7b6c3da6fa7e32753d40c",
+  "source_pack_license": "Licenses/V40-KENNEY-TOWER-DEFENSE-KIT.source.LICENSE.txt"
+}

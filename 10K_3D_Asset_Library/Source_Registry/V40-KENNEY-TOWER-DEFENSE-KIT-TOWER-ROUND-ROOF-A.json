@@ -1,0 +1,73 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "tower-round-roof-a — Kenney, CC0-1.0 (https://creativecommons.org/publicdomain/zero/1.0/).\nOriginal creator pack: https://kenney.nl/assets/tower-defense-kit\nUnchanged original GLB from https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/tower-defense-kit/Models/GLB%20format/tower-round-roof-a.glb\nLossless gzip package. Shared original texture Textures/colormap.png: V40-KENNEY-TOWER-DEFENSE-KIT-COLORMAP.png.gz.part000. Attribution optional.\n",
+  "context": "International CC0 Kenney low-poly kit; creator license bundled in mirrored pack; no Indian provenance.",
+  "model_type": "GLB mesh",
+  "description": "tower round roof a — Kenney tower defense kit low-poly model.",
+  "file_format": "GLB",
+  "regional_reference": "https://kenney.nl/assets/tower-defense-kit",
+  "sha256": "9bdbeb9741abfc12a74aa62ca77ca2a46ca26c5e8bb9af894d79475e7e37f42d",
+  "files": [
+    {
+      "path": "Assets/International/V40-KENNEY-TOWER-DEFENSE-KIT/V40-KENNEY-TOWER-DEFENSE-KIT-TOWER-ROUND-ROOF-A.glb",
+      "bytes": 72876,
+      "sha256": "9bdbeb9741abfc12a74aa62ca77ca2a46ca26c5e8bb9af894d79475e7e37f42d",
+      "package": {
+        "path": "Delivery/V32/V40-KENNEY-TOWER-DEFENSE-KIT-TOWER-ROUND-ROOF-A.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "77837e55596b7d06c740e4fab0cb5dfa8c24ce6d1acc0ee618ec8f0904813bdc",
+        "bytes": 13297,
+        "parts": [
+          {
+            "path": "Delivery/V32/V40-KENNEY-TOWER-DEFENSE-KIT-TOWER-ROUND-ROOF-A.glb.gz.part000",
+            "git_blob": "0a566b91ded520887353e07d7c68572ae7f27b33",
+            "bytes": 13297,
+            "sha256": "77837e55596b7d06c740e4fab0cb5dfa8c24ce6d1acc0ee618ec8f0904813bdc",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/0a566b91ded520887353e07d7c68572ae7f27b33"
+          }
+        ]
+      }
+    },
+    {
+      "path": "Assets/International/V40-KENNEY-TOWER-DEFENSE-KIT/Textures/colormap.png",
+      "bytes": 11787,
+      "sha256": "cbd2f95976ed3f18070769ce32a819527d9bc00d74253844e3882f747b5d76b6",
+      "package": {
+        "path": "Delivery/V32/V40-KENNEY-TOWER-DEFENSE-KIT-COLORMAP.png.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "6b0ecbe927eb57d6660480d901ef671a83fe5ce8ae79bc71699aded9ca822c03",
+        "bytes": 11335,
+        "parts": [
+          {
+            "path": "Delivery/V32/V40-KENNEY-TOWER-DEFENSE-KIT-COLORMAP.png.gz.part000",
+            "git_blob": "9fd20b291a74659a5884db88c584d982a49fad43",
+            "bytes": 11335,
+            "sha256": "6b0ecbe927eb57d6660480d901ef671a83fe5ce8ae79bc71699aded9ca822c03",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/9fd20b291a74659a5884db88c584d982a49fad43"
+          }
+        ]
+      },
+      "role": "shared_texture_dependency"
+    }
+  ],
+  "category": "architecture",
+  "batch": 107,
+  "asset_id": "V40-KENNEY-TOWER-DEFENSE-KIT-TOWER-ROUND-ROOF-A",
+  "asset_name": "tower-round-roof-a",
+  "classification": "International",
+  "original_source_url": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/tower-defense-kit/Models/GLB%20format/tower-round-roof-a.glb",
+  "original_creator": "Kenney",
+  "license_evidence": "https://github.com/OmniTender-Systems/game-3d-assets/blob/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/tower-defense-kit/License.txt",
+  "primary_repository_path": "Assets/International/V40-KENNEY-TOWER-DEFENSE-KIT/V40-KENNEY-TOWER-DEFENSE-KIT-TOWER-ROUND-ROOF-A.glb",
+  "repository": "muse-3d-architecture",
+  "revision": "a4d925bab50bb80605a0353ec6afc1ebae6495ea",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V40-KENNEY-TOWER-DEFENSE-KIT-TOWER-ROUND-ROOF-A",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": "b8984ce96e222b5d5ba5a7a17b9a5faa3be38995",
+  "source_git_blob": "7124d84d9f3957182f1ffdbd541fcd1378b94053",
+  "source_pack_license": "Licenses/V40-KENNEY-TOWER-DEFENSE-KIT.source.LICENSE.txt"
+}

@@ -1,0 +1,73 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "siege-trebuchet — Kenney, CC0-1.0 (https://creativecommons.org/publicdomain/zero/1.0/).\nOriginal creator pack: https://kenney.nl/assets/castle-kit\nUnchanged original GLB from https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/castle-kit/Models/GLB%20format/siege-trebuchet.glb\nLossless gzip package. Shared original texture Textures/colormap.png: V40-KENNEY-CASTLE-KIT-COLORMAP.png.gz.part000. Attribution optional.\n",
+  "context": "International CC0 Kenney low-poly kit; creator license bundled in mirrored pack; no Indian provenance.",
+  "model_type": "GLB mesh",
+  "description": "siege trebuchet — Kenney castle kit low-poly model.",
+  "file_format": "GLB",
+  "regional_reference": "https://kenney.nl/assets/castle-kit",
+  "sha256": "123711fd475e35d061738f648d9bf46c7f463d57681325c369977cee8954679a",
+  "files": [
+    {
+      "path": "Assets/International/V40-KENNEY-CASTLE-KIT/V40-KENNEY-CASTLE-KIT-SIEGE-TREBUCHET.glb",
+      "bytes": 139848,
+      "sha256": "123711fd475e35d061738f648d9bf46c7f463d57681325c369977cee8954679a",
+      "package": {
+        "path": "Delivery/V32/V40-KENNEY-CASTLE-KIT-SIEGE-TREBUCHET.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "61db4c6550c261b8e7e2a21eeebb809bded34bf118e12be58f8499a75ceb3789",
+        "bytes": 19403,
+        "parts": [
+          {
+            "path": "Delivery/V32/V40-KENNEY-CASTLE-KIT-SIEGE-TREBUCHET.glb.gz.part000",
+            "git_blob": "fee68408cf7adbd07cdcdf99e03b247f6cd5a7de",
+            "bytes": 19403,
+            "sha256": "61db4c6550c261b8e7e2a21eeebb809bded34bf118e12be58f8499a75ceb3789",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/fee68408cf7adbd07cdcdf99e03b247f6cd5a7de"
+          }
+        ]
+      }
+    },
+    {
+      "path": "Assets/International/V40-KENNEY-CASTLE-KIT/Textures/colormap.png",
+      "bytes": 7529,
+      "sha256": "66fd49be148f32e88f6c8cace67120250d1943a7856601158ad0ff24651db0b0",
+      "package": {
+        "path": "Delivery/V32/V40-KENNEY-CASTLE-KIT-COLORMAP.png.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "bff1bf5200d40b2f37052503445bc8e80f745ff5c86a16526fbf785c2beab2f4",
+        "bytes": 7112,
+        "parts": [
+          {
+            "path": "Delivery/V32/V40-KENNEY-CASTLE-KIT-COLORMAP.png.gz.part000",
+            "git_blob": "b864636e478b235523ea33a70b4852b8aef9d896",
+            "bytes": 7112,
+            "sha256": "bff1bf5200d40b2f37052503445bc8e80f745ff5c86a16526fbf785c2beab2f4",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/b864636e478b235523ea33a70b4852b8aef9d896"
+          }
+        ]
+      },
+      "role": "shared_texture_dependency"
+    }
+  ],
+  "category": "vehicles machinery",
+  "batch": 107,
+  "asset_id": "V40-KENNEY-CASTLE-KIT-SIEGE-TREBUCHET",
+  "asset_name": "siege-trebuchet",
+  "classification": "International",
+  "original_source_url": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/castle-kit/Models/GLB%20format/siege-trebuchet.glb",
+  "original_creator": "Kenney",
+  "license_evidence": "https://github.com/OmniTender-Systems/game-3d-assets/blob/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/castle-kit/License.txt",
+  "primary_repository_path": "Assets/International/V40-KENNEY-CASTLE-KIT/V40-KENNEY-CASTLE-KIT-SIEGE-TREBUCHET.glb",
+  "repository": "muse-3d-vehicles-machinery",
+  "revision": "97a3a5e7e2f0dfd2c01fead09932c9086ee1217a",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V40-KENNEY-CASTLE-KIT-SIEGE-TREBUCHET",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": "b8984ce96e222b5d5ba5a7a17b9a5faa3be38995",
+  "source_git_blob": "e170a5d40abf35d16dbc2084af88fbc2583d8865",
+  "source_pack_license": "Licenses/V40-KENNEY-CASTLE-KIT.source.LICENSE.txt"
+}
