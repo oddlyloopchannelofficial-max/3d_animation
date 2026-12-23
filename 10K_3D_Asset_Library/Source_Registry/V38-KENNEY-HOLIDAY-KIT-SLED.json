@@ -1,0 +1,73 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "sled — Kenney, CC0-1.0 (https://creativecommons.org/publicdomain/zero/1.0/).\nOriginal creator pack: https://kenney.nl/assets/holiday-kit\nUnchanged original GLB from https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/holiday-kit/Models/GLB%20format/sled.glb\nLossless gzip package. Shared original texture Textures/colormap.png: V38-KENNEY-HOLIDAY-KIT-COLORMAP.png.gz.part000. Attribution optional.\n",
+  "context": "International CC0 Kenney low-poly kit; creator license bundled in mirrored pack; no Indian provenance.",
+  "model_type": "GLB mesh",
+  "description": "sled — Kenney holiday kit low-poly model.",
+  "file_format": "GLB",
+  "regional_reference": "https://kenney.nl/assets/holiday-kit",
+  "sha256": "4e33b581b495375c289b36fe60e4d53a3f8e2e7bd957a1b05185f17f101930d4",
+  "files": [
+    {
+      "path": "Assets/International/V38-KENNEY-HOLIDAY-KIT/V38-KENNEY-HOLIDAY-KIT-SLED.glb",
+      "bytes": 23088,
+      "sha256": "4e33b581b495375c289b36fe60e4d53a3f8e2e7bd957a1b05185f17f101930d4",
+      "package": {
+        "path": "Delivery/V32/V38-KENNEY-HOLIDAY-KIT-SLED.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "27d643acd90a7a53d39c1044d44948600fb41a2b187c5a306e35411a4f3a20ca",
+        "bytes": 4024,
+        "parts": [
+          {
+            "path": "Delivery/V32/V38-KENNEY-HOLIDAY-KIT-SLED.glb.gz.part000",
+            "git_blob": "74f83eb6bae8423e57a688d9a1b458318a00227c",
+            "bytes": 4024,
+            "sha256": "27d643acd90a7a53d39c1044d44948600fb41a2b187c5a306e35411a4f3a20ca",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/74f83eb6bae8423e57a688d9a1b458318a00227c"
+          }
+        ]
+      }
+    },
+    {
+      "path": "Assets/International/V38-KENNEY-HOLIDAY-KIT/Textures/colormap.png",
+      "bytes": 12777,
+      "sha256": "015fcc1664be7576f468a98bc4f5f329ef8b3c9caef0d85b2a4dc0ca69516863",
+      "package": {
+        "path": "Delivery/V32/V38-KENNEY-HOLIDAY-KIT-COLORMAP.png.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "832639c227234c98aeda1fe37c57a5a1ba676889b4ee8e357d5376407186f253",
+        "bytes": 12285,
+        "parts": [
+          {
+            "path": "Delivery/V32/V38-KENNEY-HOLIDAY-KIT-COLORMAP.png.gz.part000",
+            "git_blob": "f964a08980aeef28af54bba9aa4b943fe0b285de",
+            "bytes": 12285,
+            "sha256": "832639c227234c98aeda1fe37c57a5a1ba676889b4ee8e357d5376407186f253",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/f964a08980aeef28af54bba9aa4b943fe0b285de"
+          }
+        ]
+      },
+      "role": "shared_texture_dependency"
+    }
+  ],
+  "category": "vehicles machinery",
+  "batch": 103,
+  "asset_id": "V38-KENNEY-HOLIDAY-KIT-SLED",
+  "asset_name": "sled",
+  "classification": "International",
+  "original_source_url": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/holiday-kit/Models/GLB%20format/sled.glb",
+  "original_creator": "Kenney",
+  "license_evidence": "https://github.com/OmniTender-Systems/game-3d-assets/blob/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/holiday-kit/License.txt",
+  "primary_repository_path": "Assets/International/V38-KENNEY-HOLIDAY-KIT/V38-KENNEY-HOLIDAY-KIT-SLED.glb",
+  "repository": "muse-3d-vehicles-machinery",
+  "revision": "38ded8b1045260e2482d40b52bed67d8720c07a6",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V38-KENNEY-HOLIDAY-KIT-SLED",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": "b8984ce96e222b5d5ba5a7a17b9a5faa3be38995",
+  "source_git_blob": "521c80420929b0b6c3b2b0b8a6ab00d6e8e68807",
+  "source_pack_license": "Licenses/V38-KENNEY-HOLIDAY-KIT.source.LICENSE.txt"
+}

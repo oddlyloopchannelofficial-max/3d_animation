@@ -1,0 +1,73 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "festivus-pole — Kenney, CC0-1.0 (https://creativecommons.org/publicdomain/zero/1.0/).\nOriginal creator pack: https://kenney.nl/assets/holiday-kit\nUnchanged original GLB from https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/holiday-kit/Models/GLB%20format/festivus-pole.glb\nLossless gzip package. Shared original texture Textures/colormap.png: V38-KENNEY-HOLIDAY-KIT-COLORMAP.png.gz.part000. Attribution optional.\n",
+  "context": "International CC0 Kenney low-poly kit; creator license bundled in mirrored pack; no Indian provenance.",
+  "model_type": "GLB mesh",
+  "description": "festivus pole — Kenney holiday kit low-poly model.",
+  "file_format": "GLB",
+  "regional_reference": "https://kenney.nl/assets/holiday-kit",
+  "sha256": "23cf274b464fa68652b823e2bf45e06a10ebcc79a44d7ab673b13ef6a96796fe",
+  "files": [
+    {
+      "path": "Assets/International/V38-KENNEY-HOLIDAY-KIT/V38-KENNEY-HOLIDAY-KIT-FESTIVUS-POLE.glb",
+      "bytes": 7284,
+      "sha256": "23cf274b464fa68652b823e2bf45e06a10ebcc79a44d7ab673b13ef6a96796fe",
+      "package": {
+        "path": "Delivery/V32/V38-KENNEY-HOLIDAY-KIT-FESTIVUS-POLE.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "939c427edca42f225f7c84b3c66fe012b38658e9940de3be58ba96534fa6f2c1",
+        "bytes": 1721,
+        "parts": [
+          {
+            "path": "Delivery/V32/V38-KENNEY-HOLIDAY-KIT-FESTIVUS-POLE.glb.gz.part000",
+            "git_blob": "4f3816867e0df8947b6c1b6fa03e34afb219aa4e",
+            "bytes": 1721,
+            "sha256": "939c427edca42f225f7c84b3c66fe012b38658e9940de3be58ba96534fa6f2c1",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/4f3816867e0df8947b6c1b6fa03e34afb219aa4e"
+          }
+        ]
+      }
+    },
+    {
+      "path": "Assets/International/V38-KENNEY-HOLIDAY-KIT/Textures/colormap.png",
+      "bytes": 12777,
+      "sha256": "015fcc1664be7576f468a98bc4f5f329ef8b3c9caef0d85b2a4dc0ca69516863",
+      "package": {
+        "path": "Delivery/V32/V38-KENNEY-HOLIDAY-KIT-COLORMAP.png.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "832639c227234c98aeda1fe37c57a5a1ba676889b4ee8e357d5376407186f253",
+        "bytes": 12285,
+        "parts": [
+          {
+            "path": "Delivery/V32/V38-KENNEY-HOLIDAY-KIT-COLORMAP.png.gz.part000",
+            "git_blob": "f964a08980aeef28af54bba9aa4b943fe0b285de",
+            "bytes": 12285,
+            "sha256": "832639c227234c98aeda1fe37c57a5a1ba676889b4ee8e357d5376407186f253",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/f964a08980aeef28af54bba9aa4b943fe0b285de"
+          }
+        ]
+      },
+      "role": "shared_texture_dependency"
+    }
+  ],
+  "category": "objects",
+  "batch": 103,
+  "asset_id": "V38-KENNEY-HOLIDAY-KIT-FESTIVUS-POLE",
+  "asset_name": "festivus-pole",
+  "classification": "International",
+  "original_source_url": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/holiday-kit/Models/GLB%20format/festivus-pole.glb",
+  "original_creator": "Kenney",
+  "license_evidence": "https://github.com/OmniTender-Systems/game-3d-assets/blob/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/holiday-kit/License.txt",
+  "primary_repository_path": "Assets/International/V38-KENNEY-HOLIDAY-KIT/V38-KENNEY-HOLIDAY-KIT-FESTIVUS-POLE.glb",
+  "repository": "muse-3d-objects",
+  "revision": "bbf5e1f3160cb5da56a2f372791f75f2359ff93d",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V38-KENNEY-HOLIDAY-KIT-FESTIVUS-POLE",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": "b8984ce96e222b5d5ba5a7a17b9a5faa3be38995",
+  "source_git_blob": "231f3e26f38312d43ce9737d1c8c1f4b83affe3f",
+  "source_pack_license": "Licenses/V38-KENNEY-HOLIDAY-KIT.source.LICENSE.txt"
+}

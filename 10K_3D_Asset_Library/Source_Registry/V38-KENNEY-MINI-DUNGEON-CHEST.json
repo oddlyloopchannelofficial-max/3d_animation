@@ -1,0 +1,73 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "chest — Kenney, CC0-1.0 (https://creativecommons.org/publicdomain/zero/1.0/).\nOriginal creator pack: https://kenney.nl/assets/mini-dungeon\nUnchanged original GLB from https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/mini-dungeon/Models/GLB%20format/chest.glb\nLossless gzip package. Shared original texture Textures/colormap.png: V38-KENNEY-MINI-DUNGEON-COLORMAP.png.gz.part000. Attribution optional.\n",
+  "context": "International CC0 Kenney low-poly kit; creator license bundled in mirrored pack; no Indian provenance.",
+  "model_type": "GLB mesh",
+  "description": "chest — Kenney mini dungeon low-poly model.",
+  "file_format": "GLB",
+  "regional_reference": "https://kenney.nl/assets/mini-dungeon",
+  "sha256": "5f66c05e59c893c9411ad061914f2490fb11e8bcbff8fe63be652166f2c54e07",
+  "files": [
+    {
+      "path": "Assets/International/V38-KENNEY-MINI-DUNGEON/V38-KENNEY-MINI-DUNGEON-CHEST.glb",
+      "bytes": 25148,
+      "sha256": "5f66c05e59c893c9411ad061914f2490fb11e8bcbff8fe63be652166f2c54e07",
+      "package": {
+        "path": "Delivery/V32/V38-KENNEY-MINI-DUNGEON-CHEST.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "ccba4194f75ce1a9b36e806449e17d3b368ce238f73bd29274744cbf0d2af07a",
+        "bytes": 4570,
+        "parts": [
+          {
+            "path": "Delivery/V32/V38-KENNEY-MINI-DUNGEON-CHEST.glb.gz.part000",
+            "git_blob": "cc8188dd85a722793f3adc0f26caf6d7180fba11",
+            "bytes": 4570,
+            "sha256": "ccba4194f75ce1a9b36e806449e17d3b368ce238f73bd29274744cbf0d2af07a",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/cc8188dd85a722793f3adc0f26caf6d7180fba11"
+          }
+        ]
+      }
+    },
+    {
+      "path": "Assets/International/V38-KENNEY-MINI-DUNGEON/Textures/colormap.png",
+      "bytes": 10626,
+      "sha256": "2acae7ff27edbb52417c92beb6a741628b18c2052ca4a77741d70bc84b5bd5e9",
+      "package": {
+        "path": "Delivery/V32/V38-KENNEY-MINI-DUNGEON-COLORMAP.png.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "e980be8bb54c300003a0d37ac23104f7c79ce60f37288e8b8bb2a4d3b5c88ae2",
+        "bytes": 8444,
+        "parts": [
+          {
+            "path": "Delivery/V32/V38-KENNEY-MINI-DUNGEON-COLORMAP.png.gz.part000",
+            "git_blob": "acfec13cfe3f810f3f5cd85bd623d4fd4c333d33",
+            "bytes": 8444,
+            "sha256": "e980be8bb54c300003a0d37ac23104f7c79ce60f37288e8b8bb2a4d3b5c88ae2",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/acfec13cfe3f810f3f5cd85bd623d4fd4c333d33"
+          }
+        ]
+      },
+      "role": "shared_texture_dependency"
+    }
+  ],
+  "category": "objects",
+  "batch": 103,
+  "asset_id": "V38-KENNEY-MINI-DUNGEON-CHEST",
+  "asset_name": "chest",
+  "classification": "International",
+  "original_source_url": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/mini-dungeon/Models/GLB%20format/chest.glb",
+  "original_creator": "Kenney",
+  "license_evidence": "https://github.com/OmniTender-Systems/game-3d-assets/blob/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/mini-dungeon/License.txt",
+  "primary_repository_path": "Assets/International/V38-KENNEY-MINI-DUNGEON/V38-KENNEY-MINI-DUNGEON-CHEST.glb",
+  "repository": "muse-3d-objects",
+  "revision": "bbf5e1f3160cb5da56a2f372791f75f2359ff93d",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V38-KENNEY-MINI-DUNGEON-CHEST",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": "b8984ce96e222b5d5ba5a7a17b9a5faa3be38995",
+  "source_git_blob": "bedf67bf3d1b43aa48305ae6c2a6497ec2bb28ad",
+  "source_pack_license": "Licenses/V38-KENNEY-MINI-DUNGEON.source.LICENSE.txt"
+}

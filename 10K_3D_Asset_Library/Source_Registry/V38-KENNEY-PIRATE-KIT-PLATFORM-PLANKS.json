@@ -1,0 +1,73 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "platform-planks — Kenney, CC0-1.0 (https://creativecommons.org/publicdomain/zero/1.0/).\nOriginal creator pack: https://kenney.nl/assets/pirate-kit\nUnchanged original GLB from https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/pirate-kit/Models/GLB%20format/platform-planks.glb\nLossless gzip package. Shared original texture Textures/colormap.png: V38-KENNEY-PIRATE-KIT-COLORMAP.png.gz.part000. Attribution optional.\n",
+  "context": "International CC0 Kenney low-poly kit; creator license bundled in mirrored pack; no Indian provenance.",
+  "model_type": "GLB mesh",
+  "description": "platform planks — Kenney pirate kit low-poly model.",
+  "file_format": "GLB",
+  "regional_reference": "https://kenney.nl/assets/pirate-kit",
+  "sha256": "4313f45d4feb8cd01adbb4b4785f368c7df091f33e473dea536172868805b167",
+  "files": [
+    {
+      "path": "Assets/International/V38-KENNEY-PIRATE-KIT/V38-KENNEY-PIRATE-KIT-PLATFORM-PLANKS.glb",
+      "bytes": 6524,
+      "sha256": "4313f45d4feb8cd01adbb4b4785f368c7df091f33e473dea536172868805b167",
+      "package": {
+        "path": "Delivery/V32/V38-KENNEY-PIRATE-KIT-PLATFORM-PLANKS.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "3b575d9414d37e8988859224d9e5008a02aa3beac05117e81d2ce75faac67cc2",
+        "bytes": 1774,
+        "parts": [
+          {
+            "path": "Delivery/V32/V38-KENNEY-PIRATE-KIT-PLATFORM-PLANKS.glb.gz.part000",
+            "git_blob": "8fc1595543c3ff9d7bca7586b415712e6e52dae0",
+            "bytes": 1774,
+            "sha256": "3b575d9414d37e8988859224d9e5008a02aa3beac05117e81d2ce75faac67cc2",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/8fc1595543c3ff9d7bca7586b415712e6e52dae0"
+          }
+        ]
+      }
+    },
+    {
+      "path": "Assets/International/V38-KENNEY-PIRATE-KIT/Textures/colormap.png",
+      "bytes": 10061,
+      "sha256": "451e1d7a53b8e76f4b2ee58742e241509fee5f82cf2cee6e3f7aca86ba718abe",
+      "package": {
+        "path": "Delivery/V32/V38-KENNEY-PIRATE-KIT-COLORMAP.png.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "fcbcd6414dd232bde08f2b0147fca767a2f7c3f4b09fad0030cdf4db2d16ae0a",
+        "bytes": 7485,
+        "parts": [
+          {
+            "path": "Delivery/V32/V38-KENNEY-PIRATE-KIT-COLORMAP.png.gz.part000",
+            "git_blob": "1ddf17a59487c13811d5546f9246da34db3ccf59",
+            "bytes": 7485,
+            "sha256": "fcbcd6414dd232bde08f2b0147fca767a2f7c3f4b09fad0030cdf4db2d16ae0a",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/1ddf17a59487c13811d5546f9246da34db3ccf59"
+          }
+        ]
+      },
+      "role": "shared_texture_dependency"
+    }
+  ],
+  "category": "architecture",
+  "batch": 103,
+  "asset_id": "V38-KENNEY-PIRATE-KIT-PLATFORM-PLANKS",
+  "asset_name": "platform-planks",
+  "classification": "International",
+  "original_source_url": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/pirate-kit/Models/GLB%20format/platform-planks.glb",
+  "original_creator": "Kenney",
+  "license_evidence": "https://github.com/OmniTender-Systems/game-3d-assets/blob/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/pirate-kit/License.txt",
+  "primary_repository_path": "Assets/International/V38-KENNEY-PIRATE-KIT/V38-KENNEY-PIRATE-KIT-PLATFORM-PLANKS.glb",
+  "repository": "muse-3d-architecture",
+  "revision": "102ff0b5faf02da087cf1cdbcc322d3bc46f3677",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V38-KENNEY-PIRATE-KIT-PLATFORM-PLANKS",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": "b8984ce96e222b5d5ba5a7a17b9a5faa3be38995",
+  "source_git_blob": "5f34503926d2313190a57d9abf0152c68726ac28",
+  "source_pack_license": "Licenses/V38-KENNEY-PIRATE-KIT.source.LICENSE.txt"
+}

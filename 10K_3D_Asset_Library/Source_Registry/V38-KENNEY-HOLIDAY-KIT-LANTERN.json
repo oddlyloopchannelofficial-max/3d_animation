@@ -1,0 +1,73 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "lantern — Kenney, CC0-1.0 (https://creativecommons.org/publicdomain/zero/1.0/).\nOriginal creator pack: https://kenney.nl/assets/holiday-kit\nUnchanged original GLB from https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/holiday-kit/Models/GLB%20format/lantern.glb\nLossless gzip package. Shared original texture Textures/colormap.png: V38-KENNEY-HOLIDAY-KIT-COLORMAP.png.gz.part000. Attribution optional.\n",
+  "context": "International CC0 Kenney low-poly kit; creator license bundled in mirrored pack; no Indian provenance.",
+  "model_type": "GLB mesh",
+  "description": "lantern — Kenney holiday kit low-poly model.",
+  "file_format": "GLB",
+  "regional_reference": "https://kenney.nl/assets/holiday-kit",
+  "sha256": "42c4851862b3ea223c49e387c10353b4ee3cfb95dc178020bcabd123d0abeb85",
+  "files": [
+    {
+      "path": "Assets/International/V38-KENNEY-HOLIDAY-KIT/V38-KENNEY-HOLIDAY-KIT-LANTERN.glb",
+      "bytes": 17636,
+      "sha256": "42c4851862b3ea223c49e387c10353b4ee3cfb95dc178020bcabd123d0abeb85",
+      "package": {
+        "path": "Delivery/V32/V38-KENNEY-HOLIDAY-KIT-LANTERN.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "05d5de910b8051ecdb500a8c1ba88edd88e16c5abef629c1896d6f1d03113da2",
+        "bytes": 4973,
+        "parts": [
+          {
+            "path": "Delivery/V32/V38-KENNEY-HOLIDAY-KIT-LANTERN.glb.gz.part000",
+            "git_blob": "3ff3e1f1996d1d1b6d76b6b55627c484a21ec76b",
+            "bytes": 4973,
+            "sha256": "05d5de910b8051ecdb500a8c1ba88edd88e16c5abef629c1896d6f1d03113da2",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/3ff3e1f1996d1d1b6d76b6b55627c484a21ec76b"
+          }
+        ]
+      }
+    },
+    {
+      "path": "Assets/International/V38-KENNEY-HOLIDAY-KIT/Textures/colormap.png",
+      "bytes": 12777,
+      "sha256": "015fcc1664be7576f468a98bc4f5f329ef8b3c9caef0d85b2a4dc0ca69516863",
+      "package": {
+        "path": "Delivery/V32/V38-KENNEY-HOLIDAY-KIT-COLORMAP.png.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "832639c227234c98aeda1fe37c57a5a1ba676889b4ee8e357d5376407186f253",
+        "bytes": 12285,
+        "parts": [
+          {
+            "path": "Delivery/V32/V38-KENNEY-HOLIDAY-KIT-COLORMAP.png.gz.part000",
+            "git_blob": "f964a08980aeef28af54bba9aa4b943fe0b285de",
+            "bytes": 12285,
+            "sha256": "832639c227234c98aeda1fe37c57a5a1ba676889b4ee8e357d5376407186f253",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/f964a08980aeef28af54bba9aa4b943fe0b285de"
+          }
+        ]
+      },
+      "role": "shared_texture_dependency"
+    }
+  ],
+  "category": "objects",
+  "batch": 103,
+  "asset_id": "V38-KENNEY-HOLIDAY-KIT-LANTERN",
+  "asset_name": "lantern",
+  "classification": "International",
+  "original_source_url": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/holiday-kit/Models/GLB%20format/lantern.glb",
+  "original_creator": "Kenney",
+  "license_evidence": "https://github.com/OmniTender-Systems/game-3d-assets/blob/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/holiday-kit/License.txt",
+  "primary_repository_path": "Assets/International/V38-KENNEY-HOLIDAY-KIT/V38-KENNEY-HOLIDAY-KIT-LANTERN.glb",
+  "repository": "muse-3d-objects",
+  "revision": "bbf5e1f3160cb5da56a2f372791f75f2359ff93d",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V38-KENNEY-HOLIDAY-KIT-LANTERN",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": "b8984ce96e222b5d5ba5a7a17b9a5faa3be38995",
+  "source_git_blob": "7a19003b7dcb65abd1e112dbf49cd9560cf60b07",
+  "source_pack_license": "Licenses/V38-KENNEY-HOLIDAY-KIT.source.LICENSE.txt"
+}

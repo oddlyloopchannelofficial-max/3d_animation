@@ -1,0 +1,73 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "mast — Kenney, CC0-1.0 (https://creativecommons.org/publicdomain/zero/1.0/).\nOriginal creator pack: https://kenney.nl/assets/pirate-kit\nUnchanged original GLB from https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/pirate-kit/Models/GLB%20format/mast.glb\nLossless gzip package. Shared original texture Textures/colormap.png: V38-KENNEY-PIRATE-KIT-COLORMAP.png.gz.part000. Attribution optional.\n",
+  "context": "International CC0 Kenney low-poly kit; creator license bundled in mirrored pack; no Indian provenance.",
+  "model_type": "GLB mesh",
+  "description": "mast — Kenney pirate kit low-poly model.",
+  "file_format": "GLB",
+  "regional_reference": "https://kenney.nl/assets/pirate-kit",
+  "sha256": "22b04158e300d9a1c99c27d884214be5241d599dc93cba7394e9164043f99db8",
+  "files": [
+    {
+      "path": "Assets/International/V38-KENNEY-PIRATE-KIT/V38-KENNEY-PIRATE-KIT-MAST.glb",
+      "bytes": 30816,
+      "sha256": "22b04158e300d9a1c99c27d884214be5241d599dc93cba7394e9164043f99db8",
+      "package": {
+        "path": "Delivery/V32/V38-KENNEY-PIRATE-KIT-MAST.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "96efcd167bc17f256c8267d8c9f802e81c8e2c35a75d01b3fb4414f3b7ad61da",
+        "bytes": 5483,
+        "parts": [
+          {
+            "path": "Delivery/V32/V38-KENNEY-PIRATE-KIT-MAST.glb.gz.part000",
+            "git_blob": "6ba01ade38bfdd4a1cde9bf3db7d71ddf8e2f69a",
+            "bytes": 5483,
+            "sha256": "96efcd167bc17f256c8267d8c9f802e81c8e2c35a75d01b3fb4414f3b7ad61da",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/6ba01ade38bfdd4a1cde9bf3db7d71ddf8e2f69a"
+          }
+        ]
+      }
+    },
+    {
+      "path": "Assets/International/V38-KENNEY-PIRATE-KIT/Textures/colormap.png",
+      "bytes": 10061,
+      "sha256": "451e1d7a53b8e76f4b2ee58742e241509fee5f82cf2cee6e3f7aca86ba718abe",
+      "package": {
+        "path": "Delivery/V32/V38-KENNEY-PIRATE-KIT-COLORMAP.png.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "fcbcd6414dd232bde08f2b0147fca767a2f7c3f4b09fad0030cdf4db2d16ae0a",
+        "bytes": 7485,
+        "parts": [
+          {
+            "path": "Delivery/V32/V38-KENNEY-PIRATE-KIT-COLORMAP.png.gz.part000",
+            "git_blob": "1ddf17a59487c13811d5546f9246da34db3ccf59",
+            "bytes": 7485,
+            "sha256": "fcbcd6414dd232bde08f2b0147fca767a2f7c3f4b09fad0030cdf4db2d16ae0a",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/1ddf17a59487c13811d5546f9246da34db3ccf59"
+          }
+        ]
+      },
+      "role": "shared_texture_dependency"
+    }
+  ],
+  "category": "vehicles machinery",
+  "batch": 103,
+  "asset_id": "V38-KENNEY-PIRATE-KIT-MAST",
+  "asset_name": "mast",
+  "classification": "International",
+  "original_source_url": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/pirate-kit/Models/GLB%20format/mast.glb",
+  "original_creator": "Kenney",
+  "license_evidence": "https://github.com/OmniTender-Systems/game-3d-assets/blob/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/pirate-kit/License.txt",
+  "primary_repository_path": "Assets/International/V38-KENNEY-PIRATE-KIT/V38-KENNEY-PIRATE-KIT-MAST.glb",
+  "repository": "muse-3d-vehicles-machinery",
+  "revision": "38ded8b1045260e2482d40b52bed67d8720c07a6",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V38-KENNEY-PIRATE-KIT-MAST",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": "b8984ce96e222b5d5ba5a7a17b9a5faa3be38995",
+  "source_git_blob": "ddff097312baa09bc7f93ca1450712109c8de31c",
+  "source_pack_license": "Licenses/V38-KENNEY-PIRATE-KIT.source.LICENSE.txt"
+}

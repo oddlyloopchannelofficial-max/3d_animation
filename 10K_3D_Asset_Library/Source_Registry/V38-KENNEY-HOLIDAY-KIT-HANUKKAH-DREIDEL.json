@@ -1,0 +1,73 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "hanukkah-dreidel — Kenney, CC0-1.0 (https://creativecommons.org/publicdomain/zero/1.0/).\nOriginal creator pack: https://kenney.nl/assets/holiday-kit\nUnchanged original GLB from https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/holiday-kit/Models/GLB%20format/hanukkah-dreidel.glb\nLossless gzip package. Shared original texture Textures/colormap.png: V38-KENNEY-HOLIDAY-KIT-COLORMAP.png.gz.part000. Attribution optional.\n",
+  "context": "International CC0 Kenney low-poly kit; creator license bundled in mirrored pack; no Indian provenance.",
+  "model_type": "GLB mesh",
+  "description": "hanukkah dreidel — Kenney holiday kit low-poly model.",
+  "file_format": "GLB",
+  "regional_reference": "https://kenney.nl/assets/holiday-kit",
+  "sha256": "95f8f70252aa2e3da35586453aa3e422b74c365d6ac643de846ea177d6de6f65",
+  "files": [
+    {
+      "path": "Assets/International/V38-KENNEY-HOLIDAY-KIT/V38-KENNEY-HOLIDAY-KIT-HANUKKAH-DREIDEL.glb",
+      "bytes": 5760,
+      "sha256": "95f8f70252aa2e3da35586453aa3e422b74c365d6ac643de846ea177d6de6f65",
+      "package": {
+        "path": "Delivery/V32/V38-KENNEY-HOLIDAY-KIT-HANUKKAH-DREIDEL.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "404477f849c8bcd8640f3eba02cb1b8515aee1f23bce083fa9892818e0c0296a",
+        "bytes": 1462,
+        "parts": [
+          {
+            "path": "Delivery/V32/V38-KENNEY-HOLIDAY-KIT-HANUKKAH-DREIDEL.glb.gz.part000",
+            "git_blob": "d35def3bc9555ba2da38f5c1ecde1f17144ffd29",
+            "bytes": 1462,
+            "sha256": "404477f849c8bcd8640f3eba02cb1b8515aee1f23bce083fa9892818e0c0296a",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/d35def3bc9555ba2da38f5c1ecde1f17144ffd29"
+          }
+        ]
+      }
+    },
+    {
+      "path": "Assets/International/V38-KENNEY-HOLIDAY-KIT/Textures/colormap.png",
+      "bytes": 12777,
+      "sha256": "015fcc1664be7576f468a98bc4f5f329ef8b3c9caef0d85b2a4dc0ca69516863",
+      "package": {
+        "path": "Delivery/V32/V38-KENNEY-HOLIDAY-KIT-COLORMAP.png.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "832639c227234c98aeda1fe37c57a5a1ba676889b4ee8e357d5376407186f253",
+        "bytes": 12285,
+        "parts": [
+          {
+            "path": "Delivery/V32/V38-KENNEY-HOLIDAY-KIT-COLORMAP.png.gz.part000",
+            "git_blob": "f964a08980aeef28af54bba9aa4b943fe0b285de",
+            "bytes": 12285,
+            "sha256": "832639c227234c98aeda1fe37c57a5a1ba676889b4ee8e357d5376407186f253",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/f964a08980aeef28af54bba9aa4b943fe0b285de"
+          }
+        ]
+      },
+      "role": "shared_texture_dependency"
+    }
+  ],
+  "category": "objects",
+  "batch": 103,
+  "asset_id": "V38-KENNEY-HOLIDAY-KIT-HANUKKAH-DREIDEL",
+  "asset_name": "hanukkah-dreidel",
+  "classification": "International",
+  "original_source_url": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/holiday-kit/Models/GLB%20format/hanukkah-dreidel.glb",
+  "original_creator": "Kenney",
+  "license_evidence": "https://github.com/OmniTender-Systems/game-3d-assets/blob/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/holiday-kit/License.txt",
+  "primary_repository_path": "Assets/International/V38-KENNEY-HOLIDAY-KIT/V38-KENNEY-HOLIDAY-KIT-HANUKKAH-DREIDEL.glb",
+  "repository": "muse-3d-objects",
+  "revision": "bbf5e1f3160cb5da56a2f372791f75f2359ff93d",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V38-KENNEY-HOLIDAY-KIT-HANUKKAH-DREIDEL",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": "b8984ce96e222b5d5ba5a7a17b9a5faa3be38995",
+  "source_git_blob": "a43ffe1ef2786a60bfde12c2db6b0dacaeb87e04",
+  "source_pack_license": "Licenses/V38-KENNEY-HOLIDAY-KIT.source.LICENSE.txt"
+}

@@ -1,0 +1,73 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "coin — Kenney, CC0-1.0 (https://creativecommons.org/publicdomain/zero/1.0/).\nOriginal creator pack: https://kenney.nl/assets/mini-dungeon\nUnchanged original GLB from https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/mini-dungeon/Models/GLB%20format/coin.glb\nLossless gzip package. Shared original texture Textures/colormap.png: V38-KENNEY-MINI-DUNGEON-COLORMAP.png.gz.part000. Attribution optional.\n",
+  "context": "International CC0 Kenney low-poly kit; creator license bundled in mirrored pack; no Indian provenance.",
+  "model_type": "GLB mesh",
+  "description": "coin — Kenney mini dungeon low-poly model.",
+  "file_format": "GLB",
+  "regional_reference": "https://kenney.nl/assets/mini-dungeon",
+  "sha256": "364ee0ee0019daf0a34079ba82a685f8fd292b67c7e73f652f1e9854892ae1f0",
+  "files": [
+    {
+      "path": "Assets/International/V38-KENNEY-MINI-DUNGEON/V38-KENNEY-MINI-DUNGEON-COIN.glb",
+      "bytes": 22124,
+      "sha256": "364ee0ee0019daf0a34079ba82a685f8fd292b67c7e73f652f1e9854892ae1f0",
+      "package": {
+        "path": "Delivery/V32/V38-KENNEY-MINI-DUNGEON-COIN.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "8fddea4dfd70887cd52bb1dee9a496376453db4400072b848e57d39c93b60841",
+        "bytes": 3905,
+        "parts": [
+          {
+            "path": "Delivery/V32/V38-KENNEY-MINI-DUNGEON-COIN.glb.gz.part000",
+            "git_blob": "c580bfbf813d41c16517280e47fffe8d7fbcdd4b",
+            "bytes": 3905,
+            "sha256": "8fddea4dfd70887cd52bb1dee9a496376453db4400072b848e57d39c93b60841",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/c580bfbf813d41c16517280e47fffe8d7fbcdd4b"
+          }
+        ]
+      }
+    },
+    {
+      "path": "Assets/International/V38-KENNEY-MINI-DUNGEON/Textures/colormap.png",
+      "bytes": 10626,
+      "sha256": "2acae7ff27edbb52417c92beb6a741628b18c2052ca4a77741d70bc84b5bd5e9",
+      "package": {
+        "path": "Delivery/V32/V38-KENNEY-MINI-DUNGEON-COLORMAP.png.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "e980be8bb54c300003a0d37ac23104f7c79ce60f37288e8b8bb2a4d3b5c88ae2",
+        "bytes": 8444,
+        "parts": [
+          {
+            "path": "Delivery/V32/V38-KENNEY-MINI-DUNGEON-COLORMAP.png.gz.part000",
+            "git_blob": "acfec13cfe3f810f3f5cd85bd623d4fd4c333d33",
+            "bytes": 8444,
+            "sha256": "e980be8bb54c300003a0d37ac23104f7c79ce60f37288e8b8bb2a4d3b5c88ae2",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/acfec13cfe3f810f3f5cd85bd623d4fd4c333d33"
+          }
+        ]
+      },
+      "role": "shared_texture_dependency"
+    }
+  ],
+  "category": "objects",
+  "batch": 103,
+  "asset_id": "V38-KENNEY-MINI-DUNGEON-COIN",
+  "asset_name": "coin",
+  "classification": "International",
+  "original_source_url": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/mini-dungeon/Models/GLB%20format/coin.glb",
+  "original_creator": "Kenney",
+  "license_evidence": "https://github.com/OmniTender-Systems/game-3d-assets/blob/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/mini-dungeon/License.txt",
+  "primary_repository_path": "Assets/International/V38-KENNEY-MINI-DUNGEON/V38-KENNEY-MINI-DUNGEON-COIN.glb",
+  "repository": "muse-3d-objects",
+  "revision": "bbf5e1f3160cb5da56a2f372791f75f2359ff93d",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V38-KENNEY-MINI-DUNGEON-COIN",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": "b8984ce96e222b5d5ba5a7a17b9a5faa3be38995",
+  "source_git_blob": "d48ee990839ab1bac28ac5b967b5f0447bcf06ce",
+  "source_pack_license": "Licenses/V38-KENNEY-MINI-DUNGEON.source.LICENSE.txt"
+}

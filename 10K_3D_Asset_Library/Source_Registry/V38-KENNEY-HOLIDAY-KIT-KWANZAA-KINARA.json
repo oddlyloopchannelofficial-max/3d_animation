@@ -1,0 +1,73 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "kwanzaa-kinara — Kenney, CC0-1.0 (https://creativecommons.org/publicdomain/zero/1.0/).\nOriginal creator pack: https://kenney.nl/assets/holiday-kit\nUnchanged original GLB from https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/holiday-kit/Models/GLB%20format/kwanzaa-kinara.glb\nLossless gzip package. Shared original texture Textures/colormap.png: V38-KENNEY-HOLIDAY-KIT-COLORMAP.png.gz.part000. Attribution optional.\n",
+  "context": "International CC0 Kenney low-poly kit; creator license bundled in mirrored pack; no Indian provenance.",
+  "model_type": "GLB mesh",
+  "description": "kwanzaa kinara — Kenney holiday kit low-poly model.",
+  "file_format": "GLB",
+  "regional_reference": "https://kenney.nl/assets/holiday-kit",
+  "sha256": "0b09d40148a812439be7d0a2abe5698756ba45ae6694729e3af58150790140f2",
+  "files": [
+    {
+      "path": "Assets/International/V38-KENNEY-HOLIDAY-KIT/V38-KENNEY-HOLIDAY-KIT-KWANZAA-KINARA.glb",
+      "bytes": 83272,
+      "sha256": "0b09d40148a812439be7d0a2abe5698756ba45ae6694729e3af58150790140f2",
+      "package": {
+        "path": "Delivery/V32/V38-KENNEY-HOLIDAY-KIT-KWANZAA-KINARA.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "0a094c0302f0b8ed33cbced75b1c7e3d99a5a46598677187ac88bf86db9236c6",
+        "bytes": 11200,
+        "parts": [
+          {
+            "path": "Delivery/V32/V38-KENNEY-HOLIDAY-KIT-KWANZAA-KINARA.glb.gz.part000",
+            "git_blob": "70bb958a9e351f5cff68f152be5b464e18716bb2",
+            "bytes": 11200,
+            "sha256": "0a094c0302f0b8ed33cbced75b1c7e3d99a5a46598677187ac88bf86db9236c6",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/70bb958a9e351f5cff68f152be5b464e18716bb2"
+          }
+        ]
+      }
+    },
+    {
+      "path": "Assets/International/V38-KENNEY-HOLIDAY-KIT/Textures/colormap.png",
+      "bytes": 12777,
+      "sha256": "015fcc1664be7576f468a98bc4f5f329ef8b3c9caef0d85b2a4dc0ca69516863",
+      "package": {
+        "path": "Delivery/V32/V38-KENNEY-HOLIDAY-KIT-COLORMAP.png.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "832639c227234c98aeda1fe37c57a5a1ba676889b4ee8e357d5376407186f253",
+        "bytes": 12285,
+        "parts": [
+          {
+            "path": "Delivery/V32/V38-KENNEY-HOLIDAY-KIT-COLORMAP.png.gz.part000",
+            "git_blob": "f964a08980aeef28af54bba9aa4b943fe0b285de",
+            "bytes": 12285,
+            "sha256": "832639c227234c98aeda1fe37c57a5a1ba676889b4ee8e357d5376407186f253",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/f964a08980aeef28af54bba9aa4b943fe0b285de"
+          }
+        ]
+      },
+      "role": "shared_texture_dependency"
+    }
+  ],
+  "category": "objects",
+  "batch": 103,
+  "asset_id": "V38-KENNEY-HOLIDAY-KIT-KWANZAA-KINARA",
+  "asset_name": "kwanzaa-kinara",
+  "classification": "International",
+  "original_source_url": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/holiday-kit/Models/GLB%20format/kwanzaa-kinara.glb",
+  "original_creator": "Kenney",
+  "license_evidence": "https://github.com/OmniTender-Systems/game-3d-assets/blob/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/holiday-kit/License.txt",
+  "primary_repository_path": "Assets/International/V38-KENNEY-HOLIDAY-KIT/V38-KENNEY-HOLIDAY-KIT-KWANZAA-KINARA.glb",
+  "repository": "muse-3d-objects",
+  "revision": "bbf5e1f3160cb5da56a2f372791f75f2359ff93d",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V38-KENNEY-HOLIDAY-KIT-KWANZAA-KINARA",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": "b8984ce96e222b5d5ba5a7a17b9a5faa3be38995",
+  "source_git_blob": "72ff1e879bdf7a4233e05c5aabff7c7bf82530d0",
+  "source_pack_license": "Licenses/V38-KENNEY-HOLIDAY-KIT.source.LICENSE.txt"
+}

@@ -1,0 +1,73 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "wood-structure — Kenney, CC0-1.0 (https://creativecommons.org/publicdomain/zero/1.0/).\nOriginal creator pack: https://kenney.nl/assets/mini-dungeon\nUnchanged original GLB from https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/mini-dungeon/Models/GLB%20format/wood-structure.glb\nLossless gzip package. Shared original texture Textures/colormap.png: V38-KENNEY-MINI-DUNGEON-COLORMAP.png.gz.part000. Attribution optional.\n",
+  "context": "International CC0 Kenney low-poly kit; creator license bundled in mirrored pack; no Indian provenance.",
+  "model_type": "GLB mesh",
+  "description": "wood structure — Kenney mini dungeon low-poly model.",
+  "file_format": "GLB",
+  "regional_reference": "https://kenney.nl/assets/mini-dungeon",
+  "sha256": "f39c12f138d2f483a3ba59b2fac3ddc2221daaf2b6e70fa03812d053f28987a0",
+  "files": [
+    {
+      "path": "Assets/International/V38-KENNEY-MINI-DUNGEON/V38-KENNEY-MINI-DUNGEON-WOOD-STRUCTURE.glb",
+      "bytes": 16344,
+      "sha256": "f39c12f138d2f483a3ba59b2fac3ddc2221daaf2b6e70fa03812d053f28987a0",
+      "package": {
+        "path": "Delivery/V32/V38-KENNEY-MINI-DUNGEON-WOOD-STRUCTURE.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "7958ac868370ea117c43689ffdb15bdfd2df0636408a17297538d5806a71569a",
+        "bytes": 2527,
+        "parts": [
+          {
+            "path": "Delivery/V32/V38-KENNEY-MINI-DUNGEON-WOOD-STRUCTURE.glb.gz.part000",
+            "git_blob": "ae5d8dd308640aaf3efb29948099e12c99541d22",
+            "bytes": 2527,
+            "sha256": "7958ac868370ea117c43689ffdb15bdfd2df0636408a17297538d5806a71569a",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/ae5d8dd308640aaf3efb29948099e12c99541d22"
+          }
+        ]
+      }
+    },
+    {
+      "path": "Assets/International/V38-KENNEY-MINI-DUNGEON/Textures/colormap.png",
+      "bytes": 10626,
+      "sha256": "2acae7ff27edbb52417c92beb6a741628b18c2052ca4a77741d70bc84b5bd5e9",
+      "package": {
+        "path": "Delivery/V32/V38-KENNEY-MINI-DUNGEON-COLORMAP.png.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "e980be8bb54c300003a0d37ac23104f7c79ce60f37288e8b8bb2a4d3b5c88ae2",
+        "bytes": 8444,
+        "parts": [
+          {
+            "path": "Delivery/V32/V38-KENNEY-MINI-DUNGEON-COLORMAP.png.gz.part000",
+            "git_blob": "acfec13cfe3f810f3f5cd85bd623d4fd4c333d33",
+            "bytes": 8444,
+            "sha256": "e980be8bb54c300003a0d37ac23104f7c79ce60f37288e8b8bb2a4d3b5c88ae2",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/acfec13cfe3f810f3f5cd85bd623d4fd4c333d33"
+          }
+        ]
+      },
+      "role": "shared_texture_dependency"
+    }
+  ],
+  "category": "architecture",
+  "batch": 103,
+  "asset_id": "V38-KENNEY-MINI-DUNGEON-WOOD-STRUCTURE",
+  "asset_name": "wood-structure",
+  "classification": "International",
+  "original_source_url": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/mini-dungeon/Models/GLB%20format/wood-structure.glb",
+  "original_creator": "Kenney",
+  "license_evidence": "https://github.com/OmniTender-Systems/game-3d-assets/blob/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/mini-dungeon/License.txt",
+  "primary_repository_path": "Assets/International/V38-KENNEY-MINI-DUNGEON/V38-KENNEY-MINI-DUNGEON-WOOD-STRUCTURE.glb",
+  "repository": "muse-3d-architecture",
+  "revision": "102ff0b5faf02da087cf1cdbcc322d3bc46f3677",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V38-KENNEY-MINI-DUNGEON-WOOD-STRUCTURE",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": "b8984ce96e222b5d5ba5a7a17b9a5faa3be38995",
+  "source_git_blob": "37e23c9f7005c0a4f607aac61e5a8669ec0eb98e",
+  "source_pack_license": "Licenses/V38-KENNEY-MINI-DUNGEON.source.LICENSE.txt"
+}

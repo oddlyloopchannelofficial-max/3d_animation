@@ -1,0 +1,73 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "tool-shovel — Kenney, CC0-1.0 (https://creativecommons.org/publicdomain/zero/1.0/).\nOriginal creator pack: https://kenney.nl/assets/pirate-kit\nUnchanged original GLB from https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/pirate-kit/Models/GLB%20format/tool-shovel.glb\nLossless gzip package. Shared original texture Textures/colormap.png: V38-KENNEY-PIRATE-KIT-COLORMAP.png.gz.part000. Attribution optional.\n",
+  "context": "International CC0 Kenney low-poly kit; creator license bundled in mirrored pack; no Indian provenance.",
+  "model_type": "GLB mesh",
+  "description": "tool shovel — Kenney pirate kit low-poly model.",
+  "file_format": "GLB",
+  "regional_reference": "https://kenney.nl/assets/pirate-kit",
+  "sha256": "b468372526e419c712f50b824eff50d6e7838de646eaa5a6aacfc4dcdfcfa265",
+  "files": [
+    {
+      "path": "Assets/International/V38-KENNEY-PIRATE-KIT/V38-KENNEY-PIRATE-KIT-TOOL-SHOVEL.glb",
+      "bytes": 16144,
+      "sha256": "b468372526e419c712f50b824eff50d6e7838de646eaa5a6aacfc4dcdfcfa265",
+      "package": {
+        "path": "Delivery/V32/V38-KENNEY-PIRATE-KIT-TOOL-SHOVEL.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "fd2ba147a39412bac883f69044ca919e512de8c3472e4012855df77bae466745",
+        "bytes": 3670,
+        "parts": [
+          {
+            "path": "Delivery/V32/V38-KENNEY-PIRATE-KIT-TOOL-SHOVEL.glb.gz.part000",
+            "git_blob": "5debcc481d4dd09e7d6a18afd0455ddc3a0d13ad",
+            "bytes": 3670,
+            "sha256": "fd2ba147a39412bac883f69044ca919e512de8c3472e4012855df77bae466745",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/5debcc481d4dd09e7d6a18afd0455ddc3a0d13ad"
+          }
+        ]
+      }
+    },
+    {
+      "path": "Assets/International/V38-KENNEY-PIRATE-KIT/Textures/colormap.png",
+      "bytes": 10061,
+      "sha256": "451e1d7a53b8e76f4b2ee58742e241509fee5f82cf2cee6e3f7aca86ba718abe",
+      "package": {
+        "path": "Delivery/V32/V38-KENNEY-PIRATE-KIT-COLORMAP.png.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "fcbcd6414dd232bde08f2b0147fca767a2f7c3f4b09fad0030cdf4db2d16ae0a",
+        "bytes": 7485,
+        "parts": [
+          {
+            "path": "Delivery/V32/V38-KENNEY-PIRATE-KIT-COLORMAP.png.gz.part000",
+            "git_blob": "1ddf17a59487c13811d5546f9246da34db3ccf59",
+            "bytes": 7485,
+            "sha256": "fcbcd6414dd232bde08f2b0147fca767a2f7c3f4b09fad0030cdf4db2d16ae0a",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/1ddf17a59487c13811d5546f9246da34db3ccf59"
+          }
+        ]
+      },
+      "role": "shared_texture_dependency"
+    }
+  ],
+  "category": "objects",
+  "batch": 103,
+  "asset_id": "V38-KENNEY-PIRATE-KIT-TOOL-SHOVEL",
+  "asset_name": "tool-shovel",
+  "classification": "International",
+  "original_source_url": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/pirate-kit/Models/GLB%20format/tool-shovel.glb",
+  "original_creator": "Kenney",
+  "license_evidence": "https://github.com/OmniTender-Systems/game-3d-assets/blob/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/pirate-kit/License.txt",
+  "primary_repository_path": "Assets/International/V38-KENNEY-PIRATE-KIT/V38-KENNEY-PIRATE-KIT-TOOL-SHOVEL.glb",
+  "repository": "muse-3d-objects",
+  "revision": "bbf5e1f3160cb5da56a2f372791f75f2359ff93d",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V38-KENNEY-PIRATE-KIT-TOOL-SHOVEL",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": "b8984ce96e222b5d5ba5a7a17b9a5faa3be38995",
+  "source_git_blob": "0d7a27c31ef45c402e166a094f5f440d38714bf3",
+  "source_pack_license": "Licenses/V38-KENNEY-PIRATE-KIT.source.LICENSE.txt"
+}
