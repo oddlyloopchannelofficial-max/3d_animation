@@ -1,0 +1,55 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "High-wing propeller plane — 3D Assets (provider-reported AI-assisted original); CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/\nOriginal binary: https://cdn.3dassets.dev/assets/20026/v1/model.glb\nLicense evidence: https://3dassets.dev/packs/air-land-sea-vehicles\nLossless gzip package; attribution optional.\n",
+  "context": "International vehicle; source creator and CC0 license evidence preserved. No Indian provenance. Publisher reports AI-assisted model creation; actual original published GLB independently validated.",
+  "model_type": "GLB complete vehicle",
+  "description": "Strut-braced wings, tail surfaces, landing gear and a separate propeller. Dimensions 8.60 x 2.80 x 6.00 m (width, height, length). Metres, +Y up, +Z nose, footprint centred and lowest point at y=0. Pivot nodes: main-wheel-left, main-wheel-right, tail-wheel, propeller. Static geometry; no animation, rig, collision or navigation data. Doors and control surfaces are fixed unless a pivot is listed. Watercraft use keel/skid baseline, not a waterline. Original generic design.",
+  "file_format": "GLB",
+  "regional_reference": "https://3dassets.dev/packs/air-land-sea-vehicles",
+  "sha256": "2450fd202dad41c1e28adee4bbfe10461b9b67d5e4231221f5c9d017240f7223",
+  "files": [
+    {
+      "path": "Assets/International/V44-110/V44-3DASSETS-20026/air-land-sea-vehicles-propeller-plane-1711035a.glb",
+      "bytes": 244260,
+      "sha256": "2450fd202dad41c1e28adee4bbfe10461b9b67d5e4231221f5c9d017240f7223",
+      "package": {
+        "path": "Delivery/V32/V44-3DASSETS-20026.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "82b9b02df4ef4f86ad7b12385db1ae631ae9de3ed17563fce3180a473ecbd9db",
+        "bytes": 46788,
+        "parts": [
+          {
+            "path": "Delivery/V32/V44-3DASSETS-20026.glb.gz.part000",
+            "git_blob": "7b36f36898729ddefa72528c12a36d2062654c88",
+            "bytes": 46788,
+            "sha256": "82b9b02df4ef4f86ad7b12385db1ae631ae9de3ed17563fce3180a473ecbd9db",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/7b36f36898729ddefa72528c12a36d2062654c88"
+          }
+        ]
+      }
+    }
+  ],
+  "category": "vehicles machinery",
+  "batch": 110,
+  "vehicle_subtype": "Aircraft helicopters",
+  "asset_id": "V44-3DASSETS-20026",
+  "asset_name": "High-wing propeller plane",
+  "classification": "International",
+  "original_source_url": "https://3dassets.dev/assets/air-land-sea-vehicles-propeller-plane-1711035a",
+  "original_creator": "3D Assets (provider-reported AI-assisted original)",
+  "license_evidence": "https://3dassets.dev/packs/air-land-sea-vehicles",
+  "primary_repository_path": "Assets/International/V44-110/V44-3DASSETS-20026/air-land-sea-vehicles-propeller-plane-1711035a.glb",
+  "repository": "muse-3d-vehicles-machinery",
+  "revision": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V44-3DASSETS-20026",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": null,
+  "source_git_blob": null,
+  "source_pack_license": "Licenses/V44-110-SOURCE-als.json",
+  "provider_original_url": "https://cdn.3dassets.dev/assets/20026/v1/model.glb",
+  "provider_ai_generated": true
+}

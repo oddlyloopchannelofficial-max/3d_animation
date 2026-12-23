@@ -1,0 +1,55 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "Grand touring coupe — 3D Assets (provider-reported AI-assisted original); CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/\nOriginal binary: https://cdn.3dassets.dev/assets/18681/v1/model.glb\nLicense evidence: https://3dassets.dev/packs/transport-collection-hd\nLossless gzip package; attribution optional.\n",
+  "context": "International vehicle; source creator and CC0 license evidence preserved. No Indian provenance. Publisher reports AI-assisted model creation; actual original published GLB independently validated.",
+  "model_type": "GLB complete vehicle",
+  "description": "Sculpted two-door body with shaped wheel arches, curved greenhouse, twin exhausts and alloy wheels. Dimensions 2.20 x 1.42 x 4.80 m (width, height, length). Metres, +Y up, nose toward +Z, footprint centred, lowest geometry at y=0. Mechanical pivot nodes: wheel-front-right/rubber, wheel-front-right/metal, wheel-front-right/accent, wheel-front-left/rubber, wheel-front-left/metal, wheel-front-left/accent, wheel-rear-right/rubber, wheel-rear-right/metal, wheel-rear-right/accent, wheel-rear-left/rubber, wheel-rear-left/metal, wheel-rear-left/accent. Static geometry; no animation clips, skeletal rig, collision, navigation or simulation data. Interiors are limited to exposed seats and deck equipment. Other doors and control surfaces are fixed. Boats use keel/skirt baseline, not a waterline. Original generic design.",
+  "file_format": "GLB",
+  "regional_reference": "https://3dassets.dev/packs/transport-collection-hd",
+  "sha256": "12263d23607d1617754e34f97021c46f0d04b9af7c6067f31e77209cd0a05477",
+  "files": [
+    {
+      "path": "Assets/International/V44-110/V44-3DASSETS-18681/transport-collection-hd-grand-touring-coupe-b6a2a438.glb",
+      "bytes": 356660,
+      "sha256": "12263d23607d1617754e34f97021c46f0d04b9af7c6067f31e77209cd0a05477",
+      "package": {
+        "path": "Delivery/V32/V44-3DASSETS-18681.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "446824e0f43fc48217ff8093f510b0bf62f97a19601a1b5f4eac0ec8cb72b08d",
+        "bytes": 61239,
+        "parts": [
+          {
+            "path": "Delivery/V32/V44-3DASSETS-18681.glb.gz.part000",
+            "git_blob": "24b83dec203a6204261bff7014764e484dbdd31d",
+            "bytes": 61239,
+            "sha256": "446824e0f43fc48217ff8093f510b0bf62f97a19601a1b5f4eac0ec8cb72b08d",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/24b83dec203a6204261bff7014764e484dbdd31d"
+          }
+        ]
+      }
+    }
+  ],
+  "category": "vehicles machinery",
+  "batch": 110,
+  "vehicle_subtype": "Cars SUVs taxis",
+  "asset_id": "V44-3DASSETS-18681",
+  "asset_name": "Grand touring coupe",
+  "classification": "International",
+  "original_source_url": "https://3dassets.dev/assets/transport-collection-hd-grand-touring-coupe-b6a2a438",
+  "original_creator": "3D Assets (provider-reported AI-assisted original)",
+  "license_evidence": "https://3dassets.dev/packs/transport-collection-hd",
+  "primary_repository_path": "Assets/International/V44-110/V44-3DASSETS-18681/transport-collection-hd-grand-touring-coupe-b6a2a438.glb",
+  "repository": "muse-3d-vehicles-machinery",
+  "revision": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V44-3DASSETS-18681",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": null,
+  "source_git_blob": null,
+  "source_pack_license": "Licenses/V44-110-SOURCE-hd.json",
+  "provider_original_url": "https://cdn.3dassets.dev/assets/18681/v1/model.glb",
+  "provider_ai_generated": true
+}

@@ -1,0 +1,55 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "Road motorcycle — 3D Assets (provider-reported AI-assisted original); CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/\nOriginal binary: https://cdn.3dassets.dev/assets/18683/v1/model.glb\nLicense evidence: https://3dassets.dev/packs/transport-collection-hd\nLossless gzip package; attribution optional.\n",
+  "context": "International vehicle; source creator and CC0 license evidence preserved. No Indian provenance. Publisher reports AI-assisted model creation; actual original published GLB independently validated.",
+  "model_type": "GLB complete vehicle",
+  "description": "Exposed-frame motorcycle with finned engine, fork, swingarm, exhaust, curved mudguards and handlebar pivot. Dimensions 0.83 x 1.33 x 2.25 m (width, height, length). Metres, +Y up, nose toward +Z, footprint centred, lowest geometry at y=0. Mechanical pivot nodes: wheel-rear/rubber, wheel-rear/metal, wheel-rear/accent, wheel-front/rubber, wheel-front/metal, wheel-front/accent, handlebars, headlight/metal. Static geometry; no animation clips, skeletal rig, collision, navigation or simulation data. Interiors are limited to exposed seats and deck equipment. Other doors and control surfaces are fixed. Boats use keel/skirt baseline, not a waterline. Original generic design.",
+  "file_format": "GLB",
+  "regional_reference": "https://3dassets.dev/packs/transport-collection-hd",
+  "sha256": "638aced9c461bf552fbeb278c5b240ae64541e313841b9c21f9b46394843a5e6",
+  "files": [
+    {
+      "path": "Assets/International/V44-110/V44-3DASSETS-18683/transport-collection-hd-road-motorcycle-f23b671a.glb",
+      "bytes": 180836,
+      "sha256": "638aced9c461bf552fbeb278c5b240ae64541e313841b9c21f9b46394843a5e6",
+      "package": {
+        "path": "Delivery/V32/V44-3DASSETS-18683.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "7f597a720acecf4cba53d40f41b866db2b2f3bba9af64bf3ab6b2da3c61bc148",
+        "bytes": 35842,
+        "parts": [
+          {
+            "path": "Delivery/V32/V44-3DASSETS-18683.glb.gz.part000",
+            "git_blob": "0ce35c30d614aac5fc12df8e99a11f8ceac2e891",
+            "bytes": 35842,
+            "sha256": "7f597a720acecf4cba53d40f41b866db2b2f3bba9af64bf3ab6b2da3c61bc148",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/0ce35c30d614aac5fc12df8e99a11f8ceac2e891"
+          }
+        ]
+      }
+    }
+  ],
+  "category": "vehicles machinery",
+  "batch": 110,
+  "vehicle_subtype": "Motorcycles scooters bicycles",
+  "asset_id": "V44-3DASSETS-18683",
+  "asset_name": "Road motorcycle",
+  "classification": "International",
+  "original_source_url": "https://3dassets.dev/assets/transport-collection-hd-road-motorcycle-f23b671a",
+  "original_creator": "3D Assets (provider-reported AI-assisted original)",
+  "license_evidence": "https://3dassets.dev/packs/transport-collection-hd",
+  "primary_repository_path": "Assets/International/V44-110/V44-3DASSETS-18683/transport-collection-hd-road-motorcycle-f23b671a.glb",
+  "repository": "muse-3d-vehicles-machinery",
+  "revision": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V44-3DASSETS-18683",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": null,
+  "source_git_blob": null,
+  "source_pack_license": "Licenses/V44-110-SOURCE-hd.json",
+  "provider_original_url": "https://cdn.3dassets.dev/assets/18683/v1/model.glb",
+  "provider_ai_generated": true
+}

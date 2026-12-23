@@ -1,0 +1,55 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "Panel delivery van — 3D Assets (provider-reported AI-assisted original); CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/\nOriginal binary: https://cdn.3dassets.dev/assets/18680/v1/model.glb\nLicense evidence: https://3dassets.dev/packs/transport-collection-hd\nLossless gzip package; attribution optional.\n",
+  "context": "International vehicle; source creator and CC0 license evidence preserved. No Indian provenance. Publisher reports AI-assisted model creation; actual original published GLB independently validated.",
+  "model_type": "GLB complete vehicle",
+  "description": "Tall cargo van with sloping windscreen, sliding-door seams, rear split doors and mirrors. Dimensions 2.46 x 2.40 x 5.53 m (width, height, length). Metres, +Y up, nose toward +Z, footprint centred, lowest geometry at y=0. Mechanical pivot nodes: wheel-front-right/rubber, wheel-front-right/metal, wheel-front-right/accent, wheel-front-left/rubber, wheel-front-left/metal, wheel-front-left/accent, wheel-rear-right/rubber, wheel-rear-right/metal, wheel-rear-right/accent, wheel-rear-left/rubber, wheel-rear-left/metal, wheel-rear-left/accent. Static geometry; no animation clips, skeletal rig, collision, navigation or simulation data. Interiors are limited to exposed seats and deck equipment. Other doors and control surfaces are fixed. Boats use keel/skirt baseline, not a waterline. Original generic design.",
+  "file_format": "GLB",
+  "regional_reference": "https://3dassets.dev/packs/transport-collection-hd",
+  "sha256": "62340291a2af7624b09c4168a82f1ae56c0a0e2ae2a42cb65b9abe795a428e0f",
+  "files": [
+    {
+      "path": "Assets/International/V44-110/V44-3DASSETS-18680/transport-collection-hd-panel-van-76d0553e.glb",
+      "bytes": 294000,
+      "sha256": "62340291a2af7624b09c4168a82f1ae56c0a0e2ae2a42cb65b9abe795a428e0f",
+      "package": {
+        "path": "Delivery/V32/V44-3DASSETS-18680.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "bfec118c89c5902b2c009fb6f23f853f7436425f6a13a8827d2322d5e28e15e2",
+        "bytes": 51256,
+        "parts": [
+          {
+            "path": "Delivery/V32/V44-3DASSETS-18680.glb.gz.part000",
+            "git_blob": "518546992bcc3625378dda31bdeb8cf6d8a10736",
+            "bytes": 51256,
+            "sha256": "bfec118c89c5902b2c009fb6f23f853f7436425f6a13a8827d2322d5e28e15e2",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/518546992bcc3625378dda31bdeb8cf6d8a10736"
+          }
+        ]
+      }
+    }
+  ],
+  "category": "vehicles machinery",
+  "batch": 110,
+  "vehicle_subtype": "Trucks commercial",
+  "asset_id": "V44-3DASSETS-18680",
+  "asset_name": "Panel delivery van",
+  "classification": "International",
+  "original_source_url": "https://3dassets.dev/assets/transport-collection-hd-panel-van-76d0553e",
+  "original_creator": "3D Assets (provider-reported AI-assisted original)",
+  "license_evidence": "https://3dassets.dev/packs/transport-collection-hd",
+  "primary_repository_path": "Assets/International/V44-110/V44-3DASSETS-18680/transport-collection-hd-panel-van-76d0553e.glb",
+  "repository": "muse-3d-vehicles-machinery",
+  "revision": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V44-3DASSETS-18680",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": null,
+  "source_git_blob": null,
+  "source_pack_license": "Licenses/V44-110-SOURCE-hd.json",
+  "provider_original_url": "https://cdn.3dassets.dev/assets/18680/v1/model.glb",
+  "provider_ai_generated": true
+}

@@ -1,0 +1,76 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "sedan sports — Kenney; CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/\nOriginal binary: https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/car-kit/Models/GLB%20format/sedan-sports.glb\nLicense evidence: https://github.com/OmniTender-Systems/game-3d-assets/blob/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/car-kit/License.txt\nLossless gzip package; attribution optional.\nRequired original dependency Textures/colormap.png: Delivery/V32/V44-VEHICLE-TEXTURE-F3622A03A20C6696.png.gz.part000\n",
+  "context": "International vehicle; source creator and CC0 license evidence preserved. No Indian provenance. Creator-published original model file.",
+  "model_type": "GLB complete vehicle",
+  "description": "sedan sports — Kenney original low-poly complete vehicle.",
+  "file_format": "GLB",
+  "regional_reference": "https://github.com/OmniTender-Systems/game-3d-assets/blob/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/car-kit/License.txt",
+  "sha256": "2889c428ca1dd9c975c3ff760eb8757883490410555ab60b818f712f583826d6",
+  "files": [
+    {
+      "path": "Assets/International/V44-110/V44-KENNEY-CAR-KIT-SEDAN-SPORTS/sedan-sports.glb",
+      "bytes": 177676,
+      "sha256": "2889c428ca1dd9c975c3ff760eb8757883490410555ab60b818f712f583826d6",
+      "package": {
+        "path": "Delivery/V32/V44-KENNEY-CAR-KIT-SEDAN-SPORTS.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "01f268d32a3a8d95bc55355542f36bbef1ae3a57d8b588cdf33453874d706b94",
+        "bytes": 28139,
+        "parts": [
+          {
+            "path": "Delivery/V32/V44-KENNEY-CAR-KIT-SEDAN-SPORTS.glb.gz.part000",
+            "git_blob": "5ec28a7d5f4976b34bd6040f2fc70f40bb254fbf",
+            "bytes": 28139,
+            "sha256": "01f268d32a3a8d95bc55355542f36bbef1ae3a57d8b588cdf33453874d706b94",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/5ec28a7d5f4976b34bd6040f2fc70f40bb254fbf"
+          }
+        ]
+      }
+    },
+    {
+      "path": "Assets/International/V44-110/V44-KENNEY-CAR-KIT-SEDAN-SPORTS/Textures/colormap.png",
+      "bytes": 12371,
+      "sha256": "f3622a03a20c6696065cae9cbe391351be873508af190c2ebd1d420c055787a5",
+      "package": {
+        "path": "Delivery/V32/V44-VEHICLE-TEXTURE-F3622A03A20C6696.png.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "b3b6cf132e4e78e9c48ccc99fd85f96c1ebf871250b8f3c4aa0f37e3d5e4ad84",
+        "bytes": 11212,
+        "parts": [
+          {
+            "path": "Delivery/V32/V44-VEHICLE-TEXTURE-F3622A03A20C6696.png.gz.part000",
+            "git_blob": "f1c780b84f4653feb831fadc22d29d6730bb2168",
+            "bytes": 11212,
+            "sha256": "b3b6cf132e4e78e9c48ccc99fd85f96c1ebf871250b8f3c4aa0f37e3d5e4ad84",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/f1c780b84f4653feb831fadc22d29d6730bb2168"
+          }
+        ]
+      },
+      "role": "shared_texture_dependency"
+    }
+  ],
+  "category": "vehicles machinery",
+  "batch": 110,
+  "vehicle_subtype": "Cars SUVs taxis",
+  "asset_id": "V44-KENNEY-CAR-KIT-SEDAN-SPORTS",
+  "asset_name": "sedan sports",
+  "classification": "International",
+  "original_source_url": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/car-kit/Models/GLB%20format/sedan-sports.glb",
+  "original_creator": "Kenney",
+  "license_evidence": "https://github.com/OmniTender-Systems/game-3d-assets/blob/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/car-kit/License.txt",
+  "primary_repository_path": "Assets/International/V44-110/V44-KENNEY-CAR-KIT-SEDAN-SPORTS/sedan-sports.glb",
+  "repository": "muse-3d-vehicles-machinery",
+  "revision": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V44-KENNEY-CAR-KIT-SEDAN-SPORTS",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": "b8984ce96e222b5d5ba5a7a17b9a5faa3be38995",
+  "source_git_blob": "07442cbbcab7ea5967a00922409c9d4d9f359b56",
+  "source_pack_license": "Licenses/V44-110-SOURCE-car-kit.LICENSE.txt",
+  "provider_original_url": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/car-kit/Models/GLB%20format/sedan-sports.glb",
+  "provider_ai_generated": "UNKNOWN"
+}

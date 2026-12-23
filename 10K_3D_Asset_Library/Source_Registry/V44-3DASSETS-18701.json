@@ -1,0 +1,55 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "Twin-engine business jet — 3D Assets (provider-reported AI-assisted original); CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/\nOriginal binary: https://cdn.3dassets.dev/assets/18701/v1/model.glb\nLicense evidence: https://3dassets.dev/packs/transport-collection-hd\nLossless gzip package; attribution optional.\n",
+  "context": "International vehicle; source creator and CC0 license evidence preserved. No Indian provenance. Publisher reports AI-assisted model creation; actual original published GLB independently validated.",
+  "model_type": "GLB complete vehicle",
+  "description": "Swept-wing executive jet with aft-mounted engines, fan inlets, winglets and high tailplane. Dimensions 14.67 x 4.65 x 15.85 m (width, height, length). Metres, +Y up, nose toward +Z, footprint centred, lowest geometry at y=0. Mechanical pivot nodes: landing-main--1/rubber, landing-main--1/metal, landing-main-1/rubber, landing-main-1/metal, landing-nose/rubber, landing-nose/metal. Static geometry; no animation clips, skeletal rig, collision, navigation or simulation data. Interiors are limited to exposed seats and deck equipment. Other doors and control surfaces are fixed. Boats use keel/skirt baseline, not a waterline. Original generic design.",
+  "file_format": "GLB",
+  "regional_reference": "https://3dassets.dev/packs/transport-collection-hd",
+  "sha256": "4d8a66058c90958bf96f87013f5f8ed5129c03e730dcef9b83f073b89e460c9b",
+  "files": [
+    {
+      "path": "Assets/International/V44-110/V44-3DASSETS-18701/transport-collection-hd-business-jet-5290e76e.glb",
+      "bytes": 488372,
+      "sha256": "4d8a66058c90958bf96f87013f5f8ed5129c03e730dcef9b83f073b89e460c9b",
+      "package": {
+        "path": "Delivery/V32/V44-3DASSETS-18701.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "4d1e2b859c4375bd77a5b45adb5465d29108cb464b6eb62f76e5d1e44cc2f469",
+        "bytes": 90080,
+        "parts": [
+          {
+            "path": "Delivery/V32/V44-3DASSETS-18701.glb.gz.part000",
+            "git_blob": "a06fe0b787f9d8cc0d5116bd5d9be39b961f86af",
+            "bytes": 90080,
+            "sha256": "4d1e2b859c4375bd77a5b45adb5465d29108cb464b6eb62f76e5d1e44cc2f469",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/a06fe0b787f9d8cc0d5116bd5d9be39b961f86af"
+          }
+        ]
+      }
+    }
+  ],
+  "category": "vehicles machinery",
+  "batch": 110,
+  "vehicle_subtype": "Aircraft helicopters",
+  "asset_id": "V44-3DASSETS-18701",
+  "asset_name": "Twin-engine business jet",
+  "classification": "International",
+  "original_source_url": "https://3dassets.dev/assets/transport-collection-hd-business-jet-5290e76e",
+  "original_creator": "3D Assets (provider-reported AI-assisted original)",
+  "license_evidence": "https://3dassets.dev/packs/transport-collection-hd",
+  "primary_repository_path": "Assets/International/V44-110/V44-3DASSETS-18701/transport-collection-hd-business-jet-5290e76e.glb",
+  "repository": "muse-3d-vehicles-machinery",
+  "revision": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V44-3DASSETS-18701",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": null,
+  "source_git_blob": null,
+  "source_pack_license": "Licenses/V44-110-SOURCE-hd.json",
+  "provider_original_url": "https://cdn.3dassets.dev/assets/18701/v1/model.glb",
+  "provider_ai_generated": true
+}

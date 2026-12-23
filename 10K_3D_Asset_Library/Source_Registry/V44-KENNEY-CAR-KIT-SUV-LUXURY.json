@@ -1,0 +1,76 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "suv luxury — Kenney; CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/\nOriginal binary: https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/car-kit/Models/GLB%20format/suv-luxury.glb\nLicense evidence: https://github.com/OmniTender-Systems/game-3d-assets/blob/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/car-kit/License.txt\nLossless gzip package; attribution optional.\nRequired original dependency Textures/colormap.png: Delivery/V32/V44-VEHICLE-TEXTURE-F3622A03A20C6696.png.gz.part000\n",
+  "context": "International vehicle; source creator and CC0 license evidence preserved. No Indian provenance. Creator-published original model file.",
+  "model_type": "GLB complete vehicle",
+  "description": "suv luxury — Kenney original low-poly complete vehicle.",
+  "file_format": "GLB",
+  "regional_reference": "https://github.com/OmniTender-Systems/game-3d-assets/blob/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/car-kit/License.txt",
+  "sha256": "9e2a79dc050189d4555a88d2e9da0f30ff946ba74f1d43b5b3bda3c193d1f7d7",
+  "files": [
+    {
+      "path": "Assets/International/V44-110/V44-KENNEY-CAR-KIT-SUV-LUXURY/suv-luxury.glb",
+      "bytes": 175908,
+      "sha256": "9e2a79dc050189d4555a88d2e9da0f30ff946ba74f1d43b5b3bda3c193d1f7d7",
+      "package": {
+        "path": "Delivery/V32/V44-KENNEY-CAR-KIT-SUV-LUXURY.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "84381b99a44cc304768c194c01542df68113f9a7f3399fd806e7e576064f66e9",
+        "bytes": 28278,
+        "parts": [
+          {
+            "path": "Delivery/V32/V44-KENNEY-CAR-KIT-SUV-LUXURY.glb.gz.part000",
+            "git_blob": "4f2e779fa2abd52e5ec77f45fab282d43668dce2",
+            "bytes": 28278,
+            "sha256": "84381b99a44cc304768c194c01542df68113f9a7f3399fd806e7e576064f66e9",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/4f2e779fa2abd52e5ec77f45fab282d43668dce2"
+          }
+        ]
+      }
+    },
+    {
+      "path": "Assets/International/V44-110/V44-KENNEY-CAR-KIT-SUV-LUXURY/Textures/colormap.png",
+      "bytes": 12371,
+      "sha256": "f3622a03a20c6696065cae9cbe391351be873508af190c2ebd1d420c055787a5",
+      "package": {
+        "path": "Delivery/V32/V44-VEHICLE-TEXTURE-F3622A03A20C6696.png.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "b3b6cf132e4e78e9c48ccc99fd85f96c1ebf871250b8f3c4aa0f37e3d5e4ad84",
+        "bytes": 11212,
+        "parts": [
+          {
+            "path": "Delivery/V32/V44-VEHICLE-TEXTURE-F3622A03A20C6696.png.gz.part000",
+            "git_blob": "f1c780b84f4653feb831fadc22d29d6730bb2168",
+            "bytes": 11212,
+            "sha256": "b3b6cf132e4e78e9c48ccc99fd85f96c1ebf871250b8f3c4aa0f37e3d5e4ad84",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/f1c780b84f4653feb831fadc22d29d6730bb2168"
+          }
+        ]
+      },
+      "role": "shared_texture_dependency"
+    }
+  ],
+  "category": "vehicles machinery",
+  "batch": 110,
+  "vehicle_subtype": "Cars SUVs taxis",
+  "asset_id": "V44-KENNEY-CAR-KIT-SUV-LUXURY",
+  "asset_name": "suv luxury",
+  "classification": "International",
+  "original_source_url": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/car-kit/Models/GLB%20format/suv-luxury.glb",
+  "original_creator": "Kenney",
+  "license_evidence": "https://github.com/OmniTender-Systems/game-3d-assets/blob/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/car-kit/License.txt",
+  "primary_repository_path": "Assets/International/V44-110/V44-KENNEY-CAR-KIT-SUV-LUXURY/suv-luxury.glb",
+  "repository": "muse-3d-vehicles-machinery",
+  "revision": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V44-KENNEY-CAR-KIT-SUV-LUXURY",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": "b8984ce96e222b5d5ba5a7a17b9a5faa3be38995",
+  "source_git_blob": "41c513b75970815dcf1a5f0306b8882ea497dbb6",
+  "source_pack_license": "Licenses/V44-110-SOURCE-car-kit.LICENSE.txt",
+  "provider_original_url": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/car-kit/Models/GLB%20format/suv-luxury.glb",
+  "provider_ai_generated": "UNKNOWN"
+}

@@ -1,0 +1,55 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "Utility pickup — 3D Assets (provider-reported AI-assisted original); CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/\nOriginal binary: https://cdn.3dassets.dev/assets/20025/v1/model.glb\nLicense evidence: https://3dassets.dev/packs/air-land-sea-vehicles\nLossless gzip package; attribution optional.\n",
+  "context": "International vehicle; source creator and CC0 license evidence preserved. No Indian provenance. Publisher reports AI-assisted model creation; actual original published GLB independently validated.",
+  "model_type": "GLB complete vehicle",
+  "description": "Open cargo bed, separate pivoted tailgate and raised chassis. Dimensions 2.24 x 2.08 x 5.19 m (width, height, length). Metres, +Y up, +Z nose, footprint centred and lowest point at y=0. Pivot nodes: tailgate, wheel-front-right, wheel-front-left, wheel-rear-right, wheel-rear-left. Static geometry; no animation, rig, collision or navigation data. Doors and control surfaces are fixed unless a pivot is listed. Watercraft use keel/skid baseline, not a waterline. Original generic design.",
+  "file_format": "GLB",
+  "regional_reference": "https://3dassets.dev/packs/air-land-sea-vehicles",
+  "sha256": "718f1bc26f744b99b918ba22ebf9fd8e1709ede9ed3a6dc17b4a082327767164",
+  "files": [
+    {
+      "path": "Assets/International/V44-110/V44-3DASSETS-20025/air-land-sea-vehicles-utility-pickup-640a302f.glb",
+      "bytes": 242668,
+      "sha256": "718f1bc26f744b99b918ba22ebf9fd8e1709ede9ed3a6dc17b4a082327767164",
+      "package": {
+        "path": "Delivery/V32/V44-3DASSETS-20025.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "3623d1bb75046f1933b69f8c6fa4f978fa6f9fb3ed45272dc5c44c755f16fe6b",
+        "bytes": 43315,
+        "parts": [
+          {
+            "path": "Delivery/V32/V44-3DASSETS-20025.glb.gz.part000",
+            "git_blob": "e4e45ecf9b61ff75603d8fc6404e5640ecc1ba13",
+            "bytes": 43315,
+            "sha256": "3623d1bb75046f1933b69f8c6fa4f978fa6f9fb3ed45272dc5c44c755f16fe6b",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/e4e45ecf9b61ff75603d8fc6404e5640ecc1ba13"
+          }
+        ]
+      }
+    }
+  ],
+  "category": "vehicles machinery",
+  "batch": 110,
+  "vehicle_subtype": "Cars SUVs taxis",
+  "asset_id": "V44-3DASSETS-20025",
+  "asset_name": "Utility pickup",
+  "classification": "International",
+  "original_source_url": "https://3dassets.dev/assets/air-land-sea-vehicles-utility-pickup-640a302f",
+  "original_creator": "3D Assets (provider-reported AI-assisted original)",
+  "license_evidence": "https://3dassets.dev/packs/air-land-sea-vehicles",
+  "primary_repository_path": "Assets/International/V44-110/V44-3DASSETS-20025/air-land-sea-vehicles-utility-pickup-640a302f.glb",
+  "repository": "muse-3d-vehicles-machinery",
+  "revision": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V44-3DASSETS-20025",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": null,
+  "source_git_blob": null,
+  "source_pack_license": "Licenses/V44-110-SOURCE-als.json",
+  "provider_original_url": "https://cdn.3dassets.dev/assets/20025/v1/model.glb",
+  "provider_ai_generated": true
+}

@@ -1,0 +1,55 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "Twin-prop commuter — 3D Assets (provider-reported AI-assisted original); CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/\nOriginal binary: https://cdn.3dassets.dev/assets/18699/v1/model.glb\nLicense evidence: https://3dassets.dev/packs/transport-collection-hd\nLossless gzip package; attribution optional.\n",
+  "context": "International vehicle; source creator and CC0 license evidence preserved. No Indian provenance. Publisher reports AI-assisted model creation; actual original published GLB independently validated.",
+  "model_type": "GLB complete vehicle",
+  "description": "Twin-engine passenger aircraft with low wings, two nacelles, cabin windows and three-blade propellers. Dimensions 12.20 x 3.60 x 9.30 m (width, height, length). Metres, +Y up, nose toward +Z, footprint centred, lowest geometry at y=0. Mechanical pivot nodes: propeller--2.05/rubber, propeller--2.05/metal, propeller-2.05/rubber, propeller-2.05/metal, landing-main--1/rubber, landing-main--1/metal, landing-main-1/rubber, landing-main-1/metal, landing-nose/rubber, landing-nose/metal. Static geometry; no animation clips, skeletal rig, collision, navigation or simulation data. Interiors are limited to exposed seats and deck equipment. Other doors and control surfaces are fixed. Boats use keel/skirt baseline, not a waterline. Original generic design.",
+  "file_format": "GLB",
+  "regional_reference": "https://3dassets.dev/packs/transport-collection-hd",
+  "sha256": "be8ae85a46454a5f66f0f2d1780ad23a6604cb896efa1bd0cc55b6004b16d800",
+  "files": [
+    {
+      "path": "Assets/International/V44-110/V44-3DASSETS-18699/transport-collection-hd-twin-prop-commuter-1962f66e.glb",
+      "bytes": 421136,
+      "sha256": "be8ae85a46454a5f66f0f2d1780ad23a6604cb896efa1bd0cc55b6004b16d800",
+      "package": {
+        "path": "Delivery/V32/V44-3DASSETS-18699.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "6ed9e60630044a05e97d6ea110dd75894eec729d99dc506f1d2b2334e5ccd2a2",
+        "bytes": 81336,
+        "parts": [
+          {
+            "path": "Delivery/V32/V44-3DASSETS-18699.glb.gz.part000",
+            "git_blob": "aa27fd99daaf6a3dde74e6f9b0906fab779319cf",
+            "bytes": 81336,
+            "sha256": "6ed9e60630044a05e97d6ea110dd75894eec729d99dc506f1d2b2334e5ccd2a2",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/aa27fd99daaf6a3dde74e6f9b0906fab779319cf"
+          }
+        ]
+      }
+    }
+  ],
+  "category": "vehicles machinery",
+  "batch": 110,
+  "vehicle_subtype": "Aircraft helicopters",
+  "asset_id": "V44-3DASSETS-18699",
+  "asset_name": "Twin-prop commuter",
+  "classification": "International",
+  "original_source_url": "https://3dassets.dev/assets/transport-collection-hd-twin-prop-commuter-1962f66e",
+  "original_creator": "3D Assets (provider-reported AI-assisted original)",
+  "license_evidence": "https://3dassets.dev/packs/transport-collection-hd",
+  "primary_repository_path": "Assets/International/V44-110/V44-3DASSETS-18699/transport-collection-hd-twin-prop-commuter-1962f66e.glb",
+  "repository": "muse-3d-vehicles-machinery",
+  "revision": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V44-3DASSETS-18699",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": null,
+  "source_git_blob": null,
+  "source_pack_license": "Licenses/V44-110-SOURCE-hd.json",
+  "provider_original_url": "https://cdn.3dassets.dev/assets/18699/v1/model.glb",
+  "provider_ai_generated": true
+}

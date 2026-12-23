@@ -1,0 +1,55 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "Utility helicopter — 3D Assets (provider-reported AI-assisted original); CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/\nOriginal binary: https://cdn.3dassets.dev/assets/18712/v1/model.glb\nLicense evidence: https://3dassets.dev/packs/transport-collection-hd\nLossless gzip package; attribution optional.\n",
+  "context": "International vehicle; source creator and CC0 license evidence preserved. No Indian provenance. Publisher reports AI-assisted model creation; actual original published GLB independently validated.",
+  "model_type": "GLB complete vehicle",
+  "description": "Sculpted helicopter cabin with curved glazing, exhausts, rotor mast links, skids and separate main and tail rotors. Dimensions 8.50 x 3.11 x 9.56 m (width, height, length). Metres, +Y up, nose toward +Z, footprint centred, lowest geometry at y=0. Mechanical pivot nodes: main-rotor/rubber, main-rotor/metal, tail-rotor/rubber, tail-rotor/metal. Static geometry; no animation clips, skeletal rig, collision, navigation or simulation data. Interiors are limited to exposed seats and deck equipment. Other doors and control surfaces are fixed. Boats use keel/skirt baseline, not a waterline. Original generic design.",
+  "file_format": "GLB",
+  "regional_reference": "https://3dassets.dev/packs/transport-collection-hd",
+  "sha256": "343b1c0fcbbcfc020cb206638662dedc938f91ccb5b8d8fd8493f8a8c7c2ace7",
+  "files": [
+    {
+      "path": "Assets/International/V44-110/V44-3DASSETS-18712/transport-collection-hd-utility-helicopter-18e3c5fe.glb",
+      "bytes": 318796,
+      "sha256": "343b1c0fcbbcfc020cb206638662dedc938f91ccb5b8d8fd8493f8a8c7c2ace7",
+      "package": {
+        "path": "Delivery/V32/V44-3DASSETS-18712.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "d68b9a9b1dbaeb98939ef37640de5eb2dbe9bff37ea7a66a18ab590a0c0d5dce",
+        "bytes": 59775,
+        "parts": [
+          {
+            "path": "Delivery/V32/V44-3DASSETS-18712.glb.gz.part000",
+            "git_blob": "68c48a20dfd0367d1ea01549aa4a6fa44d890343",
+            "bytes": 59775,
+            "sha256": "d68b9a9b1dbaeb98939ef37640de5eb2dbe9bff37ea7a66a18ab590a0c0d5dce",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/68c48a20dfd0367d1ea01549aa4a6fa44d890343"
+          }
+        ]
+      }
+    }
+  ],
+  "category": "vehicles machinery",
+  "batch": 110,
+  "vehicle_subtype": "Aircraft helicopters",
+  "asset_id": "V44-3DASSETS-18712",
+  "asset_name": "Utility helicopter",
+  "classification": "International",
+  "original_source_url": "https://3dassets.dev/assets/transport-collection-hd-utility-helicopter-18e3c5fe",
+  "original_creator": "3D Assets (provider-reported AI-assisted original)",
+  "license_evidence": "https://3dassets.dev/packs/transport-collection-hd",
+  "primary_repository_path": "Assets/International/V44-110/V44-3DASSETS-18712/transport-collection-hd-utility-helicopter-18e3c5fe.glb",
+  "repository": "muse-3d-vehicles-machinery",
+  "revision": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V44-3DASSETS-18712",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": null,
+  "source_git_blob": null,
+  "source_pack_license": "Licenses/V44-110-SOURCE-hd.json",
+  "provider_original_url": "https://cdn.3dassets.dev/assets/18712/v1/model.glb",
+  "provider_ai_generated": true
+}

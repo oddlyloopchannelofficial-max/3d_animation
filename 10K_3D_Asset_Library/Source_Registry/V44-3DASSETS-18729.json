@@ -1,0 +1,55 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "Sailing cruiser — 3D Assets (provider-reported AI-assisted original); CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/\nOriginal binary: https://cdn.3dassets.dev/assets/18729/v1/model.glb\nLicense evidence: https://3dassets.dev/packs/transport-collection-hd\nLossless gzip package; attribution optional.\n",
+  "context": "International vehicle; source creator and CC0 license evidence preserved. No Indian provenance. Publisher reports AI-assisted model creation; actual original published GLB independently validated.",
+  "model_type": "GLB complete vehicle",
+  "description": "Cruising yacht with gently cambered solid sails, standing rigging, cockpit benches, helm and cabin hatches. Dimensions 3.36 x 12.29 x 10.63 m (width, height, length). Metres, +Y up, nose toward +Z, footprint centred, lowest geometry at y=0. Mechanical pivot nodes: boom, steering-wheel. Static geometry; no animation clips, skeletal rig, collision, navigation or simulation data. Interiors are limited to exposed seats and deck equipment. Other doors and control surfaces are fixed. Boats use keel/skirt baseline, not a waterline. Original generic design.",
+  "file_format": "GLB",
+  "regional_reference": "https://3dassets.dev/packs/transport-collection-hd",
+  "sha256": "921f60dcf966b3353363a0a4dfd46c5867f611d7f647c30c78c0a78f3e4f0cdc",
+  "files": [
+    {
+      "path": "Assets/International/V44-110/V44-3DASSETS-18729/transport-collection-hd-sailing-cruiser-103fab8a.glb",
+      "bytes": 358368,
+      "sha256": "921f60dcf966b3353363a0a4dfd46c5867f611d7f647c30c78c0a78f3e4f0cdc",
+      "package": {
+        "path": "Delivery/V32/V44-3DASSETS-18729.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "06da51066e967fea4712fc2f509a785969436aae0e9c8278aeccf093ef93b7f7",
+        "bytes": 61829,
+        "parts": [
+          {
+            "path": "Delivery/V32/V44-3DASSETS-18729.glb.gz.part000",
+            "git_blob": "7bef5f9b111ad1a45643f6e80e729f65fc6b7391",
+            "bytes": 61829,
+            "sha256": "06da51066e967fea4712fc2f509a785969436aae0e9c8278aeccf093ef93b7f7",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/7bef5f9b111ad1a45643f6e80e729f65fc6b7391"
+          }
+        ]
+      }
+    }
+  ],
+  "category": "vehicles machinery",
+  "batch": 110,
+  "vehicle_subtype": "Ships boats ferries",
+  "asset_id": "V44-3DASSETS-18729",
+  "asset_name": "Sailing cruiser",
+  "classification": "International",
+  "original_source_url": "https://3dassets.dev/assets/transport-collection-hd-sailing-cruiser-103fab8a",
+  "original_creator": "3D Assets (provider-reported AI-assisted original)",
+  "license_evidence": "https://3dassets.dev/packs/transport-collection-hd",
+  "primary_repository_path": "Assets/International/V44-110/V44-3DASSETS-18729/transport-collection-hd-sailing-cruiser-103fab8a.glb",
+  "repository": "muse-3d-vehicles-machinery",
+  "revision": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V44-3DASSETS-18729",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": null,
+  "source_git_blob": null,
+  "source_pack_license": "Licenses/V44-110-SOURCE-hd.json",
+  "provider_original_url": "https://cdn.3dassets.dev/assets/18729/v1/model.glb",
+  "provider_ai_generated": true
+}

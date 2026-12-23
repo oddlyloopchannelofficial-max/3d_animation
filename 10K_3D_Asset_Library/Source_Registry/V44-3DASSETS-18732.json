@@ -1,0 +1,55 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "Coastal hovercraft — 3D Assets (provider-reported AI-assisted original); CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/\nOriginal binary: https://cdn.3dassets.dev/assets/18732/v1/model.glb\nLicense evidence: https://3dassets.dev/packs/transport-collection-hd\nLossless gzip package; attribution optional.\n",
+  "context": "International vehicle; source creator and CC0 license evidence preserved. No Indian provenance. Publisher reports AI-assisted model creation; actual original published GLB independently validated.",
+  "model_type": "GLB complete vehicle",
+  "description": "Air-cushion vehicle with segmented skirt, raised cabin, two ducted fans, rear rudders and deck rails. Dimensions 3.88 x 2.39 x 7.30 m (width, height, length). Metres, +Y up, nose toward +Z, footprint centred, lowest geometry at y=0. Mechanical pivot nodes: duct-fan--1/rubber, duct-fan--1/metal, duct-fan-1/rubber, duct-fan-1/metal. Static geometry; no animation clips, skeletal rig, collision, navigation or simulation data. Interiors are limited to exposed seats and deck equipment. Other doors and control surfaces are fixed. Boats use keel/skirt baseline, not a waterline. Original generic design.",
+  "file_format": "GLB",
+  "regional_reference": "https://3dassets.dev/packs/transport-collection-hd",
+  "sha256": "6aee4a4c41cd39024c48cbd79c731bd61304cea39d9e5365e11b02f7ecf1b6d1",
+  "files": [
+    {
+      "path": "Assets/International/V44-110/V44-3DASSETS-18732/transport-collection-hd-coastal-hovercraft-370fd629.glb",
+      "bytes": 454072,
+      "sha256": "6aee4a4c41cd39024c48cbd79c731bd61304cea39d9e5365e11b02f7ecf1b6d1",
+      "package": {
+        "path": "Delivery/V32/V44-3DASSETS-18732.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "ef9fda322f26aab7e5cf871f47d7cd0b9113228f57289be2d7ac821f59017e5d",
+        "bytes": 71098,
+        "parts": [
+          {
+            "path": "Delivery/V32/V44-3DASSETS-18732.glb.gz.part000",
+            "git_blob": "919863e8218d83925d6b9cb686b7d479914ede5a",
+            "bytes": 71098,
+            "sha256": "ef9fda322f26aab7e5cf871f47d7cd0b9113228f57289be2d7ac821f59017e5d",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/919863e8218d83925d6b9cb686b7d479914ede5a"
+          }
+        ]
+      }
+    }
+  ],
+  "category": "vehicles machinery",
+  "batch": 110,
+  "vehicle_subtype": "Ships boats ferries",
+  "asset_id": "V44-3DASSETS-18732",
+  "asset_name": "Coastal hovercraft",
+  "classification": "International",
+  "original_source_url": "https://3dassets.dev/assets/transport-collection-hd-coastal-hovercraft-370fd629",
+  "original_creator": "3D Assets (provider-reported AI-assisted original)",
+  "license_evidence": "https://3dassets.dev/packs/transport-collection-hd",
+  "primary_repository_path": "Assets/International/V44-110/V44-3DASSETS-18732/transport-collection-hd-coastal-hovercraft-370fd629.glb",
+  "repository": "muse-3d-vehicles-machinery",
+  "revision": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V44-3DASSETS-18732",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": null,
+  "source_git_blob": null,
+  "source_pack_license": "Licenses/V44-110-SOURCE-hd.json",
+  "provider_original_url": "https://cdn.3dassets.dev/assets/18732/v1/model.glb",
+  "provider_ai_generated": true
+}

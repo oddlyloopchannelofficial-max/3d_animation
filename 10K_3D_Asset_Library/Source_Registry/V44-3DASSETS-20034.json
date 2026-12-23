@@ -1,0 +1,55 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "Power catamaran — 3D Assets (provider-reported AI-assisted original); CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/\nOriginal binary: https://cdn.3dassets.dev/assets/20034/v1/model.glb\nLicense evidence: https://3dassets.dev/packs/air-land-sea-vehicles\nLossless gzip package; attribution optional.\n",
+  "context": "International vehicle; source creator and CC0 license evidence preserved. No Indian provenance. Publisher reports AI-assisted model creation; actual original published GLB independently validated.",
+  "model_type": "GLB complete vehicle",
+  "description": "Twin hulls, bridged deck, passenger cabin and two outboard propellers. Dimensions 3.52 x 2.50 x 7.13 m (width, height, length). Metres, +Y up, +Z nose, footprint centred and lowest point at y=0. Pivot nodes: propeller--1.35, propeller-1.35. Static geometry; no animation, rig, collision or navigation data. Doors and control surfaces are fixed unless a pivot is listed. Watercraft use keel/skid baseline, not a waterline. Original generic design.",
+  "file_format": "GLB",
+  "regional_reference": "https://3dassets.dev/packs/air-land-sea-vehicles",
+  "sha256": "c270e7334e285e3d3ef2e80e2c2b8d1f8c9a8c936bbd4037159fa2b0a9ab5de9",
+  "files": [
+    {
+      "path": "Assets/International/V44-110/V44-3DASSETS-20034/air-land-sea-vehicles-power-catamaran-9066892c.glb",
+      "bytes": 206748,
+      "sha256": "c270e7334e285e3d3ef2e80e2c2b8d1f8c9a8c936bbd4037159fa2b0a9ab5de9",
+      "package": {
+        "path": "Delivery/V32/V44-3DASSETS-20034.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "6dd83a7ac11b426f0de6a7c4d382b5aa2eaecbab240b02236c41267369f2eae8",
+        "bytes": 38577,
+        "parts": [
+          {
+            "path": "Delivery/V32/V44-3DASSETS-20034.glb.gz.part000",
+            "git_blob": "ec4c32ae5dc21a77e3ec49bcd379c1c0ab8e0f4c",
+            "bytes": 38577,
+            "sha256": "6dd83a7ac11b426f0de6a7c4d382b5aa2eaecbab240b02236c41267369f2eae8",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/ec4c32ae5dc21a77e3ec49bcd379c1c0ab8e0f4c"
+          }
+        ]
+      }
+    }
+  ],
+  "category": "vehicles machinery",
+  "batch": 110,
+  "vehicle_subtype": "Ships boats ferries",
+  "asset_id": "V44-3DASSETS-20034",
+  "asset_name": "Power catamaran",
+  "classification": "International",
+  "original_source_url": "https://3dassets.dev/assets/air-land-sea-vehicles-power-catamaran-9066892c",
+  "original_creator": "3D Assets (provider-reported AI-assisted original)",
+  "license_evidence": "https://3dassets.dev/packs/air-land-sea-vehicles",
+  "primary_repository_path": "Assets/International/V44-110/V44-3DASSETS-20034/air-land-sea-vehicles-power-catamaran-9066892c.glb",
+  "repository": "muse-3d-vehicles-machinery",
+  "revision": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V44-3DASSETS-20034",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": null,
+  "source_git_blob": null,
+  "source_pack_license": "Licenses/V44-110-SOURCE-als.json",
+  "provider_original_url": "https://cdn.3dassets.dev/assets/20034/v1/model.glb",
+  "provider_ai_generated": true
+}

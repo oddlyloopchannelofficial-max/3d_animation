@@ -1,0 +1,55 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "Three-axle flatbed truck — 3D Assets (provider-reported AI-assisted original); CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/\nOriginal binary: https://cdn.3dassets.dev/assets/18682/v1/model.glb\nLicense evidence: https://3dassets.dev/packs/transport-collection-hd\nLossless gzip package; attribution optional.\n",
+  "context": "International vehicle; source creator and CC0 license evidence preserved. No Indian provenance. Publisher reports AI-assisted model creation; actual original published GLB independently validated.",
+  "model_type": "GLB complete vehicle",
+  "description": "Cab-over rigid truck with open drop-side bed, timber floor, six wheels, chassis and rear gate pivot. Dimensions 2.73 x 2.91 x 7.53 m (width, height, length). Metres, +Y up, nose toward +Z, footprint centred, lowest geometry at y=0. Mechanical pivot nodes: tailgate, wheel-front-right/rubber, wheel-front-right/metal, wheel-front-right/accent, wheel-front-left/rubber, wheel-front-left/metal, wheel-front-left/accent, wheel-rear-right/rubber, wheel-rear-right/metal, wheel-rear-right/accent, wheel-rear-left/rubber, wheel-rear-left/metal, wheel-rear-left/accent, wheel-tag--1/rubber, wheel-tag--1/metal, wheel-tag--1/accent, wheel-tag-1/rubber, wheel-tag-1/metal, wheel-tag-1/accent. Static geometry; no animation clips, skeletal rig, collision, navigation or simulation data. Interiors are limited to exposed seats and deck equipment. Other doors and control surfaces are fixed. Boats use keel/skirt baseline, not a waterline. Original generic design.",
+  "file_format": "GLB",
+  "regional_reference": "https://3dassets.dev/packs/transport-collection-hd",
+  "sha256": "ef93787b610253631029d69f064c9d3e09352f70f70fe4900d3f1bbe9f941f71",
+  "files": [
+    {
+      "path": "Assets/International/V44-110/V44-3DASSETS-18682/transport-collection-hd-flatbed-truck-5ac03ec8.glb",
+      "bytes": 255888,
+      "sha256": "ef93787b610253631029d69f064c9d3e09352f70f70fe4900d3f1bbe9f941f71",
+      "package": {
+        "path": "Delivery/V32/V44-3DASSETS-18682.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "d46ab24c1a2556edd939bbd6e85219091dd82d58a3f1735e5f31a04736041704",
+        "bytes": 45285,
+        "parts": [
+          {
+            "path": "Delivery/V32/V44-3DASSETS-18682.glb.gz.part000",
+            "git_blob": "bad606d74006a3b51382a26c084bb7294fb1b655",
+            "bytes": 45285,
+            "sha256": "d46ab24c1a2556edd939bbd6e85219091dd82d58a3f1735e5f31a04736041704",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/bad606d74006a3b51382a26c084bb7294fb1b655"
+          }
+        ]
+      }
+    }
+  ],
+  "category": "vehicles machinery",
+  "batch": 110,
+  "vehicle_subtype": "Trucks commercial",
+  "asset_id": "V44-3DASSETS-18682",
+  "asset_name": "Three-axle flatbed truck",
+  "classification": "International",
+  "original_source_url": "https://3dassets.dev/assets/transport-collection-hd-flatbed-truck-5ac03ec8",
+  "original_creator": "3D Assets (provider-reported AI-assisted original)",
+  "license_evidence": "https://3dassets.dev/packs/transport-collection-hd",
+  "primary_repository_path": "Assets/International/V44-110/V44-3DASSETS-18682/transport-collection-hd-flatbed-truck-5ac03ec8.glb",
+  "repository": "muse-3d-vehicles-machinery",
+  "revision": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V44-3DASSETS-18682",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": null,
+  "source_git_blob": null,
+  "source_pack_license": "Licenses/V44-110-SOURCE-hd.json",
+  "provider_original_url": "https://cdn.3dassets.dev/assets/18682/v1/model.glb",
+  "provider_ai_generated": true
+}

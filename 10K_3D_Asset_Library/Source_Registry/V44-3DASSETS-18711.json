@@ -1,0 +1,55 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "Tandem cargo helicopter — 3D Assets (provider-reported AI-assisted original); CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/\nOriginal binary: https://cdn.3dassets.dev/assets/18711/v1/model.glb\nLicense evidence: https://3dassets.dev/packs/transport-collection-hd\nLossless gzip package; attribution optional.\n",
+  "context": "International vehicle; source creator and CC0 license evidence preserved. No Indian provenance. Publisher reports AI-assisted model creation; actual original published GLB independently validated.",
+  "model_type": "GLB complete vehicle",
+  "description": "Long cargo fuselage with two elevated rotor pylons, side sponsons and four landing wheels. Dimensions 6.71 x 4.00 x 13.99 m (width, height, length). Metres, +Y up, nose toward +Z, footprint centred, lowest geometry at y=0. Mechanical pivot nodes: landing--1--2.9/rubber, landing--1--2.9/metal, landing--1-2.6/rubber, landing--1-2.6/metal, landing-1--2.9/rubber, landing-1--2.9/metal, landing-1-2.6/rubber, landing-1-2.6/metal, rotor--3.5/rubber, rotor--3.5/metal, rotor-2.8/rubber, rotor-2.8/metal. Static geometry; no animation clips, skeletal rig, collision, navigation or simulation data. Interiors are limited to exposed seats and deck equipment. Other doors and control surfaces are fixed. Boats use keel/skirt baseline, not a waterline. Original generic design.",
+  "file_format": "GLB",
+  "regional_reference": "https://3dassets.dev/packs/transport-collection-hd",
+  "sha256": "627c536c6e2de896b7116ea5a32f725839739817ad1fe0d34025d47008856e0c",
+  "files": [
+    {
+      "path": "Assets/International/V44-110/V44-3DASSETS-18711/transport-collection-hd-tandem-cargo-helicopter-0a70c72e.glb",
+      "bytes": 351152,
+      "sha256": "627c536c6e2de896b7116ea5a32f725839739817ad1fe0d34025d47008856e0c",
+      "package": {
+        "path": "Delivery/V32/V44-3DASSETS-18711.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "94e002e07a919fb3fc3497f2e58bd375a94c9ba52377653ef1451c928cfbfa64",
+        "bytes": 66744,
+        "parts": [
+          {
+            "path": "Delivery/V32/V44-3DASSETS-18711.glb.gz.part000",
+            "git_blob": "4e85f430cedece646653625b3038e36828820502",
+            "bytes": 66744,
+            "sha256": "94e002e07a919fb3fc3497f2e58bd375a94c9ba52377653ef1451c928cfbfa64",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/4e85f430cedece646653625b3038e36828820502"
+          }
+        ]
+      }
+    }
+  ],
+  "category": "vehicles machinery",
+  "batch": 110,
+  "vehicle_subtype": "Aircraft helicopters",
+  "asset_id": "V44-3DASSETS-18711",
+  "asset_name": "Tandem cargo helicopter",
+  "classification": "International",
+  "original_source_url": "https://3dassets.dev/assets/transport-collection-hd-tandem-cargo-helicopter-0a70c72e",
+  "original_creator": "3D Assets (provider-reported AI-assisted original)",
+  "license_evidence": "https://3dassets.dev/packs/transport-collection-hd",
+  "primary_repository_path": "Assets/International/V44-110/V44-3DASSETS-18711/transport-collection-hd-tandem-cargo-helicopter-0a70c72e.glb",
+  "repository": "muse-3d-vehicles-machinery",
+  "revision": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V44-3DASSETS-18711",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": null,
+  "source_git_blob": null,
+  "source_pack_license": "Licenses/V44-110-SOURCE-hd.json",
+  "provider_original_url": "https://cdn.3dassets.dev/assets/18711/v1/model.glb",
+  "provider_ai_generated": true
+}

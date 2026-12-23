@@ -1,0 +1,55 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "Research submarine — 3D Assets (provider-reported AI-assisted original); CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/\nOriginal binary: https://cdn.3dassets.dev/assets/20033/v1/model.glb\nLicense evidence: https://3dassets.dev/packs/air-land-sea-vehicles\nLossless gzip package; attribution optional.\n",
+  "context": "International vehicle; source creator and CC0 license evidence preserved. No Indian provenance. Publisher reports AI-assisted model creation; actual original published GLB independently validated.",
+  "model_type": "GLB complete vehicle",
+  "description": "Compact submersible with viewing ports, periscope, stern planes and landing skids. Dimensions 2.80 x 3.37 x 6.07 m (width, height, length). Metres, +Y up, +Z nose, footprint centred and lowest point at y=0. Pivot nodes: propeller. Static geometry; no animation, rig, collision or navigation data. Doors and control surfaces are fixed unless a pivot is listed. Watercraft use keel/skid baseline, not a waterline. Original generic design.",
+  "file_format": "GLB",
+  "regional_reference": "https://3dassets.dev/packs/air-land-sea-vehicles",
+  "sha256": "4248f071f96c782ced131cbdd4aebce35ab0a2a184730e5b8220b6c05dec965b",
+  "files": [
+    {
+      "path": "Assets/International/V44-110/V44-3DASSETS-20033/air-land-sea-vehicles-research-submarine-961401c4.glb",
+      "bytes": 180088,
+      "sha256": "4248f071f96c782ced131cbdd4aebce35ab0a2a184730e5b8220b6c05dec965b",
+      "package": {
+        "path": "Delivery/V32/V44-3DASSETS-20033.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "7869372363e66c64159aa53e0022eaff63be13a7815d6e1591ce5fc7519f99b3",
+        "bytes": 34329,
+        "parts": [
+          {
+            "path": "Delivery/V32/V44-3DASSETS-20033.glb.gz.part000",
+            "git_blob": "142ca87f7eed836954b0127795fa8091ec7b5de9",
+            "bytes": 34329,
+            "sha256": "7869372363e66c64159aa53e0022eaff63be13a7815d6e1591ce5fc7519f99b3",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/142ca87f7eed836954b0127795fa8091ec7b5de9"
+          }
+        ]
+      }
+    }
+  ],
+  "category": "vehicles machinery",
+  "batch": 110,
+  "vehicle_subtype": "Ships boats ferries",
+  "asset_id": "V44-3DASSETS-20033",
+  "asset_name": "Research submarine",
+  "classification": "International",
+  "original_source_url": "https://3dassets.dev/assets/air-land-sea-vehicles-research-submarine-961401c4",
+  "original_creator": "3D Assets (provider-reported AI-assisted original)",
+  "license_evidence": "https://3dassets.dev/packs/air-land-sea-vehicles",
+  "primary_repository_path": "Assets/International/V44-110/V44-3DASSETS-20033/air-land-sea-vehicles-research-submarine-961401c4.glb",
+  "repository": "muse-3d-vehicles-machinery",
+  "revision": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V44-3DASSETS-20033",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": null,
+  "source_git_blob": null,
+  "source_pack_license": "Licenses/V44-110-SOURCE-als.json",
+  "provider_original_url": "https://cdn.3dassets.dev/assets/20033/v1/model.glb",
+  "provider_ai_generated": true
+}

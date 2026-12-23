@@ -1,0 +1,55 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "Regional jet airliner — 3D Assets (provider-reported AI-assisted original); CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/\nOriginal binary: https://cdn.3dassets.dev/assets/18702/v1/model.glb\nLicense evidence: https://3dassets.dev/packs/transport-collection-hd\nLossless gzip package; attribution optional.\n",
+  "context": "International vehicle; source creator and CC0 license evidence preserved. No Indian provenance. Publisher reports AI-assisted model creation; actual original published GLB independently validated.",
+  "model_type": "GLB complete vehicle",
+  "description": "Regional passenger jet with underwing turbofans, long window rows, winglets, door outlines and landing gear. Dimensions 22.87 x 6.60 x 26.73 m (width, height, length). Metres, +Y up, nose toward +Z, footprint centred, lowest geometry at y=0. Mechanical pivot nodes: landing-main--1/rubber, landing-main--1/metal, landing-main-1/rubber, landing-main-1/metal, landing-nose/rubber, landing-nose/metal. Static geometry; no animation clips, skeletal rig, collision, navigation or simulation data. Interiors are limited to exposed seats and deck equipment. Other doors and control surfaces are fixed. Boats use keel/skirt baseline, not a waterline. Original generic design.",
+  "file_format": "GLB",
+  "regional_reference": "https://3dassets.dev/packs/transport-collection-hd",
+  "sha256": "ab646afee822f10cb09fc9275afcea3c8ae133bc2be694f053dddc465baf32b8",
+  "files": [
+    {
+      "path": "Assets/International/V44-110/V44-3DASSETS-18702/transport-collection-hd-regional-airliner-835b9681.glb",
+      "bytes": 555596,
+      "sha256": "ab646afee822f10cb09fc9275afcea3c8ae133bc2be694f053dddc465baf32b8",
+      "package": {
+        "path": "Delivery/V32/V44-3DASSETS-18702.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "5b94f0c98605a067965587aa777d24bb2f22f446d146e32b2a5d60e2e9c3cf32",
+        "bytes": 99185,
+        "parts": [
+          {
+            "path": "Delivery/V32/V44-3DASSETS-18702.glb.gz.part000",
+            "git_blob": "6945c14a15a6c8f3e3dcb1acc4924637dec5a7d5",
+            "bytes": 99185,
+            "sha256": "5b94f0c98605a067965587aa777d24bb2f22f446d146e32b2a5d60e2e9c3cf32",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/6945c14a15a6c8f3e3dcb1acc4924637dec5a7d5"
+          }
+        ]
+      }
+    }
+  ],
+  "category": "vehicles machinery",
+  "batch": 110,
+  "vehicle_subtype": "Aircraft helicopters",
+  "asset_id": "V44-3DASSETS-18702",
+  "asset_name": "Regional jet airliner",
+  "classification": "International",
+  "original_source_url": "https://3dassets.dev/assets/transport-collection-hd-regional-airliner-835b9681",
+  "original_creator": "3D Assets (provider-reported AI-assisted original)",
+  "license_evidence": "https://3dassets.dev/packs/transport-collection-hd",
+  "primary_repository_path": "Assets/International/V44-110/V44-3DASSETS-18702/transport-collection-hd-regional-airliner-835b9681.glb",
+  "repository": "muse-3d-vehicles-machinery",
+  "revision": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V44-3DASSETS-18702",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": null,
+  "source_git_blob": null,
+  "source_pack_license": "Licenses/V44-110-SOURCE-hd.json",
+  "provider_original_url": "https://cdn.3dassets.dev/assets/18702/v1/model.glb",
+  "provider_ai_generated": true
+}

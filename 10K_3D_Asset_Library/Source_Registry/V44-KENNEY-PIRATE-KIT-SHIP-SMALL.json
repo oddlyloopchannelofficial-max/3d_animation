@@ -1,0 +1,76 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "ship small — Kenney; CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/\nOriginal binary: https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/pirate-kit/Models/GLB%20format/ship-small.glb\nLicense evidence: https://github.com/OmniTender-Systems/game-3d-assets/blob/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/pirate-kit/License.txt\nLossless gzip package; attribution optional.\nRequired original dependency Textures/colormap.png: Delivery/V32/V44-VEHICLE-TEXTURE-451E1D7A53B8E76F.png.gz.part000\n",
+  "context": "International vehicle; source creator and CC0 license evidence preserved. No Indian provenance. Creator-published original model file.",
+  "model_type": "GLB complete vehicle",
+  "description": "ship small — Kenney original low-poly complete vehicle.",
+  "file_format": "GLB",
+  "regional_reference": "https://github.com/OmniTender-Systems/game-3d-assets/blob/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/pirate-kit/License.txt",
+  "sha256": "6fdabdfd358f345ad3dd0510af4165843ab3fffe46357395c94ca00db4f317b3",
+  "files": [
+    {
+      "path": "Assets/International/V44-110/V44-KENNEY-PIRATE-KIT-SHIP-SMALL/ship-small.glb",
+      "bytes": 116440,
+      "sha256": "6fdabdfd358f345ad3dd0510af4165843ab3fffe46357395c94ca00db4f317b3",
+      "package": {
+        "path": "Delivery/V32/V44-KENNEY-PIRATE-KIT-SHIP-SMALL.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "6422f3df31c09cb6fbca7e563bd3089173274ec22354696e2a9e31cffaf3e75e",
+        "bytes": 18463,
+        "parts": [
+          {
+            "path": "Delivery/V32/V44-KENNEY-PIRATE-KIT-SHIP-SMALL.glb.gz.part000",
+            "git_blob": "72eba09f1147486acdd470713c1525d0b9faa2f8",
+            "bytes": 18463,
+            "sha256": "6422f3df31c09cb6fbca7e563bd3089173274ec22354696e2a9e31cffaf3e75e",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/72eba09f1147486acdd470713c1525d0b9faa2f8"
+          }
+        ]
+      }
+    },
+    {
+      "path": "Assets/International/V44-110/V44-KENNEY-PIRATE-KIT-SHIP-SMALL/Textures/colormap.png",
+      "bytes": 10061,
+      "sha256": "451e1d7a53b8e76f4b2ee58742e241509fee5f82cf2cee6e3f7aca86ba718abe",
+      "package": {
+        "path": "Delivery/V32/V44-VEHICLE-TEXTURE-451E1D7A53B8E76F.png.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "ea0cbdd9b05f71ab3a8cfca53dcc84e80bd48d708051e6391634389e2947674a",
+        "bytes": 7485,
+        "parts": [
+          {
+            "path": "Delivery/V32/V44-VEHICLE-TEXTURE-451E1D7A53B8E76F.png.gz.part000",
+            "git_blob": "6485fa400f59fcb756549c123a5e9d54c0ecbd40",
+            "bytes": 7485,
+            "sha256": "ea0cbdd9b05f71ab3a8cfca53dcc84e80bd48d708051e6391634389e2947674a",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/6485fa400f59fcb756549c123a5e9d54c0ecbd40"
+          }
+        ]
+      },
+      "role": "shared_texture_dependency"
+    }
+  ],
+  "category": "vehicles machinery",
+  "batch": 110,
+  "vehicle_subtype": "Ships boats ferries",
+  "asset_id": "V44-KENNEY-PIRATE-KIT-SHIP-SMALL",
+  "asset_name": "ship small",
+  "classification": "International",
+  "original_source_url": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/pirate-kit/Models/GLB%20format/ship-small.glb",
+  "original_creator": "Kenney",
+  "license_evidence": "https://github.com/OmniTender-Systems/game-3d-assets/blob/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/pirate-kit/License.txt",
+  "primary_repository_path": "Assets/International/V44-110/V44-KENNEY-PIRATE-KIT-SHIP-SMALL/ship-small.glb",
+  "repository": "muse-3d-vehicles-machinery",
+  "revision": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V44-KENNEY-PIRATE-KIT-SHIP-SMALL",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": "b8984ce96e222b5d5ba5a7a17b9a5faa3be38995",
+  "source_git_blob": "788cca62a965cba18e1ec5e00a04749ee4c7b9c3",
+  "source_pack_license": "Licenses/V44-110-SOURCE-pirate-kit.LICENSE.txt",
+  "provider_original_url": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/pirate-kit/Models/GLB%20format/ship-small.glb",
+  "provider_ai_generated": "UNKNOWN"
+}

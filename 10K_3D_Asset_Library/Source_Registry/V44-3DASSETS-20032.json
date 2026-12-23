@@ -1,0 +1,55 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "Coastal sailboat — 3D Assets (provider-reported AI-assisted original); CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/\nOriginal binary: https://cdn.3dassets.dev/assets/20032/v1/model.glb\nLicense evidence: https://3dassets.dev/packs/air-land-sea-vehicles\nLossless gzip package; attribution optional.\n",
+  "context": "International vehicle; source creator and CC0 license evidence preserved. No Indian provenance. Publisher reports AI-assisted model creation; actual original published GLB independently validated.",
+  "model_type": "GLB complete vehicle",
+  "description": "Single hull with two solid sails, cabin, standing rigging and deck rails. Dimensions 1.96 x 7.04 x 6.20 m (width, height, length). Metres, +Y up, +Z nose, footprint centred and lowest point at y=0. Static geometry; no animation, rig, collision or navigation data. Doors and control surfaces are fixed unless a pivot is listed. Watercraft use keel/skid baseline, not a waterline. Original generic design.",
+  "file_format": "GLB",
+  "regional_reference": "https://3dassets.dev/packs/air-land-sea-vehicles",
+  "sha256": "0fc50dc76a5def9733ecbe55583a1d9f06c0feb6dd66e128b902e307e5cde675",
+  "files": [
+    {
+      "path": "Assets/International/V44-110/V44-3DASSETS-20032/air-land-sea-vehicles-coastal-sailboat-50f40832.glb",
+      "bytes": 104528,
+      "sha256": "0fc50dc76a5def9733ecbe55583a1d9f06c0feb6dd66e128b902e307e5cde675",
+      "package": {
+        "path": "Delivery/V32/V44-3DASSETS-20032.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "b3d3d4b749417b9ee236088f24278b88674de1655ffbb4a7a341d50002e0d61d",
+        "bytes": 18450,
+        "parts": [
+          {
+            "path": "Delivery/V32/V44-3DASSETS-20032.glb.gz.part000",
+            "git_blob": "9b8bfc70d6fb91bd8a16ade72bd8bc2979647eb3",
+            "bytes": 18450,
+            "sha256": "b3d3d4b749417b9ee236088f24278b88674de1655ffbb4a7a341d50002e0d61d",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/9b8bfc70d6fb91bd8a16ade72bd8bc2979647eb3"
+          }
+        ]
+      }
+    }
+  ],
+  "category": "vehicles machinery",
+  "batch": 110,
+  "vehicle_subtype": "Ships boats ferries",
+  "asset_id": "V44-3DASSETS-20032",
+  "asset_name": "Coastal sailboat",
+  "classification": "International",
+  "original_source_url": "https://3dassets.dev/assets/air-land-sea-vehicles-coastal-sailboat-50f40832",
+  "original_creator": "3D Assets (provider-reported AI-assisted original)",
+  "license_evidence": "https://3dassets.dev/packs/air-land-sea-vehicles",
+  "primary_repository_path": "Assets/International/V44-110/V44-3DASSETS-20032/air-land-sea-vehicles-coastal-sailboat-50f40832.glb",
+  "repository": "muse-3d-vehicles-machinery",
+  "revision": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V44-3DASSETS-20032",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": null,
+  "source_git_blob": null,
+  "source_pack_license": "Licenses/V44-110-SOURCE-als.json",
+  "provider_original_url": "https://cdn.3dassets.dev/assets/20032/v1/model.glb",
+  "provider_ai_generated": true
+}

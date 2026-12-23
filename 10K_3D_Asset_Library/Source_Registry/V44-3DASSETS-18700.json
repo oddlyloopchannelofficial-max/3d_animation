@@ -1,0 +1,55 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "Radial-engine biplane — 3D Assets (provider-reported AI-assisted original); CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/\nOriginal binary: https://cdn.3dassets.dev/assets/18700/v1/model.glb\nLicense evidence: https://3dassets.dev/packs/transport-collection-hd\nLossless gzip package; attribution optional.\n",
+  "context": "International vehicle; source creator and CC0 license evidence preserved. No Indian provenance. Publisher reports AI-assisted model creation; actual original published GLB independently validated.",
+  "model_type": "GLB complete vehicle",
+  "description": "Two wing levels with interplane struts and bracing, radial cowling, tailwheel and propeller. Dimensions 8.10 x 2.66 x 5.84 m (width, height, length). Metres, +Y up, nose toward +Z, footprint centred, lowest geometry at y=0. Mechanical pivot nodes: propeller-0/rubber, propeller-0/metal, main-wheel--1/rubber, main-wheel--1/metal, main-wheel-1/rubber, main-wheel-1/metal, tail-wheel/rubber, tail-wheel/metal. Static geometry; no animation clips, skeletal rig, collision, navigation or simulation data. Interiors are limited to exposed seats and deck equipment. Other doors and control surfaces are fixed. Boats use keel/skirt baseline, not a waterline. Original generic design.",
+  "file_format": "GLB",
+  "regional_reference": "https://3dassets.dev/packs/transport-collection-hd",
+  "sha256": "0adde50932c6585104f75429966972456b7d586b450c16d044d5397873b2bd3e",
+  "files": [
+    {
+      "path": "Assets/International/V44-110/V44-3DASSETS-18700/transport-collection-hd-radial-biplane-f79c7d58.glb",
+      "bytes": 498940,
+      "sha256": "0adde50932c6585104f75429966972456b7d586b450c16d044d5397873b2bd3e",
+      "package": {
+        "path": "Delivery/V32/V44-3DASSETS-18700.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "fc700540be09114a5101fd7c6ef5b173777ef43665402e338719a469015ad1ce",
+        "bytes": 91261,
+        "parts": [
+          {
+            "path": "Delivery/V32/V44-3DASSETS-18700.glb.gz.part000",
+            "git_blob": "e84488e8021269b52ecd2d27f4daf94a91a068ef",
+            "bytes": 91261,
+            "sha256": "fc700540be09114a5101fd7c6ef5b173777ef43665402e338719a469015ad1ce",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/e84488e8021269b52ecd2d27f4daf94a91a068ef"
+          }
+        ]
+      }
+    }
+  ],
+  "category": "vehicles machinery",
+  "batch": 110,
+  "vehicle_subtype": "Aircraft helicopters",
+  "asset_id": "V44-3DASSETS-18700",
+  "asset_name": "Radial-engine biplane",
+  "classification": "International",
+  "original_source_url": "https://3dassets.dev/assets/transport-collection-hd-radial-biplane-f79c7d58",
+  "original_creator": "3D Assets (provider-reported AI-assisted original)",
+  "license_evidence": "https://3dassets.dev/packs/transport-collection-hd",
+  "primary_repository_path": "Assets/International/V44-110/V44-3DASSETS-18700/transport-collection-hd-radial-biplane-f79c7d58.glb",
+  "repository": "muse-3d-vehicles-machinery",
+  "revision": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V44-3DASSETS-18700",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": null,
+  "source_git_blob": null,
+  "source_pack_license": "Licenses/V44-110-SOURCE-hd.json",
+  "provider_original_url": "https://cdn.3dassets.dev/assets/18700/v1/model.glb",
+  "provider_ai_generated": true
+}

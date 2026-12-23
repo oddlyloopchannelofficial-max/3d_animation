@@ -1,0 +1,55 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "Utility helicopter — 3D Assets (provider-reported AI-assisted original); CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/\nOriginal binary: https://cdn.3dassets.dev/assets/20028/v1/model.glb\nLicense evidence: https://3dassets.dev/packs/air-land-sea-vehicles\nLossless gzip package; attribution optional.\n",
+  "context": "International vehicle; source creator and CC0 license evidence preserved. No Indian provenance. Publisher reports AI-assisted model creation; actual original published GLB independently validated.",
+  "model_type": "GLB complete vehicle",
+  "description": "Glazed cockpit, tail boom, landing skids and two separate rotor assemblies. Dimensions 7.10 x 2.96 x 8.47 m (width, height, length). Metres, +Y up, +Z nose, footprint centred and lowest point at y=0. Pivot nodes: main-rotor, tail-rotor. Static geometry; no animation, rig, collision or navigation data. Doors and control surfaces are fixed unless a pivot is listed. Watercraft use keel/skid baseline, not a waterline. Original generic design.",
+  "file_format": "GLB",
+  "regional_reference": "https://3dassets.dev/packs/air-land-sea-vehicles",
+  "sha256": "5b01f318035776d9cc632d76dc25ac9a0447b94e37180f46850bdb154b8faff5",
+  "files": [
+    {
+      "path": "Assets/International/V44-110/V44-3DASSETS-20028/air-land-sea-vehicles-utility-helicopter-7dbc148e.glb",
+      "bytes": 122100,
+      "sha256": "5b01f318035776d9cc632d76dc25ac9a0447b94e37180f46850bdb154b8faff5",
+      "package": {
+        "path": "Delivery/V32/V44-3DASSETS-20028.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "98f8577b28182db25c56d278c30fb2a41dc0ff73c4ad476e187fa4a0017edbb7",
+        "bytes": 25116,
+        "parts": [
+          {
+            "path": "Delivery/V32/V44-3DASSETS-20028.glb.gz.part000",
+            "git_blob": "9a4c94bbd24dd74805c190310c982d6a94b88c80",
+            "bytes": 25116,
+            "sha256": "98f8577b28182db25c56d278c30fb2a41dc0ff73c4ad476e187fa4a0017edbb7",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/9a4c94bbd24dd74805c190310c982d6a94b88c80"
+          }
+        ]
+      }
+    }
+  ],
+  "category": "vehicles machinery",
+  "batch": 110,
+  "vehicle_subtype": "Aircraft helicopters",
+  "asset_id": "V44-3DASSETS-20028",
+  "asset_name": "Utility helicopter",
+  "classification": "International",
+  "original_source_url": "https://3dassets.dev/assets/air-land-sea-vehicles-utility-helicopter-7dbc148e",
+  "original_creator": "3D Assets (provider-reported AI-assisted original)",
+  "license_evidence": "https://3dassets.dev/packs/air-land-sea-vehicles",
+  "primary_repository_path": "Assets/International/V44-110/V44-3DASSETS-20028/air-land-sea-vehicles-utility-helicopter-7dbc148e.glb",
+  "repository": "muse-3d-vehicles-machinery",
+  "revision": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V44-3DASSETS-20028",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": null,
+  "source_git_blob": null,
+  "source_pack_license": "Licenses/V44-110-SOURCE-als.json",
+  "provider_original_url": "https://cdn.3dassets.dev/assets/20028/v1/model.glb",
+  "provider_ai_generated": true
+}

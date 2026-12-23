@@ -1,0 +1,76 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "train carriage tank — Kenney; CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/\nOriginal binary: https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/train-kit/Models/GLB%20format/train-carriage-tank.glb\nLicense evidence: https://github.com/OmniTender-Systems/game-3d-assets/blob/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/train-kit/License.txt\nLossless gzip package; attribution optional.\nRequired original dependency Textures/colormap.png: Delivery/V32/V44-VEHICLE-TEXTURE-E264660F3FC9ECBD.png.gz.part000\n",
+  "context": "International vehicle; source creator and CC0 license evidence preserved. No Indian provenance. Creator-published original model file.",
+  "model_type": "GLB complete vehicle",
+  "description": "train carriage tank — Kenney original low-poly complete vehicle.",
+  "file_format": "GLB",
+  "regional_reference": "https://github.com/OmniTender-Systems/game-3d-assets/blob/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/train-kit/License.txt",
+  "sha256": "0de1d92587c0b4d79e6dd1dad7d4d2e8ef849330af07e2f1701b98b9e0cf4e6a",
+  "files": [
+    {
+      "path": "Assets/International/V44-110/V44-KENNEY-TRAIN-KIT-TRAIN-CARRIAGE-TANK/train-carriage-tank.glb",
+      "bytes": 106752,
+      "sha256": "0de1d92587c0b4d79e6dd1dad7d4d2e8ef849330af07e2f1701b98b9e0cf4e6a",
+      "package": {
+        "path": "Delivery/V32/V44-KENNEY-TRAIN-KIT-TRAIN-CARRIAGE-TANK.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "5de006ffe134c673151fe7aa3d9da5664c42a5e8408b67119d9b043ddc641c43",
+        "bytes": 12754,
+        "parts": [
+          {
+            "path": "Delivery/V32/V44-KENNEY-TRAIN-KIT-TRAIN-CARRIAGE-TANK.glb.gz.part000",
+            "git_blob": "c67869ed0fa40d944eb24cea9550944188013485",
+            "bytes": 12754,
+            "sha256": "5de006ffe134c673151fe7aa3d9da5664c42a5e8408b67119d9b043ddc641c43",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/c67869ed0fa40d944eb24cea9550944188013485"
+          }
+        ]
+      }
+    },
+    {
+      "path": "Assets/International/V44-110/V44-KENNEY-TRAIN-KIT-TRAIN-CARRIAGE-TANK/Textures/colormap.png",
+      "bytes": 12684,
+      "sha256": "e264660f3fc9ecbd642bdb7fb7b7dc10755a061560a66651baf48274c729af09",
+      "package": {
+        "path": "Delivery/V32/V44-VEHICLE-TEXTURE-E264660F3FC9ECBD.png.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "945a7ee001f8e8d11d93f0f140ff01725f814efe3e5b9baea5f7726c8162a1b3",
+        "bytes": 12184,
+        "parts": [
+          {
+            "path": "Delivery/V32/V44-VEHICLE-TEXTURE-E264660F3FC9ECBD.png.gz.part000",
+            "git_blob": "2febcdad16bcb4d2840cfb56b50565eddbbed3bb",
+            "bytes": 12184,
+            "sha256": "945a7ee001f8e8d11d93f0f140ff01725f814efe3e5b9baea5f7726c8162a1b3",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/2febcdad16bcb4d2840cfb56b50565eddbbed3bb"
+          }
+        ]
+      },
+      "role": "shared_texture_dependency"
+    }
+  ],
+  "category": "vehicles machinery",
+  "batch": 110,
+  "vehicle_subtype": "Trains railway",
+  "asset_id": "V44-KENNEY-TRAIN-KIT-TRAIN-CARRIAGE-TANK",
+  "asset_name": "train carriage tank",
+  "classification": "International",
+  "original_source_url": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/train-kit/Models/GLB%20format/train-carriage-tank.glb",
+  "original_creator": "Kenney",
+  "license_evidence": "https://github.com/OmniTender-Systems/game-3d-assets/blob/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/train-kit/License.txt",
+  "primary_repository_path": "Assets/International/V44-110/V44-KENNEY-TRAIN-KIT-TRAIN-CARRIAGE-TANK/train-carriage-tank.glb",
+  "repository": "muse-3d-vehicles-machinery",
+  "revision": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V44-KENNEY-TRAIN-KIT-TRAIN-CARRIAGE-TANK",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": "b8984ce96e222b5d5ba5a7a17b9a5faa3be38995",
+  "source_git_blob": "79f67b337e8ba229c836e838b33f2a308b9ab5d0",
+  "source_pack_license": "Licenses/V44-110-SOURCE-train-kit.LICENSE.txt",
+  "provider_original_url": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/train-kit/Models/GLB%20format/train-carriage-tank.glb",
+  "provider_ai_generated": "UNKNOWN"
+}

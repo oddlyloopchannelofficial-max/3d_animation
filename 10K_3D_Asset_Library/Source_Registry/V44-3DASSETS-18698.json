@@ -1,0 +1,55 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "High-wing trainer — 3D Assets (provider-reported AI-assisted original); CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/\nOriginal binary: https://cdn.3dassets.dev/assets/18698/v1/model.glb\nLicense evidence: https://3dassets.dev/packs/transport-collection-hd\nLossless gzip package; attribution optional.\n",
+  "context": "International vehicle; source creator and CC0 license evidence preserved. No Indian provenance. Publisher reports AI-assisted model creation; actual original published GLB independently validated.",
+  "model_type": "GLB complete vehicle",
+  "description": "Strut-braced single-engine aircraft with shaped cowling, cockpit framing, tricycle gear and propeller pivot. Dimensions 9.40 x 2.95 x 6.57 m (width, height, length). Metres, +Y up, nose toward +Z, footprint centred, lowest geometry at y=0. Mechanical pivot nodes: propeller-0/rubber, propeller-0/metal, landing-main--1/rubber, landing-main--1/metal, landing-main-1/rubber, landing-main-1/metal, landing-nose/rubber, landing-nose/metal. Static geometry; no animation clips, skeletal rig, collision, navigation or simulation data. Interiors are limited to exposed seats and deck equipment. Other doors and control surfaces are fixed. Boats use keel/skirt baseline, not a waterline. Original generic design.",
+  "file_format": "GLB",
+  "regional_reference": "https://3dassets.dev/packs/transport-collection-hd",
+  "sha256": "026b78f1e63a052e0e8b5867d20851c042704a754c29d8e594504edd000f7a6f",
+  "files": [
+    {
+      "path": "Assets/International/V44-110/V44-3DASSETS-18698/transport-collection-hd-high-wing-trainer-4478accc.glb",
+      "bytes": 357612,
+      "sha256": "026b78f1e63a052e0e8b5867d20851c042704a754c29d8e594504edd000f7a6f",
+      "package": {
+        "path": "Delivery/V32/V44-3DASSETS-18698.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "3abf1d34b0b51a78193a8126f1a3acac8c64f145a7fb9841d98c2b8120c84cf7",
+        "bytes": 67519,
+        "parts": [
+          {
+            "path": "Delivery/V32/V44-3DASSETS-18698.glb.gz.part000",
+            "git_blob": "0e726fac7eec39e74f16b46f28fb29b2ae7dca69",
+            "bytes": 67519,
+            "sha256": "3abf1d34b0b51a78193a8126f1a3acac8c64f145a7fb9841d98c2b8120c84cf7",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/0e726fac7eec39e74f16b46f28fb29b2ae7dca69"
+          }
+        ]
+      }
+    }
+  ],
+  "category": "vehicles machinery",
+  "batch": 110,
+  "vehicle_subtype": "Aircraft helicopters",
+  "asset_id": "V44-3DASSETS-18698",
+  "asset_name": "High-wing trainer",
+  "classification": "International",
+  "original_source_url": "https://3dassets.dev/assets/transport-collection-hd-high-wing-trainer-4478accc",
+  "original_creator": "3D Assets (provider-reported AI-assisted original)",
+  "license_evidence": "https://3dassets.dev/packs/transport-collection-hd",
+  "primary_repository_path": "Assets/International/V44-110/V44-3DASSETS-18698/transport-collection-hd-high-wing-trainer-4478accc.glb",
+  "repository": "muse-3d-vehicles-machinery",
+  "revision": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V44-3DASSETS-18698",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": null,
+  "source_git_blob": null,
+  "source_pack_license": "Licenses/V44-110-SOURCE-hd.json",
+  "provider_original_url": "https://cdn.3dassets.dev/assets/18698/v1/model.glb",
+  "provider_ai_generated": true
+}

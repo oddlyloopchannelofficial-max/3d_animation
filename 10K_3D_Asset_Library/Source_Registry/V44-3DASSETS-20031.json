@@ -1,0 +1,55 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "Harbour tug — 3D Assets (provider-reported AI-assisted original); CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/\nOriginal binary: https://cdn.3dassets.dev/assets/20031/v1/model.glb\nLicense evidence: https://3dassets.dev/packs/air-land-sea-vehicles\nLossless gzip package; attribution optional.\n",
+  "context": "International vehicle; source creator and CC0 license evidence preserved. No Indian provenance. Publisher reports AI-assisted model creation; actual original published GLB independently validated.",
+  "model_type": "GLB complete vehicle",
+  "description": "Rounded workboat hull, wheelhouse, chimney, tyre fenders and deck bollards. Dimensions 3.22 x 3.61 x 7.80 m (width, height, length). Metres, +Y up, +Z nose, footprint centred and lowest point at y=0. Pivot nodes: fender--1.55--2.8, fender--1.55--1.5, fender--1.55--0.2, fender--1.55-1.1, fender-1.55--2.8, fender-1.55--1.5, fender-1.55--0.2, fender-1.55-1.1. Static geometry; no animation, rig, collision or navigation data. Doors and control surfaces are fixed unless a pivot is listed. Watercraft use keel/skid baseline, not a waterline. Original generic design.",
+  "file_format": "GLB",
+  "regional_reference": "https://3dassets.dev/packs/air-land-sea-vehicles",
+  "sha256": "fc374326e00a0b2c62cb478edcbd4ee79b039ab760aec476622e4e89b0991b7e",
+  "files": [
+    {
+      "path": "Assets/International/V44-110/V44-3DASSETS-20031/air-land-sea-vehicles-harbour-tug-b1516d84.glb",
+      "bytes": 195500,
+      "sha256": "fc374326e00a0b2c62cb478edcbd4ee79b039ab760aec476622e4e89b0991b7e",
+      "package": {
+        "path": "Delivery/V32/V44-3DASSETS-20031.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "da862c529ea75730c82a12b5cb3bf5b7a2192ebe00f73bb48f6d0ddb855c51ce",
+        "bytes": 35508,
+        "parts": [
+          {
+            "path": "Delivery/V32/V44-3DASSETS-20031.glb.gz.part000",
+            "git_blob": "d1cf752861bd4a6e75f3cd360a72f895c1a849d4",
+            "bytes": 35508,
+            "sha256": "da862c529ea75730c82a12b5cb3bf5b7a2192ebe00f73bb48f6d0ddb855c51ce",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/d1cf752861bd4a6e75f3cd360a72f895c1a849d4"
+          }
+        ]
+      }
+    }
+  ],
+  "category": "vehicles machinery",
+  "batch": 110,
+  "vehicle_subtype": "Ships boats ferries",
+  "asset_id": "V44-3DASSETS-20031",
+  "asset_name": "Harbour tug",
+  "classification": "International",
+  "original_source_url": "https://3dassets.dev/assets/air-land-sea-vehicles-harbour-tug-b1516d84",
+  "original_creator": "3D Assets (provider-reported AI-assisted original)",
+  "license_evidence": "https://3dassets.dev/packs/air-land-sea-vehicles",
+  "primary_repository_path": "Assets/International/V44-110/V44-3DASSETS-20031/air-land-sea-vehicles-harbour-tug-b1516d84.glb",
+  "repository": "muse-3d-vehicles-machinery",
+  "revision": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V44-3DASSETS-20031",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": null,
+  "source_git_blob": null,
+  "source_pack_license": "Licenses/V44-110-SOURCE-als.json",
+  "provider_original_url": "https://cdn.3dassets.dev/assets/20031/v1/model.glb",
+  "provider_ai_generated": true
+}

@@ -1,0 +1,55 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "Open-wheel racer — 3D Assets (provider-reported AI-assisted original); CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/\nOriginal binary: https://cdn.3dassets.dev/assets/18685/v1/model.glb\nLicense evidence: https://3dassets.dev/packs/transport-collection-hd\nLossless gzip package; attribution optional.\n",
+  "context": "International vehicle; source creator and CC0 license evidence preserved. No Indian provenance. Publisher reports AI-assisted model creation; actual original published GLB independently validated.",
+  "model_type": "GLB complete vehicle",
+  "description": "Single-seat racer with monocoque, sidepods, exposed suspension, halo and multi-element aero. Dimensions 2.04 x 1.17 x 4.98 m (width, height, length). Metres, +Y up, nose toward +Z, footprint centred, lowest geometry at y=0. Mechanical pivot nodes: wheel-front-right/rubber, wheel-front-right/metal, wheel-front-right/accent, wheel-front-left/rubber, wheel-front-left/metal, wheel-front-left/accent, wheel-rear-right/rubber, wheel-rear-right/metal, wheel-rear-right/accent, wheel-rear-left/rubber, wheel-rear-left/metal, wheel-rear-left/accent. Static geometry; no animation clips, skeletal rig, collision, navigation or simulation data. Interiors are limited to exposed seats and deck equipment. Other doors and control surfaces are fixed. Boats use keel/skirt baseline, not a waterline. Original generic design.",
+  "file_format": "GLB",
+  "regional_reference": "https://3dassets.dev/packs/transport-collection-hd",
+  "sha256": "a4bad78982ab13d752e0988282cc5066a710993cfa0cc869e3bb56c03a89838c",
+  "files": [
+    {
+      "path": "Assets/International/V44-110/V44-3DASSETS-18685/transport-collection-hd-open-wheel-racer-aa0e5cef.glb",
+      "bytes": 357144,
+      "sha256": "a4bad78982ab13d752e0988282cc5066a710993cfa0cc869e3bb56c03a89838c",
+      "package": {
+        "path": "Delivery/V32/V44-3DASSETS-18685.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "734249f3abfb5669d70d1783fcfc60af94e39d5761758c0b4a597829edd540c5",
+        "bytes": 66321,
+        "parts": [
+          {
+            "path": "Delivery/V32/V44-3DASSETS-18685.glb.gz.part000",
+            "git_blob": "0c776b8ee05f087141e1ca0e55e3c56fd4ade08f",
+            "bytes": 66321,
+            "sha256": "734249f3abfb5669d70d1783fcfc60af94e39d5761758c0b4a597829edd540c5",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/0c776b8ee05f087141e1ca0e55e3c56fd4ade08f"
+          }
+        ]
+      }
+    }
+  ],
+  "category": "vehicles machinery",
+  "batch": 110,
+  "vehicle_subtype": "Cars SUVs taxis",
+  "asset_id": "V44-3DASSETS-18685",
+  "asset_name": "Open-wheel racer",
+  "classification": "International",
+  "original_source_url": "https://3dassets.dev/assets/transport-collection-hd-open-wheel-racer-aa0e5cef",
+  "original_creator": "3D Assets (provider-reported AI-assisted original)",
+  "license_evidence": "https://3dassets.dev/packs/transport-collection-hd",
+  "primary_repository_path": "Assets/International/V44-110/V44-3DASSETS-18685/transport-collection-hd-open-wheel-racer-aa0e5cef.glb",
+  "repository": "muse-3d-vehicles-machinery",
+  "revision": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V44-3DASSETS-18685",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": null,
+  "source_git_blob": null,
+  "source_pack_license": "Licenses/V44-110-SOURCE-hd.json",
+  "provider_original_url": "https://cdn.3dassets.dev/assets/18685/v1/model.glb",
+  "provider_ai_generated": true
+}

@@ -1,0 +1,37 @@
+{
+  "sha256": "3af440cd1729d9d3633d34e99df5c52e173bc809c15fe2ae03a41236dbb57516",
+  "bytes": 48676,
+  "vertices": 906,
+  "faces": 550,
+  "small_faces": 14,
+  "geometry": "9716da2407db6d502fdf978af03a09c14ee91aa4722c49cdb973e07d60f4b9f7",
+  "finite_vertices": true,
+  "images": [
+    {
+      "name": "colormap",
+      "loaded": true,
+      "size": [
+        512,
+        512
+      ],
+      "packed": true
+    }
+  ],
+  "exact_duplicate_matches": [],
+  "normalized_geometry_matches": [],
+  "bounds": [
+    2.677500009536743,
+    4.6439995765686035,
+    3.4403700828552246
+  ],
+  "blender": "4.3.2",
+  "basic_status": "PASS_MINIMUM_INTEGRITY",
+  "full_validation": "PENDING",
+  "production_approval": "PENDING",
+  "muse_runtime_compatibility": "PENDING",
+  "visual_review": "PENDING",
+  "topology_status": "PENDING",
+  "scale_status": "PENDING",
+  "remote_verification": "Pinned gzip part retrieved independently, compressed SHA-256 matched, decompressed original matched original bytes and SHA-256.",
+  "legacy_check": "Original SHA-256 and available normalized geometry fingerprint index checked; distinct complete vehicle, source identity checked."
+}

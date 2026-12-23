@@ -1,0 +1,55 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "Coastal fishing trawler — 3D Assets (provider-reported AI-assisted original); CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/\nOriginal binary: https://cdn.3dassets.dev/assets/18727/v1/model.glb\nLicense evidence: https://3dassets.dev/packs/transport-collection-hd\nLossless gzip package; attribution optional.\n",
+  "context": "International vehicle; source creator and CC0 license evidence preserved. No Indian provenance. Publisher reports AI-assisted model creation; actual original published GLB independently validated.",
+  "model_type": "GLB complete vehicle",
+  "description": "Working fishing vessel with open aft deck, net winch, stern gantry, crates, wheelhouse and mast. Dimensions 3.65 x 5.36 x 10.77 m (width, height, length). Metres, +Y up, nose toward +Z, footprint centred, lowest geometry at y=0. Mechanical pivot nodes: net-winch. Static geometry; no animation clips, skeletal rig, collision, navigation or simulation data. Interiors are limited to exposed seats and deck equipment. Other doors and control surfaces are fixed. Boats use keel/skirt baseline, not a waterline. Original generic design.",
+  "file_format": "GLB",
+  "regional_reference": "https://3dassets.dev/packs/transport-collection-hd",
+  "sha256": "f92985ad638b1dba12aa73b5df00ad40f41c125b688d96bd0526ee6d4629b21c",
+  "files": [
+    {
+      "path": "Assets/International/V44-110/V44-3DASSETS-18727/transport-collection-hd-fishing-trawler-9644a09d.glb",
+      "bytes": 276596,
+      "sha256": "f92985ad638b1dba12aa73b5df00ad40f41c125b688d96bd0526ee6d4629b21c",
+      "package": {
+        "path": "Delivery/V32/V44-3DASSETS-18727.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "9e5da1fc3c6d3e166dcdcd449e165641facb3f8b2582b7783bae0bc01a657ed8",
+        "bytes": 47133,
+        "parts": [
+          {
+            "path": "Delivery/V32/V44-3DASSETS-18727.glb.gz.part000",
+            "git_blob": "c9a7fcc2df2bcc2ce84870f11cc8a59341c31a6f",
+            "bytes": 47133,
+            "sha256": "9e5da1fc3c6d3e166dcdcd449e165641facb3f8b2582b7783bae0bc01a657ed8",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/c9a7fcc2df2bcc2ce84870f11cc8a59341c31a6f"
+          }
+        ]
+      }
+    }
+  ],
+  "category": "vehicles machinery",
+  "batch": 110,
+  "vehicle_subtype": "Ships boats ferries",
+  "asset_id": "V44-3DASSETS-18727",
+  "asset_name": "Coastal fishing trawler",
+  "classification": "International",
+  "original_source_url": "https://3dassets.dev/assets/transport-collection-hd-fishing-trawler-9644a09d",
+  "original_creator": "3D Assets (provider-reported AI-assisted original)",
+  "license_evidence": "https://3dassets.dev/packs/transport-collection-hd",
+  "primary_repository_path": "Assets/International/V44-110/V44-3DASSETS-18727/transport-collection-hd-fishing-trawler-9644a09d.glb",
+  "repository": "muse-3d-vehicles-machinery",
+  "revision": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V44-3DASSETS-18727",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": null,
+  "source_git_blob": null,
+  "source_pack_license": "Licenses/V44-110-SOURCE-hd.json",
+  "provider_original_url": "https://cdn.3dassets.dev/assets/18727/v1/model.glb",
+  "provider_ai_generated": true
+}

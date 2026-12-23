@@ -1,0 +1,76 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "sled long — Kenney; CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/\nOriginal binary: https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/holiday-kit/Models/GLB%20format/sled-long.glb\nLicense evidence: https://github.com/OmniTender-Systems/game-3d-assets/blob/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/holiday-kit/License.txt\nLossless gzip package; attribution optional.\nRequired original dependency Textures/colormap.png: Delivery/V32/V44-VEHICLE-TEXTURE-015FCC1664BE7576.png.gz.part000\n",
+  "context": "International vehicle; source creator and CC0 license evidence preserved. No Indian provenance. Creator-published original model file.",
+  "model_type": "GLB complete vehicle",
+  "description": "sled long — Kenney original low-poly complete vehicle.",
+  "file_format": "GLB",
+  "regional_reference": "https://github.com/OmniTender-Systems/game-3d-assets/blob/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/holiday-kit/License.txt",
+  "sha256": "ab8ffe424e2b577edb60ef8f7b73e01cf448276b532d72b6ff7640a6a49aa1d5",
+  "files": [
+    {
+      "path": "Assets/International/V44-110/V44-KENNEY-HOLIDAY-KIT-SLED-LONG/sled-long.glb",
+      "bytes": 21156,
+      "sha256": "ab8ffe424e2b577edb60ef8f7b73e01cf448276b532d72b6ff7640a6a49aa1d5",
+      "package": {
+        "path": "Delivery/V32/V44-KENNEY-HOLIDAY-KIT-SLED-LONG.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "cadfe03662ffbe84054f25df20c3bea484eb38aba6a1536ae2388fe6d46c225a",
+        "bytes": 3586,
+        "parts": [
+          {
+            "path": "Delivery/V32/V44-KENNEY-HOLIDAY-KIT-SLED-LONG.glb.gz.part000",
+            "git_blob": "af96c6ce1e9ac7118386afb2307e91ab2f926f19",
+            "bytes": 3586,
+            "sha256": "cadfe03662ffbe84054f25df20c3bea484eb38aba6a1536ae2388fe6d46c225a",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/af96c6ce1e9ac7118386afb2307e91ab2f926f19"
+          }
+        ]
+      }
+    },
+    {
+      "path": "Assets/International/V44-110/V44-KENNEY-HOLIDAY-KIT-SLED-LONG/Textures/colormap.png",
+      "bytes": 12777,
+      "sha256": "015fcc1664be7576f468a98bc4f5f329ef8b3c9caef0d85b2a4dc0ca69516863",
+      "package": {
+        "path": "Delivery/V32/V44-VEHICLE-TEXTURE-015FCC1664BE7576.png.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "5a3304b350b1ad0f4b0d6d3a1ef56ca95afdce2cbd3d72540264b3a53c04e03c",
+        "bytes": 12285,
+        "parts": [
+          {
+            "path": "Delivery/V32/V44-VEHICLE-TEXTURE-015FCC1664BE7576.png.gz.part000",
+            "git_blob": "af1e7b5a144daf54f9c0a64662cf45a5af174d89",
+            "bytes": 12285,
+            "sha256": "5a3304b350b1ad0f4b0d6d3a1ef56ca95afdce2cbd3d72540264b3a53c04e03c",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/af1e7b5a144daf54f9c0a64662cf45a5af174d89"
+          }
+        ]
+      },
+      "role": "shared_texture_dependency"
+    }
+  ],
+  "category": "vehicles machinery",
+  "batch": 110,
+  "vehicle_subtype": "Other special-purpose",
+  "asset_id": "V44-KENNEY-HOLIDAY-KIT-SLED-LONG",
+  "asset_name": "sled long",
+  "classification": "International",
+  "original_source_url": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/holiday-kit/Models/GLB%20format/sled-long.glb",
+  "original_creator": "Kenney",
+  "license_evidence": "https://github.com/OmniTender-Systems/game-3d-assets/blob/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/holiday-kit/License.txt",
+  "primary_repository_path": "Assets/International/V44-110/V44-KENNEY-HOLIDAY-KIT-SLED-LONG/sled-long.glb",
+  "repository": "muse-3d-vehicles-machinery",
+  "revision": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V44-KENNEY-HOLIDAY-KIT-SLED-LONG",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": "b8984ce96e222b5d5ba5a7a17b9a5faa3be38995",
+  "source_git_blob": "9be88f5958c553965213c122007495486130575a",
+  "source_pack_license": "Licenses/V44-110-SOURCE-holiday-kit.LICENSE.txt",
+  "provider_original_url": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/holiday-kit/Models/GLB%20format/sled-long.glb",
+  "provider_ai_generated": "UNKNOWN"
+}

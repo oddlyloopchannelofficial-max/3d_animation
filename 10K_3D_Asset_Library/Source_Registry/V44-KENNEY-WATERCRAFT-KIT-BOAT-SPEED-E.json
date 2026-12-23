@@ -1,0 +1,76 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "boat speed e — Kenney; CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/\nOriginal binary: https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/watercraft-kit/Models/GLB%20format/boat-speed-e.glb\nLicense evidence: https://github.com/OmniTender-Systems/game-3d-assets/blob/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/watercraft-kit/License.txt\nLossless gzip package; attribution optional.\nRequired original dependency Textures/colormap.png: Delivery/V32/V44-VEHICLE-TEXTURE-311138350E74E35C.png.gz.part000\n",
+  "context": "International vehicle; source creator and CC0 license evidence preserved. No Indian provenance. Creator-published original model file.",
+  "model_type": "GLB complete vehicle",
+  "description": "boat speed e — Kenney original low-poly complete vehicle.",
+  "file_format": "GLB",
+  "regional_reference": "https://github.com/OmniTender-Systems/game-3d-assets/blob/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/watercraft-kit/License.txt",
+  "sha256": "bf6956932dc0566725a60223b72be6571d05f81fa6c7b7665dbd1349d5fc374a",
+  "files": [
+    {
+      "path": "Assets/International/V44-110/V44-KENNEY-WATERCRAFT-KIT-BOAT-SPEED-E/boat-speed-e.glb",
+      "bytes": 25116,
+      "sha256": "bf6956932dc0566725a60223b72be6571d05f81fa6c7b7665dbd1349d5fc374a",
+      "package": {
+        "path": "Delivery/V32/V44-KENNEY-WATERCRAFT-KIT-BOAT-SPEED-E.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "cdc2f5fc98bc2108f92cd2400eaac13480886600be3a8f59e64c579dacb1bf97",
+        "bytes": 5222,
+        "parts": [
+          {
+            "path": "Delivery/V32/V44-KENNEY-WATERCRAFT-KIT-BOAT-SPEED-E.glb.gz.part000",
+            "git_blob": "8e2f9adf19b62c77dc514e9e3258f5cc4d4f64ce",
+            "bytes": 5222,
+            "sha256": "cdc2f5fc98bc2108f92cd2400eaac13480886600be3a8f59e64c579dacb1bf97",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/8e2f9adf19b62c77dc514e9e3258f5cc4d4f64ce"
+          }
+        ]
+      }
+    },
+    {
+      "path": "Assets/International/V44-110/V44-KENNEY-WATERCRAFT-KIT-BOAT-SPEED-E/Textures/colormap.png",
+      "bytes": 8814,
+      "sha256": "311138350e74e35c5497a1bd8076a01740b7c302bed11027639fa553459a68de",
+      "package": {
+        "path": "Delivery/V32/V44-VEHICLE-TEXTURE-311138350E74E35C.png.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "348982e58e5536f18b0611317702f30fd3e54ff0ead84643da9c97c115cd3312",
+        "bytes": 8387,
+        "parts": [
+          {
+            "path": "Delivery/V32/V44-VEHICLE-TEXTURE-311138350E74E35C.png.gz.part000",
+            "git_blob": "6f78a07c58ad01f537dca2a6b2bb2a2072061cac",
+            "bytes": 8387,
+            "sha256": "348982e58e5536f18b0611317702f30fd3e54ff0ead84643da9c97c115cd3312",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/6f78a07c58ad01f537dca2a6b2bb2a2072061cac"
+          }
+        ]
+      },
+      "role": "shared_texture_dependency"
+    }
+  ],
+  "category": "vehicles machinery",
+  "batch": 110,
+  "vehicle_subtype": "Ships boats ferries",
+  "asset_id": "V44-KENNEY-WATERCRAFT-KIT-BOAT-SPEED-E",
+  "asset_name": "boat speed e",
+  "classification": "International",
+  "original_source_url": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/watercraft-kit/Models/GLB%20format/boat-speed-e.glb",
+  "original_creator": "Kenney",
+  "license_evidence": "https://github.com/OmniTender-Systems/game-3d-assets/blob/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/watercraft-kit/License.txt",
+  "primary_repository_path": "Assets/International/V44-110/V44-KENNEY-WATERCRAFT-KIT-BOAT-SPEED-E/boat-speed-e.glb",
+  "repository": "muse-3d-vehicles-machinery",
+  "revision": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V44-KENNEY-WATERCRAFT-KIT-BOAT-SPEED-E",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": "b8984ce96e222b5d5ba5a7a17b9a5faa3be38995",
+  "source_git_blob": "bb533aea279973691bb5fbcd4cb2bb7d2a6c8641",
+  "source_pack_license": "Licenses/V44-110-SOURCE-watercraft-kit.LICENSE.txt",
+  "provider_original_url": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/watercraft-kit/Models/GLB%20format/boat-speed-e.glb",
+  "provider_ai_generated": "UNKNOWN"
+}

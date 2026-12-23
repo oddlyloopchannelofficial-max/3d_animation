@@ -1,0 +1,55 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "Open sport runabout — 3D Assets (provider-reported AI-assisted original); CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/\nOriginal binary: https://cdn.3dassets.dev/assets/18716/v1/model.glb\nLicense evidence: https://3dassets.dev/packs/transport-collection-hd\nLossless gzip package; attribution optional.\n",
+  "context": "International vehicle; source creator and CC0 license evidence preserved. No Indian provenance. Publisher reports AI-assisted model creation; actual original published GLB independently validated.",
+  "model_type": "GLB complete vehicle",
+  "description": "Open motorboat with lofted V hull, wraparound windscreen, twin seats, bow cushions and swim platform. Dimensions 2.49 x 1.72 x 7.19 m (width, height, length). Metres, +Y up, nose toward +Z, footprint centred, lowest geometry at y=0. Mechanical pivot nodes: steering-wheel. Static geometry; no animation clips, skeletal rig, collision, navigation or simulation data. Interiors are limited to exposed seats and deck equipment. Other doors and control surfaces are fixed. Boats use keel/skirt baseline, not a waterline. Original generic design.",
+  "file_format": "GLB",
+  "regional_reference": "https://3dassets.dev/packs/transport-collection-hd",
+  "sha256": "db5c038ca1791db92748935443b39d7427511e6cfa636ee936fbeb48b656c32d",
+  "files": [
+    {
+      "path": "Assets/International/V44-110/V44-3DASSETS-18716/transport-collection-hd-sport-runabout-5b288a58.glb",
+      "bytes": 286556,
+      "sha256": "db5c038ca1791db92748935443b39d7427511e6cfa636ee936fbeb48b656c32d",
+      "package": {
+        "path": "Delivery/V32/V44-3DASSETS-18716.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "8eddc55e41bb00b31d3cc07aca724f5edbea444688fe9fb6073cb157a75a989c",
+        "bytes": 54136,
+        "parts": [
+          {
+            "path": "Delivery/V32/V44-3DASSETS-18716.glb.gz.part000",
+            "git_blob": "d44f75c2cc216a7305da9bb4d3355244c6515b3b",
+            "bytes": 54136,
+            "sha256": "8eddc55e41bb00b31d3cc07aca724f5edbea444688fe9fb6073cb157a75a989c",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/d44f75c2cc216a7305da9bb4d3355244c6515b3b"
+          }
+        ]
+      }
+    }
+  ],
+  "category": "vehicles machinery",
+  "batch": 110,
+  "vehicle_subtype": "Ships boats ferries",
+  "asset_id": "V44-3DASSETS-18716",
+  "asset_name": "Open sport runabout",
+  "classification": "International",
+  "original_source_url": "https://3dassets.dev/assets/transport-collection-hd-sport-runabout-5b288a58",
+  "original_creator": "3D Assets (provider-reported AI-assisted original)",
+  "license_evidence": "https://3dassets.dev/packs/transport-collection-hd",
+  "primary_repository_path": "Assets/International/V44-110/V44-3DASSETS-18716/transport-collection-hd-sport-runabout-5b288a58.glb",
+  "repository": "muse-3d-vehicles-machinery",
+  "revision": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V44-3DASSETS-18716",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": null,
+  "source_git_blob": null,
+  "source_pack_license": "Licenses/V44-110-SOURCE-hd.json",
+  "provider_original_url": "https://cdn.3dassets.dev/assets/18716/v1/model.glb",
+  "provider_ai_generated": true
+}

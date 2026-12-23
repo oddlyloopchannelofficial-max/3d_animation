@@ -1,8 +1,8 @@
 {
-  "version": 43,
+  "version": 44,
   "repository": "oddlyloopchannelofficial-max/3d_animation",
   "branch": "v21-10k-real-acquisition",
-  "verified_prior_master": "2c398e11e466c240a8656f94957733a9c7a8a7b9",
+  "verified_prior_master": "d6989e2e3947f0ef859f84e159edff9320f2135e",
   "commits": {
     "muse-3d-historical-humans": "6fe35cf34ff1824448f44d70730cace2e3dfeb4e",
     "muse-3d-modern-humans": "994f7dde52020edcd22595a190a5649e5e020d4a",
@@ -11,43 +11,43 @@
     "muse-3d-birds-aquatic": "dc9277f98cc608323b1a545cad0a7f2a574149be",
     "muse-3d-architecture": "3f70e51a7586c8941a8ee41c2a55350e15dd1db2",
     "muse-3d-environments": "70f0bd2f2e48740d2b315924a09c3ec3189878b4",
-    "muse-3d-vehicles-machinery": "9a6e53d4dd28939229c6c90155e6b72cefa99c74",
+    "muse-3d-vehicles-machinery": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
     "muse-3d-objects": "d14e35398c34f45daeae7c0c5d226442dc938b2c",
     "muse-3d-materials": "50cc30f5bc4df3c0b37e9321ebda350b9e529e70"
   },
-  "latest_verified_commit_sha": "9a6e53d4dd28939229c6c90155e6b72cefa99c74",
+  "latest_verified_commit_sha": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
   "latest_verified_commit_repository": "muse-3d-vehicles-machinery",
-  "completed_batch": 108,
+  "completed_batch": 110,
   "unfinished_batch": 109,
-  "next_batch": 109,
+  "next_batch": 111,
   "total_target": 10000,
-  "actual_downloaded": 2497,
-  "remaining": 7503,
+  "actual_downloaded": 2585,
+  "remaining": 7415,
   "Indian": 527,
-  "International": 1970,
+  "International": 2058,
   "region_basis": "495 legacy provisional + 32 subsequent India-focused records. Somaskanda museum-authenticated; earlier museum subset not fully audited.",
   "remaining_Indian": 6473,
-  "remaining_International": 1030,
-  "catalog_count": 2504,
+  "remaining_International": 942,
+  "catalog_count": 2592,
   "generated_counted": 0,
   "generated_shields_excluded": 2,
-  "license_records": 2497,
-  "basic_checks": 2497,
+  "license_records": 2585,
+  "basic_checks": 2585,
   "full_validation": 0,
-  "github_stored_verified": 2497,
-  "source_files": 2578,
+  "github_stored_verified": 2585,
+  "source_files": 2671,
   "production_approved": 0,
   "Muse_compatible": 0,
   "additional_expenditure_INR": 0,
   "background_job": false,
-  "total_asset_bytes": 3896210695,
+  "total_asset_bytes": 3915169574,
   "blockers": [
     "Full capacity not guaranteed",
     "Verify botanical identity, cultural context, physical scale, topology and multiview duplicates",
     "No connected Muse runtime",
     "Batch 109 architecture branch ref safety review denied; 80 pending"
   ],
-  "next": "Batch 109 partial: 47 remotely verified, 80 architecture originals blocked; reconcile metadata and preserve baseline 1768.",
+  "next": "Batch 111 independent vehicle acquisition; Batch 109 architecture 80 remains blocked and uncounted.",
   "batch_012_held": 2,
   "review_report": "Master_Control/Review_012/results.json",
   "pending_uploads": [
@@ -132,7 +132,7 @@
     "V41-KENNEY-PIRATE-KIT-TOWER-TOP",
     "V41-KENNEY-PIRATE-KIT-TOWER-WATCH"
   ],
-  "batch_receipt": "Master_Control/V43_109_partial.json",
+  "batch_receipt": "Master_Control/V44_110.json",
   "rejected_candidates": [
     "399504",
     "399505",
@@ -235,7 +235,8 @@
     "Master_Control/V39_105.json": "4b9322bc2c53e8a198c42ca753eab7496f3c679c",
     "Master_Control/V40_106.json": "c2174b26b36193128a49bf466576448a36dac04f",
     "Master_Control/V41_107.json": "fd848d3b53820c0411e1f7a09b7c1662672e23e6",
-    "Master_Control/V41_108.json": "43ed7750e2250c94478865b6ac1b6955195bef2b"
+    "Master_Control/V41_108.json": "43ed7750e2250c94478865b6ac1b6955195bef2b",
+    "Master_Control/V43_109_partial.json": "5ddd49c6d32399e9f531207093a575935c8c677c"
   },
   "review_pending": [
     "97713",
@@ -677,14 +678,14 @@
     "muse-3d-objects_tracked_bytes": 2024299272,
     "muse-3d-birds-aquatic_tracked_bytes": 242600873,
     "muse-3d-animals_tracked_bytes": 251171414,
-    "muse-3d-vehicles-machinery_tracked_bytes": 231187986,
+    "muse-3d-vehicles-machinery_tracked_bytes": 235716064,
     "muse-3d-clothing_tracked_bytes": 164524323,
     "muse-3d-modern-humans_tracked_bytes": 137038467,
     "muse-3d-historical-humans_tracked_bytes": 79698914,
     "muse-3d-architecture_tracked_bytes": 481934945,
     "muse-3d-materials_tracked_bytes": 38007142
   },
-  "scheduled_automation": "Paused; V43 manual recovery",
+  "scheduled_automation": "Paused; V44 manual vehicle acquisition",
   "held_candidates": [
     {
       "source": "https://sketchfab.com/3d-models/channakeshwara-temple-wall-3d-scan-874fda1f754248659c84605dccc66e79",
@@ -720,5 +721,12 @@
       "remaining": 611,
       "final_master": "e5a0525f85b74769a8e577045c297c834d86c3f3"
     }
+  },
+  "v44_vehicle_goal": {
+    "baseline": 2497,
+    "vehicle_baseline": 219,
+    "target": 500,
+    "new_verified": 88,
+    "remaining": 412
   }
 }

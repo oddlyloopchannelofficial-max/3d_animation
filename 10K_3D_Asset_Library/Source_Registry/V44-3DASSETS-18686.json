@@ -1,0 +1,55 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "Touring SUV — 3D Assets (provider-reported AI-assisted original); CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/\nOriginal binary: https://cdn.3dassets.dev/assets/18686/v1/model.glb\nLicense evidence: https://3dassets.dev/packs/transport-collection-hd\nLossless gzip package; attribution optional.\n",
+  "context": "International vehicle; source creator and CC0 license evidence preserved. No Indian provenance. Publisher reports AI-assisted model creation; actual original published GLB independently validated.",
+  "model_type": "GLB complete vehicle",
+  "description": "Raised five-door body with glazed passenger cabin, roof rails, side steps and broad tyres. Dimensions 2.37 x 1.94 x 5.05 m (width, height, length). Metres, +Y up, nose toward +Z, footprint centred, lowest geometry at y=0. Mechanical pivot nodes: wheel-front-right/rubber, wheel-front-right/metal, wheel-front-right/accent, wheel-front-left/rubber, wheel-front-left/metal, wheel-front-left/accent, wheel-rear-right/rubber, wheel-rear-right/metal, wheel-rear-right/accent, wheel-rear-left/rubber, wheel-rear-left/metal, wheel-rear-left/accent. Static geometry; no animation clips, skeletal rig, collision, navigation or simulation data. Interiors are limited to exposed seats and deck equipment. Other doors and control surfaces are fixed. Boats use keel/skirt baseline, not a waterline. Original generic design.",
+  "file_format": "GLB",
+  "regional_reference": "https://3dassets.dev/packs/transport-collection-hd",
+  "sha256": "790f4b97e3721c5b016b8a42bd48dff13362e98a76933f5067f807a0fdc0456a",
+  "files": [
+    {
+      "path": "Assets/International/V44-110/V44-3DASSETS-18686/transport-collection-hd-touring-suv-f8566c14.glb",
+      "bytes": 366076,
+      "sha256": "790f4b97e3721c5b016b8a42bd48dff13362e98a76933f5067f807a0fdc0456a",
+      "package": {
+        "path": "Delivery/V32/V44-3DASSETS-18686.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "9d206b8186679db00fa499c19dbd943b8b12bc83db6ffade78529e53c2b0b65e",
+        "bytes": 62833,
+        "parts": [
+          {
+            "path": "Delivery/V32/V44-3DASSETS-18686.glb.gz.part000",
+            "git_blob": "60614637fee8cc6ad7b8adc2bfec96302551f637",
+            "bytes": 62833,
+            "sha256": "9d206b8186679db00fa499c19dbd943b8b12bc83db6ffade78529e53c2b0b65e",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/60614637fee8cc6ad7b8adc2bfec96302551f637"
+          }
+        ]
+      }
+    }
+  ],
+  "category": "vehicles machinery",
+  "batch": 110,
+  "vehicle_subtype": "Cars SUVs taxis",
+  "asset_id": "V44-3DASSETS-18686",
+  "asset_name": "Touring SUV",
+  "classification": "International",
+  "original_source_url": "https://3dassets.dev/assets/transport-collection-hd-touring-suv-f8566c14",
+  "original_creator": "3D Assets (provider-reported AI-assisted original)",
+  "license_evidence": "https://3dassets.dev/packs/transport-collection-hd",
+  "primary_repository_path": "Assets/International/V44-110/V44-3DASSETS-18686/transport-collection-hd-touring-suv-f8566c14.glb",
+  "repository": "muse-3d-vehicles-machinery",
+  "revision": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V44-3DASSETS-18686",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": null,
+  "source_git_blob": null,
+  "source_pack_license": "Licenses/V44-110-SOURCE-hd.json",
+  "provider_original_url": "https://cdn.3dassets.dev/assets/18686/v1/model.glb",
+  "provider_ai_generated": true
+}

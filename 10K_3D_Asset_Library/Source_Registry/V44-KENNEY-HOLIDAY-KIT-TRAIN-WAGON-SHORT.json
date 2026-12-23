@@ -1,0 +1,76 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "train wagon short — Kenney; CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/\nOriginal binary: https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/holiday-kit/Models/GLB%20format/train-wagon-short.glb\nLicense evidence: https://github.com/OmniTender-Systems/game-3d-assets/blob/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/holiday-kit/License.txt\nLossless gzip package; attribution optional.\nRequired original dependency Textures/colormap.png: Delivery/V32/V44-VEHICLE-TEXTURE-015FCC1664BE7576.png.gz.part000\n",
+  "context": "International vehicle; source creator and CC0 license evidence preserved. No Indian provenance. Creator-published original model file.",
+  "model_type": "GLB complete vehicle",
+  "description": "train wagon short — Kenney original low-poly complete vehicle.",
+  "file_format": "GLB",
+  "regional_reference": "https://github.com/OmniTender-Systems/game-3d-assets/blob/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/holiday-kit/License.txt",
+  "sha256": "e47bfa67eb9c8a382c795d3e46e33c7df794a871fdd9bafa137b56dc60e0dc25",
+  "files": [
+    {
+      "path": "Assets/International/V44-110/V44-KENNEY-HOLIDAY-KIT-TRAIN-WAGON-SHORT/train-wagon-short.glb",
+      "bytes": 45360,
+      "sha256": "e47bfa67eb9c8a382c795d3e46e33c7df794a871fdd9bafa137b56dc60e0dc25",
+      "package": {
+        "path": "Delivery/V32/V44-KENNEY-HOLIDAY-KIT-TRAIN-WAGON-SHORT.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "a0057d0fce65533475fd8ab1bb79c9ff0bed2c86aa02aecc1824b06fc4de9c4b",
+        "bytes": 8081,
+        "parts": [
+          {
+            "path": "Delivery/V32/V44-KENNEY-HOLIDAY-KIT-TRAIN-WAGON-SHORT.glb.gz.part000",
+            "git_blob": "b2351b1e13b16c857384b7bbc449daab0dc0019c",
+            "bytes": 8081,
+            "sha256": "a0057d0fce65533475fd8ab1bb79c9ff0bed2c86aa02aecc1824b06fc4de9c4b",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/b2351b1e13b16c857384b7bbc449daab0dc0019c"
+          }
+        ]
+      }
+    },
+    {
+      "path": "Assets/International/V44-110/V44-KENNEY-HOLIDAY-KIT-TRAIN-WAGON-SHORT/Textures/colormap.png",
+      "bytes": 12777,
+      "sha256": "015fcc1664be7576f468a98bc4f5f329ef8b3c9caef0d85b2a4dc0ca69516863",
+      "package": {
+        "path": "Delivery/V32/V44-VEHICLE-TEXTURE-015FCC1664BE7576.png.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "5a3304b350b1ad0f4b0d6d3a1ef56ca95afdce2cbd3d72540264b3a53c04e03c",
+        "bytes": 12285,
+        "parts": [
+          {
+            "path": "Delivery/V32/V44-VEHICLE-TEXTURE-015FCC1664BE7576.png.gz.part000",
+            "git_blob": "af1e7b5a144daf54f9c0a64662cf45a5af174d89",
+            "bytes": 12285,
+            "sha256": "5a3304b350b1ad0f4b0d6d3a1ef56ca95afdce2cbd3d72540264b3a53c04e03c",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/af1e7b5a144daf54f9c0a64662cf45a5af174d89"
+          }
+        ]
+      },
+      "role": "shared_texture_dependency"
+    }
+  ],
+  "category": "vehicles machinery",
+  "batch": 110,
+  "vehicle_subtype": "Trains railway",
+  "asset_id": "V44-KENNEY-HOLIDAY-KIT-TRAIN-WAGON-SHORT",
+  "asset_name": "train wagon short",
+  "classification": "International",
+  "original_source_url": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/holiday-kit/Models/GLB%20format/train-wagon-short.glb",
+  "original_creator": "Kenney",
+  "license_evidence": "https://github.com/OmniTender-Systems/game-3d-assets/blob/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/holiday-kit/License.txt",
+  "primary_repository_path": "Assets/International/V44-110/V44-KENNEY-HOLIDAY-KIT-TRAIN-WAGON-SHORT/train-wagon-short.glb",
+  "repository": "muse-3d-vehicles-machinery",
+  "revision": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V44-KENNEY-HOLIDAY-KIT-TRAIN-WAGON-SHORT",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": "b8984ce96e222b5d5ba5a7a17b9a5faa3be38995",
+  "source_git_blob": "e49e54114bce555782580452b5d69f49ded2f388",
+  "source_pack_license": "Licenses/V44-110-SOURCE-holiday-kit.LICENSE.txt",
+  "provider_original_url": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/holiday-kit/Models/GLB%20format/train-wagon-short.glb",
+  "provider_ai_generated": "UNKNOWN"
+}

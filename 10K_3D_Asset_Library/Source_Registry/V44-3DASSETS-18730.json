@@ -1,0 +1,55 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "Cruising power catamaran — 3D Assets (provider-reported AI-assisted original); CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/\nOriginal binary: https://cdn.3dassets.dev/assets/18730/v1/model.glb\nLicense evidence: https://3dassets.dev/packs/transport-collection-hd\nLossless gzip package; attribution optional.\n",
+  "context": "International vehicle; source creator and CC0 license evidence preserved. No Indian provenance. Publisher reports AI-assisted model creation; actual original published GLB independently validated.",
+  "model_type": "GLB complete vehicle",
+  "description": "Twin-hull cruiser with bridged cabin, bow trampoline, deck rails, solar array and twin outboards. Dimensions 4.62 x 3.23 x 11.10 m (width, height, length). Metres, +Y up, nose toward +Z, footprint centred, lowest geometry at y=0. Mechanical pivot nodes: outboard-propeller--1.7/metal, outboard-propeller-1.7/metal. Static geometry; no animation clips, skeletal rig, collision, navigation or simulation data. Interiors are limited to exposed seats and deck equipment. Other doors and control surfaces are fixed. Boats use keel/skirt baseline, not a waterline. Original generic design.",
+  "file_format": "GLB",
+  "regional_reference": "https://3dassets.dev/packs/transport-collection-hd",
+  "sha256": "3a0b702884950e0542af4f5d1e6db65b9b228ee9ddc59a1c859dc182da616970",
+  "files": [
+    {
+      "path": "Assets/International/V44-110/V44-3DASSETS-18730/transport-collection-hd-power-catamaran-3824ea6d.glb",
+      "bytes": 370328,
+      "sha256": "3a0b702884950e0542af4f5d1e6db65b9b228ee9ddc59a1c859dc182da616970",
+      "package": {
+        "path": "Delivery/V32/V44-3DASSETS-18730.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "aa8ad6ac4f7365f477414d9568e4eb193aa2a1127258a7452e34cb57fa7953f3",
+        "bytes": 64197,
+        "parts": [
+          {
+            "path": "Delivery/V32/V44-3DASSETS-18730.glb.gz.part000",
+            "git_blob": "5afb935fecb74883ca97064d9e78de77b55c3a30",
+            "bytes": 64197,
+            "sha256": "aa8ad6ac4f7365f477414d9568e4eb193aa2a1127258a7452e34cb57fa7953f3",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/5afb935fecb74883ca97064d9e78de77b55c3a30"
+          }
+        ]
+      }
+    }
+  ],
+  "category": "vehicles machinery",
+  "batch": 110,
+  "vehicle_subtype": "Ships boats ferries",
+  "asset_id": "V44-3DASSETS-18730",
+  "asset_name": "Cruising power catamaran",
+  "classification": "International",
+  "original_source_url": "https://3dassets.dev/assets/transport-collection-hd-power-catamaran-3824ea6d",
+  "original_creator": "3D Assets (provider-reported AI-assisted original)",
+  "license_evidence": "https://3dassets.dev/packs/transport-collection-hd",
+  "primary_repository_path": "Assets/International/V44-110/V44-3DASSETS-18730/transport-collection-hd-power-catamaran-3824ea6d.glb",
+  "repository": "muse-3d-vehicles-machinery",
+  "revision": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V44-3DASSETS-18730",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": null,
+  "source_git_blob": null,
+  "source_pack_license": "Licenses/V44-110-SOURCE-hd.json",
+  "provider_original_url": "https://cdn.3dassets.dev/assets/18730/v1/model.glb",
+  "provider_ai_generated": true
+}

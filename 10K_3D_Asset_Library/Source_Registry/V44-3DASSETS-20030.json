@@ -1,0 +1,55 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "City bus — 3D Assets (provider-reported AI-assisted original); CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/\nOriginal binary: https://cdn.3dassets.dev/assets/20030/v1/model.glb\nLicense evidence: https://3dassets.dev/packs/air-land-sea-vehicles\nLossless gzip package; attribution optional.\n",
+  "context": "International vehicle; source creator and CC0 license evidence preserved. No Indian provenance. Publisher reports AI-assisted model creation; actual original published GLB independently validated.",
+  "model_type": "GLB complete vehicle",
+  "description": "Long passenger cabin, divided glazing, entry doors and roof ventilation unit. Dimensions 2.72 x 3.20 x 7.65 m (width, height, length). Metres, +Y up, +Z nose, footprint centred and lowest point at y=0. Pivot nodes: wheel-front-right, wheel-front-left, wheel-rear-right, wheel-rear-left. Static geometry; no animation, rig, collision or navigation data. Doors and control surfaces are fixed unless a pivot is listed. Watercraft use keel/skid baseline, not a waterline. Original generic design.",
+  "file_format": "GLB",
+  "regional_reference": "https://3dassets.dev/packs/air-land-sea-vehicles",
+  "sha256": "db952c8a9231f08e9c54ffe59ba7bc1f378a4601308265d1b1a1d5710d5c5862",
+  "files": [
+    {
+      "path": "Assets/International/V44-110/V44-3DASSETS-20030/air-land-sea-vehicles-city-bus-0c71b14a.glb",
+      "bytes": 198924,
+      "sha256": "db952c8a9231f08e9c54ffe59ba7bc1f378a4601308265d1b1a1d5710d5c5862",
+      "package": {
+        "path": "Delivery/V32/V44-3DASSETS-20030.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "5251ea6aa7675ee361c64b0ec6960f95b43fbf8bff593d4463ae4056cd8a499a",
+        "bytes": 38388,
+        "parts": [
+          {
+            "path": "Delivery/V32/V44-3DASSETS-20030.glb.gz.part000",
+            "git_blob": "23a5fe9c2377146ef34a526966842aee26673300",
+            "bytes": 38388,
+            "sha256": "5251ea6aa7675ee361c64b0ec6960f95b43fbf8bff593d4463ae4056cd8a499a",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/23a5fe9c2377146ef34a526966842aee26673300"
+          }
+        ]
+      }
+    }
+  ],
+  "category": "vehicles machinery",
+  "batch": 110,
+  "vehicle_subtype": "Buses public transport",
+  "asset_id": "V44-3DASSETS-20030",
+  "asset_name": "City bus",
+  "classification": "International",
+  "original_source_url": "https://3dassets.dev/assets/air-land-sea-vehicles-city-bus-0c71b14a",
+  "original_creator": "3D Assets (provider-reported AI-assisted original)",
+  "license_evidence": "https://3dassets.dev/packs/air-land-sea-vehicles",
+  "primary_repository_path": "Assets/International/V44-110/V44-3DASSETS-20030/air-land-sea-vehicles-city-bus-0c71b14a.glb",
+  "repository": "muse-3d-vehicles-machinery",
+  "revision": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V44-3DASSETS-20030",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": null,
+  "source_git_blob": null,
+  "source_pack_license": "Licenses/V44-110-SOURCE-als.json",
+  "provider_original_url": "https://cdn.3dassets.dev/assets/20030/v1/model.glb",
+  "provider_ai_generated": true
+}

@@ -1,0 +1,55 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "Farm tractor — 3D Assets (provider-reported AI-assisted original); CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/\nOriginal binary: https://cdn.3dassets.dev/assets/20024/v1/model.glb\nLicense evidence: https://3dassets.dev/packs/air-land-sea-vehicles\nLossless gzip package; attribution optional.\n",
+  "context": "International vehicle; source creator and CC0 license evidence preserved. No Indian provenance. Publisher reports AI-assisted model creation; actual original published GLB independently validated.",
+  "model_type": "GLB complete vehicle",
+  "description": "Large rear wheels, small front wheels, glazed cab and rear drawbar. Dimensions 2.33 x 2.53 x 3.67 m (width, height, length). Metres, +Y up, +Z nose, footprint centred and lowest point at y=0. Pivot nodes: wheel-front-right, wheel-front-left, wheel-rear-right, wheel-rear-left. Static geometry; no animation, rig, collision or navigation data. Doors and control surfaces are fixed unless a pivot is listed. Watercraft use keel/skid baseline, not a waterline. Original generic design.",
+  "file_format": "GLB",
+  "regional_reference": "https://3dassets.dev/packs/air-land-sea-vehicles",
+  "sha256": "3005a1f6b1b4a432c0cb56771f3b6995f1a5a0f7c8a5ca8a40933807fb57092e",
+  "files": [
+    {
+      "path": "Assets/International/V44-110/V44-3DASSETS-20024/air-land-sea-vehicles-farm-tractor-0254fd80.glb",
+      "bytes": 351420,
+      "sha256": "3005a1f6b1b4a432c0cb56771f3b6995f1a5a0f7c8a5ca8a40933807fb57092e",
+      "package": {
+        "path": "Delivery/V32/V44-3DASSETS-20024.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "4857be126ceea80dc6317979147523859961285c6a5c253a036053a43c4ab1f8",
+        "bytes": 62841,
+        "parts": [
+          {
+            "path": "Delivery/V32/V44-3DASSETS-20024.glb.gz.part000",
+            "git_blob": "eee9a5b5528bb1f82738051e40fa85d044340436",
+            "bytes": 62841,
+            "sha256": "4857be126ceea80dc6317979147523859961285c6a5c253a036053a43c4ab1f8",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/eee9a5b5528bb1f82738051e40fa85d044340436"
+          }
+        ]
+      }
+    }
+  ],
+  "category": "vehicles machinery",
+  "batch": 110,
+  "vehicle_subtype": "Agricultural vehicles",
+  "asset_id": "V44-3DASSETS-20024",
+  "asset_name": "Farm tractor",
+  "classification": "International",
+  "original_source_url": "https://3dassets.dev/assets/air-land-sea-vehicles-farm-tractor-0254fd80",
+  "original_creator": "3D Assets (provider-reported AI-assisted original)",
+  "license_evidence": "https://3dassets.dev/packs/air-land-sea-vehicles",
+  "primary_repository_path": "Assets/International/V44-110/V44-3DASSETS-20024/air-land-sea-vehicles-farm-tractor-0254fd80.glb",
+  "repository": "muse-3d-vehicles-machinery",
+  "revision": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V44-3DASSETS-20024",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": null,
+  "source_git_blob": null,
+  "source_pack_license": "Licenses/V44-110-SOURCE-als.json",
+  "provider_original_url": "https://cdn.3dassets.dev/assets/20024/v1/model.glb",
+  "provider_ai_generated": true
+}

@@ -1,0 +1,55 @@
+{
+  "license": "CC0-1.0",
+  "attribution_required": false,
+  "attribution_notice": "City hatchback — 3D Assets (provider-reported AI-assisted original); CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/\nOriginal binary: https://cdn.3dassets.dev/assets/20027/v1/model.glb\nLicense evidence: https://3dassets.dev/packs/air-land-sea-vehicles\nLossless gzip package; attribution optional.\n",
+  "context": "International vehicle; source creator and CC0 license evidence preserved. No Indian provenance. Publisher reports AI-assisted model creation; actual original published GLB independently validated.",
+  "model_type": "GLB complete vehicle",
+  "description": "Compact passenger car with wheel arches, glazed cabin and five-spoke wheels. Dimensions 1.91 x 1.60 x 4.00 m (width, height, length). Metres, +Y up, +Z nose, footprint centred and lowest point at y=0. Pivot nodes: wheel-front-right, wheel-front-left, wheel-rear-right, wheel-rear-left. Static geometry; no animation, rig, collision or navigation data. Doors and control surfaces are fixed unless a pivot is listed. Watercraft use keel/skid baseline, not a waterline. Original generic design.",
+  "file_format": "GLB",
+  "regional_reference": "https://3dassets.dev/packs/air-land-sea-vehicles",
+  "sha256": "7507301d51615f5a5a52ed1a0a34626d5147fd450403d9d03593f265e5869730",
+  "files": [
+    {
+      "path": "Assets/International/V44-110/V44-3DASSETS-20027/air-land-sea-vehicles-city-hatchback-da84bd12.glb",
+      "bytes": 258000,
+      "sha256": "7507301d51615f5a5a52ed1a0a34626d5147fd450403d9d03593f265e5869730",
+      "package": {
+        "path": "Delivery/V32/V44-3DASSETS-20027.glb.gz",
+        "format": "gzip-multipart-v1",
+        "sha256": "5564cd7436dc859251d5d3e15a9319899b0ac5ff1fadca68243064507fe97e3d",
+        "bytes": 47434,
+        "parts": [
+          {
+            "path": "Delivery/V32/V44-3DASSETS-20027.glb.gz.part000",
+            "git_blob": "456ee93fb0203477698c3aff376bb0dd5fc4e921",
+            "bytes": 47434,
+            "sha256": "5564cd7436dc859251d5d3e15a9319899b0ac5ff1fadca68243064507fe97e3d",
+            "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/456ee93fb0203477698c3aff376bb0dd5fc4e921"
+          }
+        ]
+      }
+    }
+  ],
+  "category": "vehicles machinery",
+  "batch": 110,
+  "vehicle_subtype": "Cars SUVs taxis",
+  "asset_id": "V44-3DASSETS-20027",
+  "asset_name": "City hatchback",
+  "classification": "International",
+  "original_source_url": "https://3dassets.dev/assets/air-land-sea-vehicles-city-hatchback-da84bd12",
+  "original_creator": "3D Assets (provider-reported AI-assisted original)",
+  "license_evidence": "https://3dassets.dev/packs/air-land-sea-vehicles",
+  "primary_repository_path": "Assets/International/V44-110/V44-3DASSETS-20027/air-land-sea-vehicles-city-hatchback-da84bd12.glb",
+  "repository": "muse-3d-vehicles-machinery",
+  "revision": "652d92548a3c7fa1634a37c7e3a8eaa56026b6f8",
+  "preview_path": null,
+  "github_verification_status": "PINNED",
+  "validation": "Master_Control/QUALITY_TRACKER.json#V44-3DASSETS-20027",
+  "production_approval_status": "PENDING",
+  "muse_compatibility_status": "PENDING",
+  "source_commit": null,
+  "source_git_blob": null,
+  "source_pack_license": "Licenses/V44-110-SOURCE-als.json",
+  "provider_original_url": "https://cdn.3dassets.dev/assets/20027/v1/model.glb",
+  "provider_ai_generated": true
+}
