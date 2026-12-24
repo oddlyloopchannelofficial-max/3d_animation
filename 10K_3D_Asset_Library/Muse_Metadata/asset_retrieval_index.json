@@ -120912,5 +120912,1553 @@
     "license_evidence_sha256": "540a8090393bc926a01b0a16471f9ce95be8258c60d462727863c5fe2ec3fbc8",
     "dependency_evidence_ref": "license_policy_evidence/v50_dependency_review.jsonl#V44-3DASSETS-13970",
     "dependency_evidence_sha256": "e75dd109557b4733ece2089f49fd1d50f3706649f338dcaf3c81b3190eb57122"
+  },
+  "V44-3DASSETS-13956": {
+    "repository": "muse-3d-vehicles-machinery",
+    "revision": "2c6e716371b8c8f4b081fbd417a3713a692c56b9",
+    "original_sha256": "c14862dd074d2c3e404dccd848264d09415742236bd13a309d12a5e9b1765a27",
+    "primary_path": "Assets/International/V51-114/V44-3DASSETS-13956/long-haul-trucking-and-truck-stop-lowboy-trailer-19f01360.glb",
+    "record": {
+      "path": "records/vehicles-machinery/part-003.jsonl",
+      "line": 92
+    },
+    "manifest_ref": "Master_Control/MASTER_MANIFEST.json#V44-3DASSETS-13956",
+    "files": [
+      {
+        "path": "Assets/International/V51-114/V44-3DASSETS-13956/long-haul-trucking-and-truck-stop-lowboy-trailer-19f01360.glb",
+        "bytes": 101444,
+        "sha256": "c14862dd074d2c3e404dccd848264d09415742236bd13a309d12a5e9b1765a27",
+        "package": {
+          "path": "Delivery/V32/V44-3DASSETS-13956.glb.gz",
+          "format": "gzip-multipart-v1",
+          "sha256": "4c7ceb31859da3d9b934154767923af24003772662455daf36793cb5ae2261d9",
+          "bytes": 18320,
+          "parts": [
+            {
+              "path": "Delivery/V32/V44-3DASSETS-13956.glb.gz.part000",
+              "git_blob": "e4f73469dc0cc90f107b703ffbacc2a79d2ecfc7",
+              "bytes": 18320,
+              "sha256": "4c7ceb31859da3d9b934154767923af24003772662455daf36793cb5ae2261d9",
+              "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/e4f73469dc0cc90f107b703ffbacc2a79d2ecfc7"
+            }
+          ]
+        }
+      }
+    ],
+    "attribution_required": false,
+    "notice": "Lowboy with loading ramps — 3D Assets (publisher-reported AI-assisted original). CC0 1.0 Universal: https://creativecommons.org/publicdomain/zero/1.0/\nSource: https://3dassets.dev/assets/long-haul-trucking-and-truck-stop-lowboy-trailer-19f01360\nOriginal binary: https://cdn.3dassets.dev/assets/13956/v1/model.glb\nSHA-256: c14862dd074d2c3e404dccd848264d09415742236bd13a309d12a5e9b1765a27\nAttribution optional. No external resources or image/texture entries; source poster checked for obvious third-party branding. No legal guarantee beyond available evidence.\n",
+    "license_name": "CC0-1.0",
+    "license_verification_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_eligibility_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_production_selectable": false,
+    "license_evidence_path": "../Commercial_License_Register/license_policy_evidence/v51_source_review.jsonl#V44-3DASSETS-13956",
+    "license_evidence_sha256": "00415ee2dfa27bade9eeda9126848c06726abe33c07b8c3c91d237174a71db95",
+    "dependency_evidence_ref": "license_policy_evidence/v51_dependency_review.jsonl#V44-3DASSETS-13956",
+    "dependency_evidence_sha256": "3e39dceb5591b7e812b94f785404c0e399e9682940ba3801f3c1391c25329a82"
+  },
+  "V44-3DASSETS-13960": {
+    "repository": "muse-3d-vehicles-machinery",
+    "revision": "2c6e716371b8c8f4b081fbd417a3713a692c56b9",
+    "original_sha256": "09bcc5fd81b0000ce829d5ebc58b7eb0c48dd56ba31fc053d23097e3b744fc26",
+    "primary_path": "Assets/International/V51-114/V44-3DASSETS-13960/long-haul-trucking-and-truck-stop-container-chassis-tr-1a6d7e81.glb",
+    "record": {
+      "path": "records/vehicles-machinery/part-003.jsonl",
+      "line": 93
+    },
+    "manifest_ref": "Master_Control/MASTER_MANIFEST.json#V44-3DASSETS-13960",
+    "files": [
+      {
+        "path": "Assets/International/V51-114/V44-3DASSETS-13960/long-haul-trucking-and-truck-stop-container-chassis-tr-1a6d7e81.glb",
+        "bytes": 139548,
+        "sha256": "09bcc5fd81b0000ce829d5ebc58b7eb0c48dd56ba31fc053d23097e3b744fc26",
+        "package": {
+          "path": "Delivery/V32/V44-3DASSETS-13960.glb.gz",
+          "format": "gzip-multipart-v1",
+          "sha256": "8b5086c12cf496ebe7e5b377555a2b9b6144dc6122bd96b14e817a1250695ab5",
+          "bytes": 24067,
+          "parts": [
+            {
+              "path": "Delivery/V32/V44-3DASSETS-13960.glb.gz.part000",
+              "git_blob": "8975611f43ad50124208ac3fc242e7a4ea035574",
+              "bytes": 24067,
+              "sha256": "8b5086c12cf496ebe7e5b377555a2b9b6144dc6122bd96b14e817a1250695ab5",
+              "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/8975611f43ad50124208ac3fc242e7a4ea035574"
+            }
+          ]
+        }
+      }
+    ],
+    "attribution_required": false,
+    "notice": "Container chassis with 40 foot box — 3D Assets (publisher-reported AI-assisted original). CC0 1.0 Universal: https://creativecommons.org/publicdomain/zero/1.0/\nSource: https://3dassets.dev/assets/long-haul-trucking-and-truck-stop-container-chassis-tr-1a6d7e81\nOriginal binary: https://cdn.3dassets.dev/assets/13960/v1/model.glb\nSHA-256: 09bcc5fd81b0000ce829d5ebc58b7eb0c48dd56ba31fc053d23097e3b744fc26\nAttribution optional. No external resources or image/texture entries; source poster checked for obvious third-party branding. No legal guarantee beyond available evidence.\n",
+    "license_name": "CC0-1.0",
+    "license_verification_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_eligibility_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_production_selectable": false,
+    "license_evidence_path": "../Commercial_License_Register/license_policy_evidence/v51_source_review.jsonl#V44-3DASSETS-13960",
+    "license_evidence_sha256": "77b2dd9638e8b19103ab634ba96389dc7e1ebfcfda745dda1c99d31b881471e2",
+    "dependency_evidence_ref": "license_policy_evidence/v51_dependency_review.jsonl#V44-3DASSETS-13960",
+    "dependency_evidence_sha256": "3b757fb6cd798ecebab0868e8f8048b9d5b1002d75e3787bf8266b5c0f301ef0"
+  },
+  "V44-3DASSETS-13961": {
+    "repository": "muse-3d-vehicles-machinery",
+    "revision": "2c6e716371b8c8f4b081fbd417a3713a692c56b9",
+    "original_sha256": "575cbfdded67a9fc52ad7b557bcdb1cdb03f32de7a900d7ad520a886c45b37bc",
+    "primary_path": "Assets/International/V51-114/V44-3DASSETS-13961/long-haul-trucking-and-truck-stop-tipper-trailer-a7edaef9.glb",
+    "record": {
+      "path": "records/vehicles-machinery/part-003.jsonl",
+      "line": 94
+    },
+    "manifest_ref": "Master_Control/MASTER_MANIFEST.json#V44-3DASSETS-13961",
+    "files": [
+      {
+        "path": "Assets/International/V51-114/V44-3DASSETS-13961/long-haul-trucking-and-truck-stop-tipper-trailer-a7edaef9.glb",
+        "bytes": 117628,
+        "sha256": "575cbfdded67a9fc52ad7b557bcdb1cdb03f32de7a900d7ad520a886c45b37bc",
+        "package": {
+          "path": "Delivery/V32/V44-3DASSETS-13961.glb.gz",
+          "format": "gzip-multipart-v1",
+          "sha256": "ccb4429b44481a8275cf1de97b2c5b9ec211976ddbf4c1d59238cc68cafa9bc7",
+          "bytes": 20650,
+          "parts": [
+            {
+              "path": "Delivery/V32/V44-3DASSETS-13961.glb.gz.part000",
+              "git_blob": "476d0f471be487a9f5af27822d0e2f1e2f46189c",
+              "bytes": 20650,
+              "sha256": "ccb4429b44481a8275cf1de97b2c5b9ec211976ddbf4c1d59238cc68cafa9bc7",
+              "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/476d0f471be487a9f5af27822d0e2f1e2f46189c"
+            }
+          ]
+        }
+      }
+    ],
+    "attribution_required": false,
+    "notice": "Tipping bulk trailer — 3D Assets (publisher-reported AI-assisted original). CC0 1.0 Universal: https://creativecommons.org/publicdomain/zero/1.0/\nSource: https://3dassets.dev/assets/long-haul-trucking-and-truck-stop-tipper-trailer-a7edaef9\nOriginal binary: https://cdn.3dassets.dev/assets/13961/v1/model.glb\nSHA-256: 575cbfdded67a9fc52ad7b557bcdb1cdb03f32de7a900d7ad520a886c45b37bc\nAttribution optional. No external resources or image/texture entries; source poster checked for obvious third-party branding. No legal guarantee beyond available evidence.\n",
+    "license_name": "CC0-1.0",
+    "license_verification_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_eligibility_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_production_selectable": false,
+    "license_evidence_path": "../Commercial_License_Register/license_policy_evidence/v51_source_review.jsonl#V44-3DASSETS-13961",
+    "license_evidence_sha256": "9d014cbae03f94bf00dc656a29be1949d2dc40e7ece8f599ed70b32ed71d5bef",
+    "dependency_evidence_ref": "license_policy_evidence/v51_dependency_review.jsonl#V44-3DASSETS-13961",
+    "dependency_evidence_sha256": "a2643cf5d09ad4b39d63bc547b8540b0d839f2c900c28c91a902f4f8fcc3e7e2"
+  },
+  "V44-3DASSETS-15107": {
+    "repository": "muse-3d-vehicles-machinery",
+    "revision": "2c6e716371b8c8f4b081fbd417a3713a692c56b9",
+    "original_sha256": "974f49594cc77b53e976feb2bafed074098ef0d35df0f67e2786d3b579e76397",
+    "primary_path": "Assets/International/V51-114/V44-3DASSETS-15107/road-car-showroom-lineup-convertible-57279d6b.glb",
+    "record": {
+      "path": "records/vehicles-machinery/part-003.jsonl",
+      "line": 95
+    },
+    "manifest_ref": "Master_Control/MASTER_MANIFEST.json#V44-3DASSETS-15107",
+    "files": [
+      {
+        "path": "Assets/International/V51-114/V44-3DASSETS-15107/road-car-showroom-lineup-convertible-57279d6b.glb",
+        "bytes": 332508,
+        "sha256": "974f49594cc77b53e976feb2bafed074098ef0d35df0f67e2786d3b579e76397",
+        "package": {
+          "path": "Delivery/V32/V44-3DASSETS-15107.glb.gz",
+          "format": "gzip-multipart-v1",
+          "sha256": "e029ac78267d79020ab8f9007955518ef801baa0410b6fc6b759b968ce0863a0",
+          "bytes": 56348,
+          "parts": [
+            {
+              "path": "Delivery/V32/V44-3DASSETS-15107.glb.gz.part000",
+              "git_blob": "e62a9b674f8688bbb6e8d89e5a37989acd7666a7",
+              "bytes": 56348,
+              "sha256": "e029ac78267d79020ab8f9007955518ef801baa0410b6fc6b759b968ce0863a0",
+              "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/e62a9b674f8688bbb6e8d89e5a37989acd7666a7"
+            }
+          ]
+        }
+      }
+    ],
+    "attribution_required": false,
+    "notice": "Four-seat convertible top down — 3D Assets (publisher-reported AI-assisted original). CC0 1.0 Universal: https://creativecommons.org/publicdomain/zero/1.0/\nSource: https://3dassets.dev/assets/road-car-showroom-lineup-convertible-57279d6b\nOriginal binary: https://cdn.3dassets.dev/assets/15107/v1/model.glb\nSHA-256: 974f49594cc77b53e976feb2bafed074098ef0d35df0f67e2786d3b579e76397\nAttribution optional. No external resources or image/texture entries; source poster checked for obvious third-party branding. No legal guarantee beyond available evidence.\n",
+    "license_name": "CC0-1.0",
+    "license_verification_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_eligibility_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_production_selectable": false,
+    "license_evidence_path": "../Commercial_License_Register/license_policy_evidence/v51_source_review.jsonl#V44-3DASSETS-15107",
+    "license_evidence_sha256": "0e8d75d3bcd6e5af7faf3b14b4a30b260142a065ab7744b4f3298de9a390c8e8",
+    "dependency_evidence_ref": "license_policy_evidence/v51_dependency_review.jsonl#V44-3DASSETS-15107",
+    "dependency_evidence_sha256": "5c714d542a2ceac271fa3899f67443979aae4bc53788fca83e23d0dc37d0648a"
+  },
+  "V44-3DASSETS-15114": {
+    "repository": "muse-3d-vehicles-machinery",
+    "revision": "2c6e716371b8c8f4b081fbd417a3713a692c56b9",
+    "original_sha256": "94279af57d6f48a87476972d3a639b33c92894ab3197570dce26b97325363f8f",
+    "primary_path": "Assets/International/V51-114/V44-3DASSETS-15114/road-car-showroom-lineup-minivan-09f03bca.glb",
+    "record": {
+      "path": "records/vehicles-machinery/part-003.jsonl",
+      "line": 96
+    },
+    "manifest_ref": "Master_Control/MASTER_MANIFEST.json#V44-3DASSETS-15114",
+    "files": [
+      {
+        "path": "Assets/International/V51-114/V44-3DASSETS-15114/road-car-showroom-lineup-minivan-09f03bca.glb",
+        "bytes": 259628,
+        "sha256": "94279af57d6f48a87476972d3a639b33c92894ab3197570dce26b97325363f8f",
+        "package": {
+          "path": "Delivery/V32/V44-3DASSETS-15114.glb.gz",
+          "format": "gzip-multipart-v1",
+          "sha256": "06c369a0135c487731949ee488f76e1d668186df8ee98963cffad5e989b87c49",
+          "bytes": 44551,
+          "parts": [
+            {
+              "path": "Delivery/V32/V44-3DASSETS-15114.glb.gz.part000",
+              "git_blob": "08d8ede8f628b460505d72508a7a179d126e9828",
+              "bytes": 44551,
+              "sha256": "06c369a0135c487731949ee488f76e1d668186df8ee98963cffad5e989b87c49",
+              "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/08d8ede8f628b460505d72508a7a179d126e9828"
+            }
+          ]
+        }
+      }
+    ],
+    "attribution_required": false,
+    "notice": "Seven-seat minivan — 3D Assets (publisher-reported AI-assisted original). CC0 1.0 Universal: https://creativecommons.org/publicdomain/zero/1.0/\nSource: https://3dassets.dev/assets/road-car-showroom-lineup-minivan-09f03bca\nOriginal binary: https://cdn.3dassets.dev/assets/15114/v1/model.glb\nSHA-256: 94279af57d6f48a87476972d3a639b33c92894ab3197570dce26b97325363f8f\nAttribution optional. No external resources or image/texture entries; source poster checked for obvious third-party branding. No legal guarantee beyond available evidence.\n",
+    "license_name": "CC0-1.0",
+    "license_verification_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_eligibility_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_production_selectable": false,
+    "license_evidence_path": "../Commercial_License_Register/license_policy_evidence/v51_source_review.jsonl#V44-3DASSETS-15114",
+    "license_evidence_sha256": "5cc3a08c79943158578476667768e12742fc0f05104ea45269720a69aac02788",
+    "dependency_evidence_ref": "license_policy_evidence/v51_dependency_review.jsonl#V44-3DASSETS-15114",
+    "dependency_evidence_sha256": "737445716f622346d765dbf62da5a8e0c1e9821fbed168b224d37d6bfffd5ffb"
+  },
+  "V44-3DASSETS-15121": {
+    "repository": "muse-3d-vehicles-machinery",
+    "revision": "2c6e716371b8c8f4b081fbd417a3713a692c56b9",
+    "original_sha256": "ce5c074484acfc73aef584b7690f354713dc8f53e5679adef7d32bd4858898f9",
+    "primary_path": "Assets/International/V51-114/V44-3DASSETS-15121/road-car-showroom-lineup-classic-1950s-pickup-d31e49d8.glb",
+    "record": {
+      "path": "records/vehicles-machinery/part-003.jsonl",
+      "line": 97
+    },
+    "manifest_ref": "Master_Control/MASTER_MANIFEST.json#V44-3DASSETS-15121",
+    "files": [
+      {
+        "path": "Assets/International/V51-114/V44-3DASSETS-15121/road-car-showroom-lineup-classic-1950s-pickup-d31e49d8.glb",
+        "bytes": 322492,
+        "sha256": "ce5c074484acfc73aef584b7690f354713dc8f53e5679adef7d32bd4858898f9",
+        "package": {
+          "path": "Delivery/V32/V44-3DASSETS-15121.glb.gz",
+          "format": "gzip-multipart-v1",
+          "sha256": "163c1faf8e4a3745dc2cefa02b2fb4b3a5d09e31852ce614a2fb41cb49d3b788",
+          "bytes": 54753,
+          "parts": [
+            {
+              "path": "Delivery/V32/V44-3DASSETS-15121.glb.gz.part000",
+              "git_blob": "b978ce89963fbc72a6cd2c3635036ac2162e1cc8",
+              "bytes": 54753,
+              "sha256": "163c1faf8e4a3745dc2cefa02b2fb4b3a5d09e31852ce614a2fb41cb49d3b788",
+              "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/b978ce89963fbc72a6cd2c3635036ac2162e1cc8"
+            }
+          ]
+        }
+      }
+    ],
+    "attribution_required": false,
+    "notice": "1950s stepside pickup — 3D Assets (publisher-reported AI-assisted original). CC0 1.0 Universal: https://creativecommons.org/publicdomain/zero/1.0/\nSource: https://3dassets.dev/assets/road-car-showroom-lineup-classic-1950s-pickup-d31e49d8\nOriginal binary: https://cdn.3dassets.dev/assets/15121/v1/model.glb\nSHA-256: ce5c074484acfc73aef584b7690f354713dc8f53e5679adef7d32bd4858898f9\nAttribution optional. No external resources or image/texture entries; source poster checked for obvious third-party branding. No legal guarantee beyond available evidence.\n",
+    "license_name": "CC0-1.0",
+    "license_verification_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_eligibility_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_production_selectable": false,
+    "license_evidence_path": "../Commercial_License_Register/license_policy_evidence/v51_source_review.jsonl#V44-3DASSETS-15121",
+    "license_evidence_sha256": "8212bf3a01db6d0e888234e87b8c4ad7e7b172f24d635093f0b1f804b5f623d0",
+    "dependency_evidence_ref": "license_policy_evidence/v51_dependency_review.jsonl#V44-3DASSETS-15121",
+    "dependency_evidence_sha256": "3618b687cadad3490d5edca6831340648c4c0d176bb517fd994bc4c49b77f6dc"
+  },
+  "V44-3DASSETS-16899": {
+    "repository": "muse-3d-vehicles-machinery",
+    "revision": "2c6e716371b8c8f4b081fbd417a3713a692c56b9",
+    "original_sha256": "e22bd38222084ce19fc1ac1a1951214a74b7cfccac577da6a419dca01ce391c2",
+    "primary_path": "Assets/International/V51-114/V44-3DASSETS-16899/stock-car-oval-speedway-winged-sprint-car-940c0061.glb",
+    "record": {
+      "path": "records/vehicles-machinery/part-003.jsonl",
+      "line": 98
+    },
+    "manifest_ref": "Master_Control/MASTER_MANIFEST.json#V44-3DASSETS-16899",
+    "files": [
+      {
+        "path": "Assets/International/V51-114/V44-3DASSETS-16899/stock-car-oval-speedway-winged-sprint-car-940c0061.glb",
+        "bytes": 314924,
+        "sha256": "e22bd38222084ce19fc1ac1a1951214a74b7cfccac577da6a419dca01ce391c2",
+        "package": {
+          "path": "Delivery/V32/V44-3DASSETS-16899.glb.gz",
+          "format": "gzip-multipart-v1",
+          "sha256": "7dfc4f884d09524a745294c7e0713e82643b2b4b6a035171a94c1b19f902529a",
+          "bytes": 58691,
+          "parts": [
+            {
+              "path": "Delivery/V32/V44-3DASSETS-16899.glb.gz.part000",
+              "git_blob": "a80e2ccaf96c23bcde83d96d0ce937a0e6a34046",
+              "bytes": 58691,
+              "sha256": "7dfc4f884d09524a745294c7e0713e82643b2b4b6a035171a94c1b19f902529a",
+              "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/a80e2ccaf96c23bcde83d96d0ce937a0e6a34046"
+            }
+          ]
+        }
+      }
+    ],
+    "attribution_required": false,
+    "notice": "Winged sprint car — 3D Assets (publisher-reported AI-assisted original). CC0 1.0 Universal: https://creativecommons.org/publicdomain/zero/1.0/\nSource: https://3dassets.dev/assets/stock-car-oval-speedway-winged-sprint-car-940c0061\nOriginal binary: https://cdn.3dassets.dev/assets/16899/v1/model.glb\nSHA-256: e22bd38222084ce19fc1ac1a1951214a74b7cfccac577da6a419dca01ce391c2\nAttribution optional. No external resources or image/texture entries; source poster checked for obvious third-party branding. No legal guarantee beyond available evidence.\n",
+    "license_name": "CC0-1.0",
+    "license_verification_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_eligibility_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_production_selectable": false,
+    "license_evidence_path": "../Commercial_License_Register/license_policy_evidence/v51_source_review.jsonl#V44-3DASSETS-16899",
+    "license_evidence_sha256": "6cf8a40ecbdae3def44efee292ef429f0bcccaa40783b18e3afefc5e86f1975d",
+    "dependency_evidence_ref": "license_policy_evidence/v51_dependency_review.jsonl#V44-3DASSETS-16899",
+    "dependency_evidence_sha256": "18890e9c4de7df37bfe668cc199e9e590492a02b886fa6b5c77123b337998f15"
+  },
+  "V44-3DASSETS-16952": {
+    "repository": "muse-3d-vehicles-machinery",
+    "revision": "2c6e716371b8c8f4b081fbd417a3713a692c56b9",
+    "original_sha256": "a8989ad96cf4d4641797cc6424000f285528c802a554b7c64dc70be643c74b5f",
+    "primary_path": "Assets/International/V51-114/V44-3DASSETS-16952/stock-car-oval-speedway-water-truck-6b3fb107.glb",
+    "record": {
+      "path": "records/vehicles-machinery/part-003.jsonl",
+      "line": 99
+    },
+    "manifest_ref": "Master_Control/MASTER_MANIFEST.json#V44-3DASSETS-16952",
+    "files": [
+      {
+        "path": "Assets/International/V51-114/V44-3DASSETS-16952/stock-car-oval-speedway-water-truck-6b3fb107.glb",
+        "bytes": 138832,
+        "sha256": "a8989ad96cf4d4641797cc6424000f285528c802a554b7c64dc70be643c74b5f",
+        "package": {
+          "path": "Delivery/V32/V44-3DASSETS-16952.glb.gz",
+          "format": "gzip-multipart-v1",
+          "sha256": "84456af462eb75575432eb0fe49b4df4ab5f87fea434d8db6bff8ad9a791f76b",
+          "bytes": 25104,
+          "parts": [
+            {
+              "path": "Delivery/V32/V44-3DASSETS-16952.glb.gz.part000",
+              "git_blob": "2b3044a45be87ecedf302ee3429958a5aa30d88c",
+              "bytes": 25104,
+              "sha256": "84456af462eb75575432eb0fe49b4df4ab5f87fea434d8db6bff8ad9a791f76b",
+              "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/2b3044a45be87ecedf302ee3429958a5aa30d88c"
+            }
+          ]
+        }
+      }
+    ],
+    "attribution_required": false,
+    "notice": "Dirt track watering truck — 3D Assets (publisher-reported AI-assisted original). CC0 1.0 Universal: https://creativecommons.org/publicdomain/zero/1.0/\nSource: https://3dassets.dev/assets/stock-car-oval-speedway-water-truck-6b3fb107\nOriginal binary: https://cdn.3dassets.dev/assets/16952/v1/model.glb\nSHA-256: a8989ad96cf4d4641797cc6424000f285528c802a554b7c64dc70be643c74b5f\nAttribution optional. No external resources or image/texture entries; source poster checked for obvious third-party branding. No legal guarantee beyond available evidence.\n",
+    "license_name": "CC0-1.0",
+    "license_verification_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_eligibility_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_production_selectable": false,
+    "license_evidence_path": "../Commercial_License_Register/license_policy_evidence/v51_source_review.jsonl#V44-3DASSETS-16952",
+    "license_evidence_sha256": "84047585bd0b6d394d60553865e06e5f472a082a5debd0bca655cbe6f27195ae",
+    "dependency_evidence_ref": "license_policy_evidence/v51_dependency_review.jsonl#V44-3DASSETS-16952",
+    "dependency_evidence_sha256": "3bf005fa953c88d2e06e94bd935df291ebd816486fb5683f1eadcb7d72ff0ce3"
+  },
+  "V44-3DASSETS-16953": {
+    "repository": "muse-3d-vehicles-machinery",
+    "revision": "2c6e716371b8c8f4b081fbd417a3713a692c56b9",
+    "original_sha256": "e35b2bc2c6912153aa3c42a78df8b63da57e1fb7a784cc9f27fecc5e7b4be609",
+    "primary_path": "Assets/International/V51-114/V44-3DASSETS-16953/stock-car-oval-speedway-track-packer-4a811710.glb",
+    "record": {
+      "path": "records/vehicles-machinery/part-003.jsonl",
+      "line": 100
+    },
+    "manifest_ref": "Master_Control/MASTER_MANIFEST.json#V44-3DASSETS-16953",
+    "files": [
+      {
+        "path": "Assets/International/V51-114/V44-3DASSETS-16953/stock-car-oval-speedway-track-packer-4a811710.glb",
+        "bytes": 166528,
+        "sha256": "e35b2bc2c6912153aa3c42a78df8b63da57e1fb7a784cc9f27fecc5e7b4be609",
+        "package": {
+          "path": "Delivery/V32/V44-3DASSETS-16953.glb.gz",
+          "format": "gzip-multipart-v1",
+          "sha256": "3b00110aeae0811d1b23a8fb227734ba3fe0cd5fe88fe9c280e6e6db0daeb7bd",
+          "bytes": 31469,
+          "parts": [
+            {
+              "path": "Delivery/V32/V44-3DASSETS-16953.glb.gz.part000",
+              "git_blob": "37477b0ba2464cd5e814e9837bc58ae3c31a8cd1",
+              "bytes": 31469,
+              "sha256": "3b00110aeae0811d1b23a8fb227734ba3fe0cd5fe88fe9c280e6e6db0daeb7bd",
+              "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/37477b0ba2464cd5e814e9837bc58ae3c31a8cd1"
+            }
+          ]
+        }
+      }
+    ],
+    "attribution_required": false,
+    "notice": "Track-packing roller tractor — 3D Assets (publisher-reported AI-assisted original). CC0 1.0 Universal: https://creativecommons.org/publicdomain/zero/1.0/\nSource: https://3dassets.dev/assets/stock-car-oval-speedway-track-packer-4a811710\nOriginal binary: https://cdn.3dassets.dev/assets/16953/v1/model.glb\nSHA-256: e35b2bc2c6912153aa3c42a78df8b63da57e1fb7a784cc9f27fecc5e7b4be609\nAttribution optional. No external resources or image/texture entries; source poster checked for obvious third-party branding. No legal guarantee beyond available evidence.\n",
+    "license_name": "CC0-1.0",
+    "license_verification_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_eligibility_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_production_selectable": false,
+    "license_evidence_path": "../Commercial_License_Register/license_policy_evidence/v51_source_review.jsonl#V44-3DASSETS-16953",
+    "license_evidence_sha256": "de8c181abaa08619ac85ab36b4e6e874a35556c5bdb3351b74e4e85078a139e1",
+    "dependency_evidence_ref": "license_policy_evidence/v51_dependency_review.jsonl#V44-3DASSETS-16953",
+    "dependency_evidence_sha256": "63fe721eb868be45bdcee46ec4ac9c12c50d7a2fa652a8e49054f2c22313826b"
+  },
+  "V44-3DASSETS-19548": {
+    "repository": "muse-3d-vehicles-machinery",
+    "revision": "2c6e716371b8c8f4b081fbd417a3713a692c56b9",
+    "original_sha256": "4d148a4052d1014bdeaf3608d362335b72a4f4df865d4d26e8a670efe89bfaf2",
+    "primary_path": "Assets/International/V51-114/V44-3DASSETS-19548/harbor-and-tackle-fishing-canoe-ae7dd05c.glb",
+    "record": {
+      "path": "records/vehicles-machinery/part-003.jsonl",
+      "line": 101
+    },
+    "manifest_ref": "Master_Control/MASTER_MANIFEST.json#V44-3DASSETS-19548",
+    "files": [
+      {
+        "path": "Assets/International/V51-114/V44-3DASSETS-19548/harbor-and-tackle-fishing-canoe-ae7dd05c.glb",
+        "bytes": 79464,
+        "sha256": "4d148a4052d1014bdeaf3608d362335b72a4f4df865d4d26e8a670efe89bfaf2",
+        "package": {
+          "path": "Delivery/V32/V44-3DASSETS-19548.glb.gz",
+          "format": "gzip-multipart-v1",
+          "sha256": "c1211638505d719c721432186d47c1a645d2fa1944bf91a57471f787b3a709fc",
+          "bytes": 14010,
+          "parts": [
+            {
+              "path": "Delivery/V32/V44-3DASSETS-19548.glb.gz.part000",
+              "git_blob": "755767bf6a33b1fcae6715a17ada206b2f6342e9",
+              "bytes": 14010,
+              "sha256": "c1211638505d719c721432186d47c1a645d2fa1944bf91a57471f787b3a709fc",
+              "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/755767bf6a33b1fcae6715a17ada206b2f6342e9"
+            }
+          ]
+        }
+      }
+    ],
+    "attribution_required": false,
+    "notice": "Expedition Fishing Canoe — 3D Assets (publisher-reported AI-assisted original). CC0 1.0 Universal: https://creativecommons.org/publicdomain/zero/1.0/\nSource: https://3dassets.dev/assets/harbor-and-tackle-fishing-canoe-ae7dd05c\nOriginal binary: https://cdn.3dassets.dev/assets/19548/v1/model.glb\nSHA-256: 4d148a4052d1014bdeaf3608d362335b72a4f4df865d4d26e8a670efe89bfaf2\nAttribution optional. No external resources or image/texture entries; source poster checked for obvious third-party branding. No legal guarantee beyond available evidence.\n",
+    "license_name": "CC0-1.0",
+    "license_verification_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_eligibility_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_production_selectable": false,
+    "license_evidence_path": "../Commercial_License_Register/license_policy_evidence/v51_source_review.jsonl#V44-3DASSETS-19548",
+    "license_evidence_sha256": "f5439bbfa5bb63e79890e32e745d5e9b4341b5d0dd4ad5057654dc6fc2708e42",
+    "dependency_evidence_ref": "license_policy_evidence/v51_dependency_review.jsonl#V44-3DASSETS-19548",
+    "dependency_evidence_sha256": "adf56c9c447ad24d84375c90ab8957abc66c73453cfec636bf814bdd683d2ebc"
+  },
+  "V44-3DASSETS-22250": {
+    "repository": "muse-3d-vehicles-machinery",
+    "revision": "2c6e716371b8c8f4b081fbd417a3713a692c56b9",
+    "original_sha256": "f383a758ef4d0e4c4f075d5fa0b29a2e7deef7bf99e3addb0f4e06a80c612872",
+    "primary_path": "Assets/International/V51-114/V44-3DASSETS-22250/powerboat-racing-and-launch-ramp-offshore-catamaran-ra-77500cfc.glb",
+    "record": {
+      "path": "records/vehicles-machinery/part-003.jsonl",
+      "line": 102
+    },
+    "manifest_ref": "Master_Control/MASTER_MANIFEST.json#V44-3DASSETS-22250",
+    "files": [
+      {
+        "path": "Assets/International/V51-114/V44-3DASSETS-22250/powerboat-racing-and-launch-ramp-offshore-catamaran-ra-77500cfc.glb",
+        "bytes": 305312,
+        "sha256": "f383a758ef4d0e4c4f075d5fa0b29a2e7deef7bf99e3addb0f4e06a80c612872",
+        "package": {
+          "path": "Delivery/V32/V44-3DASSETS-22250.glb.gz",
+          "format": "gzip-multipart-v1",
+          "sha256": "17324250bf98c508d2af3c72bba76fa1e1401861fe993ade2cde6652a09e4928",
+          "bytes": 50299,
+          "parts": [
+            {
+              "path": "Delivery/V32/V44-3DASSETS-22250.glb.gz.part000",
+              "git_blob": "d14847bdd9b1efd5642d030979ede0184e404173",
+              "bytes": 50299,
+              "sha256": "17324250bf98c508d2af3c72bba76fa1e1401861fe993ade2cde6652a09e4928",
+              "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/d14847bdd9b1efd5642d030979ede0184e404173"
+            }
+          ]
+        }
+      }
+    ],
+    "attribution_required": false,
+    "notice": "Offshore catamaran racer — 3D Assets (publisher-reported AI-assisted original). CC0 1.0 Universal: https://creativecommons.org/publicdomain/zero/1.0/\nSource: https://3dassets.dev/assets/powerboat-racing-and-launch-ramp-offshore-catamaran-ra-77500cfc\nOriginal binary: https://cdn.3dassets.dev/assets/22250/v1/model.glb\nSHA-256: f383a758ef4d0e4c4f075d5fa0b29a2e7deef7bf99e3addb0f4e06a80c612872\nAttribution optional. No external resources or image/texture entries; source poster checked for obvious third-party branding. No legal guarantee beyond available evidence.\n",
+    "license_name": "CC0-1.0",
+    "license_verification_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_eligibility_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_production_selectable": false,
+    "license_evidence_path": "../Commercial_License_Register/license_policy_evidence/v51_source_review.jsonl#V44-3DASSETS-22250",
+    "license_evidence_sha256": "a1042597888af6b0cbdaacdf6c4b4a4ebf5cec62dc78c907065f6cad432880a3",
+    "dependency_evidence_ref": "license_policy_evidence/v51_dependency_review.jsonl#V44-3DASSETS-22250",
+    "dependency_evidence_sha256": "c6a35f7f9bd66207ecb5993a8447511c2c76f6538f4dafd4c641df5f13f1249d"
+  },
+  "V44-3DASSETS-22253": {
+    "repository": "muse-3d-vehicles-machinery",
+    "revision": "2c6e716371b8c8f4b081fbd417a3713a692c56b9",
+    "original_sha256": "c75060e0df40f7a0ba98d91ef4fd40f72f62c180fc4b4cac1b41146128459fd6",
+    "primary_path": "Assets/International/V51-114/V44-3DASSETS-22253/powerboat-racing-and-launch-ramp-jet-sprint-boat-62a9bcd7.glb",
+    "record": {
+      "path": "records/vehicles-machinery/part-003.jsonl",
+      "line": 103
+    },
+    "manifest_ref": "Master_Control/MASTER_MANIFEST.json#V44-3DASSETS-22253",
+    "files": [
+      {
+        "path": "Assets/International/V51-114/V44-3DASSETS-22253/powerboat-racing-and-launch-ramp-jet-sprint-boat-62a9bcd7.glb",
+        "bytes": 278608,
+        "sha256": "c75060e0df40f7a0ba98d91ef4fd40f72f62c180fc4b4cac1b41146128459fd6",
+        "package": {
+          "path": "Delivery/V32/V44-3DASSETS-22253.glb.gz",
+          "format": "gzip-multipart-v1",
+          "sha256": "1aaf325b7ac00b76900abb156b1b7863cc63ecf4982ec16739d72fb55419c284",
+          "bytes": 46434,
+          "parts": [
+            {
+              "path": "Delivery/V32/V44-3DASSETS-22253.glb.gz.part000",
+              "git_blob": "672391ef18723634eee952007f7130095a34fcea",
+              "bytes": 46434,
+              "sha256": "1aaf325b7ac00b76900abb156b1b7863cc63ecf4982ec16739d72fb55419c284",
+              "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/672391ef18723634eee952007f7130095a34fcea"
+            }
+          ]
+        }
+      }
+    ],
+    "attribution_required": false,
+    "notice": "Compact jet sprint boat — 3D Assets (publisher-reported AI-assisted original). CC0 1.0 Universal: https://creativecommons.org/publicdomain/zero/1.0/\nSource: https://3dassets.dev/assets/powerboat-racing-and-launch-ramp-jet-sprint-boat-62a9bcd7\nOriginal binary: https://cdn.3dassets.dev/assets/22253/v1/model.glb\nSHA-256: c75060e0df40f7a0ba98d91ef4fd40f72f62c180fc4b4cac1b41146128459fd6\nAttribution optional. No external resources or image/texture entries; source poster checked for obvious third-party branding. No legal guarantee beyond available evidence.\n",
+    "license_name": "CC0-1.0",
+    "license_verification_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_eligibility_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_production_selectable": false,
+    "license_evidence_path": "../Commercial_License_Register/license_policy_evidence/v51_source_review.jsonl#V44-3DASSETS-22253",
+    "license_evidence_sha256": "508f6d49ec4b46085ba45e4b57bc4d944ab091bd67248ad35a5c6be5fab523b0",
+    "dependency_evidence_ref": "license_policy_evidence/v51_dependency_review.jsonl#V44-3DASSETS-22253",
+    "dependency_evidence_sha256": "7b53f2dc068f6b9c8ba335693594c3877324e9feaa78c91a6886a85ca1e37962"
+  },
+  "V44-3DASSETS-22258": {
+    "repository": "muse-3d-vehicles-machinery",
+    "revision": "2c6e716371b8c8f4b081fbd417a3713a692c56b9",
+    "original_sha256": "5c5bc3b65b6bf61893838cfa1648f427130dc94ce1d7a6fce49ef6d7baf2b451",
+    "primary_path": "Assets/International/V51-114/V44-3DASSETS-22258/powerboat-racing-and-launch-ramp-stand-up-jet-ski-646a965f.glb",
+    "record": {
+      "path": "records/vehicles-machinery/part-003.jsonl",
+      "line": 104
+    },
+    "manifest_ref": "Master_Control/MASTER_MANIFEST.json#V44-3DASSETS-22258",
+    "files": [
+      {
+        "path": "Assets/International/V51-114/V44-3DASSETS-22258/powerboat-racing-and-launch-ramp-stand-up-jet-ski-646a965f.glb",
+        "bytes": 176192,
+        "sha256": "5c5bc3b65b6bf61893838cfa1648f427130dc94ce1d7a6fce49ef6d7baf2b451",
+        "package": {
+          "path": "Delivery/V32/V44-3DASSETS-22258.glb.gz",
+          "format": "gzip-multipart-v1",
+          "sha256": "1e9cd432925b544305c05df15542a4f1b1bd43545b89ec213c46305485d1527f",
+          "bytes": 29858,
+          "parts": [
+            {
+              "path": "Delivery/V32/V44-3DASSETS-22258.glb.gz.part000",
+              "git_blob": "54b4aa5023764d853280c7d368d5a40850a004a1",
+              "bytes": 29858,
+              "sha256": "1e9cd432925b544305c05df15542a4f1b1bd43545b89ec213c46305485d1527f",
+              "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/54b4aa5023764d853280c7d368d5a40850a004a1"
+            }
+          ]
+        }
+      }
+    ],
+    "attribution_required": false,
+    "notice": "Stand-up personal watercraft — 3D Assets (publisher-reported AI-assisted original). CC0 1.0 Universal: https://creativecommons.org/publicdomain/zero/1.0/\nSource: https://3dassets.dev/assets/powerboat-racing-and-launch-ramp-stand-up-jet-ski-646a965f\nOriginal binary: https://cdn.3dassets.dev/assets/22258/v1/model.glb\nSHA-256: 5c5bc3b65b6bf61893838cfa1648f427130dc94ce1d7a6fce49ef6d7baf2b451\nAttribution optional. No external resources or image/texture entries; source poster checked for obvious third-party branding. No legal guarantee beyond available evidence.\n",
+    "license_name": "CC0-1.0",
+    "license_verification_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_eligibility_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_production_selectable": false,
+    "license_evidence_path": "../Commercial_License_Register/license_policy_evidence/v51_source_review.jsonl#V44-3DASSETS-22258",
+    "license_evidence_sha256": "3f8fa60cd82f4243c415a6b23a8355114f198df7dd479e6311f47aa0fafd751f",
+    "dependency_evidence_ref": "license_policy_evidence/v51_dependency_review.jsonl#V44-3DASSETS-22258",
+    "dependency_evidence_sha256": "ca81904fc6d83f6c4552f00bf05543c9f680c420ca9e9f02e7fd11a1cc326b68"
+  },
+  "V44-3DASSETS-22259": {
+    "repository": "muse-3d-vehicles-machinery",
+    "revision": "2c6e716371b8c8f4b081fbd417a3713a692c56b9",
+    "original_sha256": "1620feeae242b563b62a135daaa14b8e84b964be4a9bd076f34a2145d91331c1",
+    "primary_path": "Assets/International/V51-114/V44-3DASSETS-22259/powerboat-racing-and-launch-ramp-pontoon-boat-ee3ff401.glb",
+    "record": {
+      "path": "records/vehicles-machinery/part-003.jsonl",
+      "line": 105
+    },
+    "manifest_ref": "Master_Control/MASTER_MANIFEST.json#V44-3DASSETS-22259",
+    "files": [
+      {
+        "path": "Assets/International/V51-114/V44-3DASSETS-22259/powerboat-racing-and-launch-ramp-pontoon-boat-ee3ff401.glb",
+        "bytes": 422312,
+        "sha256": "1620feeae242b563b62a135daaa14b8e84b964be4a9bd076f34a2145d91331c1",
+        "package": {
+          "path": "Delivery/V32/V44-3DASSETS-22259.glb.gz",
+          "format": "gzip-multipart-v1",
+          "sha256": "4381a86c44d3f7311bb889c4ce804be0037f5abf30094cb138ac00efd230712b",
+          "bytes": 65223,
+          "parts": [
+            {
+              "path": "Delivery/V32/V44-3DASSETS-22259.glb.gz.part000",
+              "git_blob": "4492d621e96bfea4172cef3f54d37fbaf4851780",
+              "bytes": 65223,
+              "sha256": "4381a86c44d3f7311bb889c4ce804be0037f5abf30094cb138ac00efd230712b",
+              "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/4492d621e96bfea4172cef3f54d37fbaf4851780"
+            }
+          ]
+        }
+      }
+    ],
+    "attribution_required": false,
+    "notice": "Twin-pontoon leisure boat — 3D Assets (publisher-reported AI-assisted original). CC0 1.0 Universal: https://creativecommons.org/publicdomain/zero/1.0/\nSource: https://3dassets.dev/assets/powerboat-racing-and-launch-ramp-pontoon-boat-ee3ff401\nOriginal binary: https://cdn.3dassets.dev/assets/22259/v1/model.glb\nSHA-256: 1620feeae242b563b62a135daaa14b8e84b964be4a9bd076f34a2145d91331c1\nAttribution optional. No external resources or image/texture entries; source poster checked for obvious third-party branding. No legal guarantee beyond available evidence.\n",
+    "license_name": "CC0-1.0",
+    "license_verification_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_eligibility_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_production_selectable": false,
+    "license_evidence_path": "../Commercial_License_Register/license_policy_evidence/v51_source_review.jsonl#V44-3DASSETS-22259",
+    "license_evidence_sha256": "b6b9b55e22db3ce349a94d6aed8fb1e0c1e1cf1e04975c3ae9270b7500aed41a",
+    "dependency_evidence_ref": "license_policy_evidence/v51_dependency_review.jsonl#V44-3DASSETS-22259",
+    "dependency_evidence_sha256": "4a3f7d38b0a56d91986dae5f4b9eb6aa3b22f687cd1c7764625a411ddcd83d61"
+  },
+  "V44-3DASSETS-23837": {
+    "repository": "muse-3d-vehicles-machinery",
+    "revision": "2c6e716371b8c8f4b081fbd417a3713a692c56b9",
+    "original_sha256": "161664d5611257a56e22aae688bf49b306c372561cde956a011a16dd79331ec6",
+    "primary_path": "Assets/International/V51-114/V44-3DASSETS-23837/equestrian-yard-and-stables-horse-trailer-ca9775e4.glb",
+    "record": {
+      "path": "records/vehicles-machinery/part-003.jsonl",
+      "line": 106
+    },
+    "manifest_ref": "Master_Control/MASTER_MANIFEST.json#V44-3DASSETS-23837",
+    "files": [
+      {
+        "path": "Assets/International/V51-114/V44-3DASSETS-23837/equestrian-yard-and-stables-horse-trailer-ca9775e4.glb",
+        "bytes": 29240,
+        "sha256": "161664d5611257a56e22aae688bf49b306c372561cde956a011a16dd79331ec6",
+        "package": {
+          "path": "Delivery/V32/V44-3DASSETS-23837.glb.gz",
+          "format": "gzip-multipart-v1",
+          "sha256": "addec237473a7bd8936d8ce6e16d5a0b40915069858d38627489c6dec232f1d7",
+          "bytes": 5258,
+          "parts": [
+            {
+              "path": "Delivery/V32/V44-3DASSETS-23837.glb.gz.part000",
+              "git_blob": "d95e0ec48b2dee8bc8eb6c79751b29cea1ba659f",
+              "bytes": 5258,
+              "sha256": "addec237473a7bd8936d8ce6e16d5a0b40915069858d38627489c6dec232f1d7",
+              "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/d95e0ec48b2dee8bc8eb6c79751b29cea1ba659f"
+            }
+          ]
+        }
+      }
+    ],
+    "attribution_required": false,
+    "notice": "Horse Trailer — 3D Assets (publisher-reported AI-assisted original). CC0 1.0 Universal: https://creativecommons.org/publicdomain/zero/1.0/\nSource: https://3dassets.dev/assets/equestrian-yard-and-stables-horse-trailer-ca9775e4\nOriginal binary: https://cdn.3dassets.dev/assets/23837/v1/model.glb\nSHA-256: 161664d5611257a56e22aae688bf49b306c372561cde956a011a16dd79331ec6\nAttribution optional. No external resources or image/texture entries; source poster checked for obvious third-party branding. No legal guarantee beyond available evidence.\n",
+    "license_name": "CC0-1.0",
+    "license_verification_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_eligibility_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_production_selectable": false,
+    "license_evidence_path": "../Commercial_License_Register/license_policy_evidence/v51_source_review.jsonl#V44-3DASSETS-23837",
+    "license_evidence_sha256": "cea195ef0498a834c00552657cdfc480a9a53cfe0ef087b7741499a49f9e122a",
+    "dependency_evidence_ref": "license_policy_evidence/v51_dependency_review.jsonl#V44-3DASSETS-23837",
+    "dependency_evidence_sha256": "a7ed00c0dfdb68c2028e014947a464a28d3719f4507752675f9435a45e86e46b"
+  },
+  "V44-3DASSETS-23845": {
+    "repository": "muse-3d-vehicles-machinery",
+    "revision": "2c6e716371b8c8f4b081fbd417a3713a692c56b9",
+    "original_sha256": "c98c6d1c57950ecb9c6dde79055d9227a116d7b7bdc9ba8e65be4549855e1643",
+    "primary_path": "Assets/International/V51-114/V44-3DASSETS-23845/equestrian-yard-and-stables-muck-trailer-3f19fea7.glb",
+    "record": {
+      "path": "records/vehicles-machinery/part-003.jsonl",
+      "line": 107
+    },
+    "manifest_ref": "Master_Control/MASTER_MANIFEST.json#V44-3DASSETS-23845",
+    "files": [
+      {
+        "path": "Assets/International/V51-114/V44-3DASSETS-23845/equestrian-yard-and-stables-muck-trailer-3f19fea7.glb",
+        "bytes": 16232,
+        "sha256": "c98c6d1c57950ecb9c6dde79055d9227a116d7b7bdc9ba8e65be4549855e1643",
+        "package": {
+          "path": "Delivery/V32/V44-3DASSETS-23845.glb.gz",
+          "format": "gzip-multipart-v1",
+          "sha256": "263d0a3b48da02cf08d92e0748942bd85776686275afc62ef6220b8ce4d1be67",
+          "bytes": 3178,
+          "parts": [
+            {
+              "path": "Delivery/V32/V44-3DASSETS-23845.glb.gz.part000",
+              "git_blob": "d2a67d364f58291c46b9ffc15ad6e3556968320e",
+              "bytes": 3178,
+              "sha256": "263d0a3b48da02cf08d92e0748942bd85776686275afc62ef6220b8ce4d1be67",
+              "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/d2a67d364f58291c46b9ffc15ad6e3556968320e"
+            }
+          ]
+        }
+      }
+    ],
+    "attribution_required": false,
+    "notice": "Muck Trailer — 3D Assets (publisher-reported AI-assisted original). CC0 1.0 Universal: https://creativecommons.org/publicdomain/zero/1.0/\nSource: https://3dassets.dev/assets/equestrian-yard-and-stables-muck-trailer-3f19fea7\nOriginal binary: https://cdn.3dassets.dev/assets/23845/v1/model.glb\nSHA-256: c98c6d1c57950ecb9c6dde79055d9227a116d7b7bdc9ba8e65be4549855e1643\nAttribution optional. No external resources or image/texture entries; source poster checked for obvious third-party branding. No legal guarantee beyond available evidence.\n",
+    "license_name": "CC0-1.0",
+    "license_verification_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_eligibility_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_production_selectable": false,
+    "license_evidence_path": "../Commercial_License_Register/license_policy_evidence/v51_source_review.jsonl#V44-3DASSETS-23845",
+    "license_evidence_sha256": "e00ebb571917687cc3f69ae3a2a42cc884f0c397d637fd5bc0994b43011093f5",
+    "dependency_evidence_ref": "license_policy_evidence/v51_dependency_review.jsonl#V44-3DASSETS-23845",
+    "dependency_evidence_sha256": "ef603e379a676c09aa90cefdc1f87dc32978daa5a2f9ce222dbf61aeacfb597e"
+  },
+  "V44-3DASSETS-26004": {
+    "repository": "muse-3d-vehicles-machinery",
+    "revision": "2c6e716371b8c8f4b081fbd417a3713a692c56b9",
+    "original_sha256": "b8be06dccb4d3fcd88e2354cc6822d8454c9a7407c9836176758865ce8c0bac6",
+    "primary_path": "Assets/International/V51-114/V44-3DASSETS-26004/ski-resort-and-snow-park-snow-groomer-bdd05f24.glb",
+    "record": {
+      "path": "records/vehicles-machinery/part-003.jsonl",
+      "line": 108
+    },
+    "manifest_ref": "Master_Control/MASTER_MANIFEST.json#V44-3DASSETS-26004",
+    "files": [
+      {
+        "path": "Assets/International/V51-114/V44-3DASSETS-26004/ski-resort-and-snow-park-snow-groomer-bdd05f24.glb",
+        "bytes": 44348,
+        "sha256": "b8be06dccb4d3fcd88e2354cc6822d8454c9a7407c9836176758865ce8c0bac6",
+        "package": {
+          "path": "Delivery/V32/V44-3DASSETS-26004.glb.gz",
+          "format": "gzip-multipart-v1",
+          "sha256": "6ac346fcc8f0153da973fcbaa7515004b547da85fa634e2720ca0780b6b0630c",
+          "bytes": 7480,
+          "parts": [
+            {
+              "path": "Delivery/V32/V44-3DASSETS-26004.glb.gz.part000",
+              "git_blob": "cc8b9f1ec70519375fac56e8a582024bded7c17a",
+              "bytes": 7480,
+              "sha256": "6ac346fcc8f0153da973fcbaa7515004b547da85fa634e2720ca0780b6b0630c",
+              "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/cc8b9f1ec70519375fac56e8a582024bded7c17a"
+            }
+          ]
+        }
+      }
+    ],
+    "attribution_required": false,
+    "notice": "Snow Groomer — 3D Assets (publisher-reported AI-assisted original). CC0 1.0 Universal: https://creativecommons.org/publicdomain/zero/1.0/\nSource: https://3dassets.dev/assets/ski-resort-and-snow-park-snow-groomer-bdd05f24\nOriginal binary: https://cdn.3dassets.dev/assets/26004/v1/model.glb\nSHA-256: b8be06dccb4d3fcd88e2354cc6822d8454c9a7407c9836176758865ce8c0bac6\nAttribution optional. No external resources or image/texture entries; source poster checked for obvious third-party branding. No legal guarantee beyond available evidence.\n",
+    "license_name": "CC0-1.0",
+    "license_verification_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_eligibility_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_production_selectable": false,
+    "license_evidence_path": "../Commercial_License_Register/license_policy_evidence/v51_source_review.jsonl#V44-3DASSETS-26004",
+    "license_evidence_sha256": "f272c7cc12130515331b378863e870fefce7cfa790de9b11be33edc76074be51",
+    "dependency_evidence_ref": "license_policy_evidence/v51_dependency_review.jsonl#V44-3DASSETS-26004",
+    "dependency_evidence_sha256": "33461c300fca95c08e21bee596eae9a8d5e08bbb6581c16ab196eb0a70214d49"
+  },
+  "V44-3DASSETS-26005": {
+    "repository": "muse-3d-vehicles-machinery",
+    "revision": "2c6e716371b8c8f4b081fbd417a3713a692c56b9",
+    "original_sha256": "b70e2195f48ecc7482bdfd714c14fde8915e89f2747410a414f6fa6f8054484b",
+    "primary_path": "Assets/International/V51-114/V44-3DASSETS-26005/ski-resort-and-snow-park-snowmobile-05331b3f.glb",
+    "record": {
+      "path": "records/vehicles-machinery/part-003.jsonl",
+      "line": 109
+    },
+    "manifest_ref": "Master_Control/MASTER_MANIFEST.json#V44-3DASSETS-26005",
+    "files": [
+      {
+        "path": "Assets/International/V51-114/V44-3DASSETS-26005/ski-resort-and-snow-park-snowmobile-05331b3f.glb",
+        "bytes": 19836,
+        "sha256": "b70e2195f48ecc7482bdfd714c14fde8915e89f2747410a414f6fa6f8054484b",
+        "package": {
+          "path": "Delivery/V32/V44-3DASSETS-26005.glb.gz",
+          "format": "gzip-multipart-v1",
+          "sha256": "23e1da6bd07fa339c6ec816a7dae0a9bb1ad76eadef5ec4fa4178ddf9ebd5c7f",
+          "bytes": 3982,
+          "parts": [
+            {
+              "path": "Delivery/V32/V44-3DASSETS-26005.glb.gz.part000",
+              "git_blob": "81826be5d8a401e399a5b4199f7bee078f6149b1",
+              "bytes": 3982,
+              "sha256": "23e1da6bd07fa339c6ec816a7dae0a9bb1ad76eadef5ec4fa4178ddf9ebd5c7f",
+              "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/81826be5d8a401e399a5b4199f7bee078f6149b1"
+            }
+          ]
+        }
+      }
+    ],
+    "attribution_required": false,
+    "notice": "Snowmobile — 3D Assets (publisher-reported AI-assisted original). CC0 1.0 Universal: https://creativecommons.org/publicdomain/zero/1.0/\nSource: https://3dassets.dev/assets/ski-resort-and-snow-park-snowmobile-05331b3f\nOriginal binary: https://cdn.3dassets.dev/assets/26005/v1/model.glb\nSHA-256: b70e2195f48ecc7482bdfd714c14fde8915e89f2747410a414f6fa6f8054484b\nAttribution optional. No external resources or image/texture entries; source poster checked for obvious third-party branding. No legal guarantee beyond available evidence.\n",
+    "license_name": "CC0-1.0",
+    "license_verification_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_eligibility_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_production_selectable": false,
+    "license_evidence_path": "../Commercial_License_Register/license_policy_evidence/v51_source_review.jsonl#V44-3DASSETS-26005",
+    "license_evidence_sha256": "dc57b8ec05bf8d1815340b110e54b746f20a4491c1fe9a85c5b6c3897b464fae",
+    "dependency_evidence_ref": "license_policy_evidence/v51_dependency_review.jsonl#V44-3DASSETS-26005",
+    "dependency_evidence_sha256": "e7fcd6b091aee7d374415143f4a0d79b90c3e10ef6d547183fa0525fbcdf6267"
+  },
+  "V44-3DASSETS-26008": {
+    "repository": "muse-3d-vehicles-machinery",
+    "revision": "2c6e716371b8c8f4b081fbd417a3713a692c56b9",
+    "original_sha256": "df612c8b2249188212c0ae0edeb44a5795a32375f9e946b8e44916aa8200ac27",
+    "primary_path": "Assets/International/V51-114/V44-3DASSETS-26008/ski-resort-and-snow-park-tracked-quad-46bcfb83.glb",
+    "record": {
+      "path": "records/vehicles-machinery/part-003.jsonl",
+      "line": 110
+    },
+    "manifest_ref": "Master_Control/MASTER_MANIFEST.json#V44-3DASSETS-26008",
+    "files": [
+      {
+        "path": "Assets/International/V51-114/V44-3DASSETS-26008/ski-resort-and-snow-park-tracked-quad-46bcfb83.glb",
+        "bytes": 11112,
+        "sha256": "df612c8b2249188212c0ae0edeb44a5795a32375f9e946b8e44916aa8200ac27",
+        "package": {
+          "path": "Delivery/V32/V44-3DASSETS-26008.glb.gz",
+          "format": "gzip-multipart-v1",
+          "sha256": "e2ccba990fa92df589c5c02f9e97add213cf32c0ede5f323636cd38d6db9ab7a",
+          "bytes": 2361,
+          "parts": [
+            {
+              "path": "Delivery/V32/V44-3DASSETS-26008.glb.gz.part000",
+              "git_blob": "38f8f5f1fc1b4264c6c82e0377d6fa90846febd4",
+              "bytes": 2361,
+              "sha256": "e2ccba990fa92df589c5c02f9e97add213cf32c0ede5f323636cd38d6db9ab7a",
+              "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/38f8f5f1fc1b4264c6c82e0377d6fa90846febd4"
+            }
+          ]
+        }
+      }
+    ],
+    "attribution_required": false,
+    "notice": "Tracked Quad — 3D Assets (publisher-reported AI-assisted original). CC0 1.0 Universal: https://creativecommons.org/publicdomain/zero/1.0/\nSource: https://3dassets.dev/assets/ski-resort-and-snow-park-tracked-quad-46bcfb83\nOriginal binary: https://cdn.3dassets.dev/assets/26008/v1/model.glb\nSHA-256: df612c8b2249188212c0ae0edeb44a5795a32375f9e946b8e44916aa8200ac27\nAttribution optional. No external resources or image/texture entries; source poster checked for obvious third-party branding. No legal guarantee beyond available evidence.\n",
+    "license_name": "CC0-1.0",
+    "license_verification_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_eligibility_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_production_selectable": false,
+    "license_evidence_path": "../Commercial_License_Register/license_policy_evidence/v51_source_review.jsonl#V44-3DASSETS-26008",
+    "license_evidence_sha256": "930c5692cbe416a1bd34a9cf229046af90cc884f478422fcdb3d4e490d134f62",
+    "dependency_evidence_ref": "license_policy_evidence/v51_dependency_review.jsonl#V44-3DASSETS-26008",
+    "dependency_evidence_sha256": "c22716346b34d1cc8744515bba0fabcc5a580c4364ea5d60e2b3a17adf6f58db"
+  },
+  "V44-3DASSETS-26064": {
+    "repository": "muse-3d-vehicles-machinery",
+    "revision": "2c6e716371b8c8f4b081fbd417a3713a692c56b9",
+    "original_sha256": "f5b597f8204778ea30653f76da917c503c8e4d40a55f8e09ced5bede479b330c",
+    "primary_path": "Assets/International/V51-114/V44-3DASSETS-26064/airport-terminal-and-ground-operations-belt-loader-7a07005e.glb",
+    "record": {
+      "path": "records/vehicles-machinery/part-003.jsonl",
+      "line": 111
+    },
+    "manifest_ref": "Master_Control/MASTER_MANIFEST.json#V44-3DASSETS-26064",
+    "files": [
+      {
+        "path": "Assets/International/V51-114/V44-3DASSETS-26064/airport-terminal-and-ground-operations-belt-loader-7a07005e.glb",
+        "bytes": 78228,
+        "sha256": "f5b597f8204778ea30653f76da917c503c8e4d40a55f8e09ced5bede479b330c",
+        "package": {
+          "path": "Delivery/V32/V44-3DASSETS-26064.glb.gz",
+          "format": "gzip-multipart-v1",
+          "sha256": "dd55681f97bd0043ab9678d856873a3a4eb8141ddfb7e7be4409bfed3eb2f650",
+          "bytes": 13696,
+          "parts": [
+            {
+              "path": "Delivery/V32/V44-3DASSETS-26064.glb.gz.part000",
+              "git_blob": "440903602202281954698c56d124d53ddc4aa5ec",
+              "bytes": 13696,
+              "sha256": "dd55681f97bd0043ab9678d856873a3a4eb8141ddfb7e7be4409bfed3eb2f650",
+              "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/440903602202281954698c56d124d53ddc4aa5ec"
+            }
+          ]
+        }
+      }
+    ],
+    "attribution_required": false,
+    "notice": "Belt Loader — 3D Assets (publisher-reported AI-assisted original). CC0 1.0 Universal: https://creativecommons.org/publicdomain/zero/1.0/\nSource: https://3dassets.dev/assets/airport-terminal-and-ground-operations-belt-loader-7a07005e\nOriginal binary: https://cdn.3dassets.dev/assets/26064/v1/model.glb\nSHA-256: f5b597f8204778ea30653f76da917c503c8e4d40a55f8e09ced5bede479b330c\nAttribution optional. No external resources or image/texture entries; source poster checked for obvious third-party branding. No legal guarantee beyond available evidence.\n",
+    "license_name": "CC0-1.0",
+    "license_verification_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_eligibility_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_production_selectable": false,
+    "license_evidence_path": "../Commercial_License_Register/license_policy_evidence/v51_source_review.jsonl#V44-3DASSETS-26064",
+    "license_evidence_sha256": "c64a4e690dfac3bba720528b93c46a6ecbc2a384efd17fa39726cd8e60606fd0",
+    "dependency_evidence_ref": "license_policy_evidence/v51_dependency_review.jsonl#V44-3DASSETS-26064",
+    "dependency_evidence_sha256": "ad4530d63db3f7683f6ebdb5e5d3dd1b8507d1b67e4d32a141c61e26a83d13e3"
+  },
+  "V44-3DASSETS-26066": {
+    "repository": "muse-3d-vehicles-machinery",
+    "revision": "2c6e716371b8c8f4b081fbd417a3713a692c56b9",
+    "original_sha256": "6894a804364f0d54a25263075ce65f8a1c1367dec72e01b6f9a92bf15c7e617c",
+    "primary_path": "Assets/International/V51-114/V44-3DASSETS-26066/airport-terminal-and-ground-operations-catering-truck-5050d392.glb",
+    "record": {
+      "path": "records/vehicles-machinery/part-003.jsonl",
+      "line": 112
+    },
+    "manifest_ref": "Master_Control/MASTER_MANIFEST.json#V44-3DASSETS-26066",
+    "files": [
+      {
+        "path": "Assets/International/V51-114/V44-3DASSETS-26066/airport-terminal-and-ground-operations-catering-truck-5050d392.glb",
+        "bytes": 77036,
+        "sha256": "6894a804364f0d54a25263075ce65f8a1c1367dec72e01b6f9a92bf15c7e617c",
+        "package": {
+          "path": "Delivery/V32/V44-3DASSETS-26066.glb.gz",
+          "format": "gzip-multipart-v1",
+          "sha256": "6256b6e2b1b933904c7f5b89627b31332798fde75e9dea1224f33bae7f6a483b",
+          "bytes": 12897,
+          "parts": [
+            {
+              "path": "Delivery/V32/V44-3DASSETS-26066.glb.gz.part000",
+              "git_blob": "ef96d1b42152e19c871ff839de78389bc4590376",
+              "bytes": 12897,
+              "sha256": "6256b6e2b1b933904c7f5b89627b31332798fde75e9dea1224f33bae7f6a483b",
+              "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/ef96d1b42152e19c871ff839de78389bc4590376"
+            }
+          ]
+        }
+      }
+    ],
+    "attribution_required": false,
+    "notice": "Catering Truck — 3D Assets (publisher-reported AI-assisted original). CC0 1.0 Universal: https://creativecommons.org/publicdomain/zero/1.0/\nSource: https://3dassets.dev/assets/airport-terminal-and-ground-operations-catering-truck-5050d392\nOriginal binary: https://cdn.3dassets.dev/assets/26066/v1/model.glb\nSHA-256: 6894a804364f0d54a25263075ce65f8a1c1367dec72e01b6f9a92bf15c7e617c\nAttribution optional. No external resources or image/texture entries; source poster checked for obvious third-party branding. No legal guarantee beyond available evidence.\n",
+    "license_name": "CC0-1.0",
+    "license_verification_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_eligibility_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_production_selectable": false,
+    "license_evidence_path": "../Commercial_License_Register/license_policy_evidence/v51_source_review.jsonl#V44-3DASSETS-26066",
+    "license_evidence_sha256": "7731b6d01090fd86d7a21771cb3d5bdfeeeac53d97a77348d147ad6842cc85b6",
+    "dependency_evidence_ref": "license_policy_evidence/v51_dependency_review.jsonl#V44-3DASSETS-26066",
+    "dependency_evidence_sha256": "7398df2366a058c320ebf79b3cf4fd444a5990cba538529fb4bffb8a4488fc3d"
+  },
+  "V44-3DASSETS-26075": {
+    "repository": "muse-3d-vehicles-machinery",
+    "revision": "2c6e716371b8c8f4b081fbd417a3713a692c56b9",
+    "original_sha256": "face6bb8b8e345ecb500ca08d7e48774039a69d6ce0c937b49c01c54690d6d20",
+    "primary_path": "Assets/International/V51-114/V44-3DASSETS-26075/airport-terminal-and-ground-operations-de-icing-rig-4f698a13.glb",
+    "record": {
+      "path": "records/vehicles-machinery/part-003.jsonl",
+      "line": 113
+    },
+    "manifest_ref": "Master_Control/MASTER_MANIFEST.json#V44-3DASSETS-26075",
+    "files": [
+      {
+        "path": "Assets/International/V51-114/V44-3DASSETS-26075/airport-terminal-and-ground-operations-de-icing-rig-4f698a13.glb",
+        "bytes": 86492,
+        "sha256": "face6bb8b8e345ecb500ca08d7e48774039a69d6ce0c937b49c01c54690d6d20",
+        "package": {
+          "path": "Delivery/V32/V44-3DASSETS-26075.glb.gz",
+          "format": "gzip-multipart-v1",
+          "sha256": "128841acf052d95d08692922289e588a1463cf720eedffa831ee80e95024546d",
+          "bytes": 14640,
+          "parts": [
+            {
+              "path": "Delivery/V32/V44-3DASSETS-26075.glb.gz.part000",
+              "git_blob": "4d615fc10aff9de12bff2b4de38400112a3c3cca",
+              "bytes": 14640,
+              "sha256": "128841acf052d95d08692922289e588a1463cf720eedffa831ee80e95024546d",
+              "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/4d615fc10aff9de12bff2b4de38400112a3c3cca"
+            }
+          ]
+        }
+      }
+    ],
+    "attribution_required": false,
+    "notice": "De Icing Rig — 3D Assets (publisher-reported AI-assisted original). CC0 1.0 Universal: https://creativecommons.org/publicdomain/zero/1.0/\nSource: https://3dassets.dev/assets/airport-terminal-and-ground-operations-de-icing-rig-4f698a13\nOriginal binary: https://cdn.3dassets.dev/assets/26075/v1/model.glb\nSHA-256: face6bb8b8e345ecb500ca08d7e48774039a69d6ce0c937b49c01c54690d6d20\nAttribution optional. No external resources or image/texture entries; source poster checked for obvious third-party branding. No legal guarantee beyond available evidence.\n",
+    "license_name": "CC0-1.0",
+    "license_verification_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_eligibility_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_production_selectable": false,
+    "license_evidence_path": "../Commercial_License_Register/license_policy_evidence/v51_source_review.jsonl#V44-3DASSETS-26075",
+    "license_evidence_sha256": "e16a5d14d039fd1b5777e9009d473cd381d190e816c34c9e0bab5691488d08ec",
+    "dependency_evidence_ref": "license_policy_evidence/v51_dependency_review.jsonl#V44-3DASSETS-26075",
+    "dependency_evidence_sha256": "7610c200f2a8beef393657a457189f5b3e7343a0c757a05d5b77b5902da9d23f"
+  },
+  "V44-3DASSETS-32570": {
+    "repository": "muse-3d-vehicles-machinery",
+    "revision": "2c6e716371b8c8f4b081fbd417a3713a692c56b9",
+    "original_sha256": "cebed81c7899b051ddc11c421e3a3b025119d759b923e9a4409b7be7b264e3dc",
+    "primary_path": "Assets/International/V51-114/V44-3DASSETS-32570/aircraft-fleet-and-airfield-floatplane-4729f11c.glb",
+    "record": {
+      "path": "records/vehicles-machinery/part-003.jsonl",
+      "line": 114
+    },
+    "manifest_ref": "Master_Control/MASTER_MANIFEST.json#V44-3DASSETS-32570",
+    "files": [
+      {
+        "path": "Assets/International/V51-114/V44-3DASSETS-32570/aircraft-fleet-and-airfield-floatplane-4729f11c.glb",
+        "bytes": 748192,
+        "sha256": "cebed81c7899b051ddc11c421e3a3b025119d759b923e9a4409b7be7b264e3dc",
+        "package": {
+          "path": "Delivery/V32/V44-3DASSETS-32570.glb.gz",
+          "format": "gzip-multipart-v1",
+          "sha256": "34dcb7c09a2678be8d3ca43df5c7de41f4e716fa2c39e2c776a60baa5fb20102",
+          "bytes": 194719,
+          "parts": [
+            {
+              "path": "Delivery/V32/V44-3DASSETS-32570.glb.gz.part000",
+              "git_blob": "782f198503c3f89391331eae6f548a455e90f12d",
+              "bytes": 194719,
+              "sha256": "34dcb7c09a2678be8d3ca43df5c7de41f4e716fa2c39e2c776a60baa5fb20102",
+              "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/782f198503c3f89391331eae6f548a455e90f12d"
+            }
+          ]
+        }
+      }
+    ],
+    "attribution_required": false,
+    "notice": "High Wing Floatplane — 3D Assets (publisher-reported AI-assisted original). CC0 1.0 Universal: https://creativecommons.org/publicdomain/zero/1.0/\nSource: https://3dassets.dev/assets/aircraft-fleet-and-airfield-floatplane-4729f11c\nOriginal binary: https://cdn.3dassets.dev/assets/32570/v1/model.glb\nSHA-256: cebed81c7899b051ddc11c421e3a3b025119d759b923e9a4409b7be7b264e3dc\nAttribution optional. No external resources or image/texture entries; source poster checked for obvious third-party branding. No legal guarantee beyond available evidence.\n",
+    "license_name": "CC0-1.0",
+    "license_verification_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_eligibility_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_production_selectable": false,
+    "license_evidence_path": "../Commercial_License_Register/license_policy_evidence/v51_source_review.jsonl#V44-3DASSETS-32570",
+    "license_evidence_sha256": "d24cd2cec4ca34e6fde0b0f7d36f48b5e1d0bb3ac29a7e0f200c8dbe99577963",
+    "dependency_evidence_ref": "license_policy_evidence/v51_dependency_review.jsonl#V44-3DASSETS-32570",
+    "dependency_evidence_sha256": "a9f9fa9c1680ad4c8c40281a2c85915d337d9e08a0c7b756fcfe5bec917779b9"
+  },
+  "V44-3DASSETS-32574": {
+    "repository": "muse-3d-vehicles-machinery",
+    "revision": "2c6e716371b8c8f4b081fbd417a3713a692c56b9",
+    "original_sha256": "cdb835bd0b10075da2da47bb934d9fa7c5492b259f9ec905e84d97e31c4b0811",
+    "primary_path": "Assets/International/V51-114/V44-3DASSETS-32574/aircraft-fleet-and-airfield-sailplane-aa82f2c3.glb",
+    "record": {
+      "path": "records/vehicles-machinery/part-003.jsonl",
+      "line": 115
+    },
+    "manifest_ref": "Master_Control/MASTER_MANIFEST.json#V44-3DASSETS-32574",
+    "files": [
+      {
+        "path": "Assets/International/V51-114/V44-3DASSETS-32574/aircraft-fleet-and-airfield-sailplane-aa82f2c3.glb",
+        "bytes": 520080,
+        "sha256": "cdb835bd0b10075da2da47bb934d9fa7c5492b259f9ec905e84d97e31c4b0811",
+        "package": {
+          "path": "Delivery/V32/V44-3DASSETS-32574.glb.gz",
+          "format": "gzip-multipart-v1",
+          "sha256": "ee2cb95df860b9172ecfdb8f3ca2451852a8ac4998d8c881192f5020100a2d63",
+          "bytes": 128732,
+          "parts": [
+            {
+              "path": "Delivery/V32/V44-3DASSETS-32574.glb.gz.part000",
+              "git_blob": "17139172d1451d64038ca12604310888d0692911",
+              "bytes": 128732,
+              "sha256": "ee2cb95df860b9172ecfdb8f3ca2451852a8ac4998d8c881192f5020100a2d63",
+              "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/17139172d1451d64038ca12604310888d0692911"
+            }
+          ]
+        }
+      }
+    ],
+    "attribution_required": false,
+    "notice": "Single Seat Sailplane — 3D Assets (publisher-reported AI-assisted original). CC0 1.0 Universal: https://creativecommons.org/publicdomain/zero/1.0/\nSource: https://3dassets.dev/assets/aircraft-fleet-and-airfield-sailplane-aa82f2c3\nOriginal binary: https://cdn.3dassets.dev/assets/32574/v1/model.glb\nSHA-256: cdb835bd0b10075da2da47bb934d9fa7c5492b259f9ec905e84d97e31c4b0811\nAttribution optional. No external resources or image/texture entries; source poster checked for obvious third-party branding. No legal guarantee beyond available evidence.\n",
+    "license_name": "CC0-1.0",
+    "license_verification_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_eligibility_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_production_selectable": false,
+    "license_evidence_path": "../Commercial_License_Register/license_policy_evidence/v51_source_review.jsonl#V44-3DASSETS-32574",
+    "license_evidence_sha256": "9e18afb88a2ee82b038c4465162d306a8f7a2b509efb98d90396a96b3015bcd3",
+    "dependency_evidence_ref": "license_policy_evidence/v51_dependency_review.jsonl#V44-3DASSETS-32574",
+    "dependency_evidence_sha256": "d6caee1f0aec0d683b7097132c567d060a732a71b27f3271de66aa81dbd3a3ff"
+  },
+  "V44-3DASSETS-32575": {
+    "repository": "muse-3d-vehicles-machinery",
+    "revision": "2c6e716371b8c8f4b081fbd417a3713a692c56b9",
+    "original_sha256": "32605735d52cc34f0f6964cc42ff0a0158be7c4a0906d0a94bd323e82c9a99d7",
+    "primary_path": "Assets/International/V51-114/V44-3DASSETS-32575/aircraft-fleet-and-airfield-ultralight-39ffb3d2.glb",
+    "record": {
+      "path": "records/vehicles-machinery/part-003.jsonl",
+      "line": 116
+    },
+    "manifest_ref": "Master_Control/MASTER_MANIFEST.json#V44-3DASSETS-32575",
+    "files": [
+      {
+        "path": "Assets/International/V51-114/V44-3DASSETS-32575/aircraft-fleet-and-airfield-ultralight-39ffb3d2.glb",
+        "bytes": 675740,
+        "sha256": "32605735d52cc34f0f6964cc42ff0a0158be7c4a0906d0a94bd323e82c9a99d7",
+        "package": {
+          "path": "Delivery/V32/V44-3DASSETS-32575.glb.gz",
+          "format": "gzip-multipart-v1",
+          "sha256": "6fb6befce318494f1ef5895871f678221ea63d0b39dee843ecc17ca9d967dea5",
+          "bytes": 173826,
+          "parts": [
+            {
+              "path": "Delivery/V32/V44-3DASSETS-32575.glb.gz.part000",
+              "git_blob": "b01b5cb6d8450eaed43aa1f1ffce3601957c7726",
+              "bytes": 173826,
+              "sha256": "6fb6befce318494f1ef5895871f678221ea63d0b39dee843ecc17ca9d967dea5",
+              "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/b01b5cb6d8450eaed43aa1f1ffce3601957c7726"
+            }
+          ]
+        }
+      }
+    ],
+    "attribution_required": false,
+    "notice": "Open Frame Ultralight — 3D Assets (publisher-reported AI-assisted original). CC0 1.0 Universal: https://creativecommons.org/publicdomain/zero/1.0/\nSource: https://3dassets.dev/assets/aircraft-fleet-and-airfield-ultralight-39ffb3d2\nOriginal binary: https://cdn.3dassets.dev/assets/32575/v1/model.glb\nSHA-256: 32605735d52cc34f0f6964cc42ff0a0158be7c4a0906d0a94bd323e82c9a99d7\nAttribution optional. No external resources or image/texture entries; source poster checked for obvious third-party branding. No legal guarantee beyond available evidence.\n",
+    "license_name": "CC0-1.0",
+    "license_verification_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_eligibility_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_production_selectable": false,
+    "license_evidence_path": "../Commercial_License_Register/license_policy_evidence/v51_source_review.jsonl#V44-3DASSETS-32575",
+    "license_evidence_sha256": "7c6c45b391176e8f327c6ee901569df1c69a10dcc058054e16d6be92e4990ebd",
+    "dependency_evidence_ref": "license_policy_evidence/v51_dependency_review.jsonl#V44-3DASSETS-32575",
+    "dependency_evidence_sha256": "0b5b1d2e780185f4c499f41740ef33a63bcb65893f5aa9655fb7fd4aff5203cd"
+  },
+  "V44-3DASSETS-32576": {
+    "repository": "muse-3d-vehicles-machinery",
+    "revision": "2c6e716371b8c8f4b081fbd417a3713a692c56b9",
+    "original_sha256": "644a02974c692b5e082109a821668426404a0ffb914f431081aa913e53eec18a",
+    "primary_path": "Assets/International/V51-114/V44-3DASSETS-32576/aircraft-fleet-and-airfield-canard-homebuilt-078a50f3.glb",
+    "record": {
+      "path": "records/vehicles-machinery/part-003.jsonl",
+      "line": 117
+    },
+    "manifest_ref": "Master_Control/MASTER_MANIFEST.json#V44-3DASSETS-32576",
+    "files": [
+      {
+        "path": "Assets/International/V51-114/V44-3DASSETS-32576/aircraft-fleet-and-airfield-canard-homebuilt-078a50f3.glb",
+        "bytes": 726372,
+        "sha256": "644a02974c692b5e082109a821668426404a0ffb914f431081aa913e53eec18a",
+        "package": {
+          "path": "Delivery/V32/V44-3DASSETS-32576.glb.gz",
+          "format": "gzip-multipart-v1",
+          "sha256": "c4be6763390aad21afa13efe491d2a9d92c8d940d95e83ceb0d3e0f3af864ac2",
+          "bytes": 195793,
+          "parts": [
+            {
+              "path": "Delivery/V32/V44-3DASSETS-32576.glb.gz.part000",
+              "git_blob": "b2584c606d0250a0dc49846b95f645783ab35761",
+              "bytes": 195793,
+              "sha256": "c4be6763390aad21afa13efe491d2a9d92c8d940d95e83ceb0d3e0f3af864ac2",
+              "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/b2584c606d0250a0dc49846b95f645783ab35761"
+            }
+          ]
+        }
+      }
+    ],
+    "attribution_required": false,
+    "notice": "Canard Homebuilt Aircraft — 3D Assets (publisher-reported AI-assisted original). CC0 1.0 Universal: https://creativecommons.org/publicdomain/zero/1.0/\nSource: https://3dassets.dev/assets/aircraft-fleet-and-airfield-canard-homebuilt-078a50f3\nOriginal binary: https://cdn.3dassets.dev/assets/32576/v1/model.glb\nSHA-256: 644a02974c692b5e082109a821668426404a0ffb914f431081aa913e53eec18a\nAttribution optional. No external resources or image/texture entries; source poster checked for obvious third-party branding. No legal guarantee beyond available evidence.\n",
+    "license_name": "CC0-1.0",
+    "license_verification_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_eligibility_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_production_selectable": false,
+    "license_evidence_path": "../Commercial_License_Register/license_policy_evidence/v51_source_review.jsonl#V44-3DASSETS-32576",
+    "license_evidence_sha256": "a812d5597abf164f31689259f11db6689c7bc5a945763ddbba3e71df46623f2f",
+    "dependency_evidence_ref": "license_policy_evidence/v51_dependency_review.jsonl#V44-3DASSETS-32576",
+    "dependency_evidence_sha256": "4e6105e0b126e5e97e7b754d86f1f67a1609a21af353474764acbd6d32c6a66b"
+  },
+  "V44-3DASSETS-32583": {
+    "repository": "muse-3d-vehicles-machinery",
+    "revision": "2c6e716371b8c8f4b081fbd417a3713a692c56b9",
+    "original_sha256": "e8d1f343e5b0d29006fc44bbd30b203ecb665ccab6b1feb2b4aa8fcedb5c50ea",
+    "primary_path": "Assets/International/V51-114/V44-3DASSETS-32583/aircraft-fleet-and-airfield-twin-boom-utility-1ab36e9c.glb",
+    "record": {
+      "path": "records/vehicles-machinery/part-003.jsonl",
+      "line": 118
+    },
+    "manifest_ref": "Master_Control/MASTER_MANIFEST.json#V44-3DASSETS-32583",
+    "files": [
+      {
+        "path": "Assets/International/V51-114/V44-3DASSETS-32583/aircraft-fleet-and-airfield-twin-boom-utility-1ab36e9c.glb",
+        "bytes": 975292,
+        "sha256": "e8d1f343e5b0d29006fc44bbd30b203ecb665ccab6b1feb2b4aa8fcedb5c50ea",
+        "package": {
+          "path": "Delivery/V32/V44-3DASSETS-32583.glb.gz",
+          "format": "gzip-multipart-v1",
+          "sha256": "347a93b02dbac2820cbe79ed90641f620645c194cbb6f2404567bf4a34cfa368",
+          "bytes": 256194,
+          "parts": [
+            {
+              "path": "Delivery/V32/V44-3DASSETS-32583.glb.gz.part000",
+              "git_blob": "15be0114ee746d7b37d0b91083409447b72e6878",
+              "bytes": 256194,
+              "sha256": "347a93b02dbac2820cbe79ed90641f620645c194cbb6f2404567bf4a34cfa368",
+              "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/15be0114ee746d7b37d0b91083409447b72e6878"
+            }
+          ]
+        }
+      }
+    ],
+    "attribution_required": false,
+    "notice": "Twin Boom Utility Freighter — 3D Assets (publisher-reported AI-assisted original). CC0 1.0 Universal: https://creativecommons.org/publicdomain/zero/1.0/\nSource: https://3dassets.dev/assets/aircraft-fleet-and-airfield-twin-boom-utility-1ab36e9c\nOriginal binary: https://cdn.3dassets.dev/assets/32583/v1/model.glb\nSHA-256: e8d1f343e5b0d29006fc44bbd30b203ecb665ccab6b1feb2b4aa8fcedb5c50ea\nAttribution optional. No external resources or image/texture entries; source poster checked for obvious third-party branding. No legal guarantee beyond available evidence.\n",
+    "license_name": "CC0-1.0",
+    "license_verification_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_eligibility_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_production_selectable": false,
+    "license_evidence_path": "../Commercial_License_Register/license_policy_evidence/v51_source_review.jsonl#V44-3DASSETS-32583",
+    "license_evidence_sha256": "3f699dd59c2ff6d296fff44ab063bc6eba76c741262704048260af6acd63c326",
+    "dependency_evidence_ref": "license_policy_evidence/v51_dependency_review.jsonl#V44-3DASSETS-32583",
+    "dependency_evidence_sha256": "0da922cea39bfb61fed77aa5285254fb438143c121a46615562c35b0d4d10450"
+  },
+  "V44-3DASSETS-32806": {
+    "repository": "muse-3d-vehicles-machinery",
+    "revision": "2c6e716371b8c8f4b081fbd417a3713a692c56b9",
+    "original_sha256": "451bc20615a6bb9d18d740e90b5530d11ecce262b07f3b4f0bd2c621712e28c2",
+    "primary_path": "Assets/International/V51-114/V44-3DASSETS-32806/aircraft-fleet-and-airfield-gyroplane-c5119484.glb",
+    "record": {
+      "path": "records/vehicles-machinery/part-003.jsonl",
+      "line": 119
+    },
+    "manifest_ref": "Master_Control/MASTER_MANIFEST.json#V44-3DASSETS-32806",
+    "files": [
+      {
+        "path": "Assets/International/V51-114/V44-3DASSETS-32806/aircraft-fleet-and-airfield-gyroplane-c5119484.glb",
+        "bytes": 632096,
+        "sha256": "451bc20615a6bb9d18d740e90b5530d11ecce262b07f3b4f0bd2c621712e28c2",
+        "package": {
+          "path": "Delivery/V32/V44-3DASSETS-32806.glb.gz",
+          "format": "gzip-multipart-v1",
+          "sha256": "a49af79fd505057e585dec6547bcb92b08c564aa18585799c85b2933158549ac",
+          "bytes": 156393,
+          "parts": [
+            {
+              "path": "Delivery/V32/V44-3DASSETS-32806.glb.gz.part000",
+              "git_blob": "b081d49f21777b909fc80f05c7009a765ff35bee",
+              "bytes": 156393,
+              "sha256": "a49af79fd505057e585dec6547bcb92b08c564aa18585799c85b2933158549ac",
+              "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/b081d49f21777b909fc80f05c7009a765ff35bee"
+            }
+          ]
+        }
+      }
+    ],
+    "attribution_required": false,
+    "notice": "Two Seat Gyroplane — 3D Assets (publisher-reported AI-assisted original). CC0 1.0 Universal: https://creativecommons.org/publicdomain/zero/1.0/\nSource: https://3dassets.dev/assets/aircraft-fleet-and-airfield-gyroplane-c5119484\nOriginal binary: https://cdn.3dassets.dev/assets/32806/v1/model.glb\nSHA-256: 451bc20615a6bb9d18d740e90b5530d11ecce262b07f3b4f0bd2c621712e28c2\nAttribution optional. No external resources or image/texture entries; source poster checked for obvious third-party branding. No legal guarantee beyond available evidence.\n",
+    "license_name": "CC0-1.0",
+    "license_verification_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_eligibility_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_production_selectable": false,
+    "license_evidence_path": "../Commercial_License_Register/license_policy_evidence/v51_source_review.jsonl#V44-3DASSETS-32806",
+    "license_evidence_sha256": "4b12a0144055a472e389acbd4b2a67feb4c619681c5cb433950462d2f7ce432f",
+    "dependency_evidence_ref": "license_policy_evidence/v51_dependency_review.jsonl#V44-3DASSETS-32806",
+    "dependency_evidence_sha256": "8f64aa11e15c3661a9d6aa39af1efdc72f05eed393e6bb0545bd2dbba3de6361"
+  },
+  "V44-3DASSETS-32813": {
+    "repository": "muse-3d-vehicles-machinery",
+    "revision": "2c6e716371b8c8f4b081fbd417a3713a692c56b9",
+    "original_sha256": "8a4699689fec2dc4baa0600d1703ef1c19250afafece70050dcaa2971702bee2",
+    "primary_path": "Assets/International/V51-114/V44-3DASSETS-32813/aircraft-fleet-and-airfield-hot-air-balloon-8233cb1e.glb",
+    "record": {
+      "path": "records/vehicles-machinery/part-003.jsonl",
+      "line": 120
+    },
+    "manifest_ref": "Master_Control/MASTER_MANIFEST.json#V44-3DASSETS-32813",
+    "files": [
+      {
+        "path": "Assets/International/V51-114/V44-3DASSETS-32813/aircraft-fleet-and-airfield-hot-air-balloon-8233cb1e.glb",
+        "bytes": 255100,
+        "sha256": "8a4699689fec2dc4baa0600d1703ef1c19250afafece70050dcaa2971702bee2",
+        "package": {
+          "path": "Delivery/V32/V44-3DASSETS-32813.glb.gz",
+          "format": "gzip-multipart-v1",
+          "sha256": "c01986d744474caefdabaa67616e0fbb06ea81ce7f07ca8638339518b944c2e1",
+          "bytes": 72772,
+          "parts": [
+            {
+              "path": "Delivery/V32/V44-3DASSETS-32813.glb.gz.part000",
+              "git_blob": "bc2945ebc8da2ceafdc43a7530c0ec276e8dc82b",
+              "bytes": 72772,
+              "sha256": "c01986d744474caefdabaa67616e0fbb06ea81ce7f07ca8638339518b944c2e1",
+              "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/bc2945ebc8da2ceafdc43a7530c0ec276e8dc82b"
+            }
+          ]
+        }
+      }
+    ],
+    "attribution_required": false,
+    "notice": "Hot Air Balloon And Basket — 3D Assets (publisher-reported AI-assisted original). CC0 1.0 Universal: https://creativecommons.org/publicdomain/zero/1.0/\nSource: https://3dassets.dev/assets/aircraft-fleet-and-airfield-hot-air-balloon-8233cb1e\nOriginal binary: https://cdn.3dassets.dev/assets/32813/v1/model.glb\nSHA-256: 8a4699689fec2dc4baa0600d1703ef1c19250afafece70050dcaa2971702bee2\nAttribution optional. No external resources or image/texture entries; source poster checked for obvious third-party branding. No legal guarantee beyond available evidence.\n",
+    "license_name": "CC0-1.0",
+    "license_verification_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_eligibility_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_production_selectable": false,
+    "license_evidence_path": "../Commercial_License_Register/license_policy_evidence/v51_source_review.jsonl#V44-3DASSETS-32813",
+    "license_evidence_sha256": "7831a8b190e708e417837a9fdb95e6a1c3e84aaa885972126847821c156dfc8d",
+    "dependency_evidence_ref": "license_policy_evidence/v51_dependency_review.jsonl#V44-3DASSETS-32813",
+    "dependency_evidence_sha256": "b4d9cd5223e4d45153a7fcbdaabd4a9097b50bb124275dda1c80c0f7433a87bd"
+  },
+  "V44-3DASSETS-33705": {
+    "repository": "muse-3d-vehicles-machinery",
+    "revision": "2c6e716371b8c8f4b081fbd417a3713a692c56b9",
+    "original_sha256": "8dd6a1962bff6411dbdb05ac16c0deaf8bc66f39880b27e4d1e1ec42712e9d71",
+    "primary_path": "Assets/International/V51-114/V44-3DASSETS-33705/ice-hockey-arena-and-locker-room-ice-resurfacer-1eade0ec.glb",
+    "record": {
+      "path": "records/vehicles-machinery/part-003.jsonl",
+      "line": 121
+    },
+    "manifest_ref": "Master_Control/MASTER_MANIFEST.json#V44-3DASSETS-33705",
+    "files": [
+      {
+        "path": "Assets/International/V51-114/V44-3DASSETS-33705/ice-hockey-arena-and-locker-room-ice-resurfacer-1eade0ec.glb",
+        "bytes": 109680,
+        "sha256": "8dd6a1962bff6411dbdb05ac16c0deaf8bc66f39880b27e4d1e1ec42712e9d71",
+        "package": {
+          "path": "Delivery/V32/V44-3DASSETS-33705.glb.gz",
+          "format": "gzip-multipart-v1",
+          "sha256": "2663ae115f4b499f5e35a2c62310cc4e6a9a58cfc582e50256e888aeef293cf8",
+          "bytes": 26149,
+          "parts": [
+            {
+              "path": "Delivery/V32/V44-3DASSETS-33705.glb.gz.part000",
+              "git_blob": "bc2fd3d22a16e5c09af865cc2b876524b4c099ef",
+              "bytes": 26149,
+              "sha256": "2663ae115f4b499f5e35a2c62310cc4e6a9a58cfc582e50256e888aeef293cf8",
+              "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/bc2fd3d22a16e5c09af865cc2b876524b4c099ef"
+            }
+          ]
+        }
+      }
+    ],
+    "attribution_required": false,
+    "notice": "Ice Resurfacer — 3D Assets (publisher-reported AI-assisted original). CC0 1.0 Universal: https://creativecommons.org/publicdomain/zero/1.0/\nSource: https://3dassets.dev/assets/ice-hockey-arena-and-locker-room-ice-resurfacer-1eade0ec\nOriginal binary: https://cdn.3dassets.dev/assets/33705/v1/model.glb\nSHA-256: 8dd6a1962bff6411dbdb05ac16c0deaf8bc66f39880b27e4d1e1ec42712e9d71\nAttribution optional. No external resources or image/texture entries; source poster checked for obvious third-party branding. No legal guarantee beyond available evidence.\n",
+    "license_name": "CC0-1.0",
+    "license_verification_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_eligibility_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_production_selectable": false,
+    "license_evidence_path": "../Commercial_License_Register/license_policy_evidence/v51_source_review.jsonl#V44-3DASSETS-33705",
+    "license_evidence_sha256": "bc216fdb923dab06b0ee717b92b368d73f78a55d253eb39e89872feb4fd7f485",
+    "dependency_evidence_ref": "license_policy_evidence/v51_dependency_review.jsonl#V44-3DASSETS-33705",
+    "dependency_evidence_sha256": "3939aa7a9e9eb6b153d6e9a0959c5f31cd1ad1f900fccdad07f8ca80198b1727"
+  },
+  "V44-3DASSETS-34280": {
+    "repository": "muse-3d-vehicles-machinery",
+    "revision": "2c6e716371b8c8f4b081fbd417a3713a692c56b9",
+    "original_sha256": "7661ef29f09bcecc2e19443466ceb73621968605207daf5cd6b658c744127282",
+    "primary_path": "Assets/International/V51-114/V44-3DASSETS-34280/street-food-market-and-food-trucks-pizza-trailer-with--25e61d41.glb",
+    "record": {
+      "path": "records/vehicles-machinery/part-003.jsonl",
+      "line": 122
+    },
+    "manifest_ref": "Master_Control/MASTER_MANIFEST.json#V44-3DASSETS-34280",
+    "files": [
+      {
+        "path": "Assets/International/V51-114/V44-3DASSETS-34280/street-food-market-and-food-trucks-pizza-trailer-with--25e61d41.glb",
+        "bytes": 38756,
+        "sha256": "7661ef29f09bcecc2e19443466ceb73621968605207daf5cd6b658c744127282",
+        "package": {
+          "path": "Delivery/V32/V44-3DASSETS-34280.glb.gz",
+          "format": "gzip-multipart-v1",
+          "sha256": "f580925a9d7970769e37a79c3d898996729ed9fe5c9f3f5383f6e477b91b88bc",
+          "bytes": 7333,
+          "parts": [
+            {
+              "path": "Delivery/V32/V44-3DASSETS-34280.glb.gz.part000",
+              "git_blob": "5d3ab5a6d6eb4e10474e19805b154d566294194d",
+              "bytes": 7333,
+              "sha256": "f580925a9d7970769e37a79c3d898996729ed9fe5c9f3f5383f6e477b91b88bc",
+              "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/5d3ab5a6d6eb4e10474e19805b154d566294194d"
+            }
+          ]
+        }
+      }
+    ],
+    "attribution_required": false,
+    "notice": "Pizza Trailer with Chimney — 3D Assets (publisher-reported AI-assisted original). CC0 1.0 Universal: https://creativecommons.org/publicdomain/zero/1.0/\nSource: https://3dassets.dev/assets/street-food-market-and-food-trucks-pizza-trailer-with--25e61d41\nOriginal binary: https://cdn.3dassets.dev/assets/34280/v1/model.glb\nSHA-256: 7661ef29f09bcecc2e19443466ceb73621968605207daf5cd6b658c744127282\nAttribution optional. No external resources or image/texture entries; source poster checked for obvious third-party branding. No legal guarantee beyond available evidence.\n",
+    "license_name": "CC0-1.0",
+    "license_verification_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_eligibility_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_production_selectable": false,
+    "license_evidence_path": "../Commercial_License_Register/license_policy_evidence/v51_source_review.jsonl#V44-3DASSETS-34280",
+    "license_evidence_sha256": "b1baca01629582195e67933ae45bd59e14e806d0b1323b182fc0d23dd4aaa906",
+    "dependency_evidence_ref": "license_policy_evidence/v51_dependency_review.jsonl#V44-3DASSETS-34280",
+    "dependency_evidence_sha256": "2a676bd91a87eace6fa0212a5bd188f186b047a48edbc4458fe39cbffff8b36b"
+  },
+  "V44-3DASSETS-35346": {
+    "repository": "muse-3d-vehicles-machinery",
+    "revision": "2c6e716371b8c8f4b081fbd417a3713a692c56b9",
+    "original_sha256": "ab3ea2a3bc6d759fc29dfd8608021b5d09f77fbf1205756e0e784bfc2c6d1d3c",
+    "primary_path": "Assets/International/V51-114/V44-3DASSETS-35346/caravan-park-and-campsite-folding-trailer-tent-cc7e1013.glb",
+    "record": {
+      "path": "records/vehicles-machinery/part-003.jsonl",
+      "line": 123
+    },
+    "manifest_ref": "Master_Control/MASTER_MANIFEST.json#V44-3DASSETS-35346",
+    "files": [
+      {
+        "path": "Assets/International/V51-114/V44-3DASSETS-35346/caravan-park-and-campsite-folding-trailer-tent-cc7e1013.glb",
+        "bytes": 22332,
+        "sha256": "ab3ea2a3bc6d759fc29dfd8608021b5d09f77fbf1205756e0e784bfc2c6d1d3c",
+        "package": {
+          "path": "Delivery/V32/V44-3DASSETS-35346.glb.gz",
+          "format": "gzip-multipart-v1",
+          "sha256": "ca7889338d4a19de1079c173784e86e91cf3ff44dd1237c701b6547535b216f1",
+          "bytes": 4462,
+          "parts": [
+            {
+              "path": "Delivery/V32/V44-3DASSETS-35346.glb.gz.part000",
+              "git_blob": "a118b96e83279b10703f2ace21208136a89c42be",
+              "bytes": 4462,
+              "sha256": "ca7889338d4a19de1079c173784e86e91cf3ff44dd1237c701b6547535b216f1",
+              "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/a118b96e83279b10703f2ace21208136a89c42be"
+            }
+          ]
+        }
+      }
+    ],
+    "attribution_required": false,
+    "notice": "Folding Trailer Tent — 3D Assets (publisher-reported AI-assisted original). CC0 1.0 Universal: https://creativecommons.org/publicdomain/zero/1.0/\nSource: https://3dassets.dev/assets/caravan-park-and-campsite-folding-trailer-tent-cc7e1013\nOriginal binary: https://cdn.3dassets.dev/assets/35346/v1/model.glb\nSHA-256: ab3ea2a3bc6d759fc29dfd8608021b5d09f77fbf1205756e0e784bfc2c6d1d3c\nAttribution optional. No external resources or image/texture entries; source poster checked for obvious third-party branding. No legal guarantee beyond available evidence.\n",
+    "license_name": "CC0-1.0",
+    "license_verification_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_eligibility_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_production_selectable": false,
+    "license_evidence_path": "../Commercial_License_Register/license_policy_evidence/v51_source_review.jsonl#V44-3DASSETS-35346",
+    "license_evidence_sha256": "7a8a88f5beff2194c33a2e1ff7baf907b730e6d05d9bcf45a12e9b43258c9a8f",
+    "dependency_evidence_ref": "license_policy_evidence/v51_dependency_review.jsonl#V44-3DASSETS-35346",
+    "dependency_evidence_sha256": "5ba0d2e3ac39aed0dfe7a4797badee3b6026af6f494b46afd346a1a15f4c2855"
+  },
+  "V44-3DASSETS-36560": {
+    "repository": "muse-3d-vehicles-machinery",
+    "revision": "2c6e716371b8c8f4b081fbd417a3713a692c56b9",
+    "original_sha256": "86fce3abe11a96077c74a178f0317c71891c6d6af7eb8414b5e502c7241f9083",
+    "primary_path": "Assets/Indian/V51-114/V44-3DASSETS-36560/indian-bazaar-street-and-temple-auto-rickshaw-51b91c47.glb",
+    "record": {
+      "path": "records/vehicles-machinery/part-003.jsonl",
+      "line": 124
+    },
+    "manifest_ref": "Master_Control/MASTER_MANIFEST.json#V44-3DASSETS-36560",
+    "files": [
+      {
+        "path": "Assets/Indian/V51-114/V44-3DASSETS-36560/indian-bazaar-street-and-temple-auto-rickshaw-51b91c47.glb",
+        "bytes": 28052,
+        "sha256": "86fce3abe11a96077c74a178f0317c71891c6d6af7eb8414b5e502c7241f9083",
+        "package": {
+          "path": "Delivery/V32/V44-3DASSETS-36560.glb.gz",
+          "format": "gzip-multipart-v1",
+          "sha256": "b6b64d7fb21e9ea6908e728c122f1808dedea9bd293daeea3e8ae2961f35246a",
+          "bytes": 6482,
+          "parts": [
+            {
+              "path": "Delivery/V32/V44-3DASSETS-36560.glb.gz.part000",
+              "git_blob": "8cea684e7281fea84e8ab5f8e8cec88f48c7ec6b",
+              "bytes": 6482,
+              "sha256": "b6b64d7fb21e9ea6908e728c122f1808dedea9bd293daeea3e8ae2961f35246a",
+              "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/8cea684e7281fea84e8ab5f8e8cec88f48c7ec6b"
+            }
+          ]
+        }
+      }
+    ],
+    "attribution_required": false,
+    "notice": "Auto Rickshaw — 3D Assets (publisher-reported AI-assisted original). CC0 1.0 Universal: https://creativecommons.org/publicdomain/zero/1.0/\nSource: https://3dassets.dev/assets/indian-bazaar-street-and-temple-auto-rickshaw-51b91c47\nOriginal binary: https://cdn.3dassets.dev/assets/36560/v1/model.glb\nSHA-256: 86fce3abe11a96077c74a178f0317c71891c6d6af7eb8414b5e502c7241f9083\nAttribution optional. No external resources or image/texture entries; source poster checked for obvious third-party branding. No legal guarantee beyond available evidence.\n",
+    "license_name": "CC0-1.0",
+    "license_verification_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_eligibility_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_production_selectable": false,
+    "license_evidence_path": "../Commercial_License_Register/license_policy_evidence/v51_source_review.jsonl#V44-3DASSETS-36560",
+    "license_evidence_sha256": "b214949807bd80c086350369e889507a0098d5efb5a3da13134004e3e5127627",
+    "dependency_evidence_ref": "license_policy_evidence/v51_dependency_review.jsonl#V44-3DASSETS-36560",
+    "dependency_evidence_sha256": "6f04ffb0371d18fddb64dc400b19f1d712588f885c68bd95061cc45fddaf2e41"
+  },
+  "V44-3DASSETS-36564": {
+    "repository": "muse-3d-vehicles-machinery",
+    "revision": "2c6e716371b8c8f4b081fbd417a3713a692c56b9",
+    "original_sha256": "33359b03b1d87761e87ee7657017010ea581a40a16a8daeb6202209f067adec9",
+    "primary_path": "Assets/Indian/V51-114/V44-3DASSETS-36564/indian-bazaar-street-and-temple-parked-motorcycle-d0a13e3f.glb",
+    "record": {
+      "path": "records/vehicles-machinery/part-003.jsonl",
+      "line": 125
+    },
+    "manifest_ref": "Master_Control/MASTER_MANIFEST.json#V44-3DASSETS-36564",
+    "files": [
+      {
+        "path": "Assets/Indian/V51-114/V44-3DASSETS-36564/indian-bazaar-street-and-temple-parked-motorcycle-d0a13e3f.glb",
+        "bytes": 37484,
+        "sha256": "33359b03b1d87761e87ee7657017010ea581a40a16a8daeb6202209f067adec9",
+        "package": {
+          "path": "Delivery/V32/V44-3DASSETS-36564.glb.gz",
+          "format": "gzip-multipart-v1",
+          "sha256": "1388817bdeea3ab3894745076c0c364f05d5b0348004fd0465434e88a30bf079",
+          "bytes": 8821,
+          "parts": [
+            {
+              "path": "Delivery/V32/V44-3DASSETS-36564.glb.gz.part000",
+              "git_blob": "51f0f12de7f719c763b7ceb668cf5369d51a45a2",
+              "bytes": 8821,
+              "sha256": "1388817bdeea3ab3894745076c0c364f05d5b0348004fd0465434e88a30bf079",
+              "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/51f0f12de7f719c763b7ceb668cf5369d51a45a2"
+            }
+          ]
+        }
+      }
+    ],
+    "attribution_required": false,
+    "notice": "Parked Motorcycle — 3D Assets (publisher-reported AI-assisted original). CC0 1.0 Universal: https://creativecommons.org/publicdomain/zero/1.0/\nSource: https://3dassets.dev/assets/indian-bazaar-street-and-temple-parked-motorcycle-d0a13e3f\nOriginal binary: https://cdn.3dassets.dev/assets/36564/v1/model.glb\nSHA-256: 33359b03b1d87761e87ee7657017010ea581a40a16a8daeb6202209f067adec9\nAttribution optional. No external resources or image/texture entries; source poster checked for obvious third-party branding. No legal guarantee beyond available evidence.\n",
+    "license_name": "CC0-1.0",
+    "license_verification_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_eligibility_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_production_selectable": false,
+    "license_evidence_path": "../Commercial_License_Register/license_policy_evidence/v51_source_review.jsonl#V44-3DASSETS-36564",
+    "license_evidence_sha256": "b3dfaa743644676ec23a1b4b844600d693f8da652700279288a1910f9f933f32",
+    "dependency_evidence_ref": "license_policy_evidence/v51_dependency_review.jsonl#V44-3DASSETS-36564",
+    "dependency_evidence_sha256": "53a9c80d9426470455abbf92ab36d692e9a6ef72f9d4f58da287baff04b4a878"
+  },
+  "V44-3DASSETS-37934": {
+    "repository": "muse-3d-vehicles-machinery",
+    "revision": "2c6e716371b8c8f4b081fbd417a3713a692c56b9",
+    "original_sha256": "300fe56e7e3d5117ba0c069f86ba415647aafea47b7eb7fd44ac27877d676c58",
+    "primary_path": "Assets/International/V51-114/V44-3DASSETS-37934/shipyard-and-dry-dock-shipyard-and-dry-dock-crawler-cr-1e80c332.glb",
+    "record": {
+      "path": "records/vehicles-machinery/part-003.jsonl",
+      "line": 126
+    },
+    "manifest_ref": "Master_Control/MASTER_MANIFEST.json#V44-3DASSETS-37934",
+    "files": [
+      {
+        "path": "Assets/International/V51-114/V44-3DASSETS-37934/shipyard-and-dry-dock-shipyard-and-dry-dock-crawler-cr-1e80c332.glb",
+        "bytes": 40884,
+        "sha256": "300fe56e7e3d5117ba0c069f86ba415647aafea47b7eb7fd44ac27877d676c58",
+        "package": {
+          "path": "Delivery/V32/V44-3DASSETS-37934.glb.gz",
+          "format": "gzip-multipart-v1",
+          "sha256": "02833e5b9cdeb17e25c2a6437498f22b3a5b43658aee4951c5875dbe3fbd8bd5",
+          "bytes": 9347,
+          "parts": [
+            {
+              "path": "Delivery/V32/V44-3DASSETS-37934.glb.gz.part000",
+              "git_blob": "691f6fdeefae06c284a26943096fa0a012644b23",
+              "bytes": 9347,
+              "sha256": "02833e5b9cdeb17e25c2a6437498f22b3a5b43658aee4951c5875dbe3fbd8bd5",
+              "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/691f6fdeefae06c284a26943096fa0a012644b23"
+            }
+          ]
+        }
+      }
+    ],
+    "attribution_required": false,
+    "notice": "Crawler crane with lattice boom — 3D Assets (publisher-reported AI-assisted original). CC0 1.0 Universal: https://creativecommons.org/publicdomain/zero/1.0/\nSource: https://3dassets.dev/assets/shipyard-and-dry-dock-shipyard-and-dry-dock-crawler-cr-1e80c332\nOriginal binary: https://cdn.3dassets.dev/assets/37934/v1/model.glb\nSHA-256: 300fe56e7e3d5117ba0c069f86ba415647aafea47b7eb7fd44ac27877d676c58\nAttribution optional. No external resources or image/texture entries; source poster checked for obvious third-party branding. No legal guarantee beyond available evidence.\n",
+    "license_name": "CC0-1.0",
+    "license_verification_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_eligibility_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_production_selectable": false,
+    "license_evidence_path": "../Commercial_License_Register/license_policy_evidence/v51_source_review.jsonl#V44-3DASSETS-37934",
+    "license_evidence_sha256": "b430eba7e96244de8f22134e63854b96e2f87f157256662e02221675f5a862f2",
+    "dependency_evidence_ref": "license_policy_evidence/v51_dependency_review.jsonl#V44-3DASSETS-37934",
+    "dependency_evidence_sha256": "4d9b3c1c0d6bf58283517778feca5cdb91adef023b64cc7141ae18b1ff700318"
+  },
+  "V44-3DASSETS-39415": {
+    "repository": "muse-3d-vehicles-machinery",
+    "revision": "2c6e716371b8c8f4b081fbd417a3713a692c56b9",
+    "original_sha256": "c484253555b9fc554e48f5c2180f03654ccc21af8d6794d9b9aa71d9b5c30575",
+    "primary_path": "Assets/International/V51-114/V44-3DASSETS-39415/beach-surf-and-paddle-kit-sit-on-top-kayak-07093469.glb",
+    "record": {
+      "path": "records/vehicles-machinery/part-003.jsonl",
+      "line": 127
+    },
+    "manifest_ref": "Master_Control/MASTER_MANIFEST.json#V44-3DASSETS-39415",
+    "files": [
+      {
+        "path": "Assets/International/V51-114/V44-3DASSETS-39415/beach-surf-and-paddle-kit-sit-on-top-kayak-07093469.glb",
+        "bytes": 116600,
+        "sha256": "c484253555b9fc554e48f5c2180f03654ccc21af8d6794d9b9aa71d9b5c30575",
+        "package": {
+          "path": "Delivery/V32/V44-3DASSETS-39415.glb.gz",
+          "format": "gzip-multipart-v1",
+          "sha256": "579d39637c1f13de13f7581ea86efe5dde6de08a7bc80ad5de06f9e67df75f41",
+          "bytes": 54623,
+          "parts": [
+            {
+              "path": "Delivery/V32/V44-3DASSETS-39415.glb.gz.part000",
+              "git_blob": "4929533a16c3729e2f6a31790d4a3edd89c14f07",
+              "bytes": 54623,
+              "sha256": "579d39637c1f13de13f7581ea86efe5dde6de08a7bc80ad5de06f9e67df75f41",
+              "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/4929533a16c3729e2f6a31790d4a3edd89c14f07"
+            }
+          ]
+        }
+      }
+    ],
+    "attribution_required": false,
+    "notice": "Sit On Top Kayak — 3D Assets (publisher-reported AI-assisted original). CC0 1.0 Universal: https://creativecommons.org/publicdomain/zero/1.0/\nSource: https://3dassets.dev/assets/beach-surf-and-paddle-kit-sit-on-top-kayak-07093469\nOriginal binary: https://cdn.3dassets.dev/assets/39415/v1/model.glb\nSHA-256: c484253555b9fc554e48f5c2180f03654ccc21af8d6794d9b9aa71d9b5c30575\nAttribution optional. No external resources or image/texture entries; source poster checked for obvious third-party branding. No legal guarantee beyond available evidence.\n",
+    "license_name": "CC0-1.0",
+    "license_verification_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_eligibility_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_production_selectable": false,
+    "license_evidence_path": "../Commercial_License_Register/license_policy_evidence/v51_source_review.jsonl#V44-3DASSETS-39415",
+    "license_evidence_sha256": "c8e8273794fd5e762a841711e5bbd10dfe22749c176cc4a826f9c3ae09beade1",
+    "dependency_evidence_ref": "license_policy_evidence/v51_dependency_review.jsonl#V44-3DASSETS-39415",
+    "dependency_evidence_sha256": "e6334c8bf968c58c8368732652e7e1db613591180c6a67727194e3e93645057c"
   }
 }

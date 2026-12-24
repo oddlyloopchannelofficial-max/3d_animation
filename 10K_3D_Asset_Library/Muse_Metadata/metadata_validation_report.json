@@ -1,15 +1,15 @@
 {
-  "checkpoint": "5a0caa0a73fe2bf5c54c1e87e32b6888ba4d00cc",
-  "assets": 2769,
-  "canonical_rows": 2769,
+  "checkpoint": "04ad7ce0a38d83dfaff8aeb50b2286773de3d627",
+  "assets": 2805,
+  "canonical_rows": 2805,
   "no_duplicate_ids": true,
   "no_orphan_metadata": true,
   "category_match": true,
   "original_sha256_preserved": true,
   "license_fields_preserved": true,
   "jsonl_csv_parse_pass": true,
-  "search_coverage": 2769,
-  "retrieval_reference_coverage": 2769,
+  "search_coverage": 2805,
+  "retrieval_reference_coverage": 2805,
   "fresh_remote_retrieval_samples": [
     {
       "id": "V38-KENNEY-HOLIDAY-KIT-REINDEER",
@@ -123,9 +123,9 @@
       "errors": []
     }
   ],
-  "existing_quality_measurement_coverage": 2769,
-  "fresh_original_parse_coverage": 1359,
-  "license_registry_consistent": 2769,
+  "existing_quality_measurement_coverage": 2805,
+  "fresh_original_parse_coverage": 1395,
+  "license_registry_consistent": 2805,
   "full_technical_validation": "PENDING",
   "connected_muse_runtime": "NOT_TESTED",
   "noncounted_reference_records": 7,
@@ -142,14 +142,14 @@
     "objects": 1055,
     "vehicles machinery": 476
   },
-  "schema_validation_pass": 2769,
+  "schema_validation_pass": 2805,
   "json_schema_validation": {
     "status": "PASS",
     "validated_records": 2754
   },
-  "previous_canonical_records_preserved_exactly": 2754,
-  "new_canonical_records": 15,
-  "new_pinned_remote_originals_verified": 15,
+  "previous_canonical_records_preserved_exactly": 2769,
+  "new_canonical_records": 36,
+  "new_pinned_remote_originals_verified": 36,
   "texture_placements_verified": 0,
   "vehicle_subtype_distribution": {
     "Trains railway": 18,
@@ -165,7 +165,7 @@
   "vehicle_details_extension": "Optional additional field allowed by existing V42 schema; untested fields explicitly pending.",
   "prior_search_tests": null,
   "previous_remote_retrieval_samples_reused": true,
-  "prior_remote_retrieval_samples_note": "V42 10 pinned samples retained. All 104 newly admitted originals independently retrieved in this run.",
+  "prior_remote_retrieval_samples_note": "Historical samples preserved; 36 V51 originals independently retrieved and byte-matched.",
   "new_originals_remote_checks": [
     {
       "id": "V44-3DASSETS-13675",
@@ -1278,14 +1278,14 @@
     "PARTIAL": 2,
     "FAIL": 3
   },
-  "license_record_coverage": 2769,
+  "license_record_coverage": 2805,
   "license_record_coverage_percent": 100.0,
-  "commercial_clearance_count": 15,
-  "source_grants_matched": 2735,
+  "commercial_clearance_count": 51,
+  "source_grants_matched": 2771,
   "license_audit_pending": 2754,
   "remaining_source_grants": 34,
-  "dependency_checks_verified": 1353,
-  "source_checkpoint": "9eaad5558b9d4b416cd77f7d552449ba46605047",
-  "new_verified_assets": 15,
-  "category_commit": "3f4cecca75e34b90a744d9d7850756afdc3faba9"
+  "dependency_checks_verified": 1389,
+  "source_checkpoint": "04ad7ce0a38d83dfaff8aeb50b2286773de3d627",
+  "new_verified_assets": 36,
+  "category_commit": "2c6e716371b8c8f4b081fbd417a3713a692c56b9"
 }
