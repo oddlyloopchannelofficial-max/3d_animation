@@ -371,7 +371,9 @@
         "license_verification_status",
         "commercial_eligibility_status",
         "pending_license_issues",
-        "commercial_production_selectable"
+        "commercial_production_selectable",
+        "dependency_evidence_ref",
+        "dependency_evidence_sha256"
       ],
       "properties": {
         "acquisition_batch": {
@@ -448,7 +450,19 @@
         "license_verification_status": {},
         "commercial_eligibility_status": {},
         "pending_license_issues": {},
-        "commercial_production_selectable": {}
+        "commercial_production_selectable": {},
+        "dependency_evidence_ref": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "dependency_evidence_sha256": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
       },
       "additionalProperties": true
     },
