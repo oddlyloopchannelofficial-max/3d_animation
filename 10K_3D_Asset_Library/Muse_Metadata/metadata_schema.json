@@ -1,7 +1,7 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://github.com/oddlyloopchannelofficial-max/3d_animation/blob/v21-10k-real-acquisition/10K_3D_Asset_Library/Muse_Metadata/metadata_schema.json",
-  "title": "Muse review-only metadata V42",
+  "title": "Muse metadata V48: evidence-backed license fields; production approval distinct",
   "type": "object",
   "required": [
     "appearance",
@@ -350,7 +350,28 @@
         "publisher",
         "redistribution",
         "source_identifier",
-        "source_platform"
+        "source_platform",
+        "original_source_url",
+        "license_name",
+        "commercial_use_allowed",
+        "commercial_animation_allowed",
+        "commercial_rendered_output_allowed",
+        "monetized_video_allowed",
+        "commercial_game_use_allowed",
+        "modification_allowed",
+        "original_binary_redistribution_allowed",
+        "texture_usage_allowed",
+        "dependency_redistribution_allowed",
+        "attribution_text",
+        "usage_restrictions",
+        "third_party_rights_notes",
+        "license_evidence_path",
+        "license_evidence_sha256",
+        "license_verification_date",
+        "license_verification_status",
+        "commercial_eligibility_status",
+        "pending_license_issues",
+        "commercial_production_selectable"
       ],
       "properties": {
         "acquisition_batch": {
@@ -406,7 +427,28 @@
         },
         "source_platform": {
           "type": "string"
-        }
+        },
+        "original_source_url": {},
+        "license_name": {},
+        "commercial_use_allowed": {},
+        "commercial_animation_allowed": {},
+        "commercial_rendered_output_allowed": {},
+        "monetized_video_allowed": {},
+        "commercial_game_use_allowed": {},
+        "modification_allowed": {},
+        "original_binary_redistribution_allowed": {},
+        "texture_usage_allowed": {},
+        "dependency_redistribution_allowed": {},
+        "attribution_text": {},
+        "usage_restrictions": {},
+        "third_party_rights_notes": {},
+        "license_evidence_path": {},
+        "license_evidence_sha256": {},
+        "license_verification_date": {},
+        "license_verification_status": {},
+        "commercial_eligibility_status": {},
+        "pending_license_issues": {},
+        "commercial_production_selectable": {}
       },
       "additionalProperties": true
     },

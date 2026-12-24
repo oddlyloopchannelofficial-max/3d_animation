@@ -5,9 +5,10 @@ OWNER='oddlyloopchannelofficial-max'
 REPOS={'muse-3d-'+x for x in ('historical-humans','modern-humans','clothing','animals','birds-aquatic','architecture','environments','vehicles-machinery','objects','materials')}
 def load(n):return json.loads((ROOT/n).read_text())
 def tokens(s):return set(re.findall(r'[\w]+',str(s).lower()))-{'a','the','in','of','with','for','and','model','find','asset'}
-def search(query,category=None,region=None,license=None,limit=10):
+def search(query,category=None,region=None,license=None,limit=10,commercial=False):
  q=tokens(query);res=[]
  for i,r in load('search_index.json').items():
+  if commercial and r.get('commercial_eligibility_status')!='VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE':continue
   if category and r['category']!=category or region and r['region']!=region or license and r['license']!=license:continue
   fields=[(r['title'],8),(r['keywords'],5),(r['synonyms'],4),(r['description'],3),(r['category'],2),(r['region'],2),(r['style'],2),(r['colors'],2),(r['materials'],2),(r['period'],2),(r['scene'],1),(r['regional_names'],2),(r['format'],1),(r['license'],1)]
   if r.get('rigged') is True:fields.append(('rigged skeleton skinned',4))
@@ -20,7 +21,7 @@ def search(query,category=None,region=None,license=None,limit=10):
   if q and not matched:continue
   score+=20*len(matched)/max(1,len(q))
   res.append((score,len(matched),i,r))
- return [{'asset_id':i,'score':round(s,2),'matched_terms':m,'title':r['title'],'category':r['category'],'region':r['region'],'license':r['license'],'format':r['format'],'metadata_record':r['record'],'selectable':False} for s,m,i,r in sorted(res,key=lambda t:(-t[0],-t[1],t[2]))[:limit]]
+ return [{'asset_id':i,'score':round(s,2),'matched_terms':m,'title':r['title'],'category':r['category'],'region':r['region'],'license':r['license'],'format':r['format'],'metadata_record':r['record'],'selectable':False,'commercial_eligibility_status':r.get('commercial_eligibility_status','PENDING_LICENSE_REVIEW'),'license_evidence_path':r.get('license_evidence_path'),'attribution_required':r.get('attribution_required')} for s,m,i,r in sorted(res,key=lambda t:(-t[0],-t[1],t[2]))[:limit]]
 def record(asset_id):
  e=load('asset_retrieval_index.json')[asset_id];loc=e['record'];p=ROOT/loc['path']
  with p.open() as f:
@@ -77,9 +78,9 @@ def retrieve(asset_id,cache,local_categories=None):
   if not dest.exists():dest.write_text(notice)
  return {'asset_id':asset_id,'revision':rev,'verified_files':outputs,'selectable':False,'runtime_compatibility':'PENDING_VALIDATION'}
 def main():
- p=argparse.ArgumentParser();p.add_argument('query',nargs='?',default='');p.add_argument('--id');p.add_argument('--retrieve',action='store_true');p.add_argument('--cache',default='muse-cache');p.add_argument('--local-categories');p.add_argument('--category');p.add_argument('--region');p.add_argument('--license');p.add_argument('--limit',type=int,default=10);p.add_argument('--approved',action='store_true');args=p.parse_args()
+ p=argparse.ArgumentParser();p.add_argument('query',nargs='?',default='');p.add_argument('--id');p.add_argument('--retrieve',action='store_true');p.add_argument('--cache',default='muse-cache');p.add_argument('--local-categories');p.add_argument('--category');p.add_argument('--region');p.add_argument('--license');p.add_argument('--limit',type=int,default=10);p.add_argument('--approved',action='store_true');p.add_argument('--commercial',action='store_true');args=p.parse_args()
  if args.approved:result=[] # no connected Muse approval, no false production selection
  elif args.id:result=retrieve(args.id,args.cache,args.local_categories) if args.retrieve else record(args.id)
- else:result=search(args.query,args.category,args.region,args.license,args.limit)
+ else:result=search(args.query,args.category,args.region,args.license,args.limit,args.commercial)
  print(json.dumps(result,ensure_ascii=False,indent=2))
 if __name__=='__main__':main()
