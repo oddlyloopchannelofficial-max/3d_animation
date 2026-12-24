@@ -1,1 +1,25 @@
-{"version":44,"source_acquisition_commit":"5a0caa0a73fe2bf5c54c1e87e32b6888ba4d00cc","source_asset_count":2754,"state":"LOCAL_RECONCILIATION_COMPLETE_CANONICAL_SNAPSHOT","next_metadata_batch":"append newly verified assets after current source commit","canonical_records":"records/<category>/part-NNN.jsonl","pending_reviews":"pending_metadata_review.jsonl","acquisition_count_unchanged":true,"last_verified_metadata_commit":"resolve pinned commit containing this file after remote verification","previous_metadata_commit":"67c6bff73ac7b6e178c41cc664bcdf4fdf160b13","new_records":104,"prior_records_preserved":2650,"pending_unverified_architecture":80,"license_record_coverage":2754,"license_record_coverage_percent":100.0,"commercial_clearance_count":0,"source_grants_matched":2720,"license_audit_pending":2754,"remaining_source_grants":34,"dependency_checks_verified":1338}
+{
+  "version": 50,
+  "source_acquisition_commit": "5a0caa0a73fe2bf5c54c1e87e32b6888ba4d00cc",
+  "source_asset_count": 2769,
+  "state": "V50_PARTIAL_NEW_REMOTE_VERIFIED_EXPECTED_BRANCH_UPDATE",
+  "next_metadata_batch": "append newly verified assets after current source commit",
+  "canonical_records": "records/<category>/part-NNN.jsonl",
+  "pending_reviews": "pending_metadata_review.jsonl",
+  "acquisition_count_unchanged": false,
+  "last_verified_metadata_commit": "resolve pinned commit containing this file after remote verification",
+  "previous_metadata_commit": "9eaad5558b9d4b416cd77f7d552449ba46605047",
+  "new_records": 15,
+  "prior_records_preserved": 2754,
+  "pending_unverified_architecture": 80,
+  "license_record_coverage": 2769,
+  "license_record_coverage_percent": 100.0,
+  "commercial_clearance_count": 15,
+  "source_grants_matched": 2735,
+  "license_audit_pending": 2754,
+  "remaining_source_grants": 34,
+  "dependency_checks_verified": 1353,
+  "source_checkpoint": "9eaad5558b9d4b416cd77f7d552449ba46605047",
+  "new_verified_assets": 15,
+  "category_commit": "3f4cecca75e34b90a744d9d7850756afdc3faba9"
+}

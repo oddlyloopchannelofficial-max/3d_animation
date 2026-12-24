@@ -1,0 +1,1066 @@
+{
+  "version": 50,
+  "batch": 113,
+  "previous_master": "9eaad5558b9d4b416cd77f7d552449ba46605047",
+  "category_commits": {
+    "muse-3d-vehicles-machinery": "3f4cecca75e34b90a744d9d7850756afdc3faba9"
+  },
+  "verified_assets": [
+    {
+      "license": "CC0-1.0",
+      "attribution_required": false,
+      "attribution_notice": "Long-nose conventional sleeper — 3D Assets (publisher-reported AI-assisted original). CC0 1.0 Universal: https://creativecommons.org/publicdomain/zero/1.0/\nSource: https://3dassets.dev/assets/long-haul-trucking-and-truck-stop-long-nose-sleeper-949ae647\nOriginal binary: https://cdn.3dassets.dev/assets/13943/v1/model.glb\nSHA-256: 1a81f11178492b7315bb32cb20678876bdfc434a5792b67b3c366eba65687f40\nAttribution optional. No external textures/resources detected; source poster checked for obvious third-party branding. No legal guarantee beyond available evidence.\n",
+      "context": "International generic vehicle, source-reported AI-assisted original",
+      "model_type": "GLB complete vehicle",
+      "description": "Long-nose conventional sleeper. Bounds 3.000 x 2.950 x 6.460 metres X/Y/Z. +Y up, cab nose +Z, axle X. Named wheel, door and coupling pivots where present. Clips: wheel-roll, cab-doors-open. Rigid node transforms, no skinning. No collision or navigation data. Metre-scale fifth-wheel connectors are documented for semitrailer assembly.",
+      "file_format": "GLB",
+      "regional_reference": "https://3dassets.dev/assets/long-haul-trucking-and-truck-stop-long-nose-sleeper-949ae647",
+      "sha256": "1a81f11178492b7315bb32cb20678876bdfc434a5792b67b3c366eba65687f40",
+      "files": [
+        {
+          "path": "Assets/International/V50-113/V44-3DASSETS-13943/long-haul-trucking-and-truck-stop-long-nose-sleeper-949ae647.glb",
+          "bytes": 190076,
+          "sha256": "1a81f11178492b7315bb32cb20678876bdfc434a5792b67b3c366eba65687f40",
+          "package": {
+            "path": "Delivery/V32/V44-3DASSETS-13943.glb.gz",
+            "format": "gzip-multipart-v1",
+            "sha256": "d8ad29637120b547d11aae3cc7211c3567ad0a1a45c3e75f1943042ce8c08e01",
+            "bytes": 36264,
+            "parts": [
+              {
+                "path": "Delivery/V32/V44-3DASSETS-13943.glb.gz.part000",
+                "git_blob": "a4bfa1f4fb98538dcce658de3cc45ce52962c08d",
+                "bytes": 36264,
+                "sha256": "d8ad29637120b547d11aae3cc7211c3567ad0a1a45c3e75f1943042ce8c08e01",
+                "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/a4bfa1f4fb98538dcce658de3cc45ce52962c08d"
+              }
+            ]
+          }
+        }
+      ],
+      "category": "vehicles machinery",
+      "batch": 113,
+      "vehicle_subtype": "Truck",
+      "id": "V44-3DASSETS-13943",
+      "name": "Long-nose conventional sleeper",
+      "source": "https://3dassets.dev/assets/long-haul-trucking-and-truck-stop-long-nose-sleeper-949ae647",
+      "download": "https://cdn.3dassets.dev/assets/13943/v1/model.glb",
+      "bytes": 190076,
+      "path": "Assets/International/V50-113/V44-3DASSETS-13943/long-haul-trucking-and-truck-stop-long-nose-sleeper-949ae647.glb",
+      "region": "International",
+      "repo": "muse-3d-vehicles-machinery",
+      "primary_sha256": "1a81f11178492b7315bb32cb20678876bdfc434a5792b67b3c366eba65687f40",
+      "remote_commit": "3f4cecca75e34b90a744d9d7850756afdc3faba9",
+      "remote_verified": true,
+      "master_commit": null,
+      "repository_url": "https://github.com/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery",
+      "preview": null,
+      "preview_local": null,
+      "preview_file": null,
+      "preview_url": null,
+      "creator": "3D Assets (provider-reported AI-assisted original)",
+      "evidence": "https://3dassets.dev/assets/long-haul-trucking-and-truck-stop-long-nose-sleeper-949ae647",
+      "redistribution": "CC0-1.0",
+      "quality_grade": "REVIEW_REQUIRED",
+      "status": "REVIEW_REQUIRED",
+      "selectable": false,
+      "counted_download": true,
+      "dependencies": [],
+      "textures": 0,
+      "muse_compatibility": "LIVE_TEST_PENDING",
+      "tags": [
+        "International",
+        "vehicles machinery",
+        "Truck"
+      ],
+      "validation": "Master_Control/QUALITY_TRACKER.json",
+      "visual_review": "SOURCE_POSTER_SCREENED"
+    },
+    {
+      "license": "CC0-1.0",
+      "attribution_required": false,
+      "attribution_notice": "Cab-over day cab tractor — 3D Assets (publisher-reported AI-assisted original). CC0 1.0 Universal: https://creativecommons.org/publicdomain/zero/1.0/\nSource: https://3dassets.dev/assets/long-haul-trucking-and-truck-stop-cabover-day-cab-2da6af6b\nOriginal binary: https://cdn.3dassets.dev/assets/13945/v1/model.glb\nSHA-256: bb9373e865b0e153e46f085b47d35d38a753c4b3c6ab7d6c489c14b07d963fba\nAttribution optional. No external textures/resources detected; source poster checked for obvious third-party branding. No legal guarantee beyond available evidence.\n",
+      "context": "International generic vehicle, source-reported AI-assisted original",
+      "model_type": "GLB complete vehicle",
+      "description": "Cab-over day cab tractor. Bounds 3.000 x 3.100 x 4.810 metres X/Y/Z. +Y up, cab nose +Z, axle X. Named wheel, door and coupling pivots where present. Clips: wheel-roll, cab-doors-open. Rigid node transforms, no skinning. No collision or navigation data. Metre-scale fifth-wheel connectors are documented for semitrailer assembly.",
+      "file_format": "GLB",
+      "regional_reference": "https://3dassets.dev/assets/long-haul-trucking-and-truck-stop-cabover-day-cab-2da6af6b",
+      "sha256": "bb9373e865b0e153e46f085b47d35d38a753c4b3c6ab7d6c489c14b07d963fba",
+      "files": [
+        {
+          "path": "Assets/International/V50-113/V44-3DASSETS-13945/long-haul-trucking-and-truck-stop-cabover-day-cab-2da6af6b.glb",
+          "bytes": 182372,
+          "sha256": "bb9373e865b0e153e46f085b47d35d38a753c4b3c6ab7d6c489c14b07d963fba",
+          "package": {
+            "path": "Delivery/V32/V44-3DASSETS-13945.glb.gz",
+            "format": "gzip-multipart-v1",
+            "sha256": "b14f5745af2fe3fc0406450c0b971b13440f2412a63ee1e56e2ef7538aaa5169",
+            "bytes": 35182,
+            "parts": [
+              {
+                "path": "Delivery/V32/V44-3DASSETS-13945.glb.gz.part000",
+                "git_blob": "cbf9eb0d577a4bbaff822e916e4780dc4c289b05",
+                "bytes": 35182,
+                "sha256": "b14f5745af2fe3fc0406450c0b971b13440f2412a63ee1e56e2ef7538aaa5169",
+                "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/cbf9eb0d577a4bbaff822e916e4780dc4c289b05"
+              }
+            ]
+          }
+        }
+      ],
+      "category": "vehicles machinery",
+      "batch": 113,
+      "vehicle_subtype": "Truck",
+      "id": "V44-3DASSETS-13945",
+      "name": "Cab-over day cab tractor",
+      "source": "https://3dassets.dev/assets/long-haul-trucking-and-truck-stop-cabover-day-cab-2da6af6b",
+      "download": "https://cdn.3dassets.dev/assets/13945/v1/model.glb",
+      "bytes": 182372,
+      "path": "Assets/International/V50-113/V44-3DASSETS-13945/long-haul-trucking-and-truck-stop-cabover-day-cab-2da6af6b.glb",
+      "region": "International",
+      "repo": "muse-3d-vehicles-machinery",
+      "primary_sha256": "bb9373e865b0e153e46f085b47d35d38a753c4b3c6ab7d6c489c14b07d963fba",
+      "remote_commit": "3f4cecca75e34b90a744d9d7850756afdc3faba9",
+      "remote_verified": true,
+      "master_commit": null,
+      "repository_url": "https://github.com/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery",
+      "preview": null,
+      "preview_local": null,
+      "preview_file": null,
+      "preview_url": null,
+      "creator": "3D Assets (provider-reported AI-assisted original)",
+      "evidence": "https://3dassets.dev/assets/long-haul-trucking-and-truck-stop-cabover-day-cab-2da6af6b",
+      "redistribution": "CC0-1.0",
+      "quality_grade": "REVIEW_REQUIRED",
+      "status": "REVIEW_REQUIRED",
+      "selectable": false,
+      "counted_download": true,
+      "dependencies": [],
+      "textures": 0,
+      "muse_compatibility": "LIVE_TEST_PENDING",
+      "tags": [
+        "International",
+        "vehicles machinery",
+        "Truck"
+      ],
+      "validation": "Master_Control/QUALITY_TRACKER.json",
+      "visual_review": "SOURCE_POSTER_SCREENED"
+    },
+    {
+      "license": "CC0-1.0",
+      "attribution_required": false,
+      "attribution_notice": "Heavy-haul four-axle tractor — 3D Assets (publisher-reported AI-assisted original). CC0 1.0 Universal: https://creativecommons.org/publicdomain/zero/1.0/\nSource: https://3dassets.dev/assets/long-haul-trucking-and-truck-stop-heavy-haul-8x4-154bb50c\nOriginal binary: https://cdn.3dassets.dev/assets/13949/v1/model.glb\nSHA-256: f072a3946ba636f4da763a09c9a5b5449c3759a84b722af70d6106d9453f0946\nAttribution optional. No external textures/resources detected; source poster checked for obvious third-party branding. No legal guarantee beyond available evidence.\n",
+      "context": "International generic vehicle, source-reported AI-assisted original",
+      "model_type": "GLB complete vehicle",
+      "description": "Heavy-haul four-axle tractor. Bounds 3.000 x 3.600 x 5.110 metres X/Y/Z. +Y up, cab nose +Z, axle X. Named wheel, door and coupling pivots where present. Clips: wheel-roll, cab-doors-open. Rigid node transforms, no skinning. No collision or navigation data. Metre-scale fifth-wheel connectors are documented for semitrailer assembly.",
+      "file_format": "GLB",
+      "regional_reference": "https://3dassets.dev/assets/long-haul-trucking-and-truck-stop-heavy-haul-8x4-154bb50c",
+      "sha256": "f072a3946ba636f4da763a09c9a5b5449c3759a84b722af70d6106d9453f0946",
+      "files": [
+        {
+          "path": "Assets/International/V50-113/V44-3DASSETS-13949/long-haul-trucking-and-truck-stop-heavy-haul-8x4-154bb50c.glb",
+          "bytes": 194388,
+          "sha256": "f072a3946ba636f4da763a09c9a5b5449c3759a84b722af70d6106d9453f0946",
+          "package": {
+            "path": "Delivery/V32/V44-3DASSETS-13949.glb.gz",
+            "format": "gzip-multipart-v1",
+            "sha256": "23b07c423a6564285453ffd7423eec98043bb8c3681b1dd826dfeacc11f73e25",
+            "bytes": 36805,
+            "parts": [
+              {
+                "path": "Delivery/V32/V44-3DASSETS-13949.glb.gz.part000",
+                "git_blob": "bccb3771b4d7351b487292ba147e2e008d0da2b4",
+                "bytes": 36805,
+                "sha256": "23b07c423a6564285453ffd7423eec98043bb8c3681b1dd826dfeacc11f73e25",
+                "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/bccb3771b4d7351b487292ba147e2e008d0da2b4"
+              }
+            ]
+          }
+        }
+      ],
+      "category": "vehicles machinery",
+      "batch": 113,
+      "vehicle_subtype": "Truck",
+      "id": "V44-3DASSETS-13949",
+      "name": "Heavy-haul four-axle tractor",
+      "source": "https://3dassets.dev/assets/long-haul-trucking-and-truck-stop-heavy-haul-8x4-154bb50c",
+      "download": "https://cdn.3dassets.dev/assets/13949/v1/model.glb",
+      "bytes": 194388,
+      "path": "Assets/International/V50-113/V44-3DASSETS-13949/long-haul-trucking-and-truck-stop-heavy-haul-8x4-154bb50c.glb",
+      "region": "International",
+      "repo": "muse-3d-vehicles-machinery",
+      "primary_sha256": "f072a3946ba636f4da763a09c9a5b5449c3759a84b722af70d6106d9453f0946",
+      "remote_commit": "3f4cecca75e34b90a744d9d7850756afdc3faba9",
+      "remote_verified": true,
+      "master_commit": null,
+      "repository_url": "https://github.com/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery",
+      "preview": null,
+      "preview_local": null,
+      "preview_file": null,
+      "preview_url": null,
+      "creator": "3D Assets (provider-reported AI-assisted original)",
+      "evidence": "https://3dassets.dev/assets/long-haul-trucking-and-truck-stop-heavy-haul-8x4-154bb50c",
+      "redistribution": "CC0-1.0",
+      "quality_grade": "REVIEW_REQUIRED",
+      "status": "REVIEW_REQUIRED",
+      "selectable": false,
+      "counted_download": true,
+      "dependencies": [],
+      "textures": 0,
+      "muse_compatibility": "LIVE_TEST_PENDING",
+      "tags": [
+        "International",
+        "vehicles machinery",
+        "Truck"
+      ],
+      "validation": "Master_Control/QUALITY_TRACKER.json",
+      "visual_review": "SOURCE_POSTER_SCREENED"
+    },
+    {
+      "license": "CC0-1.0",
+      "attribution_required": false,
+      "attribution_notice": "Dry van semitrailer — 3D Assets (publisher-reported AI-assisted original). CC0 1.0 Universal: https://creativecommons.org/publicdomain/zero/1.0/\nSource: https://3dassets.dev/assets/long-haul-trucking-and-truck-stop-dry-van-trailer-b8f9c5d8\nOriginal binary: https://cdn.3dassets.dev/assets/13950/v1/model.glb\nSHA-256: 60f081186034cf0623bdcbb8e3b7da53668f0bdb89890026bd2d161b34ba4a6d\nAttribution optional. No external textures/resources detected; source poster checked for obvious third-party branding. No legal guarantee beyond available evidence.\n",
+      "context": "International generic vehicle, source-reported AI-assisted original",
+      "model_type": "GLB complete vehicle",
+      "description": "Dry van semitrailer. Bounds 2.555 x 3.900 x 13.750 metres X/Y/Z. +Y up, cab nose +Z, axle X. Named wheel, door and coupling pivots where present. Clips: wheel-roll, rear-doors-open. Rigid node transforms, no skinning. No collision or navigation data. Metre-scale fifth-wheel connectors are documented for semitrailer assembly.",
+      "file_format": "GLB",
+      "regional_reference": "https://3dassets.dev/assets/long-haul-trucking-and-truck-stop-dry-van-trailer-b8f9c5d8",
+      "sha256": "60f081186034cf0623bdcbb8e3b7da53668f0bdb89890026bd2d161b34ba4a6d",
+      "files": [
+        {
+          "path": "Assets/International/V50-113/V44-3DASSETS-13950/long-haul-trucking-and-truck-stop-dry-van-trailer-b8f9c5d8.glb",
+          "bytes": 140664,
+          "sha256": "60f081186034cf0623bdcbb8e3b7da53668f0bdb89890026bd2d161b34ba4a6d",
+          "package": {
+            "path": "Delivery/V32/V44-3DASSETS-13950.glb.gz",
+            "format": "gzip-multipart-v1",
+            "sha256": "92291dc5a9833ebaf54388564592caf73dac4315b0f6bea47f2ea78ae8e377e4",
+            "bytes": 24143,
+            "parts": [
+              {
+                "path": "Delivery/V32/V44-3DASSETS-13950.glb.gz.part000",
+                "git_blob": "00b295d4a4e497311df548e22ae18c23d464f741",
+                "bytes": 24143,
+                "sha256": "92291dc5a9833ebaf54388564592caf73dac4315b0f6bea47f2ea78ae8e377e4",
+                "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/00b295d4a4e497311df548e22ae18c23d464f741"
+              }
+            ]
+          }
+        }
+      ],
+      "category": "vehicles machinery",
+      "batch": 113,
+      "vehicle_subtype": "Trailer",
+      "id": "V44-3DASSETS-13950",
+      "name": "Dry van semitrailer",
+      "source": "https://3dassets.dev/assets/long-haul-trucking-and-truck-stop-dry-van-trailer-b8f9c5d8",
+      "download": "https://cdn.3dassets.dev/assets/13950/v1/model.glb",
+      "bytes": 140664,
+      "path": "Assets/International/V50-113/V44-3DASSETS-13950/long-haul-trucking-and-truck-stop-dry-van-trailer-b8f9c5d8.glb",
+      "region": "International",
+      "repo": "muse-3d-vehicles-machinery",
+      "primary_sha256": "60f081186034cf0623bdcbb8e3b7da53668f0bdb89890026bd2d161b34ba4a6d",
+      "remote_commit": "3f4cecca75e34b90a744d9d7850756afdc3faba9",
+      "remote_verified": true,
+      "master_commit": null,
+      "repository_url": "https://github.com/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery",
+      "preview": null,
+      "preview_local": null,
+      "preview_file": null,
+      "preview_url": null,
+      "creator": "3D Assets (provider-reported AI-assisted original)",
+      "evidence": "https://3dassets.dev/assets/long-haul-trucking-and-truck-stop-dry-van-trailer-b8f9c5d8",
+      "redistribution": "CC0-1.0",
+      "quality_grade": "REVIEW_REQUIRED",
+      "status": "REVIEW_REQUIRED",
+      "selectable": false,
+      "counted_download": true,
+      "dependencies": [],
+      "textures": 0,
+      "muse_compatibility": "LIVE_TEST_PENDING",
+      "tags": [
+        "International",
+        "vehicles machinery",
+        "Trailer"
+      ],
+      "validation": "Master_Control/QUALITY_TRACKER.json",
+      "visual_review": "SOURCE_POSTER_SCREENED"
+    },
+    {
+      "license": "CC0-1.0",
+      "attribution_required": false,
+      "attribution_notice": "Flatbed semitrailer — 3D Assets (publisher-reported AI-assisted original). CC0 1.0 Universal: https://creativecommons.org/publicdomain/zero/1.0/\nSource: https://3dassets.dev/assets/long-haul-trucking-and-truck-stop-flatbed-trailer-98aa4380\nOriginal binary: https://cdn.3dassets.dev/assets/13952/v1/model.glb\nSHA-256: f9de160ad86c62cabd414e98522261bb81d4a70ede2556e673974cbea94fc263\nAttribution optional. No external textures/resources detected; source poster checked for obvious third-party branding. No legal guarantee beyond available evidence.\n",
+      "context": "International generic vehicle, source-reported AI-assisted original",
+      "model_type": "GLB complete vehicle",
+      "description": "Flatbed semitrailer. Bounds 2.450 x 1.300 x 13.750 metres X/Y/Z. +Y up, cab nose +Z, axle X. Named wheel, door and coupling pivots where present. Clips: wheel-roll. Rigid node transforms, no skinning. No collision or navigation data. Metre-scale fifth-wheel connectors are documented for semitrailer assembly.",
+      "file_format": "GLB",
+      "regional_reference": "https://3dassets.dev/assets/long-haul-trucking-and-truck-stop-flatbed-trailer-98aa4380",
+      "sha256": "f9de160ad86c62cabd414e98522261bb81d4a70ede2556e673974cbea94fc263",
+      "files": [
+        {
+          "path": "Assets/International/V50-113/V44-3DASSETS-13952/long-haul-trucking-and-truck-stop-flatbed-trailer-98aa4380.glb",
+          "bytes": 99740,
+          "sha256": "f9de160ad86c62cabd414e98522261bb81d4a70ede2556e673974cbea94fc263",
+          "package": {
+            "path": "Delivery/V32/V44-3DASSETS-13952.glb.gz",
+            "format": "gzip-multipart-v1",
+            "sha256": "849d207557e445c562c547967706150115fd3fa2b40b3cb42619d13cb336e1dc",
+            "bytes": 17992,
+            "parts": [
+              {
+                "path": "Delivery/V32/V44-3DASSETS-13952.glb.gz.part000",
+                "git_blob": "325bcd2c0fe7e5be87d5e4c115fbad74cc8aa514",
+                "bytes": 17992,
+                "sha256": "849d207557e445c562c547967706150115fd3fa2b40b3cb42619d13cb336e1dc",
+                "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/325bcd2c0fe7e5be87d5e4c115fbad74cc8aa514"
+              }
+            ]
+          }
+        }
+      ],
+      "category": "vehicles machinery",
+      "batch": 113,
+      "vehicle_subtype": "Trailer",
+      "id": "V44-3DASSETS-13952",
+      "name": "Flatbed semitrailer",
+      "source": "https://3dassets.dev/assets/long-haul-trucking-and-truck-stop-flatbed-trailer-98aa4380",
+      "download": "https://cdn.3dassets.dev/assets/13952/v1/model.glb",
+      "bytes": 99740,
+      "path": "Assets/International/V50-113/V44-3DASSETS-13952/long-haul-trucking-and-truck-stop-flatbed-trailer-98aa4380.glb",
+      "region": "International",
+      "repo": "muse-3d-vehicles-machinery",
+      "primary_sha256": "f9de160ad86c62cabd414e98522261bb81d4a70ede2556e673974cbea94fc263",
+      "remote_commit": "3f4cecca75e34b90a744d9d7850756afdc3faba9",
+      "remote_verified": true,
+      "master_commit": null,
+      "repository_url": "https://github.com/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery",
+      "preview": null,
+      "preview_local": null,
+      "preview_file": null,
+      "preview_url": null,
+      "creator": "3D Assets (provider-reported AI-assisted original)",
+      "evidence": "https://3dassets.dev/assets/long-haul-trucking-and-truck-stop-flatbed-trailer-98aa4380",
+      "redistribution": "CC0-1.0",
+      "quality_grade": "REVIEW_REQUIRED",
+      "status": "REVIEW_REQUIRED",
+      "selectable": false,
+      "counted_download": true,
+      "dependencies": [],
+      "textures": 0,
+      "muse_compatibility": "LIVE_TEST_PENDING",
+      "tags": [
+        "International",
+        "vehicles machinery",
+        "Trailer"
+      ],
+      "validation": "Master_Control/QUALITY_TRACKER.json",
+      "visual_review": "SOURCE_POSTER_SCREENED"
+    },
+    {
+      "license": "CC0-1.0",
+      "attribution_required": false,
+      "attribution_notice": "Fuel tanker semitrailer — 3D Assets (publisher-reported AI-assisted original). CC0 1.0 Universal: https://creativecommons.org/publicdomain/zero/1.0/\nSource: https://3dassets.dev/assets/long-haul-trucking-and-truck-stop-fuel-tanker-trailer-c8f36205\nOriginal binary: https://cdn.3dassets.dev/assets/13954/v1/model.glb\nSHA-256: c860f32ef551bc49baca92da3e1763a93bd76bfdd267b82f08d4c423ecdbd19a\nAttribution optional. No external textures/resources detected; source poster checked for obvious third-party branding. No legal guarantee beyond available evidence.\n",
+      "context": "International generic vehicle, source-reported AI-assisted original",
+      "model_type": "GLB complete vehicle",
+      "description": "Fuel tanker semitrailer. Bounds 2.450 x 3.369 x 12.150 metres X/Y/Z. +Y up, cab nose +Z, axle X. Named wheel, door and coupling pivots where present. Clips: wheel-roll. Rigid node transforms, no skinning. No collision or navigation data. Metre-scale fifth-wheel connectors are documented for semitrailer assembly.",
+      "file_format": "GLB",
+      "regional_reference": "https://3dassets.dev/assets/long-haul-trucking-and-truck-stop-fuel-tanker-trailer-c8f36205",
+      "sha256": "c860f32ef551bc49baca92da3e1763a93bd76bfdd267b82f08d4c423ecdbd19a",
+      "files": [
+        {
+          "path": "Assets/International/V50-113/V44-3DASSETS-13954/long-haul-trucking-and-truck-stop-fuel-tanker-trailer-c8f36205.glb",
+          "bytes": 203948,
+          "sha256": "c860f32ef551bc49baca92da3e1763a93bd76bfdd267b82f08d4c423ecdbd19a",
+          "package": {
+            "path": "Delivery/V32/V44-3DASSETS-13954.glb.gz",
+            "format": "gzip-multipart-v1",
+            "sha256": "e1605183de16d285aa14144c3e940e0bcb78e9059e21e82523f384093b2d0e2c",
+            "bytes": 33459,
+            "parts": [
+              {
+                "path": "Delivery/V32/V44-3DASSETS-13954.glb.gz.part000",
+                "git_blob": "c957575e72e5cae72cfe51f1da8b8d4c5282607d",
+                "bytes": 33459,
+                "sha256": "e1605183de16d285aa14144c3e940e0bcb78e9059e21e82523f384093b2d0e2c",
+                "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/c957575e72e5cae72cfe51f1da8b8d4c5282607d"
+              }
+            ]
+          }
+        }
+      ],
+      "category": "vehicles machinery",
+      "batch": 113,
+      "vehicle_subtype": "Trailer",
+      "id": "V44-3DASSETS-13954",
+      "name": "Fuel tanker semitrailer",
+      "source": "https://3dassets.dev/assets/long-haul-trucking-and-truck-stop-fuel-tanker-trailer-c8f36205",
+      "download": "https://cdn.3dassets.dev/assets/13954/v1/model.glb",
+      "bytes": 203948,
+      "path": "Assets/International/V50-113/V44-3DASSETS-13954/long-haul-trucking-and-truck-stop-fuel-tanker-trailer-c8f36205.glb",
+      "region": "International",
+      "repo": "muse-3d-vehicles-machinery",
+      "primary_sha256": "c860f32ef551bc49baca92da3e1763a93bd76bfdd267b82f08d4c423ecdbd19a",
+      "remote_commit": "3f4cecca75e34b90a744d9d7850756afdc3faba9",
+      "remote_verified": true,
+      "master_commit": null,
+      "repository_url": "https://github.com/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery",
+      "preview": null,
+      "preview_local": null,
+      "preview_file": null,
+      "preview_url": null,
+      "creator": "3D Assets (provider-reported AI-assisted original)",
+      "evidence": "https://3dassets.dev/assets/long-haul-trucking-and-truck-stop-fuel-tanker-trailer-c8f36205",
+      "redistribution": "CC0-1.0",
+      "quality_grade": "REVIEW_REQUIRED",
+      "status": "REVIEW_REQUIRED",
+      "selectable": false,
+      "counted_download": true,
+      "dependencies": [],
+      "textures": 0,
+      "muse_compatibility": "LIVE_TEST_PENDING",
+      "tags": [
+        "International",
+        "vehicles machinery",
+        "Trailer"
+      ],
+      "validation": "Master_Control/QUALITY_TRACKER.json",
+      "visual_review": "SOURCE_POSTER_SCREENED"
+    },
+    {
+      "license": "CC0-1.0",
+      "attribution_required": false,
+      "attribution_notice": "Two-deck car transporter — 3D Assets (publisher-reported AI-assisted original). CC0 1.0 Universal: https://creativecommons.org/publicdomain/zero/1.0/\nSource: https://3dassets.dev/assets/long-haul-trucking-and-truck-stop-car-transporter-trai-16ce8a86\nOriginal binary: https://cdn.3dassets.dev/assets/13958/v1/model.glb\nSHA-256: a6d61de4ddb16a0e52bba87377ae08d6499c747678a02a481b5ac747b5b1c7b8\nAttribution optional. No external textures/resources detected; source poster checked for obvious third-party branding. No legal guarantee beyond available evidence.\n",
+      "context": "International generic vehicle, source-reported AI-assisted original",
+      "model_type": "GLB complete vehicle",
+      "description": "Two-deck car transporter. Bounds 2.450 x 3.220 x 15.255 metres X/Y/Z. +Y up, cab nose +Z, axle X. Named wheel, door and coupling pivots where present. Clips: wheel-roll. Rigid node transforms, no skinning. No collision or navigation data. Metre-scale fifth-wheel connectors are documented for semitrailer assembly.",
+      "file_format": "GLB",
+      "regional_reference": "https://3dassets.dev/assets/long-haul-trucking-and-truck-stop-car-transporter-trai-16ce8a86",
+      "sha256": "a6d61de4ddb16a0e52bba87377ae08d6499c747678a02a481b5ac747b5b1c7b8",
+      "files": [
+        {
+          "path": "Assets/International/V50-113/V44-3DASSETS-13958/long-haul-trucking-and-truck-stop-car-transporter-trai-16ce8a86.glb",
+          "bytes": 109036,
+          "sha256": "a6d61de4ddb16a0e52bba87377ae08d6499c747678a02a481b5ac747b5b1c7b8",
+          "package": {
+            "path": "Delivery/V32/V44-3DASSETS-13958.glb.gz",
+            "format": "gzip-multipart-v1",
+            "sha256": "bfa001bfbdcfed45a3f32bf8893f7b75fab62c79cedfa3bdd68e38d021645389",
+            "bytes": 19451,
+            "parts": [
+              {
+                "path": "Delivery/V32/V44-3DASSETS-13958.glb.gz.part000",
+                "git_blob": "362a612c6206a1274bd9991a156203f2028d92c2",
+                "bytes": 19451,
+                "sha256": "bfa001bfbdcfed45a3f32bf8893f7b75fab62c79cedfa3bdd68e38d021645389",
+                "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/362a612c6206a1274bd9991a156203f2028d92c2"
+              }
+            ]
+          }
+        }
+      ],
+      "category": "vehicles machinery",
+      "batch": 113,
+      "vehicle_subtype": "Trailer",
+      "id": "V44-3DASSETS-13958",
+      "name": "Two-deck car transporter",
+      "source": "https://3dassets.dev/assets/long-haul-trucking-and-truck-stop-car-transporter-trai-16ce8a86",
+      "download": "https://cdn.3dassets.dev/assets/13958/v1/model.glb",
+      "bytes": 109036,
+      "path": "Assets/International/V50-113/V44-3DASSETS-13958/long-haul-trucking-and-truck-stop-car-transporter-trai-16ce8a86.glb",
+      "region": "International",
+      "repo": "muse-3d-vehicles-machinery",
+      "primary_sha256": "a6d61de4ddb16a0e52bba87377ae08d6499c747678a02a481b5ac747b5b1c7b8",
+      "remote_commit": "3f4cecca75e34b90a744d9d7850756afdc3faba9",
+      "remote_verified": true,
+      "master_commit": null,
+      "repository_url": "https://github.com/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery",
+      "preview": null,
+      "preview_local": null,
+      "preview_file": null,
+      "preview_url": null,
+      "creator": "3D Assets (provider-reported AI-assisted original)",
+      "evidence": "https://3dassets.dev/assets/long-haul-trucking-and-truck-stop-car-transporter-trai-16ce8a86",
+      "redistribution": "CC0-1.0",
+      "quality_grade": "REVIEW_REQUIRED",
+      "status": "REVIEW_REQUIRED",
+      "selectable": false,
+      "counted_download": true,
+      "dependencies": [],
+      "textures": 0,
+      "muse_compatibility": "LIVE_TEST_PENDING",
+      "tags": [
+        "International",
+        "vehicles machinery",
+        "Trailer"
+      ],
+      "validation": "Master_Control/QUALITY_TRACKER.json",
+      "visual_review": "SOURCE_POSTER_SCREENED"
+    },
+    {
+      "license": "CC0-1.0",
+      "attribution_required": false,
+      "attribution_notice": "Log-haul semitrailer — 3D Assets (publisher-reported AI-assisted original). CC0 1.0 Universal: https://creativecommons.org/publicdomain/zero/1.0/\nSource: https://3dassets.dev/assets/long-haul-trucking-and-truck-stop-log-trailer-9d3276de\nOriginal binary: https://cdn.3dassets.dev/assets/13959/v1/model.glb\nSHA-256: 04b5ac5e23154ad93b91f5e93da9344e5703408ae1f54719b38397c4b2c0730e\nAttribution optional. No external textures/resources detected; source poster checked for obvious third-party branding. No legal guarantee beyond available evidence.\n",
+      "context": "International generic vehicle, source-reported AI-assisted original",
+      "model_type": "GLB complete vehicle",
+      "description": "Log-haul semitrailer. Bounds 2.450 x 3.200 x 12.150 metres X/Y/Z. +Y up, cab nose +Z, axle X. Named wheel, door and coupling pivots where present. Clips: wheel-roll. Rigid node transforms, no skinning. No collision or navigation data. Metre-scale fifth-wheel connectors are documented for semitrailer assembly.",
+      "file_format": "GLB",
+      "regional_reference": "https://3dassets.dev/assets/long-haul-trucking-and-truck-stop-log-trailer-9d3276de",
+      "sha256": "04b5ac5e23154ad93b91f5e93da9344e5703408ae1f54719b38397c4b2c0730e",
+      "files": [
+        {
+          "path": "Assets/International/V50-113/V44-3DASSETS-13959/long-haul-trucking-and-truck-stop-log-trailer-9d3276de.glb",
+          "bytes": 106608,
+          "sha256": "04b5ac5e23154ad93b91f5e93da9344e5703408ae1f54719b38397c4b2c0730e",
+          "package": {
+            "path": "Delivery/V32/V44-3DASSETS-13959.glb.gz",
+            "format": "gzip-multipart-v1",
+            "sha256": "96844a08251f9ff7524a25f143a6dd5aa57e949a6e4472ddfa1734731587a8d8",
+            "bytes": 19058,
+            "parts": [
+              {
+                "path": "Delivery/V32/V44-3DASSETS-13959.glb.gz.part000",
+                "git_blob": "bcfd14d09622c9d1817d6891b376be62f54a0b0f",
+                "bytes": 19058,
+                "sha256": "96844a08251f9ff7524a25f143a6dd5aa57e949a6e4472ddfa1734731587a8d8",
+                "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/bcfd14d09622c9d1817d6891b376be62f54a0b0f"
+              }
+            ]
+          }
+        }
+      ],
+      "category": "vehicles machinery",
+      "batch": 113,
+      "vehicle_subtype": "Trailer",
+      "id": "V44-3DASSETS-13959",
+      "name": "Log-haul semitrailer",
+      "source": "https://3dassets.dev/assets/long-haul-trucking-and-truck-stop-log-trailer-9d3276de",
+      "download": "https://cdn.3dassets.dev/assets/13959/v1/model.glb",
+      "bytes": 106608,
+      "path": "Assets/International/V50-113/V44-3DASSETS-13959/long-haul-trucking-and-truck-stop-log-trailer-9d3276de.glb",
+      "region": "International",
+      "repo": "muse-3d-vehicles-machinery",
+      "primary_sha256": "04b5ac5e23154ad93b91f5e93da9344e5703408ae1f54719b38397c4b2c0730e",
+      "remote_commit": "3f4cecca75e34b90a744d9d7850756afdc3faba9",
+      "remote_verified": true,
+      "master_commit": null,
+      "repository_url": "https://github.com/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery",
+      "preview": null,
+      "preview_local": null,
+      "preview_file": null,
+      "preview_url": null,
+      "creator": "3D Assets (provider-reported AI-assisted original)",
+      "evidence": "https://3dassets.dev/assets/long-haul-trucking-and-truck-stop-log-trailer-9d3276de",
+      "redistribution": "CC0-1.0",
+      "quality_grade": "REVIEW_REQUIRED",
+      "status": "REVIEW_REQUIRED",
+      "selectable": false,
+      "counted_download": true,
+      "dependencies": [],
+      "textures": 0,
+      "muse_compatibility": "LIVE_TEST_PENDING",
+      "tags": [
+        "International",
+        "vehicles machinery",
+        "Trailer"
+      ],
+      "validation": "Master_Control/QUALITY_TRACKER.json",
+      "visual_review": "SOURCE_POSTER_SCREENED"
+    },
+    {
+      "license": "CC0-1.0",
+      "attribution_required": false,
+      "attribution_notice": "Ventilated livestock trailer — 3D Assets (publisher-reported AI-assisted original). CC0 1.0 Universal: https://creativecommons.org/publicdomain/zero/1.0/\nSource: https://3dassets.dev/assets/long-haul-trucking-and-truck-stop-livestock-trailer-36816ad0\nOriginal binary: https://cdn.3dassets.dev/assets/13962/v1/model.glb\nSHA-256: c9ef41135ce2c6900094561c9ecb6a30f6aac3e20da2bc62f3d408cea41f8d9d\nAttribution optional. No external textures/resources detected; source poster checked for obvious third-party branding. No legal guarantee beyond available evidence.\n",
+      "context": "International generic vehicle, source-reported AI-assisted original",
+      "model_type": "GLB complete vehicle",
+      "description": "Ventilated livestock trailer. Bounds 2.602 x 3.900 x 13.750 metres X/Y/Z. +Y up, cab nose +Z, axle X. Named wheel, door and coupling pivots where present. Clips: wheel-roll, rear-doors-open. Rigid node transforms, no skinning. No collision or navigation data. Metre-scale fifth-wheel connectors are documented for semitrailer assembly.",
+      "file_format": "GLB",
+      "regional_reference": "https://3dassets.dev/assets/long-haul-trucking-and-truck-stop-livestock-trailer-36816ad0",
+      "sha256": "c9ef41135ce2c6900094561c9ecb6a30f6aac3e20da2bc62f3d408cea41f8d9d",
+      "files": [
+        {
+          "path": "Assets/International/V50-113/V44-3DASSETS-13962/long-haul-trucking-and-truck-stop-livestock-trailer-36816ad0.glb",
+          "bytes": 245080,
+          "sha256": "c9ef41135ce2c6900094561c9ecb6a30f6aac3e20da2bc62f3d408cea41f8d9d",
+          "package": {
+            "path": "Delivery/V32/V44-3DASSETS-13962.glb.gz",
+            "format": "gzip-multipart-v1",
+            "sha256": "4d94504d950f3bf7f9f12c12b6f3551be46ab092ede07f4cf1ecdf98460aa4fe",
+            "bytes": 37287,
+            "parts": [
+              {
+                "path": "Delivery/V32/V44-3DASSETS-13962.glb.gz.part000",
+                "git_blob": "f8b25851909ec2a832c039f0f072533e211ea23d",
+                "bytes": 37287,
+                "sha256": "4d94504d950f3bf7f9f12c12b6f3551be46ab092ede07f4cf1ecdf98460aa4fe",
+                "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/f8b25851909ec2a832c039f0f072533e211ea23d"
+              }
+            ]
+          }
+        }
+      ],
+      "category": "vehicles machinery",
+      "batch": 113,
+      "vehicle_subtype": "Trailer",
+      "id": "V44-3DASSETS-13962",
+      "name": "Ventilated livestock trailer",
+      "source": "https://3dassets.dev/assets/long-haul-trucking-and-truck-stop-livestock-trailer-36816ad0",
+      "download": "https://cdn.3dassets.dev/assets/13962/v1/model.glb",
+      "bytes": 245080,
+      "path": "Assets/International/V50-113/V44-3DASSETS-13962/long-haul-trucking-and-truck-stop-livestock-trailer-36816ad0.glb",
+      "region": "International",
+      "repo": "muse-3d-vehicles-machinery",
+      "primary_sha256": "c9ef41135ce2c6900094561c9ecb6a30f6aac3e20da2bc62f3d408cea41f8d9d",
+      "remote_commit": "3f4cecca75e34b90a744d9d7850756afdc3faba9",
+      "remote_verified": true,
+      "master_commit": null,
+      "repository_url": "https://github.com/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery",
+      "preview": null,
+      "preview_local": null,
+      "preview_file": null,
+      "preview_url": null,
+      "creator": "3D Assets (provider-reported AI-assisted original)",
+      "evidence": "https://3dassets.dev/assets/long-haul-trucking-and-truck-stop-livestock-trailer-36816ad0",
+      "redistribution": "CC0-1.0",
+      "quality_grade": "REVIEW_REQUIRED",
+      "status": "REVIEW_REQUIRED",
+      "selectable": false,
+      "counted_download": true,
+      "dependencies": [],
+      "textures": 0,
+      "muse_compatibility": "LIVE_TEST_PENDING",
+      "tags": [
+        "International",
+        "vehicles machinery",
+        "Trailer"
+      ],
+      "validation": "Master_Control/QUALITY_TRACKER.json",
+      "visual_review": "SOURCE_POSTER_SCREENED"
+    },
+    {
+      "license": "CC0-1.0",
+      "attribution_required": false,
+      "attribution_notice": "Refrigerated rigid truck — 3D Assets (publisher-reported AI-assisted original). CC0 1.0 Universal: https://creativecommons.org/publicdomain/zero/1.0/\nSource: https://3dassets.dev/assets/long-haul-trucking-and-truck-stop-refrigerated-rigid-64c20541\nOriginal binary: https://cdn.3dassets.dev/assets/13963/v1/model.glb\nSHA-256: 08587c383da85cf6d6ae85e3ec31aaba79c55f883297a1b4c1804d71c945f032\nAttribution optional. No external textures/resources detected; source poster checked for obvious third-party branding. No legal guarantee beyond available evidence.\n",
+      "context": "International generic vehicle, source-reported AI-assisted original",
+      "model_type": "GLB complete vehicle",
+      "description": "Refrigerated rigid truck. Bounds 3.000 x 3.640 x 7.360 metres X/Y/Z. +Y up, cab nose +Z, axle X. Named wheel, door and coupling pivots where present. Clips: wheel-roll, cab-doors-open. Rigid node transforms, no skinning. No collision or navigation data. Metre-scale fifth-wheel connectors are documented for semitrailer assembly.",
+      "file_format": "GLB",
+      "regional_reference": "https://3dassets.dev/assets/long-haul-trucking-and-truck-stop-refrigerated-rigid-64c20541",
+      "sha256": "08587c383da85cf6d6ae85e3ec31aaba79c55f883297a1b4c1804d71c945f032",
+      "files": [
+        {
+          "path": "Assets/International/V50-113/V44-3DASSETS-13963/long-haul-trucking-and-truck-stop-refrigerated-rigid-64c20541.glb",
+          "bytes": 202448,
+          "sha256": "08587c383da85cf6d6ae85e3ec31aaba79c55f883297a1b4c1804d71c945f032",
+          "package": {
+            "path": "Delivery/V32/V44-3DASSETS-13963.glb.gz",
+            "format": "gzip-multipart-v1",
+            "sha256": "8e8ad173470958e3c09b5c3972d838382d5606b74a65712d22276f9fcc7b62df",
+            "bytes": 38921,
+            "parts": [
+              {
+                "path": "Delivery/V32/V44-3DASSETS-13963.glb.gz.part000",
+                "git_blob": "47c7f2a1dbbac469f031b215945b665ffac71d82",
+                "bytes": 38921,
+                "sha256": "8e8ad173470958e3c09b5c3972d838382d5606b74a65712d22276f9fcc7b62df",
+                "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/47c7f2a1dbbac469f031b215945b665ffac71d82"
+              }
+            ]
+          }
+        }
+      ],
+      "category": "vehicles machinery",
+      "batch": 113,
+      "vehicle_subtype": "Truck",
+      "id": "V44-3DASSETS-13963",
+      "name": "Refrigerated rigid truck",
+      "source": "https://3dassets.dev/assets/long-haul-trucking-and-truck-stop-refrigerated-rigid-64c20541",
+      "download": "https://cdn.3dassets.dev/assets/13963/v1/model.glb",
+      "bytes": 202448,
+      "path": "Assets/International/V50-113/V44-3DASSETS-13963/long-haul-trucking-and-truck-stop-refrigerated-rigid-64c20541.glb",
+      "region": "International",
+      "repo": "muse-3d-vehicles-machinery",
+      "primary_sha256": "08587c383da85cf6d6ae85e3ec31aaba79c55f883297a1b4c1804d71c945f032",
+      "remote_commit": "3f4cecca75e34b90a744d9d7850756afdc3faba9",
+      "remote_verified": true,
+      "master_commit": null,
+      "repository_url": "https://github.com/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery",
+      "preview": null,
+      "preview_local": null,
+      "preview_file": null,
+      "preview_url": null,
+      "creator": "3D Assets (provider-reported AI-assisted original)",
+      "evidence": "https://3dassets.dev/assets/long-haul-trucking-and-truck-stop-refrigerated-rigid-64c20541",
+      "redistribution": "CC0-1.0",
+      "quality_grade": "REVIEW_REQUIRED",
+      "status": "REVIEW_REQUIRED",
+      "selectable": false,
+      "counted_download": true,
+      "dependencies": [],
+      "textures": 0,
+      "muse_compatibility": "LIVE_TEST_PENDING",
+      "tags": [
+        "International",
+        "vehicles machinery",
+        "Truck"
+      ],
+      "validation": "Master_Control/QUALITY_TRACKER.json",
+      "visual_review": "SOURCE_POSTER_SCREENED"
+    },
+    {
+      "license": "CC0-1.0",
+      "attribution_required": false,
+      "attribution_notice": "Rigid tipper truck — 3D Assets (publisher-reported AI-assisted original). CC0 1.0 Universal: https://creativecommons.org/publicdomain/zero/1.0/\nSource: https://3dassets.dev/assets/long-haul-trucking-and-truck-stop-tipper-rigid-e667843c\nOriginal binary: https://cdn.3dassets.dev/assets/13965/v1/model.glb\nSHA-256: 434d1f0d7ae9acbc66f124c57e239a9d747d3769b5a7636861b2b33e143a3a01\nAttribution optional. No external textures/resources detected; source poster checked for obvious third-party branding. No legal guarantee beyond available evidence.\n",
+      "context": "International generic vehicle, source-reported AI-assisted original",
+      "model_type": "GLB complete vehicle",
+      "description": "Rigid tipper truck. Bounds 3.000 x 3.100 x 7.360 metres X/Y/Z. +Y up, cab nose +Z, axle X. Named wheel, door and coupling pivots where present. Clips: wheel-roll, cab-doors-open. Rigid node transforms, no skinning. No collision or navigation data. Metre-scale fifth-wheel connectors are documented for semitrailer assembly.",
+      "file_format": "GLB",
+      "regional_reference": "https://3dassets.dev/assets/long-haul-trucking-and-truck-stop-tipper-rigid-e667843c",
+      "sha256": "434d1f0d7ae9acbc66f124c57e239a9d747d3769b5a7636861b2b33e143a3a01",
+      "files": [
+        {
+          "path": "Assets/International/V50-113/V44-3DASSETS-13965/long-haul-trucking-and-truck-stop-tipper-rigid-e667843c.glb",
+          "bytes": 176608,
+          "sha256": "434d1f0d7ae9acbc66f124c57e239a9d747d3769b5a7636861b2b33e143a3a01",
+          "package": {
+            "path": "Delivery/V32/V44-3DASSETS-13965.glb.gz",
+            "format": "gzip-multipart-v1",
+            "sha256": "fb6306a77ed90ba4e97d656da7dcf183f88b5c0acd11748d1d27fc40052ffbbd",
+            "bytes": 33965,
+            "parts": [
+              {
+                "path": "Delivery/V32/V44-3DASSETS-13965.glb.gz.part000",
+                "git_blob": "bcec73b0825b665a55b77f2e547c25321f9727f7",
+                "bytes": 33965,
+                "sha256": "fb6306a77ed90ba4e97d656da7dcf183f88b5c0acd11748d1d27fc40052ffbbd",
+                "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/bcec73b0825b665a55b77f2e547c25321f9727f7"
+              }
+            ]
+          }
+        }
+      ],
+      "category": "vehicles machinery",
+      "batch": 113,
+      "vehicle_subtype": "Truck",
+      "id": "V44-3DASSETS-13965",
+      "name": "Rigid tipper truck",
+      "source": "https://3dassets.dev/assets/long-haul-trucking-and-truck-stop-tipper-rigid-e667843c",
+      "download": "https://cdn.3dassets.dev/assets/13965/v1/model.glb",
+      "bytes": 176608,
+      "path": "Assets/International/V50-113/V44-3DASSETS-13965/long-haul-trucking-and-truck-stop-tipper-rigid-e667843c.glb",
+      "region": "International",
+      "repo": "muse-3d-vehicles-machinery",
+      "primary_sha256": "434d1f0d7ae9acbc66f124c57e239a9d747d3769b5a7636861b2b33e143a3a01",
+      "remote_commit": "3f4cecca75e34b90a744d9d7850756afdc3faba9",
+      "remote_verified": true,
+      "master_commit": null,
+      "repository_url": "https://github.com/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery",
+      "preview": null,
+      "preview_local": null,
+      "preview_file": null,
+      "preview_url": null,
+      "creator": "3D Assets (provider-reported AI-assisted original)",
+      "evidence": "https://3dassets.dev/assets/long-haul-trucking-and-truck-stop-tipper-rigid-e667843c",
+      "redistribution": "CC0-1.0",
+      "quality_grade": "REVIEW_REQUIRED",
+      "status": "REVIEW_REQUIRED",
+      "selectable": false,
+      "counted_download": true,
+      "dependencies": [],
+      "textures": 0,
+      "muse_compatibility": "LIVE_TEST_PENDING",
+      "tags": [
+        "International",
+        "vehicles machinery",
+        "Truck"
+      ],
+      "validation": "Master_Control/QUALITY_TRACKER.json",
+      "visual_review": "SOURCE_POSTER_SCREENED"
+    },
+    {
+      "license": "CC0-1.0",
+      "attribution_required": false,
+      "attribution_notice": "Heavy recovery wrecker — 3D Assets (publisher-reported AI-assisted original). CC0 1.0 Universal: https://creativecommons.org/publicdomain/zero/1.0/\nSource: https://3dassets.dev/assets/long-haul-trucking-and-truck-stop-heavy-wrecker-e8ae71a9\nOriginal binary: https://cdn.3dassets.dev/assets/13966/v1/model.glb\nSHA-256: edd484ee705983bb936ef829f5e3fe84a3dfbaec8f7ef082ef1ad9e76dc78838\nAttribution optional. No external textures/resources detected; source poster checked for obvious third-party branding. No legal guarantee beyond available evidence.\n",
+      "context": "International generic vehicle, source-reported AI-assisted original",
+      "model_type": "GLB complete vehicle",
+      "description": "Heavy recovery wrecker. Bounds 3.000 x 3.319 x 7.360 metres X/Y/Z. +Y up, cab nose +Z, axle X. Named wheel, door and coupling pivots where present. Clips: wheel-roll, cab-doors-open. Rigid node transforms, no skinning. No collision or navigation data. Metre-scale fifth-wheel connectors are documented for semitrailer assembly.",
+      "file_format": "GLB",
+      "regional_reference": "https://3dassets.dev/assets/long-haul-trucking-and-truck-stop-heavy-wrecker-e8ae71a9",
+      "sha256": "edd484ee705983bb936ef829f5e3fe84a3dfbaec8f7ef082ef1ad9e76dc78838",
+      "files": [
+        {
+          "path": "Assets/International/V50-113/V44-3DASSETS-13966/long-haul-trucking-and-truck-stop-heavy-wrecker-e8ae71a9.glb",
+          "bytes": 181448,
+          "sha256": "edd484ee705983bb936ef829f5e3fe84a3dfbaec8f7ef082ef1ad9e76dc78838",
+          "package": {
+            "path": "Delivery/V32/V44-3DASSETS-13966.glb.gz",
+            "format": "gzip-multipart-v1",
+            "sha256": "44375b8a977aee6f944938301e1941c1cbe7a3138e2910604afc46d8116abeba",
+            "bytes": 34881,
+            "parts": [
+              {
+                "path": "Delivery/V32/V44-3DASSETS-13966.glb.gz.part000",
+                "git_blob": "41befe433b9fb5c8099c803eefa8aaf0db9a48df",
+                "bytes": 34881,
+                "sha256": "44375b8a977aee6f944938301e1941c1cbe7a3138e2910604afc46d8116abeba",
+                "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/41befe433b9fb5c8099c803eefa8aaf0db9a48df"
+              }
+            ]
+          }
+        }
+      ],
+      "category": "vehicles machinery",
+      "batch": 113,
+      "vehicle_subtype": "Truck",
+      "id": "V44-3DASSETS-13966",
+      "name": "Heavy recovery wrecker",
+      "source": "https://3dassets.dev/assets/long-haul-trucking-and-truck-stop-heavy-wrecker-e8ae71a9",
+      "download": "https://cdn.3dassets.dev/assets/13966/v1/model.glb",
+      "bytes": 181448,
+      "path": "Assets/International/V50-113/V44-3DASSETS-13966/long-haul-trucking-and-truck-stop-heavy-wrecker-e8ae71a9.glb",
+      "region": "International",
+      "repo": "muse-3d-vehicles-machinery",
+      "primary_sha256": "edd484ee705983bb936ef829f5e3fe84a3dfbaec8f7ef082ef1ad9e76dc78838",
+      "remote_commit": "3f4cecca75e34b90a744d9d7850756afdc3faba9",
+      "remote_verified": true,
+      "master_commit": null,
+      "repository_url": "https://github.com/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery",
+      "preview": null,
+      "preview_local": null,
+      "preview_file": null,
+      "preview_url": null,
+      "creator": "3D Assets (provider-reported AI-assisted original)",
+      "evidence": "https://3dassets.dev/assets/long-haul-trucking-and-truck-stop-heavy-wrecker-e8ae71a9",
+      "redistribution": "CC0-1.0",
+      "quality_grade": "REVIEW_REQUIRED",
+      "status": "REVIEW_REQUIRED",
+      "selectable": false,
+      "counted_download": true,
+      "dependencies": [],
+      "textures": 0,
+      "muse_compatibility": "LIVE_TEST_PENDING",
+      "tags": [
+        "International",
+        "vehicles machinery",
+        "Truck"
+      ],
+      "validation": "Master_Control/QUALITY_TRACKER.json",
+      "visual_review": "SOURCE_POSTER_SCREENED"
+    },
+    {
+      "license": "CC0-1.0",
+      "attribution_required": false,
+      "attribution_notice": "Rigid fuel bowser — 3D Assets (publisher-reported AI-assisted original). CC0 1.0 Universal: https://creativecommons.org/publicdomain/zero/1.0/\nSource: https://3dassets.dev/assets/long-haul-trucking-and-truck-stop-fuel-bowser-rigid-e5dc7f57\nOriginal binary: https://cdn.3dassets.dev/assets/13968/v1/model.glb\nSHA-256: 999de3d4546de01e061c5c1cca928bb6df3fed642b3d3fb3948abee2225f6002\nAttribution optional. No external textures/resources detected; source poster checked for obvious third-party branding. No legal guarantee beyond available evidence.\n",
+      "context": "International generic vehicle, source-reported AI-assisted original",
+      "model_type": "GLB complete vehicle",
+      "description": "Rigid fuel bowser. Bounds 3.000 x 3.200 x 7.360 metres X/Y/Z. +Y up, cab nose +Z, axle X. Named wheel, door and coupling pivots where present. Clips: wheel-roll, cab-doors-open. Rigid node transforms, no skinning. No collision or navigation data. Metre-scale fifth-wheel connectors are documented for semitrailer assembly.",
+      "file_format": "GLB",
+      "regional_reference": "https://3dassets.dev/assets/long-haul-trucking-and-truck-stop-fuel-bowser-rigid-e5dc7f57",
+      "sha256": "999de3d4546de01e061c5c1cca928bb6df3fed642b3d3fb3948abee2225f6002",
+      "files": [
+        {
+          "path": "Assets/International/V50-113/V44-3DASSETS-13968/long-haul-trucking-and-truck-stop-fuel-bowser-rigid-e5dc7f57.glb",
+          "bytes": 186672,
+          "sha256": "999de3d4546de01e061c5c1cca928bb6df3fed642b3d3fb3948abee2225f6002",
+          "package": {
+            "path": "Delivery/V32/V44-3DASSETS-13968.glb.gz",
+            "format": "gzip-multipart-v1",
+            "sha256": "1fd6ed9593897f37e19275d37196e1c7e8106cb44e96381575e4372b861c928f",
+            "bytes": 36229,
+            "parts": [
+              {
+                "path": "Delivery/V32/V44-3DASSETS-13968.glb.gz.part000",
+                "git_blob": "a16332758a8e715acffde80f6657a62ea19911a7",
+                "bytes": 36229,
+                "sha256": "1fd6ed9593897f37e19275d37196e1c7e8106cb44e96381575e4372b861c928f",
+                "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/a16332758a8e715acffde80f6657a62ea19911a7"
+              }
+            ]
+          }
+        }
+      ],
+      "category": "vehicles machinery",
+      "batch": 113,
+      "vehicle_subtype": "Truck",
+      "id": "V44-3DASSETS-13968",
+      "name": "Rigid fuel bowser",
+      "source": "https://3dassets.dev/assets/long-haul-trucking-and-truck-stop-fuel-bowser-rigid-e5dc7f57",
+      "download": "https://cdn.3dassets.dev/assets/13968/v1/model.glb",
+      "bytes": 186672,
+      "path": "Assets/International/V50-113/V44-3DASSETS-13968/long-haul-trucking-and-truck-stop-fuel-bowser-rigid-e5dc7f57.glb",
+      "region": "International",
+      "repo": "muse-3d-vehicles-machinery",
+      "primary_sha256": "999de3d4546de01e061c5c1cca928bb6df3fed642b3d3fb3948abee2225f6002",
+      "remote_commit": "3f4cecca75e34b90a744d9d7850756afdc3faba9",
+      "remote_verified": true,
+      "master_commit": null,
+      "repository_url": "https://github.com/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery",
+      "preview": null,
+      "preview_local": null,
+      "preview_file": null,
+      "preview_url": null,
+      "creator": "3D Assets (provider-reported AI-assisted original)",
+      "evidence": "https://3dassets.dev/assets/long-haul-trucking-and-truck-stop-fuel-bowser-rigid-e5dc7f57",
+      "redistribution": "CC0-1.0",
+      "quality_grade": "REVIEW_REQUIRED",
+      "status": "REVIEW_REQUIRED",
+      "selectable": false,
+      "counted_download": true,
+      "dependencies": [],
+      "textures": 0,
+      "muse_compatibility": "LIVE_TEST_PENDING",
+      "tags": [
+        "International",
+        "vehicles machinery",
+        "Truck"
+      ],
+      "validation": "Master_Control/QUALITY_TRACKER.json",
+      "visual_review": "SOURCE_POSTER_SCREENED"
+    },
+    {
+      "license": "CC0-1.0",
+      "attribution_required": false,
+      "attribution_notice": "Rear-loading refuse truck — 3D Assets (publisher-reported AI-assisted original). CC0 1.0 Universal: https://creativecommons.org/publicdomain/zero/1.0/\nSource: https://3dassets.dev/assets/long-haul-trucking-and-truck-stop-refuse-truck-754620e9\nOriginal binary: https://cdn.3dassets.dev/assets/13969/v1/model.glb\nSHA-256: f25c853bee0d9ae14c3d935bc029fa8741e7a3650ab0d052a944310cdeba0e43\nAttribution optional. No external textures/resources detected; source poster checked for obvious third-party branding. No legal guarantee beyond available evidence.\n",
+      "context": "International generic vehicle, source-reported AI-assisted original",
+      "model_type": "GLB complete vehicle",
+      "description": "Rear-loading refuse truck. Bounds 3.000 x 3.440 x 7.410 metres X/Y/Z. +Y up, cab nose +Z, axle X. Named wheel, door and coupling pivots where present. Clips: wheel-roll, cab-doors-open. Rigid node transforms, no skinning. No collision or navigation data. Metre-scale fifth-wheel connectors are documented for semitrailer assembly.",
+      "file_format": "GLB",
+      "regional_reference": "https://3dassets.dev/assets/long-haul-trucking-and-truck-stop-refuse-truck-754620e9",
+      "sha256": "f25c853bee0d9ae14c3d935bc029fa8741e7a3650ab0d052a944310cdeba0e43",
+      "files": [
+        {
+          "path": "Assets/International/V50-113/V44-3DASSETS-13969/long-haul-trucking-and-truck-stop-refuse-truck-754620e9.glb",
+          "bytes": 190068,
+          "sha256": "f25c853bee0d9ae14c3d935bc029fa8741e7a3650ab0d052a944310cdeba0e43",
+          "package": {
+            "path": "Delivery/V32/V44-3DASSETS-13969.glb.gz",
+            "format": "gzip-multipart-v1",
+            "sha256": "9d68b13b9f7879a0e695fc4a4a0d642c0c779dad539bda4df9aa54e2a4117afe",
+            "bytes": 36610,
+            "parts": [
+              {
+                "path": "Delivery/V32/V44-3DASSETS-13969.glb.gz.part000",
+                "git_blob": "4cff8b59f7849f1454a62a20ca7764cdf4004806",
+                "bytes": 36610,
+                "sha256": "9d68b13b9f7879a0e695fc4a4a0d642c0c779dad539bda4df9aa54e2a4117afe",
+                "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/4cff8b59f7849f1454a62a20ca7764cdf4004806"
+              }
+            ]
+          }
+        }
+      ],
+      "category": "vehicles machinery",
+      "batch": 113,
+      "vehicle_subtype": "Truck",
+      "id": "V44-3DASSETS-13969",
+      "name": "Rear-loading refuse truck",
+      "source": "https://3dassets.dev/assets/long-haul-trucking-and-truck-stop-refuse-truck-754620e9",
+      "download": "https://cdn.3dassets.dev/assets/13969/v1/model.glb",
+      "bytes": 190068,
+      "path": "Assets/International/V50-113/V44-3DASSETS-13969/long-haul-trucking-and-truck-stop-refuse-truck-754620e9.glb",
+      "region": "International",
+      "repo": "muse-3d-vehicles-machinery",
+      "primary_sha256": "f25c853bee0d9ae14c3d935bc029fa8741e7a3650ab0d052a944310cdeba0e43",
+      "remote_commit": "3f4cecca75e34b90a744d9d7850756afdc3faba9",
+      "remote_verified": true,
+      "master_commit": null,
+      "repository_url": "https://github.com/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery",
+      "preview": null,
+      "preview_local": null,
+      "preview_file": null,
+      "preview_url": null,
+      "creator": "3D Assets (provider-reported AI-assisted original)",
+      "evidence": "https://3dassets.dev/assets/long-haul-trucking-and-truck-stop-refuse-truck-754620e9",
+      "redistribution": "CC0-1.0",
+      "quality_grade": "REVIEW_REQUIRED",
+      "status": "REVIEW_REQUIRED",
+      "selectable": false,
+      "counted_download": true,
+      "dependencies": [],
+      "textures": 0,
+      "muse_compatibility": "LIVE_TEST_PENDING",
+      "tags": [
+        "International",
+        "vehicles machinery",
+        "Truck"
+      ],
+      "validation": "Master_Control/QUALITY_TRACKER.json",
+      "visual_review": "SOURCE_POSTER_SCREENED"
+    },
+    {
+      "license": "CC0-1.0",
+      "attribution_required": false,
+      "attribution_notice": "Rigid-truck drawbar trailer — 3D Assets (publisher-reported AI-assisted original). CC0 1.0 Universal: https://creativecommons.org/publicdomain/zero/1.0/\nSource: https://3dassets.dev/assets/long-haul-trucking-and-truck-stop-drawbar-trailer-1effca8c\nOriginal binary: https://cdn.3dassets.dev/assets/13970/v1/model.glb\nSHA-256: 2a4919b561b6436740dfd6be19fdae41a35d76527c7797537e9c4a2542a644c6\nAttribution optional. No external textures/resources detected; source poster checked for obvious third-party branding. No legal guarantee beyond available evidence.\n",
+      "context": "International generic vehicle, source-reported AI-assisted original",
+      "model_type": "GLB complete vehicle",
+      "description": "Rigid-truck drawbar trailer. Bounds 2.400 x 3.500 x 6.230 metres X/Y/Z. +Y up, cab nose +Z, axle X. Named wheel, door and coupling pivots where present. Clips: wheel-roll. Rigid node transforms, no skinning. No collision or navigation data. Metre-scale fifth-wheel connectors are documented for semitrailer assembly.",
+      "file_format": "GLB",
+      "regional_reference": "https://3dassets.dev/assets/long-haul-trucking-and-truck-stop-drawbar-trailer-1effca8c",
+      "sha256": "2a4919b561b6436740dfd6be19fdae41a35d76527c7797537e9c4a2542a644c6",
+      "files": [
+        {
+          "path": "Assets/International/V50-113/V44-3DASSETS-13970/long-haul-trucking-and-truck-stop-drawbar-trailer-1effca8c.glb",
+          "bytes": 53780,
+          "sha256": "2a4919b561b6436740dfd6be19fdae41a35d76527c7797537e9c4a2542a644c6",
+          "package": {
+            "path": "Delivery/V32/V44-3DASSETS-13970.glb.gz",
+            "format": "gzip-multipart-v1",
+            "sha256": "f1b056e274574f320ef4b7e00279c046945768f37261f5b755435ffe8f7451c8",
+            "bytes": 11112,
+            "parts": [
+              {
+                "path": "Delivery/V32/V44-3DASSETS-13970.glb.gz.part000",
+                "git_blob": "174c8c3c63b1d56af28bddff2a367737cb6941fc",
+                "bytes": 11112,
+                "sha256": "f1b056e274574f320ef4b7e00279c046945768f37261f5b755435ffe8f7451c8",
+                "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/174c8c3c63b1d56af28bddff2a367737cb6941fc"
+              }
+            ]
+          }
+        }
+      ],
+      "category": "vehicles machinery",
+      "batch": 113,
+      "vehicle_subtype": "Trailer",
+      "id": "V44-3DASSETS-13970",
+      "name": "Rigid-truck drawbar trailer",
+      "source": "https://3dassets.dev/assets/long-haul-trucking-and-truck-stop-drawbar-trailer-1effca8c",
+      "download": "https://cdn.3dassets.dev/assets/13970/v1/model.glb",
+      "bytes": 53780,
+      "path": "Assets/International/V50-113/V44-3DASSETS-13970/long-haul-trucking-and-truck-stop-drawbar-trailer-1effca8c.glb",
+      "region": "International",
+      "repo": "muse-3d-vehicles-machinery",
+      "primary_sha256": "2a4919b561b6436740dfd6be19fdae41a35d76527c7797537e9c4a2542a644c6",
+      "remote_commit": "3f4cecca75e34b90a744d9d7850756afdc3faba9",
+      "remote_verified": true,
+      "master_commit": null,
+      "repository_url": "https://github.com/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery",
+      "preview": null,
+      "preview_local": null,
+      "preview_file": null,
+      "preview_url": null,
+      "creator": "3D Assets (provider-reported AI-assisted original)",
+      "evidence": "https://3dassets.dev/assets/long-haul-trucking-and-truck-stop-drawbar-trailer-1effca8c",
+      "redistribution": "CC0-1.0",
+      "quality_grade": "REVIEW_REQUIRED",
+      "status": "REVIEW_REQUIRED",
+      "selectable": false,
+      "counted_download": true,
+      "dependencies": [],
+      "textures": 0,
+      "muse_compatibility": "LIVE_TEST_PENDING",
+      "tags": [
+        "International",
+        "vehicles machinery",
+        "Trailer"
+      ],
+      "validation": "Master_Control/QUALITY_TRACKER.json",
+      "visual_review": "SOURCE_POSTER_SCREENED"
+    }
+  ],
+  "counted_before": 2754,
+  "counted_after": 2769,
+  "new_count": 15,
+  "Indian": 527,
+  "International": 2242,
+  "additional_expenditure_INR": 0
+}

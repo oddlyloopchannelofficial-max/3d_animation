@@ -1,25 +1,26 @@
 {
-  "source_master": "9e7c7e2988d5f6d91b7f985d2547bde4d2057fa5",
-  "registered_assets": 2754,
-  "register_rows": 2754,
-  "fully_cleared": 0,
+  "source_master": "9eaad5558b9d4b416cd77f7d552449ba46605047",
+  "registered_assets": 2769,
+  "register_rows": 2769,
+  "fully_cleared": 15,
   "pending_license_review": 2754,
   "restricted_confirmed": 0,
   "ineligible_standalone_texture_hdr": 9,
-  "model_specific_provider_grants_matched": 2720,
+  "model_specific_provider_grants_matched": 2735,
   "license_labels": {
-    "CC0-1.0": 2725,
+    "CC0-1.0": 2740,
     "CC-BY-4.0": 29
   },
-  "state": "PRELIMINARY_REGISTER_WITH_MODEL_SPECIFIC_GRANT_EVIDENCE",
+  "state": "V50_PARTIAL_15_NEW_SCREENED_MODELS_HISTORICAL_AUDIT_PENDING",
   "audit_date": "2026-12-24",
-  "historical_count_unchanged": true,
+  "historical_count_unchanged": false,
   "next": "individual source/dependency/third-party clearance; integrate production-selection gate in Muse metadata without representing pending as approved",
   "kenney_pack_grants_matched": 1104,
-  "3dassets_model_grants_matched": 205,
-  "publication_status": "STAGED_FOLLOWUP_PENDING_PLATFORM_REVIEW",
+  "3dassets_model_grants_matched": 220,
+  "publication_status": "CANDIDATE_PENDING_BRANCH_UPDATE",
   "mint_catalog_grants_matched": 1259,
   "remaining_source_grants": 34,
   "embedded_license_matches_pending_publisher": 8,
-  "dependency_checks_verified": 1338
+  "dependency_checks_verified": 1353,
+  "category_commit": "3f4cecca75e34b90a744d9d7850756afdc3faba9"
 }
