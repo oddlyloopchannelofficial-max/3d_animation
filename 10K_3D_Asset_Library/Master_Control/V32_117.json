@@ -1,0 +1,90 @@
+{
+  "candidate_review": {
+    "refs": [],
+    "indian": [],
+    "omit": [],
+    "contexts": {
+      "7": "Phnom Da, Cambodia. National Museum of Cambodia Ka.1639.",
+      "8": "Java, Indonesia. Physical scale unresolved. Hold until unit verification."
+    }
+  },
+  "previous_master": "6639da3a32fca4c18f865b9d93434077951f6d22",
+  "receipts": [
+    {
+      "sha": "845cbf1753b09f1c87ec0879383ea46c3e44adf4",
+      "repo": "oddlyloopchannelofficial-max/muse-3d-objects",
+      "entries": [
+        {
+          "path": "Delivery/V25/V32-SK-FCB8105839064999BD5EFB44DE4A1817.glb.gz",
+          "sha": "8c53afd53a51f88547ef6e838fd0ce6db228993e",
+          "verified": true,
+          "source": "https://sketchfab.com/3d-models/ka1639-vishnu-with-eight-arms-fcb8105839064999bd5efb44de4a1817",
+          "license": "CC-BY-4.0",
+          "evidence": "https://sketchfab.com/3d-models/ka1639-vishnu-with-eight-arms-fcb8105839064999bd5efb44de4a1817",
+          "packed_sha256": "66654cba5157d3b41fc0847573e7b150cfab6e4d2199fc022862ca7f16baaa23",
+          "slug": "7",
+          "sha256": "57841ed8f8614331bc0ffa647f6b60256e10dabaf7866929bdda1f72e9fbbd27",
+          "ref": null,
+          "url": "https://sketchfab.com/3d-models/ka1639-vishnu-with-eight-arms-fcb8105839064999bd5efb44de4a1817",
+          "download": "https://images.artheonmuseum.org/ugc/sketchfab/fcb8105839064999bd5efb44de4a1817.glb",
+          "name": "Ka.1639 Vishnu with Eight Arms",
+          "geometry": "0a1add60a848eb677b6da3740b794bcfbc89c14064622ec894d9d0feec075e09",
+          "scene": "Phnom Da, Cambodia. National Museum of Cambodia Ka.1639.",
+          "creator": "Cleveland Museum of Art (https://sketchfab.com/clevelandart)",
+          "credit": "Ka.1639 Vishnu with Eight Arms by Cleveland Museum of Art (https://sketchfab.com/clevelandart) — https://sketchfab.com/3d-models/ka1639-vishnu-with-eight-arms-fcb8105839064999bd5efb44de4a1817 — CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ — ArtHéon GLB preserved unchanged. Preview rendered in Blender. Retain this attribution on redistribution.",
+          "license_record": {
+            "uid": "322a749bcfa841b29dff1e8a1bb74b0b",
+            "label": "CC Attribution"
+          },
+          "provider_metadata": {
+            "author": "Cleveland Museum of Art (https://sketchfab.com/clevelandart)",
+            "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+            "source": "https://sketchfab.com/3d-models/ka1639-vishnu-with-eight-arms-fcb8105839064999bd5efb44de4a1817",
+            "title": "Ka.1639 Vishnu with Eight Arms"
+          }
+        }
+      ]
+    }
+  ],
+  "original_bytes": 10452400,
+  "packed_bytes": 9549215,
+  "excluded": {
+    "19": {
+      "source": "https://sketchfab.com/3d-models/none-db972078da2c48d1ad275c9a4ec13ef0",
+      "download": "https://images.artheonmuseum.org/ugc/sketchfab/db972078da2c48d1ad275c9a4ec13ef0.glb",
+      "reason": "Unavailable",
+      "status": "excluded from count"
+    },
+    "20": {
+      "source": "https://sketchfab.com/3d-models/none-80d9b4022bf042f1b605f3643f3c4c6d",
+      "download": "https://images.artheonmuseum.org/ugc/sketchfab/80d9b4022bf042f1b605f3643f3c4c6d.glb",
+      "reason": "Unavailable",
+      "status": "excluded from count"
+    },
+    "8": {
+      "slug": "8",
+      "sha256": "d166d7a2d882df50f7ca1e2a64e043ca36fd181f4f6d94d9f51e29a2386dd510",
+      "ref": null,
+      "url": "https://sketchfab.com/3d-models/vishnu-and-garuda-v2-4b7ee6503f7e491c9baa52a1bce95087",
+      "download": "https://images.artheonmuseum.org/ugc/sketchfab/4b7ee6503f7e491c9baa52a1bce95087.glb",
+      "name": "Vishnu and Garuda (v.2)",
+      "geometry": "57a2559ceee26595c47f42455284ce96810c1a540db67cf58e685d5f4baba09f",
+      "scene": "Java, Indonesia. Physical scale unresolved. Hold until unit verification.",
+      "creator": "Piotr Lezanski (https://sketchfab.com/lezak)",
+      "credit": "Vishnu and Garuda (v.2) by Piotr Lezanski (https://sketchfab.com/lezak) — https://sketchfab.com/3d-models/vishnu-and-garuda-v2-4b7ee6503f7e491c9baa52a1bce95087 — CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ — ArtHéon GLB preserved unchanged. Preview rendered in Blender. Retain this attribution on redistribution.",
+      "license_record": {
+        "uid": "322a749bcfa841b29dff1e8a1bb74b0b",
+        "label": "CC Attribution"
+      },
+      "provider_metadata": {
+        "author": "Piotr Lezanski (https://sketchfab.com/lezak)",
+        "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+        "source": "https://sketchfab.com/3d-models/vishnu-and-garuda-v2-4b7ee6503f7e491c9baa52a1bce95087",
+        "title": "Vishnu and Garuda (v.2)"
+      },
+      "reason": "Physical scale unresolved",
+      "status": "excluded from count"
+    }
+  },
+  "verification": "Remote Git checkout, blob ID, gzip CRC and catalog byte count and original SHA256, normalized vertices compared against available fingerprints. Blender mesh and image checks. Single view screened."
+}

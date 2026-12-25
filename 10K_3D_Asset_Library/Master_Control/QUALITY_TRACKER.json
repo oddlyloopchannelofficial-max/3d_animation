@@ -101436,5 +101436,52 @@
     "scale_status": "PENDING",
     "remote_verification": "Pinned gzip blob read back and original SHA-256 verified",
     "legacy_check": "Original checksum and provider ID compared against historical index; staged geometry and preview screened"
+  },
+  "V32-SK-FCB8105839064999BD5EFB44DE4A1817": {
+    "vertices": 43787,
+    "faces": 74999,
+    "edges": 118308,
+    "small_faces": 0,
+    "uv": true,
+    "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+    "solid_primitives": 0,
+    "materials": 1,
+    "images": [
+      [
+        4096,
+        4096
+      ],
+      [
+        4096,
+        4096
+      ],
+      [
+        4096,
+        4096
+      ]
+    ],
+    "bounds": [
+      1.46366,
+      0.67246,
+      2.91644
+    ],
+    "armatures": 0,
+    "actions": 0,
+    "geometry": "0a1add60a848eb677b6da3740b794bcfbc89c14064622ec894d9d0feec075e09",
+    "blender": "4.3.2",
+    "textures": [
+      [
+        4096,
+        4096
+      ],
+      [
+        4096,
+        4096
+      ],
+      [
+        4096,
+        4096
+      ]
+    ]
   }
 }
