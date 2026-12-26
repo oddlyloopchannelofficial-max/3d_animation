@@ -1,0 +1,61 @@
+{
+  "candidate_review": {
+    "refs": [],
+    "omit": []
+  },
+  "previous_master": "2c343ae5dc7c649f978939da17a4ce20c2fd55ca",
+  "receipts": [
+    {
+      "sha": "60325de137485af633a3a44afce4dc3f94fc0b9e",
+      "repo": "oddlyloopchannelofficial-max/muse-3d-objects",
+      "entries": [
+        {
+          "path": "Delivery/V25/V32-CMA-134794.glb.gz",
+          "sha": "2c1cc2d13a645345517850c462ef85fe490ef9d0",
+          "verified": true,
+          "source": "https://openaccess-api.clevelandart.org/api/artworks/134794",
+          "license": "CC0-1.0",
+          "evidence": "https://openaccess-api.clevelandart.org/api/artworks/134794",
+          "packed_sha256": "37c4f6a55dded8f817d07938e3e11bca5ef29a1f9c126162f491c916886b91d0",
+          "slug": "134794",
+          "sha256": "05acead250805ad72dcd6e090cfce1e6f69d67aa828c9808b7191b1e4016315a",
+          "ref": null,
+          "url": "https://openaccess-api.clevelandart.org/api/artworks/134794",
+          "download": "https://3d.clevelandart.org/1957.360/mobile/1957.360.glb",
+          "name": "Kneeling Winged Monster",
+          "geometry": "ca2199340672c174ce77bf4e75da1225006df03b7b1420f361799d1f96065e86",
+          "scene": "China, Hebei province, northern Xiangtangshan caves, North cave, Northern Qi dynasty (550-577)",
+          "accession": "1957.360",
+          "published_sha256": "05acead250805ad72dcd6e090cfce1e6f69d67aa828c9808b7191b1e4016315a",
+          "artists": [],
+          "rights": "CC0"
+        },
+        {
+          "path": "Delivery/V25/V32-CMA-95986.glb.gz",
+          "sha": "69f18d8fe368adb65564aa2f09dfb9278ca4cdde",
+          "verified": true,
+          "source": "https://openaccess-api.clevelandart.org/api/artworks/95986",
+          "license": "CC0-1.0",
+          "evidence": "https://openaccess-api.clevelandart.org/api/artworks/95986",
+          "packed_sha256": "0bf6831ce4516b41572e0ef7f9f1a42f7e3a78ff463b23934dbd38990cb5d65d",
+          "slug": "95986",
+          "sha256": "68f78e53a85ef015209827fd7578e6912d0447ad7f2addd683eeb01f8b62ead4",
+          "ref": null,
+          "url": "https://openaccess-api.clevelandart.org/api/artworks/95986",
+          "download": "https://3d.clevelandart.org/1916.1723.a/mobile/1916.1723.a.glb",
+          "name": "Crossbow of Elector Augustus I of Saxony",
+          "geometry": "bbea7f6be498f2d82fbbaab96e3d81daf9914d14181752d354f1346b20e12260",
+          "scene": "Germany, Saxony, 16th century",
+          "accession": "1916.1723.a",
+          "published_sha256": "68f78e53a85ef015209827fd7578e6912d0447ad7f2addd683eeb01f8b62ead4",
+          "artists": [],
+          "rights": "CC0"
+        }
+      ]
+    }
+  ],
+  "original_bytes": 18238920,
+  "packed_bytes": 18184825,
+  "excluded": {},
+  "verification": "Remote Git checkout, blob ID, gzip CRC and catalog byte count and original SHA256, normalized vertices compared against available fingerprints. Blender mesh and image checks. Single view screened."
+}
