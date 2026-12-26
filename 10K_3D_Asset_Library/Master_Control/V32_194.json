@@ -1,0 +1,61 @@
+{
+  "candidate_review": {
+    "refs": [],
+    "omit": []
+  },
+  "previous_master": "479cd8ff578a0ea08344897ec1fdc3ca8e614ee1",
+  "receipts": [
+    {
+      "sha": "32787a970edc9a416ad648696c38b069b666f50a",
+      "repo": "oddlyloopchannelofficial-max/muse-3d-objects",
+      "entries": [
+        {
+          "path": "Delivery/V25/V32-CMA-105935.glb.gz",
+          "sha": "35e1d246a2f15ee0a7d8eaa442fbffb01b662794",
+          "verified": true,
+          "source": "https://openaccess-api.clevelandart.org/api/artworks/105935",
+          "license": "CC0-1.0",
+          "evidence": "https://openaccess-api.clevelandart.org/api/artworks/105935",
+          "packed_sha256": "4a040e9a406eb0d496a09a387fdd7825ec37f6b0d990ed77ba561c2a61262488",
+          "slug": "105935",
+          "sha256": "d7069cf604484f779f72164fd79c0e28e52972a893258f6293904a138b6558e6",
+          "ref": null,
+          "url": "https://openaccess-api.clevelandart.org/api/artworks/105935",
+          "download": "https://3d.clevelandart.org/1924.1017/mobile/1924.1017.glb",
+          "name": "Torso of Apollo",
+          "geometry": "d2415db565aa2570d3072c53d98c163004a249574c333b13df2a3aa3422e54e8",
+          "scene": "Italy, Roman",
+          "accession": "1924.1017",
+          "published_sha256": "d7069cf604484f779f72164fd79c0e28e52972a893258f6293904a138b6558e6",
+          "artists": [],
+          "rights": "CC0"
+        },
+        {
+          "path": "Delivery/V25/V32-CMA-394308.glb.gz",
+          "sha": "07b16dc3f2b7038adca1a1fe98bbefb2252571dc",
+          "verified": true,
+          "source": "https://openaccess-api.clevelandart.org/api/artworks/394308",
+          "license": "CC0-1.0",
+          "evidence": "https://openaccess-api.clevelandart.org/api/artworks/394308",
+          "packed_sha256": "606f4fc959d2245f9ca229f692addc065684953d3dd7f32e3f1d499183b5856b",
+          "slug": "394308",
+          "sha256": "a6fc276b3c66d27188f426e5509f4bb2871f9eeaba388514bdd3a619c4187526",
+          "ref": null,
+          "url": "https://openaccess-api.clevelandart.org/api/artworks/394308",
+          "download": "https://3d.clevelandart.org/2024.56/mobile/2024.56.glb",
+          "name": "Antefix in the Form of a Maiden",
+          "geometry": "ad7b664e6562499d5b479bce379c6f180175cda39ec43e5053fdbca2e9d83693",
+          "scene": "Etruscan",
+          "accession": "2024.56",
+          "published_sha256": "a6fc276b3c66d27188f426e5509f4bb2871f9eeaba388514bdd3a619c4187526",
+          "artists": [],
+          "rights": "CC0"
+        }
+      ]
+    }
+  ],
+  "original_bytes": 18983076,
+  "packed_bytes": 18945503,
+  "excluded": {},
+  "verification": "Remote Git checkout, blob ID, gzip CRC and catalog byte count and original SHA256, normalized vertices compared against available fingerprints. Blender mesh and image checks. Single view screened."
+}
