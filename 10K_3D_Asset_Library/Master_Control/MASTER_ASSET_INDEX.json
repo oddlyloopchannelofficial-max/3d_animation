@@ -247918,5 +247918,73 @@
     ],
     "validation": "Master_Control/QUALITY_TRACKER.json",
     "visual_review": "Single view screened. Production review pending."
+  },
+  {
+    "id": "V32-CMA-128945",
+    "name": "Figurine",
+    "source": "https://openaccess-api.clevelandart.org/api/artworks/128945",
+    "download": "https://3d.clevelandart.org/1951.536/mobile/1951.536.glb",
+    "sha256": "cd571d72783056bd6e058ac54e55666ba799c0732fc4aa17676123da52e1cb08",
+    "bytes": 8272832,
+    "path": "Assets/International/V32-CMA-128945.glb",
+    "batch": 192,
+    "region": "International",
+    "context": "South Italy, Tarentum. Cleveland Museum of Art accession 1951.536",
+    "regional_reference": null,
+    "repo": "muse-3d-objects",
+    "category": "objects",
+    "primary_sha256": "cd571d72783056bd6e058ac54e55666ba799c0732fc4aa17676123da52e1cb08",
+    "files": [
+      {
+        "path": "Assets/International/V32-CMA-128945.glb",
+        "bytes": 8272832,
+        "sha256": "cd571d72783056bd6e058ac54e55666ba799c0732fc4aa17676123da52e1cb08",
+        "package": {
+          "path": "Delivery/V25/V32-CMA-128945.glb.gz",
+          "git_blob": "31c162979b6f1ff542365b9d5de0cab9f3084d19",
+          "sha256": "017a101791eb9ddf34c4289ad72f334e799ddc1cdea3fca82016a13910d2fb4c",
+          "bytes": 8252388,
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/31c162979b6f1ff542365b9d5de0cab9f3084d19"
+        }
+      }
+    ],
+    "remote_commit": "642234f7c5f875913e0d2f5f5349406eb593b92b",
+    "remote_verified": true,
+    "master_commit": null,
+    "repository_url": "https://github.com/oddlyloopchannelofficial-max/muse-3d-objects",
+    "preview": "Master_Control/Previews/V32-CMA-128945.jpg",
+    "preview_local": "Previews/V32-CMA-128945.jpg",
+    "preview_file": {
+      "path": "Previews/V32-CMA-128945.jpg",
+      "bytes": 5942,
+      "sha256": "7be0e67aca6c05ec7b8cb9e02a95a623febcc21200754e6cd471a5fcffd06f3b"
+    },
+    "preview_url": "https://github.com/oddlyloopchannelofficial-max/3d_animation/blob/v21-10k-real-acquisition/10K_3D_Asset_Library/Master_Control/Previews/V32-CMA-128945.jpg",
+    "license": "CC0-1.0",
+    "creator": "Cleveland Museum of Art (3D model provider)",
+    "evidence": "https://openaccess-api.clevelandart.org/api/artworks/128945",
+    "redistribution": "CC0-1.0",
+    "attribution_required": false,
+    "quality_grade": "REVIEW_REQUIRED",
+    "status": "REVIEW_REQUIRED",
+    "selectable": false,
+    "counted_download": true,
+    "dependencies": [],
+    "textures": 3,
+    "muse_compatibility": "LIVE_TEST_PENDING",
+    "tags": [
+      "figurine",
+      "south",
+      "italy,",
+      "tarentum.",
+      "cleveland",
+      "museum",
+      "of",
+      "art",
+      "accession",
+      "1951.536"
+    ],
+    "validation": "Master_Control/QUALITY_TRACKER.json",
+    "visual_review": "Single view screened. Production review pending."
   }
 ]

@@ -1,0 +1,40 @@
+{
+  "candidate_review": {
+    "refs": [],
+    "omit": []
+  },
+  "previous_master": "7dcf0adcd28134eafd1647a0c8c6e0c960bc50ff",
+  "receipts": [
+    {
+      "sha": "642234f7c5f875913e0d2f5f5349406eb593b92b",
+      "repo": "oddlyloopchannelofficial-max/muse-3d-objects",
+      "entries": [
+        {
+          "path": "Delivery/V25/V32-CMA-128945.glb.gz",
+          "sha": "31c162979b6f1ff542365b9d5de0cab9f3084d19",
+          "verified": true,
+          "source": "https://openaccess-api.clevelandart.org/api/artworks/128945",
+          "license": "CC0-1.0",
+          "evidence": "https://openaccess-api.clevelandart.org/api/artworks/128945",
+          "packed_sha256": "017a101791eb9ddf34c4289ad72f334e799ddc1cdea3fca82016a13910d2fb4c",
+          "slug": "128945",
+          "sha256": "cd571d72783056bd6e058ac54e55666ba799c0732fc4aa17676123da52e1cb08",
+          "ref": null,
+          "url": "https://openaccess-api.clevelandart.org/api/artworks/128945",
+          "download": "https://3d.clevelandart.org/1951.536/mobile/1951.536.glb",
+          "name": "Figurine",
+          "geometry": "1a760857acedf863ea89bbd52b893078bb773e5741837700b5da67edc859ae35",
+          "scene": "South Italy, Tarentum",
+          "accession": "1951.536",
+          "published_sha256": "cd571d72783056bd6e058ac54e55666ba799c0732fc4aa17676123da52e1cb08",
+          "artists": [],
+          "rights": "CC0"
+        }
+      ]
+    }
+  ],
+  "original_bytes": 8272832,
+  "packed_bytes": 8252388,
+  "excluded": {},
+  "verification": "Remote Git checkout, blob ID, gzip CRC and catalog byte count and original SHA256, normalized vertices compared against available fingerprints. Blender mesh and image checks. Single view screened."
+}
