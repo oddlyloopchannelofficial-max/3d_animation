@@ -1,0 +1,54 @@
+{
+  "candidate_review": {
+    "refs": [],
+    "omit": [],
+    "indian": [
+      "7"
+    ],
+    "contexts": {
+      "7": "Amagi_Arts documents the ektara in Indian bard traditions and wider South Asian use, including Nepal. Indian cultural relevance, not exclusive origin. Catalog 95563 faces. GLB 95401 indexed triangles including 79 repeated triplets ignoring winding. Sorted mesh counts after excluding repetitions match Blender import of 95322 faces. Catalog difference unresolved. Physical scale unverified."
+    }
+  },
+  "previous_master": "c34ce61ac24b5117793f57c83d3496e0a8ba52d0",
+  "receipts": [
+    {
+      "sha": "8e253d79caab693e792065d52a65bd5b4aece501",
+      "repo": "oddlyloopchannelofficial-max/muse-3d-objects",
+      "entries": [
+        {
+          "path": "Delivery/V25/V32-SK-212B362C91FA4BF78CF5E717ACE2A9E6.glb.gz",
+          "sha": "3afe3da665adc6090c63847588f41924af0bf054",
+          "verified": true,
+          "source": "https://sketchfab.com/3d-models/ektara-212b362c91fa4bf78cf5e717ace2a9e6",
+          "license": "CC-BY-4.0",
+          "evidence": "https://sketchfab.com/3d-models/ektara-212b362c91fa4bf78cf5e717ace2a9e6",
+          "packed_sha256": "95a0162d847d312529a7ca4a1c70a419d91784bbc1a30036cdcb730749cd554e",
+          "slug": "7",
+          "sha256": "35b7d9da28a41ed006a154020f742fada32a0d4f1fcb72f3170d9465a9bb37ca",
+          "ref": "https://sketchfab.com/3d-models/ektara-212b362c91fa4bf78cf5e717ace2a9e6",
+          "url": "https://sketchfab.com/3d-models/ektara-212b362c91fa4bf78cf5e717ace2a9e6",
+          "download": "https://images.artheonmuseum.org/ugc/sketchfab/212b362c91fa4bf78cf5e717ace2a9e6.glb",
+          "name": "Ektara",
+          "geometry": "7aa0ba4d3d6a74c68182afa75af4432ca67ffe6a314c6945b677004ab90c149d",
+          "scene": "Amagi_Arts documents the ektara in Indian bard traditions and wider South Asian use, including Nepal. Indian cultural relevance, not exclusive origin. Catalog 95563 faces. GLB 95401 indexed triangles including 79 repeated triplets ignoring winding. Sorted mesh counts after excluding repetitions match Blender import of 95322 faces. Catalog difference unresolved. Physical scale unverified.",
+          "creator": "Amagi_Arts (https://sketchfab.com/natsuboy304)",
+          "credit": "Ektara by Amagi_Arts (https://sketchfab.com/natsuboy304) — https://sketchfab.com/3d-models/ektara-212b362c91fa4bf78cf5e717ace2a9e6 — CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ — ArtHéon GLB preserved unchanged. Preview rendered in Blender. Retain this attribution on redistribution.",
+          "license_record": {
+            "uid": "322a749bcfa841b29dff1e8a1bb74b0b",
+            "label": "CC Attribution"
+          },
+          "provider_metadata": {
+            "author": "Amagi_Arts (https://sketchfab.com/natsuboy304)",
+            "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+            "source": "https://sketchfab.com/3d-models/ektara-212b362c91fa4bf78cf5e717ace2a9e6",
+            "title": "Ektara"
+          }
+        }
+      ]
+    }
+  ],
+  "original_bytes": 18169844,
+  "packed_bytes": 16307176,
+  "excluded": {},
+  "verification": "Remote Git checkout, blob ID, gzip CRC and catalog byte count and original SHA256, normalized vertices compared against available fingerprints. Blender mesh and image checks. Single view screened."
+}
