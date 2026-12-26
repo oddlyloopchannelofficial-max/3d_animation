@@ -104081,5 +104081,105 @@
       "physical_scale_verified": false,
       "max_error_m": 7.595464324161583e-08
     }
+  },
+  "V32-SK-AA6C7820AF324E92AC418236E067A3A8": {
+    "solid_only": false,
+    "material_details": [
+      {
+        "name": "material_0",
+        "doubleSided": true,
+        "pbrMetallicRoughness": {
+          "baseColorTexture": {
+            "index": 0
+          },
+          "metallicRoughnessTexture": {
+            "index": 3
+          }
+        },
+        "emissiveFactor": [
+          1,
+          1,
+          1
+        ],
+        "emissiveTexture": {
+          "index": 1
+        },
+        "normalTexture": {
+          "index": 2
+        },
+        "occlusionTexture": {
+          "index": 3
+        },
+        "extensions": {
+          "KHR_materials_emissive_strength": {
+            "emissiveStrength": 2
+          }
+        }
+      }
+    ],
+    "vertices": 57540,
+    "faces": 37636,
+    "edges": 82916,
+    "small_faces": 0,
+    "uv": true,
+    "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+    "solid_primitives": 0,
+    "materials": 1,
+    "images": [
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ]
+    ],
+    "bounds": [
+      143300.0,
+      143300.0471,
+      65859.24914
+    ],
+    "armatures": 0,
+    "actions": 0,
+    "geometry": "9b538119a4f56ddebc11f15aef8f4e4a8be4275945082c70f29cd0a0f5d50375",
+    "blender": "4.3.2",
+    "textures": [
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ]
+    ],
+    "scale_review": {
+      "method": "Blender root uniform scale test. Artistic scene dimensions only. No historical measurements. Original file unchanged.",
+      "factor": 3.489182389703946e-05,
+      "tested_bounds_m": [
+        4.999998569488525,
+        4.999999523162842,
+        2.297949492931366
+      ],
+      "physical_scale_verified": false,
+      "max_error_m": 6.559257905713878e-07
+    }
   }
 }

@@ -1,0 +1,54 @@
+{
+  "candidate_review": {
+    "refs": [],
+    "omit": [],
+    "indian": [
+      "39"
+    ],
+    "contexts": {
+      "39": "Darren McNerney 3D describes inspiration from travel in India. Provisional design reference only. Illustrative span 5 m. Physical dimensions unverified. Catalog 37692 faces. Distributed GLB indexed triangles including instances and Blender import both 37636. Catalog discrepancy unresolved."
+    }
+  },
+  "previous_master": "b18bf47f2802a5c47b84c4eaf209b8d7efe7aeba",
+  "receipts": [
+    {
+      "sha": "f955811179421a5b9cbddf51b1fb1b131bb3b024",
+      "repo": "oddlyloopchannelofficial-max/muse-3d-architecture",
+      "entries": [
+        {
+          "path": "Delivery/V25/V32-SK-AA6C7820AF324E92AC418236E067A3A8.glb.gz",
+          "sha": "ae0fa1c3c0cf64d18ee11ac67408f122eefb17a9",
+          "verified": true,
+          "source": "https://sketchfab.com/3d-models/indian-gazebo-aa6c7820af324e92ac418236e067a3a8",
+          "license": "CC-BY-4.0",
+          "evidence": "https://sketchfab.com/3d-models/indian-gazebo-aa6c7820af324e92ac418236e067a3a8",
+          "packed_sha256": "e28b0e16332bcf6e324ac4b35034997f688b84b1c53e793d37244ff5db5594ef",
+          "slug": "39",
+          "sha256": "7b5d79798513278bdb354c6548bcfb449d1b2f81513b041a5423aa7b32da7768",
+          "ref": "https://sketchfab.com/3d-models/indian-gazebo-aa6c7820af324e92ac418236e067a3a8",
+          "url": "https://sketchfab.com/3d-models/indian-gazebo-aa6c7820af324e92ac418236e067a3a8",
+          "download": "https://images.artheonmuseum.org/ugc/sketchfab/aa6c7820af324e92ac418236e067a3a8.glb",
+          "name": "Indian Gazebo",
+          "geometry": "9b538119a4f56ddebc11f15aef8f4e4a8be4275945082c70f29cd0a0f5d50375",
+          "scene": "Darren McNerney 3D describes inspiration from travel in India. Provisional design reference only. Illustrative span 5 m. Physical dimensions unverified. Catalog 37692 faces. Distributed GLB indexed triangles including instances and Blender import both 37636. Catalog discrepancy unresolved.",
+          "creator": "Darren McNerney 3D (https://sketchfab.com/DarrenMcnerney3D)",
+          "credit": "Indian Gazebo by Darren McNerney 3D (https://sketchfab.com/DarrenMcnerney3D) — https://sketchfab.com/3d-models/indian-gazebo-aa6c7820af324e92ac418236e067a3a8 — CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ — ArtHéon GLB preserved unchanged. Preview rendered in Blender. Retain this attribution on redistribution.",
+          "license_record": {
+            "uid": "322a749bcfa841b29dff1e8a1bb74b0b",
+            "label": "CC Attribution"
+          },
+          "provider_metadata": {
+            "author": "Darren McNerney 3D (https://sketchfab.com/DarrenMcnerney3D)",
+            "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+            "source": "https://sketchfab.com/3d-models/indian-gazebo-aa6c7820af324e92ac418236e067a3a8",
+            "title": "Indian Gazebo"
+          }
+        }
+      ]
+    }
+  ],
+  "original_bytes": 4049140,
+  "packed_bytes": 2502562,
+  "excluded": {},
+  "verification": "Remote Git checkout, blob ID, gzip CRC and catalog byte count and original SHA256, normalized vertices compared against available fingerprints. Blender mesh and image checks. Single view screened."
+}
