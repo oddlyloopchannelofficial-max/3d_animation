@@ -1,0 +1,80 @@
+{
+  "candidate_review": {
+    "source": "Smithsonian Open Access 3D",
+    "license": "CC0",
+    "basis": "India collection locality"
+  },
+  "previous_master": "20d7daf27603c4eb3f8141db656ea4d753b5203c",
+  "receipts": [
+    {
+      "sha": "00094b58ba5a58f587e26c8a4143620fef64baed",
+      "repo": "oddlyloopchannelofficial-max/muse-3d-animals",
+      "entries": [
+        {
+          "path": "Delivery/V25/V32-SI-59454F627079489CB43325C8FFD4ECB5.glb.gz",
+          "sha": "3c0734a8c416c06ab7cc7a573f964239aacc276c",
+          "verified": true,
+          "source": "https://3d.si.edu/object/3d/semnopithecus-schistaceus-schistaceus-cranium:59454f62-7079-489c-b433-25c8ffd4ecb5",
+          "license": "CC0",
+          "evidence": "https://3d.si.edu/object/3d/semnopithecus-schistaceus-schistaceus-cranium:59454f62-7079-489c-b433-25c8ffd4ecb5",
+          "packed_sha256": "f61ecd22e2dc2a4566c74a978cf5c923e3724cb23cd49c0d174f7a7db8278012",
+          "slug": "4",
+          "sha256": "549b49e5edde7eba96eb825ff9b05265964376aa323c3749674ecb3b3ee4cbe2",
+          "ref": "https://3d.si.edu/object/3d/semnopithecus-schistaceus-schistaceus-cranium:59454f62-7079-489c-b433-25c8ffd4ecb5",
+          "url": "https://3d.si.edu/object/3d/semnopithecus-schistaceus-schistaceus-cranium:59454f62-7079-489c-b433-25c8ffd4ecb5",
+          "download": "https://3d-api.si.edu/content/document/59454f62-7079-489c-b433-25c8ffd4ecb5/USNM21843_cranium_-600_dec-150k-4096-high.glb",
+          "name": "Semnopithecus schistaceus schistaceus cranium",
+          "geometry": "412036ebc5d0cc523adce01c32b11f826a5917d8774bf6818dcd9eb106732bc1",
+          "scene": "Specimen locality Kaj Nag, India, Asia. Source units mm. Multiply imported coordinates by 0.001 for metres. Anatomical specimen, not a complete living animal. Neutral material inspection preview. Original shading needs review.",
+          "creator": "Smithsonian Institution",
+          "credit": "Semnopithecus schistaceus schistaceus cranium — Smithsonian Institution, https://3d.si.edu/object/3d/semnopithecus-schistaceus-schistaceus-cranium:59454f62-7079-489c-b433-25c8ffd4ecb5 — CC0 https://creativecommons.org/publicdomain/zero/1.0/ — high resolution GLB unchanged.",
+          "license_record": "CC0 on Smithsonian 3D package 59454f62-7079-489c-b433-25c8ffd4ecb5",
+          "provider_metadata": {
+            "source": "https://3d.si.edu/object/3d/semnopithecus-schistaceus-schistaceus-cranium:59454f62-7079-489c-b433-25c8ffd4ecb5",
+            "download": "https://3d-api.si.edu/content/document/59454f62-7079-489c-b433-25c8ffd4ecb5/USNM21843_cranium_-600_dec-150k-4096-high.glb",
+            "location": [
+              "Kaj Nag, India, Asia"
+            ],
+            "faceCount": 150000,
+            "sha256": "549b49e5edde7eba96eb825ff9b05265964376aa323c3749674ecb3b3ee4cbe2",
+            "uid": "59454f62-7079-489c-b433-25c8ffd4ecb5"
+          }
+        },
+        {
+          "path": "Delivery/V25/V32-SI-77292EB03A6C4D109313480ABEFDD216.glb.gz",
+          "sha": "a7105177e43b26f2ab37d8a399209ada9cfe8e31",
+          "verified": true,
+          "source": "https://3d.si.edu/object/3d/semnopithecus-johnii-mandible:77292eb0-3a6c-4d10-9313-480abefdd216",
+          "license": "CC0",
+          "evidence": "https://3d.si.edu/object/3d/semnopithecus-johnii-mandible:77292eb0-3a6c-4d10-9313-480abefdd216",
+          "packed_sha256": "58552e29430cc2616b8ec01836de62b3861215fdbe8ad5595e84b701cf18945b",
+          "slug": "3",
+          "sha256": "0f1c544d5f0ba7ca15086884e9cbb8d698e502c7ae3ac9565d93b19b24eb3505",
+          "ref": "https://3d.si.edu/object/3d/semnopithecus-johnii-mandible:77292eb0-3a6c-4d10-9313-480abefdd216",
+          "url": "https://3d.si.edu/object/3d/semnopithecus-johnii-mandible:77292eb0-3a6c-4d10-9313-480abefdd216",
+          "download": "https://3d-api.si.edu/content/document/77292eb0-3a6c-4d10-9313-480abefdd216/USNM520675_mandible_-200-150k-4096-high.glb",
+          "name": "Semnopithecus johnii mandible",
+          "geometry": "477e00939611b990bec0a5898c550acf6c63a869ac180b4ea43c70b4714ae2ee",
+          "scene": "Specimen locality Nilgiri Hills, India, Asia. Source units mm. Multiply imported coordinates by 0.001 for metres. Anatomical specimen, not a complete living animal. Neutral material inspection preview. Original shading needs review. Catalog lists 150000 faces. GLB index count and Blender agree on 149999 triangles. Catalog discrepancy unresolved.",
+          "creator": "Smithsonian Institution",
+          "credit": "Semnopithecus johnii mandible — Smithsonian Institution, https://3d.si.edu/object/3d/semnopithecus-johnii-mandible:77292eb0-3a6c-4d10-9313-480abefdd216 — CC0 https://creativecommons.org/publicdomain/zero/1.0/ — high resolution GLB unchanged.",
+          "license_record": "CC0 on Smithsonian 3D package 77292eb0-3a6c-4d10-9313-480abefdd216",
+          "provider_metadata": {
+            "source": "https://3d.si.edu/object/3d/semnopithecus-johnii-mandible:77292eb0-3a6c-4d10-9313-480abefdd216",
+            "download": "https://3d-api.si.edu/content/document/77292eb0-3a6c-4d10-9313-480abefdd216/USNM520675_mandible_-200-150k-4096-high.glb",
+            "location": [
+              "Nilgiri Hills, India, Asia"
+            ],
+            "faceCount": 150000,
+            "sha256": "0f1c544d5f0ba7ca15086884e9cbb8d698e502c7ae3ac9565d93b19b24eb3505",
+            "uid": "77292eb0-3a6c-4d10-9313-480abefdd216"
+          }
+        }
+      ]
+    }
+  ],
+  "original_bytes": 8596468,
+  "packed_bytes": 8514843,
+  "excluded": {},
+  "verification": "Remote Git checkout, blob ID, gzip CRC and catalog byte count and original SHA256, normalized vertices compared against available fingerprints. Blender mesh and image checks. Single view screened."
+}
