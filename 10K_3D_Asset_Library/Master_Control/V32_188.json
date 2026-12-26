@@ -1,0 +1,80 @@
+{
+  "candidate_review": {
+    "source": "Smithsonian Open Access 3D",
+    "license": "CC0",
+    "basis": "India collection locality"
+  },
+  "previous_master": "e3908bfa045f963134a50b21e489cf312e6fc1a5",
+  "receipts": [
+    {
+      "sha": "5fce0b3d918272c28e869fcc980ddd62175a0786",
+      "repo": "oddlyloopchannelofficial-max/muse-3d-animals",
+      "entries": [
+        {
+          "path": "Delivery/V25/V32-SI-2E7E8146A6884ED3A17C48E6A95DED31.glb.gz",
+          "sha": "4d5e4c6a397171306f2087b71b01a0961dd3a6ba",
+          "verified": true,
+          "source": "https://3d.si.edu/object/3d/macaca-assamensis-pelops-cranium:2e7e8146-a688-4ed3-a17c-48e6a95ded31",
+          "license": "CC0",
+          "evidence": "https://3d.si.edu/object/3d/macaca-assamensis-pelops-cranium:2e7e8146-a688-4ed3-a17c-48e6a95ded31",
+          "packed_sha256": "18cf241babd76a8d9d6c2db561101259bdabd25ffec65953b8e75aa7cc8374d6",
+          "slug": "8",
+          "sha256": "a7a4806a0cf9a3f58b77590b45f8f875c7a222fa63d2d634d23cefe4327e8f93",
+          "ref": "https://3d.si.edu/object/3d/macaca-assamensis-pelops-cranium:2e7e8146-a688-4ed3-a17c-48e6a95ded31",
+          "url": "https://3d.si.edu/object/3d/macaca-assamensis-pelops-cranium:2e7e8146-a688-4ed3-a17c-48e6a95ded31",
+          "download": "https://3d-api.si.edu/content/document/2e7e8146-a688-4ed3-a17c-48e6a95ded31/USNM259725_cranium_-600_dec-150k-4096-high.glb",
+          "name": "Macaca assamensis pelops cranium",
+          "geometry": "75b6e9a8415fec5e01cd157ddbe7a354cb38ee7ab0ef01e90e435cfd46adea01",
+          "scene": "Specimen locality Tarkhola, Darjeeling, West Bengal, India, Asia. Source units mm. Multiply imported coordinates by 0.001 for metres. Anatomical specimen, not a complete living animal. Neutral material inspection preview. Original shading needs review.",
+          "creator": "Smithsonian Institution",
+          "credit": "Macaca assamensis pelops cranium — Smithsonian Institution, https://3d.si.edu/object/3d/macaca-assamensis-pelops-cranium:2e7e8146-a688-4ed3-a17c-48e6a95ded31 — CC0 https://creativecommons.org/publicdomain/zero/1.0/ — high resolution GLB unchanged.",
+          "license_record": "CC0 on Smithsonian 3D package 2e7e8146-a688-4ed3-a17c-48e6a95ded31",
+          "provider_metadata": {
+            "source": "https://3d.si.edu/object/3d/macaca-assamensis-pelops-cranium:2e7e8146-a688-4ed3-a17c-48e6a95ded31",
+            "download": "https://3d-api.si.edu/content/document/2e7e8146-a688-4ed3-a17c-48e6a95ded31/USNM259725_cranium_-600_dec-150k-4096-high.glb",
+            "location": [
+              "Tarkhola, Darjeeling, West Bengal, India, Asia"
+            ],
+            "faceCount": 150000,
+            "sha256": "a7a4806a0cf9a3f58b77590b45f8f875c7a222fa63d2d634d23cefe4327e8f93",
+            "uid": "2e7e8146-a688-4ed3-a17c-48e6a95ded31"
+          }
+        },
+        {
+          "path": "Delivery/V25/V32-SI-C06B05ACB6FE4691A3324078A6B4BEA2.glb.gz",
+          "sha": "4494b5d599cba8f98e53571bd1b5fa51696202be",
+          "verified": true,
+          "source": "https://3d.si.edu/object/3d/hoolock-hoolock-hoolock-cranium:c06b05ac-b6fe-4691-a332-4078a6b4bea2",
+          "license": "CC0",
+          "evidence": "https://3d.si.edu/object/3d/hoolock-hoolock-hoolock-cranium:c06b05ac-b6fe-4691-a332-4078a6b4bea2",
+          "packed_sha256": "89315eceb5985b3b6562d2bc556edbbf10d44b1b718415742bfbe7d5c5b655e2",
+          "slug": "2",
+          "sha256": "fabc37059ae2afb5684cbaf9fec93a698a5a9ce4e55ee11898f69fcab41005f5",
+          "ref": "https://3d.si.edu/object/3d/hoolock-hoolock-hoolock-cranium:c06b05ac-b6fe-4691-a332-4078a6b4bea2",
+          "url": "https://3d.si.edu/object/3d/hoolock-hoolock-hoolock-cranium:c06b05ac-b6fe-4691-a332-4078a6b4bea2",
+          "download": "https://3d-api.si.edu/content/document/c06b05ac-b6fe-4691-a332-4078a6b4bea2/USNM257987_cranium_-600_dec-150k-4096-high.glb",
+          "name": "Hoolock hoolock hoolock cranium",
+          "geometry": "b8f4fb88e1df78bae82cc38c99f49f98568f9d78b7f06f97456128d4674f7128",
+          "scene": "Specimen locality Bara Hapjan, Assam, India, Asia. Source units mm. Multiply imported coordinates by 0.001 for metres. Anatomical specimen, not a complete living animal. Neutral material inspection preview. Original shading needs review.",
+          "creator": "Smithsonian Institution",
+          "credit": "Hoolock hoolock hoolock cranium — Smithsonian Institution, https://3d.si.edu/object/3d/hoolock-hoolock-hoolock-cranium:c06b05ac-b6fe-4691-a332-4078a6b4bea2 — CC0 https://creativecommons.org/publicdomain/zero/1.0/ — high resolution GLB unchanged.",
+          "license_record": "CC0 on Smithsonian 3D package c06b05ac-b6fe-4691-a332-4078a6b4bea2",
+          "provider_metadata": {
+            "source": "https://3d.si.edu/object/3d/hoolock-hoolock-hoolock-cranium:c06b05ac-b6fe-4691-a332-4078a6b4bea2",
+            "download": "https://3d-api.si.edu/content/document/c06b05ac-b6fe-4691-a332-4078a6b4bea2/USNM257987_cranium_-600_dec-150k-4096-high.glb",
+            "location": [
+              "Bara Hapjan, Assam, India, Asia"
+            ],
+            "faceCount": 150000,
+            "sha256": "fabc37059ae2afb5684cbaf9fec93a698a5a9ce4e55ee11898f69fcab41005f5",
+            "uid": "c06b05ac-b6fe-4691-a332-4078a6b4bea2"
+          }
+        }
+      ]
+    }
+  ],
+  "original_bytes": 9680948,
+  "packed_bytes": 9621230,
+  "excluded": {},
+  "verification": "Remote Git checkout, blob ID, gzip CRC and catalog byte count and original SHA256, normalized vertices compared against available fingerprints. Blender mesh and image checks. Single view screened."
+}
