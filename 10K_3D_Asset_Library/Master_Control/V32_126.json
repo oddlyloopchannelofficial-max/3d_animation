@@ -1,0 +1,61 @@
+{
+  "candidate_review": {
+    "refs": [],
+    "omit": []
+  },
+  "previous_master": "83ee02225510a866180af555e2e9b4acabe239a9",
+  "receipts": [
+    {
+      "sha": "ce98c85bdb64243d7ad7708052e900c478aae547",
+      "repo": "oddlyloopchannelofficial-max/muse-3d-objects",
+      "entries": [
+        {
+          "path": "Delivery/V25/V32-CMA-136423.glb.gz",
+          "sha": "76f8cc06461046f3bbee8558fc739ab4de3fe8c5",
+          "verified": true,
+          "source": "https://openaccess-api.clevelandart.org/api/artworks/136423",
+          "license": "CC0-1.0",
+          "evidence": "https://openaccess-api.clevelandart.org/api/artworks/136423",
+          "packed_sha256": "596112e3389e6b65162d37fd8a4bbe0e5606315ed007a143738c02eb8e32374a",
+          "slug": "136423",
+          "sha256": "b323d04ae2390367d43b62d1e82f0fa1d4a73a59ac05f6479dfe7371a5266a05",
+          "ref": null,
+          "url": "https://openaccess-api.clevelandart.org/api/artworks/136423",
+          "download": "https://3d.clevelandart.org/1960.288/mobile/1960.288.glb",
+          "name": "Tripod Cauldron (Ding)",
+          "geometry": "3dfadc14b298c2ce918b1526f2b4755ecfb0fb6b748a07e471a40050d425c2a7",
+          "scene": "China, Shang dynasty (c. 1600–c. 1046 BCE)",
+          "accession": "1960.288",
+          "published_sha256": "b323d04ae2390367d43b62d1e82f0fa1d4a73a59ac05f6479dfe7371a5266a05",
+          "artists": [],
+          "rights": "CC0"
+        },
+        {
+          "path": "Delivery/V25/V32-CMA-149924.glb.gz",
+          "sha": "52b8723115b074092574b8cd57a3ad24f4b34daf",
+          "verified": true,
+          "source": "https://openaccess-api.clevelandart.org/api/artworks/149924",
+          "license": "CC0-1.0",
+          "evidence": "https://openaccess-api.clevelandart.org/api/artworks/149924",
+          "packed_sha256": "3e4a4f59605ac8c4d228d4e8c7ab2686fbfde9cbcfd8a6d07902b5b22c7a982b",
+          "slug": "149924",
+          "sha256": "00d3f67944f0e07e81c7b1e98b3b705416922f234576617be2a984c42ed1be87",
+          "ref": null,
+          "url": "https://openaccess-api.clevelandart.org/api/artworks/149924",
+          "download": "https://3d.clevelandart.org/1980.16/mobile/1980.16.glb",
+          "name": "Piggy Bank",
+          "geometry": "dbae2cc5f4aac51859f9e6089fcc4edf6b40e3d36736d1901915c71350014f7d",
+          "scene": "Java, Majapahit Dynasty",
+          "accession": "1980.16",
+          "published_sha256": "00d3f67944f0e07e81c7b1e98b3b705416922f234576617be2a984c42ed1be87",
+          "artists": [],
+          "rights": "CC0"
+        }
+      ]
+    }
+  ],
+  "original_bytes": 16230544,
+  "packed_bytes": 16194736,
+  "excluded": {},
+  "verification": "Remote Git checkout, blob ID, gzip CRC and catalog byte count and original SHA256, normalized vertices compared against available fingerprints. Blender mesh and image checks. Single view screened."
+}
