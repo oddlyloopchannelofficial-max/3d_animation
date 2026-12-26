@@ -103966,5 +103966,62 @@
         2048
       ]
     ]
+  },
+  "V32-SK-1EB09052F6CD421CAEAA6CB3204CB15D": {
+    "solid_only": true,
+    "material_details": [
+      {
+        "name": "material",
+        "doubleSided": true,
+        "pbrMetallicRoughness": {
+          "roughnessFactor": 0.6,
+          "metallicFactor": 0
+        }
+      },
+      {
+        "name": "Socle_rotonde",
+        "doubleSided": true,
+        "pbrMetallicRoughness": {
+          "baseColorFactor": [
+            1,
+            0.6185065071023073,
+            0.2949907151460615,
+            1
+          ],
+          "roughnessFactor": 0.49801279016844546,
+          "metallicFactor": 0
+        }
+      }
+    ],
+    "vertices": 671069,
+    "faces": 409419,
+    "edges": 942845,
+    "small_faces": 0,
+    "uv": true,
+    "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+    "solid_primitives": 29,
+    "materials": 2,
+    "images": [],
+    "bounds": [
+      648.39032,
+      659.37072,
+      372.62719
+    ],
+    "armatures": 0,
+    "actions": 0,
+    "geometry": "d57efc46716ea7a2cb38b5ba4ad0b9e03b05469b3eafa8142170b85cab17f774",
+    "blender": "4.3.2",
+    "textures": [],
+    "scale_review": {
+      "method": "Blender root uniform scale test. Artistic scene dimensions only. No historical measurements. Original file unchanged.",
+      "factor": 0.19715768472459763,
+      "tested_bounds_m": [
+        127.83513259887695,
+        130.0,
+        73.46631848812103
+      ],
+      "physical_scale_verified": false,
+      "max_error_m": 1.799741084340667e-05
+    }
   }
 }

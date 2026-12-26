@@ -1,0 +1,54 @@
+{
+  "candidate_review": {
+    "refs": [],
+    "omit": [],
+    "indian": [
+      "77"
+    ],
+    "contexts": {
+      "77": "Dinendra Neyo identifies this as the Taj Mahal in Agra, Uttar Pradesh, India. Artistic reconstruction. Source catalog lists 410105 faces. The distributed glTF-Transform file and Blender both contain 409419 triangles. Two solid materials. Tested at 130 m span for illustration only. Physical accuracy unverified."
+    }
+  },
+  "previous_master": "0f599eed16aa1b2bb2b9fda170d858eef26def7d",
+  "receipts": [
+    {
+      "sha": "07729bd4b56061c5c190c658b3c2acee3a49d380",
+      "repo": "oddlyloopchannelofficial-max/muse-3d-architecture",
+      "entries": [
+        {
+          "path": "Delivery/V25/V32-SK-1EB09052F6CD421CAEAA6CB3204CB15D.glb.gz",
+          "sha": "9ddb3d5de8f0ec112b943e607a32a9601684cd9a",
+          "verified": true,
+          "source": "https://sketchfab.com/3d-models/taj-mahal-3d-model-1eb09052f6cd421caeaa6cb3204cb15d",
+          "license": "CC-BY-4.0",
+          "evidence": "https://sketchfab.com/3d-models/taj-mahal-3d-model-1eb09052f6cd421caeaa6cb3204cb15d",
+          "packed_sha256": "56188dad0a70244c2fd0b213ec8ab0aafb0ab1a42dfa0e324a2db6c60156f38f",
+          "slug": "77",
+          "sha256": "233ca36bc205b6e7ca94338379cd54ac02070647de4c09f9607275f34f8bb479",
+          "ref": "https://sketchfab.com/3d-models/taj-mahal-3d-model-1eb09052f6cd421caeaa6cb3204cb15d",
+          "url": "https://sketchfab.com/3d-models/taj-mahal-3d-model-1eb09052f6cd421caeaa6cb3204cb15d",
+          "download": "https://images.artheonmuseum.org/ugc/sketchfab/1eb09052f6cd421caeaa6cb3204cb15d.glb",
+          "name": "Taj Mahal 3D Model",
+          "geometry": "d57efc46716ea7a2cb38b5ba4ad0b9e03b05469b3eafa8142170b85cab17f774",
+          "scene": "Dinendra Neyo identifies this as the Taj Mahal in Agra, Uttar Pradesh, India. Artistic reconstruction. Source catalog lists 410105 faces. The distributed glTF-Transform file and Blender both contain 409419 triangles. Two solid materials. Tested at 130 m span for illustration only. Physical accuracy unverified.",
+          "creator": "Dinendra Neyo (https://sketchfab.com/NeyoZ)",
+          "credit": "Taj Mahal 3D Model by Dinendra Neyo (https://sketchfab.com/NeyoZ) — https://sketchfab.com/3d-models/taj-mahal-3d-model-1eb09052f6cd421caeaa6cb3204cb15d — CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ — ArtHéon GLB preserved unchanged. Preview rendered in Blender. Retain this attribution on redistribution.",
+          "license_record": {
+            "uid": "322a749bcfa841b29dff1e8a1bb74b0b",
+            "label": "CC Attribution"
+          },
+          "provider_metadata": {
+            "author": "Dinendra Neyo (https://sketchfab.com/NeyoZ)",
+            "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+            "source": "https://sketchfab.com/3d-models/taj-mahal-3d-model-1eb09052f6cd421caeaa6cb3204cb15d",
+            "title": "Taj Mahal 3D Model"
+          }
+        }
+      ]
+    }
+  ],
+  "original_bytes": 21029632,
+  "packed_bytes": 8506843,
+  "excluded": {},
+  "verification": "Remote Git checkout, blob ID, gzip CRC and catalog byte count and original SHA256, normalized vertices compared against available fingerprints. Blender mesh and image checks. Single view screened."
+}
