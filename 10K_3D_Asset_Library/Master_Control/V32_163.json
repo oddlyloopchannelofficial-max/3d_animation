@@ -1,0 +1,78 @@
+{
+  "candidate_review": {
+    "refs": [],
+    "omit": []
+  },
+  "previous_master": "a50a2da03e85a79e7d44dd6ab8154c5e3f37339e",
+  "receipts": [
+    {
+      "sha": "35ae2ae9c06e4c7d39f78df8293c1ed6da881c04",
+      "repo": "oddlyloopchannelofficial-max/muse-3d-objects",
+      "entries": [
+        {
+          "path": "Delivery/V25/V32-CMA-109043.glb.gz",
+          "sha": "ef722de725b05dc0b348aa75eb73075289dd725c",
+          "verified": true,
+          "source": "https://openaccess-api.clevelandart.org/api/artworks/109043",
+          "license": "CC0-1.0",
+          "evidence": "https://openaccess-api.clevelandart.org/api/artworks/109043",
+          "packed_sha256": "14ec649861801a5326156d6928af2ebbf3aee03222bef2fd4b06b5c816e55b46",
+          "slug": "109043",
+          "sha256": "e7836bf82bf8f5cb673c14460be9f620af9ed23376500d81ca16a0e259aa7f26",
+          "ref": null,
+          "url": "https://openaccess-api.clevelandart.org/api/artworks/109043",
+          "download": "https://3d.clevelandart.org/1927.209/mobile/1927.209.glb",
+          "name": "Head of Alexander the Great",
+          "geometry": "613d3516984891fea713c416d55979b4b2240252201f581b47dbba00461612c5",
+          "scene": "Greece, Alexandria, Hellenistic",
+          "accession": "1927.209",
+          "published_sha256": "e7836bf82bf8f5cb673c14460be9f620af9ed23376500d81ca16a0e259aa7f26",
+          "artists": [],
+          "rights": "CC0"
+        },
+        {
+          "path": "Delivery/V25/V32-CMA-112022.glb.gz",
+          "sha": "874953f8ee2d550b14d8550c9abf254865c9a518",
+          "verified": true,
+          "source": "https://openaccess-api.clevelandart.org/api/artworks/112022",
+          "license": "CC0-1.0",
+          "evidence": "https://openaccess-api.clevelandart.org/api/artworks/112022",
+          "packed_sha256": "8df8164af6a11b0f7c160d222a7f2fd95644af9093e3ffe045b8171df1e02367",
+          "slug": "112022",
+          "sha256": "58197cce9a4713bb6563cfb4fd76fd9bdaffb56c221c7451300f5503e5fbfcee",
+          "ref": null,
+          "url": "https://openaccess-api.clevelandart.org/api/artworks/112022",
+          "download": "https://3d.clevelandart.org/1930.505/mobile/1930.505.glb",
+          "name": "Monstrance with the \"Paten of Saint Bernward\"",
+          "geometry": "494801e0195b280765a39c4cb9bfb3b832db27a0e9002703baeb9684602af186",
+          "scene": "paten: Germany, Lower Saxony, Hildesheim; monstrance: Germany, Lower Saxony, Brunswick, Gothic period, paten: 12th century; monstrance: 14th century",
+          "accession": "1930.505",
+          "published_sha256": "58197cce9a4713bb6563cfb4fd76fd9bdaffb56c221c7451300f5503e5fbfcee",
+          "artists": [
+            {
+              "id": 9678,
+              "description": "Saint Oswald Reliquary Workshop (German)",
+              "extent": null,
+              "qualifier": null,
+              "role": "paten by",
+              "use_in_caption": true,
+              "include_extent": false,
+              "weight": 1,
+              "biography": null,
+              "name_in_original_language": null,
+              "name": "Saint Oswald Reliquary Workshop",
+              "origin": "(German)",
+              "gender": "unknown",
+              "last_updated_in_athena": "2016-09-25T20:03:24.407"
+            }
+          ],
+          "rights": "CC0"
+        }
+      ]
+    }
+  ],
+  "original_bytes": 11787204,
+  "packed_bytes": 11669312,
+  "excluded": {},
+  "verification": "Remote Git checkout, blob ID, gzip CRC and catalog byte count and original SHA256, normalized vertices compared against available fingerprints. Blender mesh and image checks. Single view screened."
+}
