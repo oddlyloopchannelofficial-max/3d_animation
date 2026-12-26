@@ -103512,5 +103512,62 @@
         4096
       ]
     ]
+  },
+  "V32-SK-C27FEF06A5B54C928D3E9F53A9977EDD": {
+    "solid_only": false,
+    "material_details": [
+      {
+        "name": "material0",
+        "pbrMetallicRoughness": {
+          "metallicFactor": 0,
+          "baseColorTexture": {
+            "index": 0
+          }
+        },
+        "extensions": {
+          "KHR_materials_unlit": {}
+        }
+      }
+    ],
+    "vertices": 108575,
+    "faces": 179102,
+    "edges": 287500,
+    "small_faces": 0,
+    "uv": true,
+    "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+    "solid_primitives": 0,
+    "materials": 1,
+    "images": [
+      [
+        4096,
+        4096
+      ]
+    ],
+    "bounds": [
+      2.61882,
+      3.09018,
+      3.84968
+    ],
+    "armatures": 0,
+    "actions": 0,
+    "geometry": "d80e4229aaeb759124cf12653a44f3b265fb99e66db4ad600f8a9685cf4c3bfb",
+    "blender": "4.3.2",
+    "textures": [
+      [
+        4096,
+        4096
+      ]
+    ],
+    "scale_review": {
+      "method": "Blender root uniform scale test. Artistic scene dimensions only. No historical measurements. Original file unchanged.",
+      "factor": 0.06234279860826396,
+      "tested_bounds_m": [
+        0.16326450183987617,
+        0.19265061616897583,
+        0.23999999463558197
+      ],
+      "physical_scale_verified": false,
+      "max_error_m": 1.720570326213533e-07
+    }
   }
 }

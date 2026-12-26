@@ -1,0 +1,54 @@
+{
+  "candidate_review": {
+    "refs": [],
+    "omit": [],
+    "indian": [
+      "38"
+    ],
+    "contexts": {
+      "38": "Sparsh Batra identifies Longpi pottery from Manipur, India. A 24 cm maximum extent was tested for scene use only. Physical dimensions unverified."
+    }
+  },
+  "previous_master": "44f52606f649dddbfbda078be5aa882395400a93",
+  "receipts": [
+    {
+      "sha": "40802316aa6ab5c0e871228d6a1ae4b001e83b1f",
+      "repo": "oddlyloopchannelofficial-max/muse-3d-objects",
+      "entries": [
+        {
+          "path": "Delivery/V25/V32-SK-C27FEF06A5B54C928D3E9F53A9977EDD.glb.gz",
+          "sha": "f068c8cf778e9e6b7122b41cdb1127530f31a853",
+          "verified": true,
+          "source": "https://sketchfab.com/3d-models/longpi-traditional-teapot-c27fef06a5b54c928d3e9f53a9977edd",
+          "license": "CC-BY-4.0",
+          "evidence": "https://sketchfab.com/3d-models/longpi-traditional-teapot-c27fef06a5b54c928d3e9f53a9977edd",
+          "packed_sha256": "a93058767d62fcc7efea5bfc81294d7a634c7a8b42cc57b1acc68a484443a56b",
+          "slug": "38",
+          "sha256": "d3bac6fccfc3c4dd8d3d4008dc79260f91a6ce21ffc48f037de2d39adf057c6b",
+          "ref": "https://sketchfab.com/3d-models/longpi-traditional-teapot-c27fef06a5b54c928d3e9f53a9977edd",
+          "url": "https://sketchfab.com/3d-models/longpi-traditional-teapot-c27fef06a5b54c928d3e9f53a9977edd",
+          "download": "https://images.artheonmuseum.org/ugc/sketchfab/c27fef06a5b54c928d3e9f53a9977edd.glb",
+          "name": "Longpi Traditional Teapot",
+          "geometry": "d80e4229aaeb759124cf12653a44f3b265fb99e66db4ad600f8a9685cf4c3bfb",
+          "scene": "Sparsh Batra identifies Longpi pottery from Manipur, India. A 24 cm maximum extent was tested for scene use only. Physical dimensions unverified.",
+          "creator": "Sparsh Batra (https://sketchfab.com/sparsh.batra)",
+          "credit": "Longpi Traditional Teapot by Sparsh Batra (https://sketchfab.com/sparsh.batra) — https://sketchfab.com/3d-models/longpi-traditional-teapot-c27fef06a5b54c928d3e9f53a9977edd — CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ — ArtHéon GLB preserved unchanged. Preview rendered in Blender. Retain this attribution on redistribution.",
+          "license_record": {
+            "uid": "322a749bcfa841b29dff1e8a1bb74b0b",
+            "label": "CC Attribution"
+          },
+          "provider_metadata": {
+            "author": "Sparsh Batra (https://sketchfab.com/sparsh.batra)",
+            "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+            "source": "https://sketchfab.com/3d-models/longpi-traditional-teapot-c27fef06a5b54c928d3e9f53a9977edd",
+            "title": "Longpi Traditional Teapot"
+          }
+        }
+      ]
+    }
+  ],
+  "original_bytes": 7726804,
+  "packed_bytes": 4727720,
+  "excluded": {},
+  "verification": "Remote Git checkout, blob ID, gzip CRC and catalog byte count and original SHA256, normalized vertices compared against available fingerprints. Blender mesh and image checks. Single view screened."
+}
