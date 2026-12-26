@@ -242933,5 +242933,79 @@
     ],
     "validation": "Master_Control/QUALITY_TRACKER.json",
     "visual_review": "Single view screened. Production review pending."
+  },
+  {
+    "id": "V32-CMA-112958",
+    "name": "Ceremonial Cross of Countess Gertrude",
+    "source": "https://openaccess-api.clevelandart.org/api/artworks/112958",
+    "download": "https://3d.clevelandart.org/1931.55/mobile/1931.55.glb",
+    "sha256": "8e6044da8a664005bf36e155782af3c58e467b560fea9e3a791149db48de26ee",
+    "bytes": 2729420,
+    "path": "Assets/International/V32-CMA-112958.glb",
+    "batch": 154,
+    "region": "International",
+    "context": "Germany, Lower Saxony?, 11th century. Cleveland Museum of Art accession 1931.55",
+    "regional_reference": null,
+    "repo": "muse-3d-objects",
+    "category": "objects",
+    "primary_sha256": "8e6044da8a664005bf36e155782af3c58e467b560fea9e3a791149db48de26ee",
+    "files": [
+      {
+        "path": "Assets/International/V32-CMA-112958.glb",
+        "bytes": 2729420,
+        "sha256": "8e6044da8a664005bf36e155782af3c58e467b560fea9e3a791149db48de26ee",
+        "package": {
+          "path": "Delivery/V25/V32-CMA-112958.glb.gz",
+          "git_blob": "8412ff91d5207a526ff7c98137c7ad22368636be",
+          "sha256": "e210f1a3ac3b41fce64de7b4f63455f92bbd54cd81a3a79449005a5ac6870034",
+          "bytes": 2702164,
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/8412ff91d5207a526ff7c98137c7ad22368636be"
+        }
+      }
+    ],
+    "remote_commit": "fe0c48eac48407da8e9382004a52941792b3a02a",
+    "remote_verified": true,
+    "master_commit": null,
+    "repository_url": "https://github.com/oddlyloopchannelofficial-max/muse-3d-objects",
+    "preview": "Master_Control/Previews/V32-CMA-112958.jpg",
+    "preview_local": "Previews/V32-CMA-112958.jpg",
+    "preview_file": {
+      "path": "Previews/V32-CMA-112958.jpg",
+      "bytes": 6665,
+      "sha256": "134c899b5030041d348bafb1ee9d1451178ccfd6a1ca4639dc2f36bfdf3f9f12"
+    },
+    "preview_url": "https://github.com/oddlyloopchannelofficial-max/3d_animation/blob/v21-10k-real-acquisition/10K_3D_Asset_Library/Master_Control/Previews/V32-CMA-112958.jpg",
+    "license": "CC0-1.0",
+    "creator": "Cleveland Museum of Art (3D model provider)",
+    "evidence": "https://openaccess-api.clevelandart.org/api/artworks/112958",
+    "redistribution": "CC0-1.0",
+    "attribution_required": false,
+    "quality_grade": "REVIEW_REQUIRED",
+    "status": "REVIEW_REQUIRED",
+    "selectable": false,
+    "counted_download": true,
+    "dependencies": [],
+    "textures": 4,
+    "muse_compatibility": "LIVE_TEST_PENDING",
+    "tags": [
+      "ceremonial",
+      "cross",
+      "of",
+      "countess",
+      "gertrude",
+      "germany,",
+      "lower",
+      "saxony?,",
+      "11th",
+      "century.",
+      "cleveland",
+      "museum",
+      "of",
+      "art",
+      "accession",
+      "1931.55"
+    ],
+    "validation": "Master_Control/QUALITY_TRACKER.json",
+    "visual_review": "Single view screened. Production review pending."
   }
 ]

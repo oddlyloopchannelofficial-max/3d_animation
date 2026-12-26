@@ -1,0 +1,40 @@
+{
+  "candidate_review": {
+    "refs": [],
+    "omit": []
+  },
+  "previous_master": "310047024ffb03a54c7a2e58824d47b4c7b5caac",
+  "receipts": [
+    {
+      "sha": "fe0c48eac48407da8e9382004a52941792b3a02a",
+      "repo": "oddlyloopchannelofficial-max/muse-3d-objects",
+      "entries": [
+        {
+          "path": "Delivery/V25/V32-CMA-112958.glb.gz",
+          "sha": "8412ff91d5207a526ff7c98137c7ad22368636be",
+          "verified": true,
+          "source": "https://openaccess-api.clevelandart.org/api/artworks/112958",
+          "license": "CC0-1.0",
+          "evidence": "https://openaccess-api.clevelandart.org/api/artworks/112958",
+          "packed_sha256": "e210f1a3ac3b41fce64de7b4f63455f92bbd54cd81a3a79449005a5ac6870034",
+          "slug": "112958",
+          "sha256": "8e6044da8a664005bf36e155782af3c58e467b560fea9e3a791149db48de26ee",
+          "ref": null,
+          "url": "https://openaccess-api.clevelandart.org/api/artworks/112958",
+          "download": "https://3d.clevelandart.org/1931.55/mobile/1931.55.glb",
+          "name": "Ceremonial Cross of Countess Gertrude",
+          "geometry": "76176d4e06831460bc91d68963946630d6f0c544598d7d4f58bb8441be511ea0",
+          "scene": "Germany, Lower Saxony?, 11th century",
+          "accession": "1931.55",
+          "published_sha256": "8e6044da8a664005bf36e155782af3c58e467b560fea9e3a791149db48de26ee",
+          "artists": [],
+          "rights": "CC0"
+        }
+      ]
+    }
+  ],
+  "original_bytes": 2729420,
+  "packed_bytes": 2702164,
+  "excluded": {},
+  "verification": "Remote Git checkout, blob ID, gzip CRC and catalog byte count and original SHA256, normalized vertices compared against available fingerprints. Blender mesh and image checks. Single view screened."
+}

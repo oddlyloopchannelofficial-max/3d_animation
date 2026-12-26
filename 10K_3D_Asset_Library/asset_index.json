@@ -141795,5 +141795,41 @@
     "muse_compatibility_status": "PENDING",
     "context": "Mexico, Yucatán, Jaina Island region, Campeche, Maya style (250-900). Cleveland Museum of Art accession 1963.93",
     "regional_reference": null
+  },
+  {
+    "asset_id": "V32-CMA-112958",
+    "asset_name": "Ceremonial Cross of Countess Gertrude",
+    "classification": "International",
+    "category": "objects",
+    "batch": 154,
+    "original_source_url": "https://openaccess-api.clevelandart.org/api/artworks/112958",
+    "original_creator": "Cleveland Museum of Art (3D model provider)",
+    "license": "CC0-1.0",
+    "license_evidence": "https://openaccess-api.clevelandart.org/api/artworks/112958",
+    "primary_repository_path": "Assets/International/V32-CMA-112958.glb",
+    "repository": "muse-3d-objects",
+    "revision": "fe0c48eac48407da8e9382004a52941792b3a02a",
+    "files": [
+      {
+        "path": "Assets/International/V32-CMA-112958.glb",
+        "bytes": 2729420,
+        "sha256": "8e6044da8a664005bf36e155782af3c58e467b560fea9e3a791149db48de26ee",
+        "package": {
+          "path": "Delivery/V25/V32-CMA-112958.glb.gz",
+          "git_blob": "8412ff91d5207a526ff7c98137c7ad22368636be",
+          "sha256": "e210f1a3ac3b41fce64de7b4f63455f92bbd54cd81a3a79449005a5ac6870034",
+          "bytes": 2702164,
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/8412ff91d5207a526ff7c98137c7ad22368636be"
+        }
+      }
+    ],
+    "sha256": "8e6044da8a664005bf36e155782af3c58e467b560fea9e3a791149db48de26ee",
+    "preview_path": "https://github.com/oddlyloopchannelofficial-max/3d_animation/blob/v21-10k-real-acquisition/10K_3D_Asset_Library/Master_Control/Previews/V32-CMA-112958.jpg",
+    "github_verification_status": "PINNED",
+    "validation": "Master_Control/QUALITY_TRACKER.json#V32-CMA-112958",
+    "production_approval_status": "PENDING",
+    "muse_compatibility_status": "PENDING",
+    "context": "Germany, Lower Saxony?, 11th century. Cleveland Museum of Art accession 1931.55",
+    "regional_reference": null
   }
 ]
