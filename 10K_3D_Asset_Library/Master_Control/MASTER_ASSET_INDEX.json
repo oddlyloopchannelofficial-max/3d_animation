@@ -241490,5 +241490,75 @@
     ],
     "validation": "Master_Control/QUALITY_TRACKER.json",
     "visual_review": "Single view screened. Production review pending."
+  },
+  {
+    "id": "V32-CMA-98823",
+    "name": "Amitabha Triad",
+    "source": "https://openaccess-api.clevelandart.org/api/artworks/98823",
+    "download": "https://3d.clevelandart.org/1918.501/mobile/1918.501.glb",
+    "sha256": "2e0abd519292d4f833eea08b5f692f0c2f7271c3adf97ea80cc1efb4b0a342d9",
+    "bytes": 5452980,
+    "path": "Assets/International/V32-CMA-98823.glb",
+    "batch": 141,
+    "region": "International",
+    "context": "Korea, Joseon dynasty (1392–1910). Cleveland Museum of Art accession 1918.501",
+    "regional_reference": null,
+    "repo": "muse-3d-objects",
+    "category": "objects",
+    "primary_sha256": "2e0abd519292d4f833eea08b5f692f0c2f7271c3adf97ea80cc1efb4b0a342d9",
+    "files": [
+      {
+        "path": "Assets/International/V32-CMA-98823.glb",
+        "bytes": 5452980,
+        "sha256": "2e0abd519292d4f833eea08b5f692f0c2f7271c3adf97ea80cc1efb4b0a342d9",
+        "package": {
+          "path": "Delivery/V25/V32-CMA-98823.glb.gz",
+          "git_blob": "643c0d5f6ad33e17567f361baedbe8daee658e5e",
+          "sha256": "4f5652cdaf7cc86bd4aff9c74baec89df5f25d666c927af12c9040b65d13400d",
+          "bytes": 5448173,
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/643c0d5f6ad33e17567f361baedbe8daee658e5e"
+        }
+      }
+    ],
+    "remote_commit": "1f5c63e03a3cc6e499fa8fbcfdb764d0db7dab2e",
+    "remote_verified": true,
+    "master_commit": null,
+    "repository_url": "https://github.com/oddlyloopchannelofficial-max/muse-3d-objects",
+    "preview": "Master_Control/Previews/V32-CMA-98823.jpg",
+    "preview_local": "Previews/V32-CMA-98823.jpg",
+    "preview_file": {
+      "path": "Previews/V32-CMA-98823.jpg",
+      "bytes": 9886,
+      "sha256": "9fe0ae34a5be92e11ac7b8113b0648e3ad2f0795c9faba0ccae4f3ac4ea1efb7"
+    },
+    "preview_url": "https://github.com/oddlyloopchannelofficial-max/3d_animation/blob/v21-10k-real-acquisition/10K_3D_Asset_Library/Master_Control/Previews/V32-CMA-98823.jpg",
+    "license": "CC0-1.0",
+    "creator": "Cleveland Museum of Art (3D model provider)",
+    "evidence": "https://openaccess-api.clevelandart.org/api/artworks/98823",
+    "redistribution": "CC0-1.0",
+    "attribution_required": false,
+    "quality_grade": "REVIEW_REQUIRED",
+    "status": "REVIEW_REQUIRED",
+    "selectable": false,
+    "counted_download": true,
+    "dependencies": [],
+    "textures": 3,
+    "muse_compatibility": "LIVE_TEST_PENDING",
+    "tags": [
+      "amitabha",
+      "triad",
+      "korea,",
+      "joseon",
+      "dynasty",
+      "(1392–1910).",
+      "cleveland",
+      "museum",
+      "of",
+      "art",
+      "accession",
+      "1918.501"
+    ],
+    "validation": "Master_Control/QUALITY_TRACKER.json",
+    "visual_review": "Single view screened. Production review pending."
   }
 ]

@@ -141249,5 +141249,41 @@
     "muse_compatibility_status": "PENDING",
     "context": "Italy, Roman. Cleveland Museum of Art accession 1952.586",
     "regional_reference": null
+  },
+  {
+    "asset_id": "V32-CMA-98823",
+    "asset_name": "Amitabha Triad",
+    "classification": "International",
+    "category": "objects",
+    "batch": 141,
+    "original_source_url": "https://openaccess-api.clevelandart.org/api/artworks/98823",
+    "original_creator": "Cleveland Museum of Art (3D model provider)",
+    "license": "CC0-1.0",
+    "license_evidence": "https://openaccess-api.clevelandart.org/api/artworks/98823",
+    "primary_repository_path": "Assets/International/V32-CMA-98823.glb",
+    "repository": "muse-3d-objects",
+    "revision": "1f5c63e03a3cc6e499fa8fbcfdb764d0db7dab2e",
+    "files": [
+      {
+        "path": "Assets/International/V32-CMA-98823.glb",
+        "bytes": 5452980,
+        "sha256": "2e0abd519292d4f833eea08b5f692f0c2f7271c3adf97ea80cc1efb4b0a342d9",
+        "package": {
+          "path": "Delivery/V25/V32-CMA-98823.glb.gz",
+          "git_blob": "643c0d5f6ad33e17567f361baedbe8daee658e5e",
+          "sha256": "4f5652cdaf7cc86bd4aff9c74baec89df5f25d666c927af12c9040b65d13400d",
+          "bytes": 5448173,
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/643c0d5f6ad33e17567f361baedbe8daee658e5e"
+        }
+      }
+    ],
+    "sha256": "2e0abd519292d4f833eea08b5f692f0c2f7271c3adf97ea80cc1efb4b0a342d9",
+    "preview_path": "https://github.com/oddlyloopchannelofficial-max/3d_animation/blob/v21-10k-real-acquisition/10K_3D_Asset_Library/Master_Control/Previews/V32-CMA-98823.jpg",
+    "github_verification_status": "PINNED",
+    "validation": "Master_Control/QUALITY_TRACKER.json#V32-CMA-98823",
+    "production_approval_status": "PENDING",
+    "muse_compatibility_status": "PENDING",
+    "context": "Korea, Joseon dynasty (1392–1910). Cleveland Museum of Art accession 1918.501",
+    "regional_reference": null
   }
 ]

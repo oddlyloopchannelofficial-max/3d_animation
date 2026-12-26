@@ -1,0 +1,40 @@
+{
+  "candidate_review": {
+    "refs": [],
+    "omit": []
+  },
+  "previous_master": "a6706474c35a180288169a76046ae7fbe9984353",
+  "receipts": [
+    {
+      "sha": "1f5c63e03a3cc6e499fa8fbcfdb764d0db7dab2e",
+      "repo": "oddlyloopchannelofficial-max/muse-3d-objects",
+      "entries": [
+        {
+          "path": "Delivery/V25/V32-CMA-98823.glb.gz",
+          "sha": "643c0d5f6ad33e17567f361baedbe8daee658e5e",
+          "verified": true,
+          "source": "https://openaccess-api.clevelandart.org/api/artworks/98823",
+          "license": "CC0-1.0",
+          "evidence": "https://openaccess-api.clevelandart.org/api/artworks/98823",
+          "packed_sha256": "4f5652cdaf7cc86bd4aff9c74baec89df5f25d666c927af12c9040b65d13400d",
+          "slug": "98823",
+          "sha256": "2e0abd519292d4f833eea08b5f692f0c2f7271c3adf97ea80cc1efb4b0a342d9",
+          "ref": null,
+          "url": "https://openaccess-api.clevelandart.org/api/artworks/98823",
+          "download": "https://3d.clevelandart.org/1918.501/mobile/1918.501.glb",
+          "name": "Amitabha Triad",
+          "geometry": "350b954d744c563cef5e2395f519bd6bd0246f7ae46d4a96ae83dea5cd485b63",
+          "scene": "Korea, Joseon dynasty (1392–1910)",
+          "accession": "1918.501",
+          "published_sha256": "2e0abd519292d4f833eea08b5f692f0c2f7271c3adf97ea80cc1efb4b0a342d9",
+          "artists": [],
+          "rights": "CC0"
+        }
+      ]
+    }
+  ],
+  "original_bytes": 5452980,
+  "packed_bytes": 5448173,
+  "excluded": {},
+  "verification": "Remote Git checkout, blob ID, gzip CRC and catalog byte count and original SHA256, normalized vertices compared against available fingerprints. Blender mesh and image checks. Single view screened."
+}
