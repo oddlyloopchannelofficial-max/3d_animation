@@ -1,0 +1,40 @@
+{
+  "candidate_review": {
+    "refs": [],
+    "omit": []
+  },
+  "previous_master": "7f28e9782d3a7735b03f1da992d4955acb341eb2",
+  "receipts": [
+    {
+      "sha": "4568b7a3ffdec4e6c4f759af3b71361f89e0c219",
+      "repo": "oddlyloopchannelofficial-max/muse-3d-objects",
+      "entries": [
+        {
+          "path": "Delivery/V25/V32-CMA-132407.glb.gz",
+          "sha": "345eed5e55ed62b2efcb482ae09dab3185e6ef4b",
+          "verified": true,
+          "source": "https://openaccess-api.clevelandart.org/api/artworks/132407",
+          "license": "CC0-1.0",
+          "evidence": "https://openaccess-api.clevelandart.org/api/artworks/132407",
+          "packed_sha256": "873cbe702bb2fefea6d51b621e62721742045c8f816843e931955a2a7768eb0a",
+          "slug": "132407",
+          "sha256": "876c145c5d1f750be781a1a9526c7d10411e9446fc2a45785301f850381a243f",
+          "ref": null,
+          "url": "https://openaccess-api.clevelandart.org/api/artworks/132407",
+          "download": "https://3d.clevelandart.org/1954.856/mobile/1954.856.glb",
+          "name": "Celt with Deity",
+          "geometry": "e2464cd80563fa1de7081aebdb40d650c28387c57a37a2589062a37672225ae5",
+          "scene": "Mesoamerica, Mexico, Olmec",
+          "accession": "1954.856",
+          "published_sha256": "876c145c5d1f750be781a1a9526c7d10411e9446fc2a45785301f850381a243f",
+          "artists": [],
+          "rights": "CC0"
+        }
+      ]
+    }
+  ],
+  "original_bytes": 10980824,
+  "packed_bytes": 10966527,
+  "excluded": {},
+  "verification": "Remote Git checkout, blob ID, gzip CRC and catalog byte count and original SHA256, normalized vertices compared against available fingerprints. Blender mesh and image checks. Single view screened."
+}

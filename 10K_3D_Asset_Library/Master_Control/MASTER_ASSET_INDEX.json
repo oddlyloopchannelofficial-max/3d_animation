@@ -248197,5 +248197,75 @@
     ],
     "validation": "Master_Control/QUALITY_TRACKER.json",
     "visual_review": "Single view screened. Production review pending."
+  },
+  {
+    "id": "V32-CMA-132407",
+    "name": "Celt with Deity",
+    "source": "https://openaccess-api.clevelandart.org/api/artworks/132407",
+    "download": "https://3d.clevelandart.org/1954.856/mobile/1954.856.glb",
+    "sha256": "876c145c5d1f750be781a1a9526c7d10411e9446fc2a45785301f850381a243f",
+    "bytes": 10980824,
+    "path": "Assets/International/V32-CMA-132407.glb",
+    "batch": 195,
+    "region": "International",
+    "context": "Mesoamerica, Mexico, Olmec. Cleveland Museum of Art accession 1954.856",
+    "regional_reference": null,
+    "repo": "muse-3d-objects",
+    "category": "objects",
+    "primary_sha256": "876c145c5d1f750be781a1a9526c7d10411e9446fc2a45785301f850381a243f",
+    "files": [
+      {
+        "path": "Assets/International/V32-CMA-132407.glb",
+        "bytes": 10980824,
+        "sha256": "876c145c5d1f750be781a1a9526c7d10411e9446fc2a45785301f850381a243f",
+        "package": {
+          "path": "Delivery/V25/V32-CMA-132407.glb.gz",
+          "git_blob": "345eed5e55ed62b2efcb482ae09dab3185e6ef4b",
+          "sha256": "873cbe702bb2fefea6d51b621e62721742045c8f816843e931955a2a7768eb0a",
+          "bytes": 10966527,
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/345eed5e55ed62b2efcb482ae09dab3185e6ef4b"
+        }
+      }
+    ],
+    "remote_commit": "4568b7a3ffdec4e6c4f759af3b71361f89e0c219",
+    "remote_verified": true,
+    "master_commit": null,
+    "repository_url": "https://github.com/oddlyloopchannelofficial-max/muse-3d-objects",
+    "preview": "Master_Control/Previews/V32-CMA-132407.jpg",
+    "preview_local": "Previews/V32-CMA-132407.jpg",
+    "preview_file": {
+      "path": "Previews/V32-CMA-132407.jpg",
+      "bytes": 7233,
+      "sha256": "ba98f712d4e294f67f7484eeb949f4f577ed89e36416600eab5ac7d045aa1610"
+    },
+    "preview_url": "https://github.com/oddlyloopchannelofficial-max/3d_animation/blob/v21-10k-real-acquisition/10K_3D_Asset_Library/Master_Control/Previews/V32-CMA-132407.jpg",
+    "license": "CC0-1.0",
+    "creator": "Cleveland Museum of Art (3D model provider)",
+    "evidence": "https://openaccess-api.clevelandart.org/api/artworks/132407",
+    "redistribution": "CC0-1.0",
+    "attribution_required": false,
+    "quality_grade": "REVIEW_REQUIRED",
+    "status": "REVIEW_REQUIRED",
+    "selectable": false,
+    "counted_download": true,
+    "dependencies": [],
+    "textures": 3,
+    "muse_compatibility": "LIVE_TEST_PENDING",
+    "tags": [
+      "celt",
+      "with",
+      "deity",
+      "mesoamerica,",
+      "mexico,",
+      "olmec.",
+      "cleveland",
+      "museum",
+      "of",
+      "art",
+      "accession",
+      "1954.856"
+    ],
+    "validation": "Master_Control/QUALITY_TRACKER.json",
+    "visual_review": "Single view screened. Production review pending."
   }
 ]

@@ -143697,5 +143697,41 @@
     "muse_compatibility_status": "PENDING",
     "context": "Etruscan. Cleveland Museum of Art accession 2024.56",
     "regional_reference": null
+  },
+  {
+    "asset_id": "V32-CMA-132407",
+    "asset_name": "Celt with Deity",
+    "classification": "International",
+    "category": "objects",
+    "batch": 195,
+    "original_source_url": "https://openaccess-api.clevelandart.org/api/artworks/132407",
+    "original_creator": "Cleveland Museum of Art (3D model provider)",
+    "license": "CC0-1.0",
+    "license_evidence": "https://openaccess-api.clevelandart.org/api/artworks/132407",
+    "primary_repository_path": "Assets/International/V32-CMA-132407.glb",
+    "repository": "muse-3d-objects",
+    "revision": "4568b7a3ffdec4e6c4f759af3b71361f89e0c219",
+    "files": [
+      {
+        "path": "Assets/International/V32-CMA-132407.glb",
+        "bytes": 10980824,
+        "sha256": "876c145c5d1f750be781a1a9526c7d10411e9446fc2a45785301f850381a243f",
+        "package": {
+          "path": "Delivery/V25/V32-CMA-132407.glb.gz",
+          "git_blob": "345eed5e55ed62b2efcb482ae09dab3185e6ef4b",
+          "sha256": "873cbe702bb2fefea6d51b621e62721742045c8f816843e931955a2a7768eb0a",
+          "bytes": 10966527,
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/345eed5e55ed62b2efcb482ae09dab3185e6ef4b"
+        }
+      }
+    ],
+    "sha256": "876c145c5d1f750be781a1a9526c7d10411e9446fc2a45785301f850381a243f",
+    "preview_path": "https://github.com/oddlyloopchannelofficial-max/3d_animation/blob/v21-10k-real-acquisition/10K_3D_Asset_Library/Master_Control/Previews/V32-CMA-132407.jpg",
+    "github_verification_status": "PINNED",
+    "validation": "Master_Control/QUALITY_TRACKER.json#V32-CMA-132407",
+    "production_approval_status": "PENDING",
+    "muse_compatibility_status": "PENDING",
+    "context": "Mesoamerica, Mexico, Olmec. Cleveland Museum of Art accession 1954.856",
+    "regional_reference": null
   }
 ]
