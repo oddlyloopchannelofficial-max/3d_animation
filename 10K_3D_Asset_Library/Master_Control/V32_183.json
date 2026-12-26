@@ -1,0 +1,40 @@
+{
+  "candidate_review": {
+    "refs": [],
+    "omit": []
+  },
+  "previous_master": "556ca0a141cf3b2af04645d154ec6ac9f94ec8a6",
+  "receipts": [
+    {
+      "sha": "b84b439413b0f18aaa7f0fc87163a24173fd2e86",
+      "repo": "oddlyloopchannelofficial-max/muse-3d-objects",
+      "entries": [
+        {
+          "path": "Delivery/V25/V32-CMA-148812.glb.gz",
+          "sha": "be310b490a6de00a0c9dc16615d3f39cc74fb93a",
+          "verified": true,
+          "source": "https://openaccess-api.clevelandart.org/api/artworks/148812",
+          "license": "CC0-1.0",
+          "evidence": "https://openaccess-api.clevelandart.org/api/artworks/148812",
+          "packed_sha256": "1e86e5de96189b76c3a845360b8671809faa0372f3a53bd71ef328fe7cc4442d",
+          "slug": "148812",
+          "sha256": "e9c1c89f49ec6ed5d7c1942dc7299d486de9500235d6cd0eb101103e62bfb80d",
+          "ref": null,
+          "url": "https://openaccess-api.clevelandart.org/api/artworks/148812",
+          "download": "https://3d.clevelandart.org/1976.60/mobile/1976.60.glb",
+          "name": "Figure of Daoist Immortal He Xiangu",
+          "geometry": "3f5313982d9bbb33f57d626ecdb81db05b21f97646c4aa752ef3918d45750eae",
+          "scene": "China, Qing dynasty (1644-1911)",
+          "accession": "1976.60",
+          "published_sha256": "e9c1c89f49ec6ed5d7c1942dc7299d486de9500235d6cd0eb101103e62bfb80d",
+          "artists": [],
+          "rights": "CC0"
+        }
+      ]
+    }
+  ],
+  "original_bytes": 5426148,
+  "packed_bytes": 5414885,
+  "excluded": {},
+  "verification": "Remote Git checkout, blob ID, gzip CRC and catalog byte count and original SHA256, normalized vertices compared against available fingerprints. Blender mesh and image checks. Single view screened."
+}
