@@ -1,0 +1,61 @@
+{
+  "candidate_review": {
+    "refs": [],
+    "omit": []
+  },
+  "previous_master": "011984d4c21ae0f5350a35a87bec30489bc900c7",
+  "receipts": [
+    {
+      "sha": "536f5f5d877b63c895c0e37ab424c3b96d3b8d57",
+      "repo": "oddlyloopchannelofficial-max/muse-3d-objects",
+      "entries": [
+        {
+          "path": "Delivery/V25/V32-CMA-107310.glb.gz",
+          "sha": "22c615481ea125199ea4aa5cb73e4b5e1cf7aacc",
+          "verified": true,
+          "source": "https://openaccess-api.clevelandart.org/api/artworks/107310",
+          "license": "CC0-1.0",
+          "evidence": "https://openaccess-api.clevelandart.org/api/artworks/107310",
+          "packed_sha256": "873ba03e9d14dc885c34b4a218669c075dca28be180a8ba30e8519769576d3cb",
+          "slug": "107310",
+          "sha256": "f4e13df20bea8aefb5182c4a115f866f7711fa7cd4be51cac38d9c9519fba769",
+          "ref": null,
+          "url": "https://openaccess-api.clevelandart.org/api/artworks/107310",
+          "download": "https://3d.clevelandart.org/1925.1293/mobile/1925.1293.glb",
+          "name": "Ivory Plaque with Enthroned Mother of God (\"The Stroganoff Ivory\")",
+          "geometry": "087c34131f1053a5e32ba604f5f48f5fa710d47c48a4e543599b4ec3d5a1670e",
+          "scene": "Byzantium, Constantinople, Byzantine period",
+          "accession": "1925.1293",
+          "published_sha256": "f4e13df20bea8aefb5182c4a115f866f7711fa7cd4be51cac38d9c9519fba769",
+          "artists": [],
+          "rights": "CC0"
+        },
+        {
+          "path": "Delivery/V25/V32-CMA-117824.glb.gz",
+          "sha": "3347e6ab29e7f1c8f871e14053532edeefe27483",
+          "verified": true,
+          "source": "https://openaccess-api.clevelandart.org/api/artworks/117824",
+          "license": "CC0-1.0",
+          "evidence": "https://openaccess-api.clevelandart.org/api/artworks/117824",
+          "packed_sha256": "480d4a5600dafa6d1b3fcb4008cc902298bec75e23411b1663b4a0bf1be39bf8",
+          "slug": "117824",
+          "sha256": "1a00c3f6d8ea884d5634cc7405a09fcbe03b195f5f4cb4f9b90c186e8eed446b",
+          "ref": null,
+          "url": "https://openaccess-api.clevelandart.org/api/artworks/117824",
+          "download": "https://3d.clevelandart.org/1938.431/mobile/1938.431.glb",
+          "name": "Plaque",
+          "geometry": "8f55cdbbeb4c379bbb72de7f19d268e852e06eeb3e70fe9737bdb678bcdcd981",
+          "scene": "Peru, North Coast, Chongoyape(?), Chavín style (900-200 BCE)",
+          "accession": "1938.431",
+          "published_sha256": "1a00c3f6d8ea884d5634cc7405a09fcbe03b195f5f4cb4f9b90c186e8eed446b",
+          "artists": [],
+          "rights": "CC0"
+        }
+      ]
+    }
+  ],
+  "original_bytes": 16780056,
+  "packed_bytes": 16730013,
+  "excluded": {},
+  "verification": "Remote Git checkout, blob ID, gzip CRC and catalog byte count and original SHA256, normalized vertices compared against available fingerprints. Blender mesh and image checks. Single view screened."
+}
