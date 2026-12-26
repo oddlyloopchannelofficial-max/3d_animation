@@ -106817,5 +106817,52 @@
       "unique_face_counts_match_import_by_sorted_mesh_size": true,
       "production_topology_approved": false
     }
+  },
+  "V32-CMA-126717": {
+    "vertices": 284844,
+    "faces": 94948,
+    "edges": 284844,
+    "small_faces": 0,
+    "uv": true,
+    "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+    "solid_primitives": 0,
+    "materials": 1,
+    "images": [
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ]
+    ],
+    "bounds": [
+      0.33241,
+      0.20784,
+      0.24007
+    ],
+    "armatures": 0,
+    "actions": 2,
+    "geometry": "1d9474016c603f2dae51aebbbf38d00103fe74416769765dbafe3c12fec0b8fd",
+    "blender": "4.3.2",
+    "textures": [
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ]
+    ]
   }
 }

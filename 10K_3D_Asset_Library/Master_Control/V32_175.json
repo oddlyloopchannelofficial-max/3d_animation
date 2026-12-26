@@ -1,0 +1,75 @@
+{
+  "candidate_review": {
+    "refs": [],
+    "omit": []
+  },
+  "previous_master": "ef26daf4c4109052b5614c4aca2beb7735c7f4ea",
+  "receipts": [
+    {
+      "sha": "9b5ecb10d807f3fe8e1727816339b87d290b620b",
+      "repo": "oddlyloopchannelofficial-max/muse-3d-objects",
+      "entries": [
+        {
+          "path": "Delivery/V25/V32-CMA-126717.glb.gz",
+          "sha": "40371de2617ff2b6904d55b2411d9367614ccabd",
+          "verified": true,
+          "source": "https://openaccess-api.clevelandart.org/api/artworks/126717",
+          "license": "CC0-1.0",
+          "evidence": "https://openaccess-api.clevelandart.org/api/artworks/126717",
+          "packed_sha256": "500cec25f5c9fc7fc9fccf946c7541c9f1e20651ac2beb95ea967293360336f0",
+          "slug": "126717",
+          "sha256": "3f5be560deb4e9f21dae695de7cc1347efcdd8c75c244db1b072ab5b510e05d7",
+          "ref": null,
+          "url": "https://openaccess-api.clevelandart.org/api/artworks/126717",
+          "download": "https://3d.clevelandart.org/1949.15/mobile/1949.15.glb",
+          "name": "Covered Tureen (Terrine du roi)",
+          "geometry": "1d9474016c603f2dae51aebbbf38d00103fe74416769765dbafe3c12fec0b8fd",
+          "scene": "France, Sèvres",
+          "accession": "1949.15",
+          "published_sha256": "3f5be560deb4e9f21dae695de7cc1347efcdd8c75c244db1b072ab5b510e05d7",
+          "artists": [
+            {
+              "id": 11883,
+              "description": "Sèvres Porcelain Factory (French, est. 1756)",
+              "extent": null,
+              "qualifier": null,
+              "role": "manufacturer",
+              "use_in_caption": true,
+              "include_extent": false,
+              "weight": 1,
+              "biography": "French national ceramic factory.",
+              "name_in_original_language": null,
+              "name": "Sèvres Porcelain Factory",
+              "origin": "(French, est. 1756)",
+              "gender": "unknown",
+              "last_updated_in_athena": "2020-06-01T11:34:01.847"
+            },
+            {
+              "id": 452201,
+              "description": "Charles Nicolas Dodin (French, 1734–1803)",
+              "extent": "decorated by",
+              "qualifier": "attributed to",
+              "role": null,
+              "use_in_caption": false,
+              "include_extent": false,
+              "weight": 2,
+              "biography": "French porcelain painter, 1734-1803",
+              "name_in_original_language": null,
+              "name": "Charles Nicolas Dodin",
+              "origin": "(French, 1734–1803)",
+              "birth_year": "1734",
+              "death_year": "1803",
+              "gender": "male",
+              "last_updated_in_athena": "2022-09-21T17:07:54.95"
+            }
+          ],
+          "rights": "CC0"
+        }
+      ]
+    }
+  ],
+  "original_bytes": 10993720,
+  "packed_bytes": 10962150,
+  "excluded": {},
+  "verification": "Remote Git checkout, blob ID, gzip CRC and catalog byte count and original SHA256, normalized vertices compared against available fingerprints. Blender mesh and image checks. Single view screened."
+}
