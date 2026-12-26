@@ -1,0 +1,99 @@
+{
+  "candidate_review": {
+    "refs": [],
+    "omit": []
+  },
+  "previous_master": "979b795be093892a6edcd33d43931d1ef2a32fbb",
+  "receipts": [
+    {
+      "sha": "989047b728af8bb2629a71f0de632131d69996f9",
+      "repo": "oddlyloopchannelofficial-max/muse-3d-objects",
+      "entries": [
+        {
+          "path": "Delivery/V25/V32-CMA-112319.glb.gz",
+          "sha": "c7329afd0f00bb1f5db759debbd10eec6a7848a5",
+          "verified": true,
+          "source": "https://openaccess-api.clevelandart.org/api/artworks/112319",
+          "license": "CC0-1.0",
+          "evidence": "https://openaccess-api.clevelandart.org/api/artworks/112319",
+          "packed_sha256": "10063c3ee168d05df0c40ce73ef7c60d672f79b7b9ea9937c7d27ca6425ddacf",
+          "slug": "112319",
+          "sha256": "c48fc0f72de124a609c69c171e5754a9b4df1dda9f11267ebb5707a27b01e1c1",
+          "ref": null,
+          "url": "https://openaccess-api.clevelandart.org/api/artworks/112319",
+          "download": "https://3d.clevelandart.org/1930.741/mobile/1930.741.glb",
+          "name": "Book-Shaped Reliquary",
+          "geometry": "1041c8d777a3a967c79693b9599fc3c8e732948032c5b612a76c4b7c18413e56",
+          "scene": "Ivory:  Ottonian, Lorrain; Frame: Germany, Lower Saxony, Brunswick, Gothic period, 14th century",
+          "accession": "1930.741",
+          "published_sha256": "c48fc0f72de124a609c69c171e5754a9b4df1dda9f11267ebb5707a27b01e1c1",
+          "artists": [
+            {
+              "id": 9669,
+              "description": "The Master of the Registrum Gregorii (German, active c. 972–1000)",
+              "extent": null,
+              "qualifier": "circle of",
+              "role": "artist",
+              "use_in_caption": true,
+              "include_extent": false,
+              "weight": 1,
+              "biography": null,
+              "name_in_original_language": null,
+              "name": "The Master of the Registrum Gregorii",
+              "origin": "(German, active c. 972–1000)",
+              "gender": "male",
+              "last_updated_in_athena": "2022-09-21T17:12:01.213"
+            }
+          ],
+          "rights": "CC0"
+        },
+        {
+          "path": "Delivery/V25/V32-CMA-147928.glb.gz",
+          "sha": "9ee94c716c302fe7bad9732f106b5fd8a4550578",
+          "verified": true,
+          "source": "https://openaccess-api.clevelandart.org/api/artworks/147928",
+          "license": "CC0-1.0",
+          "evidence": "https://openaccess-api.clevelandart.org/api/artworks/147928",
+          "packed_sha256": "35febe8dfbee5a46a8bc3017a552a0b3e303f6d29c1ef4369237a97918f9acf2",
+          "slug": "147928",
+          "sha256": "344f2e71ee900e33b7e6f0596286be0929b2b052103431f5516bfbd197b17f9c",
+          "ref": null,
+          "url": "https://openaccess-api.clevelandart.org/api/artworks/147928",
+          "download": "https://3d.clevelandart.org/1974.3/mobile/1974.3.glb",
+          "name": "Ibis Eating a Lizard",
+          "geometry": "c745ec025380e7fcba5287c7c3a08e6198da0cf995639d43f86019ef1452bab3",
+          "scene": "Italy, Rome, Roman Empire",
+          "accession": "1974.3",
+          "published_sha256": "344f2e71ee900e33b7e6f0596286be0929b2b052103431f5516bfbd197b17f9c",
+          "artists": [],
+          "rights": "CC0"
+        },
+        {
+          "path": "Delivery/V25/V32-CMA-154258.glb.gz",
+          "sha": "b458fa753d62a3021f6a77b7675ee4707bf40bda",
+          "verified": true,
+          "source": "https://openaccess-api.clevelandart.org/api/artworks/154258",
+          "license": "CC0-1.0",
+          "evidence": "https://openaccess-api.clevelandart.org/api/artworks/154258",
+          "packed_sha256": "5b425d26ce73229312b42c7bd56fc6051072a74226ef83b27d76c02bae2ad403",
+          "slug": "154258",
+          "sha256": "1213f8e32a119dc627a857db0770f6af5847b2c19b08c1d652549f0d06f57c96",
+          "ref": null,
+          "url": "https://openaccess-api.clevelandart.org/api/artworks/154258",
+          "download": "https://3d.clevelandart.org/1988.67.3/mobile/1988.67.3.glb",
+          "name": "Rhyton",
+          "geometry": "2bbce5726d22fcdbb9000bf71d594e06baf8f8153be1b107f42740e579b1285b",
+          "scene": "Central Asia (Sogdiana) or Tibet",
+          "accession": "1988.67.3",
+          "published_sha256": "1213f8e32a119dc627a857db0770f6af5847b2c19b08c1d652549f0d06f57c96",
+          "artists": [],
+          "rights": "CC0"
+        }
+      ]
+    }
+  ],
+  "original_bytes": 11286128,
+  "packed_bytes": 11219259,
+  "excluded": {},
+  "verification": "Remote Git checkout, blob ID, gzip CRC and catalog byte count and original SHA256, normalized vertices compared against available fingerprints. Blender mesh and image checks. Single view screened."
+}
