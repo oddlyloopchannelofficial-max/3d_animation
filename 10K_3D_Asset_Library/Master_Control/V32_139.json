@@ -1,0 +1,52 @@
+{
+  "candidate_review": {
+    "refs": [],
+    "omit": [],
+    "indian": [],
+    "contexts": {
+      "27": "Tahm1d describes a textured village boat. International classification. No documented locality or confirmed physical dimensions."
+    }
+  },
+  "previous_master": "8955f36b1fb4239cd7bc779d3c019e11ddfaba8b",
+  "receipts": [
+    {
+      "sha": "7a171a3843a0a92fc1f1578af76432c8ad6b743d",
+      "repo": "oddlyloopchannelofficial-max/muse-3d-vehicles-machinery",
+      "entries": [
+        {
+          "path": "Delivery/V25/V32-SK-DEFAC59A212C42D19E2FDD1FA733561C.glb.gz",
+          "sha": "41211578be5e46a5c7cf18a4deb333716a18b9ce",
+          "verified": true,
+          "source": "https://sketchfab.com/3d-models/boat-defac59a212c42d19e2fdd1fa733561c",
+          "license": "CC-BY-4.0",
+          "evidence": "https://sketchfab.com/3d-models/boat-defac59a212c42d19e2fdd1fa733561c",
+          "packed_sha256": "39f488ee4e7a39e347fbe89f45d395f17331a5f9b505329c389912b98d0218ec",
+          "slug": "27",
+          "sha256": "d5b15592a15ac683caa711d45e9312046191944585a2e8abc0a8987c590813a7",
+          "ref": null,
+          "url": "https://sketchfab.com/3d-models/boat-defac59a212c42d19e2fdd1fa733561c",
+          "download": "https://images.artheonmuseum.org/ugc/sketchfab/defac59a212c42d19e2fdd1fa733561c.glb",
+          "name": "Boat",
+          "geometry": "777d9d7db3653fbbbd03f33321c6dcb10d4dcc0fe1c4b1d63fcfaed981176754",
+          "scene": "Tahm1d describes a textured village boat. International classification. No documented locality or confirmed physical dimensions.",
+          "creator": "Tahm1d (https://sketchfab.com/TahmidTaswar)",
+          "credit": "Boat by Tahm1d (https://sketchfab.com/TahmidTaswar) — https://sketchfab.com/3d-models/boat-defac59a212c42d19e2fdd1fa733561c — CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ — ArtHéon GLB preserved unchanged. Preview rendered in Blender. Retain this attribution on redistribution.",
+          "license_record": {
+            "uid": "322a749bcfa841b29dff1e8a1bb74b0b",
+            "label": "CC Attribution"
+          },
+          "provider_metadata": {
+            "author": "Tahm1d (https://sketchfab.com/TahmidTaswar)",
+            "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+            "source": "https://sketchfab.com/3d-models/boat-defac59a212c42d19e2fdd1fa733561c",
+            "title": "Boat"
+          }
+        }
+      ]
+    }
+  ],
+  "original_bytes": 2881548,
+  "packed_bytes": 2221962,
+  "excluded": {},
+  "verification": "Remote Git checkout, blob ID, gzip CRC and catalog byte count and original SHA256, normalized vertices compared against available fingerprints. Blender mesh and image checks. Single view screened."
+}
