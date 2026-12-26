@@ -1,0 +1,40 @@
+{
+  "candidate_review": {
+    "refs": [],
+    "omit": []
+  },
+  "previous_master": "5c1af58c8cc95feb40f35b5e147b2750b3506415",
+  "receipts": [
+    {
+      "sha": "f3c1b421dc068772a7d0a65eb370f973c5ee0d13",
+      "repo": "oddlyloopchannelofficial-max/muse-3d-objects",
+      "entries": [
+        {
+          "path": "Delivery/V25/V32-CMA-107461.glb.gz",
+          "sha": "5cf70b801084a30276dcfd7e03e5e6e325da406c",
+          "verified": true,
+          "source": "https://openaccess-api.clevelandart.org/api/artworks/107461",
+          "license": "CC0-1.0",
+          "evidence": "https://openaccess-api.clevelandart.org/api/artworks/107461",
+          "packed_sha256": "d9030fd39c31fce93b5ec784897a358ac7118b6e80c3ac7954f3cbfcccd127a4",
+          "slug": "107461",
+          "sha256": "744b508a334bb7a1cd42a80eea9d483f62f9b84388df16c21691e6f112869afd",
+          "ref": null,
+          "url": "https://openaccess-api.clevelandart.org/api/artworks/107461",
+          "download": "https://3d.clevelandart.org/1925.161/mobile/1925.161.glb",
+          "name": "Portrait Head of a Woman, Probably the Empress Faustina Minor",
+          "geometry": "62199db048c575ab54384f20b3f6e4380160cd903d8e4a3f3b33ddcd19204cbf",
+          "scene": "Italy, Roman",
+          "accession": "1925.161",
+          "published_sha256": "744b508a334bb7a1cd42a80eea9d483f62f9b84388df16c21691e6f112869afd",
+          "artists": [],
+          "rights": "CC0"
+        }
+      ]
+    }
+  ],
+  "original_bytes": 12251016,
+  "packed_bytes": 12213764,
+  "excluded": {},
+  "verification": "Remote Git checkout, blob ID, gzip CRC and catalog byte count and original SHA256, normalized vertices compared against available fingerprints. Blender mesh and image checks. Single view screened."
+}

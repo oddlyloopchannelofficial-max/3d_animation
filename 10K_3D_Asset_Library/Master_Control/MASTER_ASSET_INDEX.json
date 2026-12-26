@@ -245598,5 +245598,81 @@
     ],
     "validation": "Master_Control/QUALITY_TRACKER.json",
     "visual_review": "Single view screened. Production review pending."
+  },
+  {
+    "id": "V32-CMA-107461",
+    "name": "Portrait Head of a Woman, Probably the Empress Faustina Minor",
+    "source": "https://openaccess-api.clevelandart.org/api/artworks/107461",
+    "download": "https://3d.clevelandart.org/1925.161/mobile/1925.161.glb",
+    "sha256": "744b508a334bb7a1cd42a80eea9d483f62f9b84388df16c21691e6f112869afd",
+    "bytes": 12251016,
+    "path": "Assets/International/V32-CMA-107461.glb",
+    "batch": 178,
+    "region": "International",
+    "context": "Italy, Roman. Cleveland Museum of Art accession 1925.161",
+    "regional_reference": null,
+    "repo": "muse-3d-objects",
+    "category": "objects",
+    "primary_sha256": "744b508a334bb7a1cd42a80eea9d483f62f9b84388df16c21691e6f112869afd",
+    "files": [
+      {
+        "path": "Assets/International/V32-CMA-107461.glb",
+        "bytes": 12251016,
+        "sha256": "744b508a334bb7a1cd42a80eea9d483f62f9b84388df16c21691e6f112869afd",
+        "package": {
+          "path": "Delivery/V25/V32-CMA-107461.glb.gz",
+          "git_blob": "5cf70b801084a30276dcfd7e03e5e6e325da406c",
+          "sha256": "d9030fd39c31fce93b5ec784897a358ac7118b6e80c3ac7954f3cbfcccd127a4",
+          "bytes": 12213764,
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/5cf70b801084a30276dcfd7e03e5e6e325da406c"
+        }
+      }
+    ],
+    "remote_commit": "f3c1b421dc068772a7d0a65eb370f973c5ee0d13",
+    "remote_verified": true,
+    "master_commit": null,
+    "repository_url": "https://github.com/oddlyloopchannelofficial-max/muse-3d-objects",
+    "preview": "Master_Control/Previews/V32-CMA-107461.jpg",
+    "preview_local": "Previews/V32-CMA-107461.jpg",
+    "preview_file": {
+      "path": "Previews/V32-CMA-107461.jpg",
+      "bytes": 8103,
+      "sha256": "5d9a636812ebfec0c75cc4a0704487d059b06777f481dbf1efc424d86ec1871e"
+    },
+    "preview_url": "https://github.com/oddlyloopchannelofficial-max/3d_animation/blob/v21-10k-real-acquisition/10K_3D_Asset_Library/Master_Control/Previews/V32-CMA-107461.jpg",
+    "license": "CC0-1.0",
+    "creator": "Cleveland Museum of Art (3D model provider)",
+    "evidence": "https://openaccess-api.clevelandart.org/api/artworks/107461",
+    "redistribution": "CC0-1.0",
+    "attribution_required": false,
+    "quality_grade": "REVIEW_REQUIRED",
+    "status": "REVIEW_REQUIRED",
+    "selectable": false,
+    "counted_download": true,
+    "dependencies": [],
+    "textures": 4,
+    "muse_compatibility": "LIVE_TEST_PENDING",
+    "tags": [
+      "portrait",
+      "head",
+      "of",
+      "a",
+      "woman,",
+      "probably",
+      "the",
+      "empress",
+      "faustina",
+      "minor",
+      "italy,",
+      "roman.",
+      "cleveland",
+      "museum",
+      "of",
+      "art",
+      "accession",
+      "1925.161"
+    ],
+    "validation": "Master_Control/QUALITY_TRACKER.json",
+    "visual_review": "Single view screened. Production review pending."
   }
 ]
