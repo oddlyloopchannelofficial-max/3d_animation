@@ -141357,5 +141357,41 @@
     "muse_compatibility_status": "PENDING",
     "context": "Peru, North Coast, Chongoyape(?), Chavín style (900-200 BCE). Cleveland Museum of Art accession 1938.431",
     "regional_reference": null
+  },
+  {
+    "asset_id": "V32-CMA-112316",
+    "asset_name": "Arm Reliquary of the Apostles",
+    "classification": "International",
+    "category": "objects",
+    "batch": 143,
+    "original_source_url": "https://openaccess-api.clevelandart.org/api/artworks/112316",
+    "original_creator": "Cleveland Museum of Art (3D model provider)",
+    "license": "CC0-1.0",
+    "license_evidence": "https://openaccess-api.clevelandart.org/api/artworks/112316",
+    "primary_repository_path": "Assets/International/V32-CMA-112316.glb",
+    "repository": "muse-3d-objects",
+    "revision": "e6527ae442bd7319220b3c6d796d7e043085cbee",
+    "files": [
+      {
+        "path": "Assets/International/V32-CMA-112316.glb",
+        "bytes": 5412704,
+        "sha256": "47b6fcb37d901b2833b627d32d4618340039fb89ea0aff1aea5b00a1747aa616",
+        "package": {
+          "path": "Delivery/V25/V32-CMA-112316.glb.gz",
+          "git_blob": "9082e36f380132ad04abdc28684b953f0b800176",
+          "sha256": "7bac50191f545485b5e1f78052e4fa024651615540152e1f639b52b666d2be2e",
+          "bytes": 5397775,
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/9082e36f380132ad04abdc28684b953f0b800176"
+        }
+      }
+    ],
+    "sha256": "47b6fcb37d901b2833b627d32d4618340039fb89ea0aff1aea5b00a1747aa616",
+    "preview_path": "https://github.com/oddlyloopchannelofficial-max/3d_animation/blob/v21-10k-real-acquisition/10K_3D_Asset_Library/Master_Control/Previews/V32-CMA-112316.jpg",
+    "github_verification_status": "PINNED",
+    "validation": "Master_Control/QUALITY_TRACKER.json#V32-CMA-112316",
+    "production_approval_status": "PENDING",
+    "muse_compatibility_status": "PENDING",
+    "context": "Germany, Lower Saxony, Hildesheim, Romanesque period, late 12th century. Cleveland Museum of Art accession 1930.739",
+    "regional_reference": null
   }
 ]

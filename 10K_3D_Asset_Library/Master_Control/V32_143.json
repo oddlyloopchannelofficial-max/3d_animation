@@ -1,0 +1,40 @@
+{
+  "candidate_review": {
+    "refs": [],
+    "omit": []
+  },
+  "previous_master": "ed44e2de7c402d7970cc23afacca1e16d34fc1aa",
+  "receipts": [
+    {
+      "sha": "e6527ae442bd7319220b3c6d796d7e043085cbee",
+      "repo": "oddlyloopchannelofficial-max/muse-3d-objects",
+      "entries": [
+        {
+          "path": "Delivery/V25/V32-CMA-112316.glb.gz",
+          "sha": "9082e36f380132ad04abdc28684b953f0b800176",
+          "verified": true,
+          "source": "https://openaccess-api.clevelandart.org/api/artworks/112316",
+          "license": "CC0-1.0",
+          "evidence": "https://openaccess-api.clevelandart.org/api/artworks/112316",
+          "packed_sha256": "7bac50191f545485b5e1f78052e4fa024651615540152e1f639b52b666d2be2e",
+          "slug": "112316",
+          "sha256": "47b6fcb37d901b2833b627d32d4618340039fb89ea0aff1aea5b00a1747aa616",
+          "ref": null,
+          "url": "https://openaccess-api.clevelandart.org/api/artworks/112316",
+          "download": "https://3d.clevelandart.org/1930.739/mobile/1930.739.glb",
+          "name": "Arm Reliquary of the Apostles",
+          "geometry": "b7ea551e3f956b3b879100b4115bf77d41266dfbd56f8bf2ca63dcdf65abb552",
+          "scene": "Germany, Lower Saxony, Hildesheim, Romanesque period, late 12th century",
+          "accession": "1930.739",
+          "published_sha256": "47b6fcb37d901b2833b627d32d4618340039fb89ea0aff1aea5b00a1747aa616",
+          "artists": [],
+          "rights": "CC0"
+        }
+      ]
+    }
+  ],
+  "original_bytes": 5412704,
+  "packed_bytes": 5397775,
+  "excluded": {},
+  "verification": "Remote Git checkout, blob ID, gzip CRC and catalog byte count and original SHA256, normalized vertices compared against available fingerprints. Blender mesh and image checks. Single view screened."
+}

@@ -241711,5 +241711,83 @@
     ],
     "validation": "Master_Control/QUALITY_TRACKER.json",
     "visual_review": "Single view screened. Production review pending."
+  },
+  {
+    "id": "V32-CMA-112316",
+    "name": "Arm Reliquary of the Apostles",
+    "source": "https://openaccess-api.clevelandart.org/api/artworks/112316",
+    "download": "https://3d.clevelandart.org/1930.739/mobile/1930.739.glb",
+    "sha256": "47b6fcb37d901b2833b627d32d4618340039fb89ea0aff1aea5b00a1747aa616",
+    "bytes": 5412704,
+    "path": "Assets/International/V32-CMA-112316.glb",
+    "batch": 143,
+    "region": "International",
+    "context": "Germany, Lower Saxony, Hildesheim, Romanesque period, late 12th century. Cleveland Museum of Art accession 1930.739",
+    "regional_reference": null,
+    "repo": "muse-3d-objects",
+    "category": "objects",
+    "primary_sha256": "47b6fcb37d901b2833b627d32d4618340039fb89ea0aff1aea5b00a1747aa616",
+    "files": [
+      {
+        "path": "Assets/International/V32-CMA-112316.glb",
+        "bytes": 5412704,
+        "sha256": "47b6fcb37d901b2833b627d32d4618340039fb89ea0aff1aea5b00a1747aa616",
+        "package": {
+          "path": "Delivery/V25/V32-CMA-112316.glb.gz",
+          "git_blob": "9082e36f380132ad04abdc28684b953f0b800176",
+          "sha256": "7bac50191f545485b5e1f78052e4fa024651615540152e1f639b52b666d2be2e",
+          "bytes": 5397775,
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/9082e36f380132ad04abdc28684b953f0b800176"
+        }
+      }
+    ],
+    "remote_commit": "e6527ae442bd7319220b3c6d796d7e043085cbee",
+    "remote_verified": true,
+    "master_commit": null,
+    "repository_url": "https://github.com/oddlyloopchannelofficial-max/muse-3d-objects",
+    "preview": "Master_Control/Previews/V32-CMA-112316.jpg",
+    "preview_local": "Previews/V32-CMA-112316.jpg",
+    "preview_file": {
+      "path": "Previews/V32-CMA-112316.jpg",
+      "bytes": 4638,
+      "sha256": "f1d2b184d0c412a78a161fa1ec82ee37be6ede069d8aa9d73b12f9a54a023036"
+    },
+    "preview_url": "https://github.com/oddlyloopchannelofficial-max/3d_animation/blob/v21-10k-real-acquisition/10K_3D_Asset_Library/Master_Control/Previews/V32-CMA-112316.jpg",
+    "license": "CC0-1.0",
+    "creator": "Cleveland Museum of Art (3D model provider)",
+    "evidence": "https://openaccess-api.clevelandart.org/api/artworks/112316",
+    "redistribution": "CC0-1.0",
+    "attribution_required": false,
+    "quality_grade": "REVIEW_REQUIRED",
+    "status": "REVIEW_REQUIRED",
+    "selectable": false,
+    "counted_download": true,
+    "dependencies": [],
+    "textures": 3,
+    "muse_compatibility": "LIVE_TEST_PENDING",
+    "tags": [
+      "arm",
+      "reliquary",
+      "of",
+      "the",
+      "apostles",
+      "germany,",
+      "lower",
+      "saxony,",
+      "hildesheim,",
+      "romanesque",
+      "period,",
+      "late",
+      "12th",
+      "century.",
+      "cleveland",
+      "museum",
+      "of",
+      "art",
+      "accession",
+      "1930.739"
+    ],
+    "validation": "Master_Control/QUALITY_TRACKER.json",
+    "visual_review": "Single view screened. Production review pending."
   }
 ]
