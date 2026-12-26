@@ -1,0 +1,80 @@
+{
+  "candidate_review": {
+    "source": "Smithsonian Open Access 3D",
+    "license": "CC0",
+    "basis": "India collection locality"
+  },
+  "previous_master": "c36576975b8c6776a3876c37c0c56d11f2e8a02c",
+  "receipts": [
+    {
+      "sha": "2a35c3f8a41aa4bd107635e1451b3fc28b3fd3fe",
+      "repo": "oddlyloopchannelofficial-max/muse-3d-animals",
+      "entries": [
+        {
+          "path": "Delivery/V25/V32-SI-1AD5AD755FE8494EBDC67EDEE6960A29.glb.gz",
+          "sha": "25291dbd0046d8c595af22db2a5d54488430083b",
+          "verified": true,
+          "source": "https://3d.si.edu/object/3d/semnopithecus-priam-priam-cranium:1ad5ad75-5fe8-494e-bdc6-7edee6960a29",
+          "license": "CC0",
+          "evidence": "https://3d.si.edu/object/3d/semnopithecus-priam-priam-cranium:1ad5ad75-5fe8-494e-bdc6-7edee6960a29",
+          "packed_sha256": "b118c17ebe795121fe85d371a453538025cc195ee1ea5db4b01c6eacf4847a8f",
+          "slug": "6",
+          "sha256": "0e4641e5fff21ea1bc18d6c170815dec358a01e20b566e80e5516f7d6c20302b",
+          "ref": "https://3d.si.edu/object/3d/semnopithecus-priam-priam-cranium:1ad5ad75-5fe8-494e-bdc6-7edee6960a29",
+          "url": "https://3d.si.edu/object/3d/semnopithecus-priam-priam-cranium:1ad5ad75-5fe8-494e-bdc6-7edee6960a29",
+          "download": "https://3d-api.si.edu/content/document/1ad5ad75-5fe8-494e-bdc6-7edee6960a29/USNM122634_cranium_-600_dec-150k-4096-high.glb",
+          "name": "Semnopithecus priam priam cranium",
+          "geometry": "48d67a173ebcec3e9f0ca2a7e14aed2cff6fd2d39656a5387f02a12e1481b441",
+          "scene": "Specimen locality Nilgherry District, India, Asia. Source units mm. Multiply imported coordinates by 0.001 for metres. Anatomical specimen, not a complete living animal. Neutral material inspection preview. Original shading needs review.",
+          "creator": "Smithsonian Institution",
+          "credit": "Semnopithecus priam priam cranium — Smithsonian Institution, https://3d.si.edu/object/3d/semnopithecus-priam-priam-cranium:1ad5ad75-5fe8-494e-bdc6-7edee6960a29 — CC0 https://creativecommons.org/publicdomain/zero/1.0/ — high resolution GLB unchanged.",
+          "license_record": "CC0 on Smithsonian 3D package 1ad5ad75-5fe8-494e-bdc6-7edee6960a29",
+          "provider_metadata": {
+            "source": "https://3d.si.edu/object/3d/semnopithecus-priam-priam-cranium:1ad5ad75-5fe8-494e-bdc6-7edee6960a29",
+            "download": "https://3d-api.si.edu/content/document/1ad5ad75-5fe8-494e-bdc6-7edee6960a29/USNM122634_cranium_-600_dec-150k-4096-high.glb",
+            "location": [
+              "Nilgherry District, India, Asia"
+            ],
+            "faceCount": 150000,
+            "sha256": "0e4641e5fff21ea1bc18d6c170815dec358a01e20b566e80e5516f7d6c20302b",
+            "uid": "1ad5ad75-5fe8-494e-bdc6-7edee6960a29"
+          }
+        },
+        {
+          "path": "Delivery/V25/V32-SI-7B9862030FAC4E4CBB2CEEDD1124B371.glb.gz",
+          "sha": "896c7e059e4114bf02b4ecb4c527a740cd1a3109",
+          "verified": true,
+          "source": "https://3d.si.edu/object/3d/semnopithecus-schistaceus-schistaceus-mandible:7b986203-0fac-4e4c-bb2c-eedd1124b371",
+          "license": "CC0",
+          "evidence": "https://3d.si.edu/object/3d/semnopithecus-schistaceus-schistaceus-mandible:7b986203-0fac-4e4c-bb2c-eedd1124b371",
+          "packed_sha256": "4a9f3596f824fb44b05de74fac96e5d5d6fd31e3b4b341a3bab6994f6d52ba0a",
+          "slug": "1",
+          "sha256": "7697cc442fbec78bf6fe97850b96bce4973b2779bb1b5a5fd534593ee88187e8",
+          "ref": "https://3d.si.edu/object/3d/semnopithecus-schistaceus-schistaceus-mandible:7b986203-0fac-4e4c-bb2c-eedd1124b371",
+          "url": "https://3d.si.edu/object/3d/semnopithecus-schistaceus-schistaceus-mandible:7b986203-0fac-4e4c-bb2c-eedd1124b371",
+          "download": "https://3d-api.si.edu/content/document/7b986203-0fac-4e4c-bb2c-eedd1124b371/USNM21842_mandible_-400-150k-4096-high.glb",
+          "name": "Semnopithecus schistaceus schistaceus mandible",
+          "geometry": "61f1db2346106d67ecf60ee685d6c1e5ae06ed55b5e18398a33da685a7e2633d",
+          "scene": "Specimen locality Kaj Nag, India, Asia. Source units mm. Multiply imported coordinates by 0.001 for metres. Anatomical specimen, not a complete living animal. Neutral material inspection preview. Original shading needs review.",
+          "creator": "Smithsonian Institution",
+          "credit": "Semnopithecus schistaceus schistaceus mandible — Smithsonian Institution, https://3d.si.edu/object/3d/semnopithecus-schistaceus-schistaceus-mandible:7b986203-0fac-4e4c-bb2c-eedd1124b371 — CC0 https://creativecommons.org/publicdomain/zero/1.0/ — high resolution GLB unchanged.",
+          "license_record": "CC0 on Smithsonian 3D package 7b986203-0fac-4e4c-bb2c-eedd1124b371",
+          "provider_metadata": {
+            "source": "https://3d.si.edu/object/3d/semnopithecus-schistaceus-schistaceus-mandible:7b986203-0fac-4e4c-bb2c-eedd1124b371",
+            "download": "https://3d-api.si.edu/content/document/7b986203-0fac-4e4c-bb2c-eedd1124b371/USNM21842_mandible_-400-150k-4096-high.glb",
+            "location": [
+              "Kaj Nag, India, Asia"
+            ],
+            "faceCount": 150000,
+            "sha256": "7697cc442fbec78bf6fe97850b96bce4973b2779bb1b5a5fd534593ee88187e8",
+            "uid": "7b986203-0fac-4e4c-bb2c-eedd1124b371"
+          }
+        }
+      ]
+    }
+  ],
+  "original_bytes": 9533856,
+  "packed_bytes": 9445644,
+  "excluded": {},
+  "verification": "Remote Git checkout, blob ID, gzip CRC and catalog byte count and original SHA256, normalized vertices compared against available fingerprints. Blender mesh and image checks. Single view screened."
+}
