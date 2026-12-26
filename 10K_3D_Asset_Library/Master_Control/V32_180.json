@@ -1,0 +1,40 @@
+{
+  "candidate_review": {
+    "refs": [],
+    "omit": []
+  },
+  "previous_master": "d3fd2d07054be66f91b77f99f1583adf4575ca30",
+  "receipts": [
+    {
+      "sha": "ed0526096face1cc54b1ed818f0347fb9ad8efd5",
+      "repo": "oddlyloopchannelofficial-max/muse-3d-objects",
+      "entries": [
+        {
+          "path": "Delivery/V25/V32-CMA-126198.glb.gz",
+          "sha": "3547b0fa846ca3f8f70e97bf2f24ecd857b0aa21",
+          "verified": true,
+          "source": "https://openaccess-api.clevelandart.org/api/artworks/126198",
+          "license": "CC0-1.0",
+          "evidence": "https://openaccess-api.clevelandart.org/api/artworks/126198",
+          "packed_sha256": "739b01dff67fa647dbe620f9ca45f81acf34f528c45464a8eaf862730a92a358",
+          "slug": "126198",
+          "sha256": "c14e3031be962a7faa0b991653917019fce8fa9717f560d340567949d2e352f2",
+          "ref": null,
+          "url": "https://openaccess-api.clevelandart.org/api/artworks/126198",
+          "download": "https://3d.clevelandart.org/1948.420/mobile/1948.420.glb",
+          "name": "Striding Statue of Minnefer",
+          "geometry": "a219527b9fc779fe800ed9fcb98ca301c5d730eb834bfb6fe9070d907429f535",
+          "scene": "Egypt, Giza, Old Kingdom (2647–2124 BCE), Dynasty 5",
+          "accession": "1948.420",
+          "published_sha256": "c14e3031be962a7faa0b991653917019fce8fa9717f560d340567949d2e352f2",
+          "artists": [],
+          "rights": "CC0"
+        }
+      ]
+    }
+  ],
+  "original_bytes": 9185584,
+  "packed_bytes": 9171114,
+  "excluded": {},
+  "verification": "Remote Git checkout, blob ID, gzip CRC and catalog byte count and original SHA256, normalized vertices compared against available fingerprints. Blender mesh and image checks. Single view screened."
+}

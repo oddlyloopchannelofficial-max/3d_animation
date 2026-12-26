@@ -245821,5 +245821,81 @@
     ],
     "validation": "Master_Control/QUALITY_TRACKER.json",
     "visual_review": "Single view screened. Production review pending."
+  },
+  {
+    "id": "V32-CMA-126198",
+    "name": "Striding Statue of Minnefer",
+    "source": "https://openaccess-api.clevelandart.org/api/artworks/126198",
+    "download": "https://3d.clevelandart.org/1948.420/mobile/1948.420.glb",
+    "sha256": "c14e3031be962a7faa0b991653917019fce8fa9717f560d340567949d2e352f2",
+    "bytes": 9185584,
+    "path": "Assets/International/V32-CMA-126198.glb",
+    "batch": 180,
+    "region": "International",
+    "context": "Egypt, Giza, Old Kingdom (2647–2124 BCE), Dynasty 5. Cleveland Museum of Art accession 1948.420",
+    "regional_reference": null,
+    "repo": "muse-3d-objects",
+    "category": "objects",
+    "primary_sha256": "c14e3031be962a7faa0b991653917019fce8fa9717f560d340567949d2e352f2",
+    "files": [
+      {
+        "path": "Assets/International/V32-CMA-126198.glb",
+        "bytes": 9185584,
+        "sha256": "c14e3031be962a7faa0b991653917019fce8fa9717f560d340567949d2e352f2",
+        "package": {
+          "path": "Delivery/V25/V32-CMA-126198.glb.gz",
+          "git_blob": "3547b0fa846ca3f8f70e97bf2f24ecd857b0aa21",
+          "sha256": "739b01dff67fa647dbe620f9ca45f81acf34f528c45464a8eaf862730a92a358",
+          "bytes": 9171114,
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/3547b0fa846ca3f8f70e97bf2f24ecd857b0aa21"
+        }
+      }
+    ],
+    "remote_commit": "ed0526096face1cc54b1ed818f0347fb9ad8efd5",
+    "remote_verified": true,
+    "master_commit": null,
+    "repository_url": "https://github.com/oddlyloopchannelofficial-max/muse-3d-objects",
+    "preview": "Master_Control/Previews/V32-CMA-126198.jpg",
+    "preview_local": "Previews/V32-CMA-126198.jpg",
+    "preview_file": {
+      "path": "Previews/V32-CMA-126198.jpg",
+      "bytes": 5927,
+      "sha256": "0eff000bf85087141b2cdf8a59af27e172cc637e497d59528b35bc78cc38cc22"
+    },
+    "preview_url": "https://github.com/oddlyloopchannelofficial-max/3d_animation/blob/v21-10k-real-acquisition/10K_3D_Asset_Library/Master_Control/Previews/V32-CMA-126198.jpg",
+    "license": "CC0-1.0",
+    "creator": "Cleveland Museum of Art (3D model provider)",
+    "evidence": "https://openaccess-api.clevelandart.org/api/artworks/126198",
+    "redistribution": "CC0-1.0",
+    "attribution_required": false,
+    "quality_grade": "REVIEW_REQUIRED",
+    "status": "REVIEW_REQUIRED",
+    "selectable": false,
+    "counted_download": true,
+    "dependencies": [],
+    "textures": 3,
+    "muse_compatibility": "LIVE_TEST_PENDING",
+    "tags": [
+      "striding",
+      "statue",
+      "of",
+      "minnefer",
+      "egypt,",
+      "giza,",
+      "old",
+      "kingdom",
+      "(2647–2124",
+      "bce),",
+      "dynasty",
+      "5.",
+      "cleveland",
+      "museum",
+      "of",
+      "art",
+      "accession",
+      "1948.420"
+    ],
+    "validation": "Master_Control/QUALITY_TRACKER.json",
+    "visual_review": "Single view screened. Production review pending."
   }
 ]
