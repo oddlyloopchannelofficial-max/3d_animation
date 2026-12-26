@@ -1,0 +1,40 @@
+{
+  "candidate_review": {
+    "refs": [],
+    "omit": []
+  },
+  "previous_master": "655863693fa4cf528fdaa2d98c5fc4994324c502",
+  "receipts": [
+    {
+      "sha": "79ef52cf9546aedd1c3b3486434d197297ab1b84",
+      "repo": "oddlyloopchannelofficial-max/muse-3d-objects",
+      "entries": [
+        {
+          "path": "Delivery/V25/V32-CMA-130217.glb.gz",
+          "sha": "40d4d5dd2dc58c3bf90a85664b16c6fc5fb69533",
+          "verified": true,
+          "source": "https://openaccess-api.clevelandart.org/api/artworks/130217",
+          "license": "CC0-1.0",
+          "evidence": "https://openaccess-api.clevelandart.org/api/artworks/130217",
+          "packed_sha256": "053559cf693d16424a9af470a5b4e5a682d0daf76488d15d526400a25d35321c",
+          "slug": "130217",
+          "sha256": "78397af9b1a10f53884a79079bc6eb0f8daf8772620582bb6336936cb745874b",
+          "ref": null,
+          "url": "https://openaccess-api.clevelandart.org/api/artworks/130217",
+          "download": "https://3d.clevelandart.org/1952.586/mobile/1952.586.glb",
+          "name": "Key",
+          "geometry": "e03c6e01ec4026159243b3d4c2824ebf379f86e7ddf949ac6f960d9e2851e68c",
+          "scene": "Italy, Roman",
+          "accession": "1952.586",
+          "published_sha256": "78397af9b1a10f53884a79079bc6eb0f8daf8772620582bb6336936cb745874b",
+          "artists": [],
+          "rights": "CC0"
+        }
+      ]
+    }
+  ],
+  "original_bytes": 16618644,
+  "packed_bytes": 16563282,
+  "excluded": {},
+  "verification": "Remote Git checkout, blob ID, gzip CRC and catalog byte count and original SHA256, normalized vertices compared against available fingerprints. Blender mesh and image checks. Single view screened."
+}

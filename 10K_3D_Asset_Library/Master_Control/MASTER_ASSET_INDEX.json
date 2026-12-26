@@ -241423,5 +241423,72 @@
     ],
     "validation": "Master_Control/QUALITY_TRACKER.json",
     "visual_review": "Single view screened. Production review pending."
+  },
+  {
+    "id": "V32-CMA-130217",
+    "name": "Key",
+    "source": "https://openaccess-api.clevelandart.org/api/artworks/130217",
+    "download": "https://3d.clevelandart.org/1952.586/mobile/1952.586.glb",
+    "sha256": "78397af9b1a10f53884a79079bc6eb0f8daf8772620582bb6336936cb745874b",
+    "bytes": 16618644,
+    "path": "Assets/International/V32-CMA-130217.glb",
+    "batch": 140,
+    "region": "International",
+    "context": "Italy, Roman. Cleveland Museum of Art accession 1952.586",
+    "regional_reference": null,
+    "repo": "muse-3d-objects",
+    "category": "objects",
+    "primary_sha256": "78397af9b1a10f53884a79079bc6eb0f8daf8772620582bb6336936cb745874b",
+    "files": [
+      {
+        "path": "Assets/International/V32-CMA-130217.glb",
+        "bytes": 16618644,
+        "sha256": "78397af9b1a10f53884a79079bc6eb0f8daf8772620582bb6336936cb745874b",
+        "package": {
+          "path": "Delivery/V25/V32-CMA-130217.glb.gz",
+          "git_blob": "40d4d5dd2dc58c3bf90a85664b16c6fc5fb69533",
+          "sha256": "053559cf693d16424a9af470a5b4e5a682d0daf76488d15d526400a25d35321c",
+          "bytes": 16563282,
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/40d4d5dd2dc58c3bf90a85664b16c6fc5fb69533"
+        }
+      }
+    ],
+    "remote_commit": "79ef52cf9546aedd1c3b3486434d197297ab1b84",
+    "remote_verified": true,
+    "master_commit": null,
+    "repository_url": "https://github.com/oddlyloopchannelofficial-max/muse-3d-objects",
+    "preview": "Master_Control/Previews/V32-CMA-130217.jpg",
+    "preview_local": "Previews/V32-CMA-130217.jpg",
+    "preview_file": {
+      "path": "Previews/V32-CMA-130217.jpg",
+      "bytes": 4796,
+      "sha256": "8d38aabb62cbf3f6bb4585cf986441c94ff9dfc98b0b1bce322eddc9ed431f1f"
+    },
+    "preview_url": "https://github.com/oddlyloopchannelofficial-max/3d_animation/blob/v21-10k-real-acquisition/10K_3D_Asset_Library/Master_Control/Previews/V32-CMA-130217.jpg",
+    "license": "CC0-1.0",
+    "creator": "Cleveland Museum of Art (3D model provider)",
+    "evidence": "https://openaccess-api.clevelandart.org/api/artworks/130217",
+    "redistribution": "CC0-1.0",
+    "attribution_required": false,
+    "quality_grade": "REVIEW_REQUIRED",
+    "status": "REVIEW_REQUIRED",
+    "selectable": false,
+    "counted_download": true,
+    "dependencies": [],
+    "textures": 4,
+    "muse_compatibility": "LIVE_TEST_PENDING",
+    "tags": [
+      "key",
+      "italy,",
+      "roman.",
+      "cleveland",
+      "museum",
+      "of",
+      "art",
+      "accession",
+      "1952.586"
+    ],
+    "validation": "Master_Control/QUALITY_TRACKER.json",
+    "visual_review": "Single view screened. Production review pending."
   }
 ]
