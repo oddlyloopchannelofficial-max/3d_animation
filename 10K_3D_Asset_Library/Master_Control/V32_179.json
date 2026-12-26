@@ -1,0 +1,52 @@
+{
+  "candidate_review": {
+    "refs": [],
+    "omit": [],
+    "indian": [],
+    "contexts": {
+      "37": "Nioma van der Steen cites Balinese Hinduism for this school project. International artistic interpretation. Eight GLB meshes match 32489 catalog triangles. Blender generated a hidden 80-face Icosphere excluded from geometry checks. Body bound to armature with 194 vertex groups and positive weight on every body vertex. No animation clips. Physical scale and production deformation unverified."
+    }
+  },
+  "previous_master": "cd190ac7993a2ad602e80854c8294eba8290daf6",
+  "receipts": [
+    {
+      "sha": "3a1c677f0edb16db0ea78f24a139323c63481cab",
+      "repo": "oddlyloopchannelofficial-max/muse-3d-objects",
+      "entries": [
+        {
+          "path": "Delivery/V25/V32-SK-CBFB01CFED7645C99876748B6492E4BD.glb.gz",
+          "sha": "7874d8977769e4ff07488fca7fb9b6b26124fa82",
+          "verified": true,
+          "source": "https://sketchfab.com/3d-models/hindu-goddess-durga-cbfb01cfed7645c99876748b6492e4bd",
+          "license": "CC-BY-4.0",
+          "evidence": "https://sketchfab.com/3d-models/hindu-goddess-durga-cbfb01cfed7645c99876748b6492e4bd",
+          "packed_sha256": "4fdc9c671abaac0a1dd8341d56760073d9675b102929a527d6a4fd910f8a565e",
+          "slug": "37",
+          "sha256": "cebf348bc57b5f3fecdd3aa3eb22d545234640de4f2f17b3f1cabc8902f9866e",
+          "ref": null,
+          "url": "https://sketchfab.com/3d-models/hindu-goddess-durga-cbfb01cfed7645c99876748b6492e4bd",
+          "download": "https://images.artheonmuseum.org/ugc/sketchfab/cbfb01cfed7645c99876748b6492e4bd.glb",
+          "name": "Hindu Goddess Durga",
+          "geometry": "b2afd95f82a7da638a9d3d6dde6c011ecd565e1d3ff9489075ece811086676f8",
+          "scene": "Nioma van der Steen cites Balinese Hinduism for this school project. International artistic interpretation. Eight GLB meshes match 32489 catalog triangles. Blender generated a hidden 80-face Icosphere excluded from geometry checks. Body bound to armature with 194 vertex groups and positive weight on every body vertex. No animation clips. Physical scale and production deformation unverified.",
+          "creator": "Nioma van der Steen (https://sketchfab.com/fromthestone)",
+          "credit": "Hindu Goddess Durga by Nioma van der Steen (https://sketchfab.com/fromthestone) — https://sketchfab.com/3d-models/hindu-goddess-durga-cbfb01cfed7645c99876748b6492e4bd — CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ — ArtHéon GLB preserved unchanged. Preview rendered in Blender. Retain this attribution on redistribution.",
+          "license_record": {
+            "uid": "322a749bcfa841b29dff1e8a1bb74b0b",
+            "label": "CC Attribution"
+          },
+          "provider_metadata": {
+            "author": "Nioma van der Steen (https://sketchfab.com/fromthestone)",
+            "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+            "source": "https://sketchfab.com/3d-models/hindu-goddess-durga-cbfb01cfed7645c99876748b6492e4bd",
+            "title": "Hindu Goddess Durga"
+          }
+        }
+      ]
+    }
+  ],
+  "original_bytes": 4343564,
+  "packed_bytes": 1461046,
+  "excluded": {},
+  "verification": "Remote Git checkout, blob ID, gzip CRC and catalog byte count and original SHA256, normalized vertices compared against available fingerprints. Blender mesh and image checks. Single view screened."
+}
