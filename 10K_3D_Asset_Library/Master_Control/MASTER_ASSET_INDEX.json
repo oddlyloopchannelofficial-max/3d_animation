@@ -247848,5 +247848,75 @@
     ],
     "validation": "Master_Control/QUALITY_TRACKER.json",
     "visual_review": "Single view screened. Production review pending."
+  },
+  {
+    "id": "V32-CMA-149367",
+    "name": "Shinto Deities",
+    "source": "https://openaccess-api.clevelandart.org/api/artworks/149367",
+    "download": "https://3d.clevelandart.org/1978.3/mobile/1978.3.glb",
+    "sha256": "1ff353f003b0e8da4ccc9d239bcedd61365dcdf5569e19d45bc79e67f7698c70",
+    "bytes": 8849996,
+    "path": "Assets/International/V32-CMA-149367.glb",
+    "batch": 191,
+    "region": "International",
+    "context": "Japan, Heian period (794–1185). Cleveland Museum of Art accession 1978.3",
+    "regional_reference": null,
+    "repo": "muse-3d-objects",
+    "category": "objects",
+    "primary_sha256": "1ff353f003b0e8da4ccc9d239bcedd61365dcdf5569e19d45bc79e67f7698c70",
+    "files": [
+      {
+        "path": "Assets/International/V32-CMA-149367.glb",
+        "bytes": 8849996,
+        "sha256": "1ff353f003b0e8da4ccc9d239bcedd61365dcdf5569e19d45bc79e67f7698c70",
+        "package": {
+          "path": "Delivery/V25/V32-CMA-149367.glb.gz",
+          "git_blob": "c90e0d6639ab057618903749951724c92c046e01",
+          "sha256": "dce569c035094a4d0aaa34c13fc18931169e262b5401f12e12429edb00d78f65",
+          "bytes": 8821999,
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/c90e0d6639ab057618903749951724c92c046e01"
+        }
+      }
+    ],
+    "remote_commit": "f34322b7d8682f97cf02ea8ba467b476f3a9af02",
+    "remote_verified": true,
+    "master_commit": null,
+    "repository_url": "https://github.com/oddlyloopchannelofficial-max/muse-3d-objects",
+    "preview": "Master_Control/Previews/V32-CMA-149367.jpg",
+    "preview_local": "Previews/V32-CMA-149367.jpg",
+    "preview_file": {
+      "path": "Previews/V32-CMA-149367.jpg",
+      "bytes": 6752,
+      "sha256": "51a9fd6fc21e42ca44e739f34ae41658c6f516b0b6d33a0ca8a3f09609aaa4ba"
+    },
+    "preview_url": "https://github.com/oddlyloopchannelofficial-max/3d_animation/blob/v21-10k-real-acquisition/10K_3D_Asset_Library/Master_Control/Previews/V32-CMA-149367.jpg",
+    "license": "CC0-1.0",
+    "creator": "Cleveland Museum of Art (3D model provider)",
+    "evidence": "https://openaccess-api.clevelandart.org/api/artworks/149367",
+    "redistribution": "CC0-1.0",
+    "attribution_required": false,
+    "quality_grade": "REVIEW_REQUIRED",
+    "status": "REVIEW_REQUIRED",
+    "selectable": false,
+    "counted_download": true,
+    "dependencies": [],
+    "textures": 6,
+    "muse_compatibility": "LIVE_TEST_PENDING",
+    "tags": [
+      "shinto",
+      "deities",
+      "japan,",
+      "heian",
+      "period",
+      "(794–1185).",
+      "cleveland",
+      "museum",
+      "of",
+      "art",
+      "accession",
+      "1978.3"
+    ],
+    "validation": "Master_Control/QUALITY_TRACKER.json",
+    "visual_review": "Single view screened. Production review pending."
   }
 ]

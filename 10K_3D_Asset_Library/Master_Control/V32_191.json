@@ -1,0 +1,40 @@
+{
+  "candidate_review": {
+    "refs": [],
+    "omit": []
+  },
+  "previous_master": "5a9774103e77b0d772c93cfbb706e6b00fb176d6",
+  "receipts": [
+    {
+      "sha": "f34322b7d8682f97cf02ea8ba467b476f3a9af02",
+      "repo": "oddlyloopchannelofficial-max/muse-3d-objects",
+      "entries": [
+        {
+          "path": "Delivery/V25/V32-CMA-149367.glb.gz",
+          "sha": "c90e0d6639ab057618903749951724c92c046e01",
+          "verified": true,
+          "source": "https://openaccess-api.clevelandart.org/api/artworks/149367",
+          "license": "CC0-1.0",
+          "evidence": "https://openaccess-api.clevelandart.org/api/artworks/149367",
+          "packed_sha256": "dce569c035094a4d0aaa34c13fc18931169e262b5401f12e12429edb00d78f65",
+          "slug": "149367",
+          "sha256": "1ff353f003b0e8da4ccc9d239bcedd61365dcdf5569e19d45bc79e67f7698c70",
+          "ref": null,
+          "url": "https://openaccess-api.clevelandart.org/api/artworks/149367",
+          "download": "https://3d.clevelandart.org/1978.3/mobile/1978.3.glb",
+          "name": "Shinto Deities",
+          "geometry": "8f6a465e4ea0d7561c52a3c0d69020d813cab362174810fd8582547d6cab9a79",
+          "scene": "Japan, Heian period (794–1185)",
+          "accession": "1978.3",
+          "published_sha256": "1ff353f003b0e8da4ccc9d239bcedd61365dcdf5569e19d45bc79e67f7698c70",
+          "artists": [],
+          "rights": "CC0"
+        }
+      ]
+    }
+  ],
+  "original_bytes": 8849996,
+  "packed_bytes": 8821999,
+  "excluded": {},
+  "verification": "Remote Git checkout, blob ID, gzip CRC and catalog byte count and original SHA256, normalized vertices compared against available fingerprints. Blender mesh and image checks. Single view screened."
+}
