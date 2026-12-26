@@ -1,0 +1,52 @@
+{
+  "candidate_review": {
+    "refs": [],
+    "omit": [],
+    "indian": [],
+    "contexts": {
+      "51": "Creator identifies the trishul of Shiva. No locality documented. Three tiny triangles have positive area in double precision. Solid materials. Review before use. Catalog 24480 faces. GLB 24480 indexed triangles including 0 repeated triplets ignoring winding. Sorted mesh counts after excluding repetitions match Blender import of 24480 faces. Physical scale unverified."
+    }
+  },
+  "previous_master": "086e7c77a3cf4da1a8760fafdc364f444bb67970",
+  "receipts": [
+    {
+      "sha": "53775a912bbcaf04395990ced736382dfe4dfec0",
+      "repo": "oddlyloopchannelofficial-max/muse-3d-objects",
+      "entries": [
+        {
+          "path": "Delivery/V25/V32-SK-4BE12334D56F436588D778B61B97029F.glb.gz",
+          "sha": "e62056b199cfa878a3fa8eb11b0ac29436ebad50",
+          "verified": true,
+          "source": "https://sketchfab.com/3d-models/hindu-god-spear-4be12334d56f436588d778b61b97029f",
+          "license": "CC-BY-4.0",
+          "evidence": "https://sketchfab.com/3d-models/hindu-god-spear-4be12334d56f436588d778b61b97029f",
+          "packed_sha256": "1d84f33067ea492bf817b3f344ba7517e4ea4cb9a7205ebe275f9995068a7a9e",
+          "slug": "51",
+          "sha256": "63e94d19bad7dc3519adabf5f750919b6dbc223c4fcd7d863616987f6c2cc8b6",
+          "ref": null,
+          "url": "https://sketchfab.com/3d-models/hindu-god-spear-4be12334d56f436588d778b61b97029f",
+          "download": "https://images.artheonmuseum.org/ugc/sketchfab/4be12334d56f436588d778b61b97029f.glb",
+          "name": "Hindu God Spear",
+          "geometry": "9ed0b6a6b1fcb84b2e4703c7aafb2a1e30604e6a25e0badf57f4adeefc99155c",
+          "scene": "Creator identifies the trishul of Shiva. No locality documented. Three tiny triangles have positive area in double precision. Solid materials. Review before use. Catalog 24480 faces. GLB 24480 indexed triangles including 0 repeated triplets ignoring winding. Sorted mesh counts after excluding repetitions match Blender import of 24480 faces. Physical scale unverified.",
+          "creator": "Rushat Saiyush J Narayan (https://sketchfab.com/rushat_saiyush)",
+          "credit": "Hindu God Spear by Rushat Saiyush J Narayan (https://sketchfab.com/rushat_saiyush) — https://sketchfab.com/3d-models/hindu-god-spear-4be12334d56f436588d778b61b97029f — CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ — ArtHéon GLB preserved unchanged. Preview rendered in Blender. Retain this attribution on redistribution.",
+          "license_record": {
+            "uid": "322a749bcfa841b29dff1e8a1bb74b0b",
+            "label": "CC Attribution"
+          },
+          "provider_metadata": {
+            "author": "Rushat Saiyush J Narayan (https://sketchfab.com/rushat_saiyush)",
+            "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+            "source": "https://sketchfab.com/3d-models/hindu-god-spear-4be12334d56f436588d778b61b97029f",
+            "title": "Hindu God Spear"
+          }
+        }
+      ]
+    }
+  ],
+  "original_bytes": 219080,
+  "packed_bytes": 92014,
+  "excluded": {},
+  "verification": "Remote Git checkout, blob ID, gzip CRC and catalog byte count and original SHA256, normalized vertices compared against available fingerprints. Blender mesh and image checks. Single view screened."
+}

@@ -106765,5 +106765,57 @@
       "unique_face_counts_match_import_by_sorted_mesh_size": true,
       "production_topology_approved": false
     }
+  },
+  "V32-SK-4BE12334D56F436588D778B61B97029F": {
+    "solid_only": true,
+    "material_details": [
+      {
+        "name": "Material.001",
+        "doubleSided": true,
+        "pbrMetallicRoughness": {
+          "baseColorFactor": [
+            0.8,
+            0.677446,
+            0.200823,
+            1
+          ],
+          "roughnessFactor": 0.19224258059886046
+        }
+      }
+    ],
+    "vertices": 14679,
+    "faces": 24480,
+    "edges": 39015,
+    "small_faces": 3,
+    "uv": true,
+    "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+    "solid_primitives": 2,
+    "materials": 1,
+    "images": [],
+    "bounds": [
+      0.38537,
+      1.53769,
+      1.69135
+    ],
+    "armatures": 0,
+    "actions": 0,
+    "geometry": "9ed0b6a6b1fcb84b2e4703c7aafb2a1e30604e6a25e0badf57f4adeefc99155c",
+    "blender": "4.3.2",
+    "textures": [],
+    "area_review": {
+      "minimum_world_area": 1.7865427409338329e-13,
+      "tested_uniform_scale": 1,
+      "minimum_test_area_m2": 1.7865427409338329e-13,
+      "test_span_m": 1.69135,
+      "zero_area_faces": 0,
+      "physical_scale_verified": false
+    },
+    "mesh_review": {
+      "mesh_instances": 6,
+      "indexed_triangles": 24480,
+      "repeated_index_triplets_ignoring_winding": 0,
+      "unique_face_counts_match_import_by_sorted_mesh_size": true,
+      "production_topology_approved": false
+    }
   }
 }
