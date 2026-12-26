@@ -1,0 +1,89 @@
+{
+  "candidate_review": {
+    "refs": [],
+    "omit": [],
+    "indian": [
+      "47",
+      "49"
+    ],
+    "contexts": {
+      "47": "Creator describes an original Mughal-inspired helmet referencing India and Ottoman parallels. Scene relevance only, not an authenticated artifact",
+      "49": "Creator explicitly identifies this tabar with the Mughal Empire in the Indian subcontinent. Artistic reconstruction, historical accuracy unverified"
+    },
+    "holds": {
+      "50": "418.7 scene units, scale unresolved",
+      "77": "Blender validation incomplete"
+    }
+  },
+  "previous_master": "164c8c3b1db93a089d0634b74afcc9f22753b399",
+  "receipts": [
+    {
+      "sha": "e5255a94c3ae8766bbb29ec0ef7075dca65d6fa7",
+      "repo": "oddlyloopchannelofficial-max/muse-3d-objects",
+      "entries": [
+        {
+          "path": "Delivery/V25/V32-SK-6C666A2BA10040D88A78993A44091447.glb.gz",
+          "sha": "8988427ee2bc0ef38e1003ab5e78133bfccdd2b9",
+          "verified": true,
+          "source": "https://sketchfab.com/3d-models/mughal-late-medieval-helmet-6c666a2ba10040d88a78993a44091447",
+          "license": "CC-BY-4.0",
+          "evidence": "https://sketchfab.com/3d-models/mughal-late-medieval-helmet-6c666a2ba10040d88a78993a44091447",
+          "packed_sha256": "f143fc21d9099d5c404cca55ad268290fcc956d49e044ab91681c7ccd981ca17",
+          "slug": "47",
+          "sha256": "4ef593ccecbed6cdd48782b9f52bea358843b326b7702aedf639deb34d7b402f",
+          "ref": "https://sketchfab.com/3d-models/mughal-late-medieval-helmet-6c666a2ba10040d88a78993a44091447",
+          "url": "https://sketchfab.com/3d-models/mughal-late-medieval-helmet-6c666a2ba10040d88a78993a44091447",
+          "download": "https://images.artheonmuseum.org/ugc/sketchfab/6c666a2ba10040d88a78993a44091447.glb",
+          "name": "Mughal late medieval helmet",
+          "geometry": "8a0c8f9fd5fc9e5af3d300feee2afb174a0a23fc35dcf6bb0f063e25f741063b",
+          "scene": "Creator describes an original Mughal-inspired helmet referencing India and Ottoman parallels. Scene relevance only, not an authenticated artifact",
+          "creator": "D3xix (https://sketchfab.com/rayanjummand3x)",
+          "credit": "Mughal late medieval helmet by D3xix (https://sketchfab.com/rayanjummand3x) — https://sketchfab.com/3d-models/mughal-late-medieval-helmet-6c666a2ba10040d88a78993a44091447 — CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ — ArtHéon GLB preserved unchanged. Preview rendered in Blender. Retain this attribution on redistribution.",
+          "license_record": {
+            "uid": "322a749bcfa841b29dff1e8a1bb74b0b",
+            "label": "CC Attribution"
+          },
+          "provider_metadata": {
+            "author": "D3xix (https://sketchfab.com/rayanjummand3x)",
+            "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+            "source": "https://sketchfab.com/3d-models/mughal-late-medieval-helmet-6c666a2ba10040d88a78993a44091447",
+            "title": "Mughal late medieval helmet"
+          }
+        },
+        {
+          "path": "Delivery/V25/V32-SK-AA2283AC6D7F4BCCA1E7D26DA8C1435C.glb.gz",
+          "sha": "d941409b49c3716b5a09a32e119d97dea078626a",
+          "verified": true,
+          "source": "https://sketchfab.com/3d-models/tabar-mughal-axe-low-poly-game-ready-aa2283ac6d7f4bcca1e7d26da8c1435c",
+          "license": "CC-BY-4.0",
+          "evidence": "https://sketchfab.com/3d-models/tabar-mughal-axe-low-poly-game-ready-aa2283ac6d7f4bcca1e7d26da8c1435c",
+          "packed_sha256": "3f9f6d623383698bac06b0581515165c7cbc1494cf334a2271ee96535c96aae1",
+          "slug": "49",
+          "sha256": "c12cad5cf4cc795d29049a4d3689484ab0cc947bd1a5640544de19317ac3650a",
+          "ref": "https://sketchfab.com/3d-models/tabar-mughal-axe-low-poly-game-ready-aa2283ac6d7f4bcca1e7d26da8c1435c",
+          "url": "https://sketchfab.com/3d-models/tabar-mughal-axe-low-poly-game-ready-aa2283ac6d7f4bcca1e7d26da8c1435c",
+          "download": "https://images.artheonmuseum.org/ugc/sketchfab/aa2283ac6d7f4bcca1e7d26da8c1435c.glb",
+          "name": "Tabar Mughal Axe (Low Poly Game Ready)",
+          "geometry": "3b29bd72ea186468c8bf1f86d0d11811f546bc667674f19917e751f538dd9e12",
+          "scene": "Creator explicitly identifies this tabar with the Mughal Empire in the Indian subcontinent. Artistic reconstruction, historical accuracy unverified",
+          "creator": "Akbar (https://sketchfab.com/Indianarmourer)",
+          "credit": "Tabar Mughal Axe (Low Poly Game Ready) by Akbar (https://sketchfab.com/Indianarmourer) — https://sketchfab.com/3d-models/tabar-mughal-axe-low-poly-game-ready-aa2283ac6d7f4bcca1e7d26da8c1435c — CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ — ArtHéon GLB preserved unchanged. Preview rendered in Blender. Retain this attribution on redistribution.",
+          "license_record": {
+            "uid": "322a749bcfa841b29dff1e8a1bb74b0b",
+            "label": "CC Attribution"
+          },
+          "provider_metadata": {
+            "author": "Akbar (https://sketchfab.com/Indianarmourer)",
+            "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+            "source": "https://sketchfab.com/3d-models/tabar-mughal-axe-low-poly-game-ready-aa2283ac6d7f4bcca1e7d26da8c1435c",
+            "title": "Tabar Mughal Axe (Low Poly Game Ready)"
+          }
+        }
+      ]
+    }
+  ],
+  "original_bytes": 6871576,
+  "packed_bytes": 6281088,
+  "excluded": {},
+  "verification": "Remote Git checkout, blob ID, gzip CRC and catalog byte count and original SHA256, normalized vertices compared against available fingerprints. Blender mesh and image checks. Single view screened."
+}
