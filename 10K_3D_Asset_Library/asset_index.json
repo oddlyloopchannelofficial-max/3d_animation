@@ -141831,5 +141831,41 @@
     "muse_compatibility_status": "PENDING",
     "context": "Germany, Lower Saxony?, 11th century. Cleveland Museum of Art accession 1931.55",
     "regional_reference": null
+  },
+  {
+    "asset_id": "V32-CMA-123458",
+    "asset_name": "Mule-Head Attachment for a Couch",
+    "classification": "International",
+    "category": "objects",
+    "batch": 155,
+    "original_source_url": "https://openaccess-api.clevelandart.org/api/artworks/123458",
+    "original_creator": "Cleveland Museum of Art (3D model provider)",
+    "license": "CC0-1.0",
+    "license_evidence": "https://openaccess-api.clevelandart.org/api/artworks/123458",
+    "primary_repository_path": "Assets/International/V32-CMA-123458.glb",
+    "repository": "muse-3d-objects",
+    "revision": "952156353be12d7d39ccc91262b53c683e61fd34",
+    "files": [
+      {
+        "path": "Assets/International/V32-CMA-123458.glb",
+        "bytes": 10713272,
+        "sha256": "c13a570803e73b3dacad8996aac4db32510764a1d254779d8c7c822561171499",
+        "package": {
+          "path": "Delivery/V25/V32-CMA-123458.glb.gz",
+          "git_blob": "4db903239a799aba38b3694e59b27368c78ae856",
+          "sha256": "ec4c5226c6ceca3d18a5800bf0d628e527d85549e8cc1502713b88ac9c6f3093",
+          "bytes": 10706389,
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/4db903239a799aba38b3694e59b27368c78ae856"
+        }
+      }
+    ],
+    "sha256": "c13a570803e73b3dacad8996aac4db32510764a1d254779d8c7c822561171499",
+    "preview_path": "https://github.com/oddlyloopchannelofficial-max/3d_animation/blob/v21-10k-real-acquisition/10K_3D_Asset_Library/Master_Control/Previews/V32-CMA-123458.jpg",
+    "github_verification_status": "PINNED",
+    "validation": "Master_Control/QUALITY_TRACKER.json#V32-CMA-123458",
+    "production_approval_status": "PENDING",
+    "muse_compatibility_status": "PENDING",
+    "context": "Greece, Hellenistic period. Cleveland Museum of Art accession 1943.68",
+    "regional_reference": null
   }
 ]

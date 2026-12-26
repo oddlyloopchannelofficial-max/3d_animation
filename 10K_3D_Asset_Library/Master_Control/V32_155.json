@@ -1,0 +1,40 @@
+{
+  "candidate_review": {
+    "refs": [],
+    "omit": []
+  },
+  "previous_master": "9dbd642386ae182321332c7fe3f32db1ce25fdeb",
+  "receipts": [
+    {
+      "sha": "952156353be12d7d39ccc91262b53c683e61fd34",
+      "repo": "oddlyloopchannelofficial-max/muse-3d-objects",
+      "entries": [
+        {
+          "path": "Delivery/V25/V32-CMA-123458.glb.gz",
+          "sha": "4db903239a799aba38b3694e59b27368c78ae856",
+          "verified": true,
+          "source": "https://openaccess-api.clevelandart.org/api/artworks/123458",
+          "license": "CC0-1.0",
+          "evidence": "https://openaccess-api.clevelandart.org/api/artworks/123458",
+          "packed_sha256": "ec4c5226c6ceca3d18a5800bf0d628e527d85549e8cc1502713b88ac9c6f3093",
+          "slug": "123458",
+          "sha256": "c13a570803e73b3dacad8996aac4db32510764a1d254779d8c7c822561171499",
+          "ref": null,
+          "url": "https://openaccess-api.clevelandart.org/api/artworks/123458",
+          "download": "https://3d.clevelandart.org/1943.68/mobile/1943.68.glb",
+          "name": "Mule-Head Attachment for a Couch",
+          "geometry": "29df29ae18deffc289b1f189b524c50b0a797d717c8c95fdae1c07811937d897",
+          "scene": "Greece, Hellenistic period",
+          "accession": "1943.68",
+          "published_sha256": "c13a570803e73b3dacad8996aac4db32510764a1d254779d8c7c822561171499",
+          "artists": [],
+          "rights": "CC0"
+        }
+      ]
+    }
+  ],
+  "original_bytes": 10713272,
+  "packed_bytes": 10706389,
+  "excluded": {},
+  "verification": "Remote Git checkout, blob ID, gzip CRC and catalog byte count and original SHA256, normalized vertices compared against available fingerprints. Blender mesh and image checks. Single view screened."
+}

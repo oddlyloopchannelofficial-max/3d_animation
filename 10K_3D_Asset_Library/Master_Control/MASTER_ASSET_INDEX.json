@@ -243007,5 +243007,77 @@
     ],
     "validation": "Master_Control/QUALITY_TRACKER.json",
     "visual_review": "Single view screened. Production review pending."
+  },
+  {
+    "id": "V32-CMA-123458",
+    "name": "Mule-Head Attachment for a Couch",
+    "source": "https://openaccess-api.clevelandart.org/api/artworks/123458",
+    "download": "https://3d.clevelandart.org/1943.68/mobile/1943.68.glb",
+    "sha256": "c13a570803e73b3dacad8996aac4db32510764a1d254779d8c7c822561171499",
+    "bytes": 10713272,
+    "path": "Assets/International/V32-CMA-123458.glb",
+    "batch": 155,
+    "region": "International",
+    "context": "Greece, Hellenistic period. Cleveland Museum of Art accession 1943.68",
+    "regional_reference": null,
+    "repo": "muse-3d-objects",
+    "category": "objects",
+    "primary_sha256": "c13a570803e73b3dacad8996aac4db32510764a1d254779d8c7c822561171499",
+    "files": [
+      {
+        "path": "Assets/International/V32-CMA-123458.glb",
+        "bytes": 10713272,
+        "sha256": "c13a570803e73b3dacad8996aac4db32510764a1d254779d8c7c822561171499",
+        "package": {
+          "path": "Delivery/V25/V32-CMA-123458.glb.gz",
+          "git_blob": "4db903239a799aba38b3694e59b27368c78ae856",
+          "sha256": "ec4c5226c6ceca3d18a5800bf0d628e527d85549e8cc1502713b88ac9c6f3093",
+          "bytes": 10706389,
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/4db903239a799aba38b3694e59b27368c78ae856"
+        }
+      }
+    ],
+    "remote_commit": "952156353be12d7d39ccc91262b53c683e61fd34",
+    "remote_verified": true,
+    "master_commit": null,
+    "repository_url": "https://github.com/oddlyloopchannelofficial-max/muse-3d-objects",
+    "preview": "Master_Control/Previews/V32-CMA-123458.jpg",
+    "preview_local": "Previews/V32-CMA-123458.jpg",
+    "preview_file": {
+      "path": "Previews/V32-CMA-123458.jpg",
+      "bytes": 8580,
+      "sha256": "9d00be624c953504da7e7a27b1737a71e07d6805509d077bdd5ea4eafbec65d0"
+    },
+    "preview_url": "https://github.com/oddlyloopchannelofficial-max/3d_animation/blob/v21-10k-real-acquisition/10K_3D_Asset_Library/Master_Control/Previews/V32-CMA-123458.jpg",
+    "license": "CC0-1.0",
+    "creator": "Cleveland Museum of Art (3D model provider)",
+    "evidence": "https://openaccess-api.clevelandart.org/api/artworks/123458",
+    "redistribution": "CC0-1.0",
+    "attribution_required": false,
+    "quality_grade": "REVIEW_REQUIRED",
+    "status": "REVIEW_REQUIRED",
+    "selectable": false,
+    "counted_download": true,
+    "dependencies": [],
+    "textures": 3,
+    "muse_compatibility": "LIVE_TEST_PENDING",
+    "tags": [
+      "mule-head",
+      "attachment",
+      "for",
+      "a",
+      "couch",
+      "greece,",
+      "hellenistic",
+      "period.",
+      "cleveland",
+      "museum",
+      "of",
+      "art",
+      "accession",
+      "1943.68"
+    ],
+    "validation": "Master_Control/QUALITY_TRACKER.json",
+    "visual_review": "Single view screened. Production review pending."
   }
 ]
