@@ -142342,5 +142342,41 @@
     "muse_compatibility_status": "PENDING",
     "context": "Greek/South Italian, Taranto. Cleveland Museum of Art accession 1988.9",
     "regional_reference": null
+  },
+  {
+    "asset_id": "V32-CMA-146146",
+    "asset_name": "Priest-King or Deity",
+    "classification": "International",
+    "category": "objects",
+    "batch": 168,
+    "original_source_url": "https://openaccess-api.clevelandart.org/api/artworks/146146",
+    "original_creator": "Cleveland Museum of Art (3D model provider)",
+    "license": "CC0-1.0",
+    "license_evidence": "https://openaccess-api.clevelandart.org/api/artworks/146146",
+    "primary_repository_path": "Assets/International/V32-CMA-146146.glb",
+    "repository": "muse-3d-objects",
+    "revision": "f39b1eca09003e28b2e3d1d045cb78645b69b253",
+    "files": [
+      {
+        "path": "Assets/International/V32-CMA-146146.glb",
+        "bytes": 9028848,
+        "sha256": "0e348511d0a4f744d8e4b0a05a2be55d74270ee820f7f84e8d844ea8a51b8197",
+        "package": {
+          "path": "Delivery/V25/V32-CMA-146146.glb.gz",
+          "git_blob": "449dec8e7fd7eca553c0094344ca12fbb507e244",
+          "sha256": "a6537c0283c62144a6b751840dd0abe24d7c6c8f506fadecb9a58073a206682b",
+          "bytes": 9008999,
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/449dec8e7fd7eca553c0094344ca12fbb507e244"
+        }
+      }
+    ],
+    "sha256": "0e348511d0a4f744d8e4b0a05a2be55d74270ee820f7f84e8d844ea8a51b8197",
+    "preview_path": "https://github.com/oddlyloopchannelofficial-max/3d_animation/blob/v21-10k-real-acquisition/10K_3D_Asset_Library/Master_Control/Previews/V32-CMA-146146.jpg",
+    "github_verification_status": "PINNED",
+    "validation": "Master_Control/QUALITY_TRACKER.json#V32-CMA-146146",
+    "production_approval_status": "PENDING",
+    "muse_compatibility_status": "PENDING",
+    "context": "Hittite, North Syria. Cleveland Museum of Art accession 1971.45",
+    "regional_reference": null
   }
 ]

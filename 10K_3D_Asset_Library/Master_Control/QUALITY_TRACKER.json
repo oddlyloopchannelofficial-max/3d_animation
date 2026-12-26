@@ -106053,5 +106053,62 @@
         2048
       ]
     ]
+  },
+  "V32-CMA-146146": {
+    "vertices": 155470,
+    "faces": 85000,
+    "edges": 204770,
+    "small_faces": 0,
+    "uv": true,
+    "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+    "solid_primitives": 0,
+    "materials": 1,
+    "images": [
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ]
+    ],
+    "bounds": [
+      0.24259,
+      0.21591,
+      0.89574
+    ],
+    "armatures": 0,
+    "actions": 0,
+    "geometry": "43280f9d0560397d98e9ffab63941ebaf67f4dff94cd0721a3fa71cf80dcd67b",
+    "blender": "4.3.2",
+    "textures": [
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ]
+    ],
+    "scale_review": {
+      "catalog": "Overall: 87.6 cm (34 1/2 in.)",
+      "imported_bounds_m": [
+        0.24259,
+        0.21591,
+        0.89574
+      ],
+      "physical_scale_verified": false,
+      "comment": "Imported extent differs from museum measurement. Source preserved unchanged."
+    }
   }
 }

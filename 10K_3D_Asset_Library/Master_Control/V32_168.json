@@ -1,0 +1,40 @@
+{
+  "candidate_review": {
+    "refs": [],
+    "omit": []
+  },
+  "previous_master": "e213d7e2315b6e13898fdac488648d7af16524a0",
+  "receipts": [
+    {
+      "sha": "f39b1eca09003e28b2e3d1d045cb78645b69b253",
+      "repo": "oddlyloopchannelofficial-max/muse-3d-objects",
+      "entries": [
+        {
+          "path": "Delivery/V25/V32-CMA-146146.glb.gz",
+          "sha": "449dec8e7fd7eca553c0094344ca12fbb507e244",
+          "verified": true,
+          "source": "https://openaccess-api.clevelandart.org/api/artworks/146146",
+          "license": "CC0-1.0",
+          "evidence": "https://openaccess-api.clevelandart.org/api/artworks/146146",
+          "packed_sha256": "a6537c0283c62144a6b751840dd0abe24d7c6c8f506fadecb9a58073a206682b",
+          "slug": "146146",
+          "sha256": "0e348511d0a4f744d8e4b0a05a2be55d74270ee820f7f84e8d844ea8a51b8197",
+          "ref": null,
+          "url": "https://openaccess-api.clevelandart.org/api/artworks/146146",
+          "download": "https://3d.clevelandart.org/1971.45/mobile/1971.45.glb",
+          "name": "Priest-King or Deity",
+          "geometry": "43280f9d0560397d98e9ffab63941ebaf67f4dff94cd0721a3fa71cf80dcd67b",
+          "scene": "Hittite, North Syria",
+          "accession": "1971.45",
+          "published_sha256": "0e348511d0a4f744d8e4b0a05a2be55d74270ee820f7f84e8d844ea8a51b8197",
+          "artists": [],
+          "rights": "CC0"
+        }
+      ]
+    }
+  ],
+  "original_bytes": 9028848,
+  "packed_bytes": 9008999,
+  "excluded": {},
+  "verification": "Remote Git checkout, blob ID, gzip CRC and catalog byte count and original SHA256, normalized vertices compared against available fingerprints. Blender mesh and image checks. Single view screened."
+}

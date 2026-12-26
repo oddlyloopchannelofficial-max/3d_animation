@@ -244455,5 +244455,75 @@
     ],
     "validation": "Master_Control/QUALITY_TRACKER.json",
     "visual_review": "Single view screened. Production review pending."
+  },
+  {
+    "id": "V32-CMA-146146",
+    "name": "Priest-King or Deity",
+    "source": "https://openaccess-api.clevelandart.org/api/artworks/146146",
+    "download": "https://3d.clevelandart.org/1971.45/mobile/1971.45.glb",
+    "sha256": "0e348511d0a4f744d8e4b0a05a2be55d74270ee820f7f84e8d844ea8a51b8197",
+    "bytes": 9028848,
+    "path": "Assets/International/V32-CMA-146146.glb",
+    "batch": 168,
+    "region": "International",
+    "context": "Hittite, North Syria. Cleveland Museum of Art accession 1971.45",
+    "regional_reference": null,
+    "repo": "muse-3d-objects",
+    "category": "objects",
+    "primary_sha256": "0e348511d0a4f744d8e4b0a05a2be55d74270ee820f7f84e8d844ea8a51b8197",
+    "files": [
+      {
+        "path": "Assets/International/V32-CMA-146146.glb",
+        "bytes": 9028848,
+        "sha256": "0e348511d0a4f744d8e4b0a05a2be55d74270ee820f7f84e8d844ea8a51b8197",
+        "package": {
+          "path": "Delivery/V25/V32-CMA-146146.glb.gz",
+          "git_blob": "449dec8e7fd7eca553c0094344ca12fbb507e244",
+          "sha256": "a6537c0283c62144a6b751840dd0abe24d7c6c8f506fadecb9a58073a206682b",
+          "bytes": 9008999,
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/449dec8e7fd7eca553c0094344ca12fbb507e244"
+        }
+      }
+    ],
+    "remote_commit": "f39b1eca09003e28b2e3d1d045cb78645b69b253",
+    "remote_verified": true,
+    "master_commit": null,
+    "repository_url": "https://github.com/oddlyloopchannelofficial-max/muse-3d-objects",
+    "preview": "Master_Control/Previews/V32-CMA-146146.jpg",
+    "preview_local": "Previews/V32-CMA-146146.jpg",
+    "preview_file": {
+      "path": "Previews/V32-CMA-146146.jpg",
+      "bytes": 5179,
+      "sha256": "842052e62c1440ae7c1372363c728fd13560c73b513d5f7fb7fabdc3b715d1e2"
+    },
+    "preview_url": "https://github.com/oddlyloopchannelofficial-max/3d_animation/blob/v21-10k-real-acquisition/10K_3D_Asset_Library/Master_Control/Previews/V32-CMA-146146.jpg",
+    "license": "CC0-1.0",
+    "creator": "Cleveland Museum of Art (3D model provider)",
+    "evidence": "https://openaccess-api.clevelandart.org/api/artworks/146146",
+    "redistribution": "CC0-1.0",
+    "attribution_required": false,
+    "quality_grade": "REVIEW_REQUIRED",
+    "status": "REVIEW_REQUIRED",
+    "selectable": false,
+    "counted_download": true,
+    "dependencies": [],
+    "textures": 3,
+    "muse_compatibility": "LIVE_TEST_PENDING",
+    "tags": [
+      "priest-king",
+      "or",
+      "deity",
+      "hittite,",
+      "north",
+      "syria.",
+      "cleveland",
+      "museum",
+      "of",
+      "art",
+      "accession",
+      "1971.45"
+    ],
+    "validation": "Master_Control/QUALITY_TRACKER.json",
+    "visual_review": "Single view screened. Production review pending."
   }
 ]
