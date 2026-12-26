@@ -1,0 +1,80 @@
+{
+  "candidate_review": {
+    "source": "Smithsonian Open Access 3D",
+    "license": "CC0",
+    "basis": "India collection locality"
+  },
+  "previous_master": "0ddcef5a19366141123b46e6e8d5304ed90b4693",
+  "receipts": [
+    {
+      "sha": "92d9bdc3c71173ba0ea3bb0e98a695db673cc417",
+      "repo": "oddlyloopchannelofficial-max/muse-3d-objects",
+      "entries": [
+        {
+          "path": "Delivery/V25/V32-SI-C6CCBFC5EB4E45FAB32C07785A6141F7.glb.gz",
+          "sha": "785b73cdeffc59f813cf68a21adb7c1939fb494b",
+          "verified": true,
+          "source": "https://3d.si.edu/object/3d/parreysia-nagpoorensis:c6ccbfc5-eb4e-45fa-b32c-07785a6141f7",
+          "license": "CC0",
+          "evidence": "https://3d.si.edu/object/3d/parreysia-nagpoorensis:c6ccbfc5-eb4e-45fa-b32c-07785a6141f7",
+          "packed_sha256": "49027f6d3c52e562599b557872bb6568a7a94fa56e9f2bfc8f3bfe0fd244d94a",
+          "slug": "13",
+          "sha256": "c6f7a87d78b5528d68d3687bc6024953f2d78ed3662c09b93ff94807f2ab7854",
+          "ref": "https://3d.si.edu/object/3d/parreysia-nagpoorensis:c6ccbfc5-eb4e-45fa-b32c-07785a6141f7",
+          "url": "https://3d.si.edu/object/3d/parreysia-nagpoorensis:c6ccbfc5-eb4e-45fa-b32c-07785a6141f7",
+          "download": "https://3d-api.si.edu/content/document/c6ccbfc5-eb4e-45fa-b32c-07785a6141f7/Parreysia_favidens-150k-4096-high.glb",
+          "name": "Parreysia nagpoorensis",
+          "geometry": "7c9291becf5b0e8ade60d41104478c6cdb8cf4762345d81e614890f0f742f688",
+          "scene": "Specimen locality Soondrband, India. Source units m. Multiply imported coordinates by 1 for metres. Anatomical specimen, not a complete living animal.",
+          "creator": "Smithsonian Institution",
+          "credit": "Parreysia nagpoorensis — Smithsonian Institution, https://3d.si.edu/object/3d/parreysia-nagpoorensis:c6ccbfc5-eb4e-45fa-b32c-07785a6141f7 — CC0 https://creativecommons.org/publicdomain/zero/1.0/ — high resolution GLB unchanged.",
+          "license_record": "CC0 on Smithsonian 3D package c6ccbfc5-eb4e-45fa-b32c-07785a6141f7",
+          "provider_metadata": {
+            "source": "https://3d.si.edu/object/3d/parreysia-nagpoorensis:c6ccbfc5-eb4e-45fa-b32c-07785a6141f7",
+            "download": "https://3d-api.si.edu/content/document/c6ccbfc5-eb4e-45fa-b32c-07785a6141f7/Parreysia_favidens-150k-4096-high.glb",
+            "location": [
+              "Soondrband, India"
+            ],
+            "faceCount": 150000,
+            "sha256": "c6f7a87d78b5528d68d3687bc6024953f2d78ed3662c09b93ff94807f2ab7854",
+            "uid": "c6ccbfc5-eb4e-45fa-b32c-07785a6141f7"
+          }
+        },
+        {
+          "path": "Delivery/V25/V32-SI-D27F453130434E97B0A574775765E716.glb.gz",
+          "sha": "0eae379a22fd5a2918a78855ede3cce66ae21349",
+          "verified": true,
+          "source": "https://3d.si.edu/object/3d/parreysia-rugosa:d27f4531-3043-4e97-b0a5-74775765e716",
+          "license": "CC0",
+          "evidence": "https://3d.si.edu/object/3d/parreysia-rugosa:d27f4531-3043-4e97-b0a5-74775765e716",
+          "packed_sha256": "ba48a619658f584c612eec1636c6c37588b59cefd3c28d9a28643952b6fbaa4c",
+          "slug": "11",
+          "sha256": "7453906786eec449d97cef3d8c9645a029ce9c5d7d9bd0fde524a70d7dfcec5e",
+          "ref": "https://3d.si.edu/object/3d/parreysia-rugosa:d27f4531-3043-4e97-b0a5-74775765e716",
+          "url": "https://3d.si.edu/object/3d/parreysia-rugosa:d27f4531-3043-4e97-b0a5-74775765e716",
+          "download": "https://3d-api.si.edu/content/document/d27f4531-3043-4e97-b0a5-74775765e716/Parreysia_rugosa-150k-4096-high.glb",
+          "name": "Parreysia rugosa",
+          "geometry": "b35b07371460b9262d5c551e74f57a732459519f5a02edb8f0319ef72b9befcb",
+          "scene": "Specimen locality Vellaur River, India. Source units m. Multiply imported coordinates by 1 for metres. Anatomical specimen, not a complete living animal.",
+          "creator": "Smithsonian Institution",
+          "credit": "Parreysia rugosa — Smithsonian Institution, https://3d.si.edu/object/3d/parreysia-rugosa:d27f4531-3043-4e97-b0a5-74775765e716 — CC0 https://creativecommons.org/publicdomain/zero/1.0/ — high resolution GLB unchanged.",
+          "license_record": "CC0 on Smithsonian 3D package d27f4531-3043-4e97-b0a5-74775765e716",
+          "provider_metadata": {
+            "source": "https://3d.si.edu/object/3d/parreysia-rugosa:d27f4531-3043-4e97-b0a5-74775765e716",
+            "download": "https://3d-api.si.edu/content/document/d27f4531-3043-4e97-b0a5-74775765e716/Parreysia_rugosa-150k-4096-high.glb",
+            "location": [
+              "Vellaur River, India"
+            ],
+            "faceCount": 150000,
+            "sha256": "7453906786eec449d97cef3d8c9645a029ce9c5d7d9bd0fde524a70d7dfcec5e",
+            "uid": "d27f4531-3043-4e97-b0a5-74775765e716"
+          }
+        }
+      ]
+    }
+  ],
+  "original_bytes": 3211664,
+  "packed_bytes": 2958129,
+  "excluded": {},
+  "verification": "Remote Git checkout, blob ID, gzip CRC and catalog byte count and original SHA256, normalized vertices compared against available fingerprints. Blender mesh and image checks. Single view screened."
+}
