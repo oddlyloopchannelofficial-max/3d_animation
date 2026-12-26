@@ -106167,5 +106167,52 @@
       "physical_scale_verified": false,
       "comment": "Imported extent differs from museum measurement. Source preserved unchanged."
     }
+  },
+  "V32-SK-1A5EC1E212F9451E80DC051E97164D17": {
+    "vertices": 273390,
+    "faces": 136498,
+    "edges": 341442,
+    "small_faces": 0,
+    "uv": true,
+    "materials": 1,
+    "images": [
+      [
+        4096,
+        4096
+      ]
+    ],
+    "bounds": [
+      2586.21664,
+      2583.7187,
+      862.09666
+    ],
+    "armatures": 0,
+    "actions": 0,
+    "geometry": "34ca3b6b51c539124cb81f4a0ae8a861c0470b9252a2c54cd5d0ea000825b936",
+    "blender": "4.3.2",
+    "textures": [
+      [
+        4096,
+        4096
+      ]
+    ],
+    "scale_review": {
+      "method": "Blender root uniform scale test. Artistic scene dimensions only. No historical measurements. Original file unchanged.",
+      "factor": 0.038666522296545984,
+      "tested_bounds_m": [
+        100.00000762939453,
+        99.90341567993164,
+        33.334261894226074
+      ],
+      "physical_scale_verified": false,
+      "max_error_m": 1.2481334781710984e-05
+    },
+    "mesh_review": {
+      "mesh_instances": 5,
+      "indexed_triangles": 136499,
+      "repeated_index_triplets_ignoring_winding": 1,
+      "unique_face_counts_match_import_by_sorted_mesh_size": true,
+      "production_topology_approved": false
+    }
   }
 }

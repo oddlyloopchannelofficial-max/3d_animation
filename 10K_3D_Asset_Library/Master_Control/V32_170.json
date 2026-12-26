@@ -1,0 +1,54 @@
+{
+  "candidate_review": {
+    "refs": [],
+    "omit": [],
+    "indian": [
+      "2"
+    ],
+    "contexts": {
+      "2": "Creator identifies Ellora Caves in Maharashtra, India. Tested at 100 m illustrative span only. No survey accuracy claimed. Catalog 136512 faces. GLB 136499 indexed triangles including 1 repeated triplets ignoring winding. Sorted mesh counts after excluding repetitions match Blender import of 136498 faces. Catalog difference unresolved. Physical scale unverified."
+    }
+  },
+  "previous_master": "d3967c33651fef067559c4ab5b8334536e8d647c",
+  "receipts": [
+    {
+      "sha": "71ecbfb5ea805082d76a44872c877672f1efc1a4",
+      "repo": "oddlyloopchannelofficial-max/muse-3d-architecture",
+      "entries": [
+        {
+          "path": "Delivery/V25/V32-SK-1A5EC1E212F9451E80DC051E97164D17.glb.gz",
+          "sha": "d8f321d4eaf40adedf16eccb9fdf45275dc55c4d",
+          "verified": true,
+          "source": "https://sketchfab.com/3d-models/ellora-caves-india-1a5ec1e212f9451e80dc051e97164d17",
+          "license": "CC-BY-4.0",
+          "evidence": "https://sketchfab.com/3d-models/ellora-caves-india-1a5ec1e212f9451e80dc051e97164d17",
+          "packed_sha256": "fabcde6d176d1af362b79ff73e100d9ab171b1033698e8704ea51f5a866c8bbc",
+          "slug": "2",
+          "sha256": "a393f677237f9077e5db38106cdcbcbbd3e0f8185bb359176d20edf1e119528b",
+          "ref": "https://sketchfab.com/3d-models/ellora-caves-india-1a5ec1e212f9451e80dc051e97164d17",
+          "url": "https://sketchfab.com/3d-models/ellora-caves-india-1a5ec1e212f9451e80dc051e97164d17",
+          "download": "https://images.artheonmuseum.org/ugc/sketchfab/1a5ec1e212f9451e80dc051e97164d17.glb",
+          "name": "Ellora Caves | India",
+          "geometry": "34ca3b6b51c539124cb81f4a0ae8a861c0470b9252a2c54cd5d0ea000825b936",
+          "scene": "Creator identifies Ellora Caves in Maharashtra, India. Tested at 100 m illustrative span only. No survey accuracy claimed. Catalog 136512 faces. GLB 136499 indexed triangles including 1 repeated triplets ignoring winding. Sorted mesh counts after excluding repetitions match Blender import of 136498 faces. Catalog difference unresolved. Physical scale unverified.",
+          "creator": "GSXNet (https://sketchfab.com/gsxn)",
+          "credit": "Ellora Caves | India by GSXNet (https://sketchfab.com/gsxn) — https://sketchfab.com/3d-models/ellora-caves-india-1a5ec1e212f9451e80dc051e97164d17 — CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ — ArtHéon GLB preserved unchanged. Preview rendered in Blender. Retain this attribution on redistribution.",
+          "license_record": {
+            "uid": "322a749bcfa841b29dff1e8a1bb74b0b",
+            "label": "CC Attribution"
+          },
+          "provider_metadata": {
+            "author": "GSXNet (https://sketchfab.com/gsxn)",
+            "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+            "source": "https://sketchfab.com/3d-models/ellora-caves-india-1a5ec1e212f9451e80dc051e97164d17",
+            "title": "Ellora Caves | India"
+          }
+        }
+      ]
+    }
+  ],
+  "original_bytes": 10612232,
+  "packed_bytes": 6232600,
+  "excluded": {},
+  "verification": "Remote Git checkout, blob ID, gzip CRC and catalog byte count and original SHA256, normalized vertices compared against available fingerprints. Blender mesh and image checks. Single view screened."
+}
