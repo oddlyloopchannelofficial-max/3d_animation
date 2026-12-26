@@ -1,0 +1,54 @@
+{
+  "candidate_review": {
+    "refs": [],
+    "omit": [],
+    "indian": [
+      "1"
+    ],
+    "contexts": {
+      "1": "Perspectiv identifies the scan as the Chennakeshwara temple wall at Aralaguppe, Karnataka, India. Catalog 396585 faces. GLB and Blender both 396581 triangles. Tiny faces flagged: 3. Double precision test found no zero area triangles. Physical scale and production topology unapproved."
+    }
+  },
+  "previous_master": "42a64effddf3ac278f1cdfccb5965604b976b2db",
+  "receipts": [
+    {
+      "sha": "130fe610fb9bc46ff6dd3417da495ca419737d2d",
+      "repo": "oddlyloopchannelofficial-max/muse-3d-architecture",
+      "entries": [
+        {
+          "path": "Delivery/V25/V32-SK-874FDA1F754248659C84605DCCC66E79.glb.gz",
+          "sha": "5cfb64c6d29d1d963e48c51e2e9b37dba571a070",
+          "verified": true,
+          "source": "https://sketchfab.com/3d-models/channakeshwara-temple-wall-3d-scan-874fda1f754248659c84605dccc66e79",
+          "license": "CC-BY-4.0",
+          "evidence": "https://sketchfab.com/3d-models/channakeshwara-temple-wall-3d-scan-874fda1f754248659c84605dccc66e79",
+          "packed_sha256": "8515ecadb8927ed3a13fd1d9342ebc9db5117fb9c023cbf211bd1841d7f036a8",
+          "slug": "1",
+          "sha256": "3fb101a6e176f9071c9887278e89e512fd5b910f13ee387717dfe01e50b4592a",
+          "ref": "https://sketchfab.com/3d-models/channakeshwara-temple-wall-3d-scan-874fda1f754248659c84605dccc66e79",
+          "url": "https://sketchfab.com/3d-models/channakeshwara-temple-wall-3d-scan-874fda1f754248659c84605dccc66e79",
+          "download": "https://images.artheonmuseum.org/ugc/sketchfab/874fda1f754248659c84605dccc66e79.glb",
+          "name": "Channakeshwara Temple Wall 3D Scan",
+          "geometry": "f19963e8cf7a1769e8a3b895133ead31f0393698f799c86da13c0b9d6741f622",
+          "scene": "Perspectiv identifies the scan as the Chennakeshwara temple wall at Aralaguppe, Karnataka, India. Catalog 396585 faces. GLB and Blender both 396581 triangles. Tiny faces flagged: 3. Double precision test found no zero area triangles. Physical scale and production topology unapproved.",
+          "creator": "Perspectiv (https://sketchfab.com/nagaraj.bhat)",
+          "credit": "Channakeshwara Temple Wall 3D Scan by Perspectiv (https://sketchfab.com/nagaraj.bhat) — https://sketchfab.com/3d-models/channakeshwara-temple-wall-3d-scan-874fda1f754248659c84605dccc66e79 — CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ — ArtHéon GLB preserved unchanged. Preview rendered in Blender. Retain this attribution on redistribution.",
+          "license_record": {
+            "uid": "322a749bcfa841b29dff1e8a1bb74b0b",
+            "label": "CC Attribution"
+          },
+          "provider_metadata": {
+            "author": "Perspectiv (https://sketchfab.com/nagaraj.bhat)",
+            "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+            "source": "https://sketchfab.com/3d-models/channakeshwara-temple-wall-3d-scan-874fda1f754248659c84605dccc66e79",
+            "title": "Channakeshwara Temple Wall 3D Scan"
+          }
+        }
+      ]
+    }
+  ],
+  "original_bytes": 16442320,
+  "packed_bytes": 8839493,
+  "excluded": {},
+  "verification": "Remote Git checkout, blob ID, gzip CRC and catalog byte count and original SHA256, normalized vertices compared against available fingerprints. Blender mesh and image checks. Single view screened."
+}
