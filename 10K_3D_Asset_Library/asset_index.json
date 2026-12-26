@@ -143769,5 +143769,41 @@
     "muse_compatibility_status": "PENDING",
     "context": "China, Qing dynasty (1644-1911). Cleveland Museum of Art accession 1970.137",
     "regional_reference": null
+  },
+  {
+    "asset_id": "V32-CMA-112875",
+    "asset_name": "Ceremonial Cross of Count Liudolf",
+    "classification": "International",
+    "category": "objects",
+    "batch": 197,
+    "original_source_url": "https://openaccess-api.clevelandart.org/api/artworks/112875",
+    "original_creator": "Cleveland Museum of Art (3D model provider)",
+    "license": "CC0-1.0",
+    "license_evidence": "https://openaccess-api.clevelandart.org/api/artworks/112875",
+    "primary_repository_path": "Assets/International/V32-CMA-112875.glb",
+    "repository": "muse-3d-objects",
+    "revision": "59c54a8e3f8ef4dc6b74c4cbc4fcfcbfcdc43e22",
+    "files": [
+      {
+        "path": "Assets/International/V32-CMA-112875.glb",
+        "bytes": 2978464,
+        "sha256": "431b2dbf3092ed1d1c4b90d7a17d48fefdba87517a14bc93333e1031441a1bbc",
+        "package": {
+          "path": "Delivery/V25/V32-CMA-112875.glb.gz",
+          "git_blob": "761a08a4fe5168a3c9797ab78a410363067ed184",
+          "sha256": "725fb854ba8cac4ba98abc7ac04d3f94b8bd103ed2afe36776c4de45e710c205",
+          "bytes": 2960514,
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/761a08a4fe5168a3c9797ab78a410363067ed184"
+        }
+      }
+    ],
+    "sha256": "431b2dbf3092ed1d1c4b90d7a17d48fefdba87517a14bc93333e1031441a1bbc",
+    "preview_path": "https://github.com/oddlyloopchannelofficial-max/3d_animation/blob/v21-10k-real-acquisition/10K_3D_Asset_Library/Master_Control/Previews/V32-CMA-112875.jpg",
+    "github_verification_status": "PINNED",
+    "validation": "Master_Control/QUALITY_TRACKER.json#V32-CMA-112875",
+    "production_approval_status": "PENDING",
+    "muse_compatibility_status": "PENDING",
+    "context": "Germany, Lower Saxony?, Romanesque period, 11th century. Cleveland Museum of Art accession 1931.461",
+    "regional_reference": null
   }
 ]

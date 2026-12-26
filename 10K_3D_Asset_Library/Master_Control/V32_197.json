@@ -1,0 +1,40 @@
+{
+  "candidate_review": {
+    "refs": [],
+    "omit": []
+  },
+  "previous_master": "94f2812467ab5565ea9af7a77bcd03d2dc6181de",
+  "receipts": [
+    {
+      "sha": "59c54a8e3f8ef4dc6b74c4cbc4fcfcbfcdc43e22",
+      "repo": "oddlyloopchannelofficial-max/muse-3d-objects",
+      "entries": [
+        {
+          "path": "Delivery/V25/V32-CMA-112875.glb.gz",
+          "sha": "761a08a4fe5168a3c9797ab78a410363067ed184",
+          "verified": true,
+          "source": "https://openaccess-api.clevelandart.org/api/artworks/112875",
+          "license": "CC0-1.0",
+          "evidence": "https://openaccess-api.clevelandart.org/api/artworks/112875",
+          "packed_sha256": "725fb854ba8cac4ba98abc7ac04d3f94b8bd103ed2afe36776c4de45e710c205",
+          "slug": "112875",
+          "sha256": "431b2dbf3092ed1d1c4b90d7a17d48fefdba87517a14bc93333e1031441a1bbc",
+          "ref": null,
+          "url": "https://openaccess-api.clevelandart.org/api/artworks/112875",
+          "download": "https://3d.clevelandart.org/1931.461/mobile/1931.461.glb",
+          "name": "Ceremonial Cross of Count Liudolf",
+          "geometry": "66c7e9f19863159525a3ce4b17b3ffbbc3ad47f0267e2df1c8d12d19829a11d2",
+          "scene": "Germany, Lower Saxony?, Romanesque period, 11th century",
+          "accession": "1931.461",
+          "published_sha256": "431b2dbf3092ed1d1c4b90d7a17d48fefdba87517a14bc93333e1031441a1bbc",
+          "artists": [],
+          "rights": "CC0"
+        }
+      ]
+    }
+  ],
+  "original_bytes": 2978464,
+  "packed_bytes": 2960514,
+  "excluded": {},
+  "verification": "Remote Git checkout, blob ID, gzip CRC and catalog byte count and original SHA256, normalized vertices compared against available fingerprints. Blender mesh and image checks. Single view screened."
+}
