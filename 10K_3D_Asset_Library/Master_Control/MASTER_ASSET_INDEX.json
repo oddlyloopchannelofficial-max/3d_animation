@@ -248267,5 +248267,81 @@
     ],
     "validation": "Master_Control/QUALITY_TRACKER.json",
     "visual_review": "Single view screened. Production review pending."
+  },
+  {
+    "id": "V32-CMA-144932",
+    "name": "Pair of Boxes in Form of Lotus Leaves",
+    "source": "https://openaccess-api.clevelandart.org/api/artworks/144932",
+    "download": "https://3d.clevelandart.org/1970.137/mobile/1970.137.glb",
+    "sha256": "1d2e1febf619a8a7be00b0799fea41b7e7988734a783c055f157b93275816cc6",
+    "bytes": 11612408,
+    "path": "Assets/International/V32-CMA-144932.glb",
+    "batch": 196,
+    "region": "International",
+    "context": "China, Qing dynasty (1644-1911). Cleveland Museum of Art accession 1970.137",
+    "regional_reference": null,
+    "repo": "muse-3d-objects",
+    "category": "objects",
+    "primary_sha256": "1d2e1febf619a8a7be00b0799fea41b7e7988734a783c055f157b93275816cc6",
+    "files": [
+      {
+        "path": "Assets/International/V32-CMA-144932.glb",
+        "bytes": 11612408,
+        "sha256": "1d2e1febf619a8a7be00b0799fea41b7e7988734a783c055f157b93275816cc6",
+        "package": {
+          "path": "Delivery/V25/V32-CMA-144932.glb.gz",
+          "git_blob": "8f7d35778c27a395037b4bd297688d53ee64e3ae",
+          "sha256": "07bf3591599e12266bad5aa51115d9ae1302fff907a599f45c6c443462e1d339",
+          "bytes": 11537848,
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/8f7d35778c27a395037b4bd297688d53ee64e3ae"
+        }
+      }
+    ],
+    "remote_commit": "c0bd70fefc729733f2dac32899a9c892ce81776d",
+    "remote_verified": true,
+    "master_commit": null,
+    "repository_url": "https://github.com/oddlyloopchannelofficial-max/muse-3d-objects",
+    "preview": "Master_Control/Previews/V32-CMA-144932.jpg",
+    "preview_local": "Previews/V32-CMA-144932.jpg",
+    "preview_file": {
+      "path": "Previews/V32-CMA-144932.jpg",
+      "bytes": 3393,
+      "sha256": "4659b96e16c9185eb0682f171c9f113ddc6d13c0de632ba66671169a0d48a4d8"
+    },
+    "preview_url": "https://github.com/oddlyloopchannelofficial-max/3d_animation/blob/v21-10k-real-acquisition/10K_3D_Asset_Library/Master_Control/Previews/V32-CMA-144932.jpg",
+    "license": "CC0-1.0",
+    "creator": "Cleveland Museum of Art (3D model provider)",
+    "evidence": "https://openaccess-api.clevelandart.org/api/artworks/144932",
+    "redistribution": "CC0-1.0",
+    "attribution_required": false,
+    "quality_grade": "REVIEW_REQUIRED",
+    "status": "REVIEW_REQUIRED",
+    "selectable": false,
+    "counted_download": true,
+    "dependencies": [],
+    "textures": 16,
+    "muse_compatibility": "LIVE_TEST_PENDING",
+    "tags": [
+      "pair",
+      "of",
+      "boxes",
+      "in",
+      "form",
+      "of",
+      "lotus",
+      "leaves",
+      "china,",
+      "qing",
+      "dynasty",
+      "(1644-1911).",
+      "cleveland",
+      "museum",
+      "of",
+      "art",
+      "accession",
+      "1970.137"
+    ],
+    "validation": "Master_Control/QUALITY_TRACKER.json",
+    "visual_review": "Single view screened. Production review pending."
   }
 ]
