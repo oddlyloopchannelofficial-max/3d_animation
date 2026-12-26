@@ -1,0 +1,40 @@
+{
+  "candidate_review": {
+    "refs": [],
+    "omit": []
+  },
+  "previous_master": "9d7a0e68506bed6a195cb7ddfeb13f0aa5098405",
+  "receipts": [
+    {
+      "sha": "ac8f9a80c788628d49fecbf403eb08855cede3a3",
+      "repo": "oddlyloopchannelofficial-max/muse-3d-objects",
+      "entries": [
+        {
+          "path": "Delivery/V25/V32-CMA-159737.glb.gz",
+          "sha": "54f4e643223fd80c80ef2833fb54c92e317ab11c",
+          "verified": true,
+          "source": "https://openaccess-api.clevelandart.org/api/artworks/159737",
+          "license": "CC0-1.0",
+          "evidence": "https://openaccess-api.clevelandart.org/api/artworks/159737",
+          "packed_sha256": "306722a11424d2906145f262ca38e17a3cc9172bbb23b0bca1adc21d9332ddc0",
+          "slug": "159737",
+          "sha256": "a92923564278e798911148af1d74ffba39deeae5620ea60b8120df331cc1d452",
+          "ref": null,
+          "url": "https://openaccess-api.clevelandart.org/api/artworks/159737",
+          "download": "https://3d.clevelandart.org/1997.11/mobile/1997.11.glb",
+          "name": "Standing Bodhisattva",
+          "geometry": "892d965db7affc7d4fcbcc284114f6e4c058b4096e59af83c057e40849f120f7",
+          "scene": "Korea, Joseon dynasty (1392–1910)",
+          "accession": "1997.11",
+          "published_sha256": "a92923564278e798911148af1d74ffba39deeae5620ea60b8120df331cc1d452",
+          "artists": [],
+          "rights": "CC0"
+        }
+      ]
+    }
+  ],
+  "original_bytes": 6700524,
+  "packed_bytes": 6685811,
+  "excluded": {},
+  "verification": "Remote Git checkout, blob ID, gzip CRC and catalog byte count and original SHA256, normalized vertices compared against available fingerprints. Blender mesh and image checks. Single view screened."
+}

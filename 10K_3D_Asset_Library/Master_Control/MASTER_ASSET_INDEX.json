@@ -243331,5 +243331,75 @@
     ],
     "validation": "Master_Control/QUALITY_TRACKER.json",
     "visual_review": "Single view screened. Production review pending."
+  },
+  {
+    "id": "V32-CMA-159737",
+    "name": "Standing Bodhisattva",
+    "source": "https://openaccess-api.clevelandart.org/api/artworks/159737",
+    "download": "https://3d.clevelandart.org/1997.11/mobile/1997.11.glb",
+    "sha256": "a92923564278e798911148af1d74ffba39deeae5620ea60b8120df331cc1d452",
+    "bytes": 6700524,
+    "path": "Assets/International/V32-CMA-159737.glb",
+    "batch": 159,
+    "region": "International",
+    "context": "Korea, Joseon dynasty (1392–1910). Cleveland Museum of Art accession 1997.11",
+    "regional_reference": null,
+    "repo": "muse-3d-objects",
+    "category": "objects",
+    "primary_sha256": "a92923564278e798911148af1d74ffba39deeae5620ea60b8120df331cc1d452",
+    "files": [
+      {
+        "path": "Assets/International/V32-CMA-159737.glb",
+        "bytes": 6700524,
+        "sha256": "a92923564278e798911148af1d74ffba39deeae5620ea60b8120df331cc1d452",
+        "package": {
+          "path": "Delivery/V25/V32-CMA-159737.glb.gz",
+          "git_blob": "54f4e643223fd80c80ef2833fb54c92e317ab11c",
+          "sha256": "306722a11424d2906145f262ca38e17a3cc9172bbb23b0bca1adc21d9332ddc0",
+          "bytes": 6685811,
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/54f4e643223fd80c80ef2833fb54c92e317ab11c"
+        }
+      }
+    ],
+    "remote_commit": "ac8f9a80c788628d49fecbf403eb08855cede3a3",
+    "remote_verified": true,
+    "master_commit": null,
+    "repository_url": "https://github.com/oddlyloopchannelofficial-max/muse-3d-objects",
+    "preview": "Master_Control/Previews/V32-CMA-159737.jpg",
+    "preview_local": "Previews/V32-CMA-159737.jpg",
+    "preview_file": {
+      "path": "Previews/V32-CMA-159737.jpg",
+      "bytes": 7013,
+      "sha256": "0bc07ff11a3c8b55736c9430939ede58707a7f8c0b83feeb7d1bc36d2b97bf18"
+    },
+    "preview_url": "https://github.com/oddlyloopchannelofficial-max/3d_animation/blob/v21-10k-real-acquisition/10K_3D_Asset_Library/Master_Control/Previews/V32-CMA-159737.jpg",
+    "license": "CC0-1.0",
+    "creator": "Cleveland Museum of Art (3D model provider)",
+    "evidence": "https://openaccess-api.clevelandart.org/api/artworks/159737",
+    "redistribution": "CC0-1.0",
+    "attribution_required": false,
+    "quality_grade": "REVIEW_REQUIRED",
+    "status": "REVIEW_REQUIRED",
+    "selectable": false,
+    "counted_download": true,
+    "dependencies": [],
+    "textures": 3,
+    "muse_compatibility": "LIVE_TEST_PENDING",
+    "tags": [
+      "standing",
+      "bodhisattva",
+      "korea,",
+      "joseon",
+      "dynasty",
+      "(1392–1910).",
+      "cleveland",
+      "museum",
+      "of",
+      "art",
+      "accession",
+      "1997.11"
+    ],
+    "validation": "Master_Control/QUALITY_TRACKER.json",
+    "visual_review": "Single view screened. Production review pending."
   }
 ]
