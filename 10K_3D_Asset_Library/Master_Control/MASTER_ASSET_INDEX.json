@@ -243079,5 +243079,77 @@
     ],
     "validation": "Master_Control/QUALITY_TRACKER.json",
     "visual_review": "Single view screened. Production review pending."
+  },
+  {
+    "id": "V32-CMA-143468",
+    "name": "Monk bearing offerings",
+    "source": "https://openaccess-api.clevelandart.org/api/artworks/143468",
+    "download": "https://3d.clevelandart.org/1967.41/mobile/1967.41.glb",
+    "sha256": "0119046443d70f583fdaac509f7e3a759e5c87266358630d05acb2f39b9d37fb",
+    "bytes": 10155976,
+    "path": "Assets/International/V32-CMA-143468.glb",
+    "batch": 156,
+    "region": "International",
+    "context": "Afghanistan, Hadda, probably Tape Shotor. Cleveland Museum of Art accession 1967.41",
+    "regional_reference": null,
+    "repo": "muse-3d-objects",
+    "category": "objects",
+    "primary_sha256": "0119046443d70f583fdaac509f7e3a759e5c87266358630d05acb2f39b9d37fb",
+    "files": [
+      {
+        "path": "Assets/International/V32-CMA-143468.glb",
+        "bytes": 10155976,
+        "sha256": "0119046443d70f583fdaac509f7e3a759e5c87266358630d05acb2f39b9d37fb",
+        "package": {
+          "path": "Delivery/V25/V32-CMA-143468.glb.gz",
+          "git_blob": "09e870ff183c7a2b9db9f28ca4c76d5cdf6ef105",
+          "sha256": "017d670c710a5fd159883b639e47ea8e315149bb709ba05bbbc3b230f9933eaa",
+          "bytes": 10098681,
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/09e870ff183c7a2b9db9f28ca4c76d5cdf6ef105"
+        }
+      }
+    ],
+    "remote_commit": "1f07f6837b629d412124ad2ba61afae7bcf997b1",
+    "remote_verified": true,
+    "master_commit": null,
+    "repository_url": "https://github.com/oddlyloopchannelofficial-max/muse-3d-objects",
+    "preview": "Master_Control/Previews/V32-CMA-143468.jpg",
+    "preview_local": "Previews/V32-CMA-143468.jpg",
+    "preview_file": {
+      "path": "Previews/V32-CMA-143468.jpg",
+      "bytes": 4717,
+      "sha256": "f2a072ba914f392b0703c14c96a7e9c1cfdf63fc256ce0afc07cd85a74023772"
+    },
+    "preview_url": "https://github.com/oddlyloopchannelofficial-max/3d_animation/blob/v21-10k-real-acquisition/10K_3D_Asset_Library/Master_Control/Previews/V32-CMA-143468.jpg",
+    "license": "CC0-1.0",
+    "creator": "Cleveland Museum of Art (3D model provider)",
+    "evidence": "https://openaccess-api.clevelandart.org/api/artworks/143468",
+    "redistribution": "CC0-1.0",
+    "attribution_required": false,
+    "quality_grade": "REVIEW_REQUIRED",
+    "status": "REVIEW_REQUIRED",
+    "selectable": false,
+    "counted_download": true,
+    "dependencies": [],
+    "textures": 4,
+    "muse_compatibility": "LIVE_TEST_PENDING",
+    "tags": [
+      "monk",
+      "bearing",
+      "offerings",
+      "afghanistan,",
+      "hadda,",
+      "probably",
+      "tape",
+      "shotor.",
+      "cleveland",
+      "museum",
+      "of",
+      "art",
+      "accession",
+      "1967.41"
+    ],
+    "validation": "Master_Control/QUALITY_TRACKER.json",
+    "visual_review": "Single view screened. Production review pending."
   }
 ]

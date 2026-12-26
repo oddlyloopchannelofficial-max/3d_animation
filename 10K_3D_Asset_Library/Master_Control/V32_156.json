@@ -1,0 +1,40 @@
+{
+  "candidate_review": {
+    "refs": [],
+    "omit": []
+  },
+  "previous_master": "d2bd2ad0c1a66806e8b71152730fd527a92c57bc",
+  "receipts": [
+    {
+      "sha": "1f07f6837b629d412124ad2ba61afae7bcf997b1",
+      "repo": "oddlyloopchannelofficial-max/muse-3d-objects",
+      "entries": [
+        {
+          "path": "Delivery/V25/V32-CMA-143468.glb.gz",
+          "sha": "09e870ff183c7a2b9db9f28ca4c76d5cdf6ef105",
+          "verified": true,
+          "source": "https://openaccess-api.clevelandart.org/api/artworks/143468",
+          "license": "CC0-1.0",
+          "evidence": "https://openaccess-api.clevelandart.org/api/artworks/143468",
+          "packed_sha256": "017d670c710a5fd159883b639e47ea8e315149bb709ba05bbbc3b230f9933eaa",
+          "slug": "143468",
+          "sha256": "0119046443d70f583fdaac509f7e3a759e5c87266358630d05acb2f39b9d37fb",
+          "ref": null,
+          "url": "https://openaccess-api.clevelandart.org/api/artworks/143468",
+          "download": "https://3d.clevelandart.org/1967.41/mobile/1967.41.glb",
+          "name": "Monk bearing offerings",
+          "geometry": "890d6bffbe14d4be000bc476e83c6eb0f5c9e060df8b0c705de7f71bd850d7c3",
+          "scene": "Afghanistan, Hadda, probably Tape Shotor",
+          "accession": "1967.41",
+          "published_sha256": "0119046443d70f583fdaac509f7e3a759e5c87266358630d05acb2f39b9d37fb",
+          "artists": [],
+          "rights": "CC0"
+        }
+      ]
+    }
+  ],
+  "original_bytes": 10155976,
+  "packed_bytes": 10098681,
+  "excluded": {},
+  "verification": "Remote Git checkout, blob ID, gzip CRC and catalog byte count and original SHA256, normalized vertices compared against available fingerprints. Blender mesh and image checks. Single view screened."
+}
