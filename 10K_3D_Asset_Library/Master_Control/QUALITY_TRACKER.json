@@ -106677,5 +106677,93 @@
       "unique_face_counts_match_import_by_sorted_mesh_size": true,
       "production_topology_approved": false
     }
+  },
+  "V32-SK-4B19FCB66DB049A89BF8D1DD3B0C733C": {
+    "solid_only": false,
+    "material_details": [
+      {
+        "name": "initialShadingGroup",
+        "doubleSided": true,
+        "pbrMetallicRoughness": {
+          "metallicFactor": 0,
+          "baseColorTexture": {
+            "index": 0
+          },
+          "metallicRoughnessTexture": {
+            "index": 2
+          }
+        },
+        "normalTexture": {
+          "index": 1,
+          "scale": 0.8079028968
+        },
+        "occlusionTexture": {
+          "index": 2
+        }
+      }
+    ],
+    "vertices": 6976,
+    "faces": 13271,
+    "edges": 20246,
+    "small_faces": 0,
+    "uv": true,
+    "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+    "solid_primitives": 0,
+    "materials": 1,
+    "images": [
+      [
+        4096,
+        4096
+      ],
+      [
+        4096,
+        4096
+      ],
+      [
+        4096,
+        4096
+      ]
+    ],
+    "bounds": [
+      3.36665,
+      5.76944,
+      7.31925
+    ],
+    "armatures": 0,
+    "actions": 0,
+    "geometry": "97fb031728fdefccaf82e19f5c018664a2e6dd02cc9f9dfa283a16f678e5c450",
+    "blender": "4.3.2",
+    "textures": [
+      [
+        4096,
+        4096
+      ],
+      [
+        4096,
+        4096
+      ],
+      [
+        4096,
+        4096
+      ]
+    ],
+    "scale_review": {
+      "method": "Blender root uniform scale test. Artistic scene dimensions only. No historical measurements. Original file unchanged.",
+      "factor": 0.06831297583729856,
+      "tested_bounds_m": [
+        0.2299858033657074,
+        0.39412759244441986,
+        0.49999989569187164
+      ],
+      "physical_scale_verified": false,
+      "max_error_m": 8.502511200658702e-08
+    },
+    "mesh_review": {
+      "mesh_instances": 1,
+      "indexed_triangles": 13272,
+      "repeated_index_triplets_ignoring_winding": 1,
+      "unique_face_counts_match_import_by_sorted_mesh_size": true,
+      "production_topology_approved": false
+    }
   }
 }

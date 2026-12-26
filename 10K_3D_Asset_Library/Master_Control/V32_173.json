@@ -1,0 +1,54 @@
+{
+  "candidate_review": {
+    "refs": [],
+    "omit": [],
+    "indian": [
+      "19"
+    ],
+    "contexts": {
+      "19": "Original artistic Ganesha sculpture. Indian iconography comparison only, see Cleveland Museum of Art South Indian Ganesha https://www.clevelandart.org/art/1970.62 . No claim of local origin or Chola accuracy. Catalog 13272 faces. GLB 13272 indexed triangles including 1 repeated triplets ignoring winding. Sorted mesh counts after excluding repetitions match Blender import of 13271 faces. Physical scale unverified."
+    }
+  },
+  "previous_master": "e6d0414c99165169190b742bff55b44f3994cf4f",
+  "receipts": [
+    {
+      "sha": "62ff16742042f64f57d361f54b812489d95de2fa",
+      "repo": "oddlyloopchannelofficial-max/muse-3d-objects",
+      "entries": [
+        {
+          "path": "Delivery/V25/V32-SK-4B19FCB66DB049A89BF8D1DD3B0C733C.glb.gz",
+          "sha": "73e01c86231a67638da98d378c5e76426e65554e",
+          "verified": true,
+          "source": "https://sketchfab.com/3d-models/ganesha-statue-4b19fcb66db049a89bf8d1dd3b0c733c",
+          "license": "CC-BY-4.0",
+          "evidence": "https://sketchfab.com/3d-models/ganesha-statue-4b19fcb66db049a89bf8d1dd3b0c733c",
+          "packed_sha256": "57cd954d03562d7c90eb7b140a3cc903033799c0bc12315e4e49a58b93f9ea68",
+          "slug": "19",
+          "sha256": "c7aae4b741ac1e2e27ac72641118901e13a0c3b3be28c450757b5ffc4ef4c0d7",
+          "ref": "https://sketchfab.com/3d-models/ganesha-statue-4b19fcb66db049a89bf8d1dd3b0c733c",
+          "url": "https://sketchfab.com/3d-models/ganesha-statue-4b19fcb66db049a89bf8d1dd3b0c733c",
+          "download": "https://images.artheonmuseum.org/ugc/sketchfab/4b19fcb66db049a89bf8d1dd3b0c733c.glb",
+          "name": "Ganesha Statue",
+          "geometry": "97fb031728fdefccaf82e19f5c018664a2e6dd02cc9f9dfa283a16f678e5c450",
+          "scene": "Original artistic Ganesha sculpture. Indian iconography comparison only, see Cleveland Museum of Art South Indian Ganesha https://www.clevelandart.org/art/1970.62 . No claim of local origin or Chola accuracy. Catalog 13272 faces. GLB 13272 indexed triangles including 1 repeated triplets ignoring winding. Sorted mesh counts after excluding repetitions match Blender import of 13271 faces. Physical scale unverified.",
+          "creator": "Arodin (https://sketchfab.com/Arodin)",
+          "credit": "Ganesha Statue by Arodin (https://sketchfab.com/Arodin) — https://sketchfab.com/3d-models/ganesha-statue-4b19fcb66db049a89bf8d1dd3b0c733c — CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ — ArtHéon GLB preserved unchanged. Preview rendered in Blender. Retain this attribution on redistribution.",
+          "license_record": {
+            "uid": "322a749bcfa841b29dff1e8a1bb74b0b",
+            "label": "CC Attribution"
+          },
+          "provider_metadata": {
+            "author": "Arodin (https://sketchfab.com/Arodin)",
+            "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+            "source": "https://sketchfab.com/3d-models/ganesha-statue-4b19fcb66db049a89bf8d1dd3b0c733c",
+            "title": "Ganesha Statue"
+          }
+        }
+      ]
+    }
+  ],
+  "original_bytes": 8762356,
+  "packed_bytes": 8622958,
+  "excluded": {},
+  "verification": "Remote Git checkout, blob ID, gzip CRC and catalog byte count and original SHA256, normalized vertices compared against available fingerprints. Blender mesh and image checks. Single view screened."
+}
