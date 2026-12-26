@@ -1,0 +1,54 @@
+{
+  "candidate_review": {
+    "refs": [],
+    "omit": [],
+    "indian": [
+      "22"
+    ],
+    "contexts": {
+      "22": "pressefr identifies the Dallas Museum of Art Nandi as South Indian, Chola period, circa 13th century. Catalog 46387 faces. GLB and Blender both 46383 triangles. Tiny faces flagged: 1. Double precision test found no zero area triangles. Physical scale and production topology unapproved."
+    }
+  },
+  "previous_master": "1fae715b626cf887d1efd1d4febeae5cd32efed8",
+  "receipts": [
+    {
+      "sha": "91173cdd8fb2fc5e71cc01450660c6a72f6a6ceb",
+      "repo": "oddlyloopchannelofficial-max/muse-3d-objects",
+      "entries": [
+        {
+          "path": "Delivery/V25/V32-SK-294BBEDB343144F2BF59497A8DB049FD.glb.gz",
+          "sha": "b06acc34a62a86c3c1e6fd9ec3ded48d110490e6",
+          "verified": true,
+          "source": "https://sketchfab.com/3d-models/nandi-bull-dma-294bbedb343144f2bf59497a8db049fd",
+          "license": "CC-BY-4.0",
+          "evidence": "https://sketchfab.com/3d-models/nandi-bull-dma-294bbedb343144f2bf59497a8db049fd",
+          "packed_sha256": "93bdab93056e07f8a67c98738bbe01930843af55341526456f35e538a1e7bf3a",
+          "slug": "22",
+          "sha256": "b4d059e4b5f780b6c049f81b1bdef80c92e14e0f119245e5650aeb08e886647b",
+          "ref": "https://sketchfab.com/3d-models/nandi-bull-dma-294bbedb343144f2bf59497a8db049fd",
+          "url": "https://sketchfab.com/3d-models/nandi-bull-dma-294bbedb343144f2bf59497a8db049fd",
+          "download": "https://images.artheonmuseum.org/ugc/sketchfab/294bbedb343144f2bf59497a8db049fd.glb",
+          "name": "Nandi Bull DMA",
+          "geometry": "788cfb98cb950ed4a13716c011f3a9c6cd815107e5c172d4c825541daa534dbf",
+          "scene": "pressefr identifies the Dallas Museum of Art Nandi as South Indian, Chola period, circa 13th century. Catalog 46387 faces. GLB and Blender both 46383 triangles. Tiny faces flagged: 1. Double precision test found no zero area triangles. Physical scale and production topology unapproved.",
+          "creator": "pressefr (https://sketchfab.com/pressefr)",
+          "credit": "Nandi Bull DMA by pressefr (https://sketchfab.com/pressefr) — https://sketchfab.com/3d-models/nandi-bull-dma-294bbedb343144f2bf59497a8db049fd — CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ — ArtHéon GLB preserved unchanged. Preview rendered in Blender. Retain this attribution on redistribution.",
+          "license_record": {
+            "uid": "322a749bcfa841b29dff1e8a1bb74b0b",
+            "label": "CC Attribution"
+          },
+          "provider_metadata": {
+            "author": "pressefr (https://sketchfab.com/pressefr)",
+            "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+            "source": "https://sketchfab.com/3d-models/nandi-bull-dma-294bbedb343144f2bf59497a8db049fd",
+            "title": "Nandi Bull DMA"
+          }
+        }
+      ]
+    }
+  ],
+  "original_bytes": 1815664,
+  "packed_bytes": 1322297,
+  "excluded": {},
+  "verification": "Remote Git checkout, blob ID, gzip CRC and catalog byte count and original SHA256, normalized vertices compared against available fingerprints. Blender mesh and image checks. Single view screened."
+}

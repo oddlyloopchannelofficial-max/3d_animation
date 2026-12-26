@@ -105520,5 +105520,42 @@
       "zero_area_faces": 0,
       "physical_scale_verified": false
     }
+  },
+  "V32-SK-294BBEDB343144F2BF59497A8DB049FD": {
+    "vertices": 27660,
+    "faces": 46383,
+    "edges": 73595,
+    "small_faces": 1,
+    "uv": true,
+    "materials": 1,
+    "images": [
+      [
+        2048,
+        2048
+      ]
+    ],
+    "bounds": [
+      0.11289,
+      0.17272,
+      0.11868
+    ],
+    "armatures": 0,
+    "actions": 0,
+    "geometry": "788cfb98cb950ed4a13716c011f3a9c6cd815107e5c172d4c825541daa534dbf",
+    "blender": "4.3.2",
+    "textures": [
+      [
+        2048,
+        2048
+      ]
+    ],
+    "area_review": {
+      "minimum_world_area": 1.8596237879315583e-15,
+      "tested_uniform_scale": 1,
+      "minimum_test_area_m2": 1.8596237879315583e-15,
+      "test_span_m": 0.17272,
+      "zero_area_faces": 0,
+      "physical_scale_verified": false
+    }
   }
 }
