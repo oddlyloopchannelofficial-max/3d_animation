@@ -1,0 +1,52 @@
+{
+  "candidate_review": {
+    "refs": [],
+    "omit": [],
+    "indian": [],
+    "contexts": {
+      "21": "KimtueKP photogrammetry of a Brahma statue. Mixed geographic tags including Japan, India and China. Locality and physical dimensions unverified. Scan includes base and stray fragments. Cleanup review pending."
+    }
+  },
+  "previous_master": "9fc8932efd75b162ca77783721e52786e557ed55",
+  "receipts": [
+    {
+      "sha": "89e3b47b342ce487c18f6a831fdfe06654ab2d95",
+      "repo": "oddlyloopchannelofficial-max/muse-3d-objects",
+      "entries": [
+        {
+          "path": "Delivery/V25/V32-SK-C893E9E9E48847268E4EACA7B6661D7F.glb.gz",
+          "sha": "29158035d7efacaa94f359f512c64074faff4b3b",
+          "verified": true,
+          "source": "https://sketchfab.com/3d-models/brahma-statue-c893e9e9e48847268e4eaca7b6661d7f",
+          "license": "CC-BY-4.0",
+          "evidence": "https://sketchfab.com/3d-models/brahma-statue-c893e9e9e48847268e4eaca7b6661d7f",
+          "packed_sha256": "0f187682b8ca67ea7113db71e6e698bf812250c00c4bf97e780332be9ce28b5f",
+          "slug": "21",
+          "sha256": "884c26ba7f2ed93ce8afe014d14abeeaa88b3db326e5c9a2e4f2cd61f43e1e24",
+          "ref": null,
+          "url": "https://sketchfab.com/3d-models/brahma-statue-c893e9e9e48847268e4eaca7b6661d7f",
+          "download": "https://images.artheonmuseum.org/ugc/sketchfab/c893e9e9e48847268e4eaca7b6661d7f.glb",
+          "name": "brahma statue",
+          "geometry": "c4acefcd96791551d4bae4acf5cb008548886d78eadb2f9ea83b378bc443cf94",
+          "scene": "KimtueKP photogrammetry of a Brahma statue. Mixed geographic tags including Japan, India and China. Locality and physical dimensions unverified. Scan includes base and stray fragments. Cleanup review pending.",
+          "creator": "KimtueKP (https://sketchfab.com/kimtuekp)",
+          "credit": "brahma statue by KimtueKP (https://sketchfab.com/kimtuekp) — https://sketchfab.com/3d-models/brahma-statue-c893e9e9e48847268e4eaca7b6661d7f — CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ — ArtHéon GLB preserved unchanged. Preview rendered in Blender. Retain this attribution on redistribution.",
+          "license_record": {
+            "uid": "322a749bcfa841b29dff1e8a1bb74b0b",
+            "label": "CC Attribution"
+          },
+          "provider_metadata": {
+            "author": "KimtueKP (https://sketchfab.com/kimtuekp)",
+            "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+            "source": "https://sketchfab.com/3d-models/brahma-statue-c893e9e9e48847268e4eaca7b6661d7f",
+            "title": "brahma statue"
+          }
+        }
+      ]
+    }
+  ],
+  "original_bytes": 8781316,
+  "packed_bytes": 6363628,
+  "excluded": {},
+  "verification": "Remote Git checkout, blob ID, gzip CRC and catalog byte count and original SHA256, normalized vertices compared against available fingerprints. Blender mesh and image checks. Single view screened."
+}
