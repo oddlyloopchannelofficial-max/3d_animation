@@ -1,0 +1,54 @@
+{
+  "candidate_review": {
+    "refs": [],
+    "omit": [],
+    "indian": [
+      "62"
+    ],
+    "contexts": {
+      "62": "Louis Vanhove identifies the setting as an Indian farmers market. Hand-painted student project, stylized scene relevance only. No specific locality documented."
+    }
+  },
+  "previous_master": "d1bdeac5d91b41514523c6c7c05fe813ffa8a36c",
+  "receipts": [
+    {
+      "sha": "394b61f33e37c613188b72aa5c6e8389f04669cd",
+      "repo": "oddlyloopchannelofficial-max/muse-3d-environments",
+      "entries": [
+        {
+          "path": "Delivery/V25/V32-SK-12CC33D6353846A189F1EB8AB8291FA4.glb.gz",
+          "sha": "095eff5f7e51482a18787190a7db3488914d457e",
+          "verified": true,
+          "source": "https://sketchfab.com/3d-models/farmers-market-bazaar-12cc33d6353846a189f1eb8ab8291fa4",
+          "license": "CC-BY-4.0",
+          "evidence": "https://sketchfab.com/3d-models/farmers-market-bazaar-12cc33d6353846a189f1eb8ab8291fa4",
+          "packed_sha256": "1936cccd698b6df502ad988d6c48490477a6ef0aaf6cbe0e720c90d5a50b5cd9",
+          "slug": "62",
+          "sha256": "e437e710f9eb41618844056a4c27bd31079758f1f997ec4a35e97d92df91b4e6",
+          "ref": "https://sketchfab.com/3d-models/farmers-market-bazaar-12cc33d6353846a189f1eb8ab8291fa4",
+          "url": "https://sketchfab.com/3d-models/farmers-market-bazaar-12cc33d6353846a189f1eb8ab8291fa4",
+          "download": "https://images.artheonmuseum.org/ugc/sketchfab/12cc33d6353846a189f1eb8ab8291fa4.glb",
+          "name": "Farmer's market - Bazaar",
+          "geometry": "51e38003bc7d088ef27fe13ec0583b743fd18515876cbf556dd8d7b0bacff5bc",
+          "scene": "Louis Vanhove identifies the setting as an Indian farmers market. Hand-painted student project, stylized scene relevance only. No specific locality documented.",
+          "creator": "Louis Vanhove (https://sketchfab.com/louisvanhove)",
+          "credit": "Farmer's market - Bazaar by Louis Vanhove (https://sketchfab.com/louisvanhove) — https://sketchfab.com/3d-models/farmers-market-bazaar-12cc33d6353846a189f1eb8ab8291fa4 — CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ — ArtHéon GLB preserved unchanged. Preview rendered in Blender. Retain this attribution on redistribution.",
+          "license_record": {
+            "uid": "322a749bcfa841b29dff1e8a1bb74b0b",
+            "label": "CC Attribution"
+          },
+          "provider_metadata": {
+            "author": "Louis Vanhove (https://sketchfab.com/louisvanhove)",
+            "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+            "source": "https://sketchfab.com/3d-models/farmers-market-bazaar-12cc33d6353846a189f1eb8ab8291fa4",
+            "title": "Farmer's market - Bazaar"
+          }
+        }
+      ]
+    }
+  ],
+  "original_bytes": 3013608,
+  "packed_bytes": 1775150,
+  "excluded": {},
+  "verification": "Remote Git checkout, blob ID, gzip CRC and catalog byte count and original SHA256, normalized vertices compared against available fingerprints. Blender mesh and image checks. Single view screened."
+}

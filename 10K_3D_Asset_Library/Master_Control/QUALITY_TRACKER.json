@@ -103375,5 +103375,74 @@
         4096
       ]
     ]
+  },
+  "V32-SK-12CC33D6353846A189F1EB8AB8291FA4": {
+    "solid_only": false,
+    "material_details": [
+      {
+        "name": "m_AtlasTexture",
+        "doubleSided": true,
+        "pbrMetallicRoughness": {
+          "roughnessFactor": 0,
+          "metallicFactor": 0,
+          "baseColorTexture": {
+            "index": 0
+          }
+        },
+        "emissiveFactor": [
+          1,
+          1,
+          1
+        ],
+        "emissiveTexture": {
+          "index": 1
+        },
+        "extensions": {
+          "KHR_materials_emissive_strength": {
+            "emissiveStrength": 10
+          },
+          "KHR_materials_specular": {
+            "specularFactor": 0
+          }
+        }
+      }
+    ],
+    "vertices": 61876,
+    "faces": 63899,
+    "edges": 119141,
+    "small_faces": 0,
+    "uv": true,
+    "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+    "solid_primitives": 0,
+    "materials": 1,
+    "images": [
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ]
+    ],
+    "bounds": [
+      7.60269,
+      8.01994,
+      5.5194
+    ],
+    "armatures": 0,
+    "actions": 0,
+    "geometry": "51e38003bc7d088ef27fe13ec0583b743fd18515876cbf556dd8d7b0bacff5bc",
+    "blender": "4.3.2",
+    "textures": [
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ]
+    ]
   }
 }
