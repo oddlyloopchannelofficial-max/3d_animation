@@ -1,0 +1,61 @@
+{
+  "candidate_review": {
+    "refs": [],
+    "omit": []
+  },
+  "previous_master": "e0787ccf7c4da9c8f4c9d088512eb4e6e4059e50",
+  "receipts": [
+    {
+      "sha": "fd0573850c6976eb1b31500a804e82fb62ca572f",
+      "repo": "oddlyloopchannelofficial-max/muse-3d-objects",
+      "entries": [
+        {
+          "path": "Delivery/V25/V32-CMA-142647.glb.gz",
+          "sha": "af5e9914801ca59fd80a98e66764854247e0b1f4",
+          "verified": true,
+          "source": "https://openaccess-api.clevelandart.org/api/artworks/142647",
+          "license": "CC0-1.0",
+          "evidence": "https://openaccess-api.clevelandart.org/api/artworks/142647",
+          "packed_sha256": "9a8211deeb81e4770be7780a66719c91144315db878fbcef1fdc3b89937f952a",
+          "slug": "142647",
+          "sha256": "9f61dd6bbd6f1637cb6954d4609f681c56abcb14a66f916a2e403a8222f918f9",
+          "ref": null,
+          "url": "https://openaccess-api.clevelandart.org/api/artworks/142647",
+          "download": "https://3d.clevelandart.org/1966.371/mobile/1966.371.glb",
+          "name": "The Vicarello Goblet",
+          "geometry": "a7e993bbc1f0060ba50cf74bb8b6f89e01d3a3096645db105fc13c69dc7343a0",
+          "scene": "Italy, Vicarello (ancient Aquae Apollinares), Roman, Augustan period",
+          "accession": "1966.371",
+          "published_sha256": "9f61dd6bbd6f1637cb6954d4609f681c56abcb14a66f916a2e403a8222f918f9",
+          "artists": [],
+          "rights": "CC0"
+        },
+        {
+          "path": "Delivery/V25/V32-CMA-152212.glb.gz",
+          "sha": "f3f2208c8dbcff96b28b282ee86d48d34f78e0e1",
+          "verified": true,
+          "source": "https://openaccess-api.clevelandart.org/api/artworks/152212",
+          "license": "CC0-1.0",
+          "evidence": "https://openaccess-api.clevelandart.org/api/artworks/152212",
+          "packed_sha256": "b3326c7c9cee857dd733feeb7876fc084efe7e53933c35f1ab460058650db6ba",
+          "slug": "152212",
+          "sha256": "9e61550dac6f8ffad5a0b5766bc334cd6f4fb3e20502a54605c2d1264b42cfe3",
+          "ref": null,
+          "url": "https://openaccess-api.clevelandart.org/api/artworks/152212",
+          "download": "https://3d.clevelandart.org/1985.112/mobile/1985.112.glb",
+          "name": "Basin with Inscribed Figures and Calligraphy",
+          "geometry": "84f0d36cac1f923eed6bf42dae6ec7e03a57cc2664e5d15ac18187fa8e2d683a",
+          "scene": "Korea, Goryeo dynasty (918–1392)",
+          "accession": "1985.112",
+          "published_sha256": "9e61550dac6f8ffad5a0b5766bc334cd6f4fb3e20502a54605c2d1264b42cfe3",
+          "artists": [],
+          "rights": "CC0"
+        }
+      ]
+    }
+  ],
+  "original_bytes": 11302988,
+  "packed_bytes": 11172974,
+  "excluded": {},
+  "verification": "Remote Git checkout, blob ID, gzip CRC and catalog byte count and original SHA256, normalized vertices compared against available fingerprints. Blender mesh and image checks. Single view screened."
+}
