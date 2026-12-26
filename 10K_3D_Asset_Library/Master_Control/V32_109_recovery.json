@@ -1,0 +1,4932 @@
+{
+  "repo": "muse-3d-architecture",
+  "commit": "65ad1965d0245908dba5e5a3cc4f4b31a4d2ef1a",
+  "archives": [
+    {
+      "kit": "holiday-kit",
+      "path": "Delivery/V32/Batch109-components/holiday-kit.zip",
+      "bytes": 97174,
+      "sha256": "765243d6d9bec54fc2a86b5bb278630ccc6db42ea4a0558e7c758ac5af64c002"
+    },
+    {
+      "kit": "modular-dungeon-kit",
+      "path": "Delivery/V32/Batch109-components/modular-dungeon-kit.zip",
+      "bytes": 846635,
+      "sha256": "b29b9d5d6d1a4d44aade62cef9d0f5bc2321088ba46503f4e0cf0efe314acdb3"
+    },
+    {
+      "kit": "pirate-kit",
+      "path": "Delivery/V32/Batch109-components/pirate-kit.zip",
+      "bytes": 110344,
+      "sha256": "02cd93f95ed6629b7fa23d8261b6ef78414b4001e7bbf84d9ded496765f0e52b"
+    }
+  ],
+  "components": [
+    {
+      "id": "V41-KENNEY-HOLIDAY-KIT-CABIN-CORNER-BOTTOM",
+      "kit": "holiday-kit",
+      "source": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/holiday-kit/Models/GLB%20format/cabin-corner-bottom.glb",
+      "creator": "Kenney",
+      "license": "CC0-1.0",
+      "sha256": "2702a769c258d3ce68d56b34c0ac6c9458e390dfe301379e4a58e02d9408b6aa",
+      "bytes": 5124,
+      "validation": {
+        "solid_only": false,
+        "material_details": [
+          {
+            "pbrMetallicRoughness": {
+              "baseColorTexture": {
+                "index": 0,
+                "extensions": {
+                  "KHR_texture_transform": {
+                    "texCoord": 0
+                  }
+                }
+              },
+              "metallicFactor": 0.0
+            },
+            "doubleSided": true,
+            "name": "colormap"
+          }
+        ],
+        "vertices": 68,
+        "faces": 38,
+        "edges": 91,
+        "small_faces": 0,
+        "uv": true,
+        "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+        "solid_primitives": 0,
+        "materials": 1,
+        "images": [
+          [
+            512,
+            512
+          ]
+        ],
+        "bounds": [
+          0.25,
+          0.25,
+          1.0
+        ],
+        "armatures": 0,
+        "actions": 0,
+        "geometry": "fad14122cceed5e2f80c5f0bf23150d76ccd2ac37c9a6fac504f89996c2d1320",
+        "blender": "4.3.2",
+        "textures": [
+          [
+            512,
+            512
+          ]
+        ]
+      },
+      "status": "validated component",
+      "texture_sha256": "015fcc1664be7576f468a98bc4f5f329ef8b3c9caef0d85b2a4dc0ca69516863",
+      "license_sha256": "4ad322da212c36c1edbf74fb6440d0e095da18daae3c3439ca36c716027adb47"
+    },
+    {
+      "id": "V41-KENNEY-HOLIDAY-KIT-CABIN-CORNER-LOGS",
+      "kit": "holiday-kit",
+      "source": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/holiday-kit/Models/GLB%20format/cabin-corner-logs.glb",
+      "creator": "Kenney",
+      "license": "CC0-1.0",
+      "sha256": "eb324dc26cba18de645323d76539417c5c3c132179d2a8fb3429d4474ef2424f",
+      "bytes": 15568,
+      "validation": {
+        "solid_only": false,
+        "material_details": [
+          {
+            "pbrMetallicRoughness": {
+              "baseColorTexture": {
+                "index": 0,
+                "extensions": {
+                  "KHR_texture_transform": {
+                    "texCoord": 0
+                  }
+                }
+              },
+              "metallicFactor": 0.0
+            },
+            "doubleSided": true,
+            "name": "colormap"
+          }
+        ],
+        "vertices": 264,
+        "faces": 168,
+        "edges": 384,
+        "small_faces": 0,
+        "uv": true,
+        "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+        "solid_primitives": 0,
+        "materials": 1,
+        "images": [
+          [
+            512,
+            512
+          ]
+        ],
+        "bounds": [
+          0.35,
+          0.35,
+          1.0
+        ],
+        "armatures": 0,
+        "actions": 0,
+        "geometry": "8ba481fa039a18b38ecc2054d80dca48595795175393c349c9edf16951fb66e9",
+        "blender": "4.3.2",
+        "textures": [
+          [
+            512,
+            512
+          ]
+        ]
+      },
+      "status": "validated component",
+      "texture_sha256": "015fcc1664be7576f468a98bc4f5f329ef8b3c9caef0d85b2a4dc0ca69516863",
+      "license_sha256": "4ad322da212c36c1edbf74fb6440d0e095da18daae3c3439ca36c716027adb47"
+    },
+    {
+      "id": "V41-KENNEY-HOLIDAY-KIT-CABIN-CORNER",
+      "kit": "holiday-kit",
+      "source": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/holiday-kit/Models/GLB%20format/cabin-corner.glb",
+      "creator": "Kenney",
+      "license": "CC0-1.0",
+      "sha256": "9e85a7701066df753f412da5d052136a89a2fd2b39147abc826588888421546e",
+      "bytes": 2664,
+      "validation": {
+        "solid_only": false,
+        "material_details": [
+          {
+            "pbrMetallicRoughness": {
+              "baseColorTexture": {
+                "index": 0,
+                "extensions": {
+                  "KHR_texture_transform": {
+                    "texCoord": 0
+                  }
+                }
+              },
+              "metallicFactor": 0.0
+            },
+            "doubleSided": true,
+            "name": "colormap"
+          }
+        ],
+        "vertices": 20,
+        "faces": 10,
+        "edges": 25,
+        "small_faces": 0,
+        "uv": true,
+        "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+        "solid_primitives": 0,
+        "materials": 1,
+        "images": [
+          [
+            512,
+            512
+          ]
+        ],
+        "bounds": [
+          0.15,
+          0.15,
+          1.0
+        ],
+        "armatures": 0,
+        "actions": 0,
+        "geometry": "3f5cf2207051982d1de4df6dcd32dfc4ad23a01ab9b3395ae4080783101e1cd1",
+        "blender": "4.3.2",
+        "textures": [
+          [
+            512,
+            512
+          ]
+        ]
+      },
+      "status": "validated component",
+      "texture_sha256": "015fcc1664be7576f468a98bc4f5f329ef8b3c9caef0d85b2a4dc0ca69516863",
+      "license_sha256": "4ad322da212c36c1edbf74fb6440d0e095da18daae3c3439ca36c716027adb47"
+    },
+    {
+      "id": "V41-KENNEY-HOLIDAY-KIT-CABIN-DOOR-ROTATE",
+      "kit": "holiday-kit",
+      "source": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/holiday-kit/Models/GLB%20format/cabin-door-rotate.glb",
+      "creator": "Kenney",
+      "license": "CC0-1.0",
+      "sha256": "46937dab90f4e1475627211b5891ac27ffc0bd52e576aecd34ef8a4e57c2258e",
+      "bytes": 27264,
+      "validation": {
+        "solid_only": false,
+        "material_details": [
+          {
+            "pbrMetallicRoughness": {
+              "baseColorTexture": {
+                "index": 0,
+                "extensions": {
+                  "KHR_texture_transform": {
+                    "texCoord": 0
+                  }
+                }
+              },
+              "metallicFactor": 0.0
+            },
+            "doubleSided": true,
+            "name": "colormap"
+          }
+        ],
+        "vertices": 398,
+        "faces": 252,
+        "edges": 577,
+        "small_faces": 17,
+        "uv": true,
+        "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+        "solid_primitives": 0,
+        "materials": 1,
+        "images": [
+          [
+            512,
+            512
+          ]
+        ],
+        "bounds": [
+          1.0,
+          0.48025,
+          1.0
+        ],
+        "armatures": 0,
+        "actions": 3,
+        "geometry": "a2b2ba0328894cd0273ab1730d05fc696b5ea98c923af04484f29445a2a01720",
+        "blender": "4.3.2",
+        "textures": [
+          [
+            512,
+            512
+          ]
+        ]
+      },
+      "status": "review",
+      "texture_sha256": "015fcc1664be7576f468a98bc4f5f329ef8b3c9caef0d85b2a4dc0ca69516863",
+      "license_sha256": "4ad322da212c36c1edbf74fb6440d0e095da18daae3c3439ca36c716027adb47"
+    },
+    {
+      "id": "V41-KENNEY-HOLIDAY-KIT-CABIN-DOORWAY-CENTER",
+      "kit": "holiday-kit",
+      "source": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/holiday-kit/Models/GLB%20format/cabin-doorway-center.glb",
+      "creator": "Kenney",
+      "license": "CC0-1.0",
+      "sha256": "afdc6cfaeee2af0ea15e75fffaa2bf8a512bfe1fccc97032f313a4c27edccbf5",
+      "bytes": 4096,
+      "validation": {
+        "solid_only": false,
+        "material_details": [
+          {
+            "pbrMetallicRoughness": {
+              "baseColorTexture": {
+                "index": 0,
+                "extensions": {
+                  "KHR_texture_transform": {
+                    "texCoord": 0
+                  }
+                }
+              },
+              "metallicFactor": 0.0
+            },
+            "doubleSided": true,
+            "name": "colormap"
+          }
+        ],
+        "vertices": 48,
+        "faces": 24,
+        "edges": 60,
+        "small_faces": 0,
+        "uv": true,
+        "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+        "solid_primitives": 0,
+        "materials": 1,
+        "images": [
+          [
+            512,
+            512
+          ]
+        ],
+        "bounds": [
+          1.0,
+          0.4,
+          0.2
+        ],
+        "armatures": 0,
+        "actions": 0,
+        "geometry": "765518554e37f9a31695b524fab66bc3f55b56607b4b5a224f524698789753f9",
+        "blender": "4.3.2",
+        "textures": [
+          [
+            512,
+            512
+          ]
+        ]
+      },
+      "status": "validated component",
+      "texture_sha256": "015fcc1664be7576f468a98bc4f5f329ef8b3c9caef0d85b2a4dc0ca69516863",
+      "license_sha256": "4ad322da212c36c1edbf74fb6440d0e095da18daae3c3439ca36c716027adb47"
+    },
+    {
+      "id": "V41-KENNEY-HOLIDAY-KIT-CABIN-DOORWAY-LEFT",
+      "kit": "holiday-kit",
+      "source": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/holiday-kit/Models/GLB%20format/cabin-doorway-left.glb",
+      "creator": "Kenney",
+      "license": "CC0-1.0",
+      "sha256": "ea92ccd429dd940cf8a1df709f72af0c1d4bfbd72eec60381b546bede90de952",
+      "bytes": 10824,
+      "validation": {
+        "solid_only": false,
+        "material_details": [
+          {
+            "pbrMetallicRoughness": {
+              "baseColorTexture": {
+                "index": 0,
+                "extensions": {
+                  "KHR_texture_transform": {
+                    "texCoord": 0
+                  }
+                }
+              },
+              "metallicFactor": 0.0
+            },
+            "doubleSided": true,
+            "name": "colormap"
+          }
+        ],
+        "vertices": 182,
+        "faces": 112,
+        "edges": 259,
+        "small_faces": 8,
+        "uv": true,
+        "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+        "solid_primitives": 0,
+        "materials": 1,
+        "images": [
+          [
+            512,
+            512
+          ]
+        ],
+        "bounds": [
+          1.0,
+          0.4,
+          1.0
+        ],
+        "armatures": 0,
+        "actions": 0,
+        "geometry": "28a5bad605810015a1a4840fe70a474d697664351c0242d12041fe896645b31e",
+        "blender": "4.3.2",
+        "textures": [
+          [
+            512,
+            512
+          ]
+        ]
+      },
+      "status": "review",
+      "texture_sha256": "015fcc1664be7576f468a98bc4f5f329ef8b3c9caef0d85b2a4dc0ca69516863",
+      "license_sha256": "4ad322da212c36c1edbf74fb6440d0e095da18daae3c3439ca36c716027adb47"
+    },
+    {
+      "id": "V41-KENNEY-HOLIDAY-KIT-CABIN-DOORWAY-RIGHT",
+      "kit": "holiday-kit",
+      "source": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/holiday-kit/Models/GLB%20format/cabin-doorway-right.glb",
+      "creator": "Kenney",
+      "license": "CC0-1.0",
+      "sha256": "5581b5e4054d9844511d44ae2e5914882bf2bdc590eeea3e94a6eca0b449249e",
+      "bytes": 10824,
+      "validation": {
+        "solid_only": false,
+        "material_details": [
+          {
+            "pbrMetallicRoughness": {
+              "baseColorTexture": {
+                "index": 0,
+                "extensions": {
+                  "KHR_texture_transform": {
+                    "texCoord": 0
+                  }
+                }
+              },
+              "metallicFactor": 0.0
+            },
+            "doubleSided": true,
+            "name": "colormap"
+          }
+        ],
+        "vertices": 182,
+        "faces": 112,
+        "edges": 259,
+        "small_faces": 8,
+        "uv": true,
+        "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+        "solid_primitives": 0,
+        "materials": 1,
+        "images": [
+          [
+            512,
+            512
+          ]
+        ],
+        "bounds": [
+          1.0,
+          0.4,
+          1.0
+        ],
+        "armatures": 0,
+        "actions": 0,
+        "geometry": "924c24121e12aad5b7b6b5f76d05b05a01c220bd68a22c24c7a03df931f57553",
+        "blender": "4.3.2",
+        "textures": [
+          [
+            512,
+            512
+          ]
+        ]
+      },
+      "status": "review",
+      "texture_sha256": "015fcc1664be7576f468a98bc4f5f329ef8b3c9caef0d85b2a4dc0ca69516863",
+      "license_sha256": "4ad322da212c36c1edbf74fb6440d0e095da18daae3c3439ca36c716027adb47"
+    },
+    {
+      "id": "V41-KENNEY-HOLIDAY-KIT-CABIN-DOORWAY",
+      "kit": "holiday-kit",
+      "source": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/holiday-kit/Models/GLB%20format/cabin-doorway.glb",
+      "creator": "Kenney",
+      "license": "CC0-1.0",
+      "sha256": "613fe82e80dcc6302fc49aff1bbacfbd2adeba34f091b8fffb00f0d65bf4b13c",
+      "bytes": 18124,
+      "validation": {
+        "solid_only": false,
+        "material_details": [
+          {
+            "pbrMetallicRoughness": {
+              "baseColorTexture": {
+                "index": 0,
+                "extensions": {
+                  "KHR_texture_transform": {
+                    "texCoord": 0
+                  }
+                }
+              },
+              "metallicFactor": 0.0
+            },
+            "doubleSided": true,
+            "name": "colormap"
+          }
+        ],
+        "vertices": 316,
+        "faces": 200,
+        "edges": 458,
+        "small_faces": 17,
+        "uv": true,
+        "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+        "solid_primitives": 0,
+        "materials": 1,
+        "images": [
+          [
+            512,
+            512
+          ]
+        ],
+        "bounds": [
+          1.0,
+          0.4,
+          1.0
+        ],
+        "armatures": 0,
+        "actions": 0,
+        "geometry": "af566f777ae100fb8068db8a92b568327008f132c5b345d0d8bd76950fdffd4d",
+        "blender": "4.3.2",
+        "textures": [
+          [
+            512,
+            512
+          ]
+        ]
+      },
+      "status": "review",
+      "texture_sha256": "015fcc1664be7576f468a98bc4f5f329ef8b3c9caef0d85b2a4dc0ca69516863",
+      "license_sha256": "4ad322da212c36c1edbf74fb6440d0e095da18daae3c3439ca36c716027adb47"
+    },
+    {
+      "id": "V41-KENNEY-HOLIDAY-KIT-CABIN-FENCE",
+      "kit": "holiday-kit",
+      "source": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/holiday-kit/Models/GLB%20format/cabin-fence.glb",
+      "creator": "Kenney",
+      "license": "CC0-1.0",
+      "sha256": "18f99ef86a3703cc3bd4109d3141e26f481b566ebf29f2efbb472c13d5511152",
+      "bytes": 7280,
+      "validation": {
+        "solid_only": false,
+        "material_details": [
+          {
+            "pbrMetallicRoughness": {
+              "baseColorTexture": {
+                "index": 0,
+                "extensions": {
+                  "KHR_texture_transform": {
+                    "texCoord": 0
+                  }
+                }
+              },
+              "metallicFactor": 0.0
+            },
+            "doubleSided": true,
+            "name": "colormap"
+          }
+        ],
+        "vertices": 112,
+        "faces": 60,
+        "edges": 146,
+        "small_faces": 0,
+        "uv": true,
+        "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+        "solid_primitives": 0,
+        "materials": 1,
+        "images": [
+          [
+            512,
+            512
+          ]
+        ],
+        "bounds": [
+          1.1,
+          0.2,
+          0.4
+        ],
+        "armatures": 0,
+        "actions": 0,
+        "geometry": "12bf4dbc9798dd9a019eafbb9fc0de01242df903bd1303793a5b3f601b6e922d",
+        "blender": "4.3.2",
+        "textures": [
+          [
+            512,
+            512
+          ]
+        ]
+      },
+      "status": "validated component",
+      "texture_sha256": "015fcc1664be7576f468a98bc4f5f329ef8b3c9caef0d85b2a4dc0ca69516863",
+      "license_sha256": "4ad322da212c36c1edbf74fb6440d0e095da18daae3c3439ca36c716027adb47"
+    },
+    {
+      "id": "V41-KENNEY-HOLIDAY-KIT-CABIN-OVERHANG-DOOR-ROTATE",
+      "kit": "holiday-kit",
+      "source": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/holiday-kit/Models/GLB%20format/cabin-overhang-door-rotate.glb",
+      "creator": "Kenney",
+      "license": "CC0-1.0",
+      "sha256": "3975b1b858f7632cb90052b1f54a19fb3215d118d981d2c27d8c822606691972",
+      "bytes": 32448,
+      "validation": {
+        "solid_only": false,
+        "material_details": [
+          {
+            "pbrMetallicRoughness": {
+              "baseColorTexture": {
+                "index": 0,
+                "extensions": {
+                  "KHR_texture_transform": {
+                    "texCoord": 0
+                  }
+                }
+              },
+              "metallicFactor": 0.0
+            },
+            "doubleSided": true,
+            "name": "colormap"
+          }
+        ],
+        "vertices": 500,
+        "faces": 316,
+        "edges": 724,
+        "small_faces": 17,
+        "uv": true,
+        "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+        "solid_primitives": 0,
+        "materials": 1,
+        "images": [
+          [
+            512,
+            512
+          ]
+        ],
+        "bounds": [
+          1.0,
+          0.54148,
+          1.0
+        ],
+        "armatures": 0,
+        "actions": 3,
+        "geometry": "36c7b0ce30338d7b36d7362ca8c08028883877c90cb7cf9582c9b19501f4e1ef",
+        "blender": "4.3.2",
+        "textures": [
+          [
+            512,
+            512
+          ]
+        ]
+      },
+      "status": "review",
+      "texture_sha256": "015fcc1664be7576f468a98bc4f5f329ef8b3c9caef0d85b2a4dc0ca69516863",
+      "license_sha256": "4ad322da212c36c1edbf74fb6440d0e095da18daae3c3439ca36c716027adb47"
+    },
+    {
+      "id": "V41-KENNEY-HOLIDAY-KIT-CABIN-OVERHANG-DOORWAY",
+      "kit": "holiday-kit",
+      "source": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/holiday-kit/Models/GLB%20format/cabin-overhang-doorway.glb",
+      "creator": "Kenney",
+      "license": "CC0-1.0",
+      "sha256": "93a667533de980085f384e5db9b8cc2022b6fec0023b02bc6ceb776bb3c0e894",
+      "bytes": 20000,
+      "validation": {
+        "solid_only": false,
+        "material_details": [
+          {
+            "pbrMetallicRoughness": {
+              "baseColorTexture": {
+                "index": 0,
+                "extensions": {
+                  "KHR_texture_transform": {
+                    "texCoord": 0
+                  }
+                }
+              },
+              "metallicFactor": 0.0
+            },
+            "doubleSided": true,
+            "name": "colormap"
+          }
+        ],
+        "vertices": 352,
+        "faces": 220,
+        "edges": 506,
+        "small_faces": 17,
+        "uv": true,
+        "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+        "solid_primitives": 0,
+        "materials": 1,
+        "images": [
+          [
+            512,
+            512
+          ]
+        ],
+        "bounds": [
+          1.0,
+          0.54148,
+          1.0
+        ],
+        "armatures": 0,
+        "actions": 0,
+        "geometry": "721ce1fdbd4bdf79d6349e9c6ecb1218fd44a7acf3d3556c84b8445c625f0a93",
+        "blender": "4.3.2",
+        "textures": [
+          [
+            512,
+            512
+          ]
+        ]
+      },
+      "status": "review",
+      "texture_sha256": "015fcc1664be7576f468a98bc4f5f329ef8b3c9caef0d85b2a4dc0ca69516863",
+      "license_sha256": "4ad322da212c36c1edbf74fb6440d0e095da18daae3c3439ca36c716027adb47"
+    },
+    {
+      "id": "V41-KENNEY-HOLIDAY-KIT-CABIN-ROOF-CHIMNEY",
+      "kit": "holiday-kit",
+      "source": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/holiday-kit/Models/GLB%20format/cabin-roof-chimney.glb",
+      "creator": "Kenney",
+      "license": "CC0-1.0",
+      "sha256": "fdee44be5069104ff9e8bd0b57a35411948b1fbc8a390d6907902c652eaed562",
+      "bytes": 11068,
+      "validation": {
+        "solid_only": false,
+        "material_details": [
+          {
+            "pbrMetallicRoughness": {
+              "baseColorTexture": {
+                "index": 0,
+                "extensions": {
+                  "KHR_texture_transform": {
+                    "texCoord": 0
+                  }
+                }
+              },
+              "metallicFactor": 0.0
+            },
+            "doubleSided": true,
+            "name": "colormap"
+          }
+        ],
+        "vertices": 186,
+        "faces": 116,
+        "edges": 267,
+        "small_faces": 0,
+        "uv": true,
+        "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+        "solid_primitives": 0,
+        "materials": 1,
+        "images": [
+          [
+            512,
+            512
+          ]
+        ],
+        "bounds": [
+          1.28284,
+          1.4,
+          1.42426
+        ],
+        "armatures": 0,
+        "actions": 0,
+        "geometry": "016e21c9880be78e104ad94314e7f26ea7614aead946b0a99b1d4d8d58e0dfa2",
+        "blender": "4.3.2",
+        "textures": [
+          [
+            512,
+            512
+          ]
+        ]
+      },
+      "status": "validated component",
+      "texture_sha256": "015fcc1664be7576f468a98bc4f5f329ef8b3c9caef0d85b2a4dc0ca69516863",
+      "license_sha256": "4ad322da212c36c1edbf74fb6440d0e095da18daae3c3439ca36c716027adb47"
+    },
+    {
+      "id": "V41-KENNEY-HOLIDAY-KIT-CABIN-ROOF-CORNER",
+      "kit": "holiday-kit",
+      "source": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/holiday-kit/Models/GLB%20format/cabin-roof-corner.glb",
+      "creator": "Kenney",
+      "license": "CC0-1.0",
+      "sha256": "931e03deb7539b59e893175f07fefa3b4341aa9d838c161985f695a4962d4ab2",
+      "bytes": 11692,
+      "validation": {
+        "solid_only": false,
+        "material_details": [
+          {
+            "pbrMetallicRoughness": {
+              "baseColorTexture": {
+                "index": 0,
+                "extensions": {
+                  "KHR_texture_transform": {
+                    "texCoord": 0
+                  }
+                }
+              },
+              "metallicFactor": 0.0
+            },
+            "doubleSided": true,
+            "name": "colormap"
+          }
+        ],
+        "vertices": 197,
+        "faces": 113,
+        "edges": 268,
+        "small_faces": 0,
+        "uv": true,
+        "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+        "solid_primitives": 0,
+        "materials": 1,
+        "images": [
+          [
+            512,
+            512
+          ]
+        ],
+        "bounds": [
+          1.30784,
+          1.30784,
+          1.62426
+        ],
+        "armatures": 0,
+        "actions": 0,
+        "geometry": "20bb33552b8992a0110f10a2f9c17925b4338eb8c0653522e4e61b3ce464c5aa",
+        "blender": "4.3.2",
+        "textures": [
+          [
+            512,
+            512
+          ]
+        ]
+      },
+      "status": "validated component",
+      "texture_sha256": "015fcc1664be7576f468a98bc4f5f329ef8b3c9caef0d85b2a4dc0ca69516863",
+      "license_sha256": "4ad322da212c36c1edbf74fb6440d0e095da18daae3c3439ca36c716027adb47"
+    },
+    {
+      "id": "V41-KENNEY-HOLIDAY-KIT-CABIN-ROOF-DORMER",
+      "kit": "holiday-kit",
+      "source": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/holiday-kit/Models/GLB%20format/cabin-roof-dormer.glb",
+      "creator": "Kenney",
+      "license": "CC0-1.0",
+      "sha256": "45755bb1778af0e7d4d1ff6184d1e6d6d47b75578c30b860699f0b6e90353e8d",
+      "bytes": 12048,
+      "validation": {
+        "solid_only": false,
+        "material_details": [
+          {
+            "pbrMetallicRoughness": {
+              "baseColorTexture": {
+                "index": 0,
+                "extensions": {
+                  "KHR_texture_transform": {
+                    "texCoord": 0
+                  }
+                }
+              },
+              "metallicFactor": 0.0
+            },
+            "doubleSided": true,
+            "name": "colormap"
+          }
+        ],
+        "vertices": 203,
+        "faces": 127,
+        "edges": 292,
+        "small_faces": 0,
+        "uv": true,
+        "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+        "solid_primitives": 0,
+        "materials": 1,
+        "images": [
+          [
+            512,
+            512
+          ]
+        ],
+        "bounds": [
+          1.28284,
+          1.1,
+          1.21213
+        ],
+        "armatures": 0,
+        "actions": 0,
+        "geometry": "9ae0703e78b6c9729850a4403a574a06736d4abf64a4a3a682a335fc5daf1632",
+        "blender": "4.3.2",
+        "textures": [
+          [
+            512,
+            512
+          ]
+        ]
+      },
+      "status": "validated component",
+      "texture_sha256": "015fcc1664be7576f468a98bc4f5f329ef8b3c9caef0d85b2a4dc0ca69516863",
+      "license_sha256": "4ad322da212c36c1edbf74fb6440d0e095da18daae3c3439ca36c716027adb47"
+    },
+    {
+      "id": "V41-KENNEY-HOLIDAY-KIT-CABIN-ROOF-POINT",
+      "kit": "holiday-kit",
+      "source": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/holiday-kit/Models/GLB%20format/cabin-roof-point.glb",
+      "creator": "Kenney",
+      "license": "CC0-1.0",
+      "sha256": "3c1f032f5c366f7a224ded60357866317623c5fac62a32ea68f85578e30fe835",
+      "bytes": 6952,
+      "validation": {
+        "solid_only": false,
+        "material_details": [
+          {
+            "pbrMetallicRoughness": {
+              "baseColorTexture": {
+                "index": 0,
+                "extensions": {
+                  "KHR_texture_transform": {
+                    "texCoord": 0
+                  }
+                }
+              },
+              "metallicFactor": 0.0
+            },
+            "doubleSided": true,
+            "name": "colormap"
+          }
+        ],
+        "vertices": 102,
+        "faces": 64,
+        "edges": 147,
+        "small_faces": 0,
+        "uv": true,
+        "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+        "solid_primitives": 0,
+        "materials": 1,
+        "images": [
+          [
+            512,
+            512
+          ]
+        ],
+        "bounds": [
+          1.48743,
+          1.4,
+          1.42485
+        ],
+        "armatures": 0,
+        "actions": 0,
+        "geometry": "a8b3020897f40dd507da7790757f49eab94cddb10af862414d07e03949b79daa",
+        "blender": "4.3.2",
+        "textures": [
+          [
+            512,
+            512
+          ]
+        ]
+      },
+      "status": "validated component",
+      "texture_sha256": "015fcc1664be7576f468a98bc4f5f329ef8b3c9caef0d85b2a4dc0ca69516863",
+      "license_sha256": "4ad322da212c36c1edbf74fb6440d0e095da18daae3c3439ca36c716027adb47"
+    },
+    {
+      "id": "V41-KENNEY-HOLIDAY-KIT-CABIN-ROOF-TOP",
+      "kit": "holiday-kit",
+      "source": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/holiday-kit/Models/GLB%20format/cabin-roof-top.glb",
+      "creator": "Kenney",
+      "license": "CC0-1.0",
+      "sha256": "221c4290ae68408f9468a0c4bde5e24b0f6dd1342c7732feac7528ae28577092",
+      "bytes": 2940,
+      "validation": {
+        "solid_only": false,
+        "material_details": [
+          {
+            "pbrMetallicRoughness": {
+              "baseColorTexture": {
+                "index": 0,
+                "extensions": {
+                  "KHR_texture_transform": {
+                    "texCoord": 0
+                  }
+                }
+              },
+              "metallicFactor": 0.0
+            },
+            "doubleSided": true,
+            "name": "colormap"
+          }
+        ],
+        "vertices": 24,
+        "faces": 12,
+        "edges": 30,
+        "small_faces": 0,
+        "uv": true,
+        "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+        "solid_primitives": 0,
+        "materials": 1,
+        "images": [
+          [
+            512,
+            512
+          ]
+        ],
+        "bounds": [
+          0.2,
+          1.0,
+          0.2
+        ],
+        "armatures": 0,
+        "actions": 0,
+        "geometry": "572402a4eee08c380a3b86606a835e362720ba92ea78a1c0150baabc62c24234",
+        "blender": "4.3.2",
+        "textures": [
+          [
+            512,
+            512
+          ]
+        ]
+      },
+      "status": "validated component",
+      "texture_sha256": "015fcc1664be7576f468a98bc4f5f329ef8b3c9caef0d85b2a4dc0ca69516863",
+      "license_sha256": "4ad322da212c36c1edbf74fb6440d0e095da18daae3c3439ca36c716027adb47"
+    },
+    {
+      "id": "V41-KENNEY-HOLIDAY-KIT-CABIN-ROOF",
+      "kit": "holiday-kit",
+      "source": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/holiday-kit/Models/GLB%20format/cabin-roof.glb",
+      "creator": "Kenney",
+      "license": "CC0-1.0",
+      "sha256": "25dd53124dd1805ad9985fc99b22ae331e4890079d6f2c090bdce01f2fe4ef00",
+      "bytes": 5248,
+      "validation": {
+        "solid_only": false,
+        "material_details": [
+          {
+            "pbrMetallicRoughness": {
+              "baseColorTexture": {
+                "index": 0,
+                "extensions": {
+                  "KHR_texture_transform": {
+                    "texCoord": 0
+                  }
+                }
+              },
+              "metallicFactor": 0.0
+            },
+            "doubleSided": true,
+            "name": "colormap"
+          }
+        ],
+        "vertices": 70,
+        "faces": 44,
+        "edges": 101,
+        "small_faces": 0,
+        "uv": true,
+        "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+        "solid_primitives": 0,
+        "materials": 1,
+        "images": [
+          [
+            512,
+            512
+          ]
+        ],
+        "bounds": [
+          1.28284,
+          1.4,
+          1.42426
+        ],
+        "armatures": 0,
+        "actions": 0,
+        "geometry": "5b8ec4eaec7f3d866451c8b89efab6a6611b22e03f341765f91ce48e74f6bc85",
+        "blender": "4.3.2",
+        "textures": [
+          [
+            512,
+            512
+          ]
+        ]
+      },
+      "status": "validated component",
+      "texture_sha256": "015fcc1664be7576f468a98bc4f5f329ef8b3c9caef0d85b2a4dc0ca69516863",
+      "license_sha256": "4ad322da212c36c1edbf74fb6440d0e095da18daae3c3439ca36c716027adb47"
+    },
+    {
+      "id": "V41-KENNEY-HOLIDAY-KIT-CABIN-WALL-LOW",
+      "kit": "holiday-kit",
+      "source": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/holiday-kit/Models/GLB%20format/cabin-wall-low.glb",
+      "creator": "Kenney",
+      "license": "CC0-1.0",
+      "sha256": "60bbc8dd385a493d81cd324db3f9634d69b3884baf779b410d2401abcea72afe",
+      "bytes": 4716,
+      "validation": {
+        "solid_only": false,
+        "material_details": [
+          {
+            "pbrMetallicRoughness": {
+              "baseColorTexture": {
+                "index": 0,
+                "extensions": {
+                  "KHR_texture_transform": {
+                    "texCoord": 0
+                  }
+                }
+              },
+              "metallicFactor": 0.0
+            },
+            "doubleSided": true,
+            "name": "colormap"
+          }
+        ],
+        "vertices": 60,
+        "faces": 36,
+        "edges": 84,
+        "small_faces": 1,
+        "uv": true,
+        "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+        "solid_primitives": 0,
+        "materials": 1,
+        "images": [
+          [
+            512,
+            512
+          ]
+        ],
+        "bounds": [
+          1.0,
+          0.3,
+          0.4
+        ],
+        "armatures": 0,
+        "actions": 0,
+        "geometry": "58c539b60180526edb7d6c96920a72ca6e34d163954e2dc2502b35af2d700cf7",
+        "blender": "4.3.2",
+        "textures": [
+          [
+            512,
+            512
+          ]
+        ]
+      },
+      "status": "review",
+      "texture_sha256": "015fcc1664be7576f468a98bc4f5f329ef8b3c9caef0d85b2a4dc0ca69516863",
+      "license_sha256": "4ad322da212c36c1edbf74fb6440d0e095da18daae3c3439ca36c716027adb47"
+    },
+    {
+      "id": "V41-KENNEY-HOLIDAY-KIT-CABIN-WALL-ROOF-CENTER",
+      "kit": "holiday-kit",
+      "source": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/holiday-kit/Models/GLB%20format/cabin-wall-roof-center.glb",
+      "creator": "Kenney",
+      "license": "CC0-1.0",
+      "sha256": "89a6f35780c57da3bad32c0d7f2fc2f32f0e1d3861e1f7b6d7de410c82ae184c",
+      "bytes": 8116,
+      "validation": {
+        "solid_only": false,
+        "material_details": [
+          {
+            "pbrMetallicRoughness": {
+              "baseColorTexture": {
+                "index": 0,
+                "extensions": {
+                  "KHR_texture_transform": {
+                    "texCoord": 0
+                  }
+                }
+              },
+              "metallicFactor": 0.0
+            },
+            "doubleSided": true,
+            "name": "colormap"
+          }
+        ],
+        "vertices": 126,
+        "faces": 80,
+        "edges": 183,
+        "small_faces": 7,
+        "uv": true,
+        "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+        "solid_primitives": 0,
+        "materials": 1,
+        "images": [
+          [
+            512,
+            512
+          ]
+        ],
+        "bounds": [
+          1.0,
+          0.3,
+          1.0
+        ],
+        "armatures": 0,
+        "actions": 0,
+        "geometry": "1569e908ec5d999a4f24374b7ba9fe2dd17d82d9dc26fd304ea863cbfb16e3c1",
+        "blender": "4.3.2",
+        "textures": [
+          [
+            512,
+            512
+          ]
+        ]
+      },
+      "status": "review",
+      "texture_sha256": "015fcc1664be7576f468a98bc4f5f329ef8b3c9caef0d85b2a4dc0ca69516863",
+      "license_sha256": "4ad322da212c36c1edbf74fb6440d0e095da18daae3c3439ca36c716027adb47"
+    },
+    {
+      "id": "V41-KENNEY-HOLIDAY-KIT-CABIN-WALL-ROOF",
+      "kit": "holiday-kit",
+      "source": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/holiday-kit/Models/GLB%20format/cabin-wall-roof.glb",
+      "creator": "Kenney",
+      "license": "CC0-1.0",
+      "sha256": "a4207827898e393a80858303bc4f712ac5aa900c135e421b4dab2b5d16145648",
+      "bytes": 8344,
+      "validation": {
+        "solid_only": false,
+        "material_details": [
+          {
+            "pbrMetallicRoughness": {
+              "baseColorTexture": {
+                "index": 0,
+                "extensions": {
+                  "KHR_texture_transform": {
+                    "texCoord": 0
+                  }
+                }
+              },
+              "metallicFactor": 0.0
+            },
+            "doubleSided": true,
+            "name": "colormap"
+          }
+        ],
+        "vertices": 132,
+        "faces": 84,
+        "edges": 192,
+        "small_faces": 6,
+        "uv": true,
+        "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+        "solid_primitives": 0,
+        "materials": 1,
+        "images": [
+          [
+            512,
+            512
+          ]
+        ],
+        "bounds": [
+          1.0,
+          0.3,
+          1.0
+        ],
+        "armatures": 0,
+        "actions": 0,
+        "geometry": "b5a546f41b95aa2bb8b6286dff9f892043f315cbd74ea2421eea4ad31a3f3dcf",
+        "blender": "4.3.2",
+        "textures": [
+          [
+            512,
+            512
+          ]
+        ]
+      },
+      "status": "review",
+      "texture_sha256": "015fcc1664be7576f468a98bc4f5f329ef8b3c9caef0d85b2a4dc0ca69516863",
+      "license_sha256": "4ad322da212c36c1edbf74fb6440d0e095da18daae3c3439ca36c716027adb47"
+    },
+    {
+      "id": "V41-KENNEY-HOLIDAY-KIT-CABIN-WALL-WREATH",
+      "kit": "holiday-kit",
+      "source": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/holiday-kit/Models/GLB%20format/cabin-wall-wreath.glb",
+      "creator": "Kenney",
+      "license": "CC0-1.0",
+      "sha256": "ca83e1d7b9fd3ccb7c66830c78c42da5d4bc44bbb9cd268b1bcee823e9d42cb6",
+      "bytes": 36420,
+      "validation": {
+        "solid_only": false,
+        "material_details": [
+          {
+            "pbrMetallicRoughness": {
+              "baseColorTexture": {
+                "index": 0,
+                "extensions": {
+                  "KHR_texture_transform": {
+                    "texCoord": 0
+                  }
+                }
+              },
+              "metallicFactor": 0.0
+            },
+            "doubleSided": true,
+            "name": "colormap"
+          }
+        ],
+        "vertices": 676,
+        "faces": 372,
+        "edges": 896,
+        "small_faces": 7,
+        "uv": true,
+        "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+        "solid_primitives": 0,
+        "materials": 1,
+        "images": [
+          [
+            512,
+            512
+          ]
+        ],
+        "bounds": [
+          1.0,
+          0.41043,
+          1.0
+        ],
+        "armatures": 0,
+        "actions": 0,
+        "geometry": "ea08c627861bd912bd37355816938224ae58a5d67b5bf4c899ae8b11a35dc7ae",
+        "blender": "4.3.2",
+        "textures": [
+          [
+            512,
+            512
+          ]
+        ]
+      },
+      "status": "review",
+      "texture_sha256": "015fcc1664be7576f468a98bc4f5f329ef8b3c9caef0d85b2a4dc0ca69516863",
+      "license_sha256": "4ad322da212c36c1edbf74fb6440d0e095da18daae3c3439ca36c716027adb47"
+    },
+    {
+      "id": "V41-KENNEY-HOLIDAY-KIT-CABIN-WALL",
+      "kit": "holiday-kit",
+      "source": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/holiday-kit/Models/GLB%20format/cabin-wall.glb",
+      "creator": "Kenney",
+      "license": "CC0-1.0",
+      "sha256": "945e2f605209933626e7379c62e7bff1777866646255a09e0e9b96fa98b774ce",
+      "bytes": 8300,
+      "validation": {
+        "solid_only": false,
+        "material_details": [
+          {
+            "pbrMetallicRoughness": {
+              "baseColorTexture": {
+                "index": 0,
+                "extensions": {
+                  "KHR_texture_transform": {
+                    "texCoord": 0
+                  }
+                }
+              },
+              "metallicFactor": 0.0
+            },
+            "doubleSided": true,
+            "name": "colormap"
+          }
+        ],
+        "vertices": 132,
+        "faces": 84,
+        "edges": 192,
+        "small_faces": 7,
+        "uv": true,
+        "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+        "solid_primitives": 0,
+        "materials": 1,
+        "images": [
+          [
+            512,
+            512
+          ]
+        ],
+        "bounds": [
+          1.0,
+          0.3,
+          1.0
+        ],
+        "armatures": 0,
+        "actions": 0,
+        "geometry": "d6b01dcf8e3d2c0e11359433646bcb8727b84a9b60bf04bdac23642f9c6ecbb4",
+        "blender": "4.3.2",
+        "textures": [
+          [
+            512,
+            512
+          ]
+        ]
+      },
+      "status": "review",
+      "texture_sha256": "015fcc1664be7576f468a98bc4f5f329ef8b3c9caef0d85b2a4dc0ca69516863",
+      "license_sha256": "4ad322da212c36c1edbf74fb6440d0e095da18daae3c3439ca36c716027adb47"
+    },
+    {
+      "id": "V41-KENNEY-HOLIDAY-KIT-CABIN-WINDOW-A",
+      "kit": "holiday-kit",
+      "source": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/holiday-kit/Models/GLB%20format/cabin-window-a.glb",
+      "creator": "Kenney",
+      "license": "CC0-1.0",
+      "sha256": "70feaa3b92ecade532f93af5afc695d43be2d51b2399651b2e18b4a050cd4cb4",
+      "bytes": 21872,
+      "validation": {
+        "solid_only": false,
+        "material_details": [
+          {
+            "pbrMetallicRoughness": {
+              "baseColorTexture": {
+                "index": 0,
+                "extensions": {
+                  "KHR_texture_transform": {
+                    "texCoord": 0
+                  }
+                }
+              },
+              "metallicFactor": 0.0
+            },
+            "doubleSided": true,
+            "name": "colormap"
+          }
+        ],
+        "vertices": 388,
+        "faces": 248,
+        "edges": 566,
+        "small_faces": 17,
+        "uv": true,
+        "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+        "solid_primitives": 0,
+        "materials": 1,
+        "images": [
+          [
+            512,
+            512
+          ]
+        ],
+        "bounds": [
+          1.0,
+          0.54489,
+          1.0
+        ],
+        "armatures": 0,
+        "actions": 0,
+        "geometry": "5419f49533ec61e31825cc5beb2e6036bcc7de44c763b1e0b1760070cbbc7c3e",
+        "blender": "4.3.2",
+        "textures": [
+          [
+            512,
+            512
+          ]
+        ]
+      },
+      "status": "review",
+      "texture_sha256": "015fcc1664be7576f468a98bc4f5f329ef8b3c9caef0d85b2a4dc0ca69516863",
+      "license_sha256": "4ad322da212c36c1edbf74fb6440d0e095da18daae3c3439ca36c716027adb47"
+    },
+    {
+      "id": "V41-KENNEY-HOLIDAY-KIT-CABIN-WINDOW-B",
+      "kit": "holiday-kit",
+      "source": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/holiday-kit/Models/GLB%20format/cabin-window-b.glb",
+      "creator": "Kenney",
+      "license": "CC0-1.0",
+      "sha256": "9128031e00de4a701ea4353621ecccfaec4f22e3df806fe04b9b345ace90099c",
+      "bytes": 19784,
+      "validation": {
+        "solid_only": false,
+        "material_details": [
+          {
+            "pbrMetallicRoughness": {
+              "baseColorTexture": {
+                "index": 0,
+                "extensions": {
+                  "KHR_texture_transform": {
+                    "texCoord": 0
+                  }
+                }
+              },
+              "metallicFactor": 0.0
+            },
+            "doubleSided": true,
+            "name": "colormap"
+          }
+        ],
+        "vertices": 348,
+        "faces": 220,
+        "edges": 504,
+        "small_faces": 16,
+        "uv": true,
+        "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+        "solid_primitives": 0,
+        "materials": 1,
+        "images": [
+          [
+            512,
+            512
+          ]
+        ],
+        "bounds": [
+          1.0,
+          0.54489,
+          1.0
+        ],
+        "armatures": 0,
+        "actions": 0,
+        "geometry": "6ce900e21adf06dcde1b239f151fb7031573eb685c178fd5a0d4e48899bd837f",
+        "blender": "4.3.2",
+        "textures": [
+          [
+            512,
+            512
+          ]
+        ]
+      },
+      "status": "review",
+      "texture_sha256": "015fcc1664be7576f468a98bc4f5f329ef8b3c9caef0d85b2a4dc0ca69516863",
+      "license_sha256": "4ad322da212c36c1edbf74fb6440d0e095da18daae3c3439ca36c716027adb47"
+    },
+    {
+      "id": "V41-KENNEY-HOLIDAY-KIT-CABIN-WINDOW-C",
+      "kit": "holiday-kit",
+      "source": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/holiday-kit/Models/GLB%20format/cabin-window-c.glb",
+      "creator": "Kenney",
+      "license": "CC0-1.0",
+      "sha256": "ecfeea6fd9e6e3c4e0151bfa27b75dc39e4fbd818a3151e8804a208e5cdacbec",
+      "bytes": 26024,
+      "validation": {
+        "solid_only": false,
+        "material_details": [
+          {
+            "pbrMetallicRoughness": {
+              "baseColorTexture": {
+                "index": 0,
+                "extensions": {
+                  "KHR_texture_transform": {
+                    "texCoord": 0
+                  }
+                }
+              },
+              "metallicFactor": 0.0
+            },
+            "doubleSided": true,
+            "name": "colormap"
+          }
+        ],
+        "vertices": 468,
+        "faces": 300,
+        "edges": 684,
+        "small_faces": 16,
+        "uv": true,
+        "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+        "solid_primitives": 0,
+        "materials": 1,
+        "images": [
+          [
+            512,
+            512
+          ]
+        ],
+        "bounds": [
+          1.0,
+          0.54489,
+          1.0
+        ],
+        "armatures": 0,
+        "actions": 0,
+        "geometry": "92ddac390a1ebb36089d359837e0a9ffe9193015b74951dd0f33ad5a997dadf0",
+        "blender": "4.3.2",
+        "textures": [
+          [
+            512,
+            512
+          ]
+        ]
+      },
+      "status": "review",
+      "texture_sha256": "015fcc1664be7576f468a98bc4f5f329ef8b3c9caef0d85b2a4dc0ca69516863",
+      "license_sha256": "4ad322da212c36c1edbf74fb6440d0e095da18daae3c3439ca36c716027adb47"
+    },
+    {
+      "id": "V41-KENNEY-HOLIDAY-KIT-CABIN-WINDOW-LARGE",
+      "kit": "holiday-kit",
+      "source": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/holiday-kit/Models/GLB%20format/cabin-window-large.glb",
+      "creator": "Kenney",
+      "license": "CC0-1.0",
+      "sha256": "0678ee0347c3553a7afb2cacb5cf905659bd16c8b68d7c3dbaa29c1cd2c9b517",
+      "bytes": 18168,
+      "validation": {
+        "solid_only": false,
+        "material_details": [
+          {
+            "pbrMetallicRoughness": {
+              "baseColorTexture": {
+                "index": 0,
+                "extensions": {
+                  "KHR_texture_transform": {
+                    "texCoord": 0
+                  }
+                }
+              },
+              "metallicFactor": 0.0
+            },
+            "doubleSided": true,
+            "name": "colormap"
+          }
+        ],
+        "vertices": 318,
+        "faces": 194,
+        "edges": 450,
+        "small_faces": 7,
+        "uv": true,
+        "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+        "solid_primitives": 0,
+        "materials": 1,
+        "images": [
+          [
+            512,
+            512
+          ]
+        ],
+        "bounds": [
+          1.0,
+          0.7,
+          1.0
+        ],
+        "armatures": 0,
+        "actions": 0,
+        "geometry": "f87d98225e7babe14de2ad67d0d1eaf689666681a35610462491275dd60a631c",
+        "blender": "4.3.2",
+        "textures": [
+          [
+            512,
+            512
+          ]
+        ]
+      },
+      "status": "review",
+      "texture_sha256": "015fcc1664be7576f468a98bc4f5f329ef8b3c9caef0d85b2a4dc0ca69516863",
+      "license_sha256": "4ad322da212c36c1edbf74fb6440d0e095da18daae3c3439ca36c716027adb47"
+    },
+    {
+      "id": "V41-KENNEY-HOLIDAY-KIT-FLOOR-STONE",
+      "kit": "holiday-kit",
+      "source": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/holiday-kit/Models/GLB%20format/floor-stone.glb",
+      "creator": "Kenney",
+      "license": "CC0-1.0",
+      "sha256": "ea4cb3ff2999afc8eb1f5f35f3e6816b08ed7dc19d89a2495f03f1ffe7464ff7",
+      "bytes": 6240,
+      "validation": {
+        "solid_only": false,
+        "material_details": [
+          {
+            "pbrMetallicRoughness": {
+              "baseColorTexture": {
+                "index": 0,
+                "extensions": {
+                  "KHR_texture_transform": {
+                    "texCoord": 0
+                  }
+                }
+              },
+              "metallicFactor": 0.0
+            },
+            "doubleSided": true,
+            "name": "colormap"
+          }
+        ],
+        "vertices": 89,
+        "faces": 48,
+        "edges": 116,
+        "small_faces": 0,
+        "uv": true,
+        "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+        "solid_primitives": 0,
+        "materials": 1,
+        "images": [
+          [
+            512,
+            512
+          ]
+        ],
+        "bounds": [
+          1.0,
+          1.0,
+          0.075
+        ],
+        "armatures": 0,
+        "actions": 0,
+        "geometry": "f08dab337bd19175933dd0f52c1b68dc697b93c2e64d4b1a5725528f5a85acbf",
+        "blender": "4.3.2",
+        "textures": [
+          [
+            512,
+            512
+          ]
+        ]
+      },
+      "status": "validated component",
+      "texture_sha256": "015fcc1664be7576f468a98bc4f5f329ef8b3c9caef0d85b2a4dc0ca69516863",
+      "license_sha256": "4ad322da212c36c1edbf74fb6440d0e095da18daae3c3439ca36c716027adb47"
+    },
+    {
+      "id": "V41-KENNEY-HOLIDAY-KIT-FLOOR-WOOD",
+      "kit": "holiday-kit",
+      "source": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/holiday-kit/Models/GLB%20format/floor-wood.glb",
+      "creator": "Kenney",
+      "license": "CC0-1.0",
+      "sha256": "937335f237c65a015cca8dcffb19e61ffb9bed0daaf90c46fcf6b0d666f8cb7c",
+      "bytes": 10656,
+      "validation": {
+        "solid_only": false,
+        "material_details": [
+          {
+            "pbrMetallicRoughness": {
+              "baseColorTexture": {
+                "index": 0,
+                "extensions": {
+                  "KHR_texture_transform": {
+                    "texCoord": 0
+                  }
+                }
+              },
+              "metallicFactor": 0.0
+            },
+            "doubleSided": true,
+            "name": "colormap"
+          }
+        ],
+        "vertices": 180,
+        "faces": 112,
+        "edges": 258,
+        "small_faces": 0,
+        "uv": true,
+        "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+        "solid_primitives": 0,
+        "materials": 1,
+        "images": [
+          [
+            512,
+            512
+          ]
+        ],
+        "bounds": [
+          1.0,
+          1.0,
+          0.075
+        ],
+        "armatures": 0,
+        "actions": 0,
+        "geometry": "7e2997642eb58743e4df486d26194f3e7517e352becef335a4bb45eee9708aa2",
+        "blender": "4.3.2",
+        "textures": [
+          [
+            512,
+            512
+          ]
+        ]
+      },
+      "status": "validated component",
+      "texture_sha256": "015fcc1664be7576f468a98bc4f5f329ef8b3c9caef0d85b2a4dc0ca69516863",
+      "license_sha256": "4ad322da212c36c1edbf74fb6440d0e095da18daae3c3439ca36c716027adb47"
+    },
+    {
+      "id": "V41-KENNEY-MODULAR-DUNGEON-KIT-CORRIDOR-CORNER",
+      "kit": "modular-dungeon-kit",
+      "source": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/modular-dungeon-kit/Models/GLB%20format/corridor-corner.glb",
+      "creator": "Kenney",
+      "license": "CC0-1.0",
+      "sha256": "9c8efc6da00f45f1bb9986e596bea9bec5433d776bfd440e315f1f14570edfe8",
+      "bytes": 80616,
+      "validation": {
+        "solid_only": false,
+        "material_details": [
+          {
+            "pbrMetallicRoughness": {
+              "baseColorTexture": {
+                "index": 0,
+                "extensions": {
+                  "KHR_texture_transform": {
+                    "texCoord": 0
+                  }
+                }
+              },
+              "metallicFactor": 0.0
+            },
+            "doubleSided": true,
+            "name": "colormap"
+          }
+        ],
+        "vertices": 1534,
+        "faces": 858,
+        "edges": 2054,
+        "small_faces": 0,
+        "uv": true,
+        "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+        "solid_primitives": 0,
+        "materials": 1,
+        "images": [
+          [
+            512,
+            512
+          ]
+        ],
+        "bounds": [
+          4.0,
+          4.0,
+          4.23329
+        ],
+        "armatures": 0,
+        "actions": 0,
+        "geometry": "e838ffb2aa8419b2d7f8a8f5c6721a58b6594eb6f98d9b35d3ed5396107ec3f1",
+        "blender": "4.3.2",
+        "textures": [
+          [
+            512,
+            512
+          ]
+        ]
+      },
+      "status": "validated component",
+      "texture_sha256": "fc9e729b10296cccc9466ecbb4dac7ea0575e2a0798a72ed94d41b0b8a73d824",
+      "license_sha256": "f519ea11fac2482ae718d2d93d5653298e1080bad20f1427dea9cf481138f1be"
+    },
+    {
+      "id": "V41-KENNEY-MODULAR-DUNGEON-KIT-CORRIDOR-END",
+      "kit": "modular-dungeon-kit",
+      "source": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/modular-dungeon-kit/Models/GLB%20format/corridor-end.glb",
+      "creator": "Kenney",
+      "license": "CC0-1.0",
+      "sha256": "aa0cc13ebf45c7d3af0c072f53bf74c9fc1d8b4eec949484bc7ce551615bff66",
+      "bytes": 126740,
+      "validation": {
+        "solid_only": false,
+        "material_details": [
+          {
+            "pbrMetallicRoughness": {
+              "baseColorTexture": {
+                "index": 0,
+                "extensions": {
+                  "KHR_texture_transform": {
+                    "texCoord": 0
+                  }
+                }
+              },
+              "metallicFactor": 0.0
+            },
+            "doubleSided": true,
+            "name": "colormap"
+          }
+        ],
+        "vertices": 2432,
+        "faces": 1348,
+        "edges": 3238,
+        "small_faces": 0,
+        "uv": true,
+        "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+        "solid_primitives": 0,
+        "materials": 1,
+        "images": [
+          [
+            512,
+            512
+          ]
+        ],
+        "bounds": [
+          4.0,
+          4.0,
+          4.15
+        ],
+        "armatures": 0,
+        "actions": 0,
+        "geometry": "df856dc6333e49e63a95e8c1d186a68045bfba9e5a1fe43dbfeb7524af5d62d1",
+        "blender": "4.3.2",
+        "textures": [
+          [
+            512,
+            512
+          ]
+        ]
+      },
+      "status": "validated component",
+      "texture_sha256": "fc9e729b10296cccc9466ecbb4dac7ea0575e2a0798a72ed94d41b0b8a73d824",
+      "license_sha256": "f519ea11fac2482ae718d2d93d5653298e1080bad20f1427dea9cf481138f1be"
+    },
+    {
+      "id": "V41-KENNEY-MODULAR-DUNGEON-KIT-CORRIDOR-INTERSECTION",
+      "kit": "modular-dungeon-kit",
+      "source": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/modular-dungeon-kit/Models/GLB%20format/corridor-intersection.glb",
+      "creator": "Kenney",
+      "license": "CC0-1.0",
+      "sha256": "8391b37a520da2e81ba00f9992f74eb338d4b93263ef180b895508b7096edce8",
+      "bytes": 35028,
+      "validation": {
+        "solid_only": false,
+        "material_details": [
+          {
+            "pbrMetallicRoughness": {
+              "baseColorTexture": {
+                "index": 0,
+                "extensions": {
+                  "KHR_texture_transform": {
+                    "texCoord": 0
+                  }
+                }
+              },
+              "metallicFactor": 0.0
+            },
+            "doubleSided": true,
+            "name": "colormap"
+          }
+        ],
+        "vertices": 648,
+        "faces": 340,
+        "edges": 834,
+        "small_faces": 0,
+        "uv": true,
+        "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+        "solid_primitives": 0,
+        "materials": 1,
+        "images": [
+          [
+            512,
+            512
+          ]
+        ],
+        "bounds": [
+          4.0,
+          4.0,
+          4.05
+        ],
+        "armatures": 0,
+        "actions": 0,
+        "geometry": "15685a7cf5cd294834eef6d6bca9142396c5a637be7254cee0bcf328ea506f9b",
+        "blender": "4.3.2",
+        "textures": [
+          [
+            512,
+            512
+          ]
+        ]
+      },
+      "status": "validated component",
+      "texture_sha256": "fc9e729b10296cccc9466ecbb4dac7ea0575e2a0798a72ed94d41b0b8a73d824",
+      "license_sha256": "f519ea11fac2482ae718d2d93d5653298e1080bad20f1427dea9cf481138f1be"
+    },
+    {
+      "id": "V41-KENNEY-MODULAR-DUNGEON-KIT-CORRIDOR-JUNCTION",
+      "kit": "modular-dungeon-kit",
+      "source": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/modular-dungeon-kit/Models/GLB%20format/corridor-junction.glb",
+      "creator": "Kenney",
+      "license": "CC0-1.0",
+      "sha256": "024813c67150354bae6fa9dceb618eae00c918461d38a3e8f2e5d5241df600e7",
+      "bytes": 60144,
+      "validation": {
+        "solid_only": false,
+        "material_details": [
+          {
+            "pbrMetallicRoughness": {
+              "baseColorTexture": {
+                "index": 0,
+                "extensions": {
+                  "KHR_texture_transform": {
+                    "texCoord": 0
+                  }
+                }
+              },
+              "metallicFactor": 0.0
+            },
+            "doubleSided": true,
+            "name": "colormap"
+          }
+        ],
+        "vertices": 1136,
+        "faces": 620,
+        "edges": 1498,
+        "small_faces": 0,
+        "uv": true,
+        "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+        "solid_primitives": 0,
+        "materials": 1,
+        "images": [
+          [
+            512,
+            512
+          ]
+        ],
+        "bounds": [
+          4.00577,
+          4.0,
+          4.15
+        ],
+        "armatures": 0,
+        "actions": 0,
+        "geometry": "5d84b6f7f35a24d10a473b9dae08702b1645412fdde10981a2c6f53124e29264",
+        "blender": "4.3.2",
+        "textures": [
+          [
+            512,
+            512
+          ]
+        ]
+      },
+      "status": "validated component",
+      "texture_sha256": "fc9e729b10296cccc9466ecbb4dac7ea0575e2a0798a72ed94d41b0b8a73d824",
+      "license_sha256": "f519ea11fac2482ae718d2d93d5653298e1080bad20f1427dea9cf481138f1be"
+    },
+    {
+      "id": "V41-KENNEY-MODULAR-DUNGEON-KIT-CORRIDOR-TRANSITION",
+      "kit": "modular-dungeon-kit",
+      "source": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/modular-dungeon-kit/Models/GLB%20format/corridor-transition.glb",
+      "creator": "Kenney",
+      "license": "CC0-1.0",
+      "sha256": "b8628cee5af8ea7ea89024ee5e0eb30c91b217680daed8188e0cb7babb27ab8f",
+      "bytes": 236320,
+      "validation": {
+        "solid_only": false,
+        "material_details": [
+          {
+            "pbrMetallicRoughness": {
+              "baseColorTexture": {
+                "index": 0,
+                "extensions": {
+                  "KHR_texture_transform": {
+                    "texCoord": 0
+                  }
+                }
+              },
+              "metallicFactor": 0.0
+            },
+            "doubleSided": true,
+            "name": "colormap"
+          }
+        ],
+        "vertices": 4568,
+        "faces": 2524,
+        "edges": 6070,
+        "small_faces": 0,
+        "uv": true,
+        "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+        "solid_primitives": 0,
+        "materials": 1,
+        "images": [
+          [
+            512,
+            512
+          ]
+        ],
+        "bounds": [
+          8.0,
+          8.0,
+          4.15
+        ],
+        "armatures": 0,
+        "actions": 0,
+        "geometry": "6632de88a36cab6d665eeac497ae74c88e8f27ade8642f6558816b11fde5b674",
+        "blender": "4.3.2",
+        "textures": [
+          [
+            512,
+            512
+          ]
+        ]
+      },
+      "status": "validated component",
+      "texture_sha256": "fc9e729b10296cccc9466ecbb4dac7ea0575e2a0798a72ed94d41b0b8a73d824",
+      "license_sha256": "f519ea11fac2482ae718d2d93d5653298e1080bad20f1427dea9cf481138f1be"
+    },
+    {
+      "id": "V41-KENNEY-MODULAR-DUNGEON-KIT-CORRIDOR-WIDE-CORNER",
+      "kit": "modular-dungeon-kit",
+      "source": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/modular-dungeon-kit/Models/GLB%20format/corridor-wide-corner.glb",
+      "creator": "Kenney",
+      "license": "CC0-1.0",
+      "sha256": "c1613a016eb107379c51c75ae7ced7e5244b27d7904910981584ce73f78a6db1",
+      "bytes": 164848,
+      "validation": {
+        "solid_only": false,
+        "material_details": [
+          {
+            "pbrMetallicRoughness": {
+              "baseColorTexture": {
+                "index": 0,
+                "extensions": {
+                  "KHR_texture_transform": {
+                    "texCoord": 0
+                  }
+                }
+              },
+              "metallicFactor": 0.0
+            },
+            "doubleSided": true,
+            "name": "colormap"
+          }
+        ],
+        "vertices": 3174,
+        "faces": 1766,
+        "edges": 4236,
+        "small_faces": 0,
+        "uv": true,
+        "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+        "solid_primitives": 0,
+        "materials": 1,
+        "images": [
+          [
+            512,
+            512
+          ]
+        ],
+        "bounds": [
+          8.0,
+          8.0,
+          4.23329
+        ],
+        "armatures": 0,
+        "actions": 0,
+        "geometry": "52fcf57f33a09b4d8219e118ea04e1000f7acfc50696599323219b40088ad542",
+        "blender": "4.3.2",
+        "textures": [
+          [
+            512,
+            512
+          ]
+        ]
+      },
+      "status": "validated component",
+      "texture_sha256": "fc9e729b10296cccc9466ecbb4dac7ea0575e2a0798a72ed94d41b0b8a73d824",
+      "license_sha256": "f519ea11fac2482ae718d2d93d5653298e1080bad20f1427dea9cf481138f1be"
+    },
+    {
+      "id": "V41-KENNEY-MODULAR-DUNGEON-KIT-CORRIDOR-WIDE-END",
+      "kit": "modular-dungeon-kit",
+      "source": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/modular-dungeon-kit/Models/GLB%20format/corridor-wide-end.glb",
+      "creator": "Kenney",
+      "license": "CC0-1.0",
+      "sha256": "ecaef7f049d790a14da8ec6169afd9f81e12e5c9f3629429e07790a998cc197c",
+      "bytes": 327232,
+      "validation": {
+        "solid_only": false,
+        "material_details": [
+          {
+            "pbrMetallicRoughness": {
+              "baseColorTexture": {
+                "index": 0,
+                "extensions": {
+                  "KHR_texture_transform": {
+                    "texCoord": 0
+                  }
+                }
+              },
+              "metallicFactor": 0.0
+            },
+            "doubleSided": true,
+            "name": "colormap"
+          }
+        ],
+        "vertices": 6338,
+        "faces": 3514,
+        "edges": 8440,
+        "small_faces": 0,
+        "uv": true,
+        "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+        "solid_primitives": 0,
+        "materials": 1,
+        "images": [
+          [
+            512,
+            512
+          ]
+        ],
+        "bounds": [
+          8.0,
+          8.0,
+          4.23329
+        ],
+        "armatures": 0,
+        "actions": 0,
+        "geometry": "19f75aeff9f990739fbdc2f91e2ffadaf0f896e93408d90413e76da524bfcf50",
+        "blender": "4.3.2",
+        "textures": [
+          [
+            512,
+            512
+          ]
+        ]
+      },
+      "status": "validated component",
+      "texture_sha256": "fc9e729b10296cccc9466ecbb4dac7ea0575e2a0798a72ed94d41b0b8a73d824",
+      "license_sha256": "f519ea11fac2482ae718d2d93d5653298e1080bad20f1427dea9cf481138f1be"
+    },
+    {
+      "id": "V41-KENNEY-MODULAR-DUNGEON-KIT-CORRIDOR-WIDE-INTERSECTION",
+      "kit": "modular-dungeon-kit",
+      "source": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/modular-dungeon-kit/Models/GLB%20format/corridor-wide-intersection.glb",
+      "creator": "Kenney",
+      "license": "CC0-1.0",
+      "sha256": "258d31b3658fb3015b50be9169259e3c1f4ee4fa0d8b68ed937e8bc7664a461a",
+      "bytes": 36236,
+      "validation": {
+        "solid_only": false,
+        "material_details": [
+          {
+            "pbrMetallicRoughness": {
+              "baseColorTexture": {
+                "index": 0,
+                "extensions": {
+                  "KHR_texture_transform": {
+                    "texCoord": 0
+                  }
+                }
+              },
+              "metallicFactor": 0.0
+            },
+            "doubleSided": true,
+            "name": "colormap"
+          }
+        ],
+        "vertices": 672,
+        "faces": 352,
+        "edges": 864,
+        "small_faces": 0,
+        "uv": true,
+        "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+        "solid_primitives": 0,
+        "materials": 1,
+        "images": [
+          [
+            512,
+            512
+          ]
+        ],
+        "bounds": [
+          8.0,
+          8.0,
+          4.05
+        ],
+        "armatures": 0,
+        "actions": 0,
+        "geometry": "e5e82500700552b5a309bda72aea40c99a4f4f25926eba197d8ee8799ca05a3b",
+        "blender": "4.3.2",
+        "textures": [
+          [
+            512,
+            512
+          ]
+        ]
+      },
+      "status": "validated component",
+      "texture_sha256": "fc9e729b10296cccc9466ecbb4dac7ea0575e2a0798a72ed94d41b0b8a73d824",
+      "license_sha256": "f519ea11fac2482ae718d2d93d5653298e1080bad20f1427dea9cf481138f1be"
+    },
+    {
+      "id": "V41-KENNEY-MODULAR-DUNGEON-KIT-CORRIDOR-WIDE-JUNCTION",
+      "kit": "modular-dungeon-kit",
+      "source": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/modular-dungeon-kit/Models/GLB%20format/corridor-wide-junction.glb",
+      "creator": "Kenney",
+      "license": "CC0-1.0",
+      "sha256": "a1653befb7ae2fe7c99fdb9ec600930be04c0c5e1fd8c0d112ddaf3c9c4aa6f9",
+      "bytes": 127796,
+      "validation": {
+        "solid_only": false,
+        "material_details": [
+          {
+            "pbrMetallicRoughness": {
+              "baseColorTexture": {
+                "index": 0,
+                "extensions": {
+                  "KHR_texture_transform": {
+                    "texCoord": 0
+                  }
+                }
+              },
+              "metallicFactor": 0.0
+            },
+            "doubleSided": true,
+            "name": "colormap"
+          }
+        ],
+        "vertices": 2454,
+        "faces": 1350,
+        "edges": 3252,
+        "small_faces": 0,
+        "uv": true,
+        "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+        "solid_primitives": 0,
+        "materials": 1,
+        "images": [
+          [
+            512,
+            512
+          ]
+        ],
+        "bounds": [
+          8.0,
+          8.0,
+          4.23329
+        ],
+        "armatures": 0,
+        "actions": 0,
+        "geometry": "c1df797c3ffe269d14c058b68e01d2053dfa886ad766df7257c5e64f9d9ddefd",
+        "blender": "4.3.2",
+        "textures": [
+          [
+            512,
+            512
+          ]
+        ]
+      },
+      "status": "validated component",
+      "texture_sha256": "fc9e729b10296cccc9466ecbb4dac7ea0575e2a0798a72ed94d41b0b8a73d824",
+      "license_sha256": "f519ea11fac2482ae718d2d93d5653298e1080bad20f1427dea9cf481138f1be"
+    },
+    {
+      "id": "V41-KENNEY-MODULAR-DUNGEON-KIT-CORRIDOR-WIDE",
+      "kit": "modular-dungeon-kit",
+      "source": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/modular-dungeon-kit/Models/GLB%20format/corridor-wide.glb",
+      "creator": "Kenney",
+      "license": "CC0-1.0",
+      "sha256": "0a24c93238ebd1178c522e5effc7f0bfc1963133f2d50635a84c2465d5dd0f43",
+      "bytes": 219188,
+      "validation": {
+        "solid_only": false,
+        "material_details": [
+          {
+            "pbrMetallicRoughness": {
+              "baseColorTexture": {
+                "index": 0,
+                "extensions": {
+                  "KHR_texture_transform": {
+                    "texCoord": 0
+                  }
+                }
+              },
+              "metallicFactor": 0.0
+            },
+            "doubleSided": true,
+            "name": "colormap"
+          }
+        ],
+        "vertices": 4236,
+        "faces": 2348,
+        "edges": 5640,
+        "small_faces": 0,
+        "uv": true,
+        "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+        "solid_primitives": 0,
+        "materials": 1,
+        "images": [
+          [
+            512,
+            512
+          ]
+        ],
+        "bounds": [
+          8.0,
+          8.0,
+          4.23329
+        ],
+        "armatures": 0,
+        "actions": 0,
+        "geometry": "4990eae4ab53e57f199c6b2d1d36a1d6e474b6adeabaa01048440d69317811c6",
+        "blender": "4.3.2",
+        "textures": [
+          [
+            512,
+            512
+          ]
+        ]
+      },
+      "status": "validated component",
+      "texture_sha256": "fc9e729b10296cccc9466ecbb4dac7ea0575e2a0798a72ed94d41b0b8a73d824",
+      "license_sha256": "f519ea11fac2482ae718d2d93d5653298e1080bad20f1427dea9cf481138f1be"
+    },
+    {
+      "id": "V41-KENNEY-MODULAR-DUNGEON-KIT-CORRIDOR",
+      "kit": "modular-dungeon-kit",
+      "source": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/modular-dungeon-kit/Models/GLB%20format/corridor.glb",
+      "creator": "Kenney",
+      "license": "CC0-1.0",
+      "sha256": "e70f61e46cdfcea4b52e722abdbbdc5cf727461660ccd8556ad4b7a39a5997d5",
+      "bytes": 85104,
+      "validation": {
+        "solid_only": false,
+        "material_details": [
+          {
+            "pbrMetallicRoughness": {
+              "baseColorTexture": {
+                "index": 0,
+                "extensions": {
+                  "KHR_texture_transform": {
+                    "texCoord": 0
+                  }
+                }
+              },
+              "metallicFactor": 0.0
+            },
+            "doubleSided": true,
+            "name": "colormap"
+          }
+        ],
+        "vertices": 1624,
+        "faces": 900,
+        "edges": 2162,
+        "small_faces": 0,
+        "uv": true,
+        "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+        "solid_primitives": 0,
+        "materials": 1,
+        "images": [
+          [
+            512,
+            512
+          ]
+        ],
+        "bounds": [
+          4.0,
+          4.0,
+          4.15
+        ],
+        "armatures": 0,
+        "actions": 0,
+        "geometry": "3887457b5d08339febfd6b90745b6b20f683cbd3bc4753a8dc5a4d2886a177a3",
+        "blender": "4.3.2",
+        "textures": [
+          [
+            512,
+            512
+          ]
+        ]
+      },
+      "status": "validated component",
+      "texture_sha256": "fc9e729b10296cccc9466ecbb4dac7ea0575e2a0798a72ed94d41b0b8a73d824",
+      "license_sha256": "f519ea11fac2482ae718d2d93d5653298e1080bad20f1427dea9cf481138f1be"
+    },
+    {
+      "id": "V41-KENNEY-MODULAR-DUNGEON-KIT-GATE-DOOR-WINDOW",
+      "kit": "modular-dungeon-kit",
+      "source": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/modular-dungeon-kit/Models/GLB%20format/gate-door-window.glb",
+      "creator": "Kenney",
+      "license": "CC0-1.0",
+      "sha256": "9fca8b1307efae4c4305c646ab61c1532c06ad389e011de604d58a49912642db",
+      "bytes": 95080,
+      "validation": {
+        "solid_only": false,
+        "material_details": [
+          {
+            "pbrMetallicRoughness": {
+              "baseColorTexture": {
+                "index": 0,
+                "extensions": {
+                  "KHR_texture_transform": {
+                    "texCoord": 0
+                  }
+                }
+              },
+              "metallicFactor": 0.0
+            },
+            "doubleSided": true,
+            "name": "colormap"
+          }
+        ],
+        "vertices": 1704,
+        "faces": 1048,
+        "edges": 2424,
+        "small_faces": 0,
+        "uv": true,
+        "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+        "solid_primitives": 0,
+        "materials": 1,
+        "images": [
+          [
+            512,
+            512
+          ]
+        ],
+        "bounds": [
+          4.4,
+          1.88328,
+          4.4
+        ],
+        "armatures": 0,
+        "actions": 3,
+        "geometry": "9479b9085b250689ebd4d92fed087f06ae047d65f3e0a251df88b835e75f0d84",
+        "blender": "4.3.2",
+        "textures": [
+          [
+            512,
+            512
+          ]
+        ]
+      },
+      "status": "review",
+      "texture_sha256": "fc9e729b10296cccc9466ecbb4dac7ea0575e2a0798a72ed94d41b0b8a73d824",
+      "license_sha256": "f519ea11fac2482ae718d2d93d5653298e1080bad20f1427dea9cf481138f1be"
+    },
+    {
+      "id": "V41-KENNEY-MODULAR-DUNGEON-KIT-GATE-DOOR",
+      "kit": "modular-dungeon-kit",
+      "source": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/modular-dungeon-kit/Models/GLB%20format/gate-door.glb",
+      "creator": "Kenney",
+      "license": "CC0-1.0",
+      "sha256": "902ac6617d56143799aa2ca73d1113838cb09a9ebc7cbd7c7eeb785504099fd8",
+      "bytes": 90640,
+      "validation": {
+        "solid_only": false,
+        "material_details": [
+          {
+            "pbrMetallicRoughness": {
+              "baseColorTexture": {
+                "index": 0,
+                "extensions": {
+                  "KHR_texture_transform": {
+                    "texCoord": 0
+                  }
+                }
+              },
+              "metallicFactor": 0.0
+            },
+            "doubleSided": true,
+            "name": "colormap"
+          }
+        ],
+        "vertices": 1620,
+        "faces": 984,
+        "edges": 2286,
+        "small_faces": 0,
+        "uv": true,
+        "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+        "solid_primitives": 0,
+        "materials": 1,
+        "images": [
+          [
+            512,
+            512
+          ]
+        ],
+        "bounds": [
+          4.4,
+          1.88328,
+          4.4
+        ],
+        "armatures": 0,
+        "actions": 3,
+        "geometry": "163d7cf200fd56c013f485817c68eeae850bee15ddfce2fbb2930fdcf360e495",
+        "blender": "4.3.2",
+        "textures": [
+          [
+            512,
+            512
+          ]
+        ]
+      },
+      "status": "review",
+      "texture_sha256": "fc9e729b10296cccc9466ecbb4dac7ea0575e2a0798a72ed94d41b0b8a73d824",
+      "license_sha256": "f519ea11fac2482ae718d2d93d5653298e1080bad20f1427dea9cf481138f1be"
+    },
+    {
+      "id": "V41-KENNEY-MODULAR-DUNGEON-KIT-GATE-METAL-BARS",
+      "kit": "modular-dungeon-kit",
+      "source": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/modular-dungeon-kit/Models/GLB%20format/gate-metal-bars.glb",
+      "creator": "Kenney",
+      "license": "CC0-1.0",
+      "sha256": "e3a2228906e1601c6d4fbb53d615f03541094177a624168e77b1ab0220e081f4",
+      "bytes": 68172,
+      "validation": {
+        "solid_only": false,
+        "material_details": [
+          {
+            "pbrMetallicRoughness": {
+              "baseColorTexture": {
+                "index": 0,
+                "extensions": {
+                  "KHR_texture_transform": {
+                    "texCoord": 0
+                  }
+                }
+              },
+              "metallicFactor": 0.0
+            },
+            "doubleSided": true,
+            "name": "colormap"
+          }
+        ],
+        "vertices": 1264,
+        "faces": 720,
+        "edges": 1712,
+        "small_faces": 0,
+        "uv": true,
+        "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+        "solid_primitives": 0,
+        "materials": 1,
+        "images": [
+          [
+            512,
+            512
+          ]
+        ],
+        "bounds": [
+          4.4,
+          1.4,
+          4.4
+        ],
+        "armatures": 0,
+        "actions": 0,
+        "geometry": "7456d6f253fd518dea850e52a236469db5806008d345fad696bddded9d0d26ac",
+        "blender": "4.3.2",
+        "textures": [
+          [
+            512,
+            512
+          ]
+        ]
+      },
+      "status": "validated component",
+      "texture_sha256": "fc9e729b10296cccc9466ecbb4dac7ea0575e2a0798a72ed94d41b0b8a73d824",
+      "license_sha256": "f519ea11fac2482ae718d2d93d5653298e1080bad20f1427dea9cf481138f1be"
+    },
+    {
+      "id": "V41-KENNEY-MODULAR-DUNGEON-KIT-GATE",
+      "kit": "modular-dungeon-kit",
+      "source": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/modular-dungeon-kit/Models/GLB%20format/gate.glb",
+      "creator": "Kenney",
+      "license": "CC0-1.0",
+      "sha256": "491c9e9980751cf4fee75e3cfc4390075402c0070962ff1d33fe98138ea289c9",
+      "bytes": 53804,
+      "validation": {
+        "solid_only": false,
+        "material_details": [
+          {
+            "pbrMetallicRoughness": {
+              "baseColorTexture": {
+                "index": 0,
+                "extensions": {
+                  "KHR_texture_transform": {
+                    "texCoord": 0
+                  }
+                }
+              },
+              "metallicFactor": 0.0
+            },
+            "doubleSided": true,
+            "name": "colormap"
+          }
+        ],
+        "vertices": 1008,
+        "faces": 592,
+        "edges": 1392,
+        "small_faces": 0,
+        "uv": true,
+        "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+        "solid_primitives": 0,
+        "materials": 1,
+        "images": [
+          [
+            512,
+            512
+          ]
+        ],
+        "bounds": [
+          4.4,
+          1.4,
+          4.4
+        ],
+        "armatures": 0,
+        "actions": 0,
+        "geometry": "f3e7b5ac453b8eb1dc370abe6283ae978892f8a74e8960d0580eb04431f515da",
+        "blender": "4.3.2",
+        "textures": [
+          [
+            512,
+            512
+          ]
+        ]
+      },
+      "status": "validated component",
+      "texture_sha256": "fc9e729b10296cccc9466ecbb4dac7ea0575e2a0798a72ed94d41b0b8a73d824",
+      "license_sha256": "f519ea11fac2482ae718d2d93d5653298e1080bad20f1427dea9cf481138f1be"
+    },
+    {
+      "id": "V41-KENNEY-MODULAR-DUNGEON-KIT-ROOM-CORNER",
+      "kit": "modular-dungeon-kit",
+      "source": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/modular-dungeon-kit/Models/GLB%20format/room-corner.glb",
+      "creator": "Kenney",
+      "license": "CC0-1.0",
+      "sha256": "2141c0636c857a62b040063adbeef9aba86d1271245a2a83f89ed4ca8f942b98",
+      "bytes": 437160,
+      "validation": {
+        "solid_only": false,
+        "material_details": [
+          {
+            "pbrMetallicRoughness": {
+              "baseColorTexture": {
+                "index": 0,
+                "extensions": {
+                  "KHR_texture_transform": {
+                    "texCoord": 0
+                  }
+                }
+              },
+              "metallicFactor": 0.0
+            },
+            "doubleSided": true,
+            "name": "colormap"
+          }
+        ],
+        "vertices": 8478,
+        "faces": 4718,
+        "edges": 11316,
+        "small_faces": 0,
+        "uv": true,
+        "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+        "solid_primitives": 0,
+        "materials": 1,
+        "images": [
+          [
+            512,
+            512
+          ]
+        ],
+        "bounds": [
+          12.0,
+          12.0,
+          4.23329
+        ],
+        "armatures": 0,
+        "actions": 0,
+        "geometry": "cc16f9d498e72589c2fed99e64166c8ad5e975cd912de2b77bdfc75a62354197",
+        "blender": "4.3.2",
+        "textures": [
+          [
+            512,
+            512
+          ]
+        ]
+      },
+      "status": "validated component",
+      "texture_sha256": "fc9e729b10296cccc9466ecbb4dac7ea0575e2a0798a72ed94d41b0b8a73d824",
+      "license_sha256": "f519ea11fac2482ae718d2d93d5653298e1080bad20f1427dea9cf481138f1be"
+    },
+    {
+      "id": "V41-KENNEY-MODULAR-DUNGEON-KIT-ROOM-LARGE",
+      "kit": "modular-dungeon-kit",
+      "source": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/modular-dungeon-kit/Models/GLB%20format/room-large.glb",
+      "creator": "Kenney",
+      "license": "CC0-1.0",
+      "sha256": "07873ae13a1ddbc0e067fb91a792c1fd4f26f876e73d415502e558baec40023d",
+      "bytes": 921468,
+      "validation": {
+        "solid_only": false,
+        "material_details": [
+          {
+            "pbrMetallicRoughness": {
+              "baseColorTexture": {
+                "index": 0,
+                "extensions": {
+                  "KHR_texture_transform": {
+                    "texCoord": 0
+                  }
+                }
+              },
+              "metallicFactor": 0.0
+            },
+            "doubleSided": true,
+            "name": "colormap"
+          }
+        ],
+        "vertices": 17936,
+        "faces": 9776,
+        "edges": 23632,
+        "small_faces": 0,
+        "uv": true,
+        "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+        "solid_primitives": 0,
+        "materials": 1,
+        "images": [
+          [
+            512,
+            512
+          ]
+        ],
+        "bounds": [
+          20.001,
+          20.0,
+          4.23329
+        ],
+        "armatures": 0,
+        "actions": 0,
+        "geometry": "fedf6be2b8d63ee038229caeb5a1843af107ae80f73631a36f3a4a2d3fc92dba",
+        "blender": "4.3.2",
+        "textures": [
+          [
+            512,
+            512
+          ]
+        ]
+      },
+      "status": "validated component",
+      "texture_sha256": "fc9e729b10296cccc9466ecbb4dac7ea0575e2a0798a72ed94d41b0b8a73d824",
+      "license_sha256": "f519ea11fac2482ae718d2d93d5653298e1080bad20f1427dea9cf481138f1be"
+    },
+    {
+      "id": "V41-KENNEY-MODULAR-DUNGEON-KIT-ROOM-SMALL",
+      "kit": "modular-dungeon-kit",
+      "source": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/modular-dungeon-kit/Models/GLB%20format/room-small.glb",
+      "creator": "Kenney",
+      "license": "CC0-1.0",
+      "sha256": "a7e74a5f2c91ce0503190bcda140259545478d7c80f60243d2c13a897e01af20",
+      "bytes": 412996,
+      "validation": {
+        "solid_only": false,
+        "material_details": [
+          {
+            "pbrMetallicRoughness": {
+              "baseColorTexture": {
+                "index": 0,
+                "extensions": {
+                  "KHR_texture_transform": {
+                    "texCoord": 0
+                  }
+                }
+              },
+              "metallicFactor": 0.0
+            },
+            "doubleSided": true,
+            "name": "colormap"
+          }
+        ],
+        "vertices": 8016,
+        "faces": 4388,
+        "edges": 10590,
+        "small_faces": 0,
+        "uv": true,
+        "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+        "solid_primitives": 0,
+        "materials": 1,
+        "images": [
+          [
+            512,
+            512
+          ]
+        ],
+        "bounds": [
+          12.0,
+          12.0,
+          4.23329
+        ],
+        "armatures": 0,
+        "actions": 0,
+        "geometry": "6e4d208445e8f54e441914f990f541341bcce96a9cc3358dfcd5828f4439b8ec",
+        "blender": "4.3.2",
+        "textures": [
+          [
+            512,
+            512
+          ]
+        ]
+      },
+      "status": "validated component",
+      "texture_sha256": "fc9e729b10296cccc9466ecbb4dac7ea0575e2a0798a72ed94d41b0b8a73d824",
+      "license_sha256": "f519ea11fac2482ae718d2d93d5653298e1080bad20f1427dea9cf481138f1be"
+    },
+    {
+      "id": "V41-KENNEY-MODULAR-DUNGEON-KIT-ROOM-WIDE",
+      "kit": "modular-dungeon-kit",
+      "source": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/modular-dungeon-kit/Models/GLB%20format/room-wide.glb",
+      "creator": "Kenney",
+      "license": "CC0-1.0",
+      "sha256": "8b953028a4254ea4e342768cb561e01a02ca7ec5d0b752d3cabf83347de413b0",
+      "bytes": 684096,
+      "validation": {
+        "solid_only": false,
+        "material_details": [
+          {
+            "pbrMetallicRoughness": {
+              "baseColorTexture": {
+                "index": 0,
+                "extensions": {
+                  "KHR_texture_transform": {
+                    "texCoord": 0
+                  }
+                }
+              },
+              "metallicFactor": 0.0
+            },
+            "doubleSided": true,
+            "name": "colormap"
+          }
+        ],
+        "vertices": 13304,
+        "faces": 7268,
+        "edges": 17554,
+        "small_faces": 0,
+        "uv": true,
+        "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+        "solid_primitives": 0,
+        "materials": 1,
+        "images": [
+          [
+            512,
+            512
+          ]
+        ],
+        "bounds": [
+          20.0,
+          12.0,
+          4.23329
+        ],
+        "armatures": 0,
+        "actions": 0,
+        "geometry": "af16b469057ff136f80cdec96439512b6cd680e27b01528c6cd60773017cc568",
+        "blender": "4.3.2",
+        "textures": [
+          [
+            512,
+            512
+          ]
+        ]
+      },
+      "status": "validated component",
+      "texture_sha256": "fc9e729b10296cccc9466ecbb4dac7ea0575e2a0798a72ed94d41b0b8a73d824",
+      "license_sha256": "f519ea11fac2482ae718d2d93d5653298e1080bad20f1427dea9cf481138f1be"
+    },
+    {
+      "id": "V41-KENNEY-MODULAR-DUNGEON-KIT-STAIRS-WIDE",
+      "kit": "modular-dungeon-kit",
+      "source": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/modular-dungeon-kit/Models/GLB%20format/stairs-wide.glb",
+      "creator": "Kenney",
+      "license": "CC0-1.0",
+      "sha256": "f620cd90dbd6bbb6c6667d6529d5ded2c26205470b1580163b0c52e2410c2640",
+      "bytes": 280952,
+      "validation": {
+        "solid_only": false,
+        "material_details": [
+          {
+            "pbrMetallicRoughness": {
+              "baseColorTexture": {
+                "index": 0,
+                "extensions": {
+                  "KHR_texture_transform": {
+                    "texCoord": 0
+                  }
+                }
+              },
+              "metallicFactor": 0.0
+            },
+            "doubleSided": true,
+            "name": "colormap"
+          }
+        ],
+        "vertices": 5414,
+        "faces": 3194,
+        "edges": 7498,
+        "small_faces": 2,
+        "uv": true,
+        "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+        "solid_primitives": 0,
+        "materials": 1,
+        "images": [
+          [
+            512,
+            512
+          ]
+        ],
+        "bounds": [
+          8.4,
+          8.4,
+          8.55
+        ],
+        "armatures": 0,
+        "actions": 0,
+        "geometry": "d4cb157761a0813cdd610f071307d0491417cd6e087e2a4722fbe54700ba66a6",
+        "blender": "4.3.2",
+        "textures": [
+          [
+            512,
+            512
+          ]
+        ]
+      },
+      "status": "review",
+      "texture_sha256": "fc9e729b10296cccc9466ecbb4dac7ea0575e2a0798a72ed94d41b0b8a73d824",
+      "license_sha256": "f519ea11fac2482ae718d2d93d5653298e1080bad20f1427dea9cf481138f1be"
+    },
+    {
+      "id": "V41-KENNEY-MODULAR-DUNGEON-KIT-STAIRS",
+      "kit": "modular-dungeon-kit",
+      "source": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/modular-dungeon-kit/Models/GLB%20format/stairs.glb",
+      "creator": "Kenney",
+      "license": "CC0-1.0",
+      "sha256": "1110a2578cc74e4954901cf688b184a191d34bd8eebcb15215a0efc5e9ca50c1",
+      "bytes": 271196,
+      "validation": {
+        "solid_only": false,
+        "material_details": [
+          {
+            "pbrMetallicRoughness": {
+              "baseColorTexture": {
+                "index": 0,
+                "extensions": {
+                  "KHR_texture_transform": {
+                    "texCoord": 0
+                  }
+                }
+              },
+              "metallicFactor": 0.0
+            },
+            "doubleSided": true,
+            "name": "colormap"
+          }
+        ],
+        "vertices": 5226,
+        "faces": 3074,
+        "edges": 7224,
+        "small_faces": 0,
+        "uv": true,
+        "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+        "solid_primitives": 0,
+        "materials": 1,
+        "images": [
+          [
+            512,
+            512
+          ]
+        ],
+        "bounds": [
+          4.4,
+          8.4,
+          8.55
+        ],
+        "armatures": 0,
+        "actions": 0,
+        "geometry": "7ade6293a4e983113ba6bf1d0815247ced57e92394e97afa62b4905feb30d2f2",
+        "blender": "4.3.2",
+        "textures": [
+          [
+            512,
+            512
+          ]
+        ]
+      },
+      "status": "validated component",
+      "texture_sha256": "fc9e729b10296cccc9466ecbb4dac7ea0575e2a0798a72ed94d41b0b8a73d824",
+      "license_sha256": "f519ea11fac2482ae718d2d93d5653298e1080bad20f1427dea9cf481138f1be"
+    },
+    {
+      "id": "V41-KENNEY-MODULAR-DUNGEON-KIT-TEMPLATE-CORNER",
+      "kit": "modular-dungeon-kit",
+      "source": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/modular-dungeon-kit/Models/GLB%20format/template-corner.glb",
+      "creator": "Kenney",
+      "license": "CC0-1.0",
+      "sha256": "9b91d52743f284704b15aaa68b2bb2a7041bcd968d2dfd3617ed107f1db235d2",
+      "bytes": 72396,
+      "validation": {
+        "solid_only": false,
+        "material_details": [
+          {
+            "pbrMetallicRoughness": {
+              "baseColorTexture": {
+                "index": 0,
+                "extensions": {
+                  "KHR_texture_transform": {
+                    "texCoord": 0
+                  }
+                }
+              },
+              "metallicFactor": 0.0
+            },
+            "doubleSided": true,
+            "name": "colormap"
+          }
+        ],
+        "vertices": 1374,
+        "faces": 774,
+        "edges": 1848,
+        "small_faces": 0,
+        "uv": true,
+        "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+        "solid_primitives": 0,
+        "materials": 1,
+        "images": [
+          [
+            512,
+            512
+          ]
+        ],
+        "bounds": [
+          4.0,
+          4.0,
+          4.23329
+        ],
+        "armatures": 0,
+        "actions": 0,
+        "geometry": "cb64e8b75967e889581e5f3fa8ab1845db91568a08eac413179331fced181911",
+        "blender": "4.3.2",
+        "textures": [
+          [
+            512,
+            512
+          ]
+        ]
+      },
+      "status": "validated component",
+      "texture_sha256": "fc9e729b10296cccc9466ecbb4dac7ea0575e2a0798a72ed94d41b0b8a73d824",
+      "license_sha256": "f519ea11fac2482ae718d2d93d5653298e1080bad20f1427dea9cf481138f1be"
+    },
+    {
+      "id": "V41-KENNEY-MODULAR-DUNGEON-KIT-TEMPLATE-DETAIL",
+      "kit": "modular-dungeon-kit",
+      "source": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/modular-dungeon-kit/Models/GLB%20format/template-detail.glb",
+      "creator": "Kenney",
+      "license": "CC0-1.0",
+      "sha256": "1e996e74b9e841418009c9292a8247dc6413588bbdcdf298b7f2666be73b6a68",
+      "bytes": 18216,
+      "validation": {
+        "solid_only": false,
+        "material_details": [
+          {
+            "pbrMetallicRoughness": {
+              "baseColorTexture": {
+                "index": 0,
+                "extensions": {
+                  "KHR_texture_transform": {
+                    "texCoord": 0
+                  }
+                }
+              },
+              "metallicFactor": 0.0
+            },
+            "doubleSided": true,
+            "name": "colormap"
+          }
+        ],
+        "vertices": 320,
+        "faces": 176,
+        "edges": 424,
+        "small_faces": 0,
+        "uv": true,
+        "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+        "solid_primitives": 0,
+        "materials": 1,
+        "images": [
+          [
+            512,
+            512
+          ]
+        ],
+        "bounds": [
+          1.79133,
+          1.79133,
+          4.23329
+        ],
+        "armatures": 0,
+        "actions": 0,
+        "geometry": "c27b33eb29bdf7dab667ab5db81b93504da9a9d8b432e3ca374571bfb091213b",
+        "blender": "4.3.2",
+        "textures": [
+          [
+            512,
+            512
+          ]
+        ]
+      },
+      "status": "validated component",
+      "texture_sha256": "fc9e729b10296cccc9466ecbb4dac7ea0575e2a0798a72ed94d41b0b8a73d824",
+      "license_sha256": "f519ea11fac2482ae718d2d93d5653298e1080bad20f1427dea9cf481138f1be"
+    },
+    {
+      "id": "V41-KENNEY-MODULAR-DUNGEON-KIT-TEMPLATE-FLOOR-DETAIL",
+      "kit": "modular-dungeon-kit",
+      "source": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/modular-dungeon-kit/Models/GLB%20format/template-floor-detail.glb",
+      "creator": "Kenney",
+      "license": "CC0-1.0",
+      "sha256": "0acd25cbb92a565ad9559c47a3c60dcf6a22ee05ad6dcad2e5b2bf32de63d84d",
+      "bytes": 22664,
+      "validation": {
+        "solid_only": false,
+        "material_details": [
+          {
+            "pbrMetallicRoughness": {
+              "baseColorTexture": {
+                "index": 0,
+                "extensions": {
+                  "KHR_texture_transform": {
+                    "texCoord": 0
+                  }
+                }
+              },
+              "metallicFactor": 0.0
+            },
+            "doubleSided": true,
+            "name": "colormap"
+          }
+        ],
+        "vertices": 408,
+        "faces": 204,
+        "edges": 510,
+        "small_faces": 0,
+        "uv": true,
+        "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+        "solid_primitives": 0,
+        "materials": 1,
+        "images": [
+          [
+            512,
+            512
+          ]
+        ],
+        "bounds": [
+          4.0,
+          4.0,
+          0.1
+        ],
+        "armatures": 0,
+        "actions": 0,
+        "geometry": "b0d10dd3b5c02c613c8f18127ff2a796eb232fca956d4f524fe58745f87c2d3f",
+        "blender": "4.3.2",
+        "textures": [
+          [
+            512,
+            512
+          ]
+        ]
+      },
+      "status": "validated component",
+      "texture_sha256": "fc9e729b10296cccc9466ecbb4dac7ea0575e2a0798a72ed94d41b0b8a73d824",
+      "license_sha256": "f519ea11fac2482ae718d2d93d5653298e1080bad20f1427dea9cf481138f1be"
+    },
+    {
+      "id": "V41-KENNEY-MODULAR-DUNGEON-KIT-TEMPLATE-FLOOR-LAYER-HOLE",
+      "kit": "modular-dungeon-kit",
+      "source": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/modular-dungeon-kit/Models/GLB%20format/template-floor-layer-hole.glb",
+      "creator": "Kenney",
+      "license": "CC0-1.0",
+      "sha256": "e1f1f7338d3b7aae87cfd97301d04bb3d22b5300680141b072d12a11e64062dc",
+      "bytes": 41092,
+      "validation": {
+        "solid_only": false,
+        "material_details": [
+          {
+            "pbrMetallicRoughness": {
+              "baseColorTexture": {
+                "index": 0,
+                "extensions": {
+                  "KHR_texture_transform": {
+                    "texCoord": 0
+                  }
+                }
+              },
+              "metallicFactor": 0.0
+            },
+            "doubleSided": true,
+            "name": "colormap"
+          }
+        ],
+        "vertices": 768,
+        "faces": 384,
+        "edges": 960,
+        "small_faces": 0,
+        "uv": true,
+        "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+        "solid_primitives": 0,
+        "materials": 1,
+        "images": [
+          [
+            512,
+            512
+          ]
+        ],
+        "bounds": [
+          4.04331,
+          4.0,
+          3.08915
+        ],
+        "armatures": 0,
+        "actions": 0,
+        "geometry": "f5d2db6a8bb8c0e0662a371a185546d1993321e929afa41983212c735832c125",
+        "blender": "4.3.2",
+        "textures": [
+          [
+            512,
+            512
+          ]
+        ]
+      },
+      "status": "validated component",
+      "texture_sha256": "fc9e729b10296cccc9466ecbb4dac7ea0575e2a0798a72ed94d41b0b8a73d824",
+      "license_sha256": "f519ea11fac2482ae718d2d93d5653298e1080bad20f1427dea9cf481138f1be"
+    },
+    {
+      "id": "V41-KENNEY-MODULAR-DUNGEON-KIT-TEMPLATE-FLOOR-LAYER-RAISED",
+      "kit": "modular-dungeon-kit",
+      "source": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/modular-dungeon-kit/Models/GLB%20format/template-floor-layer-raised.glb",
+      "creator": "Kenney",
+      "license": "CC0-1.0",
+      "sha256": "7fc682e72dce4eb16e524d0af577f1ccdc0c4681f309fc5f450dd80e4676a9bc",
+      "bytes": 33704,
+      "validation": {
+        "solid_only": false,
+        "material_details": [
+          {
+            "pbrMetallicRoughness": {
+              "baseColorTexture": {
+                "index": 0,
+                "extensions": {
+                  "KHR_texture_transform": {
+                    "texCoord": 0
+                  }
+                }
+              },
+              "metallicFactor": 0.0
+            },
+            "doubleSided": true,
+            "name": "colormap"
+          }
+        ],
+        "vertices": 624,
+        "faces": 312,
+        "edges": 780,
+        "small_faces": 0,
+        "uv": true,
+        "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+        "solid_primitives": 0,
+        "materials": 1,
+        "images": [
+          [
+            512,
+            512
+          ]
+        ],
+        "bounds": [
+          4.02374,
+          4.0,
+          3.0
+        ],
+        "armatures": 0,
+        "actions": 0,
+        "geometry": "5ef63e6d00564b7ffc39f8497f1673e4b6e18f4cc39112dbc3a3bbabe4f8b5ec",
+        "blender": "4.3.2",
+        "textures": [
+          [
+            512,
+            512
+          ]
+        ]
+      },
+      "status": "validated component",
+      "texture_sha256": "fc9e729b10296cccc9466ecbb4dac7ea0575e2a0798a72ed94d41b0b8a73d824",
+      "license_sha256": "f519ea11fac2482ae718d2d93d5653298e1080bad20f1427dea9cf481138f1be"
+    },
+    {
+      "id": "V41-KENNEY-MODULAR-DUNGEON-KIT-TEMPLATE-FLOOR-LAYER",
+      "kit": "modular-dungeon-kit",
+      "source": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/modular-dungeon-kit/Models/GLB%20format/template-floor-layer.glb",
+      "creator": "Kenney",
+      "license": "CC0-1.0",
+      "sha256": "384d960dc5c79fd6b966cce37a246177dfd7b40c6131a98a19ee1553497da643",
+      "bytes": 18992,
+      "validation": {
+        "solid_only": false,
+        "material_details": [
+          {
+            "pbrMetallicRoughness": {
+              "baseColorTexture": {
+                "index": 0,
+                "extensions": {
+                  "KHR_texture_transform": {
+                    "texCoord": 0
+                  }
+                }
+              },
+              "metallicFactor": 0.0
+            },
+            "doubleSided": true,
+            "name": "colormap"
+          }
+        ],
+        "vertices": 336,
+        "faces": 168,
+        "edges": 420,
+        "small_faces": 0,
+        "uv": true,
+        "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+        "solid_primitives": 0,
+        "materials": 1,
+        "images": [
+          [
+            512,
+            512
+          ]
+        ],
+        "bounds": [
+          4.02374,
+          4.0,
+          0.5
+        ],
+        "armatures": 0,
+        "actions": 0,
+        "geometry": "5830fe110b99b928bd3f7c0b16d010746ce94fb478ffd674e186e4508e7f676a",
+        "blender": "4.3.2",
+        "textures": [
+          [
+            512,
+            512
+          ]
+        ]
+      },
+      "status": "validated component",
+      "texture_sha256": "fc9e729b10296cccc9466ecbb4dac7ea0575e2a0798a72ed94d41b0b8a73d824",
+      "license_sha256": "f519ea11fac2482ae718d2d93d5653298e1080bad20f1427dea9cf481138f1be"
+    },
+    {
+      "id": "V41-KENNEY-MODULAR-DUNGEON-KIT-TEMPLATE-WALL-CORNER",
+      "kit": "modular-dungeon-kit",
+      "source": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/modular-dungeon-kit/Models/GLB%20format/template-wall-corner.glb",
+      "creator": "Kenney",
+      "license": "CC0-1.0",
+      "sha256": "fbccb15028552ba779cd765b5d41ea328f3b4a5e2c61be11fda5de87b1b81f9d",
+      "bytes": 9688,
+      "validation": {
+        "solid_only": false,
+        "material_details": [
+          {
+            "pbrMetallicRoughness": {
+              "baseColorTexture": {
+                "index": 0,
+                "extensions": {
+                  "KHR_texture_transform": {
+                    "texCoord": 0
+                  }
+                }
+              },
+              "metallicFactor": 0.0
+            },
+            "doubleSided": true,
+            "name": "colormap"
+          }
+        ],
+        "vertices": 160,
+        "faces": 84,
+        "edges": 206,
+        "small_faces": 0,
+        "uv": true,
+        "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+        "solid_primitives": 0,
+        "materials": 1,
+        "images": [
+          [
+            512,
+            512
+          ]
+        ],
+        "bounds": [
+          1.002,
+          1.002,
+          4.05
+        ],
+        "armatures": 0,
+        "actions": 0,
+        "geometry": "50afbf9dc3184b506e0cbc1351e54a7194adb38a1f2cc9190f7cfe3e41bf4632",
+        "blender": "4.3.2",
+        "textures": [
+          [
+            512,
+            512
+          ]
+        ]
+      },
+      "status": "validated component",
+      "texture_sha256": "fc9e729b10296cccc9466ecbb4dac7ea0575e2a0798a72ed94d41b0b8a73d824",
+      "license_sha256": "f519ea11fac2482ae718d2d93d5653298e1080bad20f1427dea9cf481138f1be"
+    },
+    {
+      "id": "V41-KENNEY-MODULAR-DUNGEON-KIT-TEMPLATE-WALL-DETAIL-A",
+      "kit": "modular-dungeon-kit",
+      "source": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/modular-dungeon-kit/Models/GLB%20format/template-wall-detail-a.glb",
+      "creator": "Kenney",
+      "license": "CC0-1.0",
+      "sha256": "441384f33790b7a6fe3caddc8c4637c3a58a0f7ed6015be1011704353b2e4886",
+      "bytes": 58744,
+      "validation": {
+        "solid_only": false,
+        "material_details": [
+          {
+            "pbrMetallicRoughness": {
+              "baseColorTexture": {
+                "index": 0,
+                "extensions": {
+                  "KHR_texture_transform": {
+                    "texCoord": 0
+                  }
+                }
+              },
+              "metallicFactor": 0.0
+            },
+            "doubleSided": true,
+            "name": "colormap"
+          }
+        ],
+        "vertices": 1110,
+        "faces": 614,
+        "edges": 1476,
+        "small_faces": 0,
+        "uv": true,
+        "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+        "solid_primitives": 0,
+        "materials": 1,
+        "images": [
+          [
+            512,
+            512
+          ]
+        ],
+        "bounds": [
+          4.0,
+          1.99357,
+          4.23329
+        ],
+        "armatures": 0,
+        "actions": 0,
+        "geometry": "ab92782261931915a53f7870f355b361f6960e2e52892f431626acbd86f07c63",
+        "blender": "4.3.2",
+        "textures": [
+          [
+            512,
+            512
+          ]
+        ]
+      },
+      "status": "validated component",
+      "texture_sha256": "fc9e729b10296cccc9466ecbb4dac7ea0575e2a0798a72ed94d41b0b8a73d824",
+      "license_sha256": "f519ea11fac2482ae718d2d93d5653298e1080bad20f1427dea9cf481138f1be"
+    },
+    {
+      "id": "V41-KENNEY-MODULAR-DUNGEON-KIT-TEMPLATE-WALL-HALF",
+      "kit": "modular-dungeon-kit",
+      "source": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/modular-dungeon-kit/Models/GLB%20format/template-wall-half.glb",
+      "creator": "Kenney",
+      "license": "CC0-1.0",
+      "sha256": "69b0cabe772ca9fb88545ef21e303e434a57cde2fb3bd2373627136534168c56",
+      "bytes": 27220,
+      "validation": {
+        "solid_only": false,
+        "material_details": [
+          {
+            "pbrMetallicRoughness": {
+              "baseColorTexture": {
+                "index": 0,
+                "extensions": {
+                  "KHR_texture_transform": {
+                    "texCoord": 0
+                  }
+                }
+              },
+              "metallicFactor": 0.0
+            },
+            "doubleSided": true,
+            "name": "colormap"
+          }
+        ],
+        "vertices": 496,
+        "faces": 276,
+        "edges": 662,
+        "small_faces": 0,
+        "uv": true,
+        "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+        "solid_primitives": 0,
+        "materials": 1,
+        "images": [
+          [
+            512,
+            512
+          ]
+        ],
+        "bounds": [
+          2.0,
+          1.8074,
+          4.15
+        ],
+        "armatures": 0,
+        "actions": 0,
+        "geometry": "3375bc46528787f5303e4889390dfbc98362c0959a1e9ca61a74b465dc3ac01e",
+        "blender": "4.3.2",
+        "textures": [
+          [
+            512,
+            512
+          ]
+        ]
+      },
+      "status": "validated component",
+      "texture_sha256": "fc9e729b10296cccc9466ecbb4dac7ea0575e2a0798a72ed94d41b0b8a73d824",
+      "license_sha256": "f519ea11fac2482ae718d2d93d5653298e1080bad20f1427dea9cf481138f1be"
+    },
+    {
+      "id": "V41-KENNEY-MODULAR-DUNGEON-KIT-TEMPLATE-WALL-STAIRS",
+      "kit": "modular-dungeon-kit",
+      "source": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/modular-dungeon-kit/Models/GLB%20format/template-wall-stairs.glb",
+      "creator": "Kenney",
+      "license": "CC0-1.0",
+      "sha256": "c62afcc130d896836e454cc42320372b8d047cc568c32f5401bcc585b5ff1032",
+      "bytes": 15376,
+      "validation": {
+        "solid_only": false,
+        "material_details": [
+          {
+            "pbrMetallicRoughness": {
+              "baseColorTexture": {
+                "index": 0,
+                "extensions": {
+                  "KHR_texture_transform": {
+                    "texCoord": 0
+                  }
+                }
+              },
+              "metallicFactor": 0.0
+            },
+            "doubleSided": true,
+            "name": "colormap"
+          }
+        ],
+        "vertices": 262,
+        "faces": 170,
+        "edges": 386,
+        "small_faces": 0,
+        "uv": true,
+        "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+        "solid_primitives": 0,
+        "materials": 1,
+        "images": [
+          [
+            512,
+            512
+          ]
+        ],
+        "bounds": [
+          4.0,
+          0.62608,
+          4.5
+        ],
+        "armatures": 0,
+        "actions": 0,
+        "geometry": "a9a9285c4220b5a74635c6bebf1e55265c6963cf0c88c812818c9a4c25508b7c",
+        "blender": "4.3.2",
+        "textures": [
+          [
+            512,
+            512
+          ]
+        ]
+      },
+      "status": "validated component",
+      "texture_sha256": "fc9e729b10296cccc9466ecbb4dac7ea0575e2a0798a72ed94d41b0b8a73d824",
+      "license_sha256": "f519ea11fac2482ae718d2d93d5653298e1080bad20f1427dea9cf481138f1be"
+    },
+    {
+      "id": "V41-KENNEY-MODULAR-DUNGEON-KIT-TEMPLATE-WALL-TOP",
+      "kit": "modular-dungeon-kit",
+      "source": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/modular-dungeon-kit/Models/GLB%20format/template-wall-top.glb",
+      "creator": "Kenney",
+      "license": "CC0-1.0",
+      "sha256": "253fbea03d92a52c895ab731194ac011c65a2a2d1d53b62b8586723024acd8f7",
+      "bytes": 27600,
+      "validation": {
+        "solid_only": false,
+        "material_details": [
+          {
+            "pbrMetallicRoughness": {
+              "baseColorTexture": {
+                "index": 0,
+                "extensions": {
+                  "KHR_texture_transform": {
+                    "texCoord": 0
+                  }
+                }
+              },
+              "metallicFactor": 0.0
+            },
+            "doubleSided": true,
+            "name": "colormap"
+          }
+        ],
+        "vertices": 498,
+        "faces": 330,
+        "edges": 744,
+        "small_faces": 0,
+        "uv": true,
+        "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+        "solid_primitives": 0,
+        "materials": 1,
+        "images": [
+          [
+            512,
+            512
+          ]
+        ],
+        "bounds": [
+          4.0,
+          0.61846,
+          4.5
+        ],
+        "armatures": 0,
+        "actions": 0,
+        "geometry": "762f4010f0e7d75d06ccdfe191b336548a6c1ee0499f425274e7d03f06b7e533",
+        "blender": "4.3.2",
+        "textures": [
+          [
+            512,
+            512
+          ]
+        ]
+      },
+      "status": "validated component",
+      "texture_sha256": "fc9e729b10296cccc9466ecbb4dac7ea0575e2a0798a72ed94d41b0b8a73d824",
+      "license_sha256": "f519ea11fac2482ae718d2d93d5653298e1080bad20f1427dea9cf481138f1be"
+    },
+    {
+      "id": "V41-KENNEY-MODULAR-DUNGEON-KIT-TEMPLATE-WALL",
+      "kit": "modular-dungeon-kit",
+      "source": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/modular-dungeon-kit/Models/GLB%20format/template-wall.glb",
+      "creator": "Kenney",
+      "license": "CC0-1.0",
+      "sha256": "58a34df2429968d82b45f0666ed1371cdcaa1e42468c1d4697c04bff47e9fbe5",
+      "bytes": 43216,
+      "validation": {
+        "solid_only": false,
+        "material_details": [
+          {
+            "pbrMetallicRoughness": {
+              "baseColorTexture": {
+                "index": 0,
+                "extensions": {
+                  "KHR_texture_transform": {
+                    "texCoord": 0
+                  }
+                }
+              },
+              "metallicFactor": 0.0
+            },
+            "doubleSided": true,
+            "name": "colormap"
+          }
+        ],
+        "vertices": 808,
+        "faces": 448,
+        "edges": 1076,
+        "small_faces": 0,
+        "uv": true,
+        "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+        "solid_primitives": 0,
+        "materials": 1,
+        "images": [
+          [
+            512,
+            512
+          ]
+        ],
+        "bounds": [
+          4.0,
+          1.99357,
+          4.15
+        ],
+        "armatures": 0,
+        "actions": 0,
+        "geometry": "9fd11afd1450b38f90626fb691716767adadb34d11cb7ccff133384a11d88618",
+        "blender": "4.3.2",
+        "textures": [
+          [
+            512,
+            512
+          ]
+        ]
+      },
+      "status": "validated component",
+      "texture_sha256": "fc9e729b10296cccc9466ecbb4dac7ea0575e2a0798a72ed94d41b0b8a73d824",
+      "license_sha256": "f519ea11fac2482ae718d2d93d5653298e1080bad20f1427dea9cf481138f1be"
+    },
+    {
+      "id": "V41-KENNEY-PIRATE-KIT-CASTLE-DOOR",
+      "kit": "pirate-kit",
+      "source": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/pirate-kit/Models/GLB%20format/castle-door.glb",
+      "creator": "Kenney",
+      "license": "CC0-1.0",
+      "sha256": "e91a7c08e36a1ca5d85189f8b375c6dc9ac27a4b6567d64d0bc3b517ab68cbbd",
+      "bytes": 37648,
+      "validation": {
+        "solid_only": false,
+        "material_details": [
+          {
+            "pbrMetallicRoughness": {
+              "baseColorTexture": {
+                "index": 0,
+                "extensions": {
+                  "KHR_texture_transform": {
+                    "texCoord": 0
+                  }
+                }
+              },
+              "metallicFactor": 0.0
+            },
+            "doubleSided": true,
+            "name": "colormap"
+          }
+        ],
+        "vertices": 698,
+        "faces": 392,
+        "edges": 937,
+        "small_faces": 0,
+        "uv": true,
+        "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+        "solid_primitives": 0,
+        "materials": 1,
+        "images": [
+          [
+            512,
+            512
+          ]
+        ],
+        "bounds": [
+          2.0,
+          3.2,
+          4.4
+        ],
+        "armatures": 0,
+        "actions": 0,
+        "geometry": "ac52e4ea4c1a654e82b171717ad615f7fcac75d41d18181a5e959d7f22d3ef56",
+        "blender": "4.3.2",
+        "textures": [
+          [
+            512,
+            512
+          ]
+        ]
+      },
+      "status": "validated component",
+      "texture_sha256": "451e1d7a53b8e76f4b2ee58742e241509fee5f82cf2cee6e3f7aca86ba718abe",
+      "license_sha256": "4d8c22b1ef221678c8c798cb67e20f8a94afa3f702756dc820c1069cdae016ec"
+    },
+    {
+      "id": "V41-KENNEY-PIRATE-KIT-CASTLE-GATE",
+      "kit": "pirate-kit",
+      "source": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/pirate-kit/Models/GLB%20format/castle-gate.glb",
+      "creator": "Kenney",
+      "license": "CC0-1.0",
+      "sha256": "2d798e124b46a48d94eb40009fadb3cf77a9bf403f63b8a83d434aa8df84db2b",
+      "bytes": 67440,
+      "validation": {
+        "solid_only": false,
+        "material_details": [
+          {
+            "pbrMetallicRoughness": {
+              "baseColorTexture": {
+                "index": 0,
+                "extensions": {
+                  "KHR_texture_transform": {
+                    "texCoord": 0
+                  }
+                }
+              },
+              "metallicFactor": 0.0
+            },
+            "doubleSided": true,
+            "name": "colormap"
+          }
+        ],
+        "vertices": 1278,
+        "faces": 716,
+        "edges": 1713,
+        "small_faces": 0,
+        "uv": true,
+        "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+        "solid_primitives": 0,
+        "materials": 1,
+        "images": [
+          [
+            512,
+            512
+          ]
+        ],
+        "bounds": [
+          4.0,
+          3.6,
+          4.4
+        ],
+        "armatures": 0,
+        "actions": 0,
+        "geometry": "4a934ad53e0112eff17cb3b950ea3ea36e7a051387a7696565c029904e0110c5",
+        "blender": "4.3.2",
+        "textures": [
+          [
+            512,
+            512
+          ]
+        ]
+      },
+      "status": "validated component",
+      "texture_sha256": "451e1d7a53b8e76f4b2ee58742e241509fee5f82cf2cee6e3f7aca86ba718abe",
+      "license_sha256": "4d8c22b1ef221678c8c798cb67e20f8a94afa3f702756dc820c1069cdae016ec"
+    },
+    {
+      "id": "V41-KENNEY-PIRATE-KIT-CASTLE-WALL",
+      "kit": "pirate-kit",
+      "source": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/pirate-kit/Models/GLB%20format/castle-wall.glb",
+      "creator": "Kenney",
+      "license": "CC0-1.0",
+      "sha256": "92cd2e842f4bda218289a7c7b5ca7714780dfc943735e7ff60097b08114dd40f",
+      "bytes": 30504,
+      "validation": {
+        "solid_only": false,
+        "material_details": [
+          {
+            "pbrMetallicRoughness": {
+              "baseColorTexture": {
+                "index": 0,
+                "extensions": {
+                  "KHR_texture_transform": {
+                    "texCoord": 0
+                  }
+                }
+              },
+              "metallicFactor": 0.0
+            },
+            "doubleSided": true,
+            "name": "colormap"
+          }
+        ],
+        "vertices": 560,
+        "faces": 306,
+        "edges": 739,
+        "small_faces": 0,
+        "uv": true,
+        "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+        "solid_primitives": 0,
+        "materials": 1,
+        "images": [
+          [
+            512,
+            512
+          ]
+        ],
+        "bounds": [
+          2.0,
+          2.8,
+          4.4
+        ],
+        "armatures": 0,
+        "actions": 0,
+        "geometry": "fa0ed4b199daf333eaf8f7758710f48b003e6f01297d67b5539a400911539b62",
+        "blender": "4.3.2",
+        "textures": [
+          [
+            512,
+            512
+          ]
+        ]
+      },
+      "status": "validated component",
+      "texture_sha256": "451e1d7a53b8e76f4b2ee58742e241509fee5f82cf2cee6e3f7aca86ba718abe",
+      "license_sha256": "4d8c22b1ef221678c8c798cb67e20f8a94afa3f702756dc820c1069cdae016ec"
+    },
+    {
+      "id": "V41-KENNEY-PIRATE-KIT-CASTLE-WINDOW",
+      "kit": "pirate-kit",
+      "source": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/pirate-kit/Models/GLB%20format/castle-window.glb",
+      "creator": "Kenney",
+      "license": "CC0-1.0",
+      "sha256": "242345b513261c46ddf832e387d580f530c8be29b3cb0b8afa33aabe467d25a1",
+      "bytes": 28668,
+      "validation": {
+        "solid_only": false,
+        "material_details": [
+          {
+            "pbrMetallicRoughness": {
+              "baseColorTexture": {
+                "index": 0,
+                "extensions": {
+                  "KHR_texture_transform": {
+                    "texCoord": 0
+                  }
+                }
+              },
+              "metallicFactor": 0.0
+            },
+            "doubleSided": true,
+            "name": "colormap"
+          }
+        ],
+        "vertices": 524,
+        "faces": 292,
+        "edges": 700,
+        "small_faces": 0,
+        "uv": true,
+        "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+        "solid_primitives": 0,
+        "materials": 1,
+        "images": [
+          [
+            512,
+            512
+          ]
+        ],
+        "bounds": [
+          2.0,
+          2.8,
+          4.4
+        ],
+        "armatures": 0,
+        "actions": 0,
+        "geometry": "ea34e860be57b86643390e42bf418f41e3db26e5e83cc50efec18f1f4ffc7ae4",
+        "blender": "4.3.2",
+        "textures": [
+          [
+            512,
+            512
+          ]
+        ]
+      },
+      "status": "validated component",
+      "texture_sha256": "451e1d7a53b8e76f4b2ee58742e241509fee5f82cf2cee6e3f7aca86ba718abe",
+      "license_sha256": "4d8c22b1ef221678c8c798cb67e20f8a94afa3f702756dc820c1069cdae016ec"
+    },
+    {
+      "id": "V41-KENNEY-PIRATE-KIT-PLATFORM",
+      "kit": "pirate-kit",
+      "source": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/pirate-kit/Models/GLB%20format/platform.glb",
+      "creator": "Kenney",
+      "license": "CC0-1.0",
+      "sha256": "c6b688473f8ffbd41810d0e9aed7a572c148400f2f8bb0aab3560dbc4d6e407b",
+      "bytes": 7668,
+      "validation": {
+        "solid_only": false,
+        "material_details": [
+          {
+            "pbrMetallicRoughness": {
+              "baseColorTexture": {
+                "index": 0,
+                "extensions": {
+                  "KHR_texture_transform": {
+                    "texCoord": 0
+                  }
+                }
+              },
+              "metallicFactor": 0.0
+            },
+            "doubleSided": true,
+            "name": "colormap"
+          }
+        ],
+        "vertices": 120,
+        "faces": 60,
+        "edges": 150,
+        "small_faces": 0,
+        "uv": true,
+        "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+        "solid_primitives": 0,
+        "materials": 1,
+        "images": [
+          [
+            512,
+            512
+          ]
+        ],
+        "bounds": [
+          2.5,
+          2.51269,
+          0.228
+        ],
+        "armatures": 0,
+        "actions": 0,
+        "geometry": "db9df151b16fbc2ed6436e61ec53d6e3c03fff66d9069bbf05a06cfeaeb41ba7",
+        "blender": "4.3.2",
+        "textures": [
+          [
+            512,
+            512
+          ]
+        ]
+      },
+      "status": "validated component",
+      "texture_sha256": "451e1d7a53b8e76f4b2ee58742e241509fee5f82cf2cee6e3f7aca86ba718abe",
+      "license_sha256": "4d8c22b1ef221678c8c798cb67e20f8a94afa3f702756dc820c1069cdae016ec"
+    },
+    {
+      "id": "V41-KENNEY-PIRATE-KIT-STRUCTURE-FENCE-SIDES",
+      "kit": "pirate-kit",
+      "source": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/pirate-kit/Models/GLB%20format/structure-fence-sides.glb",
+      "creator": "Kenney",
+      "license": "CC0-1.0",
+      "sha256": "8c11f8e0bc274cd287f7d6f9b8abe054aa5ee3b2bb9b60d53bee4c1266004031",
+      "bytes": 44480,
+      "validation": {
+        "solid_only": false,
+        "material_details": [
+          {
+            "pbrMetallicRoughness": {
+              "baseColorTexture": {
+                "index": 0,
+                "extensions": {
+                  "KHR_texture_transform": {
+                    "texCoord": 0
+                  }
+                }
+              },
+              "metallicFactor": 0.0
+            },
+            "doubleSided": true,
+            "name": "colormap"
+          }
+        ],
+        "vertices": 816,
+        "faces": 436,
+        "edges": 1062,
+        "small_faces": 0,
+        "uv": true,
+        "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+        "solid_primitives": 0,
+        "materials": 1,
+        "images": [
+          [
+            512,
+            512
+          ]
+        ],
+        "bounds": [
+          2.5,
+          2.5,
+          2.2
+        ],
+        "armatures": 0,
+        "actions": 0,
+        "geometry": "db278c922a5f0c3a6fdc87e8575ae344a0f51e326d0ace3c0946f0d63e35a2a0",
+        "blender": "4.3.2",
+        "textures": [
+          [
+            512,
+            512
+          ]
+        ]
+      },
+      "status": "validated component",
+      "texture_sha256": "451e1d7a53b8e76f4b2ee58742e241509fee5f82cf2cee6e3f7aca86ba718abe",
+      "license_sha256": "4d8c22b1ef221678c8c798cb67e20f8a94afa3f702756dc820c1069cdae016ec"
+    },
+    {
+      "id": "V41-KENNEY-PIRATE-KIT-STRUCTURE-FENCE",
+      "kit": "pirate-kit",
+      "source": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/pirate-kit/Models/GLB%20format/structure-fence.glb",
+      "creator": "Kenney",
+      "license": "CC0-1.0",
+      "sha256": "d4b9eca0f219efc7ec37d45170c5888a4ba6e0e8f39905f9d92d491ae5de7281",
+      "bytes": 35752,
+      "validation": {
+        "solid_only": false,
+        "material_details": [
+          {
+            "pbrMetallicRoughness": {
+              "baseColorTexture": {
+                "index": 0,
+                "extensions": {
+                  "KHR_texture_transform": {
+                    "texCoord": 0
+                  }
+                }
+              },
+              "metallicFactor": 0.0
+            },
+            "doubleSided": true,
+            "name": "colormap"
+          }
+        ],
+        "vertices": 664,
+        "faces": 356,
+        "edges": 866,
+        "small_faces": 0,
+        "uv": true,
+        "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+        "solid_primitives": 0,
+        "materials": 1,
+        "images": [
+          [
+            512,
+            512
+          ]
+        ],
+        "bounds": [
+          2.5,
+          2.5,
+          2.2
+        ],
+        "armatures": 0,
+        "actions": 0,
+        "geometry": "93cb0474f8f7c405f3da5fbbe07baba77dc200b447aceb67290930535f885774",
+        "blender": "4.3.2",
+        "textures": [
+          [
+            512,
+            512
+          ]
+        ]
+      },
+      "status": "validated component",
+      "texture_sha256": "451e1d7a53b8e76f4b2ee58742e241509fee5f82cf2cee6e3f7aca86ba718abe",
+      "license_sha256": "4d8c22b1ef221678c8c798cb67e20f8a94afa3f702756dc820c1069cdae016ec"
+    },
+    {
+      "id": "V41-KENNEY-PIRATE-KIT-STRUCTURE-PLATFORM-DOCK",
+      "kit": "pirate-kit",
+      "source": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/pirate-kit/Models/GLB%20format/structure-platform-dock.glb",
+      "creator": "Kenney",
+      "license": "CC0-1.0",
+      "sha256": "bf64343d37b5570cb78cf0918e3eeb98f96f9b2c69b3f16d103c61ebc8f063f7",
+      "bytes": 33336,
+      "validation": {
+        "solid_only": false,
+        "material_details": [
+          {
+            "pbrMetallicRoughness": {
+              "baseColorTexture": {
+                "index": 0,
+                "extensions": {
+                  "KHR_texture_transform": {
+                    "texCoord": 0
+                  }
+                }
+              },
+              "metallicFactor": 0.0
+            },
+            "doubleSided": true,
+            "name": "colormap"
+          }
+        ],
+        "vertices": 616,
+        "faces": 324,
+        "edges": 794,
+        "small_faces": 0,
+        "uv": true,
+        "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+        "solid_primitives": 0,
+        "materials": 1,
+        "images": [
+          [
+            512,
+            512
+          ]
+        ],
+        "bounds": [
+          2.5,
+          2.51269,
+          1.3123
+        ],
+        "armatures": 0,
+        "actions": 0,
+        "geometry": "a88c8d863803c087431aa3560d380394255bc5ae0cccade23a2cdd88028f8392",
+        "blender": "4.3.2",
+        "textures": [
+          [
+            512,
+            512
+          ]
+        ]
+      },
+      "status": "validated component",
+      "texture_sha256": "451e1d7a53b8e76f4b2ee58742e241509fee5f82cf2cee6e3f7aca86ba718abe",
+      "license_sha256": "4d8c22b1ef221678c8c798cb67e20f8a94afa3f702756dc820c1069cdae016ec"
+    },
+    {
+      "id": "V41-KENNEY-PIRATE-KIT-STRUCTURE-PLATFORM",
+      "kit": "pirate-kit",
+      "source": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/pirate-kit/Models/GLB%20format/structure-platform.glb",
+      "creator": "Kenney",
+      "license": "CC0-1.0",
+      "sha256": "250e85e6021c47a1244603bba3924f04dbc4b0ab171fb589fb9eacc952609904",
+      "bytes": 24248,
+      "validation": {
+        "solid_only": false,
+        "material_details": [
+          {
+            "pbrMetallicRoughness": {
+              "baseColorTexture": {
+                "index": 0,
+                "extensions": {
+                  "KHR_texture_transform": {
+                    "texCoord": 0
+                  }
+                }
+              },
+              "metallicFactor": 0.0
+            },
+            "doubleSided": true,
+            "name": "colormap"
+          }
+        ],
+        "vertices": 440,
+        "faces": 220,
+        "edges": 550,
+        "small_faces": 0,
+        "uv": true,
+        "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+        "solid_primitives": 0,
+        "materials": 1,
+        "images": [
+          [
+            512,
+            512
+          ]
+        ],
+        "bounds": [
+          2.5,
+          2.51269,
+          0.928
+        ],
+        "armatures": 0,
+        "actions": 0,
+        "geometry": "94d4b1aabfb4fb00f2818b1dc4b1d57c632070bfd96ba5cf6f61ba074b1faf0f",
+        "blender": "4.3.2",
+        "textures": [
+          [
+            512,
+            512
+          ]
+        ]
+      },
+      "status": "validated component",
+      "texture_sha256": "451e1d7a53b8e76f4b2ee58742e241509fee5f82cf2cee6e3f7aca86ba718abe",
+      "license_sha256": "4d8c22b1ef221678c8c798cb67e20f8a94afa3f702756dc820c1069cdae016ec"
+    },
+    {
+      "id": "V41-KENNEY-PIRATE-KIT-STRUCTURE-ROOF",
+      "kit": "pirate-kit",
+      "source": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/pirate-kit/Models/GLB%20format/structure-roof.glb",
+      "creator": "Kenney",
+      "license": "CC0-1.0",
+      "sha256": "d7518ffa7cf209b91dc07920e762f28706a367742edc45c27ae45c434b089329",
+      "bytes": 34480,
+      "validation": {
+        "solid_only": false,
+        "material_details": [
+          {
+            "pbrMetallicRoughness": {
+              "baseColorTexture": {
+                "index": 0,
+                "extensions": {
+                  "KHR_texture_transform": {
+                    "texCoord": 0
+                  }
+                }
+              },
+              "metallicFactor": 0.0
+            },
+            "doubleSided": true,
+            "name": "colormap"
+          }
+        ],
+        "vertices": 636,
+        "faces": 348,
+        "edges": 840,
+        "small_faces": 0,
+        "uv": true,
+        "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+        "solid_primitives": 0,
+        "materials": 1,
+        "images": [
+          [
+            512,
+            512
+          ]
+        ],
+        "bounds": [
+          3.08546,
+          3.23382,
+          3.4
+        ],
+        "armatures": 0,
+        "actions": 0,
+        "geometry": "52679053e2314d1c98e3ed1f23446ae0b1e99de00de1b45bbde00a2aeca6ba0c",
+        "blender": "4.3.2",
+        "textures": [
+          [
+            512,
+            512
+          ]
+        ]
+      },
+      "status": "validated component",
+      "texture_sha256": "451e1d7a53b8e76f4b2ee58742e241509fee5f82cf2cee6e3f7aca86ba718abe",
+      "license_sha256": "4d8c22b1ef221678c8c798cb67e20f8a94afa3f702756dc820c1069cdae016ec"
+    },
+    {
+      "id": "V41-KENNEY-PIRATE-KIT-STRUCTURE",
+      "kit": "pirate-kit",
+      "source": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/pirate-kit/Models/GLB%20format/structure.glb",
+      "creator": "Kenney",
+      "license": "CC0-1.0",
+      "sha256": "b82b2f949063fc418576dc14fcaedf407db6badf87dc529a33114e2f62606f9a",
+      "bytes": 27988,
+      "validation": {
+        "solid_only": false,
+        "material_details": [
+          {
+            "pbrMetallicRoughness": {
+              "baseColorTexture": {
+                "index": 0,
+                "extensions": {
+                  "KHR_texture_transform": {
+                    "texCoord": 0
+                  }
+                }
+              },
+              "metallicFactor": 0.0
+            },
+            "doubleSided": true,
+            "name": "colormap"
+          }
+        ],
+        "vertices": 512,
+        "faces": 276,
+        "edges": 670,
+        "small_faces": 0,
+        "uv": true,
+        "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+        "solid_primitives": 0,
+        "materials": 1,
+        "images": [
+          [
+            512,
+            512
+          ]
+        ],
+        "bounds": [
+          2.5,
+          2.5,
+          2.2
+        ],
+        "armatures": 0,
+        "actions": 0,
+        "geometry": "af2eec099a2cfc7ac8f197466cd1b9795f408b9379f19d1be0f5d7239fd88a48",
+        "blender": "4.3.2",
+        "textures": [
+          [
+            512,
+            512
+          ]
+        ]
+      },
+      "status": "validated component",
+      "texture_sha256": "451e1d7a53b8e76f4b2ee58742e241509fee5f82cf2cee6e3f7aca86ba718abe",
+      "license_sha256": "4d8c22b1ef221678c8c798cb67e20f8a94afa3f702756dc820c1069cdae016ec"
+    },
+    {
+      "id": "V41-KENNEY-PIRATE-KIT-TOWER-BASE-DOOR",
+      "kit": "pirate-kit",
+      "source": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/pirate-kit/Models/GLB%20format/tower-base-door.glb",
+      "creator": "Kenney",
+      "license": "CC0-1.0",
+      "sha256": "b53f9cb400834ad802e9cf48ca55b7a6111c54cad660afc8a5bbc4b3c41b6eb6",
+      "bytes": 12592,
+      "validation": {
+        "solid_only": false,
+        "material_details": [
+          {
+            "pbrMetallicRoughness": {
+              "baseColorTexture": {
+                "index": 0,
+                "extensions": {
+                  "KHR_texture_transform": {
+                    "texCoord": 0
+                  }
+                }
+              },
+              "metallicFactor": 0.0
+            },
+            "doubleSided": true,
+            "name": "colormap"
+          }
+        ],
+        "vertices": 218,
+        "faces": 130,
+        "edges": 304,
+        "small_faces": 0,
+        "uv": true,
+        "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+        "solid_primitives": 0,
+        "materials": 1,
+        "images": [
+          [
+            512,
+            512
+          ]
+        ],
+        "bounds": [
+          3.15967,
+          3.55989,
+          2.0
+        ],
+        "armatures": 0,
+        "actions": 0,
+        "geometry": "59d75f3115fa08fe7064c5643097036751a014e8decdcc656188c6df5ba698b4",
+        "blender": "4.3.2",
+        "textures": [
+          [
+            512,
+            512
+          ]
+        ]
+      },
+      "status": "validated component",
+      "texture_sha256": "451e1d7a53b8e76f4b2ee58742e241509fee5f82cf2cee6e3f7aca86ba718abe",
+      "license_sha256": "4d8c22b1ef221678c8c798cb67e20f8a94afa3f702756dc820c1069cdae016ec"
+    },
+    {
+      "id": "V41-KENNEY-PIRATE-KIT-TOWER-BASE",
+      "kit": "pirate-kit",
+      "source": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/pirate-kit/Models/GLB%20format/tower-base.glb",
+      "creator": "Kenney",
+      "license": "CC0-1.0",
+      "sha256": "18277cd7710d86d4161c524c41f55f1d0faf5e48baab7e73f4748a7054a46c96",
+      "bytes": 5772,
+      "validation": {
+        "solid_only": false,
+        "material_details": [
+          {
+            "pbrMetallicRoughness": {
+              "baseColorTexture": {
+                "index": 0,
+                "extensions": {
+                  "KHR_texture_transform": {
+                    "texCoord": 0
+                  }
+                }
+              },
+              "metallicFactor": 0.0
+            },
+            "doubleSided": true,
+            "name": "colormap"
+          }
+        ],
+        "vertices": 80,
+        "faces": 44,
+        "edges": 106,
+        "small_faces": 0,
+        "uv": true,
+        "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+        "solid_primitives": 0,
+        "materials": 1,
+        "images": [
+          [
+            512,
+            512
+          ]
+        ],
+        "bounds": [
+          3.15967,
+          3.15967,
+          2.0
+        ],
+        "armatures": 0,
+        "actions": 0,
+        "geometry": "470444186fb944e302d38356156c17a3aee5ccf98aed0e28e546c9496d07b9e9",
+        "blender": "4.3.2",
+        "textures": [
+          [
+            512,
+            512
+          ]
+        ]
+      },
+      "status": "validated component",
+      "texture_sha256": "451e1d7a53b8e76f4b2ee58742e241509fee5f82cf2cee6e3f7aca86ba718abe",
+      "license_sha256": "4d8c22b1ef221678c8c798cb67e20f8a94afa3f702756dc820c1069cdae016ec"
+    },
+    {
+      "id": "V41-KENNEY-PIRATE-KIT-TOWER-COMPLETE-LARGE",
+      "kit": "pirate-kit",
+      "source": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/pirate-kit/Models/GLB%20format/tower-complete-large.glb",
+      "creator": "Kenney",
+      "license": "CC0-1.0",
+      "sha256": "3e65bcb990840a59c0b7c0c1237ba41da5a2b5434cab65d6f904a732d4899eb0",
+      "bytes": 54660,
+      "validation": {
+        "solid_only": false,
+        "material_details": [
+          {
+            "pbrMetallicRoughness": {
+              "baseColorTexture": {
+                "index": 0,
+                "extensions": {
+                  "KHR_texture_transform": {
+                    "texCoord": 0
+                  }
+                }
+              },
+              "metallicFactor": 0.0
+            },
+            "doubleSided": true,
+            "name": "colormap"
+          }
+        ],
+        "vertices": 1026,
+        "faces": 604,
+        "edges": 1419,
+        "small_faces": 12,
+        "uv": true,
+        "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+        "solid_primitives": 0,
+        "materials": 1,
+        "images": [
+          [
+            512,
+            512
+          ]
+        ],
+        "bounds": [
+          3.62808,
+          3.62808,
+          10.225
+        ],
+        "armatures": 0,
+        "actions": 0,
+        "geometry": "f51b597137a3ed9398318335328604beca9b4d6e353cf6f9a1c9144963380935",
+        "blender": "4.3.2",
+        "textures": [
+          [
+            512,
+            512
+          ]
+        ]
+      },
+      "status": "review",
+      "texture_sha256": "451e1d7a53b8e76f4b2ee58742e241509fee5f82cf2cee6e3f7aca86ba718abe",
+      "license_sha256": "4d8c22b1ef221678c8c798cb67e20f8a94afa3f702756dc820c1069cdae016ec"
+    },
+    {
+      "id": "V41-KENNEY-PIRATE-KIT-TOWER-MIDDLE-WINDOWS",
+      "kit": "pirate-kit",
+      "source": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/pirate-kit/Models/GLB%20format/tower-middle-windows.glb",
+      "creator": "Kenney",
+      "license": "CC0-1.0",
+      "sha256": "69d866461a2b2a48639596145b5befacd398a566fb0bf4c9059b2e1f8f456e58",
+      "bytes": 23188,
+      "validation": {
+        "solid_only": false,
+        "material_details": [
+          {
+            "pbrMetallicRoughness": {
+              "baseColorTexture": {
+                "index": 0,
+                "extensions": {
+                  "KHR_texture_transform": {
+                    "texCoord": 0
+                  }
+                }
+              },
+              "metallicFactor": 0.0
+            },
+            "doubleSided": true,
+            "name": "colormap"
+          }
+        ],
+        "vertices": 416,
+        "faces": 242,
+        "edges": 571,
+        "small_faces": 0,
+        "uv": true,
+        "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+        "solid_primitives": 0,
+        "materials": 1,
+        "images": [
+          [
+            512,
+            512
+          ]
+        ],
+        "bounds": [
+          2.83364,
+          3.07164,
+          2.0
+        ],
+        "armatures": 0,
+        "actions": 0,
+        "geometry": "b77e70133495e1b8b41fb23a680b04e506be991e7c0d3bce3ad3d9330c936e98",
+        "blender": "4.3.2",
+        "textures": [
+          [
+            512,
+            512
+          ]
+        ]
+      },
+      "status": "validated component",
+      "texture_sha256": "451e1d7a53b8e76f4b2ee58742e241509fee5f82cf2cee6e3f7aca86ba718abe",
+      "license_sha256": "4d8c22b1ef221678c8c798cb67e20f8a94afa3f702756dc820c1069cdae016ec"
+    },
+    {
+      "id": "V41-KENNEY-PIRATE-KIT-TOWER-MIDDLE",
+      "kit": "pirate-kit",
+      "source": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/pirate-kit/Models/GLB%20format/tower-middle.glb",
+      "creator": "Kenney",
+      "license": "CC0-1.0",
+      "sha256": "0dfb39c4e8450843d57b8ac27086989070b1cbb50907eace8640a971d9eb07c4",
+      "bytes": 21112,
+      "validation": {
+        "solid_only": false,
+        "material_details": [
+          {
+            "pbrMetallicRoughness": {
+              "baseColorTexture": {
+                "index": 0,
+                "extensions": {
+                  "KHR_texture_transform": {
+                    "texCoord": 0
+                  }
+                }
+              },
+              "metallicFactor": 0.0
+            },
+            "doubleSided": true,
+            "name": "colormap"
+          }
+        ],
+        "vertices": 376,
+        "faces": 210,
+        "edges": 503,
+        "small_faces": 0,
+        "uv": true,
+        "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+        "solid_primitives": 0,
+        "materials": 1,
+        "images": [
+          [
+            512,
+            512
+          ]
+        ],
+        "bounds": [
+          3.05286,
+          3.05286,
+          2.0
+        ],
+        "armatures": 0,
+        "actions": 0,
+        "geometry": "bb89afc44a9fc5b5ce4e55b131e5bfe9ed4ca1be85c57c4e679c9980182b9bfe",
+        "blender": "4.3.2",
+        "textures": [
+          [
+            512,
+            512
+          ]
+        ]
+      },
+      "status": "validated component",
+      "texture_sha256": "451e1d7a53b8e76f4b2ee58742e241509fee5f82cf2cee6e3f7aca86ba718abe",
+      "license_sha256": "4d8c22b1ef221678c8c798cb67e20f8a94afa3f702756dc820c1069cdae016ec"
+    },
+    {
+      "id": "V41-KENNEY-PIRATE-KIT-TOWER-ROOF",
+      "kit": "pirate-kit",
+      "source": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/pirate-kit/Models/GLB%20format/tower-roof.glb",
+      "creator": "Kenney",
+      "license": "CC0-1.0",
+      "sha256": "41a84e37594bd3eff2552c7aceb208c9790cff5d22db32350853e6a91929709b",
+      "bytes": 11772,
+      "validation": {
+        "solid_only": false,
+        "material_details": [
+          {
+            "pbrMetallicRoughness": {
+              "baseColorTexture": {
+                "index": 0,
+                "extensions": {
+                  "KHR_texture_transform": {
+                    "texCoord": 0
+                  }
+                }
+              },
+              "metallicFactor": 0.0
+            },
+            "doubleSided": true,
+            "name": "colormap"
+          }
+        ],
+        "vertices": 200,
+        "faces": 110,
+        "edges": 265,
+        "small_faces": 0,
+        "uv": true,
+        "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+        "solid_primitives": 0,
+        "materials": 1,
+        "images": [
+          [
+            512,
+            512
+          ]
+        ],
+        "bounds": [
+          3.62808,
+          3.62808,
+          3.44
+        ],
+        "armatures": 0,
+        "actions": 0,
+        "geometry": "368224d315d616a66dba34657cffb8229bb688dc738f271c979460b3462dfe94",
+        "blender": "4.3.2",
+        "textures": [
+          [
+            512,
+            512
+          ]
+        ]
+      },
+      "status": "validated component",
+      "texture_sha256": "451e1d7a53b8e76f4b2ee58742e241509fee5f82cf2cee6e3f7aca86ba718abe",
+      "license_sha256": "4d8c22b1ef221678c8c798cb67e20f8a94afa3f702756dc820c1069cdae016ec"
+    },
+    {
+      "id": "V41-KENNEY-PIRATE-KIT-TOWER-TOP",
+      "kit": "pirate-kit",
+      "source": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/pirate-kit/Models/GLB%20format/tower-top.glb",
+      "creator": "Kenney",
+      "license": "CC0-1.0",
+      "sha256": "256c7f2e1d0929a8736a9ea168fa261edcc4aa68ff693c63ee201eeec16a0761",
+      "bytes": 29484,
+      "validation": {
+        "solid_only": false,
+        "material_details": [
+          {
+            "pbrMetallicRoughness": {
+              "baseColorTexture": {
+                "index": 0,
+                "extensions": {
+                  "KHR_texture_transform": {
+                    "texCoord": 0
+                  }
+                }
+              },
+              "metallicFactor": 0.0
+            },
+            "doubleSided": true,
+            "name": "colormap"
+          }
+        ],
+        "vertices": 536,
+        "faces": 334,
+        "edges": 769,
+        "small_faces": 13,
+        "uv": true,
+        "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+        "solid_primitives": 0,
+        "materials": 1,
+        "images": [
+          [
+            512,
+            512
+          ]
+        ],
+        "bounds": [
+          3.35368,
+          3.35368,
+          2.785
+        ],
+        "armatures": 0,
+        "actions": 0,
+        "geometry": "b0ae417b770f2e2d5b7928efe377fc99d7de694e5cb8474616bf0136f2cb6a14",
+        "blender": "4.3.2",
+        "textures": [
+          [
+            512,
+            512
+          ]
+        ]
+      },
+      "status": "review",
+      "texture_sha256": "451e1d7a53b8e76f4b2ee58742e241509fee5f82cf2cee6e3f7aca86ba718abe",
+      "license_sha256": "4d8c22b1ef221678c8c798cb67e20f8a94afa3f702756dc820c1069cdae016ec"
+    },
+    {
+      "id": "V41-KENNEY-PIRATE-KIT-TOWER-WATCH",
+      "kit": "pirate-kit",
+      "source": "https://raw.githubusercontent.com/OmniTender-Systems/game-3d-assets/b8984ce96e222b5d5ba5a7a17b9a5faa3be38995/vendor/kenney/pirate-kit/Models/GLB%20format/tower-watch.glb",
+      "creator": "Kenney",
+      "license": "CC0-1.0",
+      "sha256": "0cdba767016b9ee8831084f94357f6b6dd00e2f10c6db41d81f15352dff5c4b4",
+      "bytes": 21672,
+      "validation": {
+        "solid_only": false,
+        "material_details": [
+          {
+            "pbrMetallicRoughness": {
+              "baseColorTexture": {
+                "index": 0,
+                "extensions": {
+                  "KHR_texture_transform": {
+                    "texCoord": 0
+                  }
+                }
+              },
+              "metallicFactor": 0.0
+            },
+            "doubleSided": true,
+            "name": "colormap"
+          }
+        ],
+        "vertices": 384,
+        "faces": 248,
+        "edges": 564,
+        "small_faces": 12,
+        "uv": true,
+        "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+        "solid_primitives": 0,
+        "materials": 1,
+        "images": [
+          [
+            512,
+            512
+          ]
+        ],
+        "bounds": [
+          3.0488,
+          3.0488,
+          2.785
+        ],
+        "armatures": 0,
+        "actions": 0,
+        "geometry": "8ff56891b08132fa5a5777a2c90aee7d1f63cda2dee92790c6731beed813d516",
+        "blender": "4.3.2",
+        "textures": [
+          [
+            512,
+            512
+          ]
+        ]
+      },
+      "status": "review",
+      "texture_sha256": "451e1d7a53b8e76f4b2ee58742e241509fee5f82cf2cee6e3f7aca86ba718abe",
+      "license_sha256": "4d8c22b1ef221678c8c798cb67e20f8a94afa3f702756dc820c1069cdae016ec"
+    }
+  ],
+  "standalone_counted": 0,
+  "independent_sha256_matches": 80,
+  "visual_review": "Single-view contact sheet. Dark or occluded surfaces need further views.",
+  "review_flags": [
+    "V41-KENNEY-HOLIDAY-KIT-CABIN-DOOR-ROTATE",
+    "V41-KENNEY-HOLIDAY-KIT-CABIN-DOORWAY-LEFT",
+    "V41-KENNEY-HOLIDAY-KIT-CABIN-DOORWAY-RIGHT",
+    "V41-KENNEY-HOLIDAY-KIT-CABIN-DOORWAY",
+    "V41-KENNEY-HOLIDAY-KIT-CABIN-OVERHANG-DOOR-ROTATE",
+    "V41-KENNEY-HOLIDAY-KIT-CABIN-OVERHANG-DOORWAY",
+    "V41-KENNEY-HOLIDAY-KIT-CABIN-WALL-LOW",
+    "V41-KENNEY-HOLIDAY-KIT-CABIN-WALL-ROOF-CENTER",
+    "V41-KENNEY-HOLIDAY-KIT-CABIN-WALL-ROOF",
+    "V41-KENNEY-HOLIDAY-KIT-CABIN-WALL-WREATH",
+    "V41-KENNEY-HOLIDAY-KIT-CABIN-WALL",
+    "V41-KENNEY-HOLIDAY-KIT-CABIN-WINDOW-A",
+    "V41-KENNEY-HOLIDAY-KIT-CABIN-WINDOW-B",
+    "V41-KENNEY-HOLIDAY-KIT-CABIN-WINDOW-C",
+    "V41-KENNEY-HOLIDAY-KIT-CABIN-WINDOW-LARGE",
+    "V41-KENNEY-MODULAR-DUNGEON-KIT-GATE-DOOR-WINDOW",
+    "V41-KENNEY-MODULAR-DUNGEON-KIT-GATE-DOOR",
+    "V41-KENNEY-MODULAR-DUNGEON-KIT-STAIRS-WIDE",
+    "V41-KENNEY-PIRATE-KIT-TOWER-COMPLETE-LARGE",
+    "V41-KENNEY-PIRATE-KIT-TOWER-TOP",
+    "V41-KENNEY-PIRATE-KIT-TOWER-WATCH"
+  ]
+}
