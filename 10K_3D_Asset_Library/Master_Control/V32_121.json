@@ -1,0 +1,61 @@
+{
+  "candidate_review": {
+    "refs": [],
+    "omit": []
+  },
+  "previous_master": "f46a27583de3a5366c9e155051bbe5423853e813",
+  "receipts": [
+    {
+      "sha": "c965580f2707119867d83a44fd8985fbb888023d",
+      "repo": "oddlyloopchannelofficial-max/muse-3d-objects",
+      "entries": [
+        {
+          "path": "Delivery/V25/V32-CMA-126730.glb.gz",
+          "sha": "57e5a49c39bd30bf3d1daf783d78b36550b5180b",
+          "verified": true,
+          "source": "https://openaccess-api.clevelandart.org/api/artworks/126730",
+          "license": "CC0-1.0",
+          "evidence": "https://openaccess-api.clevelandart.org/api/artworks/126730",
+          "packed_sha256": "dda448ad97149d9692687cb8ee0be65f6e8b7003c84d6ec7c079b4bc5fa0225e",
+          "slug": "126730",
+          "sha256": "f44147bb9a9e64b073f44a71f9a5a1bc700084d0e06ffd5e5a0447ae52bb52ca",
+          "ref": null,
+          "url": "https://openaccess-api.clevelandart.org/api/artworks/126730",
+          "download": "https://3d.clevelandart.org/1949.158/mobile/1949.158.glb",
+          "name": "Gigaku Mask of Young Persian Boy (Taikōji)",
+          "geometry": "9b2cf911d3971afda712e2fef405afef058b80eeabf402430b7ede4d3a1354a9",
+          "scene": "Japan, Nara period (710–94)",
+          "accession": "1949.158",
+          "published_sha256": "f44147bb9a9e64b073f44a71f9a5a1bc700084d0e06ffd5e5a0447ae52bb52ca",
+          "artists": [],
+          "rights": "CC0"
+        },
+        {
+          "path": "Delivery/V25/V32-CMA-286706.glb.gz",
+          "sha": "b4a173b28c3b595ccb1551b1fb0002d77b5107ec",
+          "verified": true,
+          "source": "https://openaccess-api.clevelandart.org/api/artworks/286706",
+          "license": "CC0-1.0",
+          "evidence": "https://openaccess-api.clevelandart.org/api/artworks/286706",
+          "packed_sha256": "3d30ca6ce5265a4dc7703e27a0f86128ee755d25cfbb3cf555689c891ac501a9",
+          "slug": "286706",
+          "sha256": "50267882f1359542aa51f68947b34c7b654351672b7598146a39ef876cf1ec3d",
+          "ref": null,
+          "url": "https://openaccess-api.clevelandart.org/api/artworks/286706",
+          "download": "https://3d.clevelandart.org/2016.56/mobile/2016.56.glb",
+          "name": "Ram Mask (Bolo)",
+          "geometry": "340b8899e7d2391e11bdc06840b75258e5a460e10bbada8fb668227cf42bab50",
+          "scene": "Africa, West Africa, Burkina Faso, Bobo-style blacksmith-carver",
+          "accession": "2016.56",
+          "published_sha256": "50267882f1359542aa51f68947b34c7b654351672b7598146a39ef876cf1ec3d",
+          "artists": [],
+          "rights": "CC0"
+        }
+      ]
+    }
+  ],
+  "original_bytes": 13533924,
+  "packed_bytes": 13486381,
+  "excluded": {},
+  "verification": "Remote Git checkout, blob ID, gzip CRC and catalog byte count and original SHA256, normalized vertices compared against available fingerprints. Blender mesh and image checks. Single view screened."
+}
