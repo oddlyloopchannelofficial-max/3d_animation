@@ -1,0 +1,57 @@
+{
+  "candidate_review": {
+    "refs": [],
+    "omit": [],
+    "indian": [
+      "50"
+    ],
+    "contexts": {
+      "50": "Frank McMains describes a brass hand bell from India. Creator-reported origin. Tested at 18 cm for scene use only."
+    },
+    "holds": {
+      "39": "Gazebo 37636 imported versus 37692 catalog faces"
+    }
+  },
+  "previous_master": "671c288d00f7ab425fc95dc1cf74de91255a8a3b",
+  "receipts": [
+    {
+      "sha": "c86d42d0a123fff8120a435ffe35a94c7dba2776",
+      "repo": "oddlyloopchannelofficial-max/muse-3d-objects",
+      "entries": [
+        {
+          "path": "Delivery/V25/V32-SK-0E38F4E9FECB4DD49F7E4AA00FCC121D.glb.gz",
+          "sha": "fd74baaf870e834df33e74adfecd0a9611479d03",
+          "verified": true,
+          "source": "https://sketchfab.com/3d-models/prayer-bell-0e38f4e9fecb4dd49f7e4aa00fcc121d",
+          "license": "CC-BY-4.0",
+          "evidence": "https://sketchfab.com/3d-models/prayer-bell-0e38f4e9fecb4dd49f7e4aa00fcc121d",
+          "packed_sha256": "972438444dbf9bad0a8536fe9ca58b4982c2afa38436a0b57c9473bc9b357f4a",
+          "slug": "50",
+          "sha256": "e94b2571514ff5b55756ae6bea3d5740bef76a8fa9ad38a01962844319a3be23",
+          "ref": "https://sketchfab.com/3d-models/prayer-bell-0e38f4e9fecb4dd49f7e4aa00fcc121d",
+          "url": "https://sketchfab.com/3d-models/prayer-bell-0e38f4e9fecb4dd49f7e4aa00fcc121d",
+          "download": "https://images.artheonmuseum.org/ugc/sketchfab/0e38f4e9fecb4dd49f7e4aa00fcc121d.glb",
+          "name": "Prayer Bell",
+          "geometry": "e0f0478548ed90b6ec612248f77a74eb0732bdb2eab81693ad725eccf2f0fe96",
+          "scene": "Frank McMains describes a brass hand bell from India. Creator-reported origin. Tested at 18 cm for scene use only.",
+          "creator": "Frank McMains (https://sketchfab.com/frankmcmains)",
+          "credit": "Prayer Bell by Frank McMains (https://sketchfab.com/frankmcmains) — https://sketchfab.com/3d-models/prayer-bell-0e38f4e9fecb4dd49f7e4aa00fcc121d — CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ — ArtHéon GLB preserved unchanged. Preview rendered in Blender. Retain this attribution on redistribution.",
+          "license_record": {
+            "uid": "322a749bcfa841b29dff1e8a1bb74b0b",
+            "label": "CC Attribution"
+          },
+          "provider_metadata": {
+            "author": "Frank McMains (https://sketchfab.com/frankmcmains)",
+            "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+            "source": "https://sketchfab.com/3d-models/prayer-bell-0e38f4e9fecb4dd49f7e4aa00fcc121d",
+            "title": "Prayer Bell"
+          }
+        }
+      ]
+    }
+  ],
+  "original_bytes": 6786088,
+  "packed_bytes": 5813149,
+  "excluded": {},
+  "verification": "Remote Git checkout, blob ID, gzip CRC and catalog byte count and original SHA256, normalized vertices compared against available fingerprints. Blender mesh and image checks. Single view screened."
+}
