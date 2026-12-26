@@ -1,0 +1,40 @@
+{
+  "candidate_review": {
+    "refs": [],
+    "omit": []
+  },
+  "previous_master": "6ed88e0ba9202e91d9a075ddecc2825fa13921cb",
+  "receipts": [
+    {
+      "sha": "4c717b54917749c53f935ad0bcbc9ea385383fcb",
+      "repo": "oddlyloopchannelofficial-max/muse-3d-objects",
+      "entries": [
+        {
+          "path": "Delivery/V25/V32-CMA-155054.glb.gz",
+          "sha": "854bf4253b39fd01e812f1c5c11d2d5154d831d5",
+          "verified": true,
+          "source": "https://openaccess-api.clevelandart.org/api/artworks/155054",
+          "license": "CC0-1.0",
+          "evidence": "https://openaccess-api.clevelandart.org/api/artworks/155054",
+          "packed_sha256": "bf03bbe7b762744c0ae77124f7a8c9144b44bad8c79619f2b0d2b568568833f8",
+          "slug": "155054",
+          "sha256": "8da07d12be7ebfccd20962556e1bb07a7b0110865dbb5e9bb0a89ebedd09a607",
+          "ref": null,
+          "url": "https://openaccess-api.clevelandart.org/api/artworks/155054",
+          "download": "https://3d.clevelandart.org/1989.70/mobile/1989.70.glb",
+          "name": "Storage Jar, Echizen Ware",
+          "geometry": "14ff18c4d326511bb617dcf28637e1bebbfc01670378b45cdbec6ef4e6624587",
+          "scene": "Japan, Muromachi period (1392–1573)",
+          "accession": "1989.70",
+          "published_sha256": "8da07d12be7ebfccd20962556e1bb07a7b0110865dbb5e9bb0a89ebedd09a607",
+          "artists": [],
+          "rights": "CC0"
+        }
+      ]
+    }
+  ],
+  "original_bytes": 11892764,
+  "packed_bytes": 11867487,
+  "excluded": {},
+  "verification": "Remote Git checkout, blob ID, gzip CRC and catalog byte count and original SHA256, normalized vertices compared against available fingerprints. Blender mesh and image checks. Single view screened."
+}
