@@ -1,0 +1,54 @@
+{
+  "candidate_review": {
+    "refs": [],
+    "omit": [],
+    "indian": [
+      "115"
+    ],
+    "contexts": {
+      "115": "EqualizerX identifies this distinct second set as a conjectural reconstruction of Rajagriha, present-day Rajgir, Bihar, India. One collection including demo. Catalog 116775 faces. GLB 116359 triangles including four repeated index triplets ignoring winding. Blender 116355 faces. Sorted per-mesh counts match unique source counts across 17 instances. Physical scale and production topology unapproved."
+    }
+  },
+  "previous_master": "3d1560012f7ecbb100afc67ed2ae3919543d3045",
+  "receipts": [
+    {
+      "sha": "adf4e6fcacff15084b823f85a4cc05a007787884",
+      "repo": "oddlyloopchannelofficial-max/muse-3d-architecture",
+      "entries": [
+        {
+          "path": "Delivery/V25/V32-SK-43CAB28DEA5A47F69F8E30640CB9DD50.glb.gz",
+          "sha": "b7023dfa86a1b9c50a0dd32733e73c96ce64f14b",
+          "verified": true,
+          "source": "https://sketchfab.com/3d-models/ancient-fortress-asset-pack-part-2-43cab28dea5a47f69f8e30640cb9dd50",
+          "license": "CC-BY-4.0",
+          "evidence": "https://sketchfab.com/3d-models/ancient-fortress-asset-pack-part-2-43cab28dea5a47f69f8e30640cb9dd50",
+          "packed_sha256": "495a3ef5e6d3868123eb8b3e0fd504e8b23489366788a8993bc0835a54e05b0b",
+          "slug": "115",
+          "sha256": "cc4627f8fc67595168bdb3dadd35af2a663edd6b02f228087777036566163904",
+          "ref": "https://sketchfab.com/3d-models/ancient-fortress-asset-pack-part-2-43cab28dea5a47f69f8e30640cb9dd50",
+          "url": "https://sketchfab.com/3d-models/ancient-fortress-asset-pack-part-2-43cab28dea5a47f69f8e30640cb9dd50",
+          "download": "https://images.artheonmuseum.org/ugc/sketchfab/43cab28dea5a47f69f8e30640cb9dd50.glb",
+          "name": "Ancient Fortress Asset Pack - Part 2",
+          "geometry": "2d551401965900e15a4debf3b35ae4fbf8481cd4ded826d8e211a87f034eca16",
+          "scene": "EqualizerX identifies this distinct second set as a conjectural reconstruction of Rajagriha, present-day Rajgir, Bihar, India. One collection including demo. Catalog 116775 faces. GLB 116359 triangles including four repeated index triplets ignoring winding. Blender 116355 faces. Sorted per-mesh counts match unique source counts across 17 instances. Physical scale and production topology unapproved.",
+          "creator": "EqualizerX (https://sketchfab.com/EqualizerX)",
+          "credit": "Ancient Fortress Asset Pack - Part 2 by EqualizerX (https://sketchfab.com/EqualizerX) — https://sketchfab.com/3d-models/ancient-fortress-asset-pack-part-2-43cab28dea5a47f69f8e30640cb9dd50 — CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ — ArtHéon GLB preserved unchanged. Preview rendered in Blender. Retain this attribution on redistribution.",
+          "license_record": {
+            "uid": "322a749bcfa841b29dff1e8a1bb74b0b",
+            "label": "CC Attribution"
+          },
+          "provider_metadata": {
+            "author": "EqualizerX (https://sketchfab.com/EqualizerX)",
+            "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+            "source": "https://sketchfab.com/3d-models/ancient-fortress-asset-pack-part-2-43cab28dea5a47f69f8e30640cb9dd50",
+            "title": "Ancient Fortress Asset Pack - Part 2"
+          }
+        }
+      ]
+    }
+  ],
+  "original_bytes": 9816548,
+  "packed_bytes": 6655158,
+  "excluded": {},
+  "verification": "Remote Git checkout, blob ID, gzip CRC and catalog byte count and original SHA256, normalized vertices compared against available fingerprints. Blender mesh and image checks. Single view screened."
+}

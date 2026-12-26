@@ -105914,5 +105914,89 @@
       "zero_area_faces": 0,
       "physical_scale_verified": false
     }
+  },
+  "V32-SK-43CAB28DEA5A47F69F8E30640CB9DD50": {
+    "solid_only": false,
+    "material_details": [
+      {
+        "name": "Text__0",
+        "doubleSided": true,
+        "pbrMetallicRoughness": {
+          "roughnessFactor": 0.6,
+          "metallicFactor": 0
+        }
+      },
+      {
+        "name": "MainMaterial",
+        "alphaMode": "BLEND",
+        "doubleSided": true,
+        "pbrMetallicRoughness": {
+          "roughnessFactor": 0.8142947938886336,
+          "metallicFactor": 0,
+          "baseColorTexture": {
+            "index": 0
+          },
+          "metallicRoughnessTexture": {
+            "index": 2
+          }
+        },
+        "normalTexture": {
+          "index": 1,
+          "texCoord": 1
+        }
+      }
+    ],
+    "vertices": 110315,
+    "faces": 116355,
+    "edges": 215140,
+    "small_faces": 0,
+    "uv": true,
+    "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+    "solid_primitives": 1,
+    "materials": 2,
+    "images": [
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ]
+    ],
+    "bounds": [
+      240.79248,
+      121.89708,
+      37.74541
+    ],
+    "armatures": 0,
+    "actions": 0,
+    "geometry": "2d551401965900e15a4debf3b35ae4fbf8481cd4ded826d8e211a87f034eca16",
+    "blender": "4.3.2",
+    "textures": [
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ]
+    ],
+    "mesh_review": {
+      "mesh_instances": 17,
+      "indexed_triangles": 116359,
+      "repeated_index_triplets_ignoring_winding": 4,
+      "unique_face_counts_match_import_by_sorted_mesh_size": true,
+      "production_topology_approved": false
+    }
   }
 }
