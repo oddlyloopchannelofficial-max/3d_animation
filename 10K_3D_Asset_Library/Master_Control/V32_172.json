@@ -1,0 +1,54 @@
+{
+  "candidate_review": {
+    "refs": [],
+    "omit": [],
+    "indian": [
+      "20"
+    ],
+    "contexts": {
+      "20": "Creator describes the mandir and koil in Indian languages and Vedic temple design. Indian scene reference only. No specific site verified. Catalog 100692 faces. GLB 100502 indexed triangles including 0 repeated triplets ignoring winding. Sorted mesh counts after excluding repetitions match Blender import of 100502 faces. Physical scale unverified. Catalog discrepancy unresolved."
+    }
+  },
+  "previous_master": "3e170a61151a37b387a1fea5378ff5919ed10e0f",
+  "receipts": [
+    {
+      "sha": "22604f09c63ab98e0e9c81ae3f81a712c39814fc",
+      "repo": "oddlyloopchannelofficial-max/muse-3d-architecture",
+      "entries": [
+        {
+          "path": "Delivery/V25/V32-SK-1B1D870FE82047578EBB5E0267974414.glb.gz",
+          "sha": "012eeadc84cb1612a3c827d9993b5fbe6e6d6fce",
+          "verified": true,
+          "source": "https://sketchfab.com/3d-models/hindu-temple-1b1d870fe82047578ebb5e0267974414",
+          "license": "CC-BY-4.0",
+          "evidence": "https://sketchfab.com/3d-models/hindu-temple-1b1d870fe82047578ebb5e0267974414",
+          "packed_sha256": "916a971aa84343798aa88f80e61f3f1207ec65b74d0339eccc0992cd61ed7255",
+          "slug": "20",
+          "sha256": "bb5a29a86fc90a45eb83728c488b437c8d65344996ebb3cc53cebde7b08001e7",
+          "ref": "https://sketchfab.com/3d-models/hindu-temple-1b1d870fe82047578ebb5e0267974414",
+          "url": "https://sketchfab.com/3d-models/hindu-temple-1b1d870fe82047578ebb5e0267974414",
+          "download": "https://images.artheonmuseum.org/ugc/sketchfab/1b1d870fe82047578ebb5e0267974414.glb",
+          "name": "Hindu temple",
+          "geometry": "e6cd8e1993fcc2746960355fc9df567ba9daffb1c8f5c4fead6f12c9d50b601a",
+          "scene": "Creator describes the mandir and koil in Indian languages and Vedic temple design. Indian scene reference only. No specific site verified. Catalog 100692 faces. GLB 100502 indexed triangles including 0 repeated triplets ignoring winding. Sorted mesh counts after excluding repetitions match Blender import of 100502 faces. Physical scale unverified. Catalog discrepancy unresolved.",
+          "creator": "Amagi_Arts (https://sketchfab.com/natsuboy304)",
+          "credit": "Hindu temple by Amagi_Arts (https://sketchfab.com/natsuboy304) — https://sketchfab.com/3d-models/hindu-temple-1b1d870fe82047578ebb5e0267974414 — CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ — ArtHéon GLB preserved unchanged. Preview rendered in Blender. Retain this attribution on redistribution.",
+          "license_record": {
+            "uid": "322a749bcfa841b29dff1e8a1bb74b0b",
+            "label": "CC Attribution"
+          },
+          "provider_metadata": {
+            "author": "Amagi_Arts (https://sketchfab.com/natsuboy304)",
+            "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+            "source": "https://sketchfab.com/3d-models/hindu-temple-1b1d870fe82047578ebb5e0267974414",
+            "title": "Hindu temple"
+          }
+        }
+      ]
+    }
+  ],
+  "original_bytes": 8120576,
+  "packed_bytes": 4004951,
+  "excluded": {},
+  "verification": "Remote Git checkout, blob ID, gzip CRC and catalog byte count and original SHA256, normalized vertices compared against available fingerprints. Blender mesh and image checks. Single view screened."
+}
