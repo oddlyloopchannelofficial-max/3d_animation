@@ -103306,5 +103306,74 @@
       "physical_scale_verified": false,
       "max_error_m": 2.79043969320103e-07
     }
+  },
+  "V32-SK-04547E66984D44E9A19DD517BBBFF4FB": {
+    "solid_only": false,
+    "material_details": [
+      {
+        "name": "walls_Baked",
+        "doubleSided": true,
+        "pbrMetallicRoughness": {
+          "baseColorTexture": {
+            "index": 0
+          },
+          "metallicRoughnessTexture": {
+            "index": 1
+          }
+        },
+        "extensions": {
+          "KHR_materials_specular": {
+            "specularTexture": {
+              "index": 2
+            }
+          }
+        }
+      }
+    ],
+    "vertices": 89158,
+    "faces": 149512,
+    "edges": 238269,
+    "small_faces": 0,
+    "uv": true,
+    "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+    "solid_primitives": 0,
+    "materials": 1,
+    "images": [
+      [
+        4096,
+        4096
+      ],
+      [
+        4096,
+        4096
+      ],
+      [
+        4096,
+        4096
+      ]
+    ],
+    "bounds": [
+      3.73102,
+      6.93384,
+      2.72304
+    ],
+    "armatures": 0,
+    "actions": 0,
+    "geometry": "b8b55beef917434a4759cf53677ea341669ae7a6c57bb3928b9dc82a64506d79",
+    "blender": "4.3.2",
+    "textures": [
+      [
+        4096,
+        4096
+      ],
+      [
+        4096,
+        4096
+      ],
+      [
+        4096,
+        4096
+      ]
+    ]
   }
 }
