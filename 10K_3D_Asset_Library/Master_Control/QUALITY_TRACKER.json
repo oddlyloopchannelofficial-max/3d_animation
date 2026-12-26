@@ -106864,5 +106864,121 @@
         2048
       ]
     ]
+  },
+  "V32-SK-1D75F15D1CBA49738C1A13E9E2846CB0": {
+    "solid_only": false,
+    "material_details": [
+      {
+        "name": "Material_0",
+        "doubleSided": true,
+        "pbrMetallicRoughness": {
+          "baseColorFactor": [
+            0.5,
+            0.5,
+            0.5,
+            1
+          ],
+          "metallicFactor": 0
+        },
+        "extensions": {
+          "KHR_materials_unlit": {}
+        }
+      },
+      {
+        "name": "Material_1",
+        "doubleSided": true,
+        "pbrMetallicRoughness": {
+          "metallicFactor": 0,
+          "baseColorTexture": {
+            "index": 0
+          }
+        },
+        "extensions": {
+          "KHR_materials_unlit": {}
+        }
+      },
+      {
+        "name": "Material_2",
+        "doubleSided": true,
+        "pbrMetallicRoughness": {
+          "metallicFactor": 0,
+          "baseColorTexture": {
+            "index": 1
+          }
+        },
+        "extensions": {
+          "KHR_materials_unlit": {}
+        }
+      },
+      {
+        "name": "Material_3",
+        "doubleSided": true,
+        "pbrMetallicRoughness": {
+          "metallicFactor": 0,
+          "baseColorTexture": {
+            "index": 2
+          }
+        },
+        "extensions": {
+          "KHR_materials_unlit": {}
+        }
+      }
+    ],
+    "vertices": 115294,
+    "faces": 144710,
+    "edges": 259320,
+    "small_faces": 0,
+    "uv": true,
+    "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+    "solid_primitives": 1,
+    "materials": 4,
+    "images": [
+      [
+        4096,
+        4096
+      ],
+      [
+        4096,
+        4096
+      ],
+      [
+        4096,
+        4096
+      ]
+    ],
+    "bounds": [
+      8.50262,
+      6.36364,
+      11.9424
+    ],
+    "armatures": 0,
+    "actions": 0,
+    "geometry": "c9bbf0d0a2945fb20d3e2816bf241c6394f76229f2fa49d97d6fddf86f8c32d8",
+    "blender": "4.3.2",
+    "textures": [
+      [
+        4096,
+        4096
+      ],
+      [
+        4096,
+        4096
+      ],
+      [
+        4096,
+        4096
+      ]
+    ],
+    "scale_review": {
+      "method": "Blender root uniform scale test. Artistic scene dimensions only. No historical measurements. Original file unchanged.",
+      "factor": 0.03768085883132701,
+      "tested_bounds_m": [
+        0.3203861713409424,
+        0.23978717625141144,
+        0.44999999552965164
+      ],
+      "physical_scale_verified": false,
+      "max_error_m": 1.3426844935882087e-07
+    }
   }
 }
