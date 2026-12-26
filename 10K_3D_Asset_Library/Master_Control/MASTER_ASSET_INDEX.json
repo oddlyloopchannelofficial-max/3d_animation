@@ -240582,5 +240582,72 @@
     ],
     "validation": "Master_Control/QUALITY_TRACKER.json",
     "visual_review": "Single view screened. Production review pending."
+  },
+  {
+    "id": "V32-CMA-680766",
+    "name": "Corinthian Helmet",
+    "source": "https://openaccess-api.clevelandart.org/api/artworks/680766",
+    "download": "https://3d.clevelandart.org/2024.63/mobile/2024.63.glb",
+    "sha256": "310abeb21e869e92929b7d59b0076c3732161d2c114738601ef228764342aec8",
+    "bytes": 11849052,
+    "path": "Assets/International/V32-CMA-680766.glb",
+    "batch": 132,
+    "region": "International",
+    "context": "Greek. Cleveland Museum of Art accession 2024.63",
+    "regional_reference": null,
+    "repo": "muse-3d-objects",
+    "category": "objects",
+    "primary_sha256": "310abeb21e869e92929b7d59b0076c3732161d2c114738601ef228764342aec8",
+    "files": [
+      {
+        "path": "Assets/International/V32-CMA-680766.glb",
+        "bytes": 11849052,
+        "sha256": "310abeb21e869e92929b7d59b0076c3732161d2c114738601ef228764342aec8",
+        "package": {
+          "path": "Delivery/V25/V32-CMA-680766.glb.gz",
+          "git_blob": "1856838c012106b79c2483549de45bfd8c97a878",
+          "sha256": "60b54cce79b8cf674ed3c96f085825e2646bf18e0f5d79fc5cf5844707c2d1a5",
+          "bytes": 11774833,
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/1856838c012106b79c2483549de45bfd8c97a878"
+        }
+      }
+    ],
+    "remote_commit": "affc17bfca24bd34023505337950a1ee3101a05f",
+    "remote_verified": true,
+    "master_commit": null,
+    "repository_url": "https://github.com/oddlyloopchannelofficial-max/muse-3d-objects",
+    "preview": "Master_Control/Previews/V32-CMA-680766.jpg",
+    "preview_local": "Previews/V32-CMA-680766.jpg",
+    "preview_file": {
+      "path": "Previews/V32-CMA-680766.jpg",
+      "bytes": 9787,
+      "sha256": "c95f932097222a2bdad05d615e2899455a9d149fb68c105fc1a9f81d81478e8f"
+    },
+    "preview_url": "https://github.com/oddlyloopchannelofficial-max/3d_animation/blob/v21-10k-real-acquisition/10K_3D_Asset_Library/Master_Control/Previews/V32-CMA-680766.jpg",
+    "license": "CC0-1.0",
+    "creator": "Cleveland Museum of Art (3D model provider)",
+    "evidence": "https://openaccess-api.clevelandart.org/api/artworks/680766",
+    "redistribution": "CC0-1.0",
+    "attribution_required": false,
+    "quality_grade": "REVIEW_REQUIRED",
+    "status": "REVIEW_REQUIRED",
+    "selectable": false,
+    "counted_download": true,
+    "dependencies": [],
+    "textures": 4,
+    "muse_compatibility": "LIVE_TEST_PENDING",
+    "tags": [
+      "corinthian",
+      "helmet",
+      "greek.",
+      "cleveland",
+      "museum",
+      "of",
+      "art",
+      "accession",
+      "2024.63"
+    ],
+    "validation": "Master_Control/QUALITY_TRACKER.json",
+    "visual_review": "Single view screened. Production review pending."
   }
 ]

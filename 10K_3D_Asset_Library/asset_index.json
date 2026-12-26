@@ -140918,5 +140918,41 @@
     "muse_compatibility_status": "PENDING",
     "context": "early Byzantium, Constantinople or Syria, Byzantine period, 6th-7th Century. Cleveland Museum of Art accession 1950.379",
     "regional_reference": null
+  },
+  {
+    "asset_id": "V32-CMA-680766",
+    "asset_name": "Corinthian Helmet",
+    "classification": "International",
+    "category": "objects",
+    "batch": 132,
+    "original_source_url": "https://openaccess-api.clevelandart.org/api/artworks/680766",
+    "original_creator": "Cleveland Museum of Art (3D model provider)",
+    "license": "CC0-1.0",
+    "license_evidence": "https://openaccess-api.clevelandart.org/api/artworks/680766",
+    "primary_repository_path": "Assets/International/V32-CMA-680766.glb",
+    "repository": "muse-3d-objects",
+    "revision": "affc17bfca24bd34023505337950a1ee3101a05f",
+    "files": [
+      {
+        "path": "Assets/International/V32-CMA-680766.glb",
+        "bytes": 11849052,
+        "sha256": "310abeb21e869e92929b7d59b0076c3732161d2c114738601ef228764342aec8",
+        "package": {
+          "path": "Delivery/V25/V32-CMA-680766.glb.gz",
+          "git_blob": "1856838c012106b79c2483549de45bfd8c97a878",
+          "sha256": "60b54cce79b8cf674ed3c96f085825e2646bf18e0f5d79fc5cf5844707c2d1a5",
+          "bytes": 11774833,
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/1856838c012106b79c2483549de45bfd8c97a878"
+        }
+      }
+    ],
+    "sha256": "310abeb21e869e92929b7d59b0076c3732161d2c114738601ef228764342aec8",
+    "preview_path": "https://github.com/oddlyloopchannelofficial-max/3d_animation/blob/v21-10k-real-acquisition/10K_3D_Asset_Library/Master_Control/Previews/V32-CMA-680766.jpg",
+    "github_verification_status": "PINNED",
+    "validation": "Master_Control/QUALITY_TRACKER.json#V32-CMA-680766",
+    "production_approval_status": "PENDING",
+    "muse_compatibility_status": "PENDING",
+    "context": "Greek. Cleveland Museum of Art accession 2024.63",
+    "regional_reference": null
   }
 ]
