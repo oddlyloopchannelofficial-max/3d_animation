@@ -103226,5 +103226,85 @@
       "physical_scale_verified": false,
       "max_error_m": 2.4513244475943274e-08
     }
+  },
+  "V32-SK-4B27874F0B2544ECB45FAA98B23A3A98": {
+    "solid_only": false,
+    "material_details": [
+      {
+        "name": "material_0",
+        "doubleSided": true,
+        "pbrMetallicRoughness": {
+          "metallicFactor": 0,
+          "baseColorTexture": {
+            "index": 0
+          },
+          "metallicRoughnessTexture": {
+            "index": 2
+          }
+        },
+        "normalTexture": {
+          "index": 1
+        },
+        "occlusionTexture": {
+          "index": 2
+        }
+      }
+    ],
+    "vertices": 2709,
+    "faces": 4996,
+    "edges": 7778,
+    "small_faces": 0,
+    "uv": true,
+    "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+    "solid_primitives": 0,
+    "materials": 1,
+    "images": [
+      [
+        4096,
+        4096
+      ],
+      [
+        4096,
+        4096
+      ],
+      [
+        4096,
+        4096
+      ]
+    ],
+    "bounds": [
+      140.23386,
+      14.93483,
+      140.15635
+    ],
+    "armatures": 0,
+    "actions": 0,
+    "geometry": "f02b7fa8eafa0750a293f615157b38de3efbd45da5d4323f846c8c22a19be0f4",
+    "blender": "4.3.2",
+    "textures": [
+      [
+        4096,
+        4096
+      ],
+      [
+        4096,
+        4096
+      ],
+      [
+        4096,
+        4096
+      ]
+    ],
+    "scale_review": {
+      "method": "Blender root uniform scale test. Artistic scene dimensions only. No historical measurements. Original file unchanged.",
+      "factor": 0.009983323298369004,
+      "tested_bounds_m": [
+        1.4000000357627869,
+        0.14909882098436356,
+        1.3992260694503784
+      ],
+      "physical_scale_verified": false,
+      "max_error_m": 2.79043969320103e-07
+    }
   }
 }

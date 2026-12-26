@@ -1,0 +1,57 @@
+{
+  "candidate_review": {
+    "refs": [],
+    "omit": [],
+    "indian": [
+      "30"
+    ],
+    "contexts": {
+      "30": "Mega 3D identifies this as a modular India temple wall. Artistic scene reference, no specific site authenticated. Tested at 1.4 m extent only."
+    },
+    "holds": {
+      "39": "Gazebo 37636 imported versus 37692 catalog faces"
+    }
+  },
+  "previous_master": "b12c2d5d43090fddbbf7f97bffec0d1b58dab69d",
+  "receipts": [
+    {
+      "sha": "1819457b08204badd5cb554164ee37ee0c2b49f9",
+      "repo": "oddlyloopchannelofficial-max/muse-3d-architecture",
+      "entries": [
+        {
+          "path": "Delivery/V25/V32-SK-4B27874F0B2544ECB45FAA98B23A3A98.glb.gz",
+          "sha": "80552de7d3de1f7c16f789750850920f91309f74",
+          "verified": true,
+          "source": "https://sketchfab.com/3d-models/free-low-poly-india-temple-wall-modular-4b27874f0b2544ecb45faa98b23a3a98",
+          "license": "CC-BY-4.0",
+          "evidence": "https://sketchfab.com/3d-models/free-low-poly-india-temple-wall-modular-4b27874f0b2544ecb45faa98b23a3a98",
+          "packed_sha256": "e2dd04115ddf5c11dd7a2e204d40fdc53e5a3d63d49bee0e5edc0ec75287c1a4",
+          "slug": "30",
+          "sha256": "5068e2455556c1f5334b0984efcb9e917d47584f62d8957ab12843d717642cb9",
+          "ref": "https://sketchfab.com/3d-models/free-low-poly-india-temple-wall-modular-4b27874f0b2544ecb45faa98b23a3a98",
+          "url": "https://sketchfab.com/3d-models/free-low-poly-india-temple-wall-modular-4b27874f0b2544ecb45faa98b23a3a98",
+          "download": "https://images.artheonmuseum.org/ugc/sketchfab/4b27874f0b2544ecb45faa98b23a3a98.glb",
+          "name": "FREE Low poly India temple wall modular",
+          "geometry": "f02b7fa8eafa0750a293f615157b38de3efbd45da5d4323f846c8c22a19be0f4",
+          "scene": "Mega 3D identifies this as a modular India temple wall. Artistic scene reference, no specific site authenticated. Tested at 1.4 m extent only.",
+          "creator": "Mega 3D (https://sketchfab.com/3dlandscape)",
+          "credit": "FREE Low poly India temple wall modular by Mega 3D (https://sketchfab.com/3dlandscape) — https://sketchfab.com/3d-models/free-low-poly-india-temple-wall-modular-4b27874f0b2544ecb45faa98b23a3a98 — CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ — ArtHéon GLB preserved unchanged. Preview rendered in Blender. Retain this attribution on redistribution.",
+          "license_record": {
+            "uid": "322a749bcfa841b29dff1e8a1bb74b0b",
+            "label": "CC Attribution"
+          },
+          "provider_metadata": {
+            "author": "Mega 3D (https://sketchfab.com/3dlandscape)",
+            "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+            "source": "https://sketchfab.com/3d-models/free-low-poly-india-temple-wall-modular-4b27874f0b2544ecb45faa98b23a3a98",
+            "title": "FREE Low poly India temple wall modular"
+          }
+        }
+      ]
+    }
+  ],
+  "original_bytes": 19601388,
+  "packed_bytes": 19559448,
+  "excluded": {},
+  "verification": "Remote Git checkout, blob ID, gzip CRC and catalog byte count and original SHA256, normalized vertices compared against available fingerprints. Blender mesh and image checks. Single view screened."
+}
