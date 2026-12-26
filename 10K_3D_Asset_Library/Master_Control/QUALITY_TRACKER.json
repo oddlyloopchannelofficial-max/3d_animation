@@ -104899,5 +104899,89 @@
         2048
       ]
     ]
+  },
+  "V32-CMA-140080": {
+    "vertices": 84731,
+    "faces": 160000,
+    "edges": 244647,
+    "small_faces": 0,
+    "uv": true,
+    "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+    "solid_primitives": 0,
+    "materials": 2,
+    "images": [
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ]
+    ],
+    "bounds": [
+      0.11403,
+      0.08044,
+      0.24658
+    ],
+    "armatures": 0,
+    "actions": 2,
+    "geometry": "681fa31035f099309362196df01208d7762a33e02eaea6493281826ebfc59a8d",
+    "blender": "4.3.2",
+    "textures": [
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ]
+    ],
+    "animation_review": {
+      "actions": [
+        [
+          "1963.93.b_Warrior_Figurine_HeaddressAction_1963.93.b_Warrior_Fi",
+          1,
+          600,
+          7
+        ],
+        [
+          "Action.001_1963.93.b_Warrior_Figurine_Headdress_0",
+          1,
+          600,
+          7
+        ]
+      ],
+      "samples_per_action": 101,
+      "finite_nonconstant_curves": true,
+      "scene_transform_samples": 21,
+      "playback_approved": false,
+      "scale_note": "Imported height 24.66 cm versus museum 26.1 cm. Exact scale unverified."
+    }
   }
 }

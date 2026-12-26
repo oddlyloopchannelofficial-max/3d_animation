@@ -1,0 +1,40 @@
+{
+  "candidate_review": {
+    "refs": [],
+    "omit": []
+  },
+  "previous_master": "80a009860dedcc95176fb6748e9c2418ff8c1272",
+  "receipts": [
+    {
+      "sha": "37aff47f6dd13d7fbd9c1630ba6906123f530d30",
+      "repo": "oddlyloopchannelofficial-max/muse-3d-objects",
+      "entries": [
+        {
+          "path": "Delivery/V25/V32-CMA-140080.glb.gz",
+          "sha": "be78583e7251dc3b3e37daba55ba1f171c19b823",
+          "verified": true,
+          "source": "https://openaccess-api.clevelandart.org/api/artworks/140080",
+          "license": "CC0-1.0",
+          "evidence": "https://openaccess-api.clevelandart.org/api/artworks/140080",
+          "packed_sha256": "7fa77f88d16d6d0694042cccd20cccaa858d8b9abf4f53c02258f4fdf235c713",
+          "slug": "140080",
+          "sha256": "49c933050ab3ba3c3ac376824abece5d4bfe4cfb522db9e4ce03b49e854ebcb8",
+          "ref": null,
+          "url": "https://openaccess-api.clevelandart.org/api/artworks/140080",
+          "download": "https://3d.clevelandart.org/1963.93/mobile/1963.93.glb",
+          "name": "Warrior Figurine with Removable Headdress",
+          "geometry": "681fa31035f099309362196df01208d7762a33e02eaea6493281826ebfc59a8d",
+          "scene": "Mexico, Yucatán, Jaina Island region, Campeche, Maya style (250-900)",
+          "accession": "1963.93",
+          "published_sha256": "49c933050ab3ba3c3ac376824abece5d4bfe4cfb522db9e4ce03b49e854ebcb8",
+          "artists": [],
+          "rights": "CC0"
+        }
+      ]
+    }
+  ],
+  "original_bytes": 17387204,
+  "packed_bytes": 17338566,
+  "excluded": {},
+  "verification": "Remote Git checkout, blob ID, gzip CRC and catalog byte count and original SHA256, normalized vertices compared against available fingerprints. Blender mesh and image checks. Single view screened."
+}
