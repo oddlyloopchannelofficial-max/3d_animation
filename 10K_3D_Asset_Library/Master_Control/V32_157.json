@@ -1,0 +1,54 @@
+{
+  "candidate_review": {
+    "refs": [],
+    "omit": [],
+    "indian": [
+      "6"
+    ],
+    "contexts": {
+      "6": "mayurmistry7293 explicitly describes traditional Indian attire. Solid material garment with no image textures. Imported height 83.6 cm. Physical dimensions and fit unverified."
+    }
+  },
+  "previous_master": "5a6db84218567c541273061f4e318b30eaa1de1d",
+  "receipts": [
+    {
+      "sha": "5fac15d6d05d2e3b8a1b53fa0d538efc2c832eae",
+      "repo": "oddlyloopchannelofficial-max/muse-3d-clothing",
+      "entries": [
+        {
+          "path": "Delivery/V25/V32-SK-28C6552F266841E481431F168ED2F7D0.glb.gz",
+          "sha": "6a072a5ba431757066375813eb3845dcdbad0f30",
+          "verified": true,
+          "source": "https://sketchfab.com/3d-models/dhoti-01-28c6552f266841e481431f168ed2f7d0",
+          "license": "CC-BY-4.0",
+          "evidence": "https://sketchfab.com/3d-models/dhoti-01-28c6552f266841e481431f168ed2f7d0",
+          "packed_sha256": "8e998ace14abced153bb3ba98fb6717245271ff62881d20405039d7f4073f900",
+          "slug": "6",
+          "sha256": "cfce7a825d232901a6fbd9414937614eaccbe10814f058af09485dab2ca1209e",
+          "ref": "https://sketchfab.com/3d-models/dhoti-01-28c6552f266841e481431f168ed2f7d0",
+          "url": "https://sketchfab.com/3d-models/dhoti-01-28c6552f266841e481431f168ed2f7d0",
+          "download": "https://images.artheonmuseum.org/ugc/sketchfab/28c6552f266841e481431f168ed2f7d0.glb",
+          "name": "Dhoti 01",
+          "geometry": "14d0e5e249fb41a820970857fd8f77804765d8dbad8b76ade6b3c92b3c2c4772",
+          "scene": "mayurmistry7293 explicitly describes traditional Indian attire. Solid material garment with no image textures. Imported height 83.6 cm. Physical dimensions and fit unverified.",
+          "creator": "mayurmistry7293 (https://sketchfab.com/mayurmistry7293)",
+          "credit": "Dhoti 01 by mayurmistry7293 (https://sketchfab.com/mayurmistry7293) — https://sketchfab.com/3d-models/dhoti-01-28c6552f266841e481431f168ed2f7d0 — CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ — ArtHéon GLB preserved unchanged. Preview rendered in Blender. Retain this attribution on redistribution.",
+          "license_record": {
+            "uid": "322a749bcfa841b29dff1e8a1bb74b0b",
+            "label": "CC Attribution"
+          },
+          "provider_metadata": {
+            "author": "mayurmistry7293 (https://sketchfab.com/mayurmistry7293)",
+            "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+            "source": "https://sketchfab.com/3d-models/dhoti-01-28c6552f266841e481431f168ed2f7d0",
+            "title": "Dhoti 01"
+          }
+        }
+      ]
+    }
+  ],
+  "original_bytes": 1519688,
+  "packed_bytes": 946950,
+  "excluded": {},
+  "verification": "Remote Git checkout, blob ID, gzip CRC and catalog byte count and original SHA256, normalized vertices compared against available fingerprints. Blender mesh and image checks. Single view screened."
+}

@@ -105141,5 +105141,43 @@
         2048
       ]
     ]
+  },
+  "V32-SK-28C6552F266841E481431F168ED2F7D0": {
+    "solid_only": true,
+    "material_details": [
+      {
+        "name": "lambert1",
+        "doubleSided": true,
+        "pbrMetallicRoughness": {
+          "baseColorFactor": [
+            0.5,
+            0.5,
+            0.5,
+            1
+          ],
+          "roughnessFactor": 0.6,
+          "metallicFactor": 0
+        }
+      }
+    ],
+    "vertices": 32435,
+    "faces": 61630,
+    "edges": 94056,
+    "small_faces": 0,
+    "uv": true,
+    "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+    "solid_primitives": 1,
+    "materials": 1,
+    "images": [],
+    "bounds": [
+      0.4078,
+      0.3366,
+      0.83627
+    ],
+    "armatures": 0,
+    "actions": 0,
+    "geometry": "14d0e5e249fb41a820970857fd8f77804765d8dbad8b76ade6b3c92b3c2c4772",
+    "blender": "4.3.2",
+    "textures": []
   }
 }
