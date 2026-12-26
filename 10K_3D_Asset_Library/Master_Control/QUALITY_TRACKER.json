@@ -105273,5 +105273,252 @@
         2048
       ]
     ]
+  },
+  "V32-SK-BB880D064036496CA14EBAC08A243AF0": {
+    "solid_only": false,
+    "material_details": [
+      {
+        "name": "main_lower",
+        "doubleSided": true,
+        "pbrMetallicRoughness": {
+          "metallicFactor": 0,
+          "baseColorTexture": {
+            "index": 0
+          },
+          "metallicRoughnessTexture": {
+            "index": 1
+          }
+        }
+      },
+      {
+        "name": "main_upper",
+        "doubleSided": true,
+        "pbrMetallicRoughness": {
+          "metallicFactor": 0,
+          "baseColorTexture": {
+            "index": 2
+          },
+          "metallicRoughnessTexture": {
+            "index": 3
+          }
+        }
+      },
+      {
+        "name": "tower",
+        "doubleSided": true,
+        "pbrMetallicRoughness": {
+          "metallicFactor": 0,
+          "baseColorTexture": {
+            "index": 4
+          },
+          "metallicRoughnessTexture": {
+            "index": 5
+          }
+        }
+      },
+      {
+        "name": "tower_top",
+        "doubleSided": true,
+        "pbrMetallicRoughness": {
+          "baseColorFactor": [
+            0.361265,
+            0.154397,
+            0.0906467,
+            1
+          ],
+          "roughnessFactor": 0.4584740674161296
+        }
+      },
+      {
+        "name": "upper_base",
+        "doubleSided": true,
+        "pbrMetallicRoughness": {
+          "roughnessFactor": 0.9877609027412779,
+          "metallicFactor": 0,
+          "baseColorTexture": {
+            "index": 6
+          }
+        },
+        "normalTexture": {
+          "index": 7
+        }
+      },
+      {
+        "name": "lower_base",
+        "doubleSided": true,
+        "pbrMetallicRoughness": {
+          "metallicFactor": 0,
+          "baseColorTexture": {
+            "index": 8
+          }
+        },
+        "normalTexture": {
+          "index": 9
+        }
+      },
+      {
+        "name": "clock",
+        "doubleSided": true,
+        "pbrMetallicRoughness": {
+          "baseColorFactor": [
+            0.5839823389523313,
+            0.5839823389523313,
+            0.5839823389523313,
+            1
+          ],
+          "roughnessFactor": 0,
+          "metallicFactor": 0,
+          "baseColorTexture": {
+            "index": 10
+          }
+        }
+      },
+      {
+        "name": "gate",
+        "doubleSided": true,
+        "pbrMetallicRoughness": {
+          "metallicFactor": 0,
+          "baseColorTexture": {
+            "index": 11
+          },
+          "metallicRoughnessTexture": {
+            "index": 12
+          }
+        }
+      }
+    ],
+    "vertices": 866585,
+    "faces": 642694,
+    "edges": 1363262,
+    "small_faces": 8,
+    "uv": true,
+    "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+    "solid_primitives": 1,
+    "materials": 8,
+    "images": [
+      [
+        4096,
+        4096
+      ],
+      [
+        4096,
+        4096
+      ],
+      [
+        1024,
+        512
+      ],
+      [
+        4096,
+        4096
+      ],
+      [
+        4096,
+        4096
+      ],
+      [
+        4096,
+        4096
+      ],
+      [
+        4096,
+        4096
+      ],
+      [
+        4096,
+        4096
+      ],
+      [
+        4096,
+        4096
+      ],
+      [
+        4096,
+        4096
+      ],
+      [
+        4096,
+        4096
+      ],
+      [
+        4096,
+        4096
+      ],
+      [
+        4096,
+        4096
+      ]
+    ],
+    "bounds": [
+      0.76051,
+      1.2589,
+      0.85446
+    ],
+    "armatures": 0,
+    "actions": 0,
+    "geometry": "757e7eab7cf79e5d94a68eaacb29fed3470ceeaea740f0176185750659cecea6",
+    "blender": "4.3.2",
+    "textures": [
+      [
+        4096,
+        4096
+      ],
+      [
+        4096,
+        4096
+      ],
+      [
+        1024,
+        512
+      ],
+      [
+        4096,
+        4096
+      ],
+      [
+        4096,
+        4096
+      ],
+      [
+        4096,
+        4096
+      ],
+      [
+        4096,
+        4096
+      ],
+      [
+        4096,
+        4096
+      ],
+      [
+        4096,
+        4096
+      ],
+      [
+        4096,
+        4096
+      ],
+      [
+        4096,
+        4096
+      ],
+      [
+        4096,
+        4096
+      ],
+      [
+        4096,
+        4096
+      ]
+    ],
+    "area_review": {
+      "minimum_world_area": 1.284389414724416e-14,
+      "tested_uniform_scale": 39.71721344030503,
+      "minimum_test_area_m2": 2.0260691288060247e-11,
+      "test_span_m": 50,
+      "zero_area_faces": 0,
+      "physical_scale_verified": false
+    }
   }
 }

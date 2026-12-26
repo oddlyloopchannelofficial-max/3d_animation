@@ -1,0 +1,54 @@
+{
+  "candidate_review": {
+    "refs": [],
+    "omit": [],
+    "indian": [
+      "0"
+    ],
+    "contexts": {
+      "0": "Shreyas identifies Charminar, Hyderabad, India. Artistic reconstruction. Catalog 647728 faces and advertised 8K textures. Distributed GLB contains 642694 triangles, all imported, textures up to 4096 px. Eight tiny local faces, none zero in double precision. Illustrative 50 m span only. Physical accuracy and production use unapproved."
+    }
+  },
+  "previous_master": "c0300e5ff1ea4f69ba36eeacd0eda3028999972e",
+  "receipts": [
+    {
+      "sha": "d2327751057dc2995952942f3ebea05e49f75397",
+      "repo": "oddlyloopchannelofficial-max/muse-3d-architecture",
+      "entries": [
+        {
+          "path": "Delivery/V25/V32-SK-BB880D064036496CA14EBAC08A243AF0.glb.gz",
+          "sha": "f4d71cdac2a3f5e459d592edd3352c23872ebcbc",
+          "verified": true,
+          "source": "https://sketchfab.com/3d-models/charminar-bb880d064036496ca14ebac08a243af0",
+          "license": "CC-BY-4.0",
+          "evidence": "https://sketchfab.com/3d-models/charminar-bb880d064036496ca14ebac08a243af0",
+          "packed_sha256": "fa99407c4aa3dcaa40009cf4908511cca0f111003abe4469faf2e9a3bd59d09f",
+          "slug": "0",
+          "sha256": "46341516520d239b8782bc920dd9af86433ab42c0c4e3ed292b128afb8dfe706",
+          "ref": "https://sketchfab.com/3d-models/charminar-bb880d064036496ca14ebac08a243af0",
+          "url": "https://sketchfab.com/3d-models/charminar-bb880d064036496ca14ebac08a243af0",
+          "download": "https://images.artheonmuseum.org/ugc/sketchfab/bb880d064036496ca14ebac08a243af0.glb",
+          "name": "Charminar",
+          "geometry": "757e7eab7cf79e5d94a68eaacb29fed3470ceeaea740f0176185750659cecea6",
+          "scene": "Shreyas identifies Charminar, Hyderabad, India. Artistic reconstruction. Catalog 647728 faces and advertised 8K textures. Distributed GLB contains 642694 triangles, all imported, textures up to 4096 px. Eight tiny local faces, none zero in double precision. Illustrative 50 m span only. Physical accuracy and production use unapproved.",
+          "creator": "Shreyas (https://sketchfab.com/atarangtar)",
+          "credit": "Charminar by Shreyas (https://sketchfab.com/atarangtar) — https://sketchfab.com/3d-models/charminar-bb880d064036496ca14ebac08a243af0 — CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ — ArtHéon GLB preserved unchanged. Preview rendered in Blender. Retain this attribution on redistribution.",
+          "license_record": {
+            "uid": "322a749bcfa841b29dff1e8a1bb74b0b",
+            "label": "CC Attribution"
+          },
+          "provider_metadata": {
+            "author": "Shreyas (https://sketchfab.com/atarangtar)",
+            "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+            "source": "https://sketchfab.com/3d-models/charminar-bb880d064036496ca14ebac08a243af0",
+            "title": "Charminar"
+          }
+        }
+      ]
+    }
+  ],
+  "original_bytes": 43895768,
+  "packed_bytes": 19201348,
+  "excluded": {},
+  "verification": "Remote Git checkout, blob ID, gzip CRC and catalog byte count and original SHA256, normalized vertices compared against available fingerprints. Blender mesh and image checks. Single view screened."
+}
