@@ -1,0 +1,61 @@
+{
+  "candidate_review": {
+    "refs": [],
+    "omit": []
+  },
+  "previous_master": "b0c8cadd89bcd271ad7266c67e4ed67662531827",
+  "receipts": [
+    {
+      "sha": "d8c270a5298be1cc2fc823f78ec03a193e4df818",
+      "repo": "oddlyloopchannelofficial-max/muse-3d-objects",
+      "entries": [
+        {
+          "path": "Delivery/V25/V32-CMA-111518.glb.gz",
+          "sha": "193156bdba791558e797982100bf423281495987",
+          "verified": true,
+          "source": "https://openaccess-api.clevelandart.org/api/artworks/111518",
+          "license": "CC0-1.0",
+          "evidence": "https://openaccess-api.clevelandart.org/api/artworks/111518",
+          "packed_sha256": "8c01dc91a4318c05069a982eae67f74db7114d5f300e835d4cf0323c4434760f",
+          "slug": "111518",
+          "sha256": "53f353a8820e16e03e5141da1525dcd155f99b4c8dd90595b7348fcee6aca4e0",
+          "ref": null,
+          "url": "https://openaccess-api.clevelandart.org/api/artworks/111518",
+          "download": "https://3d.clevelandart.org/1929.998/mobile/1929.998.glb",
+          "name": "Portrait Head of Emperor Vespasian, Recut from Head of Nero",
+          "geometry": "3a3855c138f4044acc6c1d34a8afe923de55d735805488994ac11ccc310a8b02",
+          "scene": "Italy, Roman",
+          "accession": "1929.998",
+          "published_sha256": "53f353a8820e16e03e5141da1525dcd155f99b4c8dd90595b7348fcee6aca4e0",
+          "artists": [],
+          "rights": "CC0"
+        },
+        {
+          "path": "Delivery/V25/V32-CMA-164427.glb.gz",
+          "sha": "db074aae98be7931abbea10625ef628943d33f45",
+          "verified": true,
+          "source": "https://openaccess-api.clevelandart.org/api/artworks/164427",
+          "license": "CC0-1.0",
+          "evidence": "https://openaccess-api.clevelandart.org/api/artworks/164427",
+          "packed_sha256": "a83bb723aebc53c3695fcf126fb9d23fb29a2d98a9d37c5daf5e0bcec0b6a7dd",
+          "slug": "164427",
+          "sha256": "1d7508dbb8f89ebe9c82b7a5046ea5265bbeaafddc173a797b79dd760dcf34c4",
+          "ref": null,
+          "url": "https://openaccess-api.clevelandart.org/api/artworks/164427",
+          "download": "https://3d.clevelandart.org/2005.52/mobile/2005.52.glb",
+          "name": "Grave Stele (Relief)",
+          "geometry": "d6c22f551ec3bdc58cb640412088407d0193c7ccd8e2cb08305ff4c6c4d13224",
+          "scene": "Southern Anatolia, Pamphylia, Hellenistic Greek",
+          "accession": "2005.52",
+          "published_sha256": "1d7508dbb8f89ebe9c82b7a5046ea5265bbeaafddc173a797b79dd760dcf34c4",
+          "artists": [],
+          "rights": "CC0"
+        }
+      ]
+    }
+  ],
+  "original_bytes": 20211176,
+  "packed_bytes": 20143720,
+  "excluded": {},
+  "verification": "Remote Git checkout, blob ID, gzip CRC and catalog byte count and original SHA256, normalized vertices compared against available fingerprints. Blender mesh and image checks. Single view screened."
+}
