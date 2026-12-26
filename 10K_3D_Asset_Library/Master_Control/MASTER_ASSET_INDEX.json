@@ -243260,5 +243260,76 @@
     ],
     "validation": "Master_Control/QUALITY_TRACKER.json",
     "visual_review": "Single view screened. Production review pending."
+  },
+  {
+    "id": "V32-CMA-117644",
+    "name": "Vesperbild (Pietà)",
+    "source": "https://openaccess-api.clevelandart.org/api/artworks/117644",
+    "download": "https://3d.clevelandart.org/1938.294/mobile/1938.294.glb",
+    "sha256": "d77ce5cc8c6832ebe1ffee0c5672abe89578e8484a2a492370266bb31e2a8e29",
+    "bytes": 12211280,
+    "path": "Assets/International/V32-CMA-117644.glb",
+    "batch": 158,
+    "region": "International",
+    "context": "Germany, Upper Bavaria, 16th century. Cleveland Museum of Art accession 1938.294",
+    "regional_reference": null,
+    "repo": "muse-3d-objects",
+    "category": "objects",
+    "primary_sha256": "d77ce5cc8c6832ebe1ffee0c5672abe89578e8484a2a492370266bb31e2a8e29",
+    "files": [
+      {
+        "path": "Assets/International/V32-CMA-117644.glb",
+        "bytes": 12211280,
+        "sha256": "d77ce5cc8c6832ebe1ffee0c5672abe89578e8484a2a492370266bb31e2a8e29",
+        "package": {
+          "path": "Delivery/V25/V32-CMA-117644.glb.gz",
+          "git_blob": "86d8ad585fb7ae07f39de5e26133856455044274",
+          "sha256": "6c0d6e8a3a37215c535635a161612ff3af9aef819e1dbe1a3af36eef181612a1",
+          "bytes": 12200512,
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/86d8ad585fb7ae07f39de5e26133856455044274"
+        }
+      }
+    ],
+    "remote_commit": "46c91ec2f730c6c2491866a6c0af3b5f6598ea0f",
+    "remote_verified": true,
+    "master_commit": null,
+    "repository_url": "https://github.com/oddlyloopchannelofficial-max/muse-3d-objects",
+    "preview": "Master_Control/Previews/V32-CMA-117644.jpg",
+    "preview_local": "Previews/V32-CMA-117644.jpg",
+    "preview_file": {
+      "path": "Previews/V32-CMA-117644.jpg",
+      "bytes": 12600,
+      "sha256": "51034b274f7b6000e7c665935e47f31f003bad12651ab54ab5ac96ceb073ca4d"
+    },
+    "preview_url": "https://github.com/oddlyloopchannelofficial-max/3d_animation/blob/v21-10k-real-acquisition/10K_3D_Asset_Library/Master_Control/Previews/V32-CMA-117644.jpg",
+    "license": "CC0-1.0",
+    "creator": "Cleveland Museum of Art (3D model provider)",
+    "evidence": "https://openaccess-api.clevelandart.org/api/artworks/117644",
+    "redistribution": "CC0-1.0",
+    "attribution_required": false,
+    "quality_grade": "REVIEW_REQUIRED",
+    "status": "REVIEW_REQUIRED",
+    "selectable": false,
+    "counted_download": true,
+    "dependencies": [],
+    "textures": 3,
+    "muse_compatibility": "LIVE_TEST_PENDING",
+    "tags": [
+      "vesperbild",
+      "(pietà)",
+      "germany,",
+      "upper",
+      "bavaria,",
+      "16th",
+      "century.",
+      "cleveland",
+      "museum",
+      "of",
+      "art",
+      "accession",
+      "1938.294"
+    ],
+    "validation": "Master_Control/QUALITY_TRACKER.json",
+    "visual_review": "Single view screened. Production review pending."
   }
 ]

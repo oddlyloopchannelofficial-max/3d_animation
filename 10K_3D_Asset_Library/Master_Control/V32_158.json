@@ -1,0 +1,57 @@
+{
+  "candidate_review": {
+    "refs": [],
+    "omit": []
+  },
+  "previous_master": "d9c510ede3f48492262592ca10096704e9ec47f0",
+  "receipts": [
+    {
+      "sha": "46c91ec2f730c6c2491866a6c0af3b5f6598ea0f",
+      "repo": "oddlyloopchannelofficial-max/muse-3d-objects",
+      "entries": [
+        {
+          "path": "Delivery/V25/V32-CMA-117644.glb.gz",
+          "sha": "86d8ad585fb7ae07f39de5e26133856455044274",
+          "verified": true,
+          "source": "https://openaccess-api.clevelandart.org/api/artworks/117644",
+          "license": "CC0-1.0",
+          "evidence": "https://openaccess-api.clevelandart.org/api/artworks/117644",
+          "packed_sha256": "6c0d6e8a3a37215c535635a161612ff3af9aef819e1dbe1a3af36eef181612a1",
+          "slug": "117644",
+          "sha256": "d77ce5cc8c6832ebe1ffee0c5672abe89578e8484a2a492370266bb31e2a8e29",
+          "ref": null,
+          "url": "https://openaccess-api.clevelandart.org/api/artworks/117644",
+          "download": "https://3d.clevelandart.org/1938.294/mobile/1938.294.glb",
+          "name": "Vesperbild (Pietà)",
+          "geometry": "d4a62c75c9fb9281351de85b850846472484fbf10ded00030f672907396299f4",
+          "scene": "Germany, Upper Bavaria, 16th century",
+          "accession": "1938.294",
+          "published_sha256": "d77ce5cc8c6832ebe1ffee0c5672abe89578e8484a2a492370266bb31e2a8e29",
+          "artists": [
+            {
+              "id": 9710,
+              "description": "Master of Rabenden (German)",
+              "extent": null,
+              "qualifier": null,
+              "role": "artist",
+              "use_in_caption": true,
+              "include_extent": false,
+              "weight": 1,
+              "biography": null,
+              "name_in_original_language": null,
+              "name": "Master of Rabenden",
+              "origin": "(German)",
+              "gender": "male",
+              "last_updated_in_athena": "2016-09-25T20:03:24.97"
+            }
+          ],
+          "rights": "CC0"
+        }
+      ]
+    }
+  ],
+  "original_bytes": 12211280,
+  "packed_bytes": 12200512,
+  "excluded": {},
+  "verification": "Remote Git checkout, blob ID, gzip CRC and catalog byte count and original SHA256, normalized vertices compared against available fingerprints. Blender mesh and image checks. Single view screened."
+}
