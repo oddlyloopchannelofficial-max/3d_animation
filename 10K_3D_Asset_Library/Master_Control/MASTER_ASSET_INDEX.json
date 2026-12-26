@@ -245964,5 +245964,78 @@
     ],
     "validation": "Master_Control/QUALITY_TRACKER.json",
     "visual_review": "Single view screened. Production review pending."
+  },
+  {
+    "id": "V32-CMA-317974",
+    "name": "Candle Stand (torchère) (2 of 2)",
+    "source": "https://openaccess-api.clevelandart.org/api/artworks/317974",
+    "download": "https://3d.clevelandart.org/2018.203.2/mobile/2018.203.2.glb",
+    "sha256": "fe9e0a357854056c73b515462c620f1345c87e05ea8f7635a3137a85c626f3bd",
+    "bytes": 11636240,
+    "path": "Assets/International/V32-CMA-317974.glb",
+    "batch": 182,
+    "region": "International",
+    "context": "England, 18th century. Cleveland Museum of Art accession 2018.203.2",
+    "regional_reference": null,
+    "repo": "muse-3d-objects",
+    "category": "objects",
+    "primary_sha256": "fe9e0a357854056c73b515462c620f1345c87e05ea8f7635a3137a85c626f3bd",
+    "files": [
+      {
+        "path": "Assets/International/V32-CMA-317974.glb",
+        "bytes": 11636240,
+        "sha256": "fe9e0a357854056c73b515462c620f1345c87e05ea8f7635a3137a85c626f3bd",
+        "package": {
+          "path": "Delivery/V25/V32-CMA-317974.glb.gz",
+          "git_blob": "193a46b567d9ec2e3bfec08744b4d0f0fffd3a13",
+          "sha256": "5acd846fd521dc99e5c0ad798cd0d74481a85ac9500e0db317d57e5d516d897f",
+          "bytes": 11622140,
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/193a46b567d9ec2e3bfec08744b4d0f0fffd3a13"
+        }
+      }
+    ],
+    "remote_commit": "8bd36fc7025eebc5eed4160eafd3385bb82b7dbf",
+    "remote_verified": true,
+    "master_commit": null,
+    "repository_url": "https://github.com/oddlyloopchannelofficial-max/muse-3d-objects",
+    "preview": "Master_Control/Previews/V32-CMA-317974.jpg",
+    "preview_local": "Previews/V32-CMA-317974.jpg",
+    "preview_file": {
+      "path": "Previews/V32-CMA-317974.jpg",
+      "bytes": 4654,
+      "sha256": "130e700fccc85b32b51a50899468a339f2acd056ede2571e4a52e11108a44583"
+    },
+    "preview_url": "https://github.com/oddlyloopchannelofficial-max/3d_animation/blob/v21-10k-real-acquisition/10K_3D_Asset_Library/Master_Control/Previews/V32-CMA-317974.jpg",
+    "license": "CC0-1.0",
+    "creator": "Cleveland Museum of Art (3D model provider)",
+    "evidence": "https://openaccess-api.clevelandart.org/api/artworks/317974",
+    "redistribution": "CC0-1.0",
+    "attribution_required": false,
+    "quality_grade": "REVIEW_REQUIRED",
+    "status": "REVIEW_REQUIRED",
+    "selectable": false,
+    "counted_download": true,
+    "dependencies": [],
+    "textures": 3,
+    "muse_compatibility": "LIVE_TEST_PENDING",
+    "tags": [
+      "candle",
+      "stand",
+      "(torchère)",
+      "(2",
+      "of",
+      "2)",
+      "england,",
+      "18th",
+      "century.",
+      "cleveland",
+      "museum",
+      "of",
+      "art",
+      "accession",
+      "2018.203.2"
+    ],
+    "validation": "Master_Control/QUALITY_TRACKER.json",
+    "visual_review": "Single view screened. Production review pending."
   }
 ]

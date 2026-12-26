@@ -1,0 +1,59 @@
+{
+  "candidate_review": {
+    "refs": [],
+    "omit": []
+  },
+  "previous_master": "42b5ad4d54f8ca3dcc9c864a93fea7923418cf54",
+  "receipts": [
+    {
+      "sha": "8bd36fc7025eebc5eed4160eafd3385bb82b7dbf",
+      "repo": "oddlyloopchannelofficial-max/muse-3d-objects",
+      "entries": [
+        {
+          "path": "Delivery/V25/V32-CMA-317974.glb.gz",
+          "sha": "193a46b567d9ec2e3bfec08744b4d0f0fffd3a13",
+          "verified": true,
+          "source": "https://openaccess-api.clevelandart.org/api/artworks/317974",
+          "license": "CC0-1.0",
+          "evidence": "https://openaccess-api.clevelandart.org/api/artworks/317974",
+          "packed_sha256": "5acd846fd521dc99e5c0ad798cd0d74481a85ac9500e0db317d57e5d516d897f",
+          "slug": "317974",
+          "sha256": "fe9e0a357854056c73b515462c620f1345c87e05ea8f7635a3137a85c626f3bd",
+          "ref": null,
+          "url": "https://openaccess-api.clevelandart.org/api/artworks/317974",
+          "download": "https://3d.clevelandart.org/2018.203.2/mobile/2018.203.2.glb",
+          "name": "Candle Stand (torchère) (2 of 2)",
+          "geometry": "8c7d3c873127d4e7285c33dab5ebecd4959f2f01013b5c3059eff102b6fedf80",
+          "scene": "England, 18th century",
+          "accession": "2018.203.2",
+          "published_sha256": "fe9e0a357854056c73b515462c620f1345c87e05ea8f7635a3137a85c626f3bd",
+          "artists": [
+            {
+              "id": 16318,
+              "description": "Thomas Chippendale (British, 1718–1779)",
+              "extent": null,
+              "qualifier": null,
+              "role": "artist",
+              "use_in_caption": true,
+              "include_extent": false,
+              "weight": 1,
+              "biography": null,
+              "name_in_original_language": null,
+              "name": "Thomas Chippendale",
+              "origin": "(British, 1718–1779)",
+              "birth_year": "1718",
+              "death_year": "1779",
+              "gender": "male",
+              "last_updated_in_athena": "2021-08-30T14:37:55.577"
+            }
+          ],
+          "rights": "CC0"
+        }
+      ]
+    }
+  ],
+  "original_bytes": 11636240,
+  "packed_bytes": 11622140,
+  "excluded": {},
+  "verification": "Remote Git checkout, blob ID, gzip CRC and catalog byte count and original SHA256, normalized vertices compared against available fingerprints. Blender mesh and image checks. Single view screened."
+}
