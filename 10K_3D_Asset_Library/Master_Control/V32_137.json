@@ -1,0 +1,54 @@
+{
+  "candidate_review": {
+    "refs": [],
+    "omit": [],
+    "indian": [
+      "23"
+    ],
+    "contexts": {
+      "23": "Denis Shikunov describes an Indian Tiger Claw knife associated with eighteenth-century India. Artistic reconstruction. Historical dimensions unverified."
+    }
+  },
+  "previous_master": "d1ae3be5acbaf8898d4281b0be6d64ccbe72890f",
+  "receipts": [
+    {
+      "sha": "dc18f7446cf13fc34b0ee963652f830ce1c09e95",
+      "repo": "oddlyloopchannelofficial-max/muse-3d-objects",
+      "entries": [
+        {
+          "path": "Delivery/V25/V32-SK-8561AF19F76042ADBB0B2D5E91772AC5.glb.gz",
+          "sha": "0c453208565edfa95e3489797d119708dcdb2202",
+          "verified": true,
+          "source": "https://sketchfab.com/3d-models/tiger-claw-8561af19f76042adbb0b2d5e91772ac5",
+          "license": "CC-BY-4.0",
+          "evidence": "https://sketchfab.com/3d-models/tiger-claw-8561af19f76042adbb0b2d5e91772ac5",
+          "packed_sha256": "6ce87bfb89d587762ff286440af415a4f06a7877867e6aeef7a3ce8f8358d5e0",
+          "slug": "23",
+          "sha256": "2fac12fef71f240a7e8cd763730f7afbc0b5b6edb83b39efc4520fbe55a2a480",
+          "ref": "https://sketchfab.com/3d-models/tiger-claw-8561af19f76042adbb0b2d5e91772ac5",
+          "url": "https://sketchfab.com/3d-models/tiger-claw-8561af19f76042adbb0b2d5e91772ac5",
+          "download": "https://images.artheonmuseum.org/ugc/sketchfab/8561af19f76042adbb0b2d5e91772ac5.glb",
+          "name": "Tiger Claw",
+          "geometry": "2c17c50c9120b420cddf74cbe05f3b989f883a595b7b45c41165a75e587edea8",
+          "scene": "Denis Shikunov describes an Indian Tiger Claw knife associated with eighteenth-century India. Artistic reconstruction. Historical dimensions unverified.",
+          "creator": "Denis Shikunov (https://sketchfab.com/felo3113)",
+          "credit": "Tiger Claw by Denis Shikunov (https://sketchfab.com/felo3113) — https://sketchfab.com/3d-models/tiger-claw-8561af19f76042adbb0b2d5e91772ac5 — CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ — ArtHéon GLB preserved unchanged. Preview rendered in Blender. Retain this attribution on redistribution.",
+          "license_record": {
+            "uid": "322a749bcfa841b29dff1e8a1bb74b0b",
+            "label": "CC Attribution"
+          },
+          "provider_metadata": {
+            "author": "Denis Shikunov (https://sketchfab.com/felo3113)",
+            "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+            "source": "https://sketchfab.com/3d-models/tiger-claw-8561af19f76042adbb0b2d5e91772ac5",
+            "title": "Tiger Claw"
+          }
+        }
+      ]
+    }
+  ],
+  "original_bytes": 5664000,
+  "packed_bytes": 5480117,
+  "excluded": {},
+  "verification": "Remote Git checkout, blob ID, gzip CRC and catalog byte count and original SHA256, normalized vertices compared against available fingerprints. Blender mesh and image checks. Single view screened."
+}

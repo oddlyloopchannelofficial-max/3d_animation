@@ -103444,5 +103444,73 @@
         2048
       ]
     ]
+  },
+  "V32-SK-8561AF19F76042ADBB0B2D5E91772AC5": {
+    "solid_only": false,
+    "material_details": [
+      {
+        "name": "KnifeMat",
+        "doubleSided": true,
+        "pbrMetallicRoughness": {
+          "baseColorTexture": {
+            "index": 0
+          },
+          "metallicRoughnessTexture": {
+            "index": 2
+          }
+        },
+        "normalTexture": {
+          "index": 1
+        },
+        "occlusionTexture": {
+          "index": 2
+        }
+      }
+    ],
+    "vertices": 7684,
+    "faces": 11576,
+    "edges": 19171,
+    "small_faces": 0,
+    "uv": true,
+    "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+    "solid_primitives": 0,
+    "materials": 1,
+    "images": [
+      [
+        4096,
+        4096
+      ],
+      [
+        4096,
+        4096
+      ],
+      [
+        4096,
+        4096
+      ]
+    ],
+    "bounds": [
+      0.37508,
+      0.03901,
+      0.17873
+    ],
+    "armatures": 0,
+    "actions": 0,
+    "geometry": "2c17c50c9120b420cddf74cbe05f3b989f883a595b7b45c41165a75e587edea8",
+    "blender": "4.3.2",
+    "textures": [
+      [
+        4096,
+        4096
+      ],
+      [
+        4096,
+        4096
+      ],
+      [
+        4096,
+        4096
+      ]
+    ]
   }
 }
