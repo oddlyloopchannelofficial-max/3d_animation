@@ -1,0 +1,40 @@
+{
+  "candidate_review": {
+    "refs": [],
+    "omit": []
+  },
+  "previous_master": "f819b1cba9c192d9fdd479d15163b0ce94c930e5",
+  "receipts": [
+    {
+      "sha": "a23bb0bf5d04817f75ab1e96f91806744ba5a0ec",
+      "repo": "oddlyloopchannelofficial-max/muse-3d-objects",
+      "entries": [
+        {
+          "path": "Delivery/V25/V32-CMA-153767.glb.gz",
+          "sha": "86b1aecf10f9a9decbefb070d4ff217d3a2a137a",
+          "verified": true,
+          "source": "https://openaccess-api.clevelandart.org/api/artworks/153767",
+          "license": "CC0-1.0",
+          "evidence": "https://openaccess-api.clevelandart.org/api/artworks/153767",
+          "packed_sha256": "5ad32faf43503d4ee54c68461fc76f3754b9e4548dfc16f8cfb7e768464ac75f",
+          "slug": "153767",
+          "sha256": "577e706a7a486fe4c2c85da41d85c2033dc8f047e26cfb6f9a4427a733cf9337",
+          "ref": null,
+          "url": "https://openaccess-api.clevelandart.org/api/artworks/153767",
+          "download": "https://3d.clevelandart.org/1987.64/mobile/1987.64.glb",
+          "name": "Barbarian",
+          "geometry": "530a18d1f92e346c1b242a3713cd9138e630c05abc988dccf97d7052c9e367a7",
+          "scene": "Italy, Rome",
+          "accession": "1987.64",
+          "published_sha256": "577e706a7a486fe4c2c85da41d85c2033dc8f047e26cfb6f9a4427a733cf9337",
+          "artists": [],
+          "rights": "CC0"
+        }
+      ]
+    }
+  ],
+  "original_bytes": 10089096,
+  "packed_bytes": 10040845,
+  "excluded": {},
+  "verification": "Remote Git checkout, blob ID, gzip CRC and catalog byte count and original SHA256, normalized vertices compared against available fingerprints. Blender mesh and image checks. Single view screened."
+}

@@ -245897,5 +245897,72 @@
     ],
     "validation": "Master_Control/QUALITY_TRACKER.json",
     "visual_review": "Single view screened. Production review pending."
+  },
+  {
+    "id": "V32-CMA-153767",
+    "name": "Barbarian",
+    "source": "https://openaccess-api.clevelandart.org/api/artworks/153767",
+    "download": "https://3d.clevelandart.org/1987.64/mobile/1987.64.glb",
+    "sha256": "577e706a7a486fe4c2c85da41d85c2033dc8f047e26cfb6f9a4427a733cf9337",
+    "bytes": 10089096,
+    "path": "Assets/International/V32-CMA-153767.glb",
+    "batch": 181,
+    "region": "International",
+    "context": "Italy, Rome. Cleveland Museum of Art accession 1987.64",
+    "regional_reference": null,
+    "repo": "muse-3d-objects",
+    "category": "objects",
+    "primary_sha256": "577e706a7a486fe4c2c85da41d85c2033dc8f047e26cfb6f9a4427a733cf9337",
+    "files": [
+      {
+        "path": "Assets/International/V32-CMA-153767.glb",
+        "bytes": 10089096,
+        "sha256": "577e706a7a486fe4c2c85da41d85c2033dc8f047e26cfb6f9a4427a733cf9337",
+        "package": {
+          "path": "Delivery/V25/V32-CMA-153767.glb.gz",
+          "git_blob": "86b1aecf10f9a9decbefb070d4ff217d3a2a137a",
+          "sha256": "5ad32faf43503d4ee54c68461fc76f3754b9e4548dfc16f8cfb7e768464ac75f",
+          "bytes": 10040845,
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/86b1aecf10f9a9decbefb070d4ff217d3a2a137a"
+        }
+      }
+    ],
+    "remote_commit": "a23bb0bf5d04817f75ab1e96f91806744ba5a0ec",
+    "remote_verified": true,
+    "master_commit": null,
+    "repository_url": "https://github.com/oddlyloopchannelofficial-max/muse-3d-objects",
+    "preview": "Master_Control/Previews/V32-CMA-153767.jpg",
+    "preview_local": "Previews/V32-CMA-153767.jpg",
+    "preview_file": {
+      "path": "Previews/V32-CMA-153767.jpg",
+      "bytes": 5703,
+      "sha256": "47bede9650fd30f50c98f1939a0a43e5dd360d6d9c41ba5509fb291cd415028b"
+    },
+    "preview_url": "https://github.com/oddlyloopchannelofficial-max/3d_animation/blob/v21-10k-real-acquisition/10K_3D_Asset_Library/Master_Control/Previews/V32-CMA-153767.jpg",
+    "license": "CC0-1.0",
+    "creator": "Cleveland Museum of Art (3D model provider)",
+    "evidence": "https://openaccess-api.clevelandart.org/api/artworks/153767",
+    "redistribution": "CC0-1.0",
+    "attribution_required": false,
+    "quality_grade": "REVIEW_REQUIRED",
+    "status": "REVIEW_REQUIRED",
+    "selectable": false,
+    "counted_download": true,
+    "dependencies": [],
+    "textures": 4,
+    "muse_compatibility": "LIVE_TEST_PENDING",
+    "tags": [
+      "barbarian",
+      "italy,",
+      "rome.",
+      "cleveland",
+      "museum",
+      "of",
+      "art",
+      "accession",
+      "1987.64"
+    ],
+    "validation": "Master_Control/QUALITY_TRACKER.json",
+    "visual_review": "Single view screened. Production review pending."
   }
 ]
