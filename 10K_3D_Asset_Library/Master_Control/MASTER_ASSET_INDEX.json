@@ -247986,5 +247986,75 @@
     ],
     "validation": "Master_Control/QUALITY_TRACKER.json",
     "visual_review": "Single view screened. Production review pending."
+  },
+  {
+    "id": "V32-CMA-95007",
+    "name": "Fragment:  Head of a Man",
+    "source": "https://openaccess-api.clevelandart.org/api/artworks/95007",
+    "download": "https://3d.clevelandart.org/1915.558/mobile/1915.558.glb",
+    "sha256": "8396cee452e55d4e08741a3fd3eb80fba6af15e26dff69a10871785de8915b5b",
+    "bytes": 9400288,
+    "path": "Assets/International/V32-CMA-95007.glb",
+    "batch": 193,
+    "region": "International",
+    "context": "Greco-Roman. Cleveland Museum of Art accession 1915.558",
+    "regional_reference": null,
+    "repo": "muse-3d-objects",
+    "category": "objects",
+    "primary_sha256": "8396cee452e55d4e08741a3fd3eb80fba6af15e26dff69a10871785de8915b5b",
+    "files": [
+      {
+        "path": "Assets/International/V32-CMA-95007.glb",
+        "bytes": 9400288,
+        "sha256": "8396cee452e55d4e08741a3fd3eb80fba6af15e26dff69a10871785de8915b5b",
+        "package": {
+          "path": "Delivery/V25/V32-CMA-95007.glb.gz",
+          "git_blob": "277bd00f3b05726833aee1de7aaf2de13cdedbf8",
+          "sha256": "0d512692378a04acaddad15b6a292199ee245cc7c215fc902adafa59483801c5",
+          "bytes": 9356297,
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/277bd00f3b05726833aee1de7aaf2de13cdedbf8"
+        }
+      }
+    ],
+    "remote_commit": "2b5a9da20c7076c12306350f66f121fde0ddbc9d",
+    "remote_verified": true,
+    "master_commit": null,
+    "repository_url": "https://github.com/oddlyloopchannelofficial-max/muse-3d-objects",
+    "preview": "Master_Control/Previews/V32-CMA-95007.jpg",
+    "preview_local": "Previews/V32-CMA-95007.jpg",
+    "preview_file": {
+      "path": "Previews/V32-CMA-95007.jpg",
+      "bytes": 7513,
+      "sha256": "eb72f3c25a9e5eb57fc9f6ec72453f48d6a117296c178ee88b9a2236b6218a30"
+    },
+    "preview_url": "https://github.com/oddlyloopchannelofficial-max/3d_animation/blob/v21-10k-real-acquisition/10K_3D_Asset_Library/Master_Control/Previews/V32-CMA-95007.jpg",
+    "license": "CC0-1.0",
+    "creator": "Cleveland Museum of Art (3D model provider)",
+    "evidence": "https://openaccess-api.clevelandart.org/api/artworks/95007",
+    "redistribution": "CC0-1.0",
+    "attribution_required": false,
+    "quality_grade": "REVIEW_REQUIRED",
+    "status": "REVIEW_REQUIRED",
+    "selectable": false,
+    "counted_download": true,
+    "dependencies": [],
+    "textures": 4,
+    "muse_compatibility": "LIVE_TEST_PENDING",
+    "tags": [
+      "fragment:",
+      "head",
+      "of",
+      "a",
+      "man",
+      "greco-roman.",
+      "cleveland",
+      "museum",
+      "of",
+      "art",
+      "accession",
+      "1915.558"
+    ],
+    "validation": "Master_Control/QUALITY_TRACKER.json",
+    "visual_review": "Single view screened. Production review pending."
   }
 ]

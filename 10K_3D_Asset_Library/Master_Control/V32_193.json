@@ -1,0 +1,40 @@
+{
+  "candidate_review": {
+    "refs": [],
+    "omit": []
+  },
+  "previous_master": "a471f28e19b815642f7e503f6857bbf82ffb5396",
+  "receipts": [
+    {
+      "sha": "2b5a9da20c7076c12306350f66f121fde0ddbc9d",
+      "repo": "oddlyloopchannelofficial-max/muse-3d-objects",
+      "entries": [
+        {
+          "path": "Delivery/V25/V32-CMA-95007.glb.gz",
+          "sha": "277bd00f3b05726833aee1de7aaf2de13cdedbf8",
+          "verified": true,
+          "source": "https://openaccess-api.clevelandart.org/api/artworks/95007",
+          "license": "CC0-1.0",
+          "evidence": "https://openaccess-api.clevelandart.org/api/artworks/95007",
+          "packed_sha256": "0d512692378a04acaddad15b6a292199ee245cc7c215fc902adafa59483801c5",
+          "slug": "95007",
+          "sha256": "8396cee452e55d4e08741a3fd3eb80fba6af15e26dff69a10871785de8915b5b",
+          "ref": null,
+          "url": "https://openaccess-api.clevelandart.org/api/artworks/95007",
+          "download": "https://3d.clevelandart.org/1915.558/mobile/1915.558.glb",
+          "name": "Fragment:  Head of a Man",
+          "geometry": "b633569325fec42df3e600ef7995dcb6bc6fd461136db93011ecbdfabec1803d",
+          "scene": "Greco-Roman",
+          "accession": "1915.558",
+          "published_sha256": "8396cee452e55d4e08741a3fd3eb80fba6af15e26dff69a10871785de8915b5b",
+          "artists": [],
+          "rights": "CC0"
+        }
+      ]
+    }
+  ],
+  "original_bytes": 9400288,
+  "packed_bytes": 9356297,
+  "excluded": {},
+  "verification": "Remote Git checkout, blob ID, gzip CRC and catalog byte count and original SHA256, normalized vertices compared against available fingerprints. Blender mesh and image checks. Single view screened."
+}
