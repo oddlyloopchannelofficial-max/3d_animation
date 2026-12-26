@@ -1,0 +1,57 @@
+{
+  "candidate_review": {
+    "refs": [],
+    "omit": []
+  },
+  "previous_master": "31f5c5419434c334568c0366d5f19de3d484fc80",
+  "receipts": [
+    {
+      "sha": "001eb78402b4fdb5c6aeb4f5efffe0422cf45ed4",
+      "repo": "oddlyloopchannelofficial-max/muse-3d-objects",
+      "entries": [
+        {
+          "path": "Delivery/V25/V32-CMA-117503.glb.gz",
+          "sha": "262c86bc5ed8ef9f6afccb073329ad4e3504bbdc",
+          "verified": true,
+          "source": "https://openaccess-api.clevelandart.org/api/artworks/117503",
+          "license": "CC0-1.0",
+          "evidence": "https://openaccess-api.clevelandart.org/api/artworks/117503",
+          "packed_sha256": "780b51020da18058176c8da69f29b444c7a97dba2b88b50a9613e57395813828",
+          "slug": "117503",
+          "sha256": "906f0a8e7e5ce21b46e72ee82603f893e7a8df631264851544ec5108d49ac724",
+          "ref": null,
+          "url": "https://openaccess-api.clevelandart.org/api/artworks/117503",
+          "download": "https://3d.clevelandart.org/1938.169/mobile/1938.169.glb",
+          "name": "Saint Andrew",
+          "geometry": "c1ddfa9db51e3323929ba232c1d93fab844d68b0c6e9ebc0f3b4cba4d0dd5ea0",
+          "scene": "Netherlands, Elsloo, 16th century",
+          "accession": "1938.169",
+          "published_sha256": "906f0a8e7e5ce21b46e72ee82603f893e7a8df631264851544ec5108d49ac724",
+          "artists": [
+            {
+              "id": 9700,
+              "description": "Master of Elsloo (Netherlandish)",
+              "extent": null,
+              "qualifier": "circle of",
+              "role": "artist",
+              "use_in_caption": true,
+              "include_extent": false,
+              "weight": 1,
+              "biography": null,
+              "name_in_original_language": null,
+              "name": "Master of Elsloo",
+              "origin": "(Netherlandish)",
+              "gender": "male",
+              "last_updated_in_athena": "2016-09-25T19:40:22.903"
+            }
+          ],
+          "rights": "CC0"
+        }
+      ]
+    }
+  ],
+  "original_bytes": 11735300,
+  "packed_bytes": 11722348,
+  "excluded": {},
+  "verification": "Remote Git checkout, blob ID, gzip CRC and catalog byte count and original SHA256, normalized vertices compared against available fingerprints. Blender mesh and image checks. Single view screened."
+}

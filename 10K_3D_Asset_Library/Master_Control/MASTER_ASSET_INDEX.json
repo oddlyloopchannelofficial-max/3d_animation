@@ -244525,5 +244525,75 @@
     ],
     "validation": "Master_Control/QUALITY_TRACKER.json",
     "visual_review": "Single view screened. Production review pending."
+  },
+  {
+    "id": "V32-CMA-117503",
+    "name": "Saint Andrew",
+    "source": "https://openaccess-api.clevelandart.org/api/artworks/117503",
+    "download": "https://3d.clevelandart.org/1938.169/mobile/1938.169.glb",
+    "sha256": "906f0a8e7e5ce21b46e72ee82603f893e7a8df631264851544ec5108d49ac724",
+    "bytes": 11735300,
+    "path": "Assets/International/V32-CMA-117503.glb",
+    "batch": 169,
+    "region": "International",
+    "context": "Netherlands, Elsloo, 16th century. Cleveland Museum of Art accession 1938.169",
+    "regional_reference": null,
+    "repo": "muse-3d-objects",
+    "category": "objects",
+    "primary_sha256": "906f0a8e7e5ce21b46e72ee82603f893e7a8df631264851544ec5108d49ac724",
+    "files": [
+      {
+        "path": "Assets/International/V32-CMA-117503.glb",
+        "bytes": 11735300,
+        "sha256": "906f0a8e7e5ce21b46e72ee82603f893e7a8df631264851544ec5108d49ac724",
+        "package": {
+          "path": "Delivery/V25/V32-CMA-117503.glb.gz",
+          "git_blob": "262c86bc5ed8ef9f6afccb073329ad4e3504bbdc",
+          "sha256": "780b51020da18058176c8da69f29b444c7a97dba2b88b50a9613e57395813828",
+          "bytes": 11722348,
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/262c86bc5ed8ef9f6afccb073329ad4e3504bbdc"
+        }
+      }
+    ],
+    "remote_commit": "001eb78402b4fdb5c6aeb4f5efffe0422cf45ed4",
+    "remote_verified": true,
+    "master_commit": null,
+    "repository_url": "https://github.com/oddlyloopchannelofficial-max/muse-3d-objects",
+    "preview": "Master_Control/Previews/V32-CMA-117503.jpg",
+    "preview_local": "Previews/V32-CMA-117503.jpg",
+    "preview_file": {
+      "path": "Previews/V32-CMA-117503.jpg",
+      "bytes": 7645,
+      "sha256": "0cfe7d5d32105a6e7847dbda3c1d2f45c7f1f84338d1f2de65fcedc24df59936"
+    },
+    "preview_url": "https://github.com/oddlyloopchannelofficial-max/3d_animation/blob/v21-10k-real-acquisition/10K_3D_Asset_Library/Master_Control/Previews/V32-CMA-117503.jpg",
+    "license": "CC0-1.0",
+    "creator": "Cleveland Museum of Art (3D model provider)",
+    "evidence": "https://openaccess-api.clevelandart.org/api/artworks/117503",
+    "redistribution": "CC0-1.0",
+    "attribution_required": false,
+    "quality_grade": "REVIEW_REQUIRED",
+    "status": "REVIEW_REQUIRED",
+    "selectable": false,
+    "counted_download": true,
+    "dependencies": [],
+    "textures": 3,
+    "muse_compatibility": "LIVE_TEST_PENDING",
+    "tags": [
+      "saint",
+      "andrew",
+      "netherlands,",
+      "elsloo,",
+      "16th",
+      "century.",
+      "cleveland",
+      "museum",
+      "of",
+      "art",
+      "accession",
+      "1938.169"
+    ],
+    "validation": "Master_Control/QUALITY_TRACKER.json",
+    "visual_review": "Single view screened. Production review pending."
   }
 ]

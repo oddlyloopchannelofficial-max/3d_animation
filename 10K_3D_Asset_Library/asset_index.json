@@ -142378,5 +142378,41 @@
     "muse_compatibility_status": "PENDING",
     "context": "Hittite, North Syria. Cleveland Museum of Art accession 1971.45",
     "regional_reference": null
+  },
+  {
+    "asset_id": "V32-CMA-117503",
+    "asset_name": "Saint Andrew",
+    "classification": "International",
+    "category": "objects",
+    "batch": 169,
+    "original_source_url": "https://openaccess-api.clevelandart.org/api/artworks/117503",
+    "original_creator": "Cleveland Museum of Art (3D model provider)",
+    "license": "CC0-1.0",
+    "license_evidence": "https://openaccess-api.clevelandart.org/api/artworks/117503",
+    "primary_repository_path": "Assets/International/V32-CMA-117503.glb",
+    "repository": "muse-3d-objects",
+    "revision": "001eb78402b4fdb5c6aeb4f5efffe0422cf45ed4",
+    "files": [
+      {
+        "path": "Assets/International/V32-CMA-117503.glb",
+        "bytes": 11735300,
+        "sha256": "906f0a8e7e5ce21b46e72ee82603f893e7a8df631264851544ec5108d49ac724",
+        "package": {
+          "path": "Delivery/V25/V32-CMA-117503.glb.gz",
+          "git_blob": "262c86bc5ed8ef9f6afccb073329ad4e3504bbdc",
+          "sha256": "780b51020da18058176c8da69f29b444c7a97dba2b88b50a9613e57395813828",
+          "bytes": 11722348,
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/262c86bc5ed8ef9f6afccb073329ad4e3504bbdc"
+        }
+      }
+    ],
+    "sha256": "906f0a8e7e5ce21b46e72ee82603f893e7a8df631264851544ec5108d49ac724",
+    "preview_path": "https://github.com/oddlyloopchannelofficial-max/3d_animation/blob/v21-10k-real-acquisition/10K_3D_Asset_Library/Master_Control/Previews/V32-CMA-117503.jpg",
+    "github_verification_status": "PINNED",
+    "validation": "Master_Control/QUALITY_TRACKER.json#V32-CMA-117503",
+    "production_approval_status": "PENDING",
+    "muse_compatibility_status": "PENDING",
+    "context": "Netherlands, Elsloo, 16th century. Cleveland Museum of Art accession 1938.169",
+    "regional_reference": null
   }
 ]
