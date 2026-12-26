@@ -1,0 +1,54 @@
+{
+  "candidate_review": {
+    "refs": [],
+    "omit": [],
+    "indian": [
+      "0"
+    ],
+    "contexts": {
+      "0": "rSquare identifies a South Indian style modular temple made as a school project. Counted once. No real site claimed. Physical dimensions unverified. Catalog 8349 faces. Distributed GLB indexed triangles including instances and Blender import both 8251. Catalog discrepancy unresolved."
+    }
+  },
+  "previous_master": "e6a0993fc56aacfd19b660dcbf2bf5f14c07dbae",
+  "receipts": [
+    {
+      "sha": "cbaec95929234a633c195c8076a7105c78697213",
+      "repo": "oddlyloopchannelofficial-max/muse-3d-architecture",
+      "entries": [
+        {
+          "path": "Delivery/V25/V32-SK-25F0176668004FAA98EC351E04E58920.glb.gz",
+          "sha": "d465d77aec35a81ccab878d8c8192512337a2174",
+          "verified": true,
+          "source": "https://sketchfab.com/3d-models/south-indian-temple-modular-kit-25f0176668004faa98ec351e04e58920",
+          "license": "CC-BY-4.0",
+          "evidence": "https://sketchfab.com/3d-models/south-indian-temple-modular-kit-25f0176668004faa98ec351e04e58920",
+          "packed_sha256": "64ea3dcdf7e779e7312940b855465655bdd64c7cacb733cb7b6587ca10cfefb1",
+          "slug": "0",
+          "sha256": "99a492bde4e1ff9a3043667342faa6234d6a606cc7f909ae4738ac52f118ea4c",
+          "ref": "https://sketchfab.com/3d-models/south-indian-temple-modular-kit-25f0176668004faa98ec351e04e58920",
+          "url": "https://sketchfab.com/3d-models/south-indian-temple-modular-kit-25f0176668004faa98ec351e04e58920",
+          "download": "https://images.artheonmuseum.org/ugc/sketchfab/25f0176668004faa98ec351e04e58920.glb",
+          "name": "South Indian Temple - Modular Kit",
+          "geometry": "6c45f75d1f18fecc0e17d5ad516a049c384d1e7ba1549cbfccc49ea6e30dfd28",
+          "scene": "rSquare identifies a South Indian style modular temple made as a school project. Counted once. No real site claimed. Physical dimensions unverified. Catalog 8349 faces. Distributed GLB indexed triangles including instances and Blender import both 8251. Catalog discrepancy unresolved.",
+          "creator": "rSquare (https://sketchfab.com/rSquare)",
+          "credit": "South Indian Temple - Modular Kit by rSquare (https://sketchfab.com/rSquare) — https://sketchfab.com/3d-models/south-indian-temple-modular-kit-25f0176668004faa98ec351e04e58920 — CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ — ArtHéon GLB preserved unchanged. Preview rendered in Blender. Retain this attribution on redistribution.",
+          "license_record": {
+            "uid": "322a749bcfa841b29dff1e8a1bb74b0b",
+            "label": "CC Attribution"
+          },
+          "provider_metadata": {
+            "author": "rSquare (https://sketchfab.com/rSquare)",
+            "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+            "source": "https://sketchfab.com/3d-models/south-indian-temple-modular-kit-25f0176668004faa98ec351e04e58920",
+            "title": "South Indian Temple - Modular Kit"
+          }
+        }
+      ]
+    }
+  ],
+  "original_bytes": 1556280,
+  "packed_bytes": 1300768,
+  "excluded": {},
+  "verification": "Remote Git checkout, blob ID, gzip CRC and catalog byte count and original SHA256, normalized vertices compared against available fingerprints. Blender mesh and image checks. Single view screened."
+}

@@ -104181,5 +104181,347 @@
       "physical_scale_verified": false,
       "max_error_m": 6.559257905713878e-07
     }
+  },
+  "V32-SK-25F0176668004FAA98EC351E04E58920": {
+    "solid_only": false,
+    "material_details": [
+      {
+        "name": "Central_structure_floor_middle_Textures",
+        "doubleSided": true,
+        "pbrMetallicRoughness": {
+          "roughnessFactor": 0.6,
+          "metallicFactor": 0,
+          "baseColorTexture": {
+            "index": 0
+          }
+        }
+      },
+      {
+        "name": "Central_structure_Middle_piece_Textures",
+        "doubleSided": true,
+        "pbrMetallicRoughness": {
+          "roughnessFactor": 0.6,
+          "metallicFactor": 0,
+          "baseColorTexture": {
+            "index": 1
+          }
+        }
+      },
+      {
+        "name": "Pillar_textures",
+        "doubleSided": true,
+        "pbrMetallicRoughness": {
+          "roughnessFactor": 0.6,
+          "metallicFactor": 0,
+          "baseColorTexture": {
+            "index": 2
+          }
+        }
+      },
+      {
+        "name": "Central_structure_corner_piece_Textures",
+        "doubleSided": true,
+        "pbrMetallicRoughness": {
+          "roughnessFactor": 0.6,
+          "metallicFactor": 0,
+          "baseColorTexture": {
+            "index": 3
+          }
+        }
+      },
+      {
+        "name": "Floor_textures",
+        "doubleSided": true,
+        "pbrMetallicRoughness": {
+          "roughnessFactor": 0.6,
+          "metallicFactor": 0,
+          "baseColorTexture": {
+            "index": 4
+          }
+        },
+        "normalTexture": {
+          "index": 5
+        }
+      },
+      {
+        "name": "floor4_textures",
+        "doubleSided": true,
+        "pbrMetallicRoughness": {
+          "roughnessFactor": 0.6,
+          "metallicFactor": 0,
+          "baseColorTexture": {
+            "index": 6
+          }
+        },
+        "normalTexture": {
+          "index": 7
+        }
+      },
+      {
+        "name": "floor3_textures",
+        "doubleSided": true,
+        "pbrMetallicRoughness": {
+          "roughnessFactor": 0.6,
+          "metallicFactor": 0,
+          "baseColorTexture": {
+            "index": 8
+          }
+        },
+        "normalTexture": {
+          "index": 9
+        }
+      },
+      {
+        "name": "Floor2_Textures",
+        "doubleSided": true,
+        "pbrMetallicRoughness": {
+          "roughnessFactor": 0.6,
+          "metallicFactor": 0,
+          "baseColorTexture": {
+            "index": 10
+          }
+        },
+        "normalTexture": {
+          "index": 11
+        }
+      },
+      {
+        "name": "Wall_Textures",
+        "doubleSided": true,
+        "pbrMetallicRoughness": {
+          "roughnessFactor": 0.6,
+          "metallicFactor": 0,
+          "baseColorTexture": {
+            "index": 12
+          }
+        }
+      },
+      {
+        "name": "Wall_corner_Textures",
+        "doubleSided": true,
+        "pbrMetallicRoughness": {
+          "roughnessFactor": 0.6,
+          "metallicFactor": 0,
+          "baseColorTexture": {
+            "index": 13
+          }
+        }
+      },
+      {
+        "name": "Central_structure_floor_corner_Textures",
+        "doubleSided": true,
+        "pbrMetallicRoughness": {
+          "roughnessFactor": 0.6,
+          "metallicFactor": 0,
+          "baseColorTexture": {
+            "index": 14
+          }
+        }
+      },
+      {
+        "name": "Tower_Textures",
+        "doubleSided": true,
+        "pbrMetallicRoughness": {
+          "baseColorFactor": [
+            0.8,
+            0.8,
+            0.8,
+            1
+          ],
+          "roughnessFactor": 0.6,
+          "metallicFactor": 0,
+          "baseColorTexture": {
+            "index": 15
+          }
+        }
+      },
+      {
+        "name": "Central_structure_Textures",
+        "doubleSided": true,
+        "pbrMetallicRoughness": {
+          "roughnessFactor": 0.6,
+          "metallicFactor": 0,
+          "baseColorTexture": {
+            "index": 16
+          }
+        }
+      },
+      {
+        "name": "IdolIdol_Textures2",
+        "doubleSided": true,
+        "pbrMetallicRoughness": {
+          "roughnessFactor": 0.6,
+          "metallicFactor": 0,
+          "baseColorTexture": {
+            "index": 17
+          }
+        }
+      }
+    ],
+    "vertices": 9244,
+    "faces": 8251,
+    "edges": 16440,
+    "small_faces": 0,
+    "uv": true,
+    "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+    "solid_primitives": 0,
+    "materials": 14,
+    "images": [
+      [
+        512,
+        512
+      ],
+      [
+        512,
+        512
+      ],
+      [
+        256,
+        256
+      ],
+      [
+        512,
+        512
+      ],
+      [
+        512,
+        512
+      ],
+      [
+        512,
+        512
+      ],
+      [
+        512,
+        512
+      ],
+      [
+        1024,
+        1024
+      ],
+      [
+        512,
+        512
+      ],
+      [
+        512,
+        512
+      ],
+      [
+        512,
+        512
+      ],
+      [
+        512,
+        512
+      ],
+      [
+        256,
+        256
+      ],
+      [
+        512,
+        512
+      ],
+      [
+        256,
+        256
+      ],
+      [
+        256,
+        256
+      ],
+      [
+        256,
+        256
+      ],
+      [
+        256,
+        256
+      ]
+    ],
+    "bounds": [
+      28.79839,
+      31.05226,
+      9.43306
+    ],
+    "armatures": 0,
+    "actions": 0,
+    "geometry": "6c45f75d1f18fecc0e17d5ad516a049c384d1e7ba1549cbfccc49ea6e30dfd28",
+    "blender": "4.3.2",
+    "textures": [
+      [
+        512,
+        512
+      ],
+      [
+        512,
+        512
+      ],
+      [
+        256,
+        256
+      ],
+      [
+        512,
+        512
+      ],
+      [
+        512,
+        512
+      ],
+      [
+        512,
+        512
+      ],
+      [
+        512,
+        512
+      ],
+      [
+        1024,
+        1024
+      ],
+      [
+        512,
+        512
+      ],
+      [
+        512,
+        512
+      ],
+      [
+        512,
+        512
+      ],
+      [
+        512,
+        512
+      ],
+      [
+        256,
+        256
+      ],
+      [
+        512,
+        512
+      ],
+      [
+        256,
+        256
+      ],
+      [
+        256,
+        256
+      ],
+      [
+        256,
+        256
+      ],
+      [
+        256,
+        256
+      ]
+    ]
   }
 }
