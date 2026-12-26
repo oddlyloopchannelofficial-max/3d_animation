@@ -1,0 +1,54 @@
+{
+  "candidate_review": {
+    "refs": [],
+    "omit": [],
+    "indian": [
+      "7"
+    ],
+    "contexts": {
+      "7": "artfletch reports photogrammetry of the British Museum sandstone Buddha from Sarnath, India. Illustrative height 1.3 m. Physical dimensions unverified. Catalog 552118 faces. Distributed GLB indexed triangles including instances and Blender import both 552114. Catalog discrepancy unresolved."
+    }
+  },
+  "previous_master": "66780a1790c92d580979fb7a7513df41ddb9461a",
+  "receipts": [
+    {
+      "sha": "86e5b6b906baad8f2d7f678910e62ab06c3f5119",
+      "repo": "oddlyloopchannelofficial-max/muse-3d-objects",
+      "entries": [
+        {
+          "path": "Delivery/V25/V32-SK-539350435CBB4ADA9BAE412F5B8858B0.glb.gz",
+          "sha": "0d0a2ddf5ec7b70491c02c1d6a7bf5b383a2d32f",
+          "verified": true,
+          "source": "https://sketchfab.com/3d-models/sarnath-buddha-539350435cbb4ada9bae412f5b8858b0",
+          "license": "CC-BY-4.0",
+          "evidence": "https://sketchfab.com/3d-models/sarnath-buddha-539350435cbb4ada9bae412f5b8858b0",
+          "packed_sha256": "4802b5a35027459fba3c6420dfafba09993f44c0845c32ef5c7cc7729c608a60",
+          "slug": "7",
+          "sha256": "227f1b25e435240dab97a34af28b99787a85d8860be6efe61f1e428a3f64002c",
+          "ref": "https://sketchfab.com/3d-models/sarnath-buddha-539350435cbb4ada9bae412f5b8858b0",
+          "url": "https://sketchfab.com/3d-models/sarnath-buddha-539350435cbb4ada9bae412f5b8858b0",
+          "download": "https://images.artheonmuseum.org/ugc/sketchfab/539350435cbb4ada9bae412f5b8858b0.glb",
+          "name": "Sarnath Buddha",
+          "geometry": "b96cad6c0eab05bc0ba08f3ffc2c9e7ad7adabcf2567c885fa8805db1b57a7d8",
+          "scene": "artfletch reports photogrammetry of the British Museum sandstone Buddha from Sarnath, India. Illustrative height 1.3 m. Physical dimensions unverified. Catalog 552118 faces. Distributed GLB indexed triangles including instances and Blender import both 552114. Catalog discrepancy unresolved.",
+          "creator": "artfletch (https://sketchfab.com/artfletch)",
+          "credit": "Sarnath Buddha by artfletch (https://sketchfab.com/artfletch) — https://sketchfab.com/3d-models/sarnath-buddha-539350435cbb4ada9bae412f5b8858b0 — CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ — ArtHéon GLB preserved unchanged. Preview rendered in Blender. Retain this attribution on redistribution.",
+          "license_record": {
+            "uid": "322a749bcfa841b29dff1e8a1bb74b0b",
+            "label": "CC Attribution"
+          },
+          "provider_metadata": {
+            "author": "artfletch (https://sketchfab.com/artfletch)",
+            "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+            "source": "https://sketchfab.com/3d-models/sarnath-buddha-539350435cbb4ada9bae412f5b8858b0",
+            "title": "Sarnath Buddha"
+          }
+        }
+      ]
+    }
+  ],
+  "original_bytes": 14448644,
+  "packed_bytes": 8954222,
+  "excluded": {},
+  "verification": "Remote Git checkout, blob ID, gzip CRC and catalog byte count and original SHA256, normalized vertices compared against available fingerprints. Blender mesh and image checks. Single view screened."
+}

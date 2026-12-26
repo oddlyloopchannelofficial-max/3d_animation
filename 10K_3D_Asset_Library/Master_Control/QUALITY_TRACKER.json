@@ -104023,5 +104023,63 @@
       "physical_scale_verified": false,
       "max_error_m": 1.799741084340667e-05
     }
+  },
+  "V32-SK-539350435CBB4ADA9BAE412F5B8858B0": {
+    "solid_only": false,
+    "material_details": [
+      {
+        "name": "BMSarnathBuddha01",
+        "doubleSided": true,
+        "pbrMetallicRoughness": {
+          "metallicFactor": 0,
+          "baseColorTexture": {
+            "index": 0
+          }
+        },
+        "extensions": {
+          "KHR_materials_unlit": {}
+        }
+      }
+    ],
+    "vertices": 335120,
+    "faces": 552114,
+    "edges": 887230,
+    "small_faces": 0,
+    "uv": true,
+    "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+    "solid_primitives": 0,
+    "materials": 1,
+    "images": [
+      [
+        4096,
+        4096
+      ]
+    ],
+    "bounds": [
+      11.02542,
+      8.90659,
+      21.88864
+    ],
+    "armatures": 0,
+    "actions": 0,
+    "geometry": "b96cad6c0eab05bc0ba08f3ffc2c9e7ad7adabcf2567c885fa8805db1b57a7d8",
+    "blender": "4.3.2",
+    "textures": [
+      [
+        4096,
+        4096
+      ]
+    ],
+    "scale_review": {
+      "method": "Blender root uniform scale test. Artistic scene dimensions only. No historical measurements. Original file unchanged.",
+      "factor": 0.05939153457595501,
+      "tested_bounds_m": [
+        0.6548163890838623,
+        0.5289762020111084,
+        1.300000011920929
+      ],
+      "physical_scale_verified": false,
+      "max_error_m": 7.595464324161583e-08
+    }
   }
 }
