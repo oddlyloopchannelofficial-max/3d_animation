@@ -1,0 +1,40 @@
+{
+  "candidate_review": {
+    "refs": [],
+    "omit": []
+  },
+  "previous_master": "dd4757e67f4cb5f0dcc2ed9b2c3c52cde91ac4db",
+  "receipts": [
+    {
+      "sha": "46a155efec1ea417aaa969659008a09ac7178598",
+      "repo": "oddlyloopchannelofficial-max/muse-3d-objects",
+      "entries": [
+        {
+          "path": "Delivery/V25/V32-CMA-125224.glb.gz",
+          "sha": "83555fe4f960d9dc031bd97e5105449e8ab9e41a",
+          "verified": true,
+          "source": "https://openaccess-api.clevelandart.org/api/artworks/125224",
+          "license": "CC0-1.0",
+          "evidence": "https://openaccess-api.clevelandart.org/api/artworks/125224",
+          "packed_sha256": "daacd37ef7ae8061f5d5f23b14ef7234082bae0205657e2d33f1981fb7627cf5",
+          "slug": "125224",
+          "sha256": "4d0400eddb675cd24cc424757a0300dae8cf09eac0aadf2f00c2c1f44cf19155",
+          "ref": null,
+          "url": "https://openaccess-api.clevelandart.org/api/artworks/125224",
+          "download": "https://3d.clevelandart.org/1947.188/mobile/1947.188.glb",
+          "name": "Portrait Head of a Youth",
+          "geometry": "317a6eeb75f828cd50319ccbb508d27a58b3ac4b8a9a539cf89c6faf2b28e46d",
+          "scene": "Egypt, Alexandria, Roman",
+          "accession": "1947.188",
+          "published_sha256": "4d0400eddb675cd24cc424757a0300dae8cf09eac0aadf2f00c2c1f44cf19155",
+          "artists": [],
+          "rights": "CC0"
+        }
+      ]
+    }
+  ],
+  "original_bytes": 10671204,
+  "packed_bytes": 10604513,
+  "excluded": {},
+  "verification": "Remote Git checkout, blob ID, gzip CRC and catalog byte count and original SHA256, normalized vertices compared against available fingerprints. Blender mesh and image checks. Single view screened."
+}

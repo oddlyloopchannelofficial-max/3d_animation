@@ -142926,5 +142926,41 @@
     "muse_compatibility_status": "PENDING",
     "context": "China, Qing dynasty (1644-1911). Cleveland Museum of Art accession 1976.60",
     "regional_reference": null
+  },
+  {
+    "asset_id": "V32-CMA-125224",
+    "asset_name": "Portrait Head of a Youth",
+    "classification": "International",
+    "category": "objects",
+    "batch": 184,
+    "original_source_url": "https://openaccess-api.clevelandart.org/api/artworks/125224",
+    "original_creator": "Cleveland Museum of Art (3D model provider)",
+    "license": "CC0-1.0",
+    "license_evidence": "https://openaccess-api.clevelandart.org/api/artworks/125224",
+    "primary_repository_path": "Assets/International/V32-CMA-125224.glb",
+    "repository": "muse-3d-objects",
+    "revision": "46a155efec1ea417aaa969659008a09ac7178598",
+    "files": [
+      {
+        "path": "Assets/International/V32-CMA-125224.glb",
+        "bytes": 10671204,
+        "sha256": "4d0400eddb675cd24cc424757a0300dae8cf09eac0aadf2f00c2c1f44cf19155",
+        "package": {
+          "path": "Delivery/V25/V32-CMA-125224.glb.gz",
+          "git_blob": "83555fe4f960d9dc031bd97e5105449e8ab9e41a",
+          "sha256": "daacd37ef7ae8061f5d5f23b14ef7234082bae0205657e2d33f1981fb7627cf5",
+          "bytes": 10604513,
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/83555fe4f960d9dc031bd97e5105449e8ab9e41a"
+        }
+      }
+    ],
+    "sha256": "4d0400eddb675cd24cc424757a0300dae8cf09eac0aadf2f00c2c1f44cf19155",
+    "preview_path": "https://github.com/oddlyloopchannelofficial-max/3d_animation/blob/v21-10k-real-acquisition/10K_3D_Asset_Library/Master_Control/Previews/V32-CMA-125224.jpg",
+    "github_verification_status": "PINNED",
+    "validation": "Master_Control/QUALITY_TRACKER.json#V32-CMA-125224",
+    "production_approval_status": "PENDING",
+    "muse_compatibility_status": "PENDING",
+    "context": "Egypt, Alexandria, Roman. Cleveland Museum of Art accession 1947.188",
+    "regional_reference": null
   }
 ]
