@@ -1,0 +1,58 @@
+{
+  "candidate_review": {
+    "refs": [],
+    "omit": [],
+    "indian": [
+      "88"
+    ],
+    "contexts": {
+      "88": "Vajra of Lord Indra. CyberMysticVR identifies the mythological subject and tags India and Vedic. Artistic prop, physical scale and historical accuracy unverified."
+    },
+    "holds": {
+      "19": "Ganesha statue catalog 13272 faces versus 13271 imported",
+      "138765": "44 tiny faces in Gudea model"
+    }
+  },
+  "previous_master": "878702199baa6f987a2e78f4e137c772cecafdbf",
+  "receipts": [
+    {
+      "sha": "49e49b1b460a7034bd46414f24b50372c8b09e85",
+      "repo": "oddlyloopchannelofficial-max/muse-3d-objects",
+      "entries": [
+        {
+          "path": "Delivery/V25/V32-SK-690D77A551834E99A23D8C743EB3369F.glb.gz",
+          "sha": "04f526983eafb03fc7a2566d6a026f9a7a5d7728",
+          "verified": true,
+          "source": "https://sketchfab.com/3d-models/vajra-free-690d77a551834e99a23d8c743eb3369f",
+          "license": "CC-BY-4.0",
+          "evidence": "https://sketchfab.com/3d-models/vajra-free-690d77a551834e99a23d8c743eb3369f",
+          "packed_sha256": "a6cb77d1a9ff77e3fbf731cd5de55d8adb287a3cf605e9088c60f574412b9d7d",
+          "slug": "88",
+          "sha256": "454f83618b27cc7d95277c9b66846533e872f8f643c7217d23f13ef0794fdc4e",
+          "ref": "https://sketchfab.com/3d-models/vajra-free-690d77a551834e99a23d8c743eb3369f",
+          "url": "https://sketchfab.com/3d-models/vajra-free-690d77a551834e99a23d8c743eb3369f",
+          "download": "https://images.artheonmuseum.org/ugc/sketchfab/690d77a551834e99a23d8c743eb3369f.glb",
+          "name": "VAJRA (Free)",
+          "geometry": "23351e575e8aa1bd70a0cdd086bc8a6613b35d951e6295b421c27863ac5e6b06",
+          "scene": "Vajra of Lord Indra. CyberMysticVR identifies the mythological subject and tags India and Vedic. Artistic prop, physical scale and historical accuracy unverified.",
+          "creator": "CyberMysticVR (https://sketchfab.com/cybermysticvr)",
+          "credit": "VAJRA (Free) by CyberMysticVR (https://sketchfab.com/cybermysticvr) — https://sketchfab.com/3d-models/vajra-free-690d77a551834e99a23d8c743eb3369f — CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ — ArtHéon GLB preserved unchanged. Preview rendered in Blender. Retain this attribution on redistribution.",
+          "license_record": {
+            "uid": "322a749bcfa841b29dff1e8a1bb74b0b",
+            "label": "CC Attribution"
+          },
+          "provider_metadata": {
+            "author": "CyberMysticVR (https://sketchfab.com/cybermysticvr)",
+            "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+            "source": "https://sketchfab.com/3d-models/vajra-free-690d77a551834e99a23d8c743eb3369f",
+            "title": "VAJRA (Free)"
+          }
+        }
+      ]
+    }
+  ],
+  "original_bytes": 2679980,
+  "packed_bytes": 2166564,
+  "excluded": {},
+  "verification": "Remote Git checkout, blob ID, gzip CRC and catalog byte count and original SHA256, normalized vertices compared against available fingerprints. Blender mesh and image checks. Single view screened."
+}

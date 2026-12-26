@@ -102603,5 +102603,78 @@
         2048
       ]
     ]
+  },
+  "V32-SK-690D77A551834E99A23D8C743EB3369F": {
+    "solid_only": false,
+    "material_details": [
+      {
+        "name": "initialShadingGroup",
+        "doubleSided": true,
+        "pbrMetallicRoughness": {
+          "baseColorTexture": {
+            "index": 0
+          },
+          "metallicRoughnessTexture": {
+            "index": 2
+          }
+        },
+        "normalTexture": {
+          "index": 1
+        },
+        "occlusionTexture": {
+          "index": 2
+        },
+        "extensions": {
+          "KHR_materials_specular": {
+            "specularFactor": 0.5592397995879607
+          }
+        }
+      }
+    ],
+    "vertices": 19465,
+    "faces": 34800,
+    "edges": 54210,
+    "small_faces": 0,
+    "uv": true,
+    "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+    "solid_primitives": 0,
+    "materials": 1,
+    "images": [
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ]
+    ],
+    "bounds": [
+      0.62593,
+      0.62593,
+      1.82477
+    ],
+    "armatures": 0,
+    "actions": 0,
+    "geometry": "23351e575e8aa1bd70a0cdd086bc8a6613b35d951e6295b421c27863ac5e6b06",
+    "blender": "4.3.2",
+    "textures": [
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ]
+    ]
   }
 }
