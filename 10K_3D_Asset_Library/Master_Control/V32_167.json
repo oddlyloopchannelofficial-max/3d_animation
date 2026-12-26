@@ -1,0 +1,40 @@
+{
+  "candidate_review": {
+    "refs": [],
+    "omit": []
+  },
+  "previous_master": "ee60db18d29e073cfb34455dcbdd939d4a165880",
+  "receipts": [
+    {
+      "sha": "eab22ea9bb440757db6c58520e2d61035bab71be",
+      "repo": "oddlyloopchannelofficial-max/muse-3d-objects",
+      "entries": [
+        {
+          "path": "Delivery/V25/V32-CMA-154281.glb.gz",
+          "sha": "497cac254c92a67843d5782a9b4361c27d49e117",
+          "verified": true,
+          "source": "https://openaccess-api.clevelandart.org/api/artworks/154281",
+          "license": "CC0-1.0",
+          "evidence": "https://openaccess-api.clevelandart.org/api/artworks/154281",
+          "packed_sha256": "e28025e4dae3e8ac0b36c513cd747bc4ed5bbff92b01487943787d0ce801df1e",
+          "slug": "154281",
+          "sha256": "b77e0363ffb70ec4f76d672451f9e11dafa589875bb5a70efd730d242b0da32e",
+          "ref": null,
+          "url": "https://openaccess-api.clevelandart.org/api/artworks/154281",
+          "download": "https://3d.clevelandart.org/1988.9/mobile/1988.9.glb",
+          "name": "Aphrodite Torso",
+          "geometry": "3e846e7c732aea2ba669cebd166ec983fd09316823d2fa6ede67aaf21e3d8837",
+          "scene": "Greek/South Italian, Taranto",
+          "accession": "1988.9",
+          "published_sha256": "b77e0363ffb70ec4f76d672451f9e11dafa589875bb5a70efd730d242b0da32e",
+          "artists": [],
+          "rights": "CC0"
+        }
+      ]
+    }
+  ],
+  "original_bytes": 10479780,
+  "packed_bytes": 10427952,
+  "excluded": {},
+  "verification": "Remote Git checkout, blob ID, gzip CRC and catalog byte count and original SHA256, normalized vertices compared against available fingerprints. Blender mesh and image checks. Single view screened."
+}

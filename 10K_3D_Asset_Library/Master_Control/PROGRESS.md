@@ -1,10 +1,10 @@
-# V32 · Batch 166
+# V32 · Batch 167
 
-3,070 of 10,000 downloaded and stored. 6,930 remaining. Indian focus 556 of 7,000 and international 2,514 of 3,000. Prior scene classifications remain provisional. Two generated studies excluded.
+3,071 of 10,000 downloaded and stored. 6,929 remaining. Indian focus 556 of 7,000 and international 2,515 of 3,000. Prior scene classifications remain provisional. Two generated studies excluded.
 
-Acquired 1 CC BY 4.0 heritage model in this batch. Original size 9,816,548 bytes, packed size 6,655,158 bytes. See [receipt and exclusions](V32_166.json). The library contains 4,607,567,993 original bytes. Storage for the full target remains unconfirmed.
+Cleveland Museum of Art supplied 1 CC0 models in this batch. Original size 10,479,780 bytes, packed size 10,427,952 bytes. See [receipt and exclusions](V32_167.json). The library contains 4,618,047,773 original bytes. Storage for the full target remains unconfirmed.
 
-Regional counts describe scene use. Generic models are not authenticated local objects. Excluded in this batch — 0. Next batch 167.
+Regional counts describe scene use. Generic models are not authenticated local objects. Excluded in this batch — 0. Next batch 168.
 
 Blender 4.3.2 imported the new models. Geometry, textures and single views were checked. Scale, cultural context, production approval, rigging, animation and live Muse support require separate review. Additional spend ₹0.
 Batch 109 components independently verified and excluded from standalone totals.

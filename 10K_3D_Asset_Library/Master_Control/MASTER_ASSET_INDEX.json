@@ -244386,5 +244386,74 @@
     ],
     "validation": "Master_Control/QUALITY_TRACKER.json",
     "visual_review": "Single view screened. Production review pending."
+  },
+  {
+    "id": "V32-CMA-154281",
+    "name": "Aphrodite Torso",
+    "source": "https://openaccess-api.clevelandart.org/api/artworks/154281",
+    "download": "https://3d.clevelandart.org/1988.9/mobile/1988.9.glb",
+    "sha256": "b77e0363ffb70ec4f76d672451f9e11dafa589875bb5a70efd730d242b0da32e",
+    "bytes": 10479780,
+    "path": "Assets/International/V32-CMA-154281.glb",
+    "batch": 167,
+    "region": "International",
+    "context": "Greek/South Italian, Taranto. Cleveland Museum of Art accession 1988.9",
+    "regional_reference": null,
+    "repo": "muse-3d-objects",
+    "category": "objects",
+    "primary_sha256": "b77e0363ffb70ec4f76d672451f9e11dafa589875bb5a70efd730d242b0da32e",
+    "files": [
+      {
+        "path": "Assets/International/V32-CMA-154281.glb",
+        "bytes": 10479780,
+        "sha256": "b77e0363ffb70ec4f76d672451f9e11dafa589875bb5a70efd730d242b0da32e",
+        "package": {
+          "path": "Delivery/V25/V32-CMA-154281.glb.gz",
+          "git_blob": "497cac254c92a67843d5782a9b4361c27d49e117",
+          "sha256": "e28025e4dae3e8ac0b36c513cd747bc4ed5bbff92b01487943787d0ce801df1e",
+          "bytes": 10427952,
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/497cac254c92a67843d5782a9b4361c27d49e117"
+        }
+      }
+    ],
+    "remote_commit": "eab22ea9bb440757db6c58520e2d61035bab71be",
+    "remote_verified": true,
+    "master_commit": null,
+    "repository_url": "https://github.com/oddlyloopchannelofficial-max/muse-3d-objects",
+    "preview": "Master_Control/Previews/V32-CMA-154281.jpg",
+    "preview_local": "Previews/V32-CMA-154281.jpg",
+    "preview_file": {
+      "path": "Previews/V32-CMA-154281.jpg",
+      "bytes": 5844,
+      "sha256": "6ef2ae82868369af7e8903ee1426f9488d02e495ed4352335a5660933a34bed1"
+    },
+    "preview_url": "https://github.com/oddlyloopchannelofficial-max/3d_animation/blob/v21-10k-real-acquisition/10K_3D_Asset_Library/Master_Control/Previews/V32-CMA-154281.jpg",
+    "license": "CC0-1.0",
+    "creator": "Cleveland Museum of Art (3D model provider)",
+    "evidence": "https://openaccess-api.clevelandart.org/api/artworks/154281",
+    "redistribution": "CC0-1.0",
+    "attribution_required": false,
+    "quality_grade": "REVIEW_REQUIRED",
+    "status": "REVIEW_REQUIRED",
+    "selectable": false,
+    "counted_download": true,
+    "dependencies": [],
+    "textures": 4,
+    "muse_compatibility": "LIVE_TEST_PENDING",
+    "tags": [
+      "aphrodite",
+      "torso",
+      "greek/south",
+      "italian,",
+      "taranto.",
+      "cleveland",
+      "museum",
+      "of",
+      "art",
+      "accession",
+      "1988.9"
+    ],
+    "validation": "Master_Control/QUALITY_TRACKER.json",
+    "visual_review": "Single view screened. Production review pending."
   }
 ]
