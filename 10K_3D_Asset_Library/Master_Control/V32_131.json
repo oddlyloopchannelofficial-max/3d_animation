@@ -1,0 +1,40 @@
+{
+  "candidate_review": {
+    "refs": [],
+    "omit": []
+  },
+  "previous_master": "6e199ec60c7b6f25b99459d65e2ddeebac5d73b5",
+  "receipts": [
+    {
+      "sha": "09229c31a728238d3eaf96682f184df40e11d4ec",
+      "repo": "oddlyloopchannelofficial-max/muse-3d-objects",
+      "entries": [
+        {
+          "path": "Delivery/V25/V32-CMA-127717.glb.gz",
+          "sha": "9bd373befef4c8daca900d63ea29c76fb7e9e424",
+          "verified": true,
+          "source": "https://openaccess-api.clevelandart.org/api/artworks/127717",
+          "license": "CC0-1.0",
+          "evidence": "https://openaccess-api.clevelandart.org/api/artworks/127717",
+          "packed_sha256": "48a4370e582f59ea123e3d84156dbff3bcb09d84f42fa775b955150d132cdbe2",
+          "slug": "127717",
+          "sha256": "2cdea050316335a0658d5267c112f960061a6a22b7a867604d62f28cc26682ea",
+          "ref": null,
+          "url": "https://openaccess-api.clevelandart.org/api/artworks/127717",
+          "download": "https://3d.clevelandart.org/1950.379/mobile/1950.379.glb",
+          "name": "Chalice from the Beth Misona Treasure",
+          "geometry": "84de3d4c28881efdac5e6bb45dbc262a060330936dfae68a2126307be4aa7800",
+          "scene": "early Byzantium, Constantinople or Syria, Byzantine period, 6th-7th Century",
+          "accession": "1950.379",
+          "published_sha256": "2cdea050316335a0658d5267c112f960061a6a22b7a867604d62f28cc26682ea",
+          "artists": [],
+          "rights": "CC0"
+        }
+      ]
+    }
+  ],
+  "original_bytes": 7470344,
+  "packed_bytes": 7443578,
+  "excluded": {},
+  "verification": "Remote Git checkout, blob ID, gzip CRC and catalog byte count and original SHA256, normalized vertices compared against available fingerprints. Blender mesh and image checks. Single view screened."
+}
