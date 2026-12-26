@@ -1,0 +1,54 @@
+{
+  "candidate_review": {
+    "refs": [],
+    "omit": [],
+    "indian": [
+      "1"
+    ],
+    "contexts": {
+      "1": "Peter Nox describes an Indian katar inspired by a nineteenth to early twentieth century example. Gold replaces silver inlay. Illustrative 45 cm span. Physical dimensions unverified. Catalog 1622 faces. Distributed GLB indexed triangles including instances and Blender import both 1590. Catalog discrepancy unresolved."
+    }
+  },
+  "previous_master": "830ed92365675243e9e542406fbd3bc8ccdf58a4",
+  "receipts": [
+    {
+      "sha": "16eb3f01451c4cd39c2f7ec32b00b2212d26a038",
+      "repo": "oddlyloopchannelofficial-max/muse-3d-objects",
+      "entries": [
+        {
+          "path": "Delivery/V25/V32-SK-C315AC778E2A4EF7A18C3903F6C8C885.glb.gz",
+          "sha": "e50fddbac68976bfe6ccba68041f1e45dc9d24a8",
+          "verified": true,
+          "source": "https://sketchfab.com/3d-models/indian-katar-c315ac778e2a4ef7a18c3903f6c8c885",
+          "license": "CC-BY-4.0",
+          "evidence": "https://sketchfab.com/3d-models/indian-katar-c315ac778e2a4ef7a18c3903f6c8c885",
+          "packed_sha256": "7a8179cffa6696fd0b214e7e43f4ee4068dfe3acbbde1a0b1914514ea9df61ba",
+          "slug": "1",
+          "sha256": "df6b31a9096e76dabcada8f2daa73ae1dfa9be0e31e4b317a2177fef68ba988d",
+          "ref": "https://sketchfab.com/3d-models/indian-katar-c315ac778e2a4ef7a18c3903f6c8c885",
+          "url": "https://sketchfab.com/3d-models/indian-katar-c315ac778e2a4ef7a18c3903f6c8c885",
+          "download": "https://images.artheonmuseum.org/ugc/sketchfab/c315ac778e2a4ef7a18c3903f6c8c885.glb",
+          "name": "Indian Katar",
+          "geometry": "49afc213cd4ab6d02a96cddc8cf8d95bb23fc0e10ab5e6af11b663a390ab5f39",
+          "scene": "Peter Nox describes an Indian katar inspired by a nineteenth to early twentieth century example. Gold replaces silver inlay. Illustrative 45 cm span. Physical dimensions unverified. Catalog 1622 faces. Distributed GLB indexed triangles including instances and Blender import both 1590. Catalog discrepancy unresolved.",
+          "creator": "Peter Nox (https://sketchfab.com/Peter.Nox)",
+          "credit": "Indian Katar by Peter Nox (https://sketchfab.com/Peter.Nox) — https://sketchfab.com/3d-models/indian-katar-c315ac778e2a4ef7a18c3903f6c8c885 — CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ — ArtHéon GLB preserved unchanged. Preview rendered in Blender. Retain this attribution on redistribution.",
+          "license_record": {
+            "uid": "322a749bcfa841b29dff1e8a1bb74b0b",
+            "label": "CC Attribution"
+          },
+          "provider_metadata": {
+            "author": "Peter Nox (https://sketchfab.com/Peter.Nox)",
+            "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+            "source": "https://sketchfab.com/3d-models/indian-katar-c315ac778e2a4ef7a18c3903f6c8c885",
+            "title": "Indian Katar"
+          }
+        }
+      ]
+    }
+  ],
+  "original_bytes": 3021132,
+  "packed_bytes": 2975361,
+  "excluded": {},
+  "verification": "Remote Git checkout, blob ID, gzip CRC and catalog byte count and original SHA256, normalized vertices compared against available fingerprints. Blender mesh and image checks. Single view screened."
+}
