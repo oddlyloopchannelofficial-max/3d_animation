@@ -102833,5 +102833,211 @@
         2048
       ]
     ]
+  },
+  "V32-SK-07EFD4BF938943CF8D23AC1837B73834": {
+    "vertices": 19718,
+    "faces": 15970,
+    "edges": 32775,
+    "small_faces": 0,
+    "uv": true,
+    "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+    "solid_primitives": 0,
+    "materials": 2,
+    "images": [
+      [
+        4096,
+        4096
+      ],
+      [
+        4096,
+        4096
+      ],
+      [
+        4096,
+        4096
+      ],
+      [
+        4096,
+        4096
+      ],
+      [
+        4096,
+        4096
+      ],
+      [
+        4096,
+        4096
+      ]
+    ],
+    "bounds": [
+      18.98064,
+      24.97682,
+      57.40614
+    ],
+    "armatures": 0,
+    "actions": 0,
+    "geometry": "e2a9029b0f2e199224b8237f439c6edf554535975566ad97173d0250e388e3ba",
+    "blender": "4.3.2",
+    "textures": [
+      [
+        4096,
+        4096
+      ],
+      [
+        4096,
+        4096
+      ],
+      [
+        4096,
+        4096
+      ],
+      [
+        4096,
+        4096
+      ],
+      [
+        4096,
+        4096
+      ],
+      [
+        4096,
+        4096
+      ]
+    ],
+    "scale_review": {
+      "method": "Blender root uniform scale test. Artistic scene dimensions only. No historical measurements. Original file unchanged.",
+      "factor": 0.009755053534277702,
+      "tested_bounds_m": [
+        0.1851571649312973,
+        0.24365020543336868,
+        0.5599998235702515
+      ],
+      "physical_scale_verified": false,
+      "max_error_m": 4.19484198710407e-07
+    }
+  },
+  "V32-SK-A3D5C26FCED4444B9F32DD7E76706A99": {
+    "vertices": 19808,
+    "faces": 28653,
+    "edges": 47149,
+    "small_faces": 0,
+    "uv": true,
+    "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+    "solid_primitives": 0,
+    "materials": 2,
+    "images": [
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ]
+    ],
+    "bounds": [
+      100.06831,
+      100.06834,
+      147.74212
+    ],
+    "armatures": 0,
+    "actions": 0,
+    "geometry": "2059d8b0d87f0d14c71d1a5da5397a7741de31e7b9a361269d0b7df11fe02070",
+    "blender": "4.3.2",
+    "textures": [
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ]
+    ],
+    "scale_review": {
+      "method": "Blender root uniform scale test. Artistic scene dimensions only. No historical measurements. Original file unchanged.",
+      "factor": 0.003045847669764435,
+      "tested_bounds_m": [
+        0.3047928512096405,
+        0.3047929033637047,
+        0.45000000298023224
+      ],
+      "physical_scale_verified": false,
+      "max_error_m": 9.964322206994052e-08
+    }
+  },
+  "V32-SK-E63E82DDF18F4FA49C1B03D97D630D78": {
+    "vertices": 1761,
+    "faces": 2532,
+    "edges": 4270,
+    "small_faces": 0,
+    "uv": true,
+    "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+    "solid_primitives": 0,
+    "materials": 1,
+    "images": [
+      [
+        4096,
+        4096
+      ],
+      [
+        4096,
+        4096
+      ],
+      [
+        4096,
+        4096
+      ]
+    ],
+    "bounds": [
+      418.70513,
+      78.29282,
+      133.87073
+    ],
+    "armatures": 0,
+    "actions": 0,
+    "geometry": "bedc766750a1e566287b3c8285d870d2b39f7bcfe0b61571785a6bb5456b9b99",
+    "blender": "4.3.2",
+    "textures": [
+      [
+        4096,
+        4096
+      ],
+      [
+        4096,
+        4096
+      ],
+      [
+        4096,
+        4096
+      ]
+    ],
+    "scale_review": {
+      "method": "Blender root uniform scale test. Artistic scene dimensions only. No historical measurements. Original file unchanged.",
+      "factor": 0.002388315606126101,
+      "tested_bounds_m": [
+        0.999999925494194,
+        0.1869879513978958,
+        0.31972555071115494
+      ],
+      "physical_scale_verified": false,
+      "max_error_m": 1.7775482474835513e-07
+    }
   }
 }
