@@ -1,0 +1,54 @@
+{
+  "candidate_review": {
+    "refs": [],
+    "omit": [],
+    "indian": [
+      "107"
+    ],
+    "contexts": {
+      "107": "EqualizerX describes historical South Asian equipment inspired by the Mauryan Empire. Conjectural artistic reconstruction. One collection including a scale reference. Physical dimensions unverified. Catalog 12062 faces. Distributed GLB indexed triangles including instances and Blender import both 12060. Catalog discrepancy unresolved."
+    }
+  },
+  "previous_master": "073bd2b6ea596e4443d4da997117b47cb1d628d4",
+  "receipts": [
+    {
+      "sha": "d90e8fb88f0d78d2241a1d23b149570bd9a439d1",
+      "repo": "oddlyloopchannelofficial-max/muse-3d-objects",
+      "entries": [
+        {
+          "path": "Delivery/V25/V32-SK-A5B8541FCC314D61925A1F435F6C4A1B.glb.gz",
+          "sha": "28cfe1030146bedd1d2bced36ce7d8aed4a6584c",
+          "verified": true,
+          "source": "https://sketchfab.com/3d-models/ancient-historical-weapons-pack-mauryan-style-a5b8541fcc314d61925a1f435f6c4a1b",
+          "license": "CC-BY-4.0",
+          "evidence": "https://sketchfab.com/3d-models/ancient-historical-weapons-pack-mauryan-style-a5b8541fcc314d61925a1f435f6c4a1b",
+          "packed_sha256": "2fa393c0612086c8066ec450853052957b2efd035c5aac2ca068c1ff098aaf80",
+          "slug": "107",
+          "sha256": "61d17b862e6e87982cd30f0fc958ea1a258755373bdca964ec91e88a6cf16d8c",
+          "ref": "https://sketchfab.com/3d-models/ancient-historical-weapons-pack-mauryan-style-a5b8541fcc314d61925a1f435f6c4a1b",
+          "url": "https://sketchfab.com/3d-models/ancient-historical-weapons-pack-mauryan-style-a5b8541fcc314d61925a1f435f6c4a1b",
+          "download": "https://images.artheonmuseum.org/ugc/sketchfab/a5b8541fcc314d61925a1f435f6c4a1b.glb",
+          "name": "Ancient Historical Weapons Pack (Mauryan Style)",
+          "geometry": "e804138dbb9f57c63030228d146ba34b564f25f8661690b46cc10cc116c95a90",
+          "scene": "EqualizerX describes historical South Asian equipment inspired by the Mauryan Empire. Conjectural artistic reconstruction. One collection including a scale reference. Physical dimensions unverified. Catalog 12062 faces. Distributed GLB indexed triangles including instances and Blender import both 12060. Catalog discrepancy unresolved.",
+          "creator": "EqualizerX (https://sketchfab.com/EqualizerX)",
+          "credit": "Ancient Historical Weapons Pack (Mauryan Style) by EqualizerX (https://sketchfab.com/EqualizerX) — https://sketchfab.com/3d-models/ancient-historical-weapons-pack-mauryan-style-a5b8541fcc314d61925a1f435f6c4a1b — CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ — ArtHéon GLB preserved unchanged. Preview rendered in Blender. Retain this attribution on redistribution.",
+          "license_record": {
+            "uid": "322a749bcfa841b29dff1e8a1bb74b0b",
+            "label": "CC Attribution"
+          },
+          "provider_metadata": {
+            "author": "EqualizerX (https://sketchfab.com/EqualizerX)",
+            "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+            "source": "https://sketchfab.com/3d-models/ancient-historical-weapons-pack-mauryan-style-a5b8541fcc314d61925a1f435f6c4a1b",
+            "title": "Ancient Historical Weapons Pack (Mauryan Style)"
+          }
+        }
+      ]
+    }
+  ],
+  "original_bytes": 2921784,
+  "packed_bytes": 2542267,
+  "excluded": {},
+  "verification": "Remote Git checkout, blob ID, gzip CRC and catalog byte count and original SHA256, normalized vertices compared against available fingerprints. Blender mesh and image checks. Single view screened."
+}

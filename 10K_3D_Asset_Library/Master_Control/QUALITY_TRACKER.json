@@ -105712,5 +105712,84 @@
         2048
       ]
     ]
+  },
+  "V32-SK-A5B8541FCC314D61925A1F435F6C4A1B": {
+    "solid_only": false,
+    "material_details": [
+      {
+        "name": "WeaponsShields",
+        "doubleSided": true,
+        "pbrMetallicRoughness": {
+          "baseColorTexture": {
+            "index": 0
+          },
+          "metallicRoughnessTexture": {
+            "index": 2
+          }
+        },
+        "normalTexture": {
+          "index": 1,
+          "texCoord": 1
+        },
+        "extensions": {
+          "KHR_materials_specular": {
+            "specularFactor": 0.33371186573937184
+          }
+        }
+      },
+      {
+        "name": "Material",
+        "doubleSided": true,
+        "pbrMetallicRoughness": {
+          "roughnessFactor": 0.7998943481641766,
+          "metallicFactor": 0
+        }
+      }
+    ],
+    "vertices": 11500,
+    "faces": 12060,
+    "edges": 22681,
+    "small_faces": 0,
+    "uv": true,
+    "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+    "solid_primitives": 1,
+    "materials": 2,
+    "images": [
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ]
+    ],
+    "bounds": [
+      9.7853,
+      0.37994,
+      4.4457
+    ],
+    "armatures": 0,
+    "actions": 0,
+    "geometry": "e804138dbb9f57c63030228d146ba34b564f25f8661690b46cc10cc116c95a90",
+    "blender": "4.3.2",
+    "textures": [
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ]
+    ]
   }
 }
