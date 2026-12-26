@@ -102250,5 +102250,162 @@
         2048
       ]
     ]
+  },
+  "V32-SK-CD6C69A559D8477D8FFF4778B2F38EBB": {
+    "vertices": 61245,
+    "faces": 96556,
+    "edges": 157185,
+    "small_faces": 0,
+    "uv": true,
+    "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+    "solid_primitives": 1,
+    "materials": 5,
+    "images": [
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ]
+    ],
+    "bounds": [
+      2.30479,
+      3.7099,
+      3.38903
+    ],
+    "armatures": 0,
+    "actions": 0,
+    "geometry": "f1f9e659b8c42bc0d2591bf4d619653d9aa8e70b101650d726bc780cb619cb74",
+    "blender": "4.3.2",
+    "textures": [
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ]
+    ]
+  },
+  "V32-SK-FD30810E3FA84866B1B4F767C083EA6D": {
+    "solid_only": true,
+    "material_details": [
+      {
+        "name": "Material.001",
+        "doubleSided": true,
+        "pbrMetallicRoughness": {
+          "baseColorFactor": [
+            0.61311703127096,
+            0.5248940790637493,
+            0.12250901371062535,
+            1
+          ],
+          "roughnessFactor": 0.188889,
+          "metallicFactor": 0.9652892590094911
+        }
+      }
+    ],
+    "vertices": 1965,
+    "faces": 3458,
+    "edges": 5432,
+    "small_faces": 0,
+    "uv": true,
+    "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+    "solid_primitives": 2,
+    "materials": 1,
+    "images": [],
+    "bounds": [
+      3.28817,
+      3.28818,
+      3.69446
+    ],
+    "armatures": 0,
+    "actions": 0,
+    "geometry": "b45c3d7c51f8585c65562be972d51a56e08a6ceffbd1dcaf6d16a3417c31dcbb",
+    "blender": "4.3.2",
+    "textures": []
   }
 }

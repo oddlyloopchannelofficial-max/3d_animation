@@ -1,0 +1,91 @@
+{
+  "candidate_review": {
+    "refs": [],
+    "omit": [],
+    "indian": [
+      "23",
+      "6"
+    ],
+    "contexts": {
+      "23": "Hindu temple bell explicitly tagged Indian and traditional by its creator. Both primitives use the supplied metallic gold PBR material without image maps. Scene relevance only. Physical scale unverified.",
+      "6": "Rijul Tekriwal depiction of Hanuman with gada and crown. Creator references Lord Ram. Indian Ramayana scene relevance only. Static mesh. Halo transparency and physical scale require production review."
+    },
+    "holds": {
+      "125s/24": "Ganesha face count discrepancy",
+      "3": "underlying idol rights unresolved",
+      "20": "temple face count mismatch",
+      "36": "scale unresolved"
+    }
+  },
+  "previous_master": "cf9b64b1b4b05418f144f14fb5df90943a9c7aa7",
+  "receipts": [
+    {
+      "sha": "a6cf55d79eaece06a2361ae78d8fda980f1c4f61",
+      "repo": "oddlyloopchannelofficial-max/muse-3d-objects",
+      "entries": [
+        {
+          "path": "Delivery/V25/V32-SK-CD6C69A559D8477D8FFF4778B2F38EBB.glb.gz",
+          "sha": "e1d7afe64741b2fee601edcf779de6084ce4b9ba",
+          "verified": true,
+          "source": "https://sketchfab.com/3d-models/hanuman-ji-cd6c69a559d8477d8fff4778b2f38ebb",
+          "license": "CC-BY-4.0",
+          "evidence": "https://sketchfab.com/3d-models/hanuman-ji-cd6c69a559d8477d8fff4778b2f38ebb",
+          "packed_sha256": "85053226938375e5f687e8af73dadf1123f8c8270ca27502a1b5503e584a73ad",
+          "slug": "6",
+          "sha256": "e06c6f91ed9680cc86bf0b52cec4b514b90b687e01b2163adfd618ba7333bb02",
+          "ref": "https://sketchfab.com/3d-models/hanuman-ji-cd6c69a559d8477d8fff4778b2f38ebb",
+          "url": "https://sketchfab.com/3d-models/hanuman-ji-cd6c69a559d8477d8fff4778b2f38ebb",
+          "download": "https://images.artheonmuseum.org/ugc/sketchfab/cd6c69a559d8477d8fff4778b2f38ebb.glb",
+          "name": "Hanuman Ji",
+          "geometry": "f1f9e659b8c42bc0d2591bf4d619653d9aa8e70b101650d726bc780cb619cb74",
+          "scene": "Rijul Tekriwal depiction of Hanuman with gada and crown. Creator references Lord Ram. Indian Ramayana scene relevance only. Static mesh. Halo transparency and physical scale require production review.",
+          "creator": "Rijul Tekriwal (https://sketchfab.com/tekriwalrijul1234)",
+          "credit": "Hanuman Ji by Rijul Tekriwal (https://sketchfab.com/tekriwalrijul1234) — https://sketchfab.com/3d-models/hanuman-ji-cd6c69a559d8477d8fff4778b2f38ebb — CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ — ArtHéon GLB preserved unchanged. Preview rendered in Blender. Retain this attribution on redistribution.",
+          "license_record": {
+            "uid": "322a749bcfa841b29dff1e8a1bb74b0b",
+            "label": "CC Attribution"
+          },
+          "provider_metadata": {
+            "author": "Rijul Tekriwal (https://sketchfab.com/tekriwalrijul1234)",
+            "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+            "source": "https://sketchfab.com/3d-models/hanuman-ji-cd6c69a559d8477d8fff4778b2f38ebb",
+            "title": "Hanuman Ji"
+          }
+        },
+        {
+          "path": "Delivery/V25/V32-SK-FD30810E3FA84866B1B4F767C083EA6D.glb.gz",
+          "sha": "f0013855df29aa60867167ec8a5f2437ac292e71",
+          "verified": true,
+          "source": "https://sketchfab.com/3d-models/hindu-temple-bell-fd30810e3fa84866b1b4f767c083ea6d",
+          "license": "CC-BY-4.0",
+          "evidence": "https://sketchfab.com/3d-models/hindu-temple-bell-fd30810e3fa84866b1b4f767c083ea6d",
+          "packed_sha256": "fbcfd13b4343e88256fa0137f5cf85b24751d6159ad4e0b7839165ea8a907def",
+          "slug": "23",
+          "sha256": "42f5ec2addb89675dbe0d6e9024b1d0234a8b6925c488106bf89517983f04685",
+          "ref": "https://sketchfab.com/3d-models/hindu-temple-bell-fd30810e3fa84866b1b4f767c083ea6d",
+          "url": "https://sketchfab.com/3d-models/hindu-temple-bell-fd30810e3fa84866b1b4f767c083ea6d",
+          "download": "https://images.artheonmuseum.org/ugc/sketchfab/fd30810e3fa84866b1b4f767c083ea6d.glb",
+          "name": "Hindu Temple Bell",
+          "geometry": "b45c3d7c51f8585c65562be972d51a56e08a6ceffbd1dcaf6d16a3417c31dcbb",
+          "scene": "Hindu temple bell explicitly tagged Indian and traditional by its creator. Both primitives use the supplied metallic gold PBR material without image maps. Scene relevance only. Physical scale unverified.",
+          "creator": "Rushat Saiyush J Narayan (https://sketchfab.com/rushat_saiyush)",
+          "credit": "Hindu Temple Bell by Rushat Saiyush J Narayan (https://sketchfab.com/rushat_saiyush) — https://sketchfab.com/3d-models/hindu-temple-bell-fd30810e3fa84866b1b4f767c083ea6d — CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ — ArtHéon GLB preserved unchanged. Preview rendered in Blender. Retain this attribution on redistribution.",
+          "license_record": {
+            "uid": "322a749bcfa841b29dff1e8a1bb74b0b",
+            "label": "CC Attribution"
+          },
+          "provider_metadata": {
+            "author": "Rushat Saiyush J Narayan (https://sketchfab.com/rushat_saiyush)",
+            "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+            "source": "https://sketchfab.com/3d-models/hindu-temple-bell-fd30810e3fa84866b1b4f767c083ea6d",
+            "title": "Hindu Temple Bell"
+          }
+        }
+      ]
+    }
+  ],
+  "original_bytes": 14100788,
+  "packed_bytes": 12661807,
+  "excluded": {},
+  "verification": "Remote Git checkout, blob ID, gzip CRC and catalog byte count and original SHA256, normalized vertices compared against available fingerprints. Blender mesh and image checks. Single view screened."
+}
