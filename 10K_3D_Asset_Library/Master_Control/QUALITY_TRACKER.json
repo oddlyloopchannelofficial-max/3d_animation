@@ -104602,5 +104602,200 @@
       "physical_scale_verified": false,
       "max_error_m": 1.1629257057332865e-08
     }
+  },
+  "V32-SK-45B29B8409D9405FA52DE50D4D1E1448": {
+    "solid_only": false,
+    "material_details": [
+      {
+        "name": "Color_E03",
+        "doubleSided": true,
+        "pbrMetallicRoughness": {
+          "baseColorFactor": [
+            1,
+            1,
+            0.396078,
+            1
+          ],
+          "metallicFactor": 0
+        }
+      },
+      {
+        "name": "M_0020_Red",
+        "doubleSided": true,
+        "pbrMetallicRoughness": {
+          "baseColorFactor": [
+            1,
+            0,
+            0,
+            1
+          ],
+          "metallicFactor": 0
+        }
+      },
+      {
+        "name": "M_0095_LightBlue",
+        "doubleSided": true,
+        "pbrMetallicRoughness": {
+          "baseColorFactor": [
+            0.678431,
+            0.847059,
+            0.901961,
+            1
+          ],
+          "metallicFactor": 0
+        }
+      },
+      {
+        "name": "M_0128_White",
+        "doubleSided": true,
+        "pbrMetallicRoughness": {
+          "roughnessFactor": 0.9315679493701284,
+          "metallicFactor": 0.48114857507118697
+        }
+      },
+      {
+        "name": "0136_Charcoal_1",
+        "doubleSided": true,
+        "pbrMetallicRoughness": {
+          "baseColorFactor": [
+            0.137255,
+            0.137255,
+            0.137255,
+            1
+          ],
+          "metallicFactor": 0
+        }
+      },
+      {
+        "name": "material",
+        "doubleSided": true,
+        "pbrMetallicRoughness": {
+          "metallicFactor": 0,
+          "baseColorTexture": {
+            "index": 0
+          }
+        }
+      },
+      {
+        "name": "material_6",
+        "doubleSided": true,
+        "pbrMetallicRoughness": {
+          "baseColorFactor": [
+            0.564706,
+            0.435294,
+            0.215686,
+            1
+          ],
+          "metallicFactor": 0
+        }
+      },
+      {
+        "name": "material_7",
+        "doubleSided": true,
+        "pbrMetallicRoughness": {
+          "metallicFactor": 0,
+          "baseColorTexture": {
+            "index": 1
+          }
+        }
+      },
+      {
+        "name": "material_8",
+        "doubleSided": true,
+        "pbrMetallicRoughness": {
+          "metallicFactor": 0,
+          "baseColorTexture": {
+            "index": 2
+          }
+        }
+      },
+      {
+        "name": "material_9",
+        "doubleSided": true,
+        "pbrMetallicRoughness": {
+          "metallicFactor": 0,
+          "baseColorTexture": {
+            "index": 3
+          }
+        }
+      },
+      {
+        "name": "copertina_2",
+        "doubleSided": true,
+        "pbrMetallicRoughness": {
+          "baseColorFactor": [
+            0.360784,
+            0.552941,
+            0.458824,
+            1
+          ],
+          "metallicFactor": 0
+        }
+      }
+    ],
+    "vertices": 245632,
+    "faces": 120509,
+    "edges": 304612,
+    "small_faces": 0,
+    "uv": true,
+    "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+    "solid_primitives": 10,
+    "materials": 11,
+    "images": [
+      [
+        2048,
+        2048
+      ],
+      [
+        512,
+        512
+      ],
+      [
+        256,
+        128
+      ],
+      [
+        128,
+        256
+      ]
+    ],
+    "bounds": [
+      121.641,
+      67.34862,
+      109.02002
+    ],
+    "armatures": 0,
+    "actions": 0,
+    "geometry": "266ae9d02ee4f43a6fa0f142ee33bbb4aaf960a96ca0028b5e9d79586e4a802d",
+    "blender": "4.3.2",
+    "textures": [
+      [
+        2048,
+        2048
+      ],
+      [
+        512,
+        512
+      ],
+      [
+        256,
+        128
+      ],
+      [
+        128,
+        256
+      ]
+    ],
+    "scale_review": {
+      "method": "Blender root uniform scale test. Artistic scene dimensions only. No historical measurements. Original file unchanged.",
+      "factor": 0.007398821191704902,
+      "tested_bounds_m": [
+        0.9000000357627869,
+        0.4983004196315619,
+        0.8066196759139643
+      ],
+      "physical_scale_verified": false,
+      "max_error_m": 1.7178902778081095e-07
+    }
   }
 }

@@ -1,0 +1,54 @@
+{
+  "candidate_review": {
+    "refs": [],
+    "omit": [],
+    "indian": [
+      "116"
+    ],
+    "contexts": {
+      "116": "arpit701 describes a household worship space for Indian puja rooms. Artistic model. Tested at 90 cm span. Physical dimensions unverified. Catalog 121666 faces. Distributed GLB indexed triangles including instances and Blender import both 120509. Catalog discrepancy unresolved."
+    }
+  },
+  "previous_master": "255d33fbf846f9f0bd39a0a12cafa119d547dc7c",
+  "receipts": [
+    {
+      "sha": "c9b1d9f4a4ab8cc5cc149dbe54ee6dd1d882fbf4",
+      "repo": "oddlyloopchannelofficial-max/muse-3d-objects",
+      "entries": [
+        {
+          "path": "Delivery/V25/V32-SK-45B29B8409D9405FA52DE50D4D1E1448.glb.gz",
+          "sha": "86ed8e10a78a8d632413a428a9c31c69a5704be2",
+          "verified": true,
+          "source": "https://sketchfab.com/3d-models/temple-model-45b29b8409d9405fa52de50d4d1e1448",
+          "license": "CC-BY-4.0",
+          "evidence": "https://sketchfab.com/3d-models/temple-model-45b29b8409d9405fa52de50d4d1e1448",
+          "packed_sha256": "e7b1026e2980902ee4ccd9d9e4d648b12057ecc14eff3270310f71ff7e3dffec",
+          "slug": "116",
+          "sha256": "90feebc41ac439fa21d12624001380d0d432df94c178da7f36216a234db753cb",
+          "ref": "https://sketchfab.com/3d-models/temple-model-45b29b8409d9405fa52de50d4d1e1448",
+          "url": "https://sketchfab.com/3d-models/temple-model-45b29b8409d9405fa52de50d4d1e1448",
+          "download": "https://images.artheonmuseum.org/ugc/sketchfab/45b29b8409d9405fa52de50d4d1e1448.glb",
+          "name": "Temple Model",
+          "geometry": "266ae9d02ee4f43a6fa0f142ee33bbb4aaf960a96ca0028b5e9d79586e4a802d",
+          "scene": "arpit701 describes a household worship space for Indian puja rooms. Artistic model. Tested at 90 cm span. Physical dimensions unverified. Catalog 121666 faces. Distributed GLB indexed triangles including instances and Blender import both 120509. Catalog discrepancy unresolved.",
+          "creator": "arpit701 (https://sketchfab.com/arpit701)",
+          "credit": "Temple Model by arpit701 (https://sketchfab.com/arpit701) — https://sketchfab.com/3d-models/temple-model-45b29b8409d9405fa52de50d4d1e1448 — CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ — ArtHéon GLB preserved unchanged. Preview rendered in Blender. Retain this attribution on redistribution.",
+          "license_record": {
+            "uid": "322a749bcfa841b29dff1e8a1bb74b0b",
+            "label": "CC Attribution"
+          },
+          "provider_metadata": {
+            "author": "arpit701 (https://sketchfab.com/arpit701)",
+            "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+            "source": "https://sketchfab.com/3d-models/temple-model-45b29b8409d9405fa52de50d4d1e1448",
+            "title": "Temple Model"
+          }
+        }
+      ]
+    }
+  ],
+  "original_bytes": 8762888,
+  "packed_bytes": 2979432,
+  "excluded": {},
+  "verification": "Remote Git checkout, blob ID, gzip CRC and catalog byte count and original SHA256, normalized vertices compared against available fingerprints. Blender mesh and image checks. Single view screened."
+}
