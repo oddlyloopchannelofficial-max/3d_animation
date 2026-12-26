@@ -105791,5 +105791,128 @@
         2048
       ]
     ]
+  },
+  "V32-SK-C80093E8CA924FDF8EC0A2D7EA36D9D5": {
+    "solid_only": false,
+    "material_details": [
+      {
+        "name": "Text.007__0",
+        "doubleSided": true,
+        "pbrMetallicRoughness": {
+          "roughnessFactor": 0.6,
+          "metallicFactor": 0
+        }
+      },
+      {
+        "name": "FortificationsTexture",
+        "alphaMode": "BLEND",
+        "doubleSided": true,
+        "pbrMetallicRoughness": {
+          "baseColorTexture": {
+            "index": 0
+          },
+          "metallicRoughnessTexture": {
+            "index": 2
+          }
+        },
+        "normalTexture": {
+          "index": 1,
+          "texCoord": 1
+        }
+      },
+      {
+        "name": "WeaponsShields",
+        "doubleSided": true,
+        "pbrMetallicRoughness": {
+          "baseColorTexture": {
+            "index": 3
+          },
+          "metallicRoughnessTexture": {
+            "index": 5
+          }
+        },
+        "normalTexture": {
+          "index": 4,
+          "texCoord": 1
+        }
+      }
+    ],
+    "vertices": 505785,
+    "faces": 544089,
+    "edges": 1011193,
+    "small_faces": 4,
+    "uv": true,
+    "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+    "solid_primitives": 1,
+    "materials": 3,
+    "images": [
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ]
+    ],
+    "bounds": [
+      209.63771,
+      193.14001,
+      22.38621
+    ],
+    "armatures": 0,
+    "actions": 0,
+    "geometry": "a77c29121d22f63300d8e885c6d012b1e5b980c0921f94e0a52e01f3d08eb84e",
+    "blender": "4.3.2",
+    "textures": [
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ]
+    ],
+    "area_review": {
+      "minimum_world_area": 9.526107494065338e-16,
+      "tested_uniform_scale": 1,
+      "minimum_test_area_m2": 9.526107494065338e-16,
+      "test_span_m": 209.63771,
+      "zero_area_faces": 0,
+      "physical_scale_verified": false
+    }
   }
 }

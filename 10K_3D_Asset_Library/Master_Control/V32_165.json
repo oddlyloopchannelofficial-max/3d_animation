@@ -1,0 +1,54 @@
+{
+  "candidate_review": {
+    "refs": [],
+    "omit": [],
+    "indian": [
+      "97"
+    ],
+    "contexts": {
+      "97": "EqualizerX describes wooden fortifications inspired by the Mauryan Empire. Conjectural design, one modular set. Four tiny triangles flagged. Double precision review found no zero area faces. Production topology unapproved. Physical dimensions unverified. Catalog 544596 faces. Distributed GLB indexed triangles including instances and Blender import both 544089. Catalog discrepancy unresolved."
+    }
+  },
+  "previous_master": "8cd7e0f5c798f33364a51087b52ab1ef32839b83",
+  "receipts": [
+    {
+      "sha": "e8d9ce52e3a2d89260d30448876bd66434bc12f3",
+      "repo": "oddlyloopchannelofficial-max/muse-3d-architecture",
+      "entries": [
+        {
+          "path": "Delivery/V25/V32-SK-C80093E8CA924FDF8EC0A2D7EA36D9D5.glb.gz",
+          "sha": "bda7dfd6302d94b2a3c8bed39b0efe5437590c01",
+          "verified": true,
+          "source": "https://sketchfab.com/3d-models/ancient-fortress-asset-pack-mauryan-style-c80093e8ca924fdf8ec0a2d7ea36d9d5",
+          "license": "CC-BY-4.0",
+          "evidence": "https://sketchfab.com/3d-models/ancient-fortress-asset-pack-mauryan-style-c80093e8ca924fdf8ec0a2d7ea36d9d5",
+          "packed_sha256": "c8a5136be133332d2575fe8fe3db843ec39ed5dfae269e417c0e325c22ffb522",
+          "slug": "97",
+          "sha256": "a07d37d3224511e4ba5f68ec60db767a07301160074c3c194b19a1feeddfa5b3",
+          "ref": "https://sketchfab.com/3d-models/ancient-fortress-asset-pack-mauryan-style-c80093e8ca924fdf8ec0a2d7ea36d9d5",
+          "url": "https://sketchfab.com/3d-models/ancient-fortress-asset-pack-mauryan-style-c80093e8ca924fdf8ec0a2d7ea36d9d5",
+          "download": "https://images.artheonmuseum.org/ugc/sketchfab/c80093e8ca924fdf8ec0a2d7ea36d9d5.glb",
+          "name": "Ancient Fortress Asset Pack (Mauryan style)",
+          "geometry": "a77c29121d22f63300d8e885c6d012b1e5b980c0921f94e0a52e01f3d08eb84e",
+          "scene": "EqualizerX describes wooden fortifications inspired by the Mauryan Empire. Conjectural design, one modular set. Four tiny triangles flagged. Double precision review found no zero area faces. Production topology unapproved. Physical dimensions unverified. Catalog 544596 faces. Distributed GLB indexed triangles including instances and Blender import both 544089. Catalog discrepancy unresolved.",
+          "creator": "EqualizerX (https://sketchfab.com/EqualizerX)",
+          "credit": "Ancient Fortress Asset Pack (Mauryan style) by EqualizerX (https://sketchfab.com/EqualizerX) — https://sketchfab.com/3d-models/ancient-fortress-asset-pack-mauryan-style-c80093e8ca924fdf8ec0a2d7ea36d9d5 — CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ — ArtHéon GLB preserved unchanged. Preview rendered in Blender. Retain this attribution on redistribution.",
+          "license_record": {
+            "uid": "322a749bcfa841b29dff1e8a1bb74b0b",
+            "label": "CC Attribution"
+          },
+          "provider_metadata": {
+            "author": "EqualizerX (https://sketchfab.com/EqualizerX)",
+            "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+            "source": "https://sketchfab.com/3d-models/ancient-fortress-asset-pack-mauryan-style-c80093e8ca924fdf8ec0a2d7ea36d9d5",
+            "title": "Ancient Fortress Asset Pack (Mauryan style)"
+          }
+        }
+      ]
+    }
+  ],
+  "original_bytes": 30400688,
+  "packed_bytes": 17002448,
+  "excluded": {},
+  "verification": "Remote Git checkout, blob ID, gzip CRC and catalog byte count and original SHA256, normalized vertices compared against available fingerprints. Blender mesh and image checks. Single view screened."
+}
