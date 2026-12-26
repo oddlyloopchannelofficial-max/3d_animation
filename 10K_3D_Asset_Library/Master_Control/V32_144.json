@@ -1,0 +1,77 @@
+{
+  "candidate_review": {
+    "refs": [],
+    "omit": []
+  },
+  "previous_master": "cbb04bebf46b14befbb22fef9f589c80e426ab60",
+  "receipts": [
+    {
+      "sha": "3211c7a84472671577c57dae8395eaee25f02f5c",
+      "repo": "oddlyloopchannelofficial-max/muse-3d-objects",
+      "entries": [
+        {
+          "path": "Delivery/V25/V32-CMA-150156.glb.gz",
+          "sha": "c294cbd8b8527fb1ceea66580644bbc374b24f08",
+          "verified": true,
+          "source": "https://openaccess-api.clevelandart.org/api/artworks/150156",
+          "license": "CC0-1.0",
+          "evidence": "https://openaccess-api.clevelandart.org/api/artworks/150156",
+          "packed_sha256": "ba9a8d81597c60ede2bc4b17b39a0a1431cabaecf8e0958ee263b7774600bbc2",
+          "slug": "150156",
+          "sha256": "77c24112d39c2f6432411dd9b4f3aa6118e2d874245ad456d7140378c20284dd",
+          "ref": null,
+          "url": "https://openaccess-api.clevelandart.org/api/artworks/150156",
+          "download": "https://3d.clevelandart.org/1980.74/mobile/1980.74.glb",
+          "name": "Tea and Coffee Service",
+          "geometry": "64cbab528476da50f303ea097d4d6bbce0fa7b55872621fa7f6c6a1530bd25de",
+          "scene": "France, Paris",
+          "accession": "1980.74",
+          "published_sha256": "77c24112d39c2f6432411dd9b4f3aa6118e2d874245ad456d7140378c20284dd",
+          "artists": [
+            {
+              "id": 15830,
+              "description": "Carlo Bugatti (Italian, 1856–1940)",
+              "extent": null,
+              "qualifier": null,
+              "role": "designer",
+              "use_in_caption": true,
+              "include_extent": false,
+              "weight": 1,
+              "biography": "active in France after c. 1902.",
+              "name_in_original_language": null,
+              "name": "Carlo Bugatti",
+              "origin": "(Italian, 1856–1940)",
+              "birth_year": "1856",
+              "death_year": "1940",
+              "gender": "male",
+              "last_updated_in_athena": "2022-09-21T17:32:11.013"
+            },
+            {
+              "id": 15899,
+              "description": "Adrien-Aurélien Hebrard (French, 1866–1937)",
+              "extent": null,
+              "qualifier": null,
+              "role": "maker",
+              "use_in_caption": true,
+              "include_extent": false,
+              "weight": 2,
+              "biography": null,
+              "name_in_original_language": null,
+              "name": "Adrien-Aurélien Hebrard",
+              "origin": "(French, 1866–1937)",
+              "birth_year": "1866",
+              "death_year": "1937",
+              "gender": "male",
+              "last_updated_in_athena": "2022-09-21T17:22:40.663"
+            }
+          ],
+          "rights": "CC0"
+        }
+      ]
+    }
+  ],
+  "original_bytes": 7743456,
+  "packed_bytes": 7735018,
+  "excluded": {},
+  "verification": "Remote Git checkout, blob ID, gzip CRC and catalog byte count and original SHA256, normalized vertices compared against available fingerprints. Blender mesh and image checks. Single view screened."
+}
