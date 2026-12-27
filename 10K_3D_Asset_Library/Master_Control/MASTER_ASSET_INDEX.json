@@ -251286,5 +251286,414 @@
     "description": "Shot-silk fabric pouf pillow demonstrating sheen and specular glTF material extensions. README reference photograph is not included in acquired GLB; source grants model and material rights.",
     "validation": "Master_Control/QUALITY_TRACKER.json",
     "visual_review": "Single diagnostic view screened; extension rendering and production review pending."
+  },
+  {
+    "id": "V54-KAYKIT-SPACEBITS-DRILL-STRUCTURE",
+    "name": "Space-base mining drill",
+    "source": "https://github.com/KayKit-Game-Assets/KayKit-Space-Base-Bits-1.0/blob/6dfbcac9927d06283752c4defd4882cfe0d29666/addons/kaykit_space_base_bits/Assets/gltf/drill_structure.gltf",
+    "download": "https://raw.githubusercontent.com/KayKit-Game-Assets/KayKit-Space-Base-Bits-1.0/6dfbcac9927d06283752c4defd4882cfe0d29666/addons/kaykit_space_base_bits/Assets/gltf/drill_structure.gltf",
+    "sha256": "23ab7f68d8bf61dc5b56ab080860f9551fd40edca95442bfb9d3319d183803e6",
+    "bytes": 99088,
+    "path": "Assets/International/V54-236/V54-KAYKIT-SPACEBITS-DRILL-STRUCTURE/drill_structure.gltf",
+    "batch": 236,
+    "region": "International",
+    "context": "International generic fictional space-base machinery; no documented Indian-specific provenance.",
+    "regional_reference": null,
+    "repo": "muse-3d-vehicles-machinery",
+    "category": "vehicles machinery",
+    "primary_sha256": "23ab7f68d8bf61dc5b56ab080860f9551fd40edca95442bfb9d3319d183803e6",
+    "files": [
+      {
+        "path": "Assets/International/V54-236/V54-KAYKIT-SPACEBITS-DRILL-STRUCTURE/drill_structure.gltf",
+        "sha256": "23ab7f68d8bf61dc5b56ab080860f9551fd40edca95442bfb9d3319d183803e6",
+        "bytes": 5127,
+        "git_blob": "2616d9bccca39f0c1efe6a3a75c41fc18dea4f65",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/2616d9bccca39f0c1efe6a3a75c41fc18dea4f65"
+      },
+      {
+        "path": "Assets/International/V54-236/V54-KAYKIT-SPACEBITS-DRILL-STRUCTURE/drill_structure.bin",
+        "sha256": "140dc0e66630ee54f78fd7f923054eba3393fca004abfc15b3c41d12b21946c9",
+        "bytes": 68212,
+        "git_blob": "8cbd21c3cb057a1aeafe5d3aa222f9203c38568d",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/8cbd21c3cb057a1aeafe5d3aa222f9203c38568d"
+      },
+      {
+        "path": "Assets/International/V54-236/V54-KAYKIT-SPACEBITS-DRILL-STRUCTURE/spacebits_texture.png",
+        "sha256": "f19fe5ced42f72104a3c2e9f15d591622723695dd461a380691a8a21ebb01ae9",
+        "bytes": 25749,
+        "git_blob": "284370539ec8a98326a9deacc81079d0222c68a3",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/284370539ec8a98326a9deacc81079d0222c68a3"
+      }
+    ],
+    "remote_commit": "72733cb0968cdcf9fb1e553b1feabd7213f75b05",
+    "remote_verified": true,
+    "master_commit": null,
+    "repository_url": "https://github.com/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery",
+    "preview": "Previews/V54-KAYKIT-SPACEBITS-DRILL-STRUCTURE.jpg",
+    "preview_local": null,
+    "preview_file": {
+      "path": "Previews/V54-KAYKIT-SPACEBITS-DRILL-STRUCTURE.jpg",
+      "bytes": 15397,
+      "sha256": "9c6937552694a35e95c6c46d9488a8ffc86535b85ccd3baadad7ffcfe2f262e3",
+      "git_blob": "958d1e06e03959690b941ff147957f4e4d7fc03f"
+    },
+    "preview_url": "https://github.com/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/blob/72733cb0968cdcf9fb1e553b1feabd7213f75b05/Previews/V54-KAYKIT-SPACEBITS-DRILL-STRUCTURE.jpg",
+    "license": "CC0-1.0",
+    "creator": "Kay Lousberg",
+    "evidence": "https://github.com/KayKit-Game-Assets/KayKit-Space-Base-Bits-1.0/blob/6dfbcac9927d06283752c4defd4882cfe0d29666/LICENSE.txt",
+    "redistribution": "CC0-1.0",
+    "attribution_required": false,
+    "attribution_notice": "Space-base mining drill — Kay Lousberg (KayKit: Space Base Bits 1.0), CC0 1.0 Universal https://creativecommons.org/publicdomain/zero/1.0/.\nOriginal model: https://github.com/KayKit-Game-Assets/KayKit-Space-Base-Bits-1.0/blob/6dfbcac9927d06283752c4defd4882cfe0d29666/addons/kaykit_space_base_bits/Assets/gltf/drill_structure.gltf\nPublisher pack license: https://github.com/KayKit-Game-Assets/KayKit-Space-Base-Bits-1.0/blob/6dfbcac9927d06283752c4defd4882cfe0d29666/LICENSE.txt\nOriginal files and SHA-256:\ndrill_structure.gltf 23ab7f68d8bf61dc5b56ab080860f9551fd40edca95442bfb9d3319d183803e6\ndrill_structure.bin 140dc0e66630ee54f78fd7f923054eba3393fca004abfc15b3c41d12b21946c9\nspacebits_texture.png f19fe5ced42f72104a3c2e9f15d591622723695dd461a380691a8a21ebb01ae9\nPreserve relative dependency paths. Attribution optional. CC0 pack license covers all included original model files and shared texture. No obvious branding in diagnostic view; no guarantee of undisclosed rights. Production use and physical scale remain pending.\n",
+    "quality_grade": "REVIEW_REQUIRED",
+    "status": "REVIEW_REQUIRED",
+    "selectable": false,
+    "counted_download": true,
+    "dependencies": [
+      "Assets/International/V54-236/V54-KAYKIT-SPACEBITS-DRILL-STRUCTURE/drill_structure.bin",
+      "Assets/International/V54-236/V54-KAYKIT-SPACEBITS-DRILL-STRUCTURE/spacebits_texture.png"
+    ],
+    "textures": 1,
+    "muse_compatibility": "LIVE_TEST_PENDING",
+    "tags": [
+      "drill",
+      "mining",
+      "industrial",
+      "machinery",
+      "space",
+      "sci-fi",
+      "vehicles machinery",
+      "international",
+      "low poly"
+    ],
+    "description": "Stylized red-and-gray futuristic mining drill assembly with a central auger and supporting frame.",
+    "validation": "Master_Control/QUALITY_TRACKER.json",
+    "visual_review": "Single diagnostic view screened; advanced review pending."
+  },
+  {
+    "id": "V54-KAYKIT-SPACEBITS-LANDER-A",
+    "name": "Fictional space lander",
+    "source": "https://github.com/KayKit-Game-Assets/KayKit-Space-Base-Bits-1.0/blob/6dfbcac9927d06283752c4defd4882cfe0d29666/addons/kaykit_space_base_bits/Assets/gltf/lander_A.gltf",
+    "download": "https://raw.githubusercontent.com/KayKit-Game-Assets/KayKit-Space-Base-Bits-1.0/6dfbcac9927d06283752c4defd4882cfe0d29666/addons/kaykit_space_base_bits/Assets/gltf/lander_A.gltf",
+    "sha256": "630723b9703f9dbc74cd7d456f83b1173af08837713f6ca6d51bdf358e97a0a6",
+    "bytes": 110072,
+    "path": "Assets/International/V54-236/V54-KAYKIT-SPACEBITS-LANDER-A/lander_A.gltf",
+    "batch": 236,
+    "region": "International",
+    "context": "International generic fictional space-base machinery; no documented Indian-specific provenance.",
+    "regional_reference": null,
+    "repo": "muse-3d-vehicles-machinery",
+    "category": "vehicles machinery",
+    "primary_sha256": "630723b9703f9dbc74cd7d456f83b1173af08837713f6ca6d51bdf358e97a0a6",
+    "files": [
+      {
+        "path": "Assets/International/V54-236/V54-KAYKIT-SPACEBITS-LANDER-A/lander_A.gltf",
+        "sha256": "630723b9703f9dbc74cd7d456f83b1173af08837713f6ca6d51bdf358e97a0a6",
+        "bytes": 3059,
+        "git_blob": "d4a7d3da42e2a5cf4d5a14c3d9dc78ae6f3889d9",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/d4a7d3da42e2a5cf4d5a14c3d9dc78ae6f3889d9"
+      },
+      {
+        "path": "Assets/International/V54-236/V54-KAYKIT-SPACEBITS-LANDER-A/lander_A.bin",
+        "sha256": "951679da262411b504f2fda981b75b34f7a69326cde0ee1f9c14212a986190bc",
+        "bytes": 81264,
+        "git_blob": "084e7d532bcd18fd51ac41e6f9843eb1a2fc9a9d",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/084e7d532bcd18fd51ac41e6f9843eb1a2fc9a9d"
+      },
+      {
+        "path": "Assets/International/V54-236/V54-KAYKIT-SPACEBITS-LANDER-A/spacebits_texture.png",
+        "sha256": "f19fe5ced42f72104a3c2e9f15d591622723695dd461a380691a8a21ebb01ae9",
+        "bytes": 25749,
+        "git_blob": "284370539ec8a98326a9deacc81079d0222c68a3",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/284370539ec8a98326a9deacc81079d0222c68a3"
+      }
+    ],
+    "remote_commit": "72733cb0968cdcf9fb1e553b1feabd7213f75b05",
+    "remote_verified": true,
+    "master_commit": null,
+    "repository_url": "https://github.com/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery",
+    "preview": "Previews/V54-KAYKIT-SPACEBITS-LANDER-A.jpg",
+    "preview_local": null,
+    "preview_file": {
+      "path": "Previews/V54-KAYKIT-SPACEBITS-LANDER-A.jpg",
+      "bytes": 11653,
+      "sha256": "195f6f6d3db311165e09368bd89079c8a48528ecf51df3a5b239f8025ba31999",
+      "git_blob": "d3b26a84dd74720e352fa4c6444871ec40b51333"
+    },
+    "preview_url": "https://github.com/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/blob/72733cb0968cdcf9fb1e553b1feabd7213f75b05/Previews/V54-KAYKIT-SPACEBITS-LANDER-A.jpg",
+    "license": "CC0-1.0",
+    "creator": "Kay Lousberg",
+    "evidence": "https://github.com/KayKit-Game-Assets/KayKit-Space-Base-Bits-1.0/blob/6dfbcac9927d06283752c4defd4882cfe0d29666/LICENSE.txt",
+    "redistribution": "CC0-1.0",
+    "attribution_required": false,
+    "attribution_notice": "Fictional space lander — Kay Lousberg (KayKit: Space Base Bits 1.0), CC0 1.0 Universal https://creativecommons.org/publicdomain/zero/1.0/.\nOriginal model: https://github.com/KayKit-Game-Assets/KayKit-Space-Base-Bits-1.0/blob/6dfbcac9927d06283752c4defd4882cfe0d29666/addons/kaykit_space_base_bits/Assets/gltf/lander_A.gltf\nPublisher pack license: https://github.com/KayKit-Game-Assets/KayKit-Space-Base-Bits-1.0/blob/6dfbcac9927d06283752c4defd4882cfe0d29666/LICENSE.txt\nOriginal files and SHA-256:\nlander_A.gltf 630723b9703f9dbc74cd7d456f83b1173af08837713f6ca6d51bdf358e97a0a6\nlander_A.bin 951679da262411b504f2fda981b75b34f7a69326cde0ee1f9c14212a986190bc\nspacebits_texture.png f19fe5ced42f72104a3c2e9f15d591622723695dd461a380691a8a21ebb01ae9\nPreserve relative dependency paths. Attribution optional. CC0 pack license covers all included original model files and shared texture. No obvious branding in diagnostic view; no guarantee of undisclosed rights. Production use and physical scale remain pending.\n",
+    "quality_grade": "REVIEW_REQUIRED",
+    "status": "REVIEW_REQUIRED",
+    "selectable": false,
+    "counted_download": true,
+    "dependencies": [
+      "Assets/International/V54-236/V54-KAYKIT-SPACEBITS-LANDER-A/lander_A.bin",
+      "Assets/International/V54-236/V54-KAYKIT-SPACEBITS-LANDER-A/spacebits_texture.png"
+    ],
+    "textures": 1,
+    "muse_compatibility": "LIVE_TEST_PENDING",
+    "tags": [
+      "lander",
+      "spacecraft",
+      "space",
+      "vehicle",
+      "sci-fi",
+      "vehicles machinery",
+      "international",
+      "low poly"
+    ],
+    "description": "Stylized compact lander with landing feet, thruster pods, and a dish antenna.",
+    "validation": "Master_Control/QUALITY_TRACKER.json",
+    "visual_review": "Single diagnostic view screened; advanced review pending."
+  },
+  {
+    "id": "V54-KAYKIT-SPACEBITS-SOLARPANEL",
+    "name": "Space-base solar panel",
+    "source": "https://github.com/KayKit-Game-Assets/KayKit-Space-Base-Bits-1.0/blob/6dfbcac9927d06283752c4defd4882cfe0d29666/addons/kaykit_space_base_bits/Assets/gltf/solarpanel.gltf",
+    "download": "https://raw.githubusercontent.com/KayKit-Game-Assets/KayKit-Space-Base-Bits-1.0/6dfbcac9927d06283752c4defd4882cfe0d29666/addons/kaykit_space_base_bits/Assets/gltf/solarpanel.gltf",
+    "sha256": "55ff7bb1e8171b9882547bce0f29a4dd711ed3f097e33c05dab9dd3eceb36c9a",
+    "bytes": 35475,
+    "path": "Assets/International/V54-236/V54-KAYKIT-SPACEBITS-SOLARPANEL/solarpanel.gltf",
+    "batch": 236,
+    "region": "International",
+    "context": "International generic fictional space-base machinery; no documented Indian-specific provenance.",
+    "regional_reference": null,
+    "repo": "muse-3d-vehicles-machinery",
+    "category": "vehicles machinery",
+    "primary_sha256": "55ff7bb1e8171b9882547bce0f29a4dd711ed3f097e33c05dab9dd3eceb36c9a",
+    "files": [
+      {
+        "path": "Assets/International/V54-236/V54-KAYKIT-SPACEBITS-SOLARPANEL/solarpanel.gltf",
+        "sha256": "55ff7bb1e8171b9882547bce0f29a4dd711ed3f097e33c05dab9dd3eceb36c9a",
+        "bytes": 3066,
+        "git_blob": "210f352790e595b010473d8794777faf047db423",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/210f352790e595b010473d8794777faf047db423"
+      },
+      {
+        "path": "Assets/International/V54-236/V54-KAYKIT-SPACEBITS-SOLARPANEL/solarpanel.bin",
+        "sha256": "ebdd5ece824fa0e46c331764590c51297f2799a3bf9d628214cce6930147c270",
+        "bytes": 6660,
+        "git_blob": "3e3730ecba4f218c27e886a45619235c7bd8acbe",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/3e3730ecba4f218c27e886a45619235c7bd8acbe"
+      },
+      {
+        "path": "Assets/International/V54-236/V54-KAYKIT-SPACEBITS-SOLARPANEL/spacebits_texture.png",
+        "sha256": "f19fe5ced42f72104a3c2e9f15d591622723695dd461a380691a8a21ebb01ae9",
+        "bytes": 25749,
+        "git_blob": "284370539ec8a98326a9deacc81079d0222c68a3",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/284370539ec8a98326a9deacc81079d0222c68a3"
+      }
+    ],
+    "remote_commit": "72733cb0968cdcf9fb1e553b1feabd7213f75b05",
+    "remote_verified": true,
+    "master_commit": null,
+    "repository_url": "https://github.com/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery",
+    "preview": "Previews/V54-KAYKIT-SPACEBITS-SOLARPANEL.jpg",
+    "preview_local": null,
+    "preview_file": {
+      "path": "Previews/V54-KAYKIT-SPACEBITS-SOLARPANEL.jpg",
+      "bytes": 7618,
+      "sha256": "5e3159e88f1d9034536ecd13a734566b251eb12ccbffc873a78283b3227d49b7",
+      "git_blob": "7fec49c7262819f4601b79000f938ec1e24ef4c6"
+    },
+    "preview_url": "https://github.com/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/blob/72733cb0968cdcf9fb1e553b1feabd7213f75b05/Previews/V54-KAYKIT-SPACEBITS-SOLARPANEL.jpg",
+    "license": "CC0-1.0",
+    "creator": "Kay Lousberg",
+    "evidence": "https://github.com/KayKit-Game-Assets/KayKit-Space-Base-Bits-1.0/blob/6dfbcac9927d06283752c4defd4882cfe0d29666/LICENSE.txt",
+    "redistribution": "CC0-1.0",
+    "attribution_required": false,
+    "attribution_notice": "Space-base solar panel — Kay Lousberg (KayKit: Space Base Bits 1.0), CC0 1.0 Universal https://creativecommons.org/publicdomain/zero/1.0/.\nOriginal model: https://github.com/KayKit-Game-Assets/KayKit-Space-Base-Bits-1.0/blob/6dfbcac9927d06283752c4defd4882cfe0d29666/addons/kaykit_space_base_bits/Assets/gltf/solarpanel.gltf\nPublisher pack license: https://github.com/KayKit-Game-Assets/KayKit-Space-Base-Bits-1.0/blob/6dfbcac9927d06283752c4defd4882cfe0d29666/LICENSE.txt\nOriginal files and SHA-256:\nsolarpanel.gltf 55ff7bb1e8171b9882547bce0f29a4dd711ed3f097e33c05dab9dd3eceb36c9a\nsolarpanel.bin ebdd5ece824fa0e46c331764590c51297f2799a3bf9d628214cce6930147c270\nspacebits_texture.png f19fe5ced42f72104a3c2e9f15d591622723695dd461a380691a8a21ebb01ae9\nPreserve relative dependency paths. Attribution optional. CC0 pack license covers all included original model files and shared texture. No obvious branding in diagnostic view; no guarantee of undisclosed rights. Production use and physical scale remain pending.\n",
+    "quality_grade": "REVIEW_REQUIRED",
+    "status": "REVIEW_REQUIRED",
+    "selectable": false,
+    "counted_download": true,
+    "dependencies": [
+      "Assets/International/V54-236/V54-KAYKIT-SPACEBITS-SOLARPANEL/solarpanel.bin",
+      "Assets/International/V54-236/V54-KAYKIT-SPACEBITS-SOLARPANEL/spacebits_texture.png"
+    ],
+    "textures": 1,
+    "muse_compatibility": "LIVE_TEST_PENDING",
+    "tags": [
+      "solar",
+      "panel",
+      "energy",
+      "power",
+      "renewable",
+      "space",
+      "vehicles machinery",
+      "international",
+      "low poly"
+    ],
+    "description": "Low-poly blue photovoltaic panel on a mounting structure for a fictional space base.",
+    "validation": "Master_Control/QUALITY_TRACKER.json",
+    "visual_review": "Single diagnostic view screened; advanced review pending."
+  },
+  {
+    "id": "V54-KAYKIT-SPACEBITS-SPACETRUCK",
+    "name": "Fictional space utility truck",
+    "source": "https://github.com/KayKit-Game-Assets/KayKit-Space-Base-Bits-1.0/blob/6dfbcac9927d06283752c4defd4882cfe0d29666/addons/kaykit_space_base_bits/Assets/gltf/spacetruck.gltf",
+    "download": "https://raw.githubusercontent.com/KayKit-Game-Assets/KayKit-Space-Base-Bits-1.0/6dfbcac9927d06283752c4defd4882cfe0d29666/addons/kaykit_space_base_bits/Assets/gltf/spacetruck.gltf",
+    "sha256": "4bf9dcd2eb32b547ece2d9323ab86eea6d7b2f44abf30dc936d613b42e2e874b",
+    "bytes": 86190,
+    "path": "Assets/International/V54-236/V54-KAYKIT-SPACEBITS-SPACETRUCK/spacetruck.gltf",
+    "batch": 236,
+    "region": "International",
+    "context": "International generic fictional space-base machinery; no documented Indian-specific provenance.",
+    "regional_reference": null,
+    "repo": "muse-3d-vehicles-machinery",
+    "category": "vehicles machinery",
+    "primary_sha256": "4bf9dcd2eb32b547ece2d9323ab86eea6d7b2f44abf30dc936d613b42e2e874b",
+    "files": [
+      {
+        "path": "Assets/International/V54-236/V54-KAYKIT-SPACEBITS-SPACETRUCK/spacetruck.gltf",
+        "sha256": "4bf9dcd2eb32b547ece2d9323ab86eea6d7b2f44abf30dc936d613b42e2e874b",
+        "bytes": 10917,
+        "git_blob": "4c542b0e46558c57e3031f39fae8291e8d93a5d5",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/4c542b0e46558c57e3031f39fae8291e8d93a5d5"
+      },
+      {
+        "path": "Assets/International/V54-236/V54-KAYKIT-SPACEBITS-SPACETRUCK/spacetruck.bin",
+        "sha256": "b99230dc223a9839be665f908146687b9811249232d41c22bac0736ce7553dd5",
+        "bytes": 49524,
+        "git_blob": "643e118b33c04656f83f64df8cb6302f87c83b1a",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/643e118b33c04656f83f64df8cb6302f87c83b1a"
+      },
+      {
+        "path": "Assets/International/V54-236/V54-KAYKIT-SPACEBITS-SPACETRUCK/spacebits_texture.png",
+        "sha256": "f19fe5ced42f72104a3c2e9f15d591622723695dd461a380691a8a21ebb01ae9",
+        "bytes": 25749,
+        "git_blob": "284370539ec8a98326a9deacc81079d0222c68a3",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/284370539ec8a98326a9deacc81079d0222c68a3"
+      }
+    ],
+    "remote_commit": "72733cb0968cdcf9fb1e553b1feabd7213f75b05",
+    "remote_verified": true,
+    "master_commit": null,
+    "repository_url": "https://github.com/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery",
+    "preview": "Previews/V54-KAYKIT-SPACEBITS-SPACETRUCK.jpg",
+    "preview_local": null,
+    "preview_file": {
+      "path": "Previews/V54-KAYKIT-SPACEBITS-SPACETRUCK.jpg",
+      "bytes": 6660,
+      "sha256": "c4b720c1a24f4c51689b67896828ca2da6c315249e813d7dbc71649effa3cecb",
+      "git_blob": "5b9b7500418d880ff85e97fbc5bcf162bdf732ef"
+    },
+    "preview_url": "https://github.com/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/blob/72733cb0968cdcf9fb1e553b1feabd7213f75b05/Previews/V54-KAYKIT-SPACEBITS-SPACETRUCK.jpg",
+    "license": "CC0-1.0",
+    "creator": "Kay Lousberg",
+    "evidence": "https://github.com/KayKit-Game-Assets/KayKit-Space-Base-Bits-1.0/blob/6dfbcac9927d06283752c4defd4882cfe0d29666/LICENSE.txt",
+    "redistribution": "CC0-1.0",
+    "attribution_required": false,
+    "attribution_notice": "Fictional space utility truck — Kay Lousberg (KayKit: Space Base Bits 1.0), CC0 1.0 Universal https://creativecommons.org/publicdomain/zero/1.0/.\nOriginal model: https://github.com/KayKit-Game-Assets/KayKit-Space-Base-Bits-1.0/blob/6dfbcac9927d06283752c4defd4882cfe0d29666/addons/kaykit_space_base_bits/Assets/gltf/spacetruck.gltf\nPublisher pack license: https://github.com/KayKit-Game-Assets/KayKit-Space-Base-Bits-1.0/blob/6dfbcac9927d06283752c4defd4882cfe0d29666/LICENSE.txt\nOriginal files and SHA-256:\nspacetruck.gltf 4bf9dcd2eb32b547ece2d9323ab86eea6d7b2f44abf30dc936d613b42e2e874b\nspacetruck.bin b99230dc223a9839be665f908146687b9811249232d41c22bac0736ce7553dd5\nspacebits_texture.png f19fe5ced42f72104a3c2e9f15d591622723695dd461a380691a8a21ebb01ae9\nPreserve relative dependency paths. Attribution optional. CC0 pack license covers all included original model files and shared texture. No obvious branding in diagnostic view; no guarantee of undisclosed rights. Production use and physical scale remain pending.\n",
+    "quality_grade": "REVIEW_REQUIRED",
+    "status": "REVIEW_REQUIRED",
+    "selectable": false,
+    "counted_download": true,
+    "dependencies": [
+      "Assets/International/V54-236/V54-KAYKIT-SPACEBITS-SPACETRUCK/spacetruck.bin",
+      "Assets/International/V54-236/V54-KAYKIT-SPACEBITS-SPACETRUCK/spacebits_texture.png"
+    ],
+    "textures": 1,
+    "muse_compatibility": "LIVE_TEST_PENDING",
+    "tags": [
+      "truck",
+      "utility",
+      "vehicle",
+      "transport",
+      "space",
+      "sci-fi",
+      "vehicles machinery",
+      "international",
+      "low poly"
+    ],
+    "description": "Stylized small wheeled space-base truck with an enclosed cab.",
+    "validation": "Master_Control/QUALITY_TRACKER.json",
+    "visual_review": "Single diagnostic view screened; advanced review pending."
+  },
+  {
+    "id": "V54-KAYKIT-SPACEBITS-WINDTURBINE-TALL",
+    "name": "Tall space-base wind turbine",
+    "source": "https://github.com/KayKit-Game-Assets/KayKit-Space-Base-Bits-1.0/blob/6dfbcac9927d06283752c4defd4882cfe0d29666/addons/kaykit_space_base_bits/Assets/gltf/windturbine_tall.gltf",
+    "download": "https://raw.githubusercontent.com/KayKit-Game-Assets/KayKit-Space-Base-Bits-1.0/6dfbcac9927d06283752c4defd4882cfe0d29666/addons/kaykit_space_base_bits/Assets/gltf/windturbine_tall.gltf",
+    "sha256": "5dfde3ac3bb695a4938dcdb2546f1ef6148aebb9f82700a20e2eb2d635174f7d",
+    "bytes": 60821,
+    "path": "Assets/International/V54-236/V54-KAYKIT-SPACEBITS-WINDTURBINE-TALL/windturbine_tall.gltf",
+    "batch": 236,
+    "region": "International",
+    "context": "International generic fictional space-base machinery; no documented Indian-specific provenance.",
+    "regional_reference": null,
+    "repo": "muse-3d-vehicles-machinery",
+    "category": "vehicles machinery",
+    "primary_sha256": "5dfde3ac3bb695a4938dcdb2546f1ef6148aebb9f82700a20e2eb2d635174f7d",
+    "files": [
+      {
+        "path": "Assets/International/V54-236/V54-KAYKIT-SPACEBITS-WINDTURBINE-TALL/windturbine_tall.gltf",
+        "sha256": "5dfde3ac3bb695a4938dcdb2546f1ef6148aebb9f82700a20e2eb2d635174f7d",
+        "bytes": 5168,
+        "git_blob": "dcbadd5727075398343403eb4fe3ca676fb6cb17",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/dcbadd5727075398343403eb4fe3ca676fb6cb17"
+      },
+      {
+        "path": "Assets/International/V54-236/V54-KAYKIT-SPACEBITS-WINDTURBINE-TALL/windturbine_tall.bin",
+        "sha256": "15e0b6d7a47e6cebe5261605b1563abb29df44b9615ac0d334c71e383d8543ad",
+        "bytes": 29904,
+        "git_blob": "8b098953729524d731fdcb6677157de6663feca3",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/8b098953729524d731fdcb6677157de6663feca3"
+      },
+      {
+        "path": "Assets/International/V54-236/V54-KAYKIT-SPACEBITS-WINDTURBINE-TALL/spacebits_texture.png",
+        "sha256": "f19fe5ced42f72104a3c2e9f15d591622723695dd461a380691a8a21ebb01ae9",
+        "bytes": 25749,
+        "git_blob": "284370539ec8a98326a9deacc81079d0222c68a3",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/git/blobs/284370539ec8a98326a9deacc81079d0222c68a3"
+      }
+    ],
+    "remote_commit": "72733cb0968cdcf9fb1e553b1feabd7213f75b05",
+    "remote_verified": true,
+    "master_commit": null,
+    "repository_url": "https://github.com/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery",
+    "preview": "Previews/V54-KAYKIT-SPACEBITS-WINDTURBINE-TALL.jpg",
+    "preview_local": null,
+    "preview_file": {
+      "path": "Previews/V54-KAYKIT-SPACEBITS-WINDTURBINE-TALL.jpg",
+      "bytes": 4281,
+      "sha256": "51df2c430477a5993254edefe4e542e3342a89e74a9954c5b228252bbe8b7b1a",
+      "git_blob": "0df70a2688150240bf35ee21f0dc0331850976ec"
+    },
+    "preview_url": "https://github.com/oddlyloopchannelofficial-max/muse-3d-vehicles-machinery/blob/72733cb0968cdcf9fb1e553b1feabd7213f75b05/Previews/V54-KAYKIT-SPACEBITS-WINDTURBINE-TALL.jpg",
+    "license": "CC0-1.0",
+    "creator": "Kay Lousberg",
+    "evidence": "https://github.com/KayKit-Game-Assets/KayKit-Space-Base-Bits-1.0/blob/6dfbcac9927d06283752c4defd4882cfe0d29666/LICENSE.txt",
+    "redistribution": "CC0-1.0",
+    "attribution_required": false,
+    "attribution_notice": "Tall space-base wind turbine — Kay Lousberg (KayKit: Space Base Bits 1.0), CC0 1.0 Universal https://creativecommons.org/publicdomain/zero/1.0/.\nOriginal model: https://github.com/KayKit-Game-Assets/KayKit-Space-Base-Bits-1.0/blob/6dfbcac9927d06283752c4defd4882cfe0d29666/addons/kaykit_space_base_bits/Assets/gltf/windturbine_tall.gltf\nPublisher pack license: https://github.com/KayKit-Game-Assets/KayKit-Space-Base-Bits-1.0/blob/6dfbcac9927d06283752c4defd4882cfe0d29666/LICENSE.txt\nOriginal files and SHA-256:\nwindturbine_tall.gltf 5dfde3ac3bb695a4938dcdb2546f1ef6148aebb9f82700a20e2eb2d635174f7d\nwindturbine_tall.bin 15e0b6d7a47e6cebe5261605b1563abb29df44b9615ac0d334c71e383d8543ad\nspacebits_texture.png f19fe5ced42f72104a3c2e9f15d591622723695dd461a380691a8a21ebb01ae9\nPreserve relative dependency paths. Attribution optional. CC0 pack license covers all included original model files and shared texture. No obvious branding in diagnostic view; no guarantee of undisclosed rights. Production use and physical scale remain pending.\n",
+    "quality_grade": "REVIEW_REQUIRED",
+    "status": "REVIEW_REQUIRED",
+    "selectable": false,
+    "counted_download": true,
+    "dependencies": [
+      "Assets/International/V54-236/V54-KAYKIT-SPACEBITS-WINDTURBINE-TALL/windturbine_tall.bin",
+      "Assets/International/V54-236/V54-KAYKIT-SPACEBITS-WINDTURBINE-TALL/spacebits_texture.png"
+    ],
+    "textures": 1,
+    "muse_compatibility": "LIVE_TEST_PENDING",
+    "tags": [
+      "wind",
+      "turbine",
+      "renewable",
+      "energy",
+      "power",
+      "space",
+      "vehicles machinery",
+      "international",
+      "low poly"
+    ],
+    "description": "Stylized tall wind turbine with a three-bladed rotor and supporting tower.",
+    "validation": "Master_Control/QUALITY_TRACKER.json",
+    "visual_review": "Single diagnostic view screened; advanced review pending."
   }
 ]

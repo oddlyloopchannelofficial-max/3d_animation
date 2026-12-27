@@ -110917,5 +110917,180 @@
     "model_structure": "VALID_GLB_SELF_CONTAINED",
     "texture_check": "Embedded references and Blender import verified",
     "visual_review": "Single diagnostic view screened; advanced review pending"
+  },
+  "V54-KAYKIT-SPACEBITS-DRILL-STRUCTURE": {
+    "vertices": 1907,
+    "faces": 1198,
+    "edges": 2797,
+    "small_faces": 0,
+    "uv": true,
+    "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+    "solid_primitives": 0,
+    "materials": 1,
+    "images": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "bounds": [
+      1.75013,
+      1.75013,
+      2
+    ],
+    "armatures": 0,
+    "actions": 0,
+    "geometry": "bf9b973ec119ad6345ef06acb684da2c5764355fac146b39e116944f6bb06045",
+    "blender": "4.3.2",
+    "textures": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "basic_status": "PASS_MINIMUM_INTEGRITY",
+    "model_structure": "VALID_GLTF_WITH_VERIFIED_DEPENDENCIES",
+    "texture_check": "Original external texture references and Blender import verified",
+    "visual_review": "Single diagnostic view screened; advanced review pending"
+  },
+  "V54-KAYKIT-SPACEBITS-LANDER-A": {
+    "vertices": 2265,
+    "faces": 1464,
+    "edges": 3339,
+    "small_faces": 0,
+    "uv": true,
+    "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+    "solid_primitives": 0,
+    "materials": 1,
+    "images": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "bounds": [
+      1.37175,
+      1.42175,
+      1.19214
+    ],
+    "armatures": 0,
+    "actions": 0,
+    "geometry": "bd512892f724d7082d990ba42f188d9878463ca35c4c527f3b3b1d02ba09f13c",
+    "blender": "4.3.2",
+    "textures": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "basic_status": "PASS_MINIMUM_INTEGRITY",
+    "model_structure": "VALID_GLTF_WITH_VERIFIED_DEPENDENCIES",
+    "texture_check": "Original external texture references and Blender import verified",
+    "visual_review": "Single diagnostic view screened; advanced review pending"
+  },
+  "V54-KAYKIT-SPACEBITS-SOLARPANEL": {
+    "vertices": 186,
+    "faces": 118,
+    "edges": 270,
+    "small_faces": 0,
+    "uv": true,
+    "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+    "solid_primitives": 0,
+    "materials": 1,
+    "images": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "bounds": [
+      0.9,
+      0.45,
+      0.37092
+    ],
+    "armatures": 0,
+    "actions": 0,
+    "geometry": "0d91685dd730987f0cf8fad93d16e1a812722480070a90d0c9e34e8dc6cc478c",
+    "blender": "4.3.2",
+    "textures": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "basic_status": "PASS_MINIMUM_INTEGRITY",
+    "model_structure": "VALID_GLTF_WITH_VERIFIED_DEPENDENCIES",
+    "texture_check": "Original external texture references and Blender import verified",
+    "visual_review": "Single diagnostic view screened; advanced review pending"
+  },
+  "V54-KAYKIT-SPACEBITS-SPACETRUCK": {
+    "vertices": 1392,
+    "faces": 1118,
+    "edges": 2376,
+    "small_faces": 0,
+    "uv": true,
+    "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+    "solid_primitives": 0,
+    "materials": 1,
+    "images": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "bounds": [
+      0.4895,
+      0.89333,
+      0.5662
+    ],
+    "armatures": 0,
+    "actions": 0,
+    "geometry": "51ef1d3b55b329e2edada3dcecb9827cdefc9513610433005734d4a7469fc4bb",
+    "blender": "4.3.2",
+    "textures": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "basic_status": "PASS_MINIMUM_INTEGRITY",
+    "model_structure": "VALID_GLTF_WITH_VERIFIED_DEPENDENCIES",
+    "texture_check": "Original external texture references and Blender import verified",
+    "visual_review": "Single diagnostic view screened; advanced review pending"
+  },
+  "V54-KAYKIT-SPACEBITS-WINDTURBINE-TALL": {
+    "vertices": 816,
+    "faces": 632,
+    "edges": 1355,
+    "small_faces": 0,
+    "uv": true,
+    "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+    "solid_primitives": 0,
+    "materials": 1,
+    "images": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "bounds": [
+      1.66524,
+      0.99985,
+      2.99999
+    ],
+    "armatures": 0,
+    "actions": 0,
+    "geometry": "0c97a7c191507f1898bd6d3a119c00335edb4d416a6a551656acd6dc5c03e7cb",
+    "blender": "4.3.2",
+    "textures": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "basic_status": "PASS_MINIMUM_INTEGRITY",
+    "model_structure": "VALID_GLTF_WITH_VERIFIED_DEPENDENCIES",
+    "texture_check": "Original external texture references and Blender import verified",
+    "visual_review": "Single diagnostic view screened; advanced review pending"
   }
 }
