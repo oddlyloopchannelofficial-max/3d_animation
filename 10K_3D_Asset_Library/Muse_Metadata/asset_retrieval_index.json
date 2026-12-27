@@ -136687,5 +136687,575 @@
     "license_evidence_sha256": "b76d530c6f058b085a16f79583254fcea271bc97027f4d1b1970a28c3749a729",
     "dependency_evidence_ref": "license_policy_evidence/v55_237_dependency_review.jsonl#V55-KAYKIT-CITYBITS-WATERTOWER",
     "dependency_evidence_sha256": "4f45897f19a82167be408b50942bde82a340229ecd8a6635540f77508b381af6"
+  },
+  "V56-KAYKIT-DUNGEON-BANNER-SHIELD-BLUE": {
+    "repository": "muse-3d-objects",
+    "revision": "68c9b547dc2e4c54c66e84f59cc6d49091e9acae",
+    "original_sha256": "27fc58e296e15ce180f212be6998677ab191b5055d194d2b062c95ce8c7acef7",
+    "primary_path": "Assets/International/V56-238/V56-KAYKIT-DUNGEON-BANNER-SHIELD-BLUE/banner_shield_blue.gltf.glb",
+    "record": {
+      "path": "records/objects/part-007.jsonl",
+      "line": 123
+    },
+    "manifest_ref": "Master_Control/MASTER_MANIFEST.json#V56-KAYKIT-DUNGEON-BANNER-SHIELD-BLUE",
+    "files": [
+      {
+        "path": "Assets/International/V56-238/V56-KAYKIT-DUNGEON-BANNER-SHIELD-BLUE/banner_shield_blue.gltf.glb",
+        "sha256": "27fc58e296e15ce180f212be6998677ab191b5055d194d2b062c95ce8c7acef7",
+        "bytes": 55104,
+        "git_blob": "ee9cb3f4575ba011fd5d0e3279458c80cbf7e151",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/ee9cb3f4575ba011fd5d0e3279458c80cbf7e151"
+      }
+    ],
+    "attribution_required": false,
+    "notice": "Shield wall banner — Kay Lousberg (KayKit: Dungeon Remastered 1.0), CC0 1.0 Universal https://creativecommons.org/publicdomain/zero/1.0/.\nOriginal model: https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0/blob/b0ca9bd96a8072ab36a3a5464f00ed1e06a16d07/addons/kaykit_dungeon_remastered/Assets/gltf/banner_shield_blue.gltf.glb\nPublisher pack license: https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0/blob/b0ca9bd96a8072ab36a3a5464f00ed1e06a16d07/LICENSE.txt\nOriginal file and SHA-256: banner_shield_blue.gltf.glb 27fc58e296e15ce180f212be6998677ab191b5055d194d2b062c95ce8c7acef7\nPublisher CC0 pack grant covers original geometry and embedded image texture. Diagnostic screen showed no obvious third-party branding; no guarantee of undisclosed rights. Attribution optional. No external resource URI. Physical scale and production review pending.\n",
+    "license_name": "CC0-1.0",
+    "license_verification_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_eligibility_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_production_selectable": false,
+    "license_evidence_path": "../Commercial_License_Register/license_policy_evidence/v56_238_source_review.jsonl#V56-KAYKIT-DUNGEON-BANNER-SHIELD-BLUE",
+    "license_evidence_sha256": "74f87fa35deaad4c70a8710e9743a19355e8a854bd1e356c0e404cd0edc8f3ca",
+    "dependency_evidence_ref": "license_policy_evidence/v56_238_dependency_review.jsonl#V56-KAYKIT-DUNGEON-BANNER-SHIELD-BLUE",
+    "dependency_evidence_sha256": "e809ab72f03cbebdcfa0abd8f44f8315841fd59b57258f7954bcb2daf4b377d4"
+  },
+  "V56-KAYKIT-DUNGEON-BARREL-LARGE": {
+    "repository": "muse-3d-objects",
+    "revision": "68c9b547dc2e4c54c66e84f59cc6d49091e9acae",
+    "original_sha256": "9fae6a79056241baf253fe9272dc7a7ddb174e1caf153eb5013c58a596722148",
+    "primary_path": "Assets/International/V56-238/V56-KAYKIT-DUNGEON-BARREL-LARGE/barrel_large.gltf.glb",
+    "record": {
+      "path": "records/objects/part-007.jsonl",
+      "line": 124
+    },
+    "manifest_ref": "Master_Control/MASTER_MANIFEST.json#V56-KAYKIT-DUNGEON-BARREL-LARGE",
+    "files": [
+      {
+        "path": "Assets/International/V56-238/V56-KAYKIT-DUNGEON-BARREL-LARGE/barrel_large.gltf.glb",
+        "sha256": "9fae6a79056241baf253fe9272dc7a7ddb174e1caf153eb5013c58a596722148",
+        "bytes": 44292,
+        "git_blob": "7a88d9bcca79d21b2033a1681b71577fe06e8717",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/7a88d9bcca79d21b2033a1681b71577fe06e8717"
+      }
+    ],
+    "attribution_required": false,
+    "notice": "Large wooden barrel — Kay Lousberg (KayKit: Dungeon Remastered 1.0), CC0 1.0 Universal https://creativecommons.org/publicdomain/zero/1.0/.\nOriginal model: https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0/blob/b0ca9bd96a8072ab36a3a5464f00ed1e06a16d07/addons/kaykit_dungeon_remastered/Assets/gltf/barrel_large.gltf.glb\nPublisher pack license: https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0/blob/b0ca9bd96a8072ab36a3a5464f00ed1e06a16d07/LICENSE.txt\nOriginal file and SHA-256: barrel_large.gltf.glb 9fae6a79056241baf253fe9272dc7a7ddb174e1caf153eb5013c58a596722148\nPublisher CC0 pack grant covers original geometry and embedded image texture. Diagnostic screen showed no obvious third-party branding; no guarantee of undisclosed rights. Attribution optional. No external resource URI. Physical scale and production review pending.\n",
+    "license_name": "CC0-1.0",
+    "license_verification_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_eligibility_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_production_selectable": false,
+    "license_evidence_path": "../Commercial_License_Register/license_policy_evidence/v56_238_source_review.jsonl#V56-KAYKIT-DUNGEON-BARREL-LARGE",
+    "license_evidence_sha256": "eb587fcb0e7d81f0deb222bf37ebe37bdd22276b2e18e627645c8f0e650544fa",
+    "dependency_evidence_ref": "license_policy_evidence/v56_238_dependency_review.jsonl#V56-KAYKIT-DUNGEON-BARREL-LARGE",
+    "dependency_evidence_sha256": "d2d67d18513c47d93713ed0c3a42ac02b20bdfc11f7f17b98316cf437a04d233"
+  },
+  "V56-KAYKIT-DUNGEON-BED-DECORATED": {
+    "repository": "muse-3d-objects",
+    "revision": "68c9b547dc2e4c54c66e84f59cc6d49091e9acae",
+    "original_sha256": "253e40b87607ac3646c0b3ecf6d252a198e175dd7cd89fd47fec64a7dcb545c4",
+    "primary_path": "Assets/International/V56-238/V56-KAYKIT-DUNGEON-BED-DECORATED/bed_decorated.gltf.glb",
+    "record": {
+      "path": "records/objects/part-007.jsonl",
+      "line": 125
+    },
+    "manifest_ref": "Master_Control/MASTER_MANIFEST.json#V56-KAYKIT-DUNGEON-BED-DECORATED",
+    "files": [
+      {
+        "path": "Assets/International/V56-238/V56-KAYKIT-DUNGEON-BED-DECORATED/bed_decorated.gltf.glb",
+        "sha256": "253e40b87607ac3646c0b3ecf6d252a198e175dd7cd89fd47fec64a7dcb545c4",
+        "bytes": 94688,
+        "git_blob": "b7195b9fad17836ed2140f5ae15f45bb118e87e1",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/b7195b9fad17836ed2140f5ae15f45bb118e87e1"
+      }
+    ],
+    "attribution_required": false,
+    "notice": "Furnished medieval bed — Kay Lousberg (KayKit: Dungeon Remastered 1.0), CC0 1.0 Universal https://creativecommons.org/publicdomain/zero/1.0/.\nOriginal model: https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0/blob/b0ca9bd96a8072ab36a3a5464f00ed1e06a16d07/addons/kaykit_dungeon_remastered/Assets/gltf/bed_decorated.gltf.glb\nPublisher pack license: https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0/blob/b0ca9bd96a8072ab36a3a5464f00ed1e06a16d07/LICENSE.txt\nOriginal file and SHA-256: bed_decorated.gltf.glb 253e40b87607ac3646c0b3ecf6d252a198e175dd7cd89fd47fec64a7dcb545c4\nPublisher CC0 pack grant covers original geometry and embedded image texture. Diagnostic screen showed no obvious third-party branding; no guarantee of undisclosed rights. Attribution optional. No external resource URI. Physical scale and production review pending.\n",
+    "license_name": "CC0-1.0",
+    "license_verification_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_eligibility_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_production_selectable": false,
+    "license_evidence_path": "../Commercial_License_Register/license_policy_evidence/v56_238_source_review.jsonl#V56-KAYKIT-DUNGEON-BED-DECORATED",
+    "license_evidence_sha256": "9240a65e1bb27db39e7950be6ca00a315f0ce417a95d3498d08069f21e9e616f",
+    "dependency_evidence_ref": "license_policy_evidence/v56_238_dependency_review.jsonl#V56-KAYKIT-DUNGEON-BED-DECORATED",
+    "dependency_evidence_sha256": "078650f7eb1b3b73cf6897838eeac15eea5003735f6b4e708c2febe18442cbab"
+  },
+  "V56-KAYKIT-DUNGEON-BOTTLE-A-BROWN": {
+    "repository": "muse-3d-objects",
+    "revision": "68c9b547dc2e4c54c66e84f59cc6d49091e9acae",
+    "original_sha256": "14180809d494fdd48fd3771e02c36a076e8e729b5efb3bea18e1e157d1c11874",
+    "primary_path": "Assets/International/V56-238/V56-KAYKIT-DUNGEON-BOTTLE-A-BROWN/bottle_A_brown.gltf.glb",
+    "record": {
+      "path": "records/objects/part-007.jsonl",
+      "line": 126
+    },
+    "manifest_ref": "Master_Control/MASTER_MANIFEST.json#V56-KAYKIT-DUNGEON-BOTTLE-A-BROWN",
+    "files": [
+      {
+        "path": "Assets/International/V56-238/V56-KAYKIT-DUNGEON-BOTTLE-A-BROWN/bottle_A_brown.gltf.glb",
+        "sha256": "14180809d494fdd48fd3771e02c36a076e8e729b5efb3bea18e1e157d1c11874",
+        "bytes": 26140,
+        "git_blob": "34209142a8f15d1e205e753a9f42e754ba92d51f",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/34209142a8f15d1e205e753a9f42e754ba92d51f"
+      }
+    ],
+    "attribution_required": false,
+    "notice": "Corked slender bottle — Kay Lousberg (KayKit: Dungeon Remastered 1.0), CC0 1.0 Universal https://creativecommons.org/publicdomain/zero/1.0/.\nOriginal model: https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0/blob/b0ca9bd96a8072ab36a3a5464f00ed1e06a16d07/addons/kaykit_dungeon_remastered/Assets/gltf/bottle_A_brown.gltf.glb\nPublisher pack license: https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0/blob/b0ca9bd96a8072ab36a3a5464f00ed1e06a16d07/LICENSE.txt\nOriginal file and SHA-256: bottle_A_brown.gltf.glb 14180809d494fdd48fd3771e02c36a076e8e729b5efb3bea18e1e157d1c11874\nPublisher CC0 pack grant covers original geometry and embedded image texture. Diagnostic screen showed no obvious third-party branding; no guarantee of undisclosed rights. Attribution optional. No external resource URI. Physical scale and production review pending.\n",
+    "license_name": "CC0-1.0",
+    "license_verification_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_eligibility_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_production_selectable": false,
+    "license_evidence_path": "../Commercial_License_Register/license_policy_evidence/v56_238_source_review.jsonl#V56-KAYKIT-DUNGEON-BOTTLE-A-BROWN",
+    "license_evidence_sha256": "08df914ad0c320d887cd214be9d96a2781f5e6c9ae7b4032f2ea31d1af14148a",
+    "dependency_evidence_ref": "license_policy_evidence/v56_238_dependency_review.jsonl#V56-KAYKIT-DUNGEON-BOTTLE-A-BROWN",
+    "dependency_evidence_sha256": "fe31453b5a273c104485ad61d196a57fafd8da1020cba5c74bc664b63d81e43d"
+  },
+  "V56-KAYKIT-DUNGEON-BOX-LARGE": {
+    "repository": "muse-3d-objects",
+    "revision": "68c9b547dc2e4c54c66e84f59cc6d49091e9acae",
+    "original_sha256": "6dacda267f04769f8ebbb7e991885785054923ea3d5eb19e833768a911d5b661",
+    "primary_path": "Assets/International/V56-238/V56-KAYKIT-DUNGEON-BOX-LARGE/box_large.gltf.glb",
+    "record": {
+      "path": "records/objects/part-007.jsonl",
+      "line": 127
+    },
+    "manifest_ref": "Master_Control/MASTER_MANIFEST.json#V56-KAYKIT-DUNGEON-BOX-LARGE",
+    "files": [
+      {
+        "path": "Assets/International/V56-238/V56-KAYKIT-DUNGEON-BOX-LARGE/box_large.gltf.glb",
+        "sha256": "6dacda267f04769f8ebbb7e991885785054923ea3d5eb19e833768a911d5b661",
+        "bytes": 28740,
+        "git_blob": "ba2666dcffae6e59f6c36e592d84f0732f369b07",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/ba2666dcffae6e59f6c36e592d84f0732f369b07"
+      }
+    ],
+    "attribution_required": false,
+    "notice": "Open storage box — Kay Lousberg (KayKit: Dungeon Remastered 1.0), CC0 1.0 Universal https://creativecommons.org/publicdomain/zero/1.0/.\nOriginal model: https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0/blob/b0ca9bd96a8072ab36a3a5464f00ed1e06a16d07/addons/kaykit_dungeon_remastered/Assets/gltf/box_large.gltf.glb\nPublisher pack license: https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0/blob/b0ca9bd96a8072ab36a3a5464f00ed1e06a16d07/LICENSE.txt\nOriginal file and SHA-256: box_large.gltf.glb 6dacda267f04769f8ebbb7e991885785054923ea3d5eb19e833768a911d5b661\nPublisher CC0 pack grant covers original geometry and embedded image texture. Diagnostic screen showed no obvious third-party branding; no guarantee of undisclosed rights. Attribution optional. No external resource URI. Physical scale and production review pending.\n",
+    "license_name": "CC0-1.0",
+    "license_verification_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_eligibility_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_production_selectable": false,
+    "license_evidence_path": "../Commercial_License_Register/license_policy_evidence/v56_238_source_review.jsonl#V56-KAYKIT-DUNGEON-BOX-LARGE",
+    "license_evidence_sha256": "9cadc494880a97e1a5e3b071c377dce1e7b8398bacc396ba2ec22d7b027dcf67",
+    "dependency_evidence_ref": "license_policy_evidence/v56_238_dependency_review.jsonl#V56-KAYKIT-DUNGEON-BOX-LARGE",
+    "dependency_evidence_sha256": "1e616ea29a7ca7cef2c1f03d494e507c91d6e14bffaf4b5ede1029ad0b62f6e9"
+  },
+  "V56-KAYKIT-DUNGEON-CANDLE": {
+    "repository": "muse-3d-objects",
+    "revision": "68c9b547dc2e4c54c66e84f59cc6d49091e9acae",
+    "original_sha256": "0c1dfc1e792ed64193a166f4c39ed301f00277703041063daa847c3d4526b9bb",
+    "primary_path": "Assets/International/V56-238/V56-KAYKIT-DUNGEON-CANDLE/candle.gltf.glb",
+    "record": {
+      "path": "records/objects/part-007.jsonl",
+      "line": 128
+    },
+    "manifest_ref": "Master_Control/MASTER_MANIFEST.json#V56-KAYKIT-DUNGEON-CANDLE",
+    "files": [
+      {
+        "path": "Assets/International/V56-238/V56-KAYKIT-DUNGEON-CANDLE/candle.gltf.glb",
+        "sha256": "0c1dfc1e792ed64193a166f4c39ed301f00277703041063daa847c3d4526b9bb",
+        "bytes": 20784,
+        "git_blob": "a991df53d0560d1d9ed787cd324cb499afd0bffa",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/a991df53d0560d1d9ed787cd324cb499afd0bffa"
+      }
+    ],
+    "attribution_required": false,
+    "notice": "Unlit candle — Kay Lousberg (KayKit: Dungeon Remastered 1.0), CC0 1.0 Universal https://creativecommons.org/publicdomain/zero/1.0/.\nOriginal model: https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0/blob/b0ca9bd96a8072ab36a3a5464f00ed1e06a16d07/addons/kaykit_dungeon_remastered/Assets/gltf/candle.gltf.glb\nPublisher pack license: https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0/blob/b0ca9bd96a8072ab36a3a5464f00ed1e06a16d07/LICENSE.txt\nOriginal file and SHA-256: candle.gltf.glb 0c1dfc1e792ed64193a166f4c39ed301f00277703041063daa847c3d4526b9bb\nPublisher CC0 pack grant covers original geometry and embedded image texture. Diagnostic screen showed no obvious third-party branding; no guarantee of undisclosed rights. Attribution optional. No external resource URI. Physical scale and production review pending.\n",
+    "license_name": "CC0-1.0",
+    "license_verification_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_eligibility_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_production_selectable": false,
+    "license_evidence_path": "../Commercial_License_Register/license_policy_evidence/v56_238_source_review.jsonl#V56-KAYKIT-DUNGEON-CANDLE",
+    "license_evidence_sha256": "a93c375c5afc73a07fe2d1956a86d119343923facc556833472fa1b0c8587972",
+    "dependency_evidence_ref": "license_policy_evidence/v56_238_dependency_review.jsonl#V56-KAYKIT-DUNGEON-CANDLE",
+    "dependency_evidence_sha256": "b7c08fa272eec5e70c4286e37854bef7a8148cf3a8454937e29ed3bac1b49838"
+  },
+  "V56-KAYKIT-DUNGEON-CHAIR": {
+    "repository": "muse-3d-objects",
+    "revision": "68c9b547dc2e4c54c66e84f59cc6d49091e9acae",
+    "original_sha256": "5f133281686d398304c0a458c4d407dd483eeea8aba67220b585ceb89366efa2",
+    "primary_path": "Assets/International/V56-238/V56-KAYKIT-DUNGEON-CHAIR/chair.gltf.glb",
+    "record": {
+      "path": "records/objects/part-007.jsonl",
+      "line": 129
+    },
+    "manifest_ref": "Master_Control/MASTER_MANIFEST.json#V56-KAYKIT-DUNGEON-CHAIR",
+    "files": [
+      {
+        "path": "Assets/International/V56-238/V56-KAYKIT-DUNGEON-CHAIR/chair.gltf.glb",
+        "sha256": "5f133281686d398304c0a458c4d407dd483eeea8aba67220b585ceb89366efa2",
+        "bytes": 36252,
+        "git_blob": "d714e3eace33b64d3a2190025a57dd9762e50a6f",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/d714e3eace33b64d3a2190025a57dd9762e50a6f"
+      }
+    ],
+    "attribution_required": false,
+    "notice": "Wooden high-back chair — Kay Lousberg (KayKit: Dungeon Remastered 1.0), CC0 1.0 Universal https://creativecommons.org/publicdomain/zero/1.0/.\nOriginal model: https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0/blob/b0ca9bd96a8072ab36a3a5464f00ed1e06a16d07/addons/kaykit_dungeon_remastered/Assets/gltf/chair.gltf.glb\nPublisher pack license: https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0/blob/b0ca9bd96a8072ab36a3a5464f00ed1e06a16d07/LICENSE.txt\nOriginal file and SHA-256: chair.gltf.glb 5f133281686d398304c0a458c4d407dd483eeea8aba67220b585ceb89366efa2\nPublisher CC0 pack grant covers original geometry and embedded image texture. Diagnostic screen showed no obvious third-party branding; no guarantee of undisclosed rights. Attribution optional. No external resource URI. Physical scale and production review pending.\n",
+    "license_name": "CC0-1.0",
+    "license_verification_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_eligibility_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_production_selectable": false,
+    "license_evidence_path": "../Commercial_License_Register/license_policy_evidence/v56_238_source_review.jsonl#V56-KAYKIT-DUNGEON-CHAIR",
+    "license_evidence_sha256": "e12df1cfa2e51211ed5a355e7375f0152f5671f46336c5dca278dfbd2b6d5b2f",
+    "dependency_evidence_ref": "license_policy_evidence/v56_238_dependency_review.jsonl#V56-KAYKIT-DUNGEON-CHAIR",
+    "dependency_evidence_sha256": "48c6dcd4a6be55135a6e9fb8dffe28abb6263e811b0d55d7a9ad933e25e57395"
+  },
+  "V56-KAYKIT-DUNGEON-CHEST": {
+    "repository": "muse-3d-objects",
+    "revision": "68c9b547dc2e4c54c66e84f59cc6d49091e9acae",
+    "original_sha256": "f72fd2201cd42ad399928a0b7bcc34d5b0e6d0624aeaf824fef81852109955f8",
+    "primary_path": "Assets/International/V56-238/V56-KAYKIT-DUNGEON-CHEST/chest.glb",
+    "record": {
+      "path": "records/objects/part-007.jsonl",
+      "line": 130
+    },
+    "manifest_ref": "Master_Control/MASTER_MANIFEST.json#V56-KAYKIT-DUNGEON-CHEST",
+    "files": [
+      {
+        "path": "Assets/International/V56-238/V56-KAYKIT-DUNGEON-CHEST/chest.glb",
+        "sha256": "f72fd2201cd42ad399928a0b7bcc34d5b0e6d0624aeaf824fef81852109955f8",
+        "bytes": 81412,
+        "git_blob": "534c76a794d4b531a91619871845e92e3ca6e432",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/534c76a794d4b531a91619871845e92e3ca6e432"
+      }
+    ],
+    "attribution_required": false,
+    "notice": "Lockable treasure chest — Kay Lousberg (KayKit: Dungeon Remastered 1.0), CC0 1.0 Universal https://creativecommons.org/publicdomain/zero/1.0/.\nOriginal model: https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0/blob/b0ca9bd96a8072ab36a3a5464f00ed1e06a16d07/addons/kaykit_dungeon_remastered/Assets/gltf/chest.glb\nPublisher pack license: https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0/blob/b0ca9bd96a8072ab36a3a5464f00ed1e06a16d07/LICENSE.txt\nOriginal file and SHA-256: chest.glb f72fd2201cd42ad399928a0b7bcc34d5b0e6d0624aeaf824fef81852109955f8\nPublisher CC0 pack grant covers original geometry and embedded image texture. Diagnostic screen showed no obvious third-party branding; no guarantee of undisclosed rights. Attribution optional. No external resource URI. Physical scale and production review pending.\n",
+    "license_name": "CC0-1.0",
+    "license_verification_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_eligibility_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_production_selectable": false,
+    "license_evidence_path": "../Commercial_License_Register/license_policy_evidence/v56_238_source_review.jsonl#V56-KAYKIT-DUNGEON-CHEST",
+    "license_evidence_sha256": "9e74a87afd4d84d06743140ddb2c9300e9f1093d2c1b619a5ae366a87451d499",
+    "dependency_evidence_ref": "license_policy_evidence/v56_238_dependency_review.jsonl#V56-KAYKIT-DUNGEON-CHEST",
+    "dependency_evidence_sha256": "d8216d82ac1b5b985381d5ba9a8ec1133b6f5151cbd151ee297fe7c3f7bb0074"
+  },
+  "V56-KAYKIT-DUNGEON-COIN": {
+    "repository": "muse-3d-objects",
+    "revision": "68c9b547dc2e4c54c66e84f59cc6d49091e9acae",
+    "original_sha256": "97d3abdd239d8fa365b14957f7bf45c892aad9d211b3c3b47b4b2311bf947297",
+    "primary_path": "Assets/International/V56-238/V56-KAYKIT-DUNGEON-COIN/coin.gltf.glb",
+    "record": {
+      "path": "records/objects/part-007.jsonl",
+      "line": 131
+    },
+    "manifest_ref": "Master_Control/MASTER_MANIFEST.json#V56-KAYKIT-DUNGEON-COIN",
+    "files": [
+      {
+        "path": "Assets/International/V56-238/V56-KAYKIT-DUNGEON-COIN/coin.gltf.glb",
+        "sha256": "97d3abdd239d8fa365b14957f7bf45c892aad9d211b3c3b47b4b2311bf947297",
+        "bytes": 21776,
+        "git_blob": "f7cdef3c8bf9d08b6a5c644b049a0bb7e98cd8af",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/f7cdef3c8bf9d08b6a5c644b049a0bb7e98cd8af"
+      }
+    ],
+    "attribution_required": false,
+    "notice": "Gold-colored coin — Kay Lousberg (KayKit: Dungeon Remastered 1.0), CC0 1.0 Universal https://creativecommons.org/publicdomain/zero/1.0/.\nOriginal model: https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0/blob/b0ca9bd96a8072ab36a3a5464f00ed1e06a16d07/addons/kaykit_dungeon_remastered/Assets/gltf/coin.gltf.glb\nPublisher pack license: https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0/blob/b0ca9bd96a8072ab36a3a5464f00ed1e06a16d07/LICENSE.txt\nOriginal file and SHA-256: coin.gltf.glb 97d3abdd239d8fa365b14957f7bf45c892aad9d211b3c3b47b4b2311bf947297\nPublisher CC0 pack grant covers original geometry and embedded image texture. Diagnostic screen showed no obvious third-party branding; no guarantee of undisclosed rights. Attribution optional. No external resource URI. Physical scale and production review pending.\n",
+    "license_name": "CC0-1.0",
+    "license_verification_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_eligibility_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_production_selectable": false,
+    "license_evidence_path": "../Commercial_License_Register/license_policy_evidence/v56_238_source_review.jsonl#V56-KAYKIT-DUNGEON-COIN",
+    "license_evidence_sha256": "a32a623fac65ff2f7407f6800e2046a3489aedac06f56e73ac77989955c5c2f7",
+    "dependency_evidence_ref": "license_policy_evidence/v56_238_dependency_review.jsonl#V56-KAYKIT-DUNGEON-COIN",
+    "dependency_evidence_sha256": "23f96814148ad3b31e9a95e1319ea3fe25c175ae7b52c85c378a98109f57e235"
+  },
+  "V56-KAYKIT-DUNGEON-KEG": {
+    "repository": "muse-3d-objects",
+    "revision": "68c9b547dc2e4c54c66e84f59cc6d49091e9acae",
+    "original_sha256": "cc620e27439ab8dbbf93b1c4bd94d1d634798757c0314b2c9f12bb445afd0f51",
+    "primary_path": "Assets/International/V56-238/V56-KAYKIT-DUNGEON-KEG/keg.gltf.glb",
+    "record": {
+      "path": "records/objects/part-007.jsonl",
+      "line": 132
+    },
+    "manifest_ref": "Master_Control/MASTER_MANIFEST.json#V56-KAYKIT-DUNGEON-KEG",
+    "files": [
+      {
+        "path": "Assets/International/V56-238/V56-KAYKIT-DUNGEON-KEG/keg.gltf.glb",
+        "sha256": "cc620e27439ab8dbbf93b1c4bd94d1d634798757c0314b2c9f12bb445afd0f51",
+        "bytes": 59912,
+        "git_blob": "47a84fa90788c644a022c2394fe16c2b4e912706",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/47a84fa90788c644a022c2394fe16c2b4e912706"
+      }
+    ],
+    "attribution_required": false,
+    "notice": "Mounted wooden keg — Kay Lousberg (KayKit: Dungeon Remastered 1.0), CC0 1.0 Universal https://creativecommons.org/publicdomain/zero/1.0/.\nOriginal model: https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0/blob/b0ca9bd96a8072ab36a3a5464f00ed1e06a16d07/addons/kaykit_dungeon_remastered/Assets/gltf/keg.gltf.glb\nPublisher pack license: https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0/blob/b0ca9bd96a8072ab36a3a5464f00ed1e06a16d07/LICENSE.txt\nOriginal file and SHA-256: keg.gltf.glb cc620e27439ab8dbbf93b1c4bd94d1d634798757c0314b2c9f12bb445afd0f51\nPublisher CC0 pack grant covers original geometry and embedded image texture. Diagnostic screen showed no obvious third-party branding; no guarantee of undisclosed rights. Attribution optional. No external resource URI. Physical scale and production review pending.\n",
+    "license_name": "CC0-1.0",
+    "license_verification_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_eligibility_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_production_selectable": false,
+    "license_evidence_path": "../Commercial_License_Register/license_policy_evidence/v56_238_source_review.jsonl#V56-KAYKIT-DUNGEON-KEG",
+    "license_evidence_sha256": "9fd1893ad3d845e1db8c58ec203428d7f332eab8186179ec02850f66afbaa066",
+    "dependency_evidence_ref": "license_policy_evidence/v56_238_dependency_review.jsonl#V56-KAYKIT-DUNGEON-KEG",
+    "dependency_evidence_sha256": "62e47b5227e2a5d30439e78a2a43116e0c1e385c06f17627c9b3e02e9e7f5892"
+  },
+  "V56-KAYKIT-DUNGEON-KEY": {
+    "repository": "muse-3d-objects",
+    "revision": "68c9b547dc2e4c54c66e84f59cc6d49091e9acae",
+    "original_sha256": "e9ea072e6e5f8b1f049677f62144d9ae1dcc1cfd2252aec54b42bec29d518dff",
+    "primary_path": "Assets/International/V56-238/V56-KAYKIT-DUNGEON-KEY/key.gltf.glb",
+    "record": {
+      "path": "records/objects/part-007.jsonl",
+      "line": 133
+    },
+    "manifest_ref": "Master_Control/MASTER_MANIFEST.json#V56-KAYKIT-DUNGEON-KEY",
+    "files": [
+      {
+        "path": "Assets/International/V56-238/V56-KAYKIT-DUNGEON-KEY/key.gltf.glb",
+        "sha256": "e9ea072e6e5f8b1f049677f62144d9ae1dcc1cfd2252aec54b42bec29d518dff",
+        "bytes": 24432,
+        "git_blob": "4686f074eb25d66451c537084ebda255d4954c38",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/4686f074eb25d66451c537084ebda255d4954c38"
+      }
+    ],
+    "attribution_required": false,
+    "notice": "Metal key — Kay Lousberg (KayKit: Dungeon Remastered 1.0), CC0 1.0 Universal https://creativecommons.org/publicdomain/zero/1.0/.\nOriginal model: https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0/blob/b0ca9bd96a8072ab36a3a5464f00ed1e06a16d07/addons/kaykit_dungeon_remastered/Assets/gltf/key.gltf.glb\nPublisher pack license: https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0/blob/b0ca9bd96a8072ab36a3a5464f00ed1e06a16d07/LICENSE.txt\nOriginal file and SHA-256: key.gltf.glb e9ea072e6e5f8b1f049677f62144d9ae1dcc1cfd2252aec54b42bec29d518dff\nPublisher CC0 pack grant covers original geometry and embedded image texture. Diagnostic screen showed no obvious third-party branding; no guarantee of undisclosed rights. Attribution optional. No external resource URI. Physical scale and production review pending.\n",
+    "license_name": "CC0-1.0",
+    "license_verification_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_eligibility_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_production_selectable": false,
+    "license_evidence_path": "../Commercial_License_Register/license_policy_evidence/v56_238_source_review.jsonl#V56-KAYKIT-DUNGEON-KEY",
+    "license_evidence_sha256": "d9d14f749ba177480f73a36abe9ad1ede1b5624a71f5d30dbc23428d3e23d123",
+    "dependency_evidence_ref": "license_policy_evidence/v56_238_dependency_review.jsonl#V56-KAYKIT-DUNGEON-KEY",
+    "dependency_evidence_sha256": "3b7e0a32066f4162a7ab993a566db29974168a63c3dca4b085580dbf420c3876"
+  },
+  "V56-KAYKIT-DUNGEON-PLATE": {
+    "repository": "muse-3d-objects",
+    "revision": "68c9b547dc2e4c54c66e84f59cc6d49091e9acae",
+    "original_sha256": "c4c0e52b75a8f283e724f9e7695870f8fad7b608e0f67c90db0c1781406d3f38",
+    "primary_path": "Assets/International/V56-238/V56-KAYKIT-DUNGEON-PLATE/plate.gltf.glb",
+    "record": {
+      "path": "records/objects/part-007.jsonl",
+      "line": 134
+    },
+    "manifest_ref": "Master_Control/MASTER_MANIFEST.json#V56-KAYKIT-DUNGEON-PLATE",
+    "files": [
+      {
+        "path": "Assets/International/V56-238/V56-KAYKIT-DUNGEON-PLATE/plate.gltf.glb",
+        "sha256": "c4c0e52b75a8f283e724f9e7695870f8fad7b608e0f67c90db0c1781406d3f38",
+        "bytes": 22884,
+        "git_blob": "8dcec4f8789eb6b9811b36b884f7b3a210c511ca",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/8dcec4f8789eb6b9811b36b884f7b3a210c511ca"
+      }
+    ],
+    "attribution_required": false,
+    "notice": "Plain plate — Kay Lousberg (KayKit: Dungeon Remastered 1.0), CC0 1.0 Universal https://creativecommons.org/publicdomain/zero/1.0/.\nOriginal model: https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0/blob/b0ca9bd96a8072ab36a3a5464f00ed1e06a16d07/addons/kaykit_dungeon_remastered/Assets/gltf/plate.gltf.glb\nPublisher pack license: https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0/blob/b0ca9bd96a8072ab36a3a5464f00ed1e06a16d07/LICENSE.txt\nOriginal file and SHA-256: plate.gltf.glb c4c0e52b75a8f283e724f9e7695870f8fad7b608e0f67c90db0c1781406d3f38\nPublisher CC0 pack grant covers original geometry and embedded image texture. Diagnostic screen showed no obvious third-party branding; no guarantee of undisclosed rights. Attribution optional. No external resource URI. Physical scale and production review pending.\n",
+    "license_name": "CC0-1.0",
+    "license_verification_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_eligibility_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_production_selectable": false,
+    "license_evidence_path": "../Commercial_License_Register/license_policy_evidence/v56_238_source_review.jsonl#V56-KAYKIT-DUNGEON-PLATE",
+    "license_evidence_sha256": "e9f37ff1aa5648a3ff70c987a3958b50fc275e3ec7a2f586dda9a4e4f4f9e6cb",
+    "dependency_evidence_ref": "license_policy_evidence/v56_238_dependency_review.jsonl#V56-KAYKIT-DUNGEON-PLATE",
+    "dependency_evidence_sha256": "1e4eb0a7b37007d1b957b693de142227e125b846986ccd8cef0ae03acba7dba8"
+  },
+  "V56-KAYKIT-DUNGEON-PLATE-FOOD-A": {
+    "repository": "muse-3d-objects",
+    "revision": "68c9b547dc2e4c54c66e84f59cc6d49091e9acae",
+    "original_sha256": "4549db448834c615e753f65327d01b8f55b9d20d915e004c8a0da123cb76e86e",
+    "primary_path": "Assets/International/V56-238/V56-KAYKIT-DUNGEON-PLATE-FOOD-A/plate_food_A.gltf.glb",
+    "record": {
+      "path": "records/objects/part-007.jsonl",
+      "line": 135
+    },
+    "manifest_ref": "Master_Control/MASTER_MANIFEST.json#V56-KAYKIT-DUNGEON-PLATE-FOOD-A",
+    "files": [
+      {
+        "path": "Assets/International/V56-238/V56-KAYKIT-DUNGEON-PLATE-FOOD-A/plate_food_A.gltf.glb",
+        "sha256": "4549db448834c615e753f65327d01b8f55b9d20d915e004c8a0da123cb76e86e",
+        "bytes": 41236,
+        "git_blob": "365d534238607d303750485bb0f1d412ce93b0ae",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/365d534238607d303750485bb0f1d412ce93b0ae"
+      }
+    ],
+    "attribution_required": false,
+    "notice": "Plate of food — Kay Lousberg (KayKit: Dungeon Remastered 1.0), CC0 1.0 Universal https://creativecommons.org/publicdomain/zero/1.0/.\nOriginal model: https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0/blob/b0ca9bd96a8072ab36a3a5464f00ed1e06a16d07/addons/kaykit_dungeon_remastered/Assets/gltf/plate_food_A.gltf.glb\nPublisher pack license: https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0/blob/b0ca9bd96a8072ab36a3a5464f00ed1e06a16d07/LICENSE.txt\nOriginal file and SHA-256: plate_food_A.gltf.glb 4549db448834c615e753f65327d01b8f55b9d20d915e004c8a0da123cb76e86e\nPublisher CC0 pack grant covers original geometry and embedded image texture. Diagnostic screen showed no obvious third-party branding; no guarantee of undisclosed rights. Attribution optional. No external resource URI. Physical scale and production review pending.\n",
+    "license_name": "CC0-1.0",
+    "license_verification_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_eligibility_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_production_selectable": false,
+    "license_evidence_path": "../Commercial_License_Register/license_policy_evidence/v56_238_source_review.jsonl#V56-KAYKIT-DUNGEON-PLATE-FOOD-A",
+    "license_evidence_sha256": "bfec010b507092af9733694e2f71c0d7f7457fd32b1d978c4bbab34c3b8ce011",
+    "dependency_evidence_ref": "license_policy_evidence/v56_238_dependency_review.jsonl#V56-KAYKIT-DUNGEON-PLATE-FOOD-A",
+    "dependency_evidence_sha256": "39f3aff7e0988480417fee76c2682e30118d4420872023aef84be36de9d6a489"
+  },
+  "V56-KAYKIT-DUNGEON-SHELF-LARGE": {
+    "repository": "muse-3d-objects",
+    "revision": "68c9b547dc2e4c54c66e84f59cc6d49091e9acae",
+    "original_sha256": "886feece503686307dd041c986b1ea6f1fd63792c7e4217eb16f95904e6a9767",
+    "primary_path": "Assets/International/V56-238/V56-KAYKIT-DUNGEON-SHELF-LARGE/shelf_large.gltf.glb",
+    "record": {
+      "path": "records/objects/part-007.jsonl",
+      "line": 136
+    },
+    "manifest_ref": "Master_Control/MASTER_MANIFEST.json#V56-KAYKIT-DUNGEON-SHELF-LARGE",
+    "files": [
+      {
+        "path": "Assets/International/V56-238/V56-KAYKIT-DUNGEON-SHELF-LARGE/shelf_large.gltf.glb",
+        "sha256": "886feece503686307dd041c986b1ea6f1fd63792c7e4217eb16f95904e6a9767",
+        "bytes": 22012,
+        "git_blob": "e1b7e9752aa4b2b7cc14106bbfb417a33396e432",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/e1b7e9752aa4b2b7cc14106bbfb417a33396e432"
+      }
+    ],
+    "attribution_required": false,
+    "notice": "Wall shelf — Kay Lousberg (KayKit: Dungeon Remastered 1.0), CC0 1.0 Universal https://creativecommons.org/publicdomain/zero/1.0/.\nOriginal model: https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0/blob/b0ca9bd96a8072ab36a3a5464f00ed1e06a16d07/addons/kaykit_dungeon_remastered/Assets/gltf/shelf_large.gltf.glb\nPublisher pack license: https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0/blob/b0ca9bd96a8072ab36a3a5464f00ed1e06a16d07/LICENSE.txt\nOriginal file and SHA-256: shelf_large.gltf.glb 886feece503686307dd041c986b1ea6f1fd63792c7e4217eb16f95904e6a9767\nPublisher CC0 pack grant covers original geometry and embedded image texture. Diagnostic screen showed no obvious third-party branding; no guarantee of undisclosed rights. Attribution optional. No external resource URI. Physical scale and production review pending.\n",
+    "license_name": "CC0-1.0",
+    "license_verification_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_eligibility_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_production_selectable": false,
+    "license_evidence_path": "../Commercial_License_Register/license_policy_evidence/v56_238_source_review.jsonl#V56-KAYKIT-DUNGEON-SHELF-LARGE",
+    "license_evidence_sha256": "29b64085569be2ac8296ef1398a25bdc1becb917aa1d8261fec829adbdac5e90",
+    "dependency_evidence_ref": "license_policy_evidence/v56_238_dependency_review.jsonl#V56-KAYKIT-DUNGEON-SHELF-LARGE",
+    "dependency_evidence_sha256": "8bb0b3623c7ce4e7d5474c8c27bd9f4ed956df236a10f190bb7910086338c527"
+  },
+  "V56-KAYKIT-DUNGEON-STOOL": {
+    "repository": "muse-3d-objects",
+    "revision": "68c9b547dc2e4c54c66e84f59cc6d49091e9acae",
+    "original_sha256": "f9170499ea599e6283d35be600150d2171d9a7af1ae0e8a1ccbe98ef29b71d8e",
+    "primary_path": "Assets/International/V56-238/V56-KAYKIT-DUNGEON-STOOL/stool.gltf.glb",
+    "record": {
+      "path": "records/objects/part-007.jsonl",
+      "line": 137
+    },
+    "manifest_ref": "Master_Control/MASTER_MANIFEST.json#V56-KAYKIT-DUNGEON-STOOL",
+    "files": [
+      {
+        "path": "Assets/International/V56-238/V56-KAYKIT-DUNGEON-STOOL/stool.gltf.glb",
+        "sha256": "f9170499ea599e6283d35be600150d2171d9a7af1ae0e8a1ccbe98ef29b71d8e",
+        "bytes": 28528,
+        "git_blob": "cbac1e0ebbafad7dbc9761fbbeedc3cef801eb3e",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/cbac1e0ebbafad7dbc9761fbbeedc3cef801eb3e"
+      }
+    ],
+    "attribution_required": false,
+    "notice": "Wooden stool — Kay Lousberg (KayKit: Dungeon Remastered 1.0), CC0 1.0 Universal https://creativecommons.org/publicdomain/zero/1.0/.\nOriginal model: https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0/blob/b0ca9bd96a8072ab36a3a5464f00ed1e06a16d07/addons/kaykit_dungeon_remastered/Assets/gltf/stool.gltf.glb\nPublisher pack license: https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0/blob/b0ca9bd96a8072ab36a3a5464f00ed1e06a16d07/LICENSE.txt\nOriginal file and SHA-256: stool.gltf.glb f9170499ea599e6283d35be600150d2171d9a7af1ae0e8a1ccbe98ef29b71d8e\nPublisher CC0 pack grant covers original geometry and embedded image texture. Diagnostic screen showed no obvious third-party branding; no guarantee of undisclosed rights. Attribution optional. No external resource URI. Physical scale and production review pending.\n",
+    "license_name": "CC0-1.0",
+    "license_verification_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_eligibility_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_production_selectable": false,
+    "license_evidence_path": "../Commercial_License_Register/license_policy_evidence/v56_238_source_review.jsonl#V56-KAYKIT-DUNGEON-STOOL",
+    "license_evidence_sha256": "879ab939880789887852b32d319412c0d99f0cb3d915b07e88b0875c96cd3614",
+    "dependency_evidence_ref": "license_policy_evidence/v56_238_dependency_review.jsonl#V56-KAYKIT-DUNGEON-STOOL",
+    "dependency_evidence_sha256": "b41ae1f8bc7234d55fedc14aeef278d7642132865254ab3e3d69dd837308181b"
+  },
+  "V56-KAYKIT-DUNGEON-TABLE-LONG": {
+    "repository": "muse-3d-objects",
+    "revision": "68c9b547dc2e4c54c66e84f59cc6d49091e9acae",
+    "original_sha256": "83996a7a544a257630510b61eadebb8842e4313ca3c774b35774cad9b6f949c8",
+    "primary_path": "Assets/International/V56-238/V56-KAYKIT-DUNGEON-TABLE-LONG/table_long.gltf.glb",
+    "record": {
+      "path": "records/objects/part-007.jsonl",
+      "line": 138
+    },
+    "manifest_ref": "Master_Control/MASTER_MANIFEST.json#V56-KAYKIT-DUNGEON-TABLE-LONG",
+    "files": [
+      {
+        "path": "Assets/International/V56-238/V56-KAYKIT-DUNGEON-TABLE-LONG/table_long.gltf.glb",
+        "sha256": "83996a7a544a257630510b61eadebb8842e4313ca3c774b35774cad9b6f949c8",
+        "bytes": 35128,
+        "git_blob": "5b364d5c58e7d217e87698b3962dd144fddc74a1",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/5b364d5c58e7d217e87698b3962dd144fddc74a1"
+      }
+    ],
+    "attribution_required": false,
+    "notice": "Long wooden table — Kay Lousberg (KayKit: Dungeon Remastered 1.0), CC0 1.0 Universal https://creativecommons.org/publicdomain/zero/1.0/.\nOriginal model: https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0/blob/b0ca9bd96a8072ab36a3a5464f00ed1e06a16d07/addons/kaykit_dungeon_remastered/Assets/gltf/table_long.gltf.glb\nPublisher pack license: https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0/blob/b0ca9bd96a8072ab36a3a5464f00ed1e06a16d07/LICENSE.txt\nOriginal file and SHA-256: table_long.gltf.glb 83996a7a544a257630510b61eadebb8842e4313ca3c774b35774cad9b6f949c8\nPublisher CC0 pack grant covers original geometry and embedded image texture. Diagnostic screen showed no obvious third-party branding; no guarantee of undisclosed rights. Attribution optional. No external resource URI. Physical scale and production review pending.\n",
+    "license_name": "CC0-1.0",
+    "license_verification_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_eligibility_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_production_selectable": false,
+    "license_evidence_path": "../Commercial_License_Register/license_policy_evidence/v56_238_source_review.jsonl#V56-KAYKIT-DUNGEON-TABLE-LONG",
+    "license_evidence_sha256": "c05347f9e1e1692552f6a7a29d6416cd7713f7aa1b9c918398abe5bab273789f",
+    "dependency_evidence_ref": "license_policy_evidence/v56_238_dependency_review.jsonl#V56-KAYKIT-DUNGEON-TABLE-LONG",
+    "dependency_evidence_sha256": "bd91513d1a5d13df0cbf5f6d226b20a65aefaa9d5f8d2427d0a0b27806a0bf11"
+  },
+  "V56-KAYKIT-DUNGEON-TABLE-SMALL": {
+    "repository": "muse-3d-objects",
+    "revision": "68c9b547dc2e4c54c66e84f59cc6d49091e9acae",
+    "original_sha256": "92e644e5251b5f003762948c55ca0aa86e7b1a945ab7c843e2a5ce218ae7940c",
+    "primary_path": "Assets/International/V56-238/V56-KAYKIT-DUNGEON-TABLE-SMALL/table_small.gltf.glb",
+    "record": {
+      "path": "records/objects/part-007.jsonl",
+      "line": 139
+    },
+    "manifest_ref": "Master_Control/MASTER_MANIFEST.json#V56-KAYKIT-DUNGEON-TABLE-SMALL",
+    "files": [
+      {
+        "path": "Assets/International/V56-238/V56-KAYKIT-DUNGEON-TABLE-SMALL/table_small.gltf.glb",
+        "sha256": "92e644e5251b5f003762948c55ca0aa86e7b1a945ab7c843e2a5ce218ae7940c",
+        "bytes": 29908,
+        "git_blob": "f17e5b25518f59ce298c3a0ae43a77fd2d90da19",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/f17e5b25518f59ce298c3a0ae43a77fd2d90da19"
+      }
+    ],
+    "attribution_required": false,
+    "notice": "Square wooden table — Kay Lousberg (KayKit: Dungeon Remastered 1.0), CC0 1.0 Universal https://creativecommons.org/publicdomain/zero/1.0/.\nOriginal model: https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0/blob/b0ca9bd96a8072ab36a3a5464f00ed1e06a16d07/addons/kaykit_dungeon_remastered/Assets/gltf/table_small.gltf.glb\nPublisher pack license: https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0/blob/b0ca9bd96a8072ab36a3a5464f00ed1e06a16d07/LICENSE.txt\nOriginal file and SHA-256: table_small.gltf.glb 92e644e5251b5f003762948c55ca0aa86e7b1a945ab7c843e2a5ce218ae7940c\nPublisher CC0 pack grant covers original geometry and embedded image texture. Diagnostic screen showed no obvious third-party branding; no guarantee of undisclosed rights. Attribution optional. No external resource URI. Physical scale and production review pending.\n",
+    "license_name": "CC0-1.0",
+    "license_verification_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_eligibility_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_production_selectable": false,
+    "license_evidence_path": "../Commercial_License_Register/license_policy_evidence/v56_238_source_review.jsonl#V56-KAYKIT-DUNGEON-TABLE-SMALL",
+    "license_evidence_sha256": "14452ab1a0217e1ebf3397e53aa68fe91f9835ca6558d2fe83f7f8d6dc6fde60",
+    "dependency_evidence_ref": "license_policy_evidence/v56_238_dependency_review.jsonl#V56-KAYKIT-DUNGEON-TABLE-SMALL",
+    "dependency_evidence_sha256": "4a52752a4af35a0e7daab6aefcb559a102a813811243917fc172c0da5ac020af"
+  },
+  "V56-KAYKIT-DUNGEON-TORCH-MOUNTED": {
+    "repository": "muse-3d-objects",
+    "revision": "68c9b547dc2e4c54c66e84f59cc6d49091e9acae",
+    "original_sha256": "a617c159e02932db48ca81ec46f1f100acc8904fb6ece43e919d2f93c13950e9",
+    "primary_path": "Assets/International/V56-238/V56-KAYKIT-DUNGEON-TORCH-MOUNTED/torch_mounted.gltf.glb",
+    "record": {
+      "path": "records/objects/part-007.jsonl",
+      "line": 140
+    },
+    "manifest_ref": "Master_Control/MASTER_MANIFEST.json#V56-KAYKIT-DUNGEON-TORCH-MOUNTED",
+    "files": [
+      {
+        "path": "Assets/International/V56-238/V56-KAYKIT-DUNGEON-TORCH-MOUNTED/torch_mounted.gltf.glb",
+        "sha256": "a617c159e02932db48ca81ec46f1f100acc8904fb6ece43e919d2f93c13950e9",
+        "bytes": 33220,
+        "git_blob": "5c3892703d75e029192aa63b9cbfb1c1f11efa01",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/5c3892703d75e029192aa63b9cbfb1c1f11efa01"
+      }
+    ],
+    "attribution_required": false,
+    "notice": "Wall-mounted torch holder — Kay Lousberg (KayKit: Dungeon Remastered 1.0), CC0 1.0 Universal https://creativecommons.org/publicdomain/zero/1.0/.\nOriginal model: https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0/blob/b0ca9bd96a8072ab36a3a5464f00ed1e06a16d07/addons/kaykit_dungeon_remastered/Assets/gltf/torch_mounted.gltf.glb\nPublisher pack license: https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0/blob/b0ca9bd96a8072ab36a3a5464f00ed1e06a16d07/LICENSE.txt\nOriginal file and SHA-256: torch_mounted.gltf.glb a617c159e02932db48ca81ec46f1f100acc8904fb6ece43e919d2f93c13950e9\nPublisher CC0 pack grant covers original geometry and embedded image texture. Diagnostic screen showed no obvious third-party branding; no guarantee of undisclosed rights. Attribution optional. No external resource URI. Physical scale and production review pending.\n",
+    "license_name": "CC0-1.0",
+    "license_verification_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_eligibility_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_production_selectable": false,
+    "license_evidence_path": "../Commercial_License_Register/license_policy_evidence/v56_238_source_review.jsonl#V56-KAYKIT-DUNGEON-TORCH-MOUNTED",
+    "license_evidence_sha256": "2483231ae129c07617d4156be92a6433dbb1a2b4dbaa063196549fd7829871e2",
+    "dependency_evidence_ref": "license_policy_evidence/v56_238_dependency_review.jsonl#V56-KAYKIT-DUNGEON-TORCH-MOUNTED",
+    "dependency_evidence_sha256": "fffe2ae8ff801da6d400b4da29760903a7e77f548d1915c8e43689e4a5ede944"
+  },
+  "V56-KAYKIT-DUNGEON-TRUNK-LARGE-A": {
+    "repository": "muse-3d-objects",
+    "revision": "68c9b547dc2e4c54c66e84f59cc6d49091e9acae",
+    "original_sha256": "fb915dc521a92708dfe548922cfb09af23392a83a356e65c837cfbc406f237a9",
+    "primary_path": "Assets/International/V56-238/V56-KAYKIT-DUNGEON-TRUNK-LARGE-A/trunk_large_A.gltf.glb",
+    "record": {
+      "path": "records/objects/part-007.jsonl",
+      "line": 141
+    },
+    "manifest_ref": "Master_Control/MASTER_MANIFEST.json#V56-KAYKIT-DUNGEON-TRUNK-LARGE-A",
+    "files": [
+      {
+        "path": "Assets/International/V56-238/V56-KAYKIT-DUNGEON-TRUNK-LARGE-A/trunk_large_A.gltf.glb",
+        "sha256": "fb915dc521a92708dfe548922cfb09af23392a83a356e65c837cfbc406f237a9",
+        "bytes": 30180,
+        "git_blob": "0b1beabe9a3813bf1a0dc929c894ea8de1523fdd",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/0b1beabe9a3813bf1a0dc929c894ea8de1523fdd"
+      }
+    ],
+    "attribution_required": false,
+    "notice": "Band-reinforced wooden trunk — Kay Lousberg (KayKit: Dungeon Remastered 1.0), CC0 1.0 Universal https://creativecommons.org/publicdomain/zero/1.0/.\nOriginal model: https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0/blob/b0ca9bd96a8072ab36a3a5464f00ed1e06a16d07/addons/kaykit_dungeon_remastered/Assets/gltf/trunk_large_A.gltf.glb\nPublisher pack license: https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0/blob/b0ca9bd96a8072ab36a3a5464f00ed1e06a16d07/LICENSE.txt\nOriginal file and SHA-256: trunk_large_A.gltf.glb fb915dc521a92708dfe548922cfb09af23392a83a356e65c837cfbc406f237a9\nPublisher CC0 pack grant covers original geometry and embedded image texture. Diagnostic screen showed no obvious third-party branding; no guarantee of undisclosed rights. Attribution optional. No external resource URI. Physical scale and production review pending.\n",
+    "license_name": "CC0-1.0",
+    "license_verification_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_eligibility_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_production_selectable": false,
+    "license_evidence_path": "../Commercial_License_Register/license_policy_evidence/v56_238_source_review.jsonl#V56-KAYKIT-DUNGEON-TRUNK-LARGE-A",
+    "license_evidence_sha256": "552c74d814f9106917b18bdc4e57f3b80dcadd132cefddb07b0ef71ad530e97d",
+    "dependency_evidence_ref": "license_policy_evidence/v56_238_dependency_review.jsonl#V56-KAYKIT-DUNGEON-TRUNK-LARGE-A",
+    "dependency_evidence_sha256": "bbead1e9e7f2bdbaa878430d64bc1474483ead41258d92588bd4271657a9c92c"
   }
 }
