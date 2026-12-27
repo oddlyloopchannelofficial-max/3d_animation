@@ -143985,5 +143985,41 @@
     "muse_compatibility_status": "PENDING",
     "context": "Germany, Swabia, near Bodensee (Lake Constance). Cleveland Museum of Art accession 1928.753",
     "regional_reference": null
+  },
+  {
+    "asset_id": "V32-CMA-124087",
+    "asset_name": "Virgin and Child",
+    "classification": "International",
+    "category": "objects",
+    "batch": 203,
+    "original_source_url": "https://openaccess-api.clevelandart.org/api/artworks/124087",
+    "original_creator": "Cleveland Museum of Art (3D model provider)",
+    "license": "CC0-1.0",
+    "license_evidence": "https://openaccess-api.clevelandart.org/api/artworks/124087",
+    "primary_repository_path": "Assets/International/V32-CMA-124087.glb",
+    "repository": "muse-3d-objects",
+    "revision": "3260c7966602f594bfa9e621460c5ffe0edeeb39",
+    "files": [
+      {
+        "path": "Assets/International/V32-CMA-124087.glb",
+        "bytes": 20202604,
+        "sha256": "52a103cba789a01f170e4da03973b967440830a1b8a14b799487dfd2e17a7c67",
+        "package": {
+          "path": "Delivery/V25/V32-CMA-124087.glb.gz",
+          "git_blob": "11be9ebfc9b466f29fc4f7a9b3087415b6f3f65a",
+          "sha256": "60d59e7dd68111c5d94027b0f963e6e2c2a61f30e39d242d1f695981ce3e3230",
+          "bytes": 20059795,
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/11be9ebfc9b466f29fc4f7a9b3087415b6f3f65a"
+        }
+      }
+    ],
+    "sha256": "52a103cba789a01f170e4da03973b967440830a1b8a14b799487dfd2e17a7c67",
+    "preview_path": "https://github.com/oddlyloopchannelofficial-max/3d_animation/blob/v21-10k-real-acquisition/10K_3D_Asset_Library/Master_Control/Previews/V32-CMA-124087.jpg",
+    "github_verification_status": "PINNED",
+    "validation": "Master_Control/QUALITY_TRACKER.json#V32-CMA-124087",
+    "production_approval_status": "PENDING",
+    "muse_compatibility_status": "PENDING",
+    "context": "Italy, late 15th Century. Cleveland Museum of Art accession 1944.89",
+    "regional_reference": null
   }
 ]

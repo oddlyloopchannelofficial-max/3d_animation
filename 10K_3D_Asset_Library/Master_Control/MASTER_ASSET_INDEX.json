@@ -248792,5 +248792,76 @@
     ],
     "validation": "Master_Control/QUALITY_TRACKER.json",
     "visual_review": "Single view screened. Production review pending."
+  },
+  {
+    "id": "V32-CMA-124087",
+    "name": "Virgin and Child",
+    "source": "https://openaccess-api.clevelandart.org/api/artworks/124087",
+    "download": "https://3d.clevelandart.org/1944.89/mobile/1944.89.glb",
+    "sha256": "52a103cba789a01f170e4da03973b967440830a1b8a14b799487dfd2e17a7c67",
+    "bytes": 20202604,
+    "path": "Assets/International/V32-CMA-124087.glb",
+    "batch": 203,
+    "region": "International",
+    "context": "Italy, late 15th Century. Cleveland Museum of Art accession 1944.89",
+    "regional_reference": null,
+    "repo": "muse-3d-objects",
+    "category": "objects",
+    "primary_sha256": "52a103cba789a01f170e4da03973b967440830a1b8a14b799487dfd2e17a7c67",
+    "files": [
+      {
+        "path": "Assets/International/V32-CMA-124087.glb",
+        "bytes": 20202604,
+        "sha256": "52a103cba789a01f170e4da03973b967440830a1b8a14b799487dfd2e17a7c67",
+        "package": {
+          "path": "Delivery/V25/V32-CMA-124087.glb.gz",
+          "git_blob": "11be9ebfc9b466f29fc4f7a9b3087415b6f3f65a",
+          "sha256": "60d59e7dd68111c5d94027b0f963e6e2c2a61f30e39d242d1f695981ce3e3230",
+          "bytes": 20059795,
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/11be9ebfc9b466f29fc4f7a9b3087415b6f3f65a"
+        }
+      }
+    ],
+    "remote_commit": "3260c7966602f594bfa9e621460c5ffe0edeeb39",
+    "remote_verified": true,
+    "master_commit": null,
+    "repository_url": "https://github.com/oddlyloopchannelofficial-max/muse-3d-objects",
+    "preview": "Master_Control/Previews/V32-CMA-124087.jpg",
+    "preview_local": "Previews/V32-CMA-124087.jpg",
+    "preview_file": {
+      "path": "Previews/V32-CMA-124087.jpg",
+      "bytes": 11825,
+      "sha256": "4c675dc762a398ddbf041c01c9e2893538bb8786bdaf4fbe356997f26c537736"
+    },
+    "preview_url": "https://github.com/oddlyloopchannelofficial-max/3d_animation/blob/v21-10k-real-acquisition/10K_3D_Asset_Library/Master_Control/Previews/V32-CMA-124087.jpg",
+    "license": "CC0-1.0",
+    "creator": "Cleveland Museum of Art (3D model provider)",
+    "evidence": "https://openaccess-api.clevelandart.org/api/artworks/124087",
+    "redistribution": "CC0-1.0",
+    "attribution_required": false,
+    "quality_grade": "REVIEW_REQUIRED",
+    "status": "REVIEW_REQUIRED",
+    "selectable": false,
+    "counted_download": true,
+    "dependencies": [],
+    "textures": 8,
+    "muse_compatibility": "LIVE_TEST_PENDING",
+    "tags": [
+      "virgin",
+      "and",
+      "child",
+      "italy,",
+      "late",
+      "15th",
+      "century.",
+      "cleveland",
+      "museum",
+      "of",
+      "art",
+      "accession",
+      "1944.89"
+    ],
+    "validation": "Master_Control/QUALITY_TRACKER.json",
+    "visual_review": "Single view screened. Production review pending."
   }
 ]
