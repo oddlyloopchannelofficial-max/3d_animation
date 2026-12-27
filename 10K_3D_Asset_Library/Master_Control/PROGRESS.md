@@ -52,3 +52,7 @@ Eight publisher-original KayKit City Builder Bits CC0 architecture assets: Two-s
 ## Batch 244 — 27 December 2026
 
 11 original publisher CC0 KayKit Halloween Bits objects GLTF packages verified byte-for-byte independently at b89640ff1e070f4c9e82c84934b8a98d167a44ef. Wooden backless bench; Stylized long bone; Wooden coffin; Wooden cross grave marker; Decorated gray gravestone; Hanging chain lantern; Stone ground plaque; Orange pumpkin; Carved jack-o-lantern; Stylized rib cage; Stylized skull. Minimum geometry and texture checks passed, no exact or available normalized geometry fingerprint matches. All International; 3286 registrations, 576 Indian-focused, 2710 international. Metadata, license, search and retrieval 3286/3286; 384 commercially cleared, 2902 historical reviews pending. Production and live Muse runtime not approved. Next batch 245; ₹0 additional expenditure.
+
+## Batch 245 — 27 December 2026
+
+5 original publisher CC0 KayKit Halloween Bits architecture GLTF packages verified byte-for-byte independently at 1e8a61a5886e50944155bb47a7cea0e07f817ef9. Stone arch with iron gate; Cemetery crypt; Cemetery iron fence; Cemetery iron fence gate; Stylized cemetery shrine. Minimum geometry and texture checks passed, no exact or available normalized geometry fingerprint matches. All International; 3291 registrations, 576 Indian-focused, 2715 international. Metadata, license, search and retrieval 3291/3291; 389 commercially cleared, 2902 historical reviews pending. Production and live Muse runtime not approved. Next batch 246; ₹0 additional expenditure.

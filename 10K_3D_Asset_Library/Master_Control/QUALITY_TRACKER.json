@@ -115642,5 +115642,180 @@
     "model_structure": "VALID_GLTF_WITH_VERIFIED_DEPENDENCIES",
     "texture_check": "Original external texture references and Blender import verified",
     "visual_review": "Single diagnostic view screened; advanced review pending"
+  },
+  "V63-KAYKIT-HALLOWEEN-ARCH-GATE": {
+    "vertices": 1658,
+    "faces": 868,
+    "edges": 2138,
+    "small_faces": 0,
+    "uv": true,
+    "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+    "solid_primitives": 0,
+    "materials": 1,
+    "images": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "bounds": [
+      4.21844,
+      0.76988,
+      4.41395
+    ],
+    "armatures": 0,
+    "actions": 0,
+    "geometry": "537402f9b1c55b94b0638fa44c24379f2ce417388d375a0e2e01a3314155bb38",
+    "blender": "4.3.2",
+    "textures": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "basic_status": "PASS_MINIMUM_INTEGRITY",
+    "model_structure": "VALID_GLTF_WITH_VERIFIED_DEPENDENCIES",
+    "texture_check": "Original external texture references and Blender import verified",
+    "visual_review": "Single diagnostic view screened; advanced review pending"
+  },
+  "V63-KAYKIT-HALLOWEEN-CRYPT": {
+    "vertices": 1654,
+    "faces": 952,
+    "edges": 2255,
+    "small_faces": 0,
+    "uv": true,
+    "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+    "solid_primitives": 0,
+    "materials": 1,
+    "images": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "bounds": [
+      6,
+      8,
+      8
+    ],
+    "armatures": 0,
+    "actions": 0,
+    "geometry": "00e5f9f538b7e8564beadf145b36549e56d3df68d7f0ffc3ee9364ded48b99ef",
+    "blender": "4.3.2",
+    "textures": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "basic_status": "PASS_MINIMUM_INTEGRITY",
+    "model_structure": "VALID_GLTF_WITH_VERIFIED_DEPENDENCIES",
+    "texture_check": "Original external texture references and Blender import verified",
+    "visual_review": "Single diagnostic view screened; advanced review pending"
+  },
+  "V63-KAYKIT-HALLOWEEN-FENCE": {
+    "vertices": 764,
+    "faces": 380,
+    "edges": 952,
+    "small_faces": 0,
+    "uv": true,
+    "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+    "solid_primitives": 0,
+    "materials": 1,
+    "images": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "bounds": [
+      4,
+      0.5,
+      2.2
+    ],
+    "armatures": 0,
+    "actions": 0,
+    "geometry": "15c5c1f537c60bda65a5d54ca522b47bc8a7fe31b71ad5d49b825e8f7b6f9269",
+    "blender": "4.3.2",
+    "textures": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "basic_status": "PASS_MINIMUM_INTEGRITY",
+    "model_structure": "VALID_GLTF_WITH_VERIFIED_DEPENDENCIES",
+    "texture_check": "Original external texture references and Blender import verified",
+    "visual_review": "Single diagnostic view screened; advanced review pending"
+  },
+  "V63-KAYKIT-HALLOWEEN-FENCE-GATE": {
+    "vertices": 1198,
+    "faces": 620,
+    "edges": 1534,
+    "small_faces": 0,
+    "uv": true,
+    "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+    "solid_primitives": 0,
+    "materials": 1,
+    "images": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "bounds": [
+      4,
+      0.5,
+      3
+    ],
+    "armatures": 0,
+    "actions": 0,
+    "geometry": "5d0baaba30a9249ab8fa9ca973289f379919bd1797971e6e72edf8e46f62cd75",
+    "blender": "4.3.2",
+    "textures": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "basic_status": "PASS_MINIMUM_INTEGRITY",
+    "model_structure": "VALID_GLTF_WITH_VERIFIED_DEPENDENCIES",
+    "texture_check": "Original external texture references and Blender import verified",
+    "visual_review": "Single diagnostic view screened; advanced review pending"
+  },
+  "V63-KAYKIT-HALLOWEEN-SHRINE": {
+    "vertices": 176,
+    "faces": 94,
+    "edges": 229,
+    "small_faces": 0,
+    "uv": true,
+    "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+    "solid_primitives": 0,
+    "materials": 1,
+    "images": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "bounds": [
+      1.09909,
+      1.09909,
+      2.4
+    ],
+    "armatures": 0,
+    "actions": 0,
+    "geometry": "609aa93d2713c8eb2eb2ee7bcca2623f1d8fa6d1ffe73192792d52fd9d42d4ba",
+    "blender": "4.3.2",
+    "textures": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "basic_status": "PASS_MINIMUM_INTEGRITY",
+    "model_structure": "VALID_GLTF_WITH_VERIFIED_DEPENDENCIES",
+    "texture_check": "Original external texture references and Blender import verified",
+    "visual_review": "Single diagnostic view screened; advanced review pending"
   }
 }

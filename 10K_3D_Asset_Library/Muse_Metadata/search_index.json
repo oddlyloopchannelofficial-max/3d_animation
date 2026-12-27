@@ -155860,5 +155860,222 @@
     "license_evidence_sha256": "826c6d994d52e1c474425db38d84eb5e4f2c6bfee539a2b1e91984dad7c2c653",
     "dependency_evidence_ref": "license_policy_evidence/v62_244_dependency_review.jsonl#V62-KAYKIT-HALLOWEEN-SKULL",
     "dependency_evidence_sha256": "b32a229528947ebe48be19f3bd29918861aac406700d1d176b4f73ab05a9dfc5"
+  },
+  "V63-KAYKIT-HALLOWEEN-ARCH-GATE": {
+    "title": "Stone arch with iron gate",
+    "keywords": [
+      "stone",
+      "arch",
+      "with",
+      "iron",
+      "gate",
+      "cemetery architecture",
+      "architecture",
+      "decor",
+      "low poly",
+      "international"
+    ],
+    "synonyms": [],
+    "description": "Stone masonry arch with an iron gate.",
+    "category": "architecture",
+    "region": "International",
+    "license": "CC0-1.0",
+    "format": "GLTF",
+    "style": "Stylized low-poly",
+    "colors": "UNKNOWN",
+    "materials": "UNKNOWN",
+    "period": "UNKNOWN",
+    "rigged": false,
+    "animations": 0,
+    "scene": [
+      "stylized cemetery architecture"
+    ],
+    "regional_names": [],
+    "record": {
+      "path": "records/architecture/part-004.jsonl",
+      "line": 49
+    },
+    "selectable": false,
+    "attribution_required": false,
+    "license_name": "CC0-1.0",
+    "license_verification_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_eligibility_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_production_selectable": false,
+    "license_evidence_path": "../Commercial_License_Register/license_policy_evidence/v63_245_source_review.jsonl#V63-KAYKIT-HALLOWEEN-ARCH-GATE",
+    "license_evidence_sha256": "02e95f40a65a4de412218badc763c8eac79433d373fa6739fc8074d030edbe24",
+    "dependency_evidence_ref": "license_policy_evidence/v63_245_dependency_review.jsonl#V63-KAYKIT-HALLOWEEN-ARCH-GATE",
+    "dependency_evidence_sha256": "b3f1ff532b294ea06db3e1914f3b0706d4b81335feaf1ce2b29be5c89e8e25f7"
+  },
+  "V63-KAYKIT-HALLOWEEN-CRYPT": {
+    "title": "Cemetery crypt",
+    "keywords": [
+      "cemetery",
+      "crypt",
+      "cemetery architecture",
+      "architecture",
+      "decor",
+      "low poly",
+      "international"
+    ],
+    "synonyms": [],
+    "description": "Small stone crypt with a gabled roof.",
+    "category": "architecture",
+    "region": "International",
+    "license": "CC0-1.0",
+    "format": "GLTF",
+    "style": "Stylized low-poly",
+    "colors": "UNKNOWN",
+    "materials": "UNKNOWN",
+    "period": "UNKNOWN",
+    "rigged": false,
+    "animations": 0,
+    "scene": [
+      "stylized cemetery architecture"
+    ],
+    "regional_names": [],
+    "record": {
+      "path": "records/architecture/part-004.jsonl",
+      "line": 50
+    },
+    "selectable": false,
+    "attribution_required": false,
+    "license_name": "CC0-1.0",
+    "license_verification_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_eligibility_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_production_selectable": false,
+    "license_evidence_path": "../Commercial_License_Register/license_policy_evidence/v63_245_source_review.jsonl#V63-KAYKIT-HALLOWEEN-CRYPT",
+    "license_evidence_sha256": "3b2a8780fd6639bbf3a564d756e12d97331760ac41d6fb648acbb8b4a782caa2",
+    "dependency_evidence_ref": "license_policy_evidence/v63_245_dependency_review.jsonl#V63-KAYKIT-HALLOWEEN-CRYPT",
+    "dependency_evidence_sha256": "21153d89233e63b298b5d76801a7b6c485c06019ae76fb6cf351cb15563ba660"
+  },
+  "V63-KAYKIT-HALLOWEEN-FENCE": {
+    "title": "Cemetery iron fence",
+    "keywords": [
+      "cemetery",
+      "iron",
+      "fence",
+      "cemetery architecture",
+      "architecture",
+      "decor",
+      "low poly",
+      "international"
+    ],
+    "synonyms": [],
+    "description": "Straight iron fence segment with a stone base.",
+    "category": "architecture",
+    "region": "International",
+    "license": "CC0-1.0",
+    "format": "GLTF",
+    "style": "Stylized low-poly",
+    "colors": "UNKNOWN",
+    "materials": "UNKNOWN",
+    "period": "UNKNOWN",
+    "rigged": false,
+    "animations": 0,
+    "scene": [
+      "stylized cemetery architecture"
+    ],
+    "regional_names": [],
+    "record": {
+      "path": "records/architecture/part-004.jsonl",
+      "line": 51
+    },
+    "selectable": false,
+    "attribution_required": false,
+    "license_name": "CC0-1.0",
+    "license_verification_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_eligibility_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_production_selectable": false,
+    "license_evidence_path": "../Commercial_License_Register/license_policy_evidence/v63_245_source_review.jsonl#V63-KAYKIT-HALLOWEEN-FENCE",
+    "license_evidence_sha256": "a24e00e57a30ea498228e0ae9683e5f8afb0bf0456b61a93a795f5de72508509",
+    "dependency_evidence_ref": "license_policy_evidence/v63_245_dependency_review.jsonl#V63-KAYKIT-HALLOWEEN-FENCE",
+    "dependency_evidence_sha256": "af8f83e9a1d713e1dbf68ad20f145bc85d7513a2bad4967e079b39f448e81b24"
+  },
+  "V63-KAYKIT-HALLOWEEN-FENCE-GATE": {
+    "title": "Cemetery iron fence gate",
+    "keywords": [
+      "cemetery",
+      "iron",
+      "fence",
+      "gate",
+      "cemetery architecture",
+      "architecture",
+      "decor",
+      "low poly",
+      "international"
+    ],
+    "synonyms": [],
+    "description": "Freestanding wrought-iron style double gate.",
+    "category": "architecture",
+    "region": "International",
+    "license": "CC0-1.0",
+    "format": "GLTF",
+    "style": "Stylized low-poly",
+    "colors": "UNKNOWN",
+    "materials": "UNKNOWN",
+    "period": "UNKNOWN",
+    "rigged": false,
+    "animations": 0,
+    "scene": [
+      "stylized cemetery architecture"
+    ],
+    "regional_names": [],
+    "record": {
+      "path": "records/architecture/part-004.jsonl",
+      "line": 52
+    },
+    "selectable": false,
+    "attribution_required": false,
+    "license_name": "CC0-1.0",
+    "license_verification_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_eligibility_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_production_selectable": false,
+    "license_evidence_path": "../Commercial_License_Register/license_policy_evidence/v63_245_source_review.jsonl#V63-KAYKIT-HALLOWEEN-FENCE-GATE",
+    "license_evidence_sha256": "9437a9762944ab6f475379e354332f79afd7f3c234ea721c50a7d743e925efd3",
+    "dependency_evidence_ref": "license_policy_evidence/v63_245_dependency_review.jsonl#V63-KAYKIT-HALLOWEEN-FENCE-GATE",
+    "dependency_evidence_sha256": "871d526b4d45af30ea346b077d1f5f208db1db4a1ebe72554221ce0415c33ac9"
+  },
+  "V63-KAYKIT-HALLOWEEN-SHRINE": {
+    "title": "Stylized cemetery shrine",
+    "keywords": [
+      "stylized",
+      "cemetery",
+      "shrine",
+      "cemetery architecture",
+      "architecture",
+      "decor",
+      "low poly",
+      "international"
+    ],
+    "synonyms": [],
+    "description": "Small shrine with a gabled canopy; generic fictional architecture.",
+    "category": "architecture",
+    "region": "International",
+    "license": "CC0-1.0",
+    "format": "GLTF",
+    "style": "Stylized low-poly",
+    "colors": "UNKNOWN",
+    "materials": "UNKNOWN",
+    "period": "UNKNOWN",
+    "rigged": false,
+    "animations": 0,
+    "scene": [
+      "stylized cemetery architecture"
+    ],
+    "regional_names": [],
+    "record": {
+      "path": "records/architecture/part-004.jsonl",
+      "line": 53
+    },
+    "selectable": false,
+    "attribution_required": false,
+    "license_name": "CC0-1.0",
+    "license_verification_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_eligibility_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_production_selectable": false,
+    "license_evidence_path": "../Commercial_License_Register/license_policy_evidence/v63_245_source_review.jsonl#V63-KAYKIT-HALLOWEEN-SHRINE",
+    "license_evidence_sha256": "4b462e8b4698e44bea380021329b23d843a0a5d288f4bbeb4cc5a65f232c3e19",
+    "dependency_evidence_ref": "license_policy_evidence/v63_245_dependency_review.jsonl#V63-KAYKIT-HALLOWEEN-SHRINE",
+    "dependency_evidence_sha256": "227a3b80eceebff458c67b2fbcbc5e76110f11320de69efdfc182eb36b31c848"
   }
 }

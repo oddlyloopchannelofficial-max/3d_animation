@@ -1,15 +1,15 @@
 {
-  "checkpoint": "46bbf36dec01aeb407438e5621cb110f15624a49",
-  "assets": 3286,
-  "canonical_rows": 3286,
+  "checkpoint": "fb203926979fafaaf7549fcc3737aef3adde34eb",
+  "assets": 3291,
+  "canonical_rows": 3291,
   "no_duplicate_ids": true,
   "no_orphan_metadata": true,
   "category_match": true,
   "original_sha256_preserved": true,
   "license_fields_preserved": true,
   "jsonl_csv_parse_pass": true,
-  "search_coverage": 3286,
-  "retrieval_reference_coverage": 3286,
+  "search_coverage": 3291,
+  "retrieval_reference_coverage": 3291,
   "fresh_remote_retrieval_samples": [
     {
       "id": "V38-KENNEY-HOLIDAY-KIT-REINDEER",
@@ -123,9 +123,9 @@
       "errors": []
     }
   ],
-  "existing_quality_measurement_coverage": 3286,
-  "fresh_original_parse_coverage": 1728,
-  "license_registry_consistent": 3286,
+  "existing_quality_measurement_coverage": 3291,
+  "fresh_original_parse_coverage": 1733,
+  "license_registry_consistent": 3291,
   "full_technical_validation": "PENDING",
   "connected_muse_runtime": "NOT_TESTED",
   "noncounted_reference_records": 7,
@@ -135,22 +135,22 @@
     "objects": 1266,
     "animals": 127,
     "birds aquatic": 136,
-    "architecture": 488,
+    "architecture": 493,
     "modern humans": 83,
     "environments": 337,
     "clothing": 82,
     "materials": 7,
     "historical humans": 32
   },
-  "schema_validation_pass": 3286,
+  "schema_validation_pass": 3291,
   "json_schema_validation": {
     "status": "PASS",
-    "validated_records_this_batch": 11
+    "validated_records_this_batch": 5
   },
-  "previous_canonical_records_preserved_exactly": 3275,
-  "new_canonical_records": 11,
-  "new_pinned_remote_originals_verified": 11,
-  "texture_placements_verified": 11,
+  "previous_canonical_records_preserved_exactly": 3286,
+  "new_canonical_records": 5,
+  "new_pinned_remote_originals_verified": 5,
+  "texture_placements_verified": 5,
   "vehicle_subtype_distribution": {
     "Trains railway": 18,
     "Motorcycles scooters bicycles": 23,
@@ -165,346 +165,160 @@
   "vehicle_details_extension": "Optional additional field allowed by existing V42 schema; untested fields explicitly pending.",
   "prior_search_tests": null,
   "previous_remote_retrieval_samples_reused": true,
-  "prior_remote_retrieval_samples_note": "Historical evidence preserved; 11 original GLTF packages retrieved byte-for-byte.",
+  "prior_remote_retrieval_samples_note": "Historical evidence preserved; 5 original GLTF packages retrieved byte-for-byte.",
   "new_originals_remote_checks": [
     {
-      "id": "V62-KAYKIT-HALLOWEEN-BENCH",
-      "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-BENCH/bench.gltf",
-      "original_sha256": "3d01b23bf2cb341b16304c4264053248863af9df4d94c72e09793621dea79a06",
+      "id": "V63-KAYKIT-HALLOWEEN-ARCH-GATE",
+      "path": "Assets/International/V63-245/V63-KAYKIT-HALLOWEEN-ARCH-GATE/arch_gate.gltf",
+      "original_sha256": "f2874a339f9af6726866fc85761164d7dcf963c77d1d6bbcb0acae31efce5d39",
       "files": [
         {
-          "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-BENCH/bench.gltf",
-          "sha256": "3d01b23bf2cb341b16304c4264053248863af9df4d94c72e09793621dea79a06",
+          "path": "Assets/International/V63-245/V63-KAYKIT-HALLOWEEN-ARCH-GATE/arch_gate.gltf",
+          "sha256": "f2874a339f9af6726866fc85761164d7dcf963c77d1d6bbcb0acae31efce5d39",
+          "bytes": 7059,
+          "git_blob": "7aa14c46945d0d13c2d04ae838b6af0b3b295b48",
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/7aa14c46945d0d13c2d04ae838b6af0b3b295b48"
+        },
+        {
+          "path": "Assets/International/V63-245/V63-KAYKIT-HALLOWEEN-ARCH-GATE/arch_gate.bin",
+          "sha256": "b89db8773e11b4ea6f363781749195821a5824e04368ac7074b2aee1947f6c5d",
+          "bytes": 58264,
+          "git_blob": "3585c2b2203c0986e95cdc236e21155c06b6f382",
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/3585c2b2203c0986e95cdc236e21155c06b6f382"
+        },
+        {
+          "path": "Assets/International/V63-245/V63-KAYKIT-HALLOWEEN-ARCH-GATE/halloweenbits_texture.png",
+          "sha256": "1e671e9b176b290a35ce8f5f22c773b3f5e9c7a9cf0e1991de51e44dd3a23e7c",
+          "bytes": 15093,
+          "git_blob": "82313b530486a944133d4aaacfeaf099f07218c3",
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/82313b530486a944133d4aaacfeaf099f07218c3"
+        }
+      ],
+      "geometry": "537402f9b1c55b94b0638fa44c24379f2ce417388d375a0e2e01a3314155bb38",
+      "remote_original_files_verified": 3,
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "V63-KAYKIT-HALLOWEEN-CRYPT",
+      "path": "Assets/International/V63-245/V63-KAYKIT-HALLOWEEN-CRYPT/crypt.gltf",
+      "original_sha256": "0d8b98430f4b6261da71b6801561f83f351445d0bccf2ad155ad4ff126a196ac",
+      "files": [
+        {
+          "path": "Assets/International/V63-245/V63-KAYKIT-HALLOWEEN-CRYPT/crypt.gltf",
+          "sha256": "0d8b98430f4b6261da71b6801561f83f351445d0bccf2ad155ad4ff126a196ac",
+          "bytes": 2960,
+          "git_blob": "dfce8cfba91651558da30f3045cf6ffdccfd08ce",
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/dfce8cfba91651558da30f3045cf6ffdccfd08ce"
+        },
+        {
+          "path": "Assets/International/V63-245/V63-KAYKIT-HALLOWEEN-CRYPT/crypt.bin",
+          "sha256": "e3c89c907d94e2ce9fff4c83a0600f10399d4cc45e81d6c9a13f9913da28d61a",
+          "bytes": 58640,
+          "git_blob": "8379c7aeae1458fbebe66f8bc7782427bf153fee",
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/8379c7aeae1458fbebe66f8bc7782427bf153fee"
+        },
+        {
+          "path": "Assets/International/V63-245/V63-KAYKIT-HALLOWEEN-CRYPT/halloweenbits_texture.png",
+          "sha256": "1e671e9b176b290a35ce8f5f22c773b3f5e9c7a9cf0e1991de51e44dd3a23e7c",
+          "bytes": 15093,
+          "git_blob": "82313b530486a944133d4aaacfeaf099f07218c3",
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/82313b530486a944133d4aaacfeaf099f07218c3"
+        }
+      ],
+      "geometry": "00e5f9f538b7e8564beadf145b36549e56d3df68d7f0ffc3ee9364ded48b99ef",
+      "remote_original_files_verified": 3,
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "V63-KAYKIT-HALLOWEEN-FENCE",
+      "path": "Assets/International/V63-245/V63-KAYKIT-HALLOWEEN-FENCE/fence.gltf",
+      "original_sha256": "341bdb0bc8c4d6895a7184daebf76522866677909992701efbd3a719b348d4a7",
+      "files": [
+        {
+          "path": "Assets/International/V63-245/V63-KAYKIT-HALLOWEEN-FENCE/fence.gltf",
+          "sha256": "341bdb0bc8c4d6895a7184daebf76522866677909992701efbd3a719b348d4a7",
+          "bytes": 2976,
+          "git_blob": "0dafdc846c869b195e5143f0751f566e0d074c21",
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/0dafdc846c869b195e5143f0751f566e0d074c21"
+        },
+        {
+          "path": "Assets/International/V63-245/V63-KAYKIT-HALLOWEEN-FENCE/fence.bin",
+          "sha256": "5542f695ba30b0f8d1d57d0d27ea6c310de823e73524acb042adb83f9ef63e4f",
+          "bytes": 26728,
+          "git_blob": "6624621a9bf11eb5b2530014872dec2c09f1c523",
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/6624621a9bf11eb5b2530014872dec2c09f1c523"
+        },
+        {
+          "path": "Assets/International/V63-245/V63-KAYKIT-HALLOWEEN-FENCE/halloweenbits_texture.png",
+          "sha256": "1e671e9b176b290a35ce8f5f22c773b3f5e9c7a9cf0e1991de51e44dd3a23e7c",
+          "bytes": 15093,
+          "git_blob": "82313b530486a944133d4aaacfeaf099f07218c3",
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/82313b530486a944133d4aaacfeaf099f07218c3"
+        }
+      ],
+      "geometry": "15c5c1f537c60bda65a5d54ca522b47bc8a7fe31b71ad5d49b825e8f7b6f9269",
+      "remote_original_files_verified": 3,
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "V63-KAYKIT-HALLOWEEN-FENCE-GATE",
+      "path": "Assets/International/V63-245/V63-KAYKIT-HALLOWEEN-FENCE-GATE/fence_gate.gltf",
+      "original_sha256": "398277ba630e41636df67ab7632f08a9e1613c7a2b8d5adac79045dd8b12b547",
+      "files": [
+        {
+          "path": "Assets/International/V63-245/V63-KAYKIT-HALLOWEEN-FENCE-GATE/fence_gate.gltf",
+          "sha256": "398277ba630e41636df67ab7632f08a9e1613c7a2b8d5adac79045dd8b12b547",
+          "bytes": 7001,
+          "git_blob": "c7ea90cb9a6046fcdf2ed7b86642a59499c4bfb0",
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/c7ea90cb9a6046fcdf2ed7b86642a59499c4bfb0"
+        },
+        {
+          "path": "Assets/International/V63-245/V63-KAYKIT-HALLOWEEN-FENCE-GATE/fence_gate.bin",
+          "sha256": "7c889d9be8a43cd94758bcafcae19ce80fbd1f168d5f6bff016894ab53e85d78",
+          "bytes": 42056,
+          "git_blob": "f843e0a12af15c50a25736c190e014aa050ab04b",
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/f843e0a12af15c50a25736c190e014aa050ab04b"
+        },
+        {
+          "path": "Assets/International/V63-245/V63-KAYKIT-HALLOWEEN-FENCE-GATE/halloweenbits_texture.png",
+          "sha256": "1e671e9b176b290a35ce8f5f22c773b3f5e9c7a9cf0e1991de51e44dd3a23e7c",
+          "bytes": 15093,
+          "git_blob": "82313b530486a944133d4aaacfeaf099f07218c3",
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/82313b530486a944133d4aaacfeaf099f07218c3"
+        }
+      ],
+      "geometry": "5d0baaba30a9249ab8fa9ca973289f379919bd1797971e6e72edf8e46f62cd75",
+      "remote_original_files_verified": 3,
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "V63-KAYKIT-HALLOWEEN-SHRINE",
+      "path": "Assets/International/V63-245/V63-KAYKIT-HALLOWEEN-SHRINE/shrine.gltf",
+      "original_sha256": "7d0afbfe26614d2e9e01a41852f7f3161e7ea0b4fea814f92abd41e9060115b1",
+      "files": [
+        {
+          "path": "Assets/International/V63-245/V63-KAYKIT-HALLOWEEN-SHRINE/shrine.gltf",
+          "sha256": "7d0afbfe26614d2e9e01a41852f7f3161e7ea0b4fea814f92abd41e9060115b1",
           "bytes": 3035,
-          "git_blob": "ddb2c41c4ec5fa272621618d371829c9aef19908",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/ddb2c41c4ec5fa272621618d371829c9aef19908"
+          "git_blob": "aefa309a48dc833a13d7288eb2c043eba8be8e37",
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/aefa309a48dc833a13d7288eb2c043eba8be8e37"
         },
         {
-          "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-BENCH/bench.bin",
-          "sha256": "9176f239a3783d116b6cc5f68f4000a17c891d0f944841ccf06c6f9dbc1e734e",
-          "bytes": 10888,
-          "git_blob": "21117bfbfb2be0393dc0ecca5ec410fb72db6fc5",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/21117bfbfb2be0393dc0ecca5ec410fb72db6fc5"
+          "path": "Assets/International/V63-245/V63-KAYKIT-HALLOWEEN-SHRINE/shrine.bin",
+          "sha256": "d8774d8b6768397e588745841b378f1d13c2a6047a1cb8670b2351b6dc1f3b3b",
+          "bytes": 6196,
+          "git_blob": "818fb7bb3c3192cbe3dad32ef6cb9b7d1c6ed7d7",
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/818fb7bb3c3192cbe3dad32ef6cb9b7d1c6ed7d7"
         },
         {
-          "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-BENCH/halloweenbits_texture.png",
+          "path": "Assets/International/V63-245/V63-KAYKIT-HALLOWEEN-SHRINE/halloweenbits_texture.png",
           "sha256": "1e671e9b176b290a35ce8f5f22c773b3f5e9c7a9cf0e1991de51e44dd3a23e7c",
           "bytes": 15093,
           "git_blob": "82313b530486a944133d4aaacfeaf099f07218c3",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/82313b530486a944133d4aaacfeaf099f07218c3"
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/82313b530486a944133d4aaacfeaf099f07218c3"
         }
       ],
-      "geometry": "0bcd070a0fec3a24cc45d0b721ce433113f16c0cfd2b8f99a49bb67112396c5b",
-      "remote_original_files_verified": 3,
-      "license": "CC0-1.0"
-    },
-    {
-      "id": "V62-KAYKIT-HALLOWEEN-BONE-A",
-      "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-BONE-A/bone_A.gltf",
-      "original_sha256": "c6b8c11d07feb98d777d7327c7634f2b40c2d23e0d27018f2477f9d6eca02c00",
-      "files": [
-        {
-          "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-BONE-A/bone_A.gltf",
-          "sha256": "c6b8c11d07feb98d777d7327c7634f2b40c2d23e0d27018f2477f9d6eca02c00",
-          "bytes": 3059,
-          "git_blob": "3d4ddb16756b6068208999650a39fd540afa7583",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/3d4ddb16756b6068208999650a39fd540afa7583"
-        },
-        {
-          "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-BONE-A/bone_A.bin",
-          "sha256": "a39dcfc6f52655f8d93b8af90626e7a7aca0565584df2e35cef9ff305964523b",
-          "bytes": 7592,
-          "git_blob": "d2c7934af0a44491b1f9b48dc69bc5cd116566e7",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/d2c7934af0a44491b1f9b48dc69bc5cd116566e7"
-        },
-        {
-          "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-BONE-A/halloweenbits_texture.png",
-          "sha256": "1e671e9b176b290a35ce8f5f22c773b3f5e9c7a9cf0e1991de51e44dd3a23e7c",
-          "bytes": 15093,
-          "git_blob": "82313b530486a944133d4aaacfeaf099f07218c3",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/82313b530486a944133d4aaacfeaf099f07218c3"
-        }
-      ],
-      "geometry": "b20ce611c35200951d73ae53075ae754d33256af0d5127605806a8fd86db39e2",
-      "remote_original_files_verified": 3,
-      "license": "CC0-1.0"
-    },
-    {
-      "id": "V62-KAYKIT-HALLOWEEN-COFFIN",
-      "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-COFFIN/coffin.gltf",
-      "original_sha256": "cde76bb035c737376745b0285b2fdf8306c716bcd03945aff9cf9c85fa3713cb",
-      "files": [
-        {
-          "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-COFFIN/coffin.gltf",
-          "sha256": "cde76bb035c737376745b0285b2fdf8306c716bcd03945aff9cf9c85fa3713cb",
-          "bytes": 4828,
-          "git_blob": "74b92de704805235c33e1446db9cfefe760df371",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/74b92de704805235c33e1446db9cfefe760df371"
-        },
-        {
-          "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-COFFIN/coffin.bin",
-          "sha256": "e1ec36f8d362cb55423ec9b87397c67cbbe68e5ee71c3508e069b591cf9c27b8",
-          "bytes": 18088,
-          "git_blob": "4b9e4c07ed0bb6ddb660d06a072f0e57f1c7a2ae",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/4b9e4c07ed0bb6ddb660d06a072f0e57f1c7a2ae"
-        },
-        {
-          "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-COFFIN/halloweenbits_texture.png",
-          "sha256": "1e671e9b176b290a35ce8f5f22c773b3f5e9c7a9cf0e1991de51e44dd3a23e7c",
-          "bytes": 15093,
-          "git_blob": "82313b530486a944133d4aaacfeaf099f07218c3",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/82313b530486a944133d4aaacfeaf099f07218c3"
-        }
-      ],
-      "geometry": "e612e229b4208eb3cddbdaf1c465b43a6ffd53c85d6af71a9a7f698d9d26e5ed",
-      "remote_original_files_verified": 3,
-      "license": "CC0-1.0"
-    },
-    {
-      "id": "V62-KAYKIT-HALLOWEEN-GRAVEMARKER-A",
-      "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-GRAVEMARKER-A/gravemarker_A.gltf",
-      "original_sha256": "484a0a06f912d8d9b97e556decbb8fd557bcdcc867ec35ff392bff629b4fa25b",
-      "files": [
-        {
-          "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-GRAVEMARKER-A/gravemarker_A.gltf",
-          "sha256": "484a0a06f912d8d9b97e556decbb8fd557bcdcc867ec35ff392bff629b4fa25b",
-          "bytes": 3050,
-          "git_blob": "c517b7563b0a7e7aa6f25e45a8cf647a7511054b",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/c517b7563b0a7e7aa6f25e45a8cf647a7511054b"
-        },
-        {
-          "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-GRAVEMARKER-A/gravemarker_A.bin",
-          "sha256": "3eef9a77e7df1b3eec41220aa5cd8fb3e91003a2f0e55b77ee70e74afe2c38fb",
-          "bytes": 4016,
-          "git_blob": "c2520ff4fc8f97ac799f57eb0c0d54dd227ccd7f",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/c2520ff4fc8f97ac799f57eb0c0d54dd227ccd7f"
-        },
-        {
-          "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-GRAVEMARKER-A/halloweenbits_texture.png",
-          "sha256": "1e671e9b176b290a35ce8f5f22c773b3f5e9c7a9cf0e1991de51e44dd3a23e7c",
-          "bytes": 15093,
-          "git_blob": "82313b530486a944133d4aaacfeaf099f07218c3",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/82313b530486a944133d4aaacfeaf099f07218c3"
-        }
-      ],
-      "geometry": "8a3cbe2500c6af7b7bccf8e0258bab48956ac35530f7c4d343e3872494747d9c",
-      "remote_original_files_verified": 3,
-      "license": "CC0-1.0"
-    },
-    {
-      "id": "V62-KAYKIT-HALLOWEEN-GRAVESTONE",
-      "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-GRAVESTONE/gravestone.gltf",
-      "original_sha256": "9c82f5161bdd4f06391f174ef92b82b21f18a6e5a00d386b254ed3cd124f1c21",
-      "files": [
-        {
-          "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-GRAVESTONE/gravestone.gltf",
-          "sha256": "9c82f5161bdd4f06391f174ef92b82b21f18a6e5a00d386b254ed3cd124f1c21",
-          "bytes": 3066,
-          "git_blob": "7dd75f961293be878d6396873ece88801b8b5dd6",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/7dd75f961293be878d6396873ece88801b8b5dd6"
-        },
-        {
-          "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-GRAVESTONE/gravestone.bin",
-          "sha256": "364c48d60407096299870b727b45e2db3f71a8a36c8ce3933262da72b8a26844",
-          "bytes": 12316,
-          "git_blob": "f033d9beb2bd56a80474ce2fd1987d650633506e",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/f033d9beb2bd56a80474ce2fd1987d650633506e"
-        },
-        {
-          "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-GRAVESTONE/halloweenbits_texture.png",
-          "sha256": "1e671e9b176b290a35ce8f5f22c773b3f5e9c7a9cf0e1991de51e44dd3a23e7c",
-          "bytes": 15093,
-          "git_blob": "82313b530486a944133d4aaacfeaf099f07218c3",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/82313b530486a944133d4aaacfeaf099f07218c3"
-        }
-      ],
-      "geometry": "e5cb784e1e65d56297fba2e21d4f2b9440a2c34d4822862d5a953c583e7d0753",
-      "remote_original_files_verified": 3,
-      "license": "CC0-1.0"
-    },
-    {
-      "id": "V62-KAYKIT-HALLOWEEN-LANTERN-HANGING",
-      "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-LANTERN-HANGING/lantern_hanging.gltf",
-      "original_sha256": "b78ac136d5e7edc169247f42d3ddc87478bb9c511c80b6830a666fcfc745b054",
-      "files": [
-        {
-          "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-LANTERN-HANGING/lantern_hanging.gltf",
-          "sha256": "b78ac136d5e7edc169247f42d3ddc87478bb9c511c80b6830a666fcfc745b054",
-          "bytes": 3080,
-          "git_blob": "1d2c98e5d060740493d92000f7d4adabb5505971",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/1d2c98e5d060740493d92000f7d4adabb5505971"
-        },
-        {
-          "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-LANTERN-HANGING/lantern_hanging.bin",
-          "sha256": "70b22bad9a65b155b5f574ea523e63fa576b1946a4b77c6645e8023c82ac18db",
-          "bytes": 19472,
-          "git_blob": "07ceac5548aebbdf0cc2b6ece236da6e38eec45a",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/07ceac5548aebbdf0cc2b6ece236da6e38eec45a"
-        },
-        {
-          "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-LANTERN-HANGING/halloweenbits_texture.png",
-          "sha256": "1e671e9b176b290a35ce8f5f22c773b3f5e9c7a9cf0e1991de51e44dd3a23e7c",
-          "bytes": 15093,
-          "git_blob": "82313b530486a944133d4aaacfeaf099f07218c3",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/82313b530486a944133d4aaacfeaf099f07218c3"
-        }
-      ],
-      "geometry": "38cb508efdea03ae352ac5418d58cae1854d320b81de8e25b2573a1f689a5380",
-      "remote_original_files_verified": 3,
-      "license": "CC0-1.0"
-    },
-    {
-      "id": "V62-KAYKIT-HALLOWEEN-PLAQUE",
-      "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-PLAQUE/plaque.gltf",
-      "original_sha256": "02a11d33633f81b2104c5ef6832ed8a23eec538e13700d060550a3f474eae229",
-      "files": [
-        {
-          "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-PLAQUE/plaque.gltf",
-          "sha256": "02a11d33633f81b2104c5ef6832ed8a23eec538e13700d060550a3f474eae229",
-          "bytes": 2984,
-          "git_blob": "a11f6f8098d3c042553e0966b0848ec7534bf1ad",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/a11f6f8098d3c042553e0966b0848ec7534bf1ad"
-        },
-        {
-          "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-PLAQUE/plaque.bin",
-          "sha256": "9f1d79db02d7ff6d242fa42239d85bbfa31bc9af4635280172567bc5e4d1efe9",
-          "bytes": 5648,
-          "git_blob": "0160eb3fe804f2114ba1da9d52b3b247e509f125",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/0160eb3fe804f2114ba1da9d52b3b247e509f125"
-        },
-        {
-          "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-PLAQUE/halloweenbits_texture.png",
-          "sha256": "1e671e9b176b290a35ce8f5f22c773b3f5e9c7a9cf0e1991de51e44dd3a23e7c",
-          "bytes": 15093,
-          "git_blob": "82313b530486a944133d4aaacfeaf099f07218c3",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/82313b530486a944133d4aaacfeaf099f07218c3"
-        }
-      ],
-      "geometry": "e7e2391ed1e18eba1b5f641a74da6f34b92647fc96a3406071c7ed6525777402",
-      "remote_original_files_verified": 3,
-      "license": "CC0-1.0"
-    },
-    {
-      "id": "V62-KAYKIT-HALLOWEEN-PUMPKIN-ORANGE",
-      "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-PUMPKIN-ORANGE/pumpkin_orange.gltf",
-      "original_sha256": "24dfa16da34b7a1b742a016f2005f480cae04aea2f9ede421b7f700282b19934",
-      "files": [
-        {
-          "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-PUMPKIN-ORANGE/pumpkin_orange.gltf",
-          "sha256": "24dfa16da34b7a1b742a016f2005f480cae04aea2f9ede421b7f700282b19934",
-          "bytes": 3072,
-          "git_blob": "47cf5c0326faf3ceda2dd978d3c75573f092b22a",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/47cf5c0326faf3ceda2dd978d3c75573f092b22a"
-        },
-        {
-          "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-PUMPKIN-ORANGE/pumpkin_orange.bin",
-          "sha256": "1fef3bb917a745dd76b89550b7a3003ea6f902a8dd1d0ebeace8817a77f0cf69",
-          "bytes": 8620,
-          "git_blob": "ead8675d5ecabb551c06959cb054ff9692601089",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/ead8675d5ecabb551c06959cb054ff9692601089"
-        },
-        {
-          "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-PUMPKIN-ORANGE/halloweenbits_texture.png",
-          "sha256": "1e671e9b176b290a35ce8f5f22c773b3f5e9c7a9cf0e1991de51e44dd3a23e7c",
-          "bytes": 15093,
-          "git_blob": "82313b530486a944133d4aaacfeaf099f07218c3",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/82313b530486a944133d4aaacfeaf099f07218c3"
-        }
-      ],
-      "geometry": "e68afeafd654aa510a95069f1ca0f1f8794ecb7411c7c3f06b5f10940874b327",
-      "remote_original_files_verified": 3,
-      "license": "CC0-1.0"
-    },
-    {
-      "id": "V62-KAYKIT-HALLOWEEN-PUMPKIN-ORANGE-JACKOLANTERN",
-      "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-PUMPKIN-ORANGE-JACKOLANTERN/pumpkin_orange_jackolantern.gltf",
-      "original_sha256": "c4e5b93034bef551664517da7ac0c86b2d315e833ef54444e3ad50f21f6501ec",
-      "files": [
-        {
-          "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-PUMPKIN-ORANGE-JACKOLANTERN/pumpkin_orange_jackolantern.gltf",
-          "sha256": "c4e5b93034bef551664517da7ac0c86b2d315e833ef54444e3ad50f21f6501ec",
-          "bytes": 3089,
-          "git_blob": "af4059a5557a367bc810dd31466883e30cc7a79b",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/af4059a5557a367bc810dd31466883e30cc7a79b"
-        },
-        {
-          "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-PUMPKIN-ORANGE-JACKOLANTERN/pumpkin_orange_jackolantern.bin",
-          "sha256": "9e9cd94a6a979604193f6f06de353548f20b875700637f7b375a1c63053e78a6",
-          "bytes": 13348,
-          "git_blob": "1c32262ea7e928884c420437f4ae52b0402d26c2",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/1c32262ea7e928884c420437f4ae52b0402d26c2"
-        },
-        {
-          "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-PUMPKIN-ORANGE-JACKOLANTERN/halloweenbits_texture.png",
-          "sha256": "1e671e9b176b290a35ce8f5f22c773b3f5e9c7a9cf0e1991de51e44dd3a23e7c",
-          "bytes": 15093,
-          "git_blob": "82313b530486a944133d4aaacfeaf099f07218c3",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/82313b530486a944133d4aaacfeaf099f07218c3"
-        }
-      ],
-      "geometry": "c4bc041121142b1b86dd685bc9c209af55725bbdd5be873fca7d5d72382dd96b",
-      "remote_original_files_verified": 3,
-      "license": "CC0-1.0"
-    },
-    {
-      "id": "V62-KAYKIT-HALLOWEEN-RIBCAGE",
-      "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-RIBCAGE/ribcage.gltf",
-      "original_sha256": "ff40320e576fe686a815c43aea656fcd9202a6a944d047182c821300a0aaec6e",
-      "files": [
-        {
-          "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-RIBCAGE/ribcage.gltf",
-          "sha256": "ff40320e576fe686a815c43aea656fcd9202a6a944d047182c821300a0aaec6e",
-          "bytes": 3071,
-          "git_blob": "8c737852082a2213a44e0bf4404ae343dea82f9a",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/8c737852082a2213a44e0bf4404ae343dea82f9a"
-        },
-        {
-          "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-RIBCAGE/ribcage.bin",
-          "sha256": "71f60385c15b987d2549cc44d0e5ec4b44b41987c0803c05b612d818062f9ea9",
-          "bytes": 52272,
-          "git_blob": "754ae4f0eed54f41c6a9dcaf41e152d2e56dd43f",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/754ae4f0eed54f41c6a9dcaf41e152d2e56dd43f"
-        },
-        {
-          "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-RIBCAGE/halloweenbits_texture.png",
-          "sha256": "1e671e9b176b290a35ce8f5f22c773b3f5e9c7a9cf0e1991de51e44dd3a23e7c",
-          "bytes": 15093,
-          "git_blob": "82313b530486a944133d4aaacfeaf099f07218c3",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/82313b530486a944133d4aaacfeaf099f07218c3"
-        }
-      ],
-      "geometry": "26fcaefc2eaa77d109e44a39710874c18cfafe599d26bb9bef3d96c1b617969b",
-      "remote_original_files_verified": 3,
-      "license": "CC0-1.0"
-    },
-    {
-      "id": "V62-KAYKIT-HALLOWEEN-SKULL",
-      "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-SKULL/skull.gltf",
-      "original_sha256": "d8660d809db38d5b8279e01b1014eb58a2302e3d18316dd4ce784eb7431ef36e",
-      "files": [
-        {
-          "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-SKULL/skull.gltf",
-          "sha256": "d8660d809db38d5b8279e01b1014eb58a2302e3d18316dd4ce784eb7431ef36e",
-          "bytes": 3058,
-          "git_blob": "c045e51034bf3d51fe2021fe6c5be7eeed917a3d",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/c045e51034bf3d51fe2021fe6c5be7eeed917a3d"
-        },
-        {
-          "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-SKULL/skull.bin",
-          "sha256": "8ae758022680edf252cb6c17a51baabd0ce1be355676dfe79a57e7374482cc9c",
-          "bytes": 12560,
-          "git_blob": "a3f407457824ef45909e66717a0d90815e6adf04",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/a3f407457824ef45909e66717a0d90815e6adf04"
-        },
-        {
-          "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-SKULL/halloweenbits_texture.png",
-          "sha256": "1e671e9b176b290a35ce8f5f22c773b3f5e9c7a9cf0e1991de51e44dd3a23e7c",
-          "bytes": 15093,
-          "git_blob": "82313b530486a944133d4aaacfeaf099f07218c3",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/82313b530486a944133d4aaacfeaf099f07218c3"
-        }
-      ],
-      "geometry": "2bb65127d6495d88a10adc1b8ececafdf4942f5bee54f72e70febfc2124597da",
+      "geometry": "609aa93d2713c8eb2eb2ee7bcca2623f1d8fa6d1ffe73192792d52fd9d42d4ba",
       "remote_original_files_verified": 3,
       "license": "CC0-1.0"
     }
@@ -891,668 +705,389 @@
     "PARTIAL": 2,
     "FAIL": 3
   },
-  "license_record_coverage": 3286,
+  "license_record_coverage": 3291,
   "license_record_coverage_percent": 100,
-  "commercial_clearance_count": 384,
-  "source_grants_matched": 3136,
+  "commercial_clearance_count": 389,
+  "source_grants_matched": 3141,
   "license_audit_pending": 2902,
   "remaining_source_grants": 150,
-  "dependency_checks_verified": 1722,
-  "source_checkpoint": "46bbf36dec01aeb407438e5621cb110f15624a49",
-  "new_verified_assets": 11,
-  "category_commit": "b89640ff1e070f4c9e82c84934b8a98d167a44ef",
-  "category_head": "b89640ff1e070f4c9e82c84934b8a98d167a44ef",
+  "dependency_checks_verified": 1727,
+  "source_checkpoint": "fb203926979fafaaf7549fcc3737aef3adde34eb",
+  "new_verified_assets": 5,
+  "category_commit": "1e8a61a5886e50944155bb47a7cea0e07f817ef9",
+  "category_head": "1e8a61a5886e50944155bb47a7cea0e07f817ef9",
   "supplemental_source_matches_reconciled": 32,
   "prior_canonical_records_preserved_with_evidence_updates": 32,
-  "existing_verified_assets": 3286,
-  "metadata_records": 3286,
-  "enriched_metadata_records": 3286,
+  "existing_verified_assets": 3291,
+  "metadata_records": 3291,
+  "enriched_metadata_records": 3291,
   "metadata_record_coverage_percent": 100,
-  "records_with_unknown_pending_fields": 3286,
-  "prior_measurement_coverage": 3286,
-  "license_registry_consistency_coverage": 3286,
-  "search_index_coverage": 3286,
-  "retrieval_index_coverage": 3286,
+  "records_with_unknown_pending_fields": 3291,
+  "prior_measurement_coverage": 3291,
+  "license_registry_consistency_coverage": 3291,
+  "search_index_coverage": 3291,
+  "retrieval_index_coverage": 3291,
   "category_coverage": {
     "vehicles machinery": 728,
     "objects": 1266,
     "animals": 127,
     "birds aquatic": 136,
-    "architecture": 488,
+    "architecture": 493,
     "modern humans": 83,
     "environments": 337,
     "clothing": 82,
     "materials": 7,
     "historical humans": 32
   },
-  "completed_metadata_batches": 37,
+  "completed_metadata_batches": 38,
   "reconciled_existing_registrations": 148,
-  "new_original_byte_readbacks": 11,
-  "new_remote_tree_matches": 11,
-  "previous_metadata_commit": "46bbf36dec01aeb407438e5621cb110f15624a49",
+  "new_original_byte_readbacks": 5,
+  "new_remote_tree_matches": 5,
+  "previous_metadata_commit": "fb203926979fafaaf7549fcc3737aef3adde34eb",
   "additional_expenditure_INR": 0,
   "historical_prior_new_originals_remote_checks": [
     {
-      "id": "V61-KAYKIT-FURNITURE-ARMCHAIR",
-      "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-ARMCHAIR/armchair.gltf",
-      "original_sha256": "5236bd9c4945fb60d5ac4d4b064c0c0c74bcded1c280b474d3899a1d84d68b25",
+      "id": "V62-KAYKIT-HALLOWEEN-BENCH",
+      "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-BENCH/bench.gltf",
+      "original_sha256": "3d01b23bf2cb341b16304c4264053248863af9df4d94c72e09793621dea79a06",
       "files": [
         {
-          "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-ARMCHAIR/armchair.gltf",
-          "sha256": "5236bd9c4945fb60d5ac4d4b064c0c0c74bcded1c280b474d3899a1d84d68b25",
-          "bytes": 3019,
-          "git_blob": "9688c7722a9650fefebb922620f9d5880fdafeee",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/9688c7722a9650fefebb922620f9d5880fdafeee"
+          "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-BENCH/bench.gltf",
+          "sha256": "3d01b23bf2cb341b16304c4264053248863af9df4d94c72e09793621dea79a06",
+          "bytes": 3035,
+          "git_blob": "ddb2c41c4ec5fa272621618d371829c9aef19908",
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/ddb2c41c4ec5fa272621618d371829c9aef19908"
         },
         {
-          "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-ARMCHAIR/armchair.bin",
-          "sha256": "7e8762add696dc52fe545c3f25d6d25331e70f2fafbdf9ea79de75a75effec2b",
-          "bytes": 17312,
-          "git_blob": "162d03fbf28131b27dd005715006135fe13c9683",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/162d03fbf28131b27dd005715006135fe13c9683"
+          "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-BENCH/bench.bin",
+          "sha256": "9176f239a3783d116b6cc5f68f4000a17c891d0f944841ccf06c6f9dbc1e734e",
+          "bytes": 10888,
+          "git_blob": "21117bfbfb2be0393dc0ecca5ec410fb72db6fc5",
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/21117bfbfb2be0393dc0ecca5ec410fb72db6fc5"
         },
         {
-          "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-ARMCHAIR/furniturebits_texture.png",
-          "sha256": "de62db37a80d1801c3d9eb674890ae04b04469e0c149481a51fa250562c628dc",
-          "bytes": 15605,
-          "git_blob": "2ede163e2773ee5cbb1d0cf0d824b427093c2454",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/2ede163e2773ee5cbb1d0cf0d824b427093c2454"
+          "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-BENCH/halloweenbits_texture.png",
+          "sha256": "1e671e9b176b290a35ce8f5f22c773b3f5e9c7a9cf0e1991de51e44dd3a23e7c",
+          "bytes": 15093,
+          "git_blob": "82313b530486a944133d4aaacfeaf099f07218c3",
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/82313b530486a944133d4aaacfeaf099f07218c3"
         }
       ],
-      "geometry": "c7bcfddaefb415dde61fba6b50b1233ac68f946ee449c32330d1b7f8fd47c653",
+      "geometry": "0bcd070a0fec3a24cc45d0b721ce433113f16c0cfd2b8f99a49bb67112396c5b",
       "remote_original_files_verified": 3,
       "license": "CC0-1.0"
     },
     {
-      "id": "V61-KAYKIT-FURNITURE-BED-DOUBLE-A",
-      "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-BED-DOUBLE-A/bed_double_A.gltf",
-      "original_sha256": "55451127bbeb9734bb88c1a761a6246eaaf89ac33eee2f703d78053719e5c4e5",
+      "id": "V62-KAYKIT-HALLOWEEN-BONE-A",
+      "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-BONE-A/bone_A.gltf",
+      "original_sha256": "c6b8c11d07feb98d777d7327c7634f2b40c2d23e0d27018f2477f9d6eca02c00",
       "files": [
         {
-          "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-BED-DOUBLE-A/bed_double_A.gltf",
-          "sha256": "55451127bbeb9734bb88c1a761a6246eaaf89ac33eee2f703d78053719e5c4e5",
-          "bytes": 3011,
-          "git_blob": "2e968e0357ebda1d527d99301e2e4c42b41a26ca",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/2e968e0357ebda1d527d99301e2e4c42b41a26ca"
+          "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-BONE-A/bone_A.gltf",
+          "sha256": "c6b8c11d07feb98d777d7327c7634f2b40c2d23e0d27018f2477f9d6eca02c00",
+          "bytes": 3059,
+          "git_blob": "3d4ddb16756b6068208999650a39fd540afa7583",
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/3d4ddb16756b6068208999650a39fd540afa7583"
         },
         {
-          "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-BED-DOUBLE-A/bed_double_A.bin",
-          "sha256": "0eb1bc50981bdb0c0ff95b30b6783dc5d40fd61497a4a21165d366e301c6e53c",
-          "bytes": 24648,
-          "git_blob": "1864b82b06ab43e92ef222139464018ddfcacb59",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/1864b82b06ab43e92ef222139464018ddfcacb59"
+          "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-BONE-A/bone_A.bin",
+          "sha256": "a39dcfc6f52655f8d93b8af90626e7a7aca0565584df2e35cef9ff305964523b",
+          "bytes": 7592,
+          "git_blob": "d2c7934af0a44491b1f9b48dc69bc5cd116566e7",
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/d2c7934af0a44491b1f9b48dc69bc5cd116566e7"
         },
         {
-          "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-BED-DOUBLE-A/furniturebits_texture.png",
-          "sha256": "de62db37a80d1801c3d9eb674890ae04b04469e0c149481a51fa250562c628dc",
-          "bytes": 15605,
-          "git_blob": "2ede163e2773ee5cbb1d0cf0d824b427093c2454",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/2ede163e2773ee5cbb1d0cf0d824b427093c2454"
+          "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-BONE-A/halloweenbits_texture.png",
+          "sha256": "1e671e9b176b290a35ce8f5f22c773b3f5e9c7a9cf0e1991de51e44dd3a23e7c",
+          "bytes": 15093,
+          "git_blob": "82313b530486a944133d4aaacfeaf099f07218c3",
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/82313b530486a944133d4aaacfeaf099f07218c3"
         }
       ],
-      "geometry": "8bb3725a46ada13d1fc36750b6dd2e9178010f8e45965ff0c9283588f7681a17",
+      "geometry": "b20ce611c35200951d73ae53075ae754d33256af0d5127605806a8fd86db39e2",
       "remote_original_files_verified": 3,
       "license": "CC0-1.0"
     },
     {
-      "id": "V61-KAYKIT-FURNITURE-BED-SINGLE-A",
-      "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-BED-SINGLE-A/bed_single_A.gltf",
-      "original_sha256": "7b2852bb66bf82cad3e0d03a499b1480879790fa66b645347e3e73761c4fe3f5",
+      "id": "V62-KAYKIT-HALLOWEEN-COFFIN",
+      "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-COFFIN/coffin.gltf",
+      "original_sha256": "cde76bb035c737376745b0285b2fdf8306c716bcd03945aff9cf9c85fa3713cb",
       "files": [
         {
-          "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-BED-SINGLE-A/bed_single_A.gltf",
-          "sha256": "7b2852bb66bf82cad3e0d03a499b1480879790fa66b645347e3e73761c4fe3f5",
-          "bytes": 3009,
-          "git_blob": "4f7db3128a0d5da65133dc3707fc7c8738cb41cb",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/4f7db3128a0d5da65133dc3707fc7c8738cb41cb"
+          "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-COFFIN/coffin.gltf",
+          "sha256": "cde76bb035c737376745b0285b2fdf8306c716bcd03945aff9cf9c85fa3713cb",
+          "bytes": 4828,
+          "git_blob": "74b92de704805235c33e1446db9cfefe760df371",
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/74b92de704805235c33e1446db9cfefe760df371"
         },
         {
-          "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-BED-SINGLE-A/bed_single_A.bin",
-          "sha256": "fc7631db4540d31cbe76dac3c672bc8836ee302796d14bba428bda84b9237f5b",
-          "bytes": 22044,
-          "git_blob": "018d6112b64aecc903cb401f5ffafbe32eacb848",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/018d6112b64aecc903cb401f5ffafbe32eacb848"
+          "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-COFFIN/coffin.bin",
+          "sha256": "e1ec36f8d362cb55423ec9b87397c67cbbe68e5ee71c3508e069b591cf9c27b8",
+          "bytes": 18088,
+          "git_blob": "4b9e4c07ed0bb6ddb660d06a072f0e57f1c7a2ae",
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/4b9e4c07ed0bb6ddb660d06a072f0e57f1c7a2ae"
         },
         {
-          "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-BED-SINGLE-A/furniturebits_texture.png",
-          "sha256": "de62db37a80d1801c3d9eb674890ae04b04469e0c149481a51fa250562c628dc",
-          "bytes": 15605,
-          "git_blob": "2ede163e2773ee5cbb1d0cf0d824b427093c2454",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/2ede163e2773ee5cbb1d0cf0d824b427093c2454"
+          "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-COFFIN/halloweenbits_texture.png",
+          "sha256": "1e671e9b176b290a35ce8f5f22c773b3f5e9c7a9cf0e1991de51e44dd3a23e7c",
+          "bytes": 15093,
+          "git_blob": "82313b530486a944133d4aaacfeaf099f07218c3",
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/82313b530486a944133d4aaacfeaf099f07218c3"
         }
       ],
-      "geometry": "371c39d2fc7c78418f515095c005806a55147f197092f82e24b2b3bf4999e7d9",
+      "geometry": "e612e229b4208eb3cddbdaf1c465b43a6ffd53c85d6af71a9a7f698d9d26e5ed",
       "remote_original_files_verified": 3,
       "license": "CC0-1.0"
     },
     {
-      "id": "V61-KAYKIT-FURNITURE-BOOK-SINGLE",
-      "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-BOOK-SINGLE/book_single.gltf",
-      "original_sha256": "7b86695b060681fc6de8ac70fc1f24b870edcaf84bfe4ed98b7e706ae594d464",
+      "id": "V62-KAYKIT-HALLOWEEN-GRAVEMARKER-A",
+      "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-GRAVEMARKER-A/gravemarker_A.gltf",
+      "original_sha256": "484a0a06f912d8d9b97e556decbb8fd557bcdcc867ec35ff392bff629b4fa25b",
       "files": [
         {
-          "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-BOOK-SINGLE/book_single.gltf",
-          "sha256": "7b86695b060681fc6de8ac70fc1f24b870edcaf84bfe4ed98b7e706ae594d464",
-          "bytes": 3056,
-          "git_blob": "43e3c35b272527d91db509c56f27a13b3c059aff",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/43e3c35b272527d91db509c56f27a13b3c059aff"
-        },
-        {
-          "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-BOOK-SINGLE/book_single.bin",
-          "sha256": "0aa0921f471184039e85488a80041a0b4aee6f68589ad53077eea03f4659d66c",
-          "bytes": 3992,
-          "git_blob": "61749f6e7200c47baff300e3e5b4ae0531817a8e",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/61749f6e7200c47baff300e3e5b4ae0531817a8e"
-        },
-        {
-          "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-BOOK-SINGLE/furniturebits_texture.png",
-          "sha256": "de62db37a80d1801c3d9eb674890ae04b04469e0c149481a51fa250562c628dc",
-          "bytes": 15605,
-          "git_blob": "2ede163e2773ee5cbb1d0cf0d824b427093c2454",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/2ede163e2773ee5cbb1d0cf0d824b427093c2454"
-        }
-      ],
-      "geometry": "e26138d82468c54474095ad0ff070432a6a87d92668fbb59a17c4f1a31846b1c",
-      "remote_original_files_verified": 3,
-      "license": "CC0-1.0"
-    },
-    {
-      "id": "V61-KAYKIT-FURNITURE-CABINET-MEDIUM",
-      "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-CABINET-MEDIUM/cabinet_medium.gltf",
-      "original_sha256": "139419c479c6f8b38ac24e12ce85bf81a199e05067a544db879f7e403446c9dc",
-      "files": [
-        {
-          "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-CABINET-MEDIUM/cabinet_medium.gltf",
-          "sha256": "139419c479c6f8b38ac24e12ce85bf81a199e05067a544db879f7e403446c9dc",
-          "bytes": 3000,
-          "git_blob": "e7933c7ea8f0474b5a75eab6a68b8a9f83422312",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/e7933c7ea8f0474b5a75eab6a68b8a9f83422312"
-        },
-        {
-          "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-CABINET-MEDIUM/cabinet_medium.bin",
-          "sha256": "3fc4bff757a36226ecb9504dd6e9d031a5a6c957cb9cc2bb636f12ab49e877e6",
-          "bytes": 23304,
-          "git_blob": "e6c4ce1e6a9d2037def613fb8b03bf079509f52f",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/e6c4ce1e6a9d2037def613fb8b03bf079509f52f"
-        },
-        {
-          "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-CABINET-MEDIUM/furniturebits_texture.png",
-          "sha256": "de62db37a80d1801c3d9eb674890ae04b04469e0c149481a51fa250562c628dc",
-          "bytes": 15605,
-          "git_blob": "2ede163e2773ee5cbb1d0cf0d824b427093c2454",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/2ede163e2773ee5cbb1d0cf0d824b427093c2454"
-        }
-      ],
-      "geometry": "9884e2950afeaf2fb40f474504827e6633cf12084f4bc1dced8a9bea1c36a48b",
-      "remote_original_files_verified": 3,
-      "license": "CC0-1.0"
-    },
-    {
-      "id": "V61-KAYKIT-FURNITURE-CABINET-SMALL",
-      "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-CABINET-SMALL/cabinet_small.gltf",
-      "original_sha256": "06ce4ee6232ee68e791927e838bb8e77c11391b7de9ba3141374626a910772e5",
-      "files": [
-        {
-          "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-CABINET-SMALL/cabinet_small.gltf",
-          "sha256": "06ce4ee6232ee68e791927e838bb8e77c11391b7de9ba3141374626a910772e5",
-          "bytes": 3001,
-          "git_blob": "a7e13c37e23e71a71bbaeb4bac5be6bfbfa20551",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/a7e13c37e23e71a71bbaeb4bac5be6bfbfa20551"
-        },
-        {
-          "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-CABINET-SMALL/cabinet_small.bin",
-          "sha256": "b29dfd659c0b0f7b5a97377e42b52ebcd8245780bcbf024b383f45ec0e59641d",
-          "bytes": 19468,
-          "git_blob": "fdbd0fa7552ce2e79ef42203bc4bd5af8c059454",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/fdbd0fa7552ce2e79ef42203bc4bd5af8c059454"
-        },
-        {
-          "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-CABINET-SMALL/furniturebits_texture.png",
-          "sha256": "de62db37a80d1801c3d9eb674890ae04b04469e0c149481a51fa250562c628dc",
-          "bytes": 15605,
-          "git_blob": "2ede163e2773ee5cbb1d0cf0d824b427093c2454",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/2ede163e2773ee5cbb1d0cf0d824b427093c2454"
-        }
-      ],
-      "geometry": "4dc18b455f0200bb58dc29c720468ec77b6268ce1d8140e0650de209d36d63a1",
-      "remote_original_files_verified": 3,
-      "license": "CC0-1.0"
-    },
-    {
-      "id": "V61-KAYKIT-FURNITURE-CACTUS-MEDIUM-A",
-      "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-CACTUS-MEDIUM-A/cactus_medium_A.gltf",
-      "original_sha256": "902c48a87bf8e48a2d72055485eaaeae3aefd91224e5af914aeb42fca99759a8",
-      "files": [
-        {
-          "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-CACTUS-MEDIUM-A/cactus_medium_A.gltf",
-          "sha256": "902c48a87bf8e48a2d72055485eaaeae3aefd91224e5af914aeb42fca99759a8",
-          "bytes": 3072,
-          "git_blob": "1ff6f91bd1f7d511ed90068523e4c26b00b68b7d",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/1ff6f91bd1f7d511ed90068523e4c26b00b68b7d"
-        },
-        {
-          "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-CACTUS-MEDIUM-A/cactus_medium_A.bin",
-          "sha256": "be9378a1328b82751ac651de9387d7b20db4ffbb5e1c087b0e634a00ebf7cc0f",
-          "bytes": 17536,
-          "git_blob": "d5ab0badb6e543a7b76eba4b4bac983d1c576b6d",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/d5ab0badb6e543a7b76eba4b4bac983d1c576b6d"
-        },
-        {
-          "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-CACTUS-MEDIUM-A/furniturebits_texture.png",
-          "sha256": "de62db37a80d1801c3d9eb674890ae04b04469e0c149481a51fa250562c628dc",
-          "bytes": 15605,
-          "git_blob": "2ede163e2773ee5cbb1d0cf0d824b427093c2454",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/2ede163e2773ee5cbb1d0cf0d824b427093c2454"
-        }
-      ],
-      "geometry": "7aae8bb33538ca6d6f1b97e7e24fec83b73d289e3389c17a49ce5dd5cff13930",
-      "remote_original_files_verified": 3,
-      "license": "CC0-1.0"
-    },
-    {
-      "id": "V61-KAYKIT-FURNITURE-CHAIR-A",
-      "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-CHAIR-A/chair_A.gltf",
-      "original_sha256": "fdc71044f23c89c5cff9093cff18bac295c9b750e73daf3cbd8ee6ca9e930dbb",
-      "files": [
-        {
-          "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-CHAIR-A/chair_A.gltf",
-          "sha256": "fdc71044f23c89c5cff9093cff18bac295c9b750e73daf3cbd8ee6ca9e930dbb",
-          "bytes": 3022,
-          "git_blob": "0abce79347d23989cb358b8e11386d72a871935c",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/0abce79347d23989cb358b8e11386d72a871935c"
-        },
-        {
-          "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-CHAIR-A/chair_A.bin",
-          "sha256": "8db53212634ccc983dc0e9940f2809b3951abe91d0cc8ad040cf74d7100f19a8",
-          "bytes": 16504,
-          "git_blob": "4d20cf35d0ddf7d11bc93f2b7f38f21b8f014007",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/4d20cf35d0ddf7d11bc93f2b7f38f21b8f014007"
-        },
-        {
-          "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-CHAIR-A/furniturebits_texture.png",
-          "sha256": "de62db37a80d1801c3d9eb674890ae04b04469e0c149481a51fa250562c628dc",
-          "bytes": 15605,
-          "git_blob": "2ede163e2773ee5cbb1d0cf0d824b427093c2454",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/2ede163e2773ee5cbb1d0cf0d824b427093c2454"
-        }
-      ],
-      "geometry": "b1411f433e462514e4faa8c5e98ba22c1d62d9032be56eb8e052d568df788462",
-      "remote_original_files_verified": 3,
-      "license": "CC0-1.0"
-    },
-    {
-      "id": "V61-KAYKIT-FURNITURE-CHAIR-B",
-      "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-CHAIR-B/chair_B.gltf",
-      "original_sha256": "e9cb04ebee4a60a22a26449b46c22efd3c7a022a3bab937ac813ed30f4392855",
-      "files": [
-        {
-          "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-CHAIR-B/chair_B.gltf",
-          "sha256": "e9cb04ebee4a60a22a26449b46c22efd3c7a022a3bab937ac813ed30f4392855",
-          "bytes": 3049,
-          "git_blob": "bff882919a9f742160b5015e03f56aa2c71c6854",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/bff882919a9f742160b5015e03f56aa2c71c6854"
-        },
-        {
-          "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-CHAIR-B/chair_B.bin",
-          "sha256": "1862f8c8392a67e39219e480ba2aafd19e67bbbfe7c6d3b459f082dea041a1fa",
-          "bytes": 18240,
-          "git_blob": "455dae5874fc23f3afe2fc564478f2bd8c602cba",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/455dae5874fc23f3afe2fc564478f2bd8c602cba"
-        },
-        {
-          "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-CHAIR-B/furniturebits_texture.png",
-          "sha256": "de62db37a80d1801c3d9eb674890ae04b04469e0c149481a51fa250562c628dc",
-          "bytes": 15605,
-          "git_blob": "2ede163e2773ee5cbb1d0cf0d824b427093c2454",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/2ede163e2773ee5cbb1d0cf0d824b427093c2454"
-        }
-      ],
-      "geometry": "4849ce45e130fe7aaf983628875cf8e78bacdea1ccc5e65768bcca65be88fc2d",
-      "remote_original_files_verified": 3,
-      "license": "CC0-1.0"
-    },
-    {
-      "id": "V61-KAYKIT-FURNITURE-CHAIR-C",
-      "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-CHAIR-C/chair_C.gltf",
-      "original_sha256": "fc042915c24c52f96f0571db348a2de275b15c0065c3e561fce37d4dbc81568a",
-      "files": [
-        {
-          "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-CHAIR-C/chair_C.gltf",
-          "sha256": "fc042915c24c52f96f0571db348a2de275b15c0065c3e561fce37d4dbc81568a",
-          "bytes": 3036,
-          "git_blob": "67dbb3c1d32972859aa5525d27b8d47198729781",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/67dbb3c1d32972859aa5525d27b8d47198729781"
-        },
-        {
-          "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-CHAIR-C/chair_C.bin",
-          "sha256": "dbcd655953927997f2a4f61676692d053f4eb261b364fe5441276aa4614cfc9d",
-          "bytes": 12608,
-          "git_blob": "dfdbaff298fa432c76858fc1650907f1d797cd1f",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/dfdbaff298fa432c76858fc1650907f1d797cd1f"
-        },
-        {
-          "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-CHAIR-C/furniturebits_texture.png",
-          "sha256": "de62db37a80d1801c3d9eb674890ae04b04469e0c149481a51fa250562c628dc",
-          "bytes": 15605,
-          "git_blob": "2ede163e2773ee5cbb1d0cf0d824b427093c2454",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/2ede163e2773ee5cbb1d0cf0d824b427093c2454"
-        }
-      ],
-      "geometry": "b3d64a3c98e9433f6a0bab7447b3807ec07d34cb727f6bb1af802326dff731b5",
-      "remote_original_files_verified": 3,
-      "license": "CC0-1.0"
-    },
-    {
-      "id": "V61-KAYKIT-FURNITURE-COUCH",
-      "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-COUCH/couch.gltf",
-      "original_sha256": "1a5b74b3a3368870783743c5ce7baa61f45f71131dca66af80b35fd4ac63c222",
-      "files": [
-        {
-          "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-COUCH/couch.gltf",
-          "sha256": "1a5b74b3a3368870783743c5ce7baa61f45f71131dca66af80b35fd4ac63c222",
-          "bytes": 3014,
-          "git_blob": "2967f09b107236305896af7a4ebd4a078c3a31d1",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/2967f09b107236305896af7a4ebd4a078c3a31d1"
-        },
-        {
-          "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-COUCH/couch.bin",
-          "sha256": "00f6c9892aa87e2894e049ba47d697307c158c5096eb41bdd44474d5e7ecf5e0",
-          "bytes": 21416,
-          "git_blob": "52db93595621209ee33d13660b8749fcc7acb231",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/52db93595621209ee33d13660b8749fcc7acb231"
-        },
-        {
-          "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-COUCH/furniturebits_texture.png",
-          "sha256": "de62db37a80d1801c3d9eb674890ae04b04469e0c149481a51fa250562c628dc",
-          "bytes": 15605,
-          "git_blob": "2ede163e2773ee5cbb1d0cf0d824b427093c2454",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/2ede163e2773ee5cbb1d0cf0d824b427093c2454"
-        }
-      ],
-      "geometry": "43c20d8a6e8a4d5067925fff22c715363e9f36f16757531aa18a1319a2e67606",
-      "remote_original_files_verified": 3,
-      "license": "CC0-1.0"
-    },
-    {
-      "id": "V61-KAYKIT-FURNITURE-LAMP-STANDING",
-      "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-LAMP-STANDING/lamp_standing.gltf",
-      "original_sha256": "ff42a083e688c94948493c441d4db51c7e0736336525b3eed4f4da75825b88b7",
-      "files": [
-        {
-          "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-LAMP-STANDING/lamp_standing.gltf",
-          "sha256": "ff42a083e688c94948493c441d4db51c7e0736336525b3eed4f4da75825b88b7",
-          "bytes": 3034,
-          "git_blob": "5261373088eef01b9bff3cdeaabbedcbf6b01389",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/5261373088eef01b9bff3cdeaabbedcbf6b01389"
-        },
-        {
-          "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-LAMP-STANDING/lamp_standing.bin",
-          "sha256": "ee58a9e2776406071c8ac60714f1b4dd7ad83a11848ee24aec77b297c9d535d9",
-          "bytes": 11648,
-          "git_blob": "58a68e84f74e3b768416e99ea9cc393d79d5a1eb",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/58a68e84f74e3b768416e99ea9cc393d79d5a1eb"
-        },
-        {
-          "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-LAMP-STANDING/furniturebits_texture.png",
-          "sha256": "de62db37a80d1801c3d9eb674890ae04b04469e0c149481a51fa250562c628dc",
-          "bytes": 15605,
-          "git_blob": "2ede163e2773ee5cbb1d0cf0d824b427093c2454",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/2ede163e2773ee5cbb1d0cf0d824b427093c2454"
-        }
-      ],
-      "geometry": "823fc6af22b16adec3acfa59d1b53eb62abb357ee238c0f9246c099bba9ffe31",
-      "remote_original_files_verified": 3,
-      "license": "CC0-1.0"
-    },
-    {
-      "id": "V61-KAYKIT-FURNITURE-LAMP-TABLE",
-      "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-LAMP-TABLE/lamp_table.gltf",
-      "original_sha256": "7cc2e9f24145551bfc919247e74a414bbd40bc2fde1fb9a1ac33e16cb9d0497b",
-      "files": [
-        {
-          "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-LAMP-TABLE/lamp_table.gltf",
-          "sha256": "7cc2e9f24145551bfc919247e74a414bbd40bc2fde1fb9a1ac33e16cb9d0497b",
-          "bytes": 3029,
-          "git_blob": "704f7442932f3b2e2ea726214d2277c4716d07d0",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/704f7442932f3b2e2ea726214d2277c4716d07d0"
-        },
-        {
-          "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-LAMP-TABLE/lamp_table.bin",
-          "sha256": "c3d4cc2fea09cfb3037b9ece861abf6126cae3226858f18de37bd8cf87a06145",
-          "bytes": 12816,
-          "git_blob": "34bf0d250b4451fd0983bffdb5a8146a50843564",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/34bf0d250b4451fd0983bffdb5a8146a50843564"
-        },
-        {
-          "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-LAMP-TABLE/furniturebits_texture.png",
-          "sha256": "de62db37a80d1801c3d9eb674890ae04b04469e0c149481a51fa250562c628dc",
-          "bytes": 15605,
-          "git_blob": "2ede163e2773ee5cbb1d0cf0d824b427093c2454",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/2ede163e2773ee5cbb1d0cf0d824b427093c2454"
-        }
-      ],
-      "geometry": "9acc2c2865eb4bc1731a93e9dedb00eb00f38605e37a0b5bc938311023af46c2",
-      "remote_original_files_verified": 3,
-      "license": "CC0-1.0"
-    },
-    {
-      "id": "V61-KAYKIT-FURNITURE-PICTUREFRAME-LARGE-A",
-      "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-PICTUREFRAME-LARGE-A/pictureframe_large_A.gltf",
-      "original_sha256": "b12aadc4e0179aa9c27a18cd31f5a980159188a20d11cc62b9c5a97e4381c59f",
-      "files": [
-        {
-          "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-PICTUREFRAME-LARGE-A/pictureframe_large_A.gltf",
-          "sha256": "b12aadc4e0179aa9c27a18cd31f5a980159188a20d11cc62b9c5a97e4381c59f",
-          "bytes": 3071,
-          "git_blob": "198f9096aecb30456b772ec9b8acb7f30e2a0c43",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/198f9096aecb30456b772ec9b8acb7f30e2a0c43"
-        },
-        {
-          "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-PICTUREFRAME-LARGE-A/pictureframe_large_A.bin",
-          "sha256": "85368442c0af0cc12cd32fa512284391905219dd7a88e3360d69a1a25db2262c",
-          "bytes": 3176,
-          "git_blob": "850eea3a7fdc4e5f40347ca06b881d210701e5b6",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/850eea3a7fdc4e5f40347ca06b881d210701e5b6"
-        },
-        {
-          "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-PICTUREFRAME-LARGE-A/furniturebits_texture.png",
-          "sha256": "de62db37a80d1801c3d9eb674890ae04b04469e0c149481a51fa250562c628dc",
-          "bytes": 15605,
-          "git_blob": "2ede163e2773ee5cbb1d0cf0d824b427093c2454",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/2ede163e2773ee5cbb1d0cf0d824b427093c2454"
-        }
-      ],
-      "geometry": "d24450f30f777664df9b5dbea2a70b777d8ee99ffd0815229b5fd4f2e9204015",
-      "remote_original_files_verified": 3,
-      "license": "CC0-1.0"
-    },
-    {
-      "id": "V61-KAYKIT-FURNITURE-PICTUREFRAME-STANDING-A",
-      "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-PICTUREFRAME-STANDING-A/pictureframe_standing_A.gltf",
-      "original_sha256": "214ae94eacc35984cfec9185ef05e6c930bea45c974b3cec013e991b841fae1b",
-      "files": [
-        {
-          "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-PICTUREFRAME-STANDING-A/pictureframe_standing_A.gltf",
-          "sha256": "214ae94eacc35984cfec9185ef05e6c930bea45c974b3cec013e991b841fae1b",
+          "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-GRAVEMARKER-A/gravemarker_A.gltf",
+          "sha256": "484a0a06f912d8d9b97e556decbb8fd557bcdcc867ec35ff392bff629b4fa25b",
           "bytes": 3050,
-          "git_blob": "e5964203878a76382f410a1bcfa773113db5ecae",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/e5964203878a76382f410a1bcfa773113db5ecae"
+          "git_blob": "c517b7563b0a7e7aa6f25e45a8cf647a7511054b",
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/c517b7563b0a7e7aa6f25e45a8cf647a7511054b"
         },
         {
-          "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-PICTUREFRAME-STANDING-A/pictureframe_standing_A.bin",
-          "sha256": "5c1f0b5344fea1938b5058bc6f1f5b402593728a6d0b926e3eb542e1de0807d3",
-          "bytes": 4092,
-          "git_blob": "baec4418f6f9dbda0e5e50595a0d7b845aa87b89",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/baec4418f6f9dbda0e5e50595a0d7b845aa87b89"
+          "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-GRAVEMARKER-A/gravemarker_A.bin",
+          "sha256": "3eef9a77e7df1b3eec41220aa5cd8fb3e91003a2f0e55b77ee70e74afe2c38fb",
+          "bytes": 4016,
+          "git_blob": "c2520ff4fc8f97ac799f57eb0c0d54dd227ccd7f",
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/c2520ff4fc8f97ac799f57eb0c0d54dd227ccd7f"
         },
         {
-          "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-PICTUREFRAME-STANDING-A/furniturebits_texture.png",
-          "sha256": "de62db37a80d1801c3d9eb674890ae04b04469e0c149481a51fa250562c628dc",
-          "bytes": 15605,
-          "git_blob": "2ede163e2773ee5cbb1d0cf0d824b427093c2454",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/2ede163e2773ee5cbb1d0cf0d824b427093c2454"
+          "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-GRAVEMARKER-A/halloweenbits_texture.png",
+          "sha256": "1e671e9b176b290a35ce8f5f22c773b3f5e9c7a9cf0e1991de51e44dd3a23e7c",
+          "bytes": 15093,
+          "git_blob": "82313b530486a944133d4aaacfeaf099f07218c3",
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/82313b530486a944133d4aaacfeaf099f07218c3"
         }
       ],
-      "geometry": "30e532825a19744140871a8d231b2882a9b3e53cd4a14d4d8bca19fa64c06ba2",
+      "geometry": "8a3cbe2500c6af7b7bccf8e0258bab48956ac35530f7c4d343e3872494747d9c",
       "remote_original_files_verified": 3,
       "license": "CC0-1.0"
     },
     {
-      "id": "V61-KAYKIT-FURNITURE-PILLOW-A",
-      "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-PILLOW-A/pillow_A.gltf",
-      "original_sha256": "c24247361c709675257b516dfab950708adf8c086710e8a1fc85e572ea5ebb61",
+      "id": "V62-KAYKIT-HALLOWEEN-GRAVESTONE",
+      "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-GRAVESTONE/gravestone.gltf",
+      "original_sha256": "9c82f5161bdd4f06391f174ef92b82b21f18a6e5a00d386b254ed3cd124f1c21",
       "files": [
         {
-          "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-PILLOW-A/pillow_A.gltf",
-          "sha256": "c24247361c709675257b516dfab950708adf8c086710e8a1fc85e572ea5ebb61",
-          "bytes": 3029,
-          "git_blob": "2bb85928c35d15947f881b315f1260d768b80a40",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/2bb85928c35d15947f881b315f1260d768b80a40"
+          "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-GRAVESTONE/gravestone.gltf",
+          "sha256": "9c82f5161bdd4f06391f174ef92b82b21f18a6e5a00d386b254ed3cd124f1c21",
+          "bytes": 3066,
+          "git_blob": "7dd75f961293be878d6396873ece88801b8b5dd6",
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/7dd75f961293be878d6396873ece88801b8b5dd6"
         },
         {
-          "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-PILLOW-A/pillow_A.bin",
-          "sha256": "9a295dd293a96e518b0388d3cfcbc7c0ce491e46cfe2c5e3affa016b99e8c0ff",
-          "bytes": 2724,
-          "git_blob": "d37c26eb5aaf1a1feb1a923750e05c7fda88b8a1",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/d37c26eb5aaf1a1feb1a923750e05c7fda88b8a1"
+          "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-GRAVESTONE/gravestone.bin",
+          "sha256": "364c48d60407096299870b727b45e2db3f71a8a36c8ce3933262da72b8a26844",
+          "bytes": 12316,
+          "git_blob": "f033d9beb2bd56a80474ce2fd1987d650633506e",
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/f033d9beb2bd56a80474ce2fd1987d650633506e"
         },
         {
-          "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-PILLOW-A/furniturebits_texture.png",
-          "sha256": "de62db37a80d1801c3d9eb674890ae04b04469e0c149481a51fa250562c628dc",
-          "bytes": 15605,
-          "git_blob": "2ede163e2773ee5cbb1d0cf0d824b427093c2454",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/2ede163e2773ee5cbb1d0cf0d824b427093c2454"
+          "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-GRAVESTONE/halloweenbits_texture.png",
+          "sha256": "1e671e9b176b290a35ce8f5f22c773b3f5e9c7a9cf0e1991de51e44dd3a23e7c",
+          "bytes": 15093,
+          "git_blob": "82313b530486a944133d4aaacfeaf099f07218c3",
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/82313b530486a944133d4aaacfeaf099f07218c3"
         }
       ],
-      "geometry": "c539c854cab45b9aa36fecf9d44b8357515a987ad99ee8cf1a5598301a5a9263",
+      "geometry": "e5cb784e1e65d56297fba2e21d4f2b9440a2c34d4822862d5a953c583e7d0753",
       "remote_original_files_verified": 3,
       "license": "CC0-1.0"
     },
     {
-      "id": "V61-KAYKIT-FURNITURE-RUG-OVAL-A",
-      "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-RUG-OVAL-A/rug_oval_A.gltf",
-      "original_sha256": "5d49e065dcb89c0585a17c41823b19788c6e41ab2d8dd45299250241911b1231",
+      "id": "V62-KAYKIT-HALLOWEEN-LANTERN-HANGING",
+      "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-LANTERN-HANGING/lantern_hanging.gltf",
+      "original_sha256": "b78ac136d5e7edc169247f42d3ddc87478bb9c511c80b6830a666fcfc745b054",
       "files": [
         {
-          "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-RUG-OVAL-A/rug_oval_A.gltf",
-          "sha256": "5d49e065dcb89c0585a17c41823b19788c6e41ab2d8dd45299250241911b1231",
-          "bytes": 2970,
-          "git_blob": "0ad680b18b502d6c6f2c4a786b2fbabaa4acf6e1",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/0ad680b18b502d6c6f2c4a786b2fbabaa4acf6e1"
+          "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-LANTERN-HANGING/lantern_hanging.gltf",
+          "sha256": "b78ac136d5e7edc169247f42d3ddc87478bb9c511c80b6830a666fcfc745b054",
+          "bytes": 3080,
+          "git_blob": "1d2c98e5d060740493d92000f7d4adabb5505971",
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/1d2c98e5d060740493d92000f7d4adabb5505971"
         },
         {
-          "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-RUG-OVAL-A/rug_oval_A.bin",
-          "sha256": "4d55cba0cc3e86c930b320a14a25d2742e8bd214f298bfbf23f73329b0cea32e",
-          "bytes": 6560,
-          "git_blob": "0d4d3801d00ed26d0c2d3bb755bd78319159d1a6",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/0d4d3801d00ed26d0c2d3bb755bd78319159d1a6"
+          "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-LANTERN-HANGING/lantern_hanging.bin",
+          "sha256": "70b22bad9a65b155b5f574ea523e63fa576b1946a4b77c6645e8023c82ac18db",
+          "bytes": 19472,
+          "git_blob": "07ceac5548aebbdf0cc2b6ece236da6e38eec45a",
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/07ceac5548aebbdf0cc2b6ece236da6e38eec45a"
         },
         {
-          "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-RUG-OVAL-A/furniturebits_texture.png",
-          "sha256": "de62db37a80d1801c3d9eb674890ae04b04469e0c149481a51fa250562c628dc",
-          "bytes": 15605,
-          "git_blob": "2ede163e2773ee5cbb1d0cf0d824b427093c2454",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/2ede163e2773ee5cbb1d0cf0d824b427093c2454"
+          "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-LANTERN-HANGING/halloweenbits_texture.png",
+          "sha256": "1e671e9b176b290a35ce8f5f22c773b3f5e9c7a9cf0e1991de51e44dd3a23e7c",
+          "bytes": 15093,
+          "git_blob": "82313b530486a944133d4aaacfeaf099f07218c3",
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/82313b530486a944133d4aaacfeaf099f07218c3"
         }
       ],
-      "geometry": "6ae7da76024a4a6d48992b50d4d51e68c5c1431510b01fc7242bcf94b01aab0f",
+      "geometry": "38cb508efdea03ae352ac5418d58cae1854d320b81de8e25b2573a1f689a5380",
       "remote_original_files_verified": 3,
       "license": "CC0-1.0"
     },
     {
-      "id": "V61-KAYKIT-FURNITURE-RUG-RECTANGLE-A",
-      "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-RUG-RECTANGLE-A/rug_rectangle_A.gltf",
-      "original_sha256": "892417306a01eac711c6af97b148fc152d375940ec3660964b36e10ea2a8cfda",
+      "id": "V62-KAYKIT-HALLOWEEN-PLAQUE",
+      "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-PLAQUE/plaque.gltf",
+      "original_sha256": "02a11d33633f81b2104c5ef6832ed8a23eec538e13700d060550a3f474eae229",
       "files": [
         {
-          "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-RUG-RECTANGLE-A/rug_rectangle_A.gltf",
-          "sha256": "892417306a01eac711c6af97b148fc152d375940ec3660964b36e10ea2a8cfda",
-          "bytes": 2971,
-          "git_blob": "5f35d271c1dd53607d8e15dd041091b2b0cc4098",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/5f35d271c1dd53607d8e15dd041091b2b0cc4098"
+          "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-PLAQUE/plaque.gltf",
+          "sha256": "02a11d33633f81b2104c5ef6832ed8a23eec538e13700d060550a3f474eae229",
+          "bytes": 2984,
+          "git_blob": "a11f6f8098d3c042553e0966b0848ec7534bf1ad",
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/a11f6f8098d3c042553e0966b0848ec7534bf1ad"
         },
         {
-          "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-RUG-RECTANGLE-A/rug_rectangle_A.bin",
-          "sha256": "10eb71fc2b20b056b6186526d451ee0a560c425495402d7818f4413795aba506",
-          "bytes": 1800,
-          "git_blob": "08df5e24a4fe389408d8244ef526c5abe3490cdd",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/08df5e24a4fe389408d8244ef526c5abe3490cdd"
+          "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-PLAQUE/plaque.bin",
+          "sha256": "9f1d79db02d7ff6d242fa42239d85bbfa31bc9af4635280172567bc5e4d1efe9",
+          "bytes": 5648,
+          "git_blob": "0160eb3fe804f2114ba1da9d52b3b247e509f125",
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/0160eb3fe804f2114ba1da9d52b3b247e509f125"
         },
         {
-          "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-RUG-RECTANGLE-A/furniturebits_texture.png",
-          "sha256": "de62db37a80d1801c3d9eb674890ae04b04469e0c149481a51fa250562c628dc",
-          "bytes": 15605,
-          "git_blob": "2ede163e2773ee5cbb1d0cf0d824b427093c2454",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/2ede163e2773ee5cbb1d0cf0d824b427093c2454"
+          "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-PLAQUE/halloweenbits_texture.png",
+          "sha256": "1e671e9b176b290a35ce8f5f22c773b3f5e9c7a9cf0e1991de51e44dd3a23e7c",
+          "bytes": 15093,
+          "git_blob": "82313b530486a944133d4aaacfeaf099f07218c3",
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/82313b530486a944133d4aaacfeaf099f07218c3"
         }
       ],
-      "geometry": "52868e8c190c376fa93eb4c13b223b13979669af6e6a854fdb66adca72fa8ec8",
+      "geometry": "e7e2391ed1e18eba1b5f641a74da6f34b92647fc96a3406071c7ed6525777402",
       "remote_original_files_verified": 3,
       "license": "CC0-1.0"
     },
     {
-      "id": "V61-KAYKIT-FURNITURE-TABLE-LOW",
-      "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-TABLE-LOW/table_low.gltf",
-      "original_sha256": "3bf202a3ee70ee95943c26419bd5f540353a16b8b6a0b41449746f85c3319a2a",
+      "id": "V62-KAYKIT-HALLOWEEN-PUMPKIN-ORANGE",
+      "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-PUMPKIN-ORANGE/pumpkin_orange.gltf",
+      "original_sha256": "24dfa16da34b7a1b742a016f2005f480cae04aea2f9ede421b7f700282b19934",
       "files": [
         {
-          "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-TABLE-LOW/table_low.gltf",
-          "sha256": "3bf202a3ee70ee95943c26419bd5f540353a16b8b6a0b41449746f85c3319a2a",
-          "bytes": 2990,
-          "git_blob": "26fb7a6b82ec77ccb54f4edd420c56efa21f3d5d",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/26fb7a6b82ec77ccb54f4edd420c56efa21f3d5d"
+          "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-PUMPKIN-ORANGE/pumpkin_orange.gltf",
+          "sha256": "24dfa16da34b7a1b742a016f2005f480cae04aea2f9ede421b7f700282b19934",
+          "bytes": 3072,
+          "git_blob": "47cf5c0326faf3ceda2dd978d3c75573f092b22a",
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/47cf5c0326faf3ceda2dd978d3c75573f092b22a"
         },
         {
-          "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-TABLE-LOW/table_low.bin",
-          "sha256": "e9f604c5676bfa974d6d1bf45757a11d298ac40e8e7981be29d249936c8339cd",
-          "bytes": 12408,
-          "git_blob": "dacfbc772fac624d0b9d153ca07bb5247b29a6d1",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/dacfbc772fac624d0b9d153ca07bb5247b29a6d1"
+          "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-PUMPKIN-ORANGE/pumpkin_orange.bin",
+          "sha256": "1fef3bb917a745dd76b89550b7a3003ea6f902a8dd1d0ebeace8817a77f0cf69",
+          "bytes": 8620,
+          "git_blob": "ead8675d5ecabb551c06959cb054ff9692601089",
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/ead8675d5ecabb551c06959cb054ff9692601089"
         },
         {
-          "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-TABLE-LOW/furniturebits_texture.png",
-          "sha256": "de62db37a80d1801c3d9eb674890ae04b04469e0c149481a51fa250562c628dc",
-          "bytes": 15605,
-          "git_blob": "2ede163e2773ee5cbb1d0cf0d824b427093c2454",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/2ede163e2773ee5cbb1d0cf0d824b427093c2454"
+          "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-PUMPKIN-ORANGE/halloweenbits_texture.png",
+          "sha256": "1e671e9b176b290a35ce8f5f22c773b3f5e9c7a9cf0e1991de51e44dd3a23e7c",
+          "bytes": 15093,
+          "git_blob": "82313b530486a944133d4aaacfeaf099f07218c3",
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/82313b530486a944133d4aaacfeaf099f07218c3"
         }
       ],
-      "geometry": "34801e9f438460945dadc4b72ada0e96a36920133e448ec428cb9fdd717ea1e8",
+      "geometry": "e68afeafd654aa510a95069f1ca0f1f8794ecb7411c7c3f06b5f10940874b327",
       "remote_original_files_verified": 3,
       "license": "CC0-1.0"
     },
     {
-      "id": "V61-KAYKIT-FURNITURE-TABLE-MEDIUM",
-      "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-TABLE-MEDIUM/table_medium.gltf",
-      "original_sha256": "fd5e5fe8bbf1d3729b6bd725165d58490e9cbd8dd46ce42314b01f20951a302b",
+      "id": "V62-KAYKIT-HALLOWEEN-PUMPKIN-ORANGE-JACKOLANTERN",
+      "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-PUMPKIN-ORANGE-JACKOLANTERN/pumpkin_orange_jackolantern.gltf",
+      "original_sha256": "c4e5b93034bef551664517da7ac0c86b2d315e833ef54444e3ad50f21f6501ec",
       "files": [
         {
-          "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-TABLE-MEDIUM/table_medium.gltf",
-          "sha256": "fd5e5fe8bbf1d3729b6bd725165d58490e9cbd8dd46ce42314b01f20951a302b",
-          "bytes": 2973,
-          "git_blob": "1010ced1225495d02d02a3cc3ee40ec80e05a0b3",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/1010ced1225495d02d02a3cc3ee40ec80e05a0b3"
+          "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-PUMPKIN-ORANGE-JACKOLANTERN/pumpkin_orange_jackolantern.gltf",
+          "sha256": "c4e5b93034bef551664517da7ac0c86b2d315e833ef54444e3ad50f21f6501ec",
+          "bytes": 3089,
+          "git_blob": "af4059a5557a367bc810dd31466883e30cc7a79b",
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/af4059a5557a367bc810dd31466883e30cc7a79b"
         },
         {
-          "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-TABLE-MEDIUM/table_medium.bin",
-          "sha256": "0e6ba8fd006f673d946979e45487067f4e274be9bbd07816fd371578d2a37518",
-          "bytes": 9328,
-          "git_blob": "36b1651fe09576955a2036f40ea2c01cb8aab599",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/36b1651fe09576955a2036f40ea2c01cb8aab599"
+          "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-PUMPKIN-ORANGE-JACKOLANTERN/pumpkin_orange_jackolantern.bin",
+          "sha256": "9e9cd94a6a979604193f6f06de353548f20b875700637f7b375a1c63053e78a6",
+          "bytes": 13348,
+          "git_blob": "1c32262ea7e928884c420437f4ae52b0402d26c2",
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/1c32262ea7e928884c420437f4ae52b0402d26c2"
         },
         {
-          "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-TABLE-MEDIUM/furniturebits_texture.png",
-          "sha256": "de62db37a80d1801c3d9eb674890ae04b04469e0c149481a51fa250562c628dc",
-          "bytes": 15605,
-          "git_blob": "2ede163e2773ee5cbb1d0cf0d824b427093c2454",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/2ede163e2773ee5cbb1d0cf0d824b427093c2454"
+          "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-PUMPKIN-ORANGE-JACKOLANTERN/halloweenbits_texture.png",
+          "sha256": "1e671e9b176b290a35ce8f5f22c773b3f5e9c7a9cf0e1991de51e44dd3a23e7c",
+          "bytes": 15093,
+          "git_blob": "82313b530486a944133d4aaacfeaf099f07218c3",
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/82313b530486a944133d4aaacfeaf099f07218c3"
         }
       ],
-      "geometry": "fe7198d0e2076c33dd60e717f684588fdbae144543e67dce72e0c776d678c8ce",
+      "geometry": "c4bc041121142b1b86dd685bc9c209af55725bbdd5be873fca7d5d72382dd96b",
+      "remote_original_files_verified": 3,
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "V62-KAYKIT-HALLOWEEN-RIBCAGE",
+      "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-RIBCAGE/ribcage.gltf",
+      "original_sha256": "ff40320e576fe686a815c43aea656fcd9202a6a944d047182c821300a0aaec6e",
+      "files": [
+        {
+          "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-RIBCAGE/ribcage.gltf",
+          "sha256": "ff40320e576fe686a815c43aea656fcd9202a6a944d047182c821300a0aaec6e",
+          "bytes": 3071,
+          "git_blob": "8c737852082a2213a44e0bf4404ae343dea82f9a",
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/8c737852082a2213a44e0bf4404ae343dea82f9a"
+        },
+        {
+          "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-RIBCAGE/ribcage.bin",
+          "sha256": "71f60385c15b987d2549cc44d0e5ec4b44b41987c0803c05b612d818062f9ea9",
+          "bytes": 52272,
+          "git_blob": "754ae4f0eed54f41c6a9dcaf41e152d2e56dd43f",
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/754ae4f0eed54f41c6a9dcaf41e152d2e56dd43f"
+        },
+        {
+          "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-RIBCAGE/halloweenbits_texture.png",
+          "sha256": "1e671e9b176b290a35ce8f5f22c773b3f5e9c7a9cf0e1991de51e44dd3a23e7c",
+          "bytes": 15093,
+          "git_blob": "82313b530486a944133d4aaacfeaf099f07218c3",
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/82313b530486a944133d4aaacfeaf099f07218c3"
+        }
+      ],
+      "geometry": "26fcaefc2eaa77d109e44a39710874c18cfafe599d26bb9bef3d96c1b617969b",
+      "remote_original_files_verified": 3,
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "V62-KAYKIT-HALLOWEEN-SKULL",
+      "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-SKULL/skull.gltf",
+      "original_sha256": "d8660d809db38d5b8279e01b1014eb58a2302e3d18316dd4ce784eb7431ef36e",
+      "files": [
+        {
+          "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-SKULL/skull.gltf",
+          "sha256": "d8660d809db38d5b8279e01b1014eb58a2302e3d18316dd4ce784eb7431ef36e",
+          "bytes": 3058,
+          "git_blob": "c045e51034bf3d51fe2021fe6c5be7eeed917a3d",
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/c045e51034bf3d51fe2021fe6c5be7eeed917a3d"
+        },
+        {
+          "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-SKULL/skull.bin",
+          "sha256": "8ae758022680edf252cb6c17a51baabd0ce1be355676dfe79a57e7374482cc9c",
+          "bytes": 12560,
+          "git_blob": "a3f407457824ef45909e66717a0d90815e6adf04",
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/a3f407457824ef45909e66717a0d90815e6adf04"
+        },
+        {
+          "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-SKULL/halloweenbits_texture.png",
+          "sha256": "1e671e9b176b290a35ce8f5f22c773b3f5e9c7a9cf0e1991de51e44dd3a23e7c",
+          "bytes": 15093,
+          "git_blob": "82313b530486a944133d4aaacfeaf099f07218c3",
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/82313b530486a944133d4aaacfeaf099f07218c3"
+        }
+      ],
+      "geometry": "2bb65127d6495d88a10adc1b8ececafdf4942f5bee54f72e70febfc2124597da",
       "remote_original_files_verified": 3,
       "license": "CC0-1.0"
     }
   ],
   "reconciliation_scope": "Metadata and registry consistency; not a fresh 3D model or commercial rights audit.",
-  "new_pinned_tree_checks": 11
+  "new_pinned_tree_checks": 5
 }
