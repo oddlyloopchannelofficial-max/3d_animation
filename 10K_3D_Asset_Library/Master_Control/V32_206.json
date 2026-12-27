@@ -1,0 +1,63 @@
+{
+  "candidate_review": {
+    "refs": [],
+    "omit": []
+  },
+  "previous_master": "f775ac8f830806b2bf8b5e9508ed2e8c4633a86a",
+  "receipts": [
+    {
+      "sha": "c59881feca4e8bbb51bfb645ab81addffdb42b7e",
+      "repo": "oddlyloopchannelofficial-max/muse-3d-objects",
+      "entries": [
+        {
+          "path": "Delivery/V25/V32-CMA-138880.glb.gz",
+          "sha": "493669e7952a67c1f2160f1ceec0f15eda008c8f",
+          "verified": true,
+          "source": "https://openaccess-api.clevelandart.org/api/artworks/138880",
+          "license": "CC0-1.0",
+          "evidence": "https://openaccess-api.clevelandart.org/api/artworks/138880",
+          "packed_sha256": "45753906720e241eaafcb3225fb20aae5b1880af286ec63fee55b0fcc5a2989c",
+          "slug": "138880",
+          "sha256": "827b1347077d5c1589b08854b78275a38f3cdb90c594e78154536c96117a0b47",
+          "ref": null,
+          "url": "https://openaccess-api.clevelandart.org/api/artworks/138880",
+          "download": "https://3d.clevelandart.org/1963.251/mobile/1963.251.glb",
+          "name": "Satyress and Child",
+          "geometry": "9bc5dc3444a71f9d6514c9279c8c7d1246e86405fd7f0daafb267941cf35b4d4",
+          "scene": "France",
+          "accession": "1963.251",
+          "published_sha256": "827b1347077d5c1589b08854b78275a38f3cdb90c594e78154536c96117a0b47",
+          "artists": [
+            {
+              "id": 8537,
+              "description": "Clodion (French, 1738–1814)",
+              "extent": null,
+              "qualifier": null,
+              "role": "artist",
+              "use_in_caption": true,
+              "include_extent": false,
+              "weight": 1,
+              "biography": null,
+              "name_in_original_language": null,
+              "name": "Clodion",
+              "origin": "(French, 1738–1814)",
+              "birth_year": "1738",
+              "death_year": "1814",
+              "gender": "male",
+              "last_updated_in_athena": "2022-09-21T17:22:00.233",
+              "alternate_names": [
+                "Claude Michel"
+              ],
+              "creation_age": 65
+            }
+          ],
+          "rights": "CC0"
+        }
+      ]
+    }
+  ],
+  "original_bytes": 3912720,
+  "packed_bytes": 3884991,
+  "excluded": {},
+  "verification": "Remote Git checkout, blob ID, gzip CRC and catalog byte count and original SHA256, normalized vertices compared against available fingerprints. Blender mesh and image checks. Single view screened."
+}

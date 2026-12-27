@@ -144093,5 +144093,41 @@
     "muse_compatibility_status": "PENDING",
     "context": "China, possibly from Xiangtangshan, Northern Qi dynasty (550–577). Cleveland Museum of Art accession 1957.357",
     "regional_reference": null
+  },
+  {
+    "asset_id": "V32-CMA-138880",
+    "asset_name": "Satyress and Child",
+    "classification": "International",
+    "category": "objects",
+    "batch": 206,
+    "original_source_url": "https://openaccess-api.clevelandart.org/api/artworks/138880",
+    "original_creator": "Cleveland Museum of Art (3D model provider)",
+    "license": "CC0-1.0",
+    "license_evidence": "https://openaccess-api.clevelandart.org/api/artworks/138880",
+    "primary_repository_path": "Assets/International/V32-CMA-138880.glb",
+    "repository": "muse-3d-objects",
+    "revision": "c59881feca4e8bbb51bfb645ab81addffdb42b7e",
+    "files": [
+      {
+        "path": "Assets/International/V32-CMA-138880.glb",
+        "bytes": 3912720,
+        "sha256": "827b1347077d5c1589b08854b78275a38f3cdb90c594e78154536c96117a0b47",
+        "package": {
+          "path": "Delivery/V25/V32-CMA-138880.glb.gz",
+          "git_blob": "493669e7952a67c1f2160f1ceec0f15eda008c8f",
+          "sha256": "45753906720e241eaafcb3225fb20aae5b1880af286ec63fee55b0fcc5a2989c",
+          "bytes": 3884991,
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/493669e7952a67c1f2160f1ceec0f15eda008c8f"
+        }
+      }
+    ],
+    "sha256": "827b1347077d5c1589b08854b78275a38f3cdb90c594e78154536c96117a0b47",
+    "preview_path": "https://github.com/oddlyloopchannelofficial-max/3d_animation/blob/v21-10k-real-acquisition/10K_3D_Asset_Library/Master_Control/Previews/V32-CMA-138880.jpg",
+    "github_verification_status": "PINNED",
+    "validation": "Master_Control/QUALITY_TRACKER.json#V32-CMA-138880",
+    "production_approval_status": "PENDING",
+    "muse_compatibility_status": "PENDING",
+    "context": "France. Cleveland Museum of Art accession 1963.251",
+    "regional_reference": null
   }
 ]

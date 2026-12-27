@@ -249006,5 +249006,73 @@
     ],
     "validation": "Master_Control/QUALITY_TRACKER.json",
     "visual_review": "Single view screened. Production review pending."
+  },
+  {
+    "id": "V32-CMA-138880",
+    "name": "Satyress and Child",
+    "source": "https://openaccess-api.clevelandart.org/api/artworks/138880",
+    "download": "https://3d.clevelandart.org/1963.251/mobile/1963.251.glb",
+    "sha256": "827b1347077d5c1589b08854b78275a38f3cdb90c594e78154536c96117a0b47",
+    "bytes": 3912720,
+    "path": "Assets/International/V32-CMA-138880.glb",
+    "batch": 206,
+    "region": "International",
+    "context": "France. Cleveland Museum of Art accession 1963.251",
+    "regional_reference": null,
+    "repo": "muse-3d-objects",
+    "category": "objects",
+    "primary_sha256": "827b1347077d5c1589b08854b78275a38f3cdb90c594e78154536c96117a0b47",
+    "files": [
+      {
+        "path": "Assets/International/V32-CMA-138880.glb",
+        "bytes": 3912720,
+        "sha256": "827b1347077d5c1589b08854b78275a38f3cdb90c594e78154536c96117a0b47",
+        "package": {
+          "path": "Delivery/V25/V32-CMA-138880.glb.gz",
+          "git_blob": "493669e7952a67c1f2160f1ceec0f15eda008c8f",
+          "sha256": "45753906720e241eaafcb3225fb20aae5b1880af286ec63fee55b0fcc5a2989c",
+          "bytes": 3884991,
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/493669e7952a67c1f2160f1ceec0f15eda008c8f"
+        }
+      }
+    ],
+    "remote_commit": "c59881feca4e8bbb51bfb645ab81addffdb42b7e",
+    "remote_verified": true,
+    "master_commit": null,
+    "repository_url": "https://github.com/oddlyloopchannelofficial-max/muse-3d-objects",
+    "preview": "Master_Control/Previews/V32-CMA-138880.jpg",
+    "preview_local": "Previews/V32-CMA-138880.jpg",
+    "preview_file": {
+      "path": "Previews/V32-CMA-138880.jpg",
+      "bytes": 11243,
+      "sha256": "94e14b0279aa5f418f9e33061b33b4994a3ae05533178c609f35d4aa87bf97c9"
+    },
+    "preview_url": "https://github.com/oddlyloopchannelofficial-max/3d_animation/blob/v21-10k-real-acquisition/10K_3D_Asset_Library/Master_Control/Previews/V32-CMA-138880.jpg",
+    "license": "CC0-1.0",
+    "creator": "Cleveland Museum of Art (3D model provider)",
+    "evidence": "https://openaccess-api.clevelandart.org/api/artworks/138880",
+    "redistribution": "CC0-1.0",
+    "attribution_required": false,
+    "quality_grade": "REVIEW_REQUIRED",
+    "status": "REVIEW_REQUIRED",
+    "selectable": false,
+    "counted_download": true,
+    "dependencies": [],
+    "textures": 3,
+    "muse_compatibility": "LIVE_TEST_PENDING",
+    "tags": [
+      "satyress",
+      "and",
+      "child",
+      "france.",
+      "cleveland",
+      "museum",
+      "of",
+      "art",
+      "accession",
+      "1963.251"
+    ],
+    "validation": "Master_Control/QUALITY_TRACKER.json",
+    "visual_review": "Single view screened. Production review pending."
   }
 ]
