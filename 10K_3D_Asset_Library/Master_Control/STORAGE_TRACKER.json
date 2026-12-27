@@ -1,5 +1,5 @@
 {
-  "version": 54,
+  "version": 55,
   "categories": {
     "muse-3d-historical-humans": {
       "remote_commit": "6fe35cf34ff1824448f44d70730cace2e3dfeb4e",
@@ -37,11 +37,11 @@
       "tracked_bytes_measurement_status": "HISTORICAL_NOT_RECOMPUTED"
     },
     "muse-3d-architecture": {
-      "remote_commit": "22604f09c63ab98e0e9c81ae3f81a712c39814fc",
-      "downloads": 451,
-      "raw_bytes": 594753384,
-      "tracked_bytes": 541773004,
-      "tracked_bytes_measurement_status": "HISTORICAL_NOT_RECOMPUTED",
+      "remote_commit": "35efa51b052df421e8d25a9d537f51cd427fa4d5",
+      "downloads": 459,
+      "raw_bytes": 595497694,
+      "tracked_bytes": 542632277,
+      "tracked_bytes_measurement_status": "HISTORICAL_PLUS_VERIFIED_BATCH_237_PATH_BYTES",
       "supplementary_109_archive_bytes": 1054153
     },
     "muse-3d-environments": {
@@ -78,8 +78,8 @@
   "projection_raw": 16501909470,
   "guaranteed_capacity": null,
   "actual_capacity_gap": null,
-  "tracked_snapshot_bytes": 3786914628,
-  "scope": "Historical path-byte estimates plus verified Batch 236 additions; actual repository Git history/storage quota not measured.",
+  "tracked_snapshot_bytes": 3787773901,
+  "scope": "Historical path-byte estimates plus verified Batch 236–237 additions; actual Git history/storage quota not measured.",
   "additional_projected_raw_bytes": 22553098329,
   "limits": "https://docs.github.com/en/repositories/creating-and-managing-repositories/repository-limits",
   "limits_summary": "GitHub file enforcement 100 MB, push limit 2 GB, recommended repository size 10 GB. Check history size and provider restrictions before scaling.",
