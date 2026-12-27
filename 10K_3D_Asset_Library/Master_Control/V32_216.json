@@ -1,0 +1,40 @@
+{
+  "candidate_review": {
+    "refs": [],
+    "omit": []
+  },
+  "previous_master": "6310e8ad1e4c4b19804bbe82ccbca9e696c58c3a",
+  "receipts": [
+    {
+      "sha": "671ec98593fa357a1755f2c94d4017c9487d9bdb",
+      "repo": "oddlyloopchannelofficial-max/muse-3d-objects",
+      "entries": [
+        {
+          "path": "Delivery/V25/V32-CMA-101266.glb.gz",
+          "sha": "038026ffda2368c5bbce3e503e6517b7dd6c5a8c",
+          "verified": true,
+          "source": "https://openaccess-api.clevelandart.org/api/artworks/101266",
+          "license": "CC0-1.0",
+          "evidence": "https://openaccess-api.clevelandart.org/api/artworks/101266",
+          "packed_sha256": "c7fdfa996a36f0b9bb19c4b195287bcd979a52df849c72f0711b0e76c465a3e5",
+          "slug": "101266",
+          "sha256": "7b5bda7227bb9b4452d3994dec98a53e571e10759cd0e1562bc6a0522a16c0c9",
+          "ref": null,
+          "url": "https://openaccess-api.clevelandart.org/api/artworks/101266",
+          "download": "https://3d.clevelandart.org/1920.168/mobile/1920.168.glb",
+          "name": "Two Masks",
+          "geometry": "0fd28a0139345a87deb4e5c206379883f5dee197cd8906d583021bbd4aeb446b",
+          "scene": "Italy, Roman",
+          "accession": "1920.168",
+          "published_sha256": "7b5bda7227bb9b4452d3994dec98a53e571e10759cd0e1562bc6a0522a16c0c9",
+          "artists": [],
+          "rights": "CC0"
+        }
+      ]
+    }
+  ],
+  "original_bytes": 10557932,
+  "packed_bytes": 10544049,
+  "excluded": {},
+  "verification": "Remote Git checkout, blob ID, gzip CRC and catalog byte count and original SHA256, normalized vertices compared against available fingerprints. Blender mesh and image checks. Single view screened."
+}

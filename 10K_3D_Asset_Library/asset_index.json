@@ -144453,5 +144453,41 @@
     "muse_compatibility_status": "PENDING",
     "context": "Greece, Tanagra. Cleveland Museum of Art accession 1930.240",
     "regional_reference": null
+  },
+  {
+    "asset_id": "V32-CMA-101266",
+    "asset_name": "Two Masks",
+    "classification": "International",
+    "category": "objects",
+    "batch": 216,
+    "original_source_url": "https://openaccess-api.clevelandart.org/api/artworks/101266",
+    "original_creator": "Cleveland Museum of Art (3D model provider)",
+    "license": "CC0-1.0",
+    "license_evidence": "https://openaccess-api.clevelandart.org/api/artworks/101266",
+    "primary_repository_path": "Assets/International/V32-CMA-101266.glb",
+    "repository": "muse-3d-objects",
+    "revision": "671ec98593fa357a1755f2c94d4017c9487d9bdb",
+    "files": [
+      {
+        "path": "Assets/International/V32-CMA-101266.glb",
+        "bytes": 10557932,
+        "sha256": "7b5bda7227bb9b4452d3994dec98a53e571e10759cd0e1562bc6a0522a16c0c9",
+        "package": {
+          "path": "Delivery/V25/V32-CMA-101266.glb.gz",
+          "git_blob": "038026ffda2368c5bbce3e503e6517b7dd6c5a8c",
+          "sha256": "c7fdfa996a36f0b9bb19c4b195287bcd979a52df849c72f0711b0e76c465a3e5",
+          "bytes": 10544049,
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/038026ffda2368c5bbce3e503e6517b7dd6c5a8c"
+        }
+      }
+    ],
+    "sha256": "7b5bda7227bb9b4452d3994dec98a53e571e10759cd0e1562bc6a0522a16c0c9",
+    "preview_path": "https://github.com/oddlyloopchannelofficial-max/3d_animation/blob/v21-10k-real-acquisition/10K_3D_Asset_Library/Master_Control/Previews/V32-CMA-101266.jpg",
+    "github_verification_status": "PINNED",
+    "validation": "Master_Control/QUALITY_TRACKER.json#V32-CMA-101266",
+    "production_approval_status": "PENDING",
+    "muse_compatibility_status": "PENDING",
+    "context": "Italy, Roman. Cleveland Museum of Art accession 1920.168",
+    "regional_reference": null
   }
 ]
