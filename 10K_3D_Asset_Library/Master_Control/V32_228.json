@@ -1,0 +1,40 @@
+{
+  "candidate_review": {
+    "refs": [],
+    "omit": []
+  },
+  "previous_master": "0e0c89bd426f03b406b8932168caa20244e6142e",
+  "receipts": [
+    {
+      "sha": "b4b0a5aae045be41f8eefbe1c348c1792f5d65b9",
+      "repo": "oddlyloopchannelofficial-max/muse-3d-objects",
+      "entries": [
+        {
+          "path": "Delivery/V25/V32-CMA-136813.glb.gz",
+          "sha": "3a6d29a8510eab87d704f47b648c0feb8ddeb5e7",
+          "verified": true,
+          "source": "https://openaccess-api.clevelandart.org/api/artworks/136813",
+          "license": "CC0-1.0",
+          "evidence": "https://openaccess-api.clevelandart.org/api/artworks/136813",
+          "packed_sha256": "e4d0bf6d4e092b3b8f8f2178b153c2c3479640158447e00cc820a156b9f1e11c",
+          "slug": "136813",
+          "sha256": "9b7294a4380a2eb9224476dd721c600966a7d1fa7c55ac694e12116d7752057d",
+          "ref": null,
+          "url": "https://openaccess-api.clevelandart.org/api/artworks/136813",
+          "download": "https://3d.clevelandart.org/1961.31/mobile/1961.31.glb",
+          "name": "Head Fragment",
+          "geometry": "48e3f6eb07299d89f596fef2ff7f4c667a96c1006b35df374ccd511746233958",
+          "scene": "Mesoamerica, Mexico, Olmec",
+          "accession": "1961.31",
+          "published_sha256": "9b7294a4380a2eb9224476dd721c600966a7d1fa7c55ac694e12116d7752057d",
+          "artists": [],
+          "rights": "CC0"
+        }
+      ]
+    }
+  ],
+  "original_bytes": 3503788,
+  "packed_bytes": 3495838,
+  "excluded": {},
+  "verification": "Remote Git checkout, blob ID, gzip CRC and catalog byte count and original SHA256, normalized vertices compared against available fingerprints. Blender mesh and image checks. Single view screened."
+}

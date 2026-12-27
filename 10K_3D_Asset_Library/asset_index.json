@@ -144885,5 +144885,41 @@
     "muse_compatibility_status": "PENDING",
     "context": "Netherlands, active Dijon, 15th century. Cleveland Museum of Art accession 1958.67",
     "regional_reference": null
+  },
+  {
+    "asset_id": "V32-CMA-136813",
+    "asset_name": "Head Fragment",
+    "classification": "International",
+    "category": "objects",
+    "batch": 228,
+    "original_source_url": "https://openaccess-api.clevelandart.org/api/artworks/136813",
+    "original_creator": "Cleveland Museum of Art (3D model provider)",
+    "license": "CC0-1.0",
+    "license_evidence": "https://openaccess-api.clevelandart.org/api/artworks/136813",
+    "primary_repository_path": "Assets/International/V32-CMA-136813.glb",
+    "repository": "muse-3d-objects",
+    "revision": "b4b0a5aae045be41f8eefbe1c348c1792f5d65b9",
+    "files": [
+      {
+        "path": "Assets/International/V32-CMA-136813.glb",
+        "bytes": 3503788,
+        "sha256": "9b7294a4380a2eb9224476dd721c600966a7d1fa7c55ac694e12116d7752057d",
+        "package": {
+          "path": "Delivery/V25/V32-CMA-136813.glb.gz",
+          "git_blob": "3a6d29a8510eab87d704f47b648c0feb8ddeb5e7",
+          "sha256": "e4d0bf6d4e092b3b8f8f2178b153c2c3479640158447e00cc820a156b9f1e11c",
+          "bytes": 3495838,
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/3a6d29a8510eab87d704f47b648c0feb8ddeb5e7"
+        }
+      }
+    ],
+    "sha256": "9b7294a4380a2eb9224476dd721c600966a7d1fa7c55ac694e12116d7752057d",
+    "preview_path": "https://github.com/oddlyloopchannelofficial-max/3d_animation/blob/v21-10k-real-acquisition/10K_3D_Asset_Library/Master_Control/Previews/V32-CMA-136813.jpg",
+    "github_verification_status": "PINNED",
+    "validation": "Master_Control/QUALITY_TRACKER.json#V32-CMA-136813",
+    "production_approval_status": "PENDING",
+    "muse_compatibility_status": "PENDING",
+    "context": "Mesoamerica, Mexico, Olmec. Cleveland Museum of Art accession 1961.31",
+    "regional_reference": null
   }
 ]
