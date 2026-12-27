@@ -1,0 +1,40 @@
+{
+  "candidate_review": {
+    "refs": [],
+    "omit": []
+  },
+  "previous_master": "6e342d59a9effbc361f894c502e1c28cd8ba0471",
+  "receipts": [
+    {
+      "sha": "bcbc66805fabf3f62da6a6d42bae103db9fa0fc4",
+      "repo": "oddlyloopchannelofficial-max/muse-3d-objects",
+      "entries": [
+        {
+          "path": "Delivery/V25/V32-CMA-134788.glb.gz",
+          "sha": "3041614d00586bc766fecd9fa97d2435da414133",
+          "verified": true,
+          "source": "https://openaccess-api.clevelandart.org/api/artworks/134788",
+          "license": "CC0-1.0",
+          "evidence": "https://openaccess-api.clevelandart.org/api/artworks/134788",
+          "packed_sha256": "611631e8db1a8dbc798294ea64784ff9c4c9c2c77409d3cdcef3e66272c1c19d",
+          "slug": "134788",
+          "sha256": "d3601b384c8869953ffcf4c5d69eac84017f043427eff6e096fe107460502c5c",
+          "ref": null,
+          "url": "https://openaccess-api.clevelandart.org/api/artworks/134788",
+          "download": "https://3d.clevelandart.org/1957.357/mobile/1957.357.glb",
+          "name": "Monster Caryatid",
+          "geometry": "76dc23f9c391f98530cb374f32ff4ee44670187a1905d2f5233f805b9ec83886",
+          "scene": "China, possibly from Xiangtangshan, Northern Qi dynasty (550–577)",
+          "accession": "1957.357",
+          "published_sha256": "d3601b384c8869953ffcf4c5d69eac84017f043427eff6e096fe107460502c5c",
+          "artists": [],
+          "rights": "CC0"
+        }
+      ]
+    }
+  ],
+  "original_bytes": 11763724,
+  "packed_bytes": 11734945,
+  "excluded": {},
+  "verification": "Remote Git checkout, blob ID, gzip CRC and catalog byte count and original SHA256, normalized vertices compared against available fingerprints. Blender mesh and image checks. Single view screened."
+}

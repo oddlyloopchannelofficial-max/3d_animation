@@ -144057,5 +144057,41 @@
     "muse_compatibility_status": "PENDING",
     "context": "Afghanistan, Hadda. Cleveland Museum of Art accession 1969.64",
     "regional_reference": null
+  },
+  {
+    "asset_id": "V32-CMA-134788",
+    "asset_name": "Monster Caryatid",
+    "classification": "International",
+    "category": "objects",
+    "batch": 205,
+    "original_source_url": "https://openaccess-api.clevelandart.org/api/artworks/134788",
+    "original_creator": "Cleveland Museum of Art (3D model provider)",
+    "license": "CC0-1.0",
+    "license_evidence": "https://openaccess-api.clevelandart.org/api/artworks/134788",
+    "primary_repository_path": "Assets/International/V32-CMA-134788.glb",
+    "repository": "muse-3d-objects",
+    "revision": "bcbc66805fabf3f62da6a6d42bae103db9fa0fc4",
+    "files": [
+      {
+        "path": "Assets/International/V32-CMA-134788.glb",
+        "bytes": 11763724,
+        "sha256": "d3601b384c8869953ffcf4c5d69eac84017f043427eff6e096fe107460502c5c",
+        "package": {
+          "path": "Delivery/V25/V32-CMA-134788.glb.gz",
+          "git_blob": "3041614d00586bc766fecd9fa97d2435da414133",
+          "sha256": "611631e8db1a8dbc798294ea64784ff9c4c9c2c77409d3cdcef3e66272c1c19d",
+          "bytes": 11734945,
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/3041614d00586bc766fecd9fa97d2435da414133"
+        }
+      }
+    ],
+    "sha256": "d3601b384c8869953ffcf4c5d69eac84017f043427eff6e096fe107460502c5c",
+    "preview_path": "https://github.com/oddlyloopchannelofficial-max/3d_animation/blob/v21-10k-real-acquisition/10K_3D_Asset_Library/Master_Control/Previews/V32-CMA-134788.jpg",
+    "github_verification_status": "PINNED",
+    "validation": "Master_Control/QUALITY_TRACKER.json#V32-CMA-134788",
+    "production_approval_status": "PENDING",
+    "muse_compatibility_status": "PENDING",
+    "context": "China, possibly from Xiangtangshan, Northern Qi dynasty (550–577). Cleveland Museum of Art accession 1957.357",
+    "regional_reference": null
   }
 ]
