@@ -114557,5 +114557,705 @@
     "model_structure": "VALID_GLTF_WITH_VERIFIED_DEPENDENCIES",
     "texture_check": "Original external texture references and Blender import verified",
     "visual_review": "Single diagnostic view screened; advanced review pending"
+  },
+  "V61-KAYKIT-FURNITURE-ARMCHAIR": {
+    "vertices": 442,
+    "faces": 528,
+    "edges": 953,
+    "small_faces": 0,
+    "uv": true,
+    "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+    "solid_primitives": 0,
+    "materials": 1,
+    "images": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "bounds": [
+      1.8,
+      1.6,
+      1.22406
+    ],
+    "armatures": 0,
+    "actions": 0,
+    "geometry": "c7bcfddaefb415dde61fba6b50b1233ac68f946ee449c32330d1b7f8fd47c653",
+    "blender": "4.3.2",
+    "textures": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "basic_status": "PASS_MINIMUM_INTEGRITY",
+    "model_structure": "VALID_GLTF_WITH_VERIFIED_DEPENDENCIES",
+    "texture_check": "Original external texture references and Blender import verified",
+    "visual_review": "Single diagnostic view screened; advanced review pending"
+  },
+  "V61-KAYKIT-FURNITURE-BED-DOUBLE-A": {
+    "vertices": 669,
+    "faces": 540,
+    "edges": 1123,
+    "small_faces": 0,
+    "uv": true,
+    "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+    "solid_primitives": 0,
+    "materials": 1,
+    "images": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "bounds": [
+      3.1,
+      3,
+      1
+    ],
+    "armatures": 0,
+    "actions": 0,
+    "geometry": "8bb3725a46ada13d1fc36750b6dd2e9178010f8e45965ff0c9283588f7681a17",
+    "blender": "4.3.2",
+    "textures": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "basic_status": "PASS_MINIMUM_INTEGRITY",
+    "model_structure": "VALID_GLTF_WITH_VERIFIED_DEPENDENCIES",
+    "texture_check": "Original external texture references and Blender import verified",
+    "visual_review": "Single diagnostic view screened; advanced review pending"
+  },
+  "V61-KAYKIT-FURNITURE-BED-SINGLE-A": {
+    "vertices": 600,
+    "faces": 474,
+    "edges": 996,
+    "small_faces": 0,
+    "uv": true,
+    "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+    "solid_primitives": 0,
+    "materials": 1,
+    "images": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "bounds": [
+      1.6,
+      3,
+      1
+    ],
+    "armatures": 0,
+    "actions": 0,
+    "geometry": "371c39d2fc7c78418f515095c005806a55147f197092f82e24b2b3bf4999e7d9",
+    "blender": "4.3.2",
+    "textures": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "basic_status": "PASS_MINIMUM_INTEGRITY",
+    "model_structure": "VALID_GLTF_WITH_VERIFIED_DEPENDENCIES",
+    "texture_check": "Original external texture references and Blender import verified",
+    "visual_review": "Single diagnostic view screened; advanced review pending"
+  },
+  "V61-KAYKIT-FURNITURE-BOOK-SINGLE": {
+    "vertices": 112,
+    "faces": 68,
+    "edges": 162,
+    "small_faces": 0,
+    "uv": true,
+    "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+    "solid_primitives": 0,
+    "materials": 1,
+    "images": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "bounds": [
+      0.26,
+      0.365,
+      0.5
+    ],
+    "armatures": 0,
+    "actions": 0,
+    "geometry": "e26138d82468c54474095ad0ff070432a6a87d92668fbb59a17c4f1a31846b1c",
+    "blender": "4.3.2",
+    "textures": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "basic_status": "PASS_MINIMUM_INTEGRITY",
+    "model_structure": "VALID_GLTF_WITH_VERIFIED_DEPENDENCIES",
+    "texture_check": "Original external texture references and Blender import verified",
+    "visual_review": "Single diagnostic view screened; advanced review pending"
+  },
+  "V61-KAYKIT-FURNITURE-CABINET-MEDIUM": {
+    "vertices": 648,
+    "faces": 428,
+    "edges": 968,
+    "small_faces": 0,
+    "uv": true,
+    "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+    "solid_primitives": 0,
+    "materials": 1,
+    "images": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "bounds": [
+      2,
+      1.00156,
+      1
+    ],
+    "armatures": 0,
+    "actions": 0,
+    "geometry": "9884e2950afeaf2fb40f474504827e6633cf12084f4bc1dced8a9bea1c36a48b",
+    "blender": "4.3.2",
+    "textures": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "basic_status": "PASS_MINIMUM_INTEGRITY",
+    "model_structure": "VALID_GLTF_WITH_VERIFIED_DEPENDENCIES",
+    "texture_check": "Original external texture references and Blender import verified",
+    "visual_review": "Single diagnostic view screened; advanced review pending"
+  },
+  "V61-KAYKIT-FURNITURE-CABINET-SMALL": {
+    "vertices": 548,
+    "faces": 322,
+    "edges": 757,
+    "small_faces": 0,
+    "uv": true,
+    "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+    "solid_primitives": 0,
+    "materials": 1,
+    "images": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "bounds": [
+      1,
+      1.00156,
+      1
+    ],
+    "armatures": 0,
+    "actions": 0,
+    "geometry": "4dc18b455f0200bb58dc29c720468ec77b6268ce1d8140e0650de209d36d63a1",
+    "blender": "4.3.2",
+    "textures": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "basic_status": "PASS_MINIMUM_INTEGRITY",
+    "model_structure": "VALID_GLTF_WITH_VERIFIED_DEPENDENCIES",
+    "texture_check": "Original external texture references and Blender import verified",
+    "visual_review": "Single diagnostic view screened; advanced review pending"
+  },
+  "V61-KAYKIT-FURNITURE-CACTUS-MEDIUM-A": {
+    "vertices": 464,
+    "faces": 448,
+    "edges": 900,
+    "small_faces": 0,
+    "uv": true,
+    "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+    "solid_primitives": 0,
+    "materials": 1,
+    "images": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "bounds": [
+      0.87991,
+      0.83684,
+      0.82725
+    ],
+    "armatures": 0,
+    "actions": 0,
+    "geometry": "7aae8bb33538ca6d6f1b97e7e24fec83b73d289e3389c17a49ce5dd5cff13930",
+    "blender": "4.3.2",
+    "textures": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "basic_status": "PASS_MINIMUM_INTEGRITY",
+    "model_structure": "VALID_GLTF_WITH_VERIFIED_DEPENDENCIES",
+    "texture_check": "Original external texture references and Blender import verified",
+    "visual_review": "Single diagnostic view screened; advanced review pending"
+  },
+  "V61-KAYKIT-FURNITURE-CHAIR-A": {
+    "vertices": 458,
+    "faces": 308,
+    "edges": 689,
+    "small_faces": 0,
+    "uv": true,
+    "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+    "solid_primitives": 0,
+    "materials": 1,
+    "images": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "bounds": [
+      0.75,
+      0.84513,
+      1.25833
+    ],
+    "armatures": 0,
+    "actions": 0,
+    "geometry": "b1411f433e462514e4faa8c5e98ba22c1d62d9032be56eb8e052d568df788462",
+    "blender": "4.3.2",
+    "textures": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "basic_status": "PASS_MINIMUM_INTEGRITY",
+    "model_structure": "VALID_GLTF_WITH_VERIFIED_DEPENDENCIES",
+    "texture_check": "Original external texture references and Blender import verified",
+    "visual_review": "Single diagnostic view screened; advanced review pending"
+  },
+  "V61-KAYKIT-FURNITURE-CHAIR-B": {
+    "vertices": 498,
+    "faces": 384,
+    "edges": 825,
+    "small_faces": 0,
+    "uv": true,
+    "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+    "solid_primitives": 0,
+    "materials": 1,
+    "images": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "bounds": [
+      0.75,
+      0.84513,
+      1.25833
+    ],
+    "armatures": 0,
+    "actions": 0,
+    "geometry": "4849ce45e130fe7aaf983628875cf8e78bacdea1ccc5e65768bcca65be88fc2d",
+    "blender": "4.3.2",
+    "textures": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "basic_status": "PASS_MINIMUM_INTEGRITY",
+    "model_structure": "VALID_GLTF_WITH_VERIFIED_DEPENDENCIES",
+    "texture_check": "Original external texture references and Blender import verified",
+    "visual_review": "Single diagnostic view screened; advanced review pending"
+  },
+  "V61-KAYKIT-FURNITURE-CHAIR-C": {
+    "vertices": 340,
+    "faces": 288,
+    "edges": 592,
+    "small_faces": 0,
+    "uv": true,
+    "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+    "solid_primitives": 0,
+    "materials": 1,
+    "images": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "bounds": [
+      0.75,
+      0.93562,
+      1.20294
+    ],
+    "armatures": 0,
+    "actions": 0,
+    "geometry": "b3d64a3c98e9433f6a0bab7447b3807ec07d34cb727f6bb1af802326dff731b5",
+    "blender": "4.3.2",
+    "textures": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "basic_status": "PASS_MINIMUM_INTEGRITY",
+    "model_structure": "VALID_GLTF_WITH_VERIFIED_DEPENDENCIES",
+    "texture_check": "Original external texture references and Blender import verified",
+    "visual_review": "Single diagnostic view screened; advanced review pending"
+  },
+  "V61-KAYKIT-FURNITURE-COUCH": {
+    "vertices": 550,
+    "faces": 636,
+    "edges": 1168,
+    "small_faces": 0,
+    "uv": true,
+    "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+    "solid_primitives": 0,
+    "materials": 1,
+    "images": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "bounds": [
+      3,
+      1.6,
+      1.22406
+    ],
+    "armatures": 0,
+    "actions": 0,
+    "geometry": "43c20d8a6e8a4d5067925fff22c715363e9f36f16757531aa18a1319a2e67606",
+    "blender": "4.3.2",
+    "textures": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "basic_status": "PASS_MINIMUM_INTEGRITY",
+    "model_structure": "VALID_GLTF_WITH_VERIFIED_DEPENDENCIES",
+    "texture_check": "Original external texture references and Blender import verified",
+    "visual_review": "Single diagnostic view screened; advanced review pending"
+  },
+  "V61-KAYKIT-FURNITURE-LAMP-STANDING": {
+    "vertices": 304,
+    "faces": 320,
+    "edges": 617,
+    "small_faces": 0,
+    "uv": true,
+    "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+    "solid_primitives": 0,
+    "materials": 1,
+    "images": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "bounds": [
+      1,
+      1,
+      2.52
+    ],
+    "armatures": 0,
+    "actions": 0,
+    "geometry": "823fc6af22b16adec3acfa59d1b53eb62abb357ee238c0f9246c099bba9ffe31",
+    "blender": "4.3.2",
+    "textures": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "basic_status": "PASS_MINIMUM_INTEGRITY",
+    "model_structure": "VALID_GLTF_WITH_VERIFIED_DEPENDENCIES",
+    "texture_check": "Original external texture references and Blender import verified",
+    "visual_review": "Single diagnostic view screened; advanced review pending"
+  },
+  "V61-KAYKIT-FURNITURE-LAMP-TABLE": {
+    "vertices": 327,
+    "faces": 392,
+    "edges": 715,
+    "small_faces": 0,
+    "uv": true,
+    "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+    "solid_primitives": 0,
+    "materials": 1,
+    "images": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "bounds": [
+      1,
+      1,
+      1.02167
+    ],
+    "armatures": 0,
+    "actions": 0,
+    "geometry": "9acc2c2865eb4bc1731a93e9dedb00eb00f38605e37a0b5bc938311023af46c2",
+    "blender": "4.3.2",
+    "textures": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "basic_status": "PASS_MINIMUM_INTEGRITY",
+    "model_structure": "VALID_GLTF_WITH_VERIFIED_DEPENDENCIES",
+    "texture_check": "Original external texture references and Blender import verified",
+    "visual_review": "Single diagnostic view screened; advanced review pending"
+  },
+  "V61-KAYKIT-FURNITURE-PICTUREFRAME-LARGE-A": {
+    "vertices": 88,
+    "faces": 60,
+    "edges": 134,
+    "small_faces": 0,
+    "uv": true,
+    "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+    "solid_primitives": 0,
+    "materials": 1,
+    "images": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "bounds": [
+      1.01,
+      0.2,
+      1.2
+    ],
+    "armatures": 0,
+    "actions": 0,
+    "geometry": "d24450f30f777664df9b5dbea2a70b777d8ee99ffd0815229b5fd4f2e9204015",
+    "blender": "4.3.2",
+    "textures": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "basic_status": "PASS_MINIMUM_INTEGRITY",
+    "model_structure": "VALID_GLTF_WITH_VERIFIED_DEPENDENCIES",
+    "texture_check": "Original external texture references and Blender import verified",
+    "visual_review": "Single diagnostic view screened; advanced review pending"
+  },
+  "V61-KAYKIT-FURNITURE-PICTUREFRAME-STANDING-A": {
+    "vertices": 114,
+    "faces": 74,
+    "edges": 168,
+    "small_faces": 0,
+    "uv": true,
+    "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+    "solid_primitives": 0,
+    "materials": 1,
+    "images": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "bounds": [
+      0.5,
+      0.37947,
+      0.61854
+    ],
+    "armatures": 0,
+    "actions": 0,
+    "geometry": "30e532825a19744140871a8d231b2882a9b3e53cd4a14d4d8bca19fa64c06ba2",
+    "blender": "4.3.2",
+    "textures": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "basic_status": "PASS_MINIMUM_INTEGRITY",
+    "model_structure": "VALID_GLTF_WITH_VERIFIED_DEPENDENCIES",
+    "texture_check": "Original external texture references and Blender import verified",
+    "visual_review": "Single diagnostic view screened; advanced review pending"
+  },
+  "V61-KAYKIT-FURNITURE-PILLOW-A": {
+    "vertices": 69,
+    "faces": 86,
+    "edges": 153,
+    "small_faces": 0,
+    "uv": true,
+    "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+    "solid_primitives": 0,
+    "materials": 1,
+    "images": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "bounds": [
+      0.65,
+      0.5,
+      0.2
+    ],
+    "armatures": 0,
+    "actions": 0,
+    "geometry": "c539c854cab45b9aa36fecf9d44b8357515a987ad99ee8cf1a5598301a5a9263",
+    "blender": "4.3.2",
+    "textures": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "basic_status": "PASS_MINIMUM_INTEGRITY",
+    "model_structure": "VALID_GLTF_WITH_VERIFIED_DEPENDENCIES",
+    "texture_check": "Original external texture references and Blender import verified",
+    "visual_review": "Single diagnostic view screened; advanced review pending"
+  },
+  "V61-KAYKIT-FURNITURE-RUG-OVAL-A": {
+    "vertices": 172,
+    "faces": 176,
+    "edges": 346,
+    "small_faces": 0,
+    "uv": true,
+    "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+    "solid_primitives": 0,
+    "materials": 1,
+    "images": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "bounds": [
+      3,
+      2,
+      0.1
+    ],
+    "armatures": 0,
+    "actions": 0,
+    "geometry": "6ae7da76024a4a6d48992b50d4d51e68c5c1431510b01fc7242bcf94b01aab0f",
+    "blender": "4.3.2",
+    "textures": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "basic_status": "PASS_MINIMUM_INTEGRITY",
+    "model_structure": "VALID_GLTF_WITH_VERIFIED_DEPENDENCIES",
+    "texture_check": "Original external texture references and Blender import verified",
+    "visual_review": "Single diagnostic view screened; advanced review pending"
+  },
+  "V61-KAYKIT-FURNITURE-RUG-RECTANGLE-A": {
+    "vertices": 48,
+    "faces": 44,
+    "edges": 90,
+    "small_faces": 0,
+    "uv": true,
+    "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+    "solid_primitives": 0,
+    "materials": 1,
+    "images": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "bounds": [
+      3,
+      2,
+      0.1
+    ],
+    "armatures": 0,
+    "actions": 0,
+    "geometry": "52868e8c190c376fa93eb4c13b223b13979669af6e6a854fdb66adca72fa8ec8",
+    "blender": "4.3.2",
+    "textures": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "basic_status": "PASS_MINIMUM_INTEGRITY",
+    "model_structure": "VALID_GLTF_WITH_VERIFIED_DEPENDENCIES",
+    "texture_check": "Original external texture references and Blender import verified",
+    "visual_review": "Single diagnostic view screened; advanced review pending"
+  },
+  "V61-KAYKIT-FURNITURE-TABLE-LOW": {
+    "vertices": 336,
+    "faces": 276,
+    "edges": 578,
+    "small_faces": 0,
+    "uv": true,
+    "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+    "solid_primitives": 0,
+    "materials": 1,
+    "images": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "bounds": [
+      2.4,
+      1.5,
+      0.5
+    ],
+    "armatures": 0,
+    "actions": 0,
+    "geometry": "34801e9f438460945dadc4b72ada0e96a36920133e448ec428cb9fdd717ea1e8",
+    "blender": "4.3.2",
+    "textures": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "basic_status": "PASS_MINIMUM_INTEGRITY",
+    "model_structure": "VALID_GLTF_WITH_VERIFIED_DEPENDENCIES",
+    "texture_check": "Original external texture references and Blender import verified",
+    "visual_review": "Single diagnostic view screened; advanced review pending"
+  },
+  "V61-KAYKIT-FURNITURE-TABLE-MEDIUM": {
+    "vertices": 260,
+    "faces": 168,
+    "edges": 382,
+    "small_faces": 0,
+    "uv": true,
+    "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+    "solid_primitives": 0,
+    "materials": 1,
+    "images": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "bounds": [
+      2,
+      2,
+      1
+    ],
+    "armatures": 0,
+    "actions": 0,
+    "geometry": "fe7198d0e2076c33dd60e717f684588fdbae144543e67dce72e0c776d678c8ce",
+    "blender": "4.3.2",
+    "textures": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "basic_status": "PASS_MINIMUM_INTEGRITY",
+    "model_structure": "VALID_GLTF_WITH_VERIFIED_DEPENDENCIES",
+    "texture_check": "Original external texture references and Blender import verified",
+    "visual_review": "Single diagnostic view screened; advanced review pending"
   }
 }

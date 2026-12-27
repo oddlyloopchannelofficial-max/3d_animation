@@ -259045,5 +259045,1616 @@
     "description": "Wall-mounted towel rail with folded towel.",
     "validation": "Master_Control/QUALITY_TRACKER.json",
     "visual_review": "Single diagnostic view screened; advanced review pending."
+  },
+  {
+    "id": "V61-KAYKIT-FURNITURE-ARMCHAIR",
+    "name": "Upholstered armchair",
+    "source": "https://github.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0/blob/96d5930a8dbdb363409bbc2d3341718b00e17c9c/addons/kaykit_furniture_bits/Assets/gltf/armchair.gltf",
+    "download": "https://raw.githubusercontent.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0/96d5930a8dbdb363409bbc2d3341718b00e17c9c/addons/kaykit_furniture_bits/Assets/gltf/armchair.gltf",
+    "sha256": "5236bd9c4945fb60d5ac4d4b064c0c0c74bcded1c280b474d3899a1d84d68b25",
+    "bytes": 35936,
+    "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-ARMCHAIR/armchair.gltf",
+    "batch": 243,
+    "region": "International",
+    "context": "International generic stylized household furniture or decor; no documented Indian-specific provenance.",
+    "regional_reference": null,
+    "repo": "muse-3d-objects",
+    "category": "objects",
+    "primary_sha256": "5236bd9c4945fb60d5ac4d4b064c0c0c74bcded1c280b474d3899a1d84d68b25",
+    "files": [
+      {
+        "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-ARMCHAIR/armchair.gltf",
+        "sha256": "5236bd9c4945fb60d5ac4d4b064c0c0c74bcded1c280b474d3899a1d84d68b25",
+        "bytes": 3019,
+        "git_blob": "9688c7722a9650fefebb922620f9d5880fdafeee",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/9688c7722a9650fefebb922620f9d5880fdafeee"
+      },
+      {
+        "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-ARMCHAIR/armchair.bin",
+        "sha256": "7e8762add696dc52fe545c3f25d6d25331e70f2fafbdf9ea79de75a75effec2b",
+        "bytes": 17312,
+        "git_blob": "162d03fbf28131b27dd005715006135fe13c9683",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/162d03fbf28131b27dd005715006135fe13c9683"
+      },
+      {
+        "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-ARMCHAIR/furniturebits_texture.png",
+        "sha256": "de62db37a80d1801c3d9eb674890ae04b04469e0c149481a51fa250562c628dc",
+        "bytes": 15605,
+        "git_blob": "2ede163e2773ee5cbb1d0cf0d824b427093c2454",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/2ede163e2773ee5cbb1d0cf0d824b427093c2454"
+      }
+    ],
+    "remote_commit": "5001681f228dae49273783d8d2d65b7d278fa282",
+    "remote_verified": true,
+    "master_commit": null,
+    "repository_url": "https://github.com/oddlyloopchannelofficial-max/muse-3d-objects",
+    "preview": "Previews/V61-KAYKIT-FURNITURE-ARMCHAIR.jpg",
+    "preview_local": null,
+    "preview_file": {
+      "path": "Previews/V61-KAYKIT-FURNITURE-ARMCHAIR.jpg",
+      "bytes": 12234,
+      "sha256": "c1bf7ed8f4f91159eb17a28a2915de2bc3a68300d094dbf02a6f403900fb5a0b",
+      "git_blob": "84e84b76153feefe20a94095559c4561d8cc28c0"
+    },
+    "preview_url": "https://github.com/oddlyloopchannelofficial-max/muse-3d-objects/blob/5001681f228dae49273783d8d2d65b7d278fa282/Previews/V61-KAYKIT-FURNITURE-ARMCHAIR.jpg",
+    "license": "CC0-1.0",
+    "creator": "Kay Lousberg",
+    "evidence": "https://github.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0/blob/96d5930a8dbdb363409bbc2d3341718b00e17c9c/LICENSE.txt",
+    "redistribution": "CC0-1.0",
+    "attribution_required": false,
+    "attribution_notice": "Upholstered armchair — Kay Lousberg (KayKit: Furniture Bits 1.0), CC0 1.0 Universal https://creativecommons.org/publicdomain/zero/1.0/.\nOriginal model: https://github.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0/blob/96d5930a8dbdb363409bbc2d3341718b00e17c9c/addons/kaykit_furniture_bits/Assets/gltf/armchair.gltf\nPublisher pack license: https://github.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0/blob/96d5930a8dbdb363409bbc2d3341718b00e17c9c/LICENSE.txt\nOriginal files and SHA-256: armchair.gltf 5236bd9c4945fb60d5ac4d4b064c0c0c74bcded1c280b474d3899a1d84d68b25\narmchair.bin 7e8762add696dc52fe545c3f25d6d25331e70f2fafbdf9ea79de75a75effec2b\nfurniturebits_texture.png de62db37a80d1801c3d9eb674890ae04b04469e0c149481a51fa250562c628dc\nPublisher CC0 pack grant covers original geometry and included original texture atlas. Diagnostic screen showed no obvious third-party branding; no guarantee of undisclosed rights. Attribution optional. Preserve the verified original dependency paths. Physical scale and production review pending.\n",
+    "quality_grade": "REVIEW_REQUIRED",
+    "status": "REVIEW_REQUIRED",
+    "selectable": false,
+    "counted_download": true,
+    "dependencies": [
+      "Assets/International/V61-243/V61-KAYKIT-FURNITURE-ARMCHAIR/armchair.bin",
+      "Assets/International/V61-243/V61-KAYKIT-FURNITURE-ARMCHAIR/furniturebits_texture.png"
+    ],
+    "textures": 1,
+    "muse_compatibility": "LIVE_TEST_PENDING",
+    "tags": [
+      "upholstered",
+      "armchair",
+      "furniture",
+      "objects",
+      "household",
+      "low poly",
+      "international"
+    ],
+    "description": "Blue upholstered single-seat armchair with arms.",
+    "validation": "Master_Control/QUALITY_TRACKER.json",
+    "visual_review": "Single diagnostic view screened; advanced review pending."
+  },
+  {
+    "id": "V61-KAYKIT-FURNITURE-BED-DOUBLE-A",
+    "name": "Double bed",
+    "source": "https://github.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0/blob/96d5930a8dbdb363409bbc2d3341718b00e17c9c/addons/kaykit_furniture_bits/Assets/gltf/bed_double_A.gltf",
+    "download": "https://raw.githubusercontent.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0/96d5930a8dbdb363409bbc2d3341718b00e17c9c/addons/kaykit_furniture_bits/Assets/gltf/bed_double_A.gltf",
+    "sha256": "55451127bbeb9734bb88c1a761a6246eaaf89ac33eee2f703d78053719e5c4e5",
+    "bytes": 43264,
+    "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-BED-DOUBLE-A/bed_double_A.gltf",
+    "batch": 243,
+    "region": "International",
+    "context": "International generic stylized household furniture or decor; no documented Indian-specific provenance.",
+    "regional_reference": null,
+    "repo": "muse-3d-objects",
+    "category": "objects",
+    "primary_sha256": "55451127bbeb9734bb88c1a761a6246eaaf89ac33eee2f703d78053719e5c4e5",
+    "files": [
+      {
+        "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-BED-DOUBLE-A/bed_double_A.gltf",
+        "sha256": "55451127bbeb9734bb88c1a761a6246eaaf89ac33eee2f703d78053719e5c4e5",
+        "bytes": 3011,
+        "git_blob": "2e968e0357ebda1d527d99301e2e4c42b41a26ca",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/2e968e0357ebda1d527d99301e2e4c42b41a26ca"
+      },
+      {
+        "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-BED-DOUBLE-A/bed_double_A.bin",
+        "sha256": "0eb1bc50981bdb0c0ff95b30b6783dc5d40fd61497a4a21165d366e301c6e53c",
+        "bytes": 24648,
+        "git_blob": "1864b82b06ab43e92ef222139464018ddfcacb59",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/1864b82b06ab43e92ef222139464018ddfcacb59"
+      },
+      {
+        "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-BED-DOUBLE-A/furniturebits_texture.png",
+        "sha256": "de62db37a80d1801c3d9eb674890ae04b04469e0c149481a51fa250562c628dc",
+        "bytes": 15605,
+        "git_blob": "2ede163e2773ee5cbb1d0cf0d824b427093c2454",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/2ede163e2773ee5cbb1d0cf0d824b427093c2454"
+      }
+    ],
+    "remote_commit": "5001681f228dae49273783d8d2d65b7d278fa282",
+    "remote_verified": true,
+    "master_commit": null,
+    "repository_url": "https://github.com/oddlyloopchannelofficial-max/muse-3d-objects",
+    "preview": "Previews/V61-KAYKIT-FURNITURE-BED-DOUBLE-A.jpg",
+    "preview_local": null,
+    "preview_file": {
+      "path": "Previews/V61-KAYKIT-FURNITURE-BED-DOUBLE-A.jpg",
+      "bytes": 8519,
+      "sha256": "32d588cc0b6d0e763fab4ce6fc0f25ab7b3cbbe8988de43f43cae1dc370aa3b0",
+      "git_blob": "f61d82b61399763f47f6ea485090c52ad679d164"
+    },
+    "preview_url": "https://github.com/oddlyloopchannelofficial-max/muse-3d-objects/blob/5001681f228dae49273783d8d2d65b7d278fa282/Previews/V61-KAYKIT-FURNITURE-BED-DOUBLE-A.jpg",
+    "license": "CC0-1.0",
+    "creator": "Kay Lousberg",
+    "evidence": "https://github.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0/blob/96d5930a8dbdb363409bbc2d3341718b00e17c9c/LICENSE.txt",
+    "redistribution": "CC0-1.0",
+    "attribution_required": false,
+    "attribution_notice": "Double bed — Kay Lousberg (KayKit: Furniture Bits 1.0), CC0 1.0 Universal https://creativecommons.org/publicdomain/zero/1.0/.\nOriginal model: https://github.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0/blob/96d5930a8dbdb363409bbc2d3341718b00e17c9c/addons/kaykit_furniture_bits/Assets/gltf/bed_double_A.gltf\nPublisher pack license: https://github.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0/blob/96d5930a8dbdb363409bbc2d3341718b00e17c9c/LICENSE.txt\nOriginal files and SHA-256: bed_double_A.gltf 55451127bbeb9734bb88c1a761a6246eaaf89ac33eee2f703d78053719e5c4e5\nbed_double_A.bin 0eb1bc50981bdb0c0ff95b30b6783dc5d40fd61497a4a21165d366e301c6e53c\nfurniturebits_texture.png de62db37a80d1801c3d9eb674890ae04b04469e0c149481a51fa250562c628dc\nPublisher CC0 pack grant covers original geometry and included original texture atlas. Diagnostic screen showed no obvious third-party branding; no guarantee of undisclosed rights. Attribution optional. Preserve the verified original dependency paths. Physical scale and production review pending.\n",
+    "quality_grade": "REVIEW_REQUIRED",
+    "status": "REVIEW_REQUIRED",
+    "selectable": false,
+    "counted_download": true,
+    "dependencies": [
+      "Assets/International/V61-243/V61-KAYKIT-FURNITURE-BED-DOUBLE-A/bed_double_A.bin",
+      "Assets/International/V61-243/V61-KAYKIT-FURNITURE-BED-DOUBLE-A/furniturebits_texture.png"
+    ],
+    "textures": 1,
+    "muse_compatibility": "LIVE_TEST_PENDING",
+    "tags": [
+      "double",
+      "bed",
+      "furniture",
+      "objects",
+      "household",
+      "low poly",
+      "international"
+    ],
+    "description": "Double bed with wooden frame, blue bedding and two pillows.",
+    "validation": "Master_Control/QUALITY_TRACKER.json",
+    "visual_review": "Single diagnostic view screened; advanced review pending."
+  },
+  {
+    "id": "V61-KAYKIT-FURNITURE-BED-SINGLE-A",
+    "name": "Single bed",
+    "source": "https://github.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0/blob/96d5930a8dbdb363409bbc2d3341718b00e17c9c/addons/kaykit_furniture_bits/Assets/gltf/bed_single_A.gltf",
+    "download": "https://raw.githubusercontent.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0/96d5930a8dbdb363409bbc2d3341718b00e17c9c/addons/kaykit_furniture_bits/Assets/gltf/bed_single_A.gltf",
+    "sha256": "7b2852bb66bf82cad3e0d03a499b1480879790fa66b645347e3e73761c4fe3f5",
+    "bytes": 40658,
+    "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-BED-SINGLE-A/bed_single_A.gltf",
+    "batch": 243,
+    "region": "International",
+    "context": "International generic stylized household furniture or decor; no documented Indian-specific provenance.",
+    "regional_reference": null,
+    "repo": "muse-3d-objects",
+    "category": "objects",
+    "primary_sha256": "7b2852bb66bf82cad3e0d03a499b1480879790fa66b645347e3e73761c4fe3f5",
+    "files": [
+      {
+        "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-BED-SINGLE-A/bed_single_A.gltf",
+        "sha256": "7b2852bb66bf82cad3e0d03a499b1480879790fa66b645347e3e73761c4fe3f5",
+        "bytes": 3009,
+        "git_blob": "4f7db3128a0d5da65133dc3707fc7c8738cb41cb",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/4f7db3128a0d5da65133dc3707fc7c8738cb41cb"
+      },
+      {
+        "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-BED-SINGLE-A/bed_single_A.bin",
+        "sha256": "fc7631db4540d31cbe76dac3c672bc8836ee302796d14bba428bda84b9237f5b",
+        "bytes": 22044,
+        "git_blob": "018d6112b64aecc903cb401f5ffafbe32eacb848",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/018d6112b64aecc903cb401f5ffafbe32eacb848"
+      },
+      {
+        "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-BED-SINGLE-A/furniturebits_texture.png",
+        "sha256": "de62db37a80d1801c3d9eb674890ae04b04469e0c149481a51fa250562c628dc",
+        "bytes": 15605,
+        "git_blob": "2ede163e2773ee5cbb1d0cf0d824b427093c2454",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/2ede163e2773ee5cbb1d0cf0d824b427093c2454"
+      }
+    ],
+    "remote_commit": "5001681f228dae49273783d8d2d65b7d278fa282",
+    "remote_verified": true,
+    "master_commit": null,
+    "repository_url": "https://github.com/oddlyloopchannelofficial-max/muse-3d-objects",
+    "preview": "Previews/V61-KAYKIT-FURNITURE-BED-SINGLE-A.jpg",
+    "preview_local": null,
+    "preview_file": {
+      "path": "Previews/V61-KAYKIT-FURNITURE-BED-SINGLE-A.jpg",
+      "bytes": 5846,
+      "sha256": "17dc8b3bb284209ef9b935d95a4e68304fac08357f8e07b57e6a48ec7f6f3351",
+      "git_blob": "301b3dae643175f0a844c4c66561f6e143277c2d"
+    },
+    "preview_url": "https://github.com/oddlyloopchannelofficial-max/muse-3d-objects/blob/5001681f228dae49273783d8d2d65b7d278fa282/Previews/V61-KAYKIT-FURNITURE-BED-SINGLE-A.jpg",
+    "license": "CC0-1.0",
+    "creator": "Kay Lousberg",
+    "evidence": "https://github.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0/blob/96d5930a8dbdb363409bbc2d3341718b00e17c9c/LICENSE.txt",
+    "redistribution": "CC0-1.0",
+    "attribution_required": false,
+    "attribution_notice": "Single bed — Kay Lousberg (KayKit: Furniture Bits 1.0), CC0 1.0 Universal https://creativecommons.org/publicdomain/zero/1.0/.\nOriginal model: https://github.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0/blob/96d5930a8dbdb363409bbc2d3341718b00e17c9c/addons/kaykit_furniture_bits/Assets/gltf/bed_single_A.gltf\nPublisher pack license: https://github.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0/blob/96d5930a8dbdb363409bbc2d3341718b00e17c9c/LICENSE.txt\nOriginal files and SHA-256: bed_single_A.gltf 7b2852bb66bf82cad3e0d03a499b1480879790fa66b645347e3e73761c4fe3f5\nbed_single_A.bin fc7631db4540d31cbe76dac3c672bc8836ee302796d14bba428bda84b9237f5b\nfurniturebits_texture.png de62db37a80d1801c3d9eb674890ae04b04469e0c149481a51fa250562c628dc\nPublisher CC0 pack grant covers original geometry and included original texture atlas. Diagnostic screen showed no obvious third-party branding; no guarantee of undisclosed rights. Attribution optional. Preserve the verified original dependency paths. Physical scale and production review pending.\n",
+    "quality_grade": "REVIEW_REQUIRED",
+    "status": "REVIEW_REQUIRED",
+    "selectable": false,
+    "counted_download": true,
+    "dependencies": [
+      "Assets/International/V61-243/V61-KAYKIT-FURNITURE-BED-SINGLE-A/bed_single_A.bin",
+      "Assets/International/V61-243/V61-KAYKIT-FURNITURE-BED-SINGLE-A/furniturebits_texture.png"
+    ],
+    "textures": 1,
+    "muse_compatibility": "LIVE_TEST_PENDING",
+    "tags": [
+      "single",
+      "bed",
+      "furniture",
+      "objects",
+      "household",
+      "low poly",
+      "international"
+    ],
+    "description": "Single bed with wooden frame and blue bedding.",
+    "validation": "Master_Control/QUALITY_TRACKER.json",
+    "visual_review": "Single diagnostic view screened; advanced review pending."
+  },
+  {
+    "id": "V61-KAYKIT-FURNITURE-BOOK-SINGLE",
+    "name": "Closed book",
+    "source": "https://github.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0/blob/96d5930a8dbdb363409bbc2d3341718b00e17c9c/addons/kaykit_furniture_bits/Assets/gltf/book_single.gltf",
+    "download": "https://raw.githubusercontent.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0/96d5930a8dbdb363409bbc2d3341718b00e17c9c/addons/kaykit_furniture_bits/Assets/gltf/book_single.gltf",
+    "sha256": "7b86695b060681fc6de8ac70fc1f24b870edcaf84bfe4ed98b7e706ae594d464",
+    "bytes": 22653,
+    "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-BOOK-SINGLE/book_single.gltf",
+    "batch": 243,
+    "region": "International",
+    "context": "International generic stylized household furniture or decor; no documented Indian-specific provenance.",
+    "regional_reference": null,
+    "repo": "muse-3d-objects",
+    "category": "objects",
+    "primary_sha256": "7b86695b060681fc6de8ac70fc1f24b870edcaf84bfe4ed98b7e706ae594d464",
+    "files": [
+      {
+        "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-BOOK-SINGLE/book_single.gltf",
+        "sha256": "7b86695b060681fc6de8ac70fc1f24b870edcaf84bfe4ed98b7e706ae594d464",
+        "bytes": 3056,
+        "git_blob": "43e3c35b272527d91db509c56f27a13b3c059aff",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/43e3c35b272527d91db509c56f27a13b3c059aff"
+      },
+      {
+        "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-BOOK-SINGLE/book_single.bin",
+        "sha256": "0aa0921f471184039e85488a80041a0b4aee6f68589ad53077eea03f4659d66c",
+        "bytes": 3992,
+        "git_blob": "61749f6e7200c47baff300e3e5b4ae0531817a8e",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/61749f6e7200c47baff300e3e5b4ae0531817a8e"
+      },
+      {
+        "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-BOOK-SINGLE/furniturebits_texture.png",
+        "sha256": "de62db37a80d1801c3d9eb674890ae04b04469e0c149481a51fa250562c628dc",
+        "bytes": 15605,
+        "git_blob": "2ede163e2773ee5cbb1d0cf0d824b427093c2454",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/2ede163e2773ee5cbb1d0cf0d824b427093c2454"
+      }
+    ],
+    "remote_commit": "5001681f228dae49273783d8d2d65b7d278fa282",
+    "remote_verified": true,
+    "master_commit": null,
+    "repository_url": "https://github.com/oddlyloopchannelofficial-max/muse-3d-objects",
+    "preview": "Previews/V61-KAYKIT-FURNITURE-BOOK-SINGLE.jpg",
+    "preview_local": null,
+    "preview_file": {
+      "path": "Previews/V61-KAYKIT-FURNITURE-BOOK-SINGLE.jpg",
+      "bytes": 9850,
+      "sha256": "376983fc835716dd98b17e3a7cf4b88fa257bbf16665304b818af248c09364b3",
+      "git_blob": "351cdc3ec4ff216318e32acc34e6bd3bff74d4e8"
+    },
+    "preview_url": "https://github.com/oddlyloopchannelofficial-max/muse-3d-objects/blob/5001681f228dae49273783d8d2d65b7d278fa282/Previews/V61-KAYKIT-FURNITURE-BOOK-SINGLE.jpg",
+    "license": "CC0-1.0",
+    "creator": "Kay Lousberg",
+    "evidence": "https://github.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0/blob/96d5930a8dbdb363409bbc2d3341718b00e17c9c/LICENSE.txt",
+    "redistribution": "CC0-1.0",
+    "attribution_required": false,
+    "attribution_notice": "Closed book — Kay Lousberg (KayKit: Furniture Bits 1.0), CC0 1.0 Universal https://creativecommons.org/publicdomain/zero/1.0/.\nOriginal model: https://github.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0/blob/96d5930a8dbdb363409bbc2d3341718b00e17c9c/addons/kaykit_furniture_bits/Assets/gltf/book_single.gltf\nPublisher pack license: https://github.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0/blob/96d5930a8dbdb363409bbc2d3341718b00e17c9c/LICENSE.txt\nOriginal files and SHA-256: book_single.gltf 7b86695b060681fc6de8ac70fc1f24b870edcaf84bfe4ed98b7e706ae594d464\nbook_single.bin 0aa0921f471184039e85488a80041a0b4aee6f68589ad53077eea03f4659d66c\nfurniturebits_texture.png de62db37a80d1801c3d9eb674890ae04b04469e0c149481a51fa250562c628dc\nPublisher CC0 pack grant covers original geometry and included original texture atlas. Diagnostic screen showed no obvious third-party branding; no guarantee of undisclosed rights. Attribution optional. Preserve the verified original dependency paths. Physical scale and production review pending.\n",
+    "quality_grade": "REVIEW_REQUIRED",
+    "status": "REVIEW_REQUIRED",
+    "selectable": false,
+    "counted_download": true,
+    "dependencies": [
+      "Assets/International/V61-243/V61-KAYKIT-FURNITURE-BOOK-SINGLE/book_single.bin",
+      "Assets/International/V61-243/V61-KAYKIT-FURNITURE-BOOK-SINGLE/furniturebits_texture.png"
+    ],
+    "textures": 1,
+    "muse_compatibility": "LIVE_TEST_PENDING",
+    "tags": [
+      "closed",
+      "book",
+      "household",
+      "objects",
+      "low poly",
+      "international"
+    ],
+    "description": "Stylized closed book with pale pages and tan cover.",
+    "validation": "Master_Control/QUALITY_TRACKER.json",
+    "visual_review": "Single diagnostic view screened; advanced review pending."
+  },
+  {
+    "id": "V61-KAYKIT-FURNITURE-CABINET-MEDIUM",
+    "name": "Wide drawer cabinet",
+    "source": "https://github.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0/blob/96d5930a8dbdb363409bbc2d3341718b00e17c9c/addons/kaykit_furniture_bits/Assets/gltf/cabinet_medium.gltf",
+    "download": "https://raw.githubusercontent.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0/96d5930a8dbdb363409bbc2d3341718b00e17c9c/addons/kaykit_furniture_bits/Assets/gltf/cabinet_medium.gltf",
+    "sha256": "139419c479c6f8b38ac24e12ce85bf81a199e05067a544db879f7e403446c9dc",
+    "bytes": 41909,
+    "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-CABINET-MEDIUM/cabinet_medium.gltf",
+    "batch": 243,
+    "region": "International",
+    "context": "International generic stylized household furniture or decor; no documented Indian-specific provenance.",
+    "regional_reference": null,
+    "repo": "muse-3d-objects",
+    "category": "objects",
+    "primary_sha256": "139419c479c6f8b38ac24e12ce85bf81a199e05067a544db879f7e403446c9dc",
+    "files": [
+      {
+        "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-CABINET-MEDIUM/cabinet_medium.gltf",
+        "sha256": "139419c479c6f8b38ac24e12ce85bf81a199e05067a544db879f7e403446c9dc",
+        "bytes": 3000,
+        "git_blob": "e7933c7ea8f0474b5a75eab6a68b8a9f83422312",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/e7933c7ea8f0474b5a75eab6a68b8a9f83422312"
+      },
+      {
+        "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-CABINET-MEDIUM/cabinet_medium.bin",
+        "sha256": "3fc4bff757a36226ecb9504dd6e9d031a5a6c957cb9cc2bb636f12ab49e877e6",
+        "bytes": 23304,
+        "git_blob": "e6c4ce1e6a9d2037def613fb8b03bf079509f52f",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/e6c4ce1e6a9d2037def613fb8b03bf079509f52f"
+      },
+      {
+        "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-CABINET-MEDIUM/furniturebits_texture.png",
+        "sha256": "de62db37a80d1801c3d9eb674890ae04b04469e0c149481a51fa250562c628dc",
+        "bytes": 15605,
+        "git_blob": "2ede163e2773ee5cbb1d0cf0d824b427093c2454",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/2ede163e2773ee5cbb1d0cf0d824b427093c2454"
+      }
+    ],
+    "remote_commit": "5001681f228dae49273783d8d2d65b7d278fa282",
+    "remote_verified": true,
+    "master_commit": null,
+    "repository_url": "https://github.com/oddlyloopchannelofficial-max/muse-3d-objects",
+    "preview": "Previews/V61-KAYKIT-FURNITURE-CABINET-MEDIUM.jpg",
+    "preview_local": null,
+    "preview_file": {
+      "path": "Previews/V61-KAYKIT-FURNITURE-CABINET-MEDIUM.jpg",
+      "bytes": 8910,
+      "sha256": "f844b891e07b72e25bcd6ba769d1ff87f759c64b1e8339188c553841e426c0ab",
+      "git_blob": "0624da258fcbe4aa9e2f2b2070517fc2d93a2e86"
+    },
+    "preview_url": "https://github.com/oddlyloopchannelofficial-max/muse-3d-objects/blob/5001681f228dae49273783d8d2d65b7d278fa282/Previews/V61-KAYKIT-FURNITURE-CABINET-MEDIUM.jpg",
+    "license": "CC0-1.0",
+    "creator": "Kay Lousberg",
+    "evidence": "https://github.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0/blob/96d5930a8dbdb363409bbc2d3341718b00e17c9c/LICENSE.txt",
+    "redistribution": "CC0-1.0",
+    "attribution_required": false,
+    "attribution_notice": "Wide drawer cabinet — Kay Lousberg (KayKit: Furniture Bits 1.0), CC0 1.0 Universal https://creativecommons.org/publicdomain/zero/1.0/.\nOriginal model: https://github.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0/blob/96d5930a8dbdb363409bbc2d3341718b00e17c9c/addons/kaykit_furniture_bits/Assets/gltf/cabinet_medium.gltf\nPublisher pack license: https://github.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0/blob/96d5930a8dbdb363409bbc2d3341718b00e17c9c/LICENSE.txt\nOriginal files and SHA-256: cabinet_medium.gltf 139419c479c6f8b38ac24e12ce85bf81a199e05067a544db879f7e403446c9dc\ncabinet_medium.bin 3fc4bff757a36226ecb9504dd6e9d031a5a6c957cb9cc2bb636f12ab49e877e6\nfurniturebits_texture.png de62db37a80d1801c3d9eb674890ae04b04469e0c149481a51fa250562c628dc\nPublisher CC0 pack grant covers original geometry and included original texture atlas. Diagnostic screen showed no obvious third-party branding; no guarantee of undisclosed rights. Attribution optional. Preserve the verified original dependency paths. Physical scale and production review pending.\n",
+    "quality_grade": "REVIEW_REQUIRED",
+    "status": "REVIEW_REQUIRED",
+    "selectable": false,
+    "counted_download": true,
+    "dependencies": [
+      "Assets/International/V61-243/V61-KAYKIT-FURNITURE-CABINET-MEDIUM/cabinet_medium.bin",
+      "Assets/International/V61-243/V61-KAYKIT-FURNITURE-CABINET-MEDIUM/furniturebits_texture.png"
+    ],
+    "textures": 1,
+    "muse_compatibility": "LIVE_TEST_PENDING",
+    "tags": [
+      "wide",
+      "drawer",
+      "cabinet",
+      "furniture",
+      "objects",
+      "household",
+      "low poly",
+      "international"
+    ],
+    "description": "Wide low wooden drawer cabinet.",
+    "validation": "Master_Control/QUALITY_TRACKER.json",
+    "visual_review": "Single diagnostic view screened; advanced review pending."
+  },
+  {
+    "id": "V61-KAYKIT-FURNITURE-CABINET-SMALL",
+    "name": "Bedside drawer cabinet",
+    "source": "https://github.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0/blob/96d5930a8dbdb363409bbc2d3341718b00e17c9c/addons/kaykit_furniture_bits/Assets/gltf/cabinet_small.gltf",
+    "download": "https://raw.githubusercontent.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0/96d5930a8dbdb363409bbc2d3341718b00e17c9c/addons/kaykit_furniture_bits/Assets/gltf/cabinet_small.gltf",
+    "sha256": "06ce4ee6232ee68e791927e838bb8e77c11391b7de9ba3141374626a910772e5",
+    "bytes": 38074,
+    "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-CABINET-SMALL/cabinet_small.gltf",
+    "batch": 243,
+    "region": "International",
+    "context": "International generic stylized household furniture or decor; no documented Indian-specific provenance.",
+    "regional_reference": null,
+    "repo": "muse-3d-objects",
+    "category": "objects",
+    "primary_sha256": "06ce4ee6232ee68e791927e838bb8e77c11391b7de9ba3141374626a910772e5",
+    "files": [
+      {
+        "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-CABINET-SMALL/cabinet_small.gltf",
+        "sha256": "06ce4ee6232ee68e791927e838bb8e77c11391b7de9ba3141374626a910772e5",
+        "bytes": 3001,
+        "git_blob": "a7e13c37e23e71a71bbaeb4bac5be6bfbfa20551",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/a7e13c37e23e71a71bbaeb4bac5be6bfbfa20551"
+      },
+      {
+        "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-CABINET-SMALL/cabinet_small.bin",
+        "sha256": "b29dfd659c0b0f7b5a97377e42b52ebcd8245780bcbf024b383f45ec0e59641d",
+        "bytes": 19468,
+        "git_blob": "fdbd0fa7552ce2e79ef42203bc4bd5af8c059454",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/fdbd0fa7552ce2e79ef42203bc4bd5af8c059454"
+      },
+      {
+        "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-CABINET-SMALL/furniturebits_texture.png",
+        "sha256": "de62db37a80d1801c3d9eb674890ae04b04469e0c149481a51fa250562c628dc",
+        "bytes": 15605,
+        "git_blob": "2ede163e2773ee5cbb1d0cf0d824b427093c2454",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/2ede163e2773ee5cbb1d0cf0d824b427093c2454"
+      }
+    ],
+    "remote_commit": "5001681f228dae49273783d8d2d65b7d278fa282",
+    "remote_verified": true,
+    "master_commit": null,
+    "repository_url": "https://github.com/oddlyloopchannelofficial-max/muse-3d-objects",
+    "preview": "Previews/V61-KAYKIT-FURNITURE-CABINET-SMALL.jpg",
+    "preview_local": null,
+    "preview_file": {
+      "path": "Previews/V61-KAYKIT-FURNITURE-CABINET-SMALL.jpg",
+      "bytes": 15879,
+      "sha256": "611c11a619cee7c07796fbc1ea271b920833b0d15068174aafa303db1f81cf1c",
+      "git_blob": "9c4277e840e185291a97e107518254e108e73e1a"
+    },
+    "preview_url": "https://github.com/oddlyloopchannelofficial-max/muse-3d-objects/blob/5001681f228dae49273783d8d2d65b7d278fa282/Previews/V61-KAYKIT-FURNITURE-CABINET-SMALL.jpg",
+    "license": "CC0-1.0",
+    "creator": "Kay Lousberg",
+    "evidence": "https://github.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0/blob/96d5930a8dbdb363409bbc2d3341718b00e17c9c/LICENSE.txt",
+    "redistribution": "CC0-1.0",
+    "attribution_required": false,
+    "attribution_notice": "Bedside drawer cabinet — Kay Lousberg (KayKit: Furniture Bits 1.0), CC0 1.0 Universal https://creativecommons.org/publicdomain/zero/1.0/.\nOriginal model: https://github.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0/blob/96d5930a8dbdb363409bbc2d3341718b00e17c9c/addons/kaykit_furniture_bits/Assets/gltf/cabinet_small.gltf\nPublisher pack license: https://github.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0/blob/96d5930a8dbdb363409bbc2d3341718b00e17c9c/LICENSE.txt\nOriginal files and SHA-256: cabinet_small.gltf 06ce4ee6232ee68e791927e838bb8e77c11391b7de9ba3141374626a910772e5\ncabinet_small.bin b29dfd659c0b0f7b5a97377e42b52ebcd8245780bcbf024b383f45ec0e59641d\nfurniturebits_texture.png de62db37a80d1801c3d9eb674890ae04b04469e0c149481a51fa250562c628dc\nPublisher CC0 pack grant covers original geometry and included original texture atlas. Diagnostic screen showed no obvious third-party branding; no guarantee of undisclosed rights. Attribution optional. Preserve the verified original dependency paths. Physical scale and production review pending.\n",
+    "quality_grade": "REVIEW_REQUIRED",
+    "status": "REVIEW_REQUIRED",
+    "selectable": false,
+    "counted_download": true,
+    "dependencies": [
+      "Assets/International/V61-243/V61-KAYKIT-FURNITURE-CABINET-SMALL/cabinet_small.bin",
+      "Assets/International/V61-243/V61-KAYKIT-FURNITURE-CABINET-SMALL/furniturebits_texture.png"
+    ],
+    "textures": 1,
+    "muse_compatibility": "LIVE_TEST_PENDING",
+    "tags": [
+      "bedside",
+      "drawer",
+      "cabinet",
+      "furniture",
+      "objects",
+      "household",
+      "low poly",
+      "international"
+    ],
+    "description": "Small tall wooden bedside cabinet with drawers.",
+    "validation": "Master_Control/QUALITY_TRACKER.json",
+    "visual_review": "Single diagnostic view screened; advanced review pending."
+  },
+  {
+    "id": "V61-KAYKIT-FURNITURE-CACTUS-MEDIUM-A",
+    "name": "Potted cactus",
+    "source": "https://github.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0/blob/96d5930a8dbdb363409bbc2d3341718b00e17c9c/addons/kaykit_furniture_bits/Assets/gltf/cactus_medium_A.gltf",
+    "download": "https://raw.githubusercontent.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0/96d5930a8dbdb363409bbc2d3341718b00e17c9c/addons/kaykit_furniture_bits/Assets/gltf/cactus_medium_A.gltf",
+    "sha256": "902c48a87bf8e48a2d72055485eaaeae3aefd91224e5af914aeb42fca99759a8",
+    "bytes": 36213,
+    "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-CACTUS-MEDIUM-A/cactus_medium_A.gltf",
+    "batch": 243,
+    "region": "International",
+    "context": "International generic stylized household furniture or decor; no documented Indian-specific provenance.",
+    "regional_reference": null,
+    "repo": "muse-3d-objects",
+    "category": "objects",
+    "primary_sha256": "902c48a87bf8e48a2d72055485eaaeae3aefd91224e5af914aeb42fca99759a8",
+    "files": [
+      {
+        "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-CACTUS-MEDIUM-A/cactus_medium_A.gltf",
+        "sha256": "902c48a87bf8e48a2d72055485eaaeae3aefd91224e5af914aeb42fca99759a8",
+        "bytes": 3072,
+        "git_blob": "1ff6f91bd1f7d511ed90068523e4c26b00b68b7d",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/1ff6f91bd1f7d511ed90068523e4c26b00b68b7d"
+      },
+      {
+        "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-CACTUS-MEDIUM-A/cactus_medium_A.bin",
+        "sha256": "be9378a1328b82751ac651de9387d7b20db4ffbb5e1c087b0e634a00ebf7cc0f",
+        "bytes": 17536,
+        "git_blob": "d5ab0badb6e543a7b76eba4b4bac983d1c576b6d",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/d5ab0badb6e543a7b76eba4b4bac983d1c576b6d"
+      },
+      {
+        "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-CACTUS-MEDIUM-A/furniturebits_texture.png",
+        "sha256": "de62db37a80d1801c3d9eb674890ae04b04469e0c149481a51fa250562c628dc",
+        "bytes": 15605,
+        "git_blob": "2ede163e2773ee5cbb1d0cf0d824b427093c2454",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/2ede163e2773ee5cbb1d0cf0d824b427093c2454"
+      }
+    ],
+    "remote_commit": "5001681f228dae49273783d8d2d65b7d278fa282",
+    "remote_verified": true,
+    "master_commit": null,
+    "repository_url": "https://github.com/oddlyloopchannelofficial-max/muse-3d-objects",
+    "preview": "Previews/V61-KAYKIT-FURNITURE-CACTUS-MEDIUM-A.jpg",
+    "preview_local": null,
+    "preview_file": {
+      "path": "Previews/V61-KAYKIT-FURNITURE-CACTUS-MEDIUM-A.jpg",
+      "bytes": 11787,
+      "sha256": "119f53a0c68f86a1d2ca88edda9c63b65f3e3fae2f4574faca1bfe7139b56b9b",
+      "git_blob": "6433dbe663035e71b3ab03d881b572e14287b5c7"
+    },
+    "preview_url": "https://github.com/oddlyloopchannelofficial-max/muse-3d-objects/blob/5001681f228dae49273783d8d2d65b7d278fa282/Previews/V61-KAYKIT-FURNITURE-CACTUS-MEDIUM-A.jpg",
+    "license": "CC0-1.0",
+    "creator": "Kay Lousberg",
+    "evidence": "https://github.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0/blob/96d5930a8dbdb363409bbc2d3341718b00e17c9c/LICENSE.txt",
+    "redistribution": "CC0-1.0",
+    "attribution_required": false,
+    "attribution_notice": "Potted cactus — Kay Lousberg (KayKit: Furniture Bits 1.0), CC0 1.0 Universal https://creativecommons.org/publicdomain/zero/1.0/.\nOriginal model: https://github.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0/blob/96d5930a8dbdb363409bbc2d3341718b00e17c9c/addons/kaykit_furniture_bits/Assets/gltf/cactus_medium_A.gltf\nPublisher pack license: https://github.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0/blob/96d5930a8dbdb363409bbc2d3341718b00e17c9c/LICENSE.txt\nOriginal files and SHA-256: cactus_medium_A.gltf 902c48a87bf8e48a2d72055485eaaeae3aefd91224e5af914aeb42fca99759a8\ncactus_medium_A.bin be9378a1328b82751ac651de9387d7b20db4ffbb5e1c087b0e634a00ebf7cc0f\nfurniturebits_texture.png de62db37a80d1801c3d9eb674890ae04b04469e0c149481a51fa250562c628dc\nPublisher CC0 pack grant covers original geometry and included original texture atlas. Diagnostic screen showed no obvious third-party branding; no guarantee of undisclosed rights. Attribution optional. Preserve the verified original dependency paths. Physical scale and production review pending.\n",
+    "quality_grade": "REVIEW_REQUIRED",
+    "status": "REVIEW_REQUIRED",
+    "selectable": false,
+    "counted_download": true,
+    "dependencies": [
+      "Assets/International/V61-243/V61-KAYKIT-FURNITURE-CACTUS-MEDIUM-A/cactus_medium_A.bin",
+      "Assets/International/V61-243/V61-KAYKIT-FURNITURE-CACTUS-MEDIUM-A/furniturebits_texture.png"
+    ],
+    "textures": 1,
+    "muse_compatibility": "LIVE_TEST_PENDING",
+    "tags": [
+      "potted",
+      "cactus",
+      "decor",
+      "objects",
+      "household",
+      "low poly",
+      "international"
+    ],
+    "description": "Stylized clustered green cactus in terracotta-colored pot.",
+    "validation": "Master_Control/QUALITY_TRACKER.json",
+    "visual_review": "Single diagnostic view screened; advanced review pending."
+  },
+  {
+    "id": "V61-KAYKIT-FURNITURE-CHAIR-A",
+    "name": "Slatted-back chair",
+    "source": "https://github.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0/blob/96d5930a8dbdb363409bbc2d3341718b00e17c9c/addons/kaykit_furniture_bits/Assets/gltf/chair_A.gltf",
+    "download": "https://raw.githubusercontent.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0/96d5930a8dbdb363409bbc2d3341718b00e17c9c/addons/kaykit_furniture_bits/Assets/gltf/chair_A.gltf",
+    "sha256": "fdc71044f23c89c5cff9093cff18bac295c9b750e73daf3cbd8ee6ca9e930dbb",
+    "bytes": 35131,
+    "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-CHAIR-A/chair_A.gltf",
+    "batch": 243,
+    "region": "International",
+    "context": "International generic stylized household furniture or decor; no documented Indian-specific provenance.",
+    "regional_reference": null,
+    "repo": "muse-3d-objects",
+    "category": "objects",
+    "primary_sha256": "fdc71044f23c89c5cff9093cff18bac295c9b750e73daf3cbd8ee6ca9e930dbb",
+    "files": [
+      {
+        "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-CHAIR-A/chair_A.gltf",
+        "sha256": "fdc71044f23c89c5cff9093cff18bac295c9b750e73daf3cbd8ee6ca9e930dbb",
+        "bytes": 3022,
+        "git_blob": "0abce79347d23989cb358b8e11386d72a871935c",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/0abce79347d23989cb358b8e11386d72a871935c"
+      },
+      {
+        "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-CHAIR-A/chair_A.bin",
+        "sha256": "8db53212634ccc983dc0e9940f2809b3951abe91d0cc8ad040cf74d7100f19a8",
+        "bytes": 16504,
+        "git_blob": "4d20cf35d0ddf7d11bc93f2b7f38f21b8f014007",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/4d20cf35d0ddf7d11bc93f2b7f38f21b8f014007"
+      },
+      {
+        "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-CHAIR-A/furniturebits_texture.png",
+        "sha256": "de62db37a80d1801c3d9eb674890ae04b04469e0c149481a51fa250562c628dc",
+        "bytes": 15605,
+        "git_blob": "2ede163e2773ee5cbb1d0cf0d824b427093c2454",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/2ede163e2773ee5cbb1d0cf0d824b427093c2454"
+      }
+    ],
+    "remote_commit": "5001681f228dae49273783d8d2d65b7d278fa282",
+    "remote_verified": true,
+    "master_commit": null,
+    "repository_url": "https://github.com/oddlyloopchannelofficial-max/muse-3d-objects",
+    "preview": "Previews/V61-KAYKIT-FURNITURE-CHAIR-A.jpg",
+    "preview_local": null,
+    "preview_file": {
+      "path": "Previews/V61-KAYKIT-FURNITURE-CHAIR-A.jpg",
+      "bytes": 10406,
+      "sha256": "f8b2ae3106081306c395bd05b770b8784bace6e81d638024b4ae6fe24127f9ae",
+      "git_blob": "be755f0781a842c56d629b576335a6103c493bf8"
+    },
+    "preview_url": "https://github.com/oddlyloopchannelofficial-max/muse-3d-objects/blob/5001681f228dae49273783d8d2d65b7d278fa282/Previews/V61-KAYKIT-FURNITURE-CHAIR-A.jpg",
+    "license": "CC0-1.0",
+    "creator": "Kay Lousberg",
+    "evidence": "https://github.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0/blob/96d5930a8dbdb363409bbc2d3341718b00e17c9c/LICENSE.txt",
+    "redistribution": "CC0-1.0",
+    "attribution_required": false,
+    "attribution_notice": "Slatted-back chair — Kay Lousberg (KayKit: Furniture Bits 1.0), CC0 1.0 Universal https://creativecommons.org/publicdomain/zero/1.0/.\nOriginal model: https://github.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0/blob/96d5930a8dbdb363409bbc2d3341718b00e17c9c/addons/kaykit_furniture_bits/Assets/gltf/chair_A.gltf\nPublisher pack license: https://github.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0/blob/96d5930a8dbdb363409bbc2d3341718b00e17c9c/LICENSE.txt\nOriginal files and SHA-256: chair_A.gltf fdc71044f23c89c5cff9093cff18bac295c9b750e73daf3cbd8ee6ca9e930dbb\nchair_A.bin 8db53212634ccc983dc0e9940f2809b3951abe91d0cc8ad040cf74d7100f19a8\nfurniturebits_texture.png de62db37a80d1801c3d9eb674890ae04b04469e0c149481a51fa250562c628dc\nPublisher CC0 pack grant covers original geometry and included original texture atlas. Diagnostic screen showed no obvious third-party branding; no guarantee of undisclosed rights. Attribution optional. Preserve the verified original dependency paths. Physical scale and production review pending.\n",
+    "quality_grade": "REVIEW_REQUIRED",
+    "status": "REVIEW_REQUIRED",
+    "selectable": false,
+    "counted_download": true,
+    "dependencies": [
+      "Assets/International/V61-243/V61-KAYKIT-FURNITURE-CHAIR-A/chair_A.bin",
+      "Assets/International/V61-243/V61-KAYKIT-FURNITURE-CHAIR-A/furniturebits_texture.png"
+    ],
+    "textures": 1,
+    "muse_compatibility": "LIVE_TEST_PENDING",
+    "tags": [
+      "slatted-back",
+      "chair",
+      "furniture",
+      "objects",
+      "household",
+      "low poly",
+      "international"
+    ],
+    "description": "Wooden chair with slatted backrest and blue seat.",
+    "validation": "Master_Control/QUALITY_TRACKER.json",
+    "visual_review": "Single diagnostic view screened; advanced review pending."
+  },
+  {
+    "id": "V61-KAYKIT-FURNITURE-CHAIR-B",
+    "name": "Cushioned-back wooden chair",
+    "source": "https://github.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0/blob/96d5930a8dbdb363409bbc2d3341718b00e17c9c/addons/kaykit_furniture_bits/Assets/gltf/chair_B.gltf",
+    "download": "https://raw.githubusercontent.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0/96d5930a8dbdb363409bbc2d3341718b00e17c9c/addons/kaykit_furniture_bits/Assets/gltf/chair_B.gltf",
+    "sha256": "e9cb04ebee4a60a22a26449b46c22efd3c7a022a3bab937ac813ed30f4392855",
+    "bytes": 36894,
+    "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-CHAIR-B/chair_B.gltf",
+    "batch": 243,
+    "region": "International",
+    "context": "International generic stylized household furniture or decor; no documented Indian-specific provenance.",
+    "regional_reference": null,
+    "repo": "muse-3d-objects",
+    "category": "objects",
+    "primary_sha256": "e9cb04ebee4a60a22a26449b46c22efd3c7a022a3bab937ac813ed30f4392855",
+    "files": [
+      {
+        "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-CHAIR-B/chair_B.gltf",
+        "sha256": "e9cb04ebee4a60a22a26449b46c22efd3c7a022a3bab937ac813ed30f4392855",
+        "bytes": 3049,
+        "git_blob": "bff882919a9f742160b5015e03f56aa2c71c6854",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/bff882919a9f742160b5015e03f56aa2c71c6854"
+      },
+      {
+        "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-CHAIR-B/chair_B.bin",
+        "sha256": "1862f8c8392a67e39219e480ba2aafd19e67bbbfe7c6d3b459f082dea041a1fa",
+        "bytes": 18240,
+        "git_blob": "455dae5874fc23f3afe2fc564478f2bd8c602cba",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/455dae5874fc23f3afe2fc564478f2bd8c602cba"
+      },
+      {
+        "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-CHAIR-B/furniturebits_texture.png",
+        "sha256": "de62db37a80d1801c3d9eb674890ae04b04469e0c149481a51fa250562c628dc",
+        "bytes": 15605,
+        "git_blob": "2ede163e2773ee5cbb1d0cf0d824b427093c2454",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/2ede163e2773ee5cbb1d0cf0d824b427093c2454"
+      }
+    ],
+    "remote_commit": "5001681f228dae49273783d8d2d65b7d278fa282",
+    "remote_verified": true,
+    "master_commit": null,
+    "repository_url": "https://github.com/oddlyloopchannelofficial-max/muse-3d-objects",
+    "preview": "Previews/V61-KAYKIT-FURNITURE-CHAIR-B.jpg",
+    "preview_local": null,
+    "preview_file": {
+      "path": "Previews/V61-KAYKIT-FURNITURE-CHAIR-B.jpg",
+      "bytes": 10216,
+      "sha256": "45bc950828de3449f6adf47f1e1f54dc8fd695255874e92047f5c36c7db4bc03",
+      "git_blob": "80f710376e96f27bb32403a803c8f822f807ac8e"
+    },
+    "preview_url": "https://github.com/oddlyloopchannelofficial-max/muse-3d-objects/blob/5001681f228dae49273783d8d2d65b7d278fa282/Previews/V61-KAYKIT-FURNITURE-CHAIR-B.jpg",
+    "license": "CC0-1.0",
+    "creator": "Kay Lousberg",
+    "evidence": "https://github.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0/blob/96d5930a8dbdb363409bbc2d3341718b00e17c9c/LICENSE.txt",
+    "redistribution": "CC0-1.0",
+    "attribution_required": false,
+    "attribution_notice": "Cushioned-back wooden chair — Kay Lousberg (KayKit: Furniture Bits 1.0), CC0 1.0 Universal https://creativecommons.org/publicdomain/zero/1.0/.\nOriginal model: https://github.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0/blob/96d5930a8dbdb363409bbc2d3341718b00e17c9c/addons/kaykit_furniture_bits/Assets/gltf/chair_B.gltf\nPublisher pack license: https://github.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0/blob/96d5930a8dbdb363409bbc2d3341718b00e17c9c/LICENSE.txt\nOriginal files and SHA-256: chair_B.gltf e9cb04ebee4a60a22a26449b46c22efd3c7a022a3bab937ac813ed30f4392855\nchair_B.bin 1862f8c8392a67e39219e480ba2aafd19e67bbbfe7c6d3b459f082dea041a1fa\nfurniturebits_texture.png de62db37a80d1801c3d9eb674890ae04b04469e0c149481a51fa250562c628dc\nPublisher CC0 pack grant covers original geometry and included original texture atlas. Diagnostic screen showed no obvious third-party branding; no guarantee of undisclosed rights. Attribution optional. Preserve the verified original dependency paths. Physical scale and production review pending.\n",
+    "quality_grade": "REVIEW_REQUIRED",
+    "status": "REVIEW_REQUIRED",
+    "selectable": false,
+    "counted_download": true,
+    "dependencies": [
+      "Assets/International/V61-243/V61-KAYKIT-FURNITURE-CHAIR-B/chair_B.bin",
+      "Assets/International/V61-243/V61-KAYKIT-FURNITURE-CHAIR-B/furniturebits_texture.png"
+    ],
+    "textures": 1,
+    "muse_compatibility": "LIVE_TEST_PENDING",
+    "tags": [
+      "cushioned-back",
+      "wooden",
+      "chair",
+      "furniture",
+      "objects",
+      "household",
+      "low poly",
+      "international"
+    ],
+    "description": "Wood-framed chair with cushioned blue back and seat.",
+    "validation": "Master_Control/QUALITY_TRACKER.json",
+    "visual_review": "Single diagnostic view screened; advanced review pending."
+  },
+  {
+    "id": "V61-KAYKIT-FURNITURE-CHAIR-C",
+    "name": "High upholstered chair",
+    "source": "https://github.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0/blob/96d5930a8dbdb363409bbc2d3341718b00e17c9c/addons/kaykit_furniture_bits/Assets/gltf/chair_C.gltf",
+    "download": "https://raw.githubusercontent.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0/96d5930a8dbdb363409bbc2d3341718b00e17c9c/addons/kaykit_furniture_bits/Assets/gltf/chair_C.gltf",
+    "sha256": "fc042915c24c52f96f0571db348a2de275b15c0065c3e561fce37d4dbc81568a",
+    "bytes": 31249,
+    "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-CHAIR-C/chair_C.gltf",
+    "batch": 243,
+    "region": "International",
+    "context": "International generic stylized household furniture or decor; no documented Indian-specific provenance.",
+    "regional_reference": null,
+    "repo": "muse-3d-objects",
+    "category": "objects",
+    "primary_sha256": "fc042915c24c52f96f0571db348a2de275b15c0065c3e561fce37d4dbc81568a",
+    "files": [
+      {
+        "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-CHAIR-C/chair_C.gltf",
+        "sha256": "fc042915c24c52f96f0571db348a2de275b15c0065c3e561fce37d4dbc81568a",
+        "bytes": 3036,
+        "git_blob": "67dbb3c1d32972859aa5525d27b8d47198729781",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/67dbb3c1d32972859aa5525d27b8d47198729781"
+      },
+      {
+        "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-CHAIR-C/chair_C.bin",
+        "sha256": "dbcd655953927997f2a4f61676692d053f4eb261b364fe5441276aa4614cfc9d",
+        "bytes": 12608,
+        "git_blob": "dfdbaff298fa432c76858fc1650907f1d797cd1f",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/dfdbaff298fa432c76858fc1650907f1d797cd1f"
+      },
+      {
+        "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-CHAIR-C/furniturebits_texture.png",
+        "sha256": "de62db37a80d1801c3d9eb674890ae04b04469e0c149481a51fa250562c628dc",
+        "bytes": 15605,
+        "git_blob": "2ede163e2773ee5cbb1d0cf0d824b427093c2454",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/2ede163e2773ee5cbb1d0cf0d824b427093c2454"
+      }
+    ],
+    "remote_commit": "5001681f228dae49273783d8d2d65b7d278fa282",
+    "remote_verified": true,
+    "master_commit": null,
+    "repository_url": "https://github.com/oddlyloopchannelofficial-max/muse-3d-objects",
+    "preview": "Previews/V61-KAYKIT-FURNITURE-CHAIR-C.jpg",
+    "preview_local": null,
+    "preview_file": {
+      "path": "Previews/V61-KAYKIT-FURNITURE-CHAIR-C.jpg",
+      "bytes": 9872,
+      "sha256": "3813c5d98e1e96abf67eb2fc701ccb60076312c114b6b8895657fff7cc3cfb46",
+      "git_blob": "3811da32023781cae79fe08c44ca57349cbc62b9"
+    },
+    "preview_url": "https://github.com/oddlyloopchannelofficial-max/muse-3d-objects/blob/5001681f228dae49273783d8d2d65b7d278fa282/Previews/V61-KAYKIT-FURNITURE-CHAIR-C.jpg",
+    "license": "CC0-1.0",
+    "creator": "Kay Lousberg",
+    "evidence": "https://github.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0/blob/96d5930a8dbdb363409bbc2d3341718b00e17c9c/LICENSE.txt",
+    "redistribution": "CC0-1.0",
+    "attribution_required": false,
+    "attribution_notice": "High upholstered chair — Kay Lousberg (KayKit: Furniture Bits 1.0), CC0 1.0 Universal https://creativecommons.org/publicdomain/zero/1.0/.\nOriginal model: https://github.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0/blob/96d5930a8dbdb363409bbc2d3341718b00e17c9c/addons/kaykit_furniture_bits/Assets/gltf/chair_C.gltf\nPublisher pack license: https://github.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0/blob/96d5930a8dbdb363409bbc2d3341718b00e17c9c/LICENSE.txt\nOriginal files and SHA-256: chair_C.gltf fc042915c24c52f96f0571db348a2de275b15c0065c3e561fce37d4dbc81568a\nchair_C.bin dbcd655953927997f2a4f61676692d053f4eb261b364fe5441276aa4614cfc9d\nfurniturebits_texture.png de62db37a80d1801c3d9eb674890ae04b04469e0c149481a51fa250562c628dc\nPublisher CC0 pack grant covers original geometry and included original texture atlas. Diagnostic screen showed no obvious third-party branding; no guarantee of undisclosed rights. Attribution optional. Preserve the verified original dependency paths. Physical scale and production review pending.\n",
+    "quality_grade": "REVIEW_REQUIRED",
+    "status": "REVIEW_REQUIRED",
+    "selectable": false,
+    "counted_download": true,
+    "dependencies": [
+      "Assets/International/V61-243/V61-KAYKIT-FURNITURE-CHAIR-C/chair_C.bin",
+      "Assets/International/V61-243/V61-KAYKIT-FURNITURE-CHAIR-C/furniturebits_texture.png"
+    ],
+    "textures": 1,
+    "muse_compatibility": "LIVE_TEST_PENDING",
+    "tags": [
+      "high",
+      "upholstered",
+      "chair",
+      "furniture",
+      "objects",
+      "household",
+      "low poly",
+      "international"
+    ],
+    "description": "Blue high-backed chair with exposed wooden legs.",
+    "validation": "Master_Control/QUALITY_TRACKER.json",
+    "visual_review": "Single diagnostic view screened; advanced review pending."
+  },
+  {
+    "id": "V61-KAYKIT-FURNITURE-COUCH",
+    "name": "Two-seat sofa",
+    "source": "https://github.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0/blob/96d5930a8dbdb363409bbc2d3341718b00e17c9c/addons/kaykit_furniture_bits/Assets/gltf/couch.gltf",
+    "download": "https://raw.githubusercontent.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0/96d5930a8dbdb363409bbc2d3341718b00e17c9c/addons/kaykit_furniture_bits/Assets/gltf/couch.gltf",
+    "sha256": "1a5b74b3a3368870783743c5ce7baa61f45f71131dca66af80b35fd4ac63c222",
+    "bytes": 40035,
+    "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-COUCH/couch.gltf",
+    "batch": 243,
+    "region": "International",
+    "context": "International generic stylized household furniture or decor; no documented Indian-specific provenance.",
+    "regional_reference": null,
+    "repo": "muse-3d-objects",
+    "category": "objects",
+    "primary_sha256": "1a5b74b3a3368870783743c5ce7baa61f45f71131dca66af80b35fd4ac63c222",
+    "files": [
+      {
+        "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-COUCH/couch.gltf",
+        "sha256": "1a5b74b3a3368870783743c5ce7baa61f45f71131dca66af80b35fd4ac63c222",
+        "bytes": 3014,
+        "git_blob": "2967f09b107236305896af7a4ebd4a078c3a31d1",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/2967f09b107236305896af7a4ebd4a078c3a31d1"
+      },
+      {
+        "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-COUCH/couch.bin",
+        "sha256": "00f6c9892aa87e2894e049ba47d697307c158c5096eb41bdd44474d5e7ecf5e0",
+        "bytes": 21416,
+        "git_blob": "52db93595621209ee33d13660b8749fcc7acb231",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/52db93595621209ee33d13660b8749fcc7acb231"
+      },
+      {
+        "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-COUCH/furniturebits_texture.png",
+        "sha256": "de62db37a80d1801c3d9eb674890ae04b04469e0c149481a51fa250562c628dc",
+        "bytes": 15605,
+        "git_blob": "2ede163e2773ee5cbb1d0cf0d824b427093c2454",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/2ede163e2773ee5cbb1d0cf0d824b427093c2454"
+      }
+    ],
+    "remote_commit": "5001681f228dae49273783d8d2d65b7d278fa282",
+    "remote_verified": true,
+    "master_commit": null,
+    "repository_url": "https://github.com/oddlyloopchannelofficial-max/muse-3d-objects",
+    "preview": "Previews/V61-KAYKIT-FURNITURE-COUCH.jpg",
+    "preview_local": null,
+    "preview_file": {
+      "path": "Previews/V61-KAYKIT-FURNITURE-COUCH.jpg",
+      "bytes": 8463,
+      "sha256": "4ec555e150890dcdce39af2289917915343913f65b4137437b6495931ae311cd",
+      "git_blob": "024bbe0cfdc576abe88bd53af67157d4977d5b35"
+    },
+    "preview_url": "https://github.com/oddlyloopchannelofficial-max/muse-3d-objects/blob/5001681f228dae49273783d8d2d65b7d278fa282/Previews/V61-KAYKIT-FURNITURE-COUCH.jpg",
+    "license": "CC0-1.0",
+    "creator": "Kay Lousberg",
+    "evidence": "https://github.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0/blob/96d5930a8dbdb363409bbc2d3341718b00e17c9c/LICENSE.txt",
+    "redistribution": "CC0-1.0",
+    "attribution_required": false,
+    "attribution_notice": "Two-seat sofa — Kay Lousberg (KayKit: Furniture Bits 1.0), CC0 1.0 Universal https://creativecommons.org/publicdomain/zero/1.0/.\nOriginal model: https://github.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0/blob/96d5930a8dbdb363409bbc2d3341718b00e17c9c/addons/kaykit_furniture_bits/Assets/gltf/couch.gltf\nPublisher pack license: https://github.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0/blob/96d5930a8dbdb363409bbc2d3341718b00e17c9c/LICENSE.txt\nOriginal files and SHA-256: couch.gltf 1a5b74b3a3368870783743c5ce7baa61f45f71131dca66af80b35fd4ac63c222\ncouch.bin 00f6c9892aa87e2894e049ba47d697307c158c5096eb41bdd44474d5e7ecf5e0\nfurniturebits_texture.png de62db37a80d1801c3d9eb674890ae04b04469e0c149481a51fa250562c628dc\nPublisher CC0 pack grant covers original geometry and included original texture atlas. Diagnostic screen showed no obvious third-party branding; no guarantee of undisclosed rights. Attribution optional. Preserve the verified original dependency paths. Physical scale and production review pending.\n",
+    "quality_grade": "REVIEW_REQUIRED",
+    "status": "REVIEW_REQUIRED",
+    "selectable": false,
+    "counted_download": true,
+    "dependencies": [
+      "Assets/International/V61-243/V61-KAYKIT-FURNITURE-COUCH/couch.bin",
+      "Assets/International/V61-243/V61-KAYKIT-FURNITURE-COUCH/furniturebits_texture.png"
+    ],
+    "textures": 1,
+    "muse_compatibility": "LIVE_TEST_PENDING",
+    "tags": [
+      "two-seat",
+      "sofa",
+      "furniture",
+      "objects",
+      "household",
+      "low poly",
+      "international"
+    ],
+    "description": "Blue upholstered couch with two back cushions.",
+    "validation": "Master_Control/QUALITY_TRACKER.json",
+    "visual_review": "Single diagnostic view screened; advanced review pending."
+  },
+  {
+    "id": "V61-KAYKIT-FURNITURE-LAMP-STANDING",
+    "name": "Standing floor lamp",
+    "source": "https://github.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0/blob/96d5930a8dbdb363409bbc2d3341718b00e17c9c/addons/kaykit_furniture_bits/Assets/gltf/lamp_standing.gltf",
+    "download": "https://raw.githubusercontent.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0/96d5930a8dbdb363409bbc2d3341718b00e17c9c/addons/kaykit_furniture_bits/Assets/gltf/lamp_standing.gltf",
+    "sha256": "ff42a083e688c94948493c441d4db51c7e0736336525b3eed4f4da75825b88b7",
+    "bytes": 30287,
+    "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-LAMP-STANDING/lamp_standing.gltf",
+    "batch": 243,
+    "region": "International",
+    "context": "International generic stylized household furniture or decor; no documented Indian-specific provenance.",
+    "regional_reference": null,
+    "repo": "muse-3d-objects",
+    "category": "objects",
+    "primary_sha256": "ff42a083e688c94948493c441d4db51c7e0736336525b3eed4f4da75825b88b7",
+    "files": [
+      {
+        "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-LAMP-STANDING/lamp_standing.gltf",
+        "sha256": "ff42a083e688c94948493c441d4db51c7e0736336525b3eed4f4da75825b88b7",
+        "bytes": 3034,
+        "git_blob": "5261373088eef01b9bff3cdeaabbedcbf6b01389",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/5261373088eef01b9bff3cdeaabbedcbf6b01389"
+      },
+      {
+        "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-LAMP-STANDING/lamp_standing.bin",
+        "sha256": "ee58a9e2776406071c8ac60714f1b4dd7ad83a11848ee24aec77b297c9d535d9",
+        "bytes": 11648,
+        "git_blob": "58a68e84f74e3b768416e99ea9cc393d79d5a1eb",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/58a68e84f74e3b768416e99ea9cc393d79d5a1eb"
+      },
+      {
+        "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-LAMP-STANDING/furniturebits_texture.png",
+        "sha256": "de62db37a80d1801c3d9eb674890ae04b04469e0c149481a51fa250562c628dc",
+        "bytes": 15605,
+        "git_blob": "2ede163e2773ee5cbb1d0cf0d824b427093c2454",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/2ede163e2773ee5cbb1d0cf0d824b427093c2454"
+      }
+    ],
+    "remote_commit": "5001681f228dae49273783d8d2d65b7d278fa282",
+    "remote_verified": true,
+    "master_commit": null,
+    "repository_url": "https://github.com/oddlyloopchannelofficial-max/muse-3d-objects",
+    "preview": "Previews/V61-KAYKIT-FURNITURE-LAMP-STANDING.jpg",
+    "preview_local": null,
+    "preview_file": {
+      "path": "Previews/V61-KAYKIT-FURNITURE-LAMP-STANDING.jpg",
+      "bytes": 3935,
+      "sha256": "82a437d4c029a41ac1f177b9d129c7652d667e3ee918b8dc9460a4b908f9ea29",
+      "git_blob": "39bff82b5d6683aa864e1267f06e86d832c20e99"
+    },
+    "preview_url": "https://github.com/oddlyloopchannelofficial-max/muse-3d-objects/blob/5001681f228dae49273783d8d2d65b7d278fa282/Previews/V61-KAYKIT-FURNITURE-LAMP-STANDING.jpg",
+    "license": "CC0-1.0",
+    "creator": "Kay Lousberg",
+    "evidence": "https://github.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0/blob/96d5930a8dbdb363409bbc2d3341718b00e17c9c/LICENSE.txt",
+    "redistribution": "CC0-1.0",
+    "attribution_required": false,
+    "attribution_notice": "Standing floor lamp — Kay Lousberg (KayKit: Furniture Bits 1.0), CC0 1.0 Universal https://creativecommons.org/publicdomain/zero/1.0/.\nOriginal model: https://github.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0/blob/96d5930a8dbdb363409bbc2d3341718b00e17c9c/addons/kaykit_furniture_bits/Assets/gltf/lamp_standing.gltf\nPublisher pack license: https://github.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0/blob/96d5930a8dbdb363409bbc2d3341718b00e17c9c/LICENSE.txt\nOriginal files and SHA-256: lamp_standing.gltf ff42a083e688c94948493c441d4db51c7e0736336525b3eed4f4da75825b88b7\nlamp_standing.bin ee58a9e2776406071c8ac60714f1b4dd7ad83a11848ee24aec77b297c9d535d9\nfurniturebits_texture.png de62db37a80d1801c3d9eb674890ae04b04469e0c149481a51fa250562c628dc\nPublisher CC0 pack grant covers original geometry and included original texture atlas. Diagnostic screen showed no obvious third-party branding; no guarantee of undisclosed rights. Attribution optional. Preserve the verified original dependency paths. Physical scale and production review pending.\n",
+    "quality_grade": "REVIEW_REQUIRED",
+    "status": "REVIEW_REQUIRED",
+    "selectable": false,
+    "counted_download": true,
+    "dependencies": [
+      "Assets/International/V61-243/V61-KAYKIT-FURNITURE-LAMP-STANDING/lamp_standing.bin",
+      "Assets/International/V61-243/V61-KAYKIT-FURNITURE-LAMP-STANDING/furniturebits_texture.png"
+    ],
+    "textures": 1,
+    "muse_compatibility": "LIVE_TEST_PENDING",
+    "tags": [
+      "standing",
+      "floor",
+      "lamp",
+      "lighting",
+      "objects",
+      "household",
+      "low poly",
+      "international"
+    ],
+    "description": "Tall floor lamp with narrow stem and shade.",
+    "validation": "Master_Control/QUALITY_TRACKER.json",
+    "visual_review": "Single diagnostic view screened; advanced review pending."
+  },
+  {
+    "id": "V61-KAYKIT-FURNITURE-LAMP-TABLE",
+    "name": "Bedside table lamp",
+    "source": "https://github.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0/blob/96d5930a8dbdb363409bbc2d3341718b00e17c9c/addons/kaykit_furniture_bits/Assets/gltf/lamp_table.gltf",
+    "download": "https://raw.githubusercontent.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0/96d5930a8dbdb363409bbc2d3341718b00e17c9c/addons/kaykit_furniture_bits/Assets/gltf/lamp_table.gltf",
+    "sha256": "7cc2e9f24145551bfc919247e74a414bbd40bc2fde1fb9a1ac33e16cb9d0497b",
+    "bytes": 31450,
+    "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-LAMP-TABLE/lamp_table.gltf",
+    "batch": 243,
+    "region": "International",
+    "context": "International generic stylized household furniture or decor; no documented Indian-specific provenance.",
+    "regional_reference": null,
+    "repo": "muse-3d-objects",
+    "category": "objects",
+    "primary_sha256": "7cc2e9f24145551bfc919247e74a414bbd40bc2fde1fb9a1ac33e16cb9d0497b",
+    "files": [
+      {
+        "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-LAMP-TABLE/lamp_table.gltf",
+        "sha256": "7cc2e9f24145551bfc919247e74a414bbd40bc2fde1fb9a1ac33e16cb9d0497b",
+        "bytes": 3029,
+        "git_blob": "704f7442932f3b2e2ea726214d2277c4716d07d0",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/704f7442932f3b2e2ea726214d2277c4716d07d0"
+      },
+      {
+        "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-LAMP-TABLE/lamp_table.bin",
+        "sha256": "c3d4cc2fea09cfb3037b9ece861abf6126cae3226858f18de37bd8cf87a06145",
+        "bytes": 12816,
+        "git_blob": "34bf0d250b4451fd0983bffdb5a8146a50843564",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/34bf0d250b4451fd0983bffdb5a8146a50843564"
+      },
+      {
+        "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-LAMP-TABLE/furniturebits_texture.png",
+        "sha256": "de62db37a80d1801c3d9eb674890ae04b04469e0c149481a51fa250562c628dc",
+        "bytes": 15605,
+        "git_blob": "2ede163e2773ee5cbb1d0cf0d824b427093c2454",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/2ede163e2773ee5cbb1d0cf0d824b427093c2454"
+      }
+    ],
+    "remote_commit": "5001681f228dae49273783d8d2d65b7d278fa282",
+    "remote_verified": true,
+    "master_commit": null,
+    "repository_url": "https://github.com/oddlyloopchannelofficial-max/muse-3d-objects",
+    "preview": "Previews/V61-KAYKIT-FURNITURE-LAMP-TABLE.jpg",
+    "preview_local": null,
+    "preview_file": {
+      "path": "Previews/V61-KAYKIT-FURNITURE-LAMP-TABLE.jpg",
+      "bytes": 8409,
+      "sha256": "50f144738eae130b9e016cf06a75b22f1196751f8b45bc65ea41f408853e64c5",
+      "git_blob": "b162c2f66e4d8e07c3fea33f6e94fa962a6cf2da"
+    },
+    "preview_url": "https://github.com/oddlyloopchannelofficial-max/muse-3d-objects/blob/5001681f228dae49273783d8d2d65b7d278fa282/Previews/V61-KAYKIT-FURNITURE-LAMP-TABLE.jpg",
+    "license": "CC0-1.0",
+    "creator": "Kay Lousberg",
+    "evidence": "https://github.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0/blob/96d5930a8dbdb363409bbc2d3341718b00e17c9c/LICENSE.txt",
+    "redistribution": "CC0-1.0",
+    "attribution_required": false,
+    "attribution_notice": "Bedside table lamp — Kay Lousberg (KayKit: Furniture Bits 1.0), CC0 1.0 Universal https://creativecommons.org/publicdomain/zero/1.0/.\nOriginal model: https://github.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0/blob/96d5930a8dbdb363409bbc2d3341718b00e17c9c/addons/kaykit_furniture_bits/Assets/gltf/lamp_table.gltf\nPublisher pack license: https://github.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0/blob/96d5930a8dbdb363409bbc2d3341718b00e17c9c/LICENSE.txt\nOriginal files and SHA-256: lamp_table.gltf 7cc2e9f24145551bfc919247e74a414bbd40bc2fde1fb9a1ac33e16cb9d0497b\nlamp_table.bin c3d4cc2fea09cfb3037b9ece861abf6126cae3226858f18de37bd8cf87a06145\nfurniturebits_texture.png de62db37a80d1801c3d9eb674890ae04b04469e0c149481a51fa250562c628dc\nPublisher CC0 pack grant covers original geometry and included original texture atlas. Diagnostic screen showed no obvious third-party branding; no guarantee of undisclosed rights. Attribution optional. Preserve the verified original dependency paths. Physical scale and production review pending.\n",
+    "quality_grade": "REVIEW_REQUIRED",
+    "status": "REVIEW_REQUIRED",
+    "selectable": false,
+    "counted_download": true,
+    "dependencies": [
+      "Assets/International/V61-243/V61-KAYKIT-FURNITURE-LAMP-TABLE/lamp_table.bin",
+      "Assets/International/V61-243/V61-KAYKIT-FURNITURE-LAMP-TABLE/furniturebits_texture.png"
+    ],
+    "textures": 1,
+    "muse_compatibility": "LIVE_TEST_PENDING",
+    "tags": [
+      "bedside",
+      "table",
+      "lamp",
+      "lighting",
+      "objects",
+      "household",
+      "low poly",
+      "international"
+    ],
+    "description": "Short table lamp with pale shade and blue base.",
+    "validation": "Master_Control/QUALITY_TRACKER.json",
+    "visual_review": "Single diagnostic view screened; advanced review pending."
+  },
+  {
+    "id": "V61-KAYKIT-FURNITURE-PICTUREFRAME-LARGE-A",
+    "name": "Wall picture frame",
+    "source": "https://github.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0/blob/96d5930a8dbdb363409bbc2d3341718b00e17c9c/addons/kaykit_furniture_bits/Assets/gltf/pictureframe_large_A.gltf",
+    "download": "https://raw.githubusercontent.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0/96d5930a8dbdb363409bbc2d3341718b00e17c9c/addons/kaykit_furniture_bits/Assets/gltf/pictureframe_large_A.gltf",
+    "sha256": "b12aadc4e0179aa9c27a18cd31f5a980159188a20d11cc62b9c5a97e4381c59f",
+    "bytes": 21852,
+    "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-PICTUREFRAME-LARGE-A/pictureframe_large_A.gltf",
+    "batch": 243,
+    "region": "International",
+    "context": "International generic stylized household furniture or decor; no documented Indian-specific provenance.",
+    "regional_reference": null,
+    "repo": "muse-3d-objects",
+    "category": "objects",
+    "primary_sha256": "b12aadc4e0179aa9c27a18cd31f5a980159188a20d11cc62b9c5a97e4381c59f",
+    "files": [
+      {
+        "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-PICTUREFRAME-LARGE-A/pictureframe_large_A.gltf",
+        "sha256": "b12aadc4e0179aa9c27a18cd31f5a980159188a20d11cc62b9c5a97e4381c59f",
+        "bytes": 3071,
+        "git_blob": "198f9096aecb30456b772ec9b8acb7f30e2a0c43",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/198f9096aecb30456b772ec9b8acb7f30e2a0c43"
+      },
+      {
+        "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-PICTUREFRAME-LARGE-A/pictureframe_large_A.bin",
+        "sha256": "85368442c0af0cc12cd32fa512284391905219dd7a88e3360d69a1a25db2262c",
+        "bytes": 3176,
+        "git_blob": "850eea3a7fdc4e5f40347ca06b881d210701e5b6",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/850eea3a7fdc4e5f40347ca06b881d210701e5b6"
+      },
+      {
+        "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-PICTUREFRAME-LARGE-A/furniturebits_texture.png",
+        "sha256": "de62db37a80d1801c3d9eb674890ae04b04469e0c149481a51fa250562c628dc",
+        "bytes": 15605,
+        "git_blob": "2ede163e2773ee5cbb1d0cf0d824b427093c2454",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/2ede163e2773ee5cbb1d0cf0d824b427093c2454"
+      }
+    ],
+    "remote_commit": "5001681f228dae49273783d8d2d65b7d278fa282",
+    "remote_verified": true,
+    "master_commit": null,
+    "repository_url": "https://github.com/oddlyloopchannelofficial-max/muse-3d-objects",
+    "preview": "Previews/V61-KAYKIT-FURNITURE-PICTUREFRAME-LARGE-A.jpg",
+    "preview_local": null,
+    "preview_file": {
+      "path": "Previews/V61-KAYKIT-FURNITURE-PICTUREFRAME-LARGE-A.jpg",
+      "bytes": 10549,
+      "sha256": "c0582373af92f0d19e214deda1259c5bedb272abc6fa22d6e819d1074b4bd9b9",
+      "git_blob": "9aedbd50d837207632b16559b8f7ef200050fbda"
+    },
+    "preview_url": "https://github.com/oddlyloopchannelofficial-max/muse-3d-objects/blob/5001681f228dae49273783d8d2d65b7d278fa282/Previews/V61-KAYKIT-FURNITURE-PICTUREFRAME-LARGE-A.jpg",
+    "license": "CC0-1.0",
+    "creator": "Kay Lousberg",
+    "evidence": "https://github.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0/blob/96d5930a8dbdb363409bbc2d3341718b00e17c9c/LICENSE.txt",
+    "redistribution": "CC0-1.0",
+    "attribution_required": false,
+    "attribution_notice": "Wall picture frame — Kay Lousberg (KayKit: Furniture Bits 1.0), CC0 1.0 Universal https://creativecommons.org/publicdomain/zero/1.0/.\nOriginal model: https://github.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0/blob/96d5930a8dbdb363409bbc2d3341718b00e17c9c/addons/kaykit_furniture_bits/Assets/gltf/pictureframe_large_A.gltf\nPublisher pack license: https://github.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0/blob/96d5930a8dbdb363409bbc2d3341718b00e17c9c/LICENSE.txt\nOriginal files and SHA-256: pictureframe_large_A.gltf b12aadc4e0179aa9c27a18cd31f5a980159188a20d11cc62b9c5a97e4381c59f\npictureframe_large_A.bin 85368442c0af0cc12cd32fa512284391905219dd7a88e3360d69a1a25db2262c\nfurniturebits_texture.png de62db37a80d1801c3d9eb674890ae04b04469e0c149481a51fa250562c628dc\nPublisher CC0 pack grant covers original geometry and included original texture atlas. Diagnostic screen showed no obvious third-party branding; no guarantee of undisclosed rights. Attribution optional. Preserve the verified original dependency paths. Physical scale and production review pending.\n",
+    "quality_grade": "REVIEW_REQUIRED",
+    "status": "REVIEW_REQUIRED",
+    "selectable": false,
+    "counted_download": true,
+    "dependencies": [
+      "Assets/International/V61-243/V61-KAYKIT-FURNITURE-PICTUREFRAME-LARGE-A/pictureframe_large_A.bin",
+      "Assets/International/V61-243/V61-KAYKIT-FURNITURE-PICTUREFRAME-LARGE-A/furniturebits_texture.png"
+    ],
+    "textures": 1,
+    "muse_compatibility": "LIVE_TEST_PENDING",
+    "tags": [
+      "wall",
+      "picture",
+      "frame",
+      "decor",
+      "objects",
+      "household",
+      "low poly",
+      "international"
+    ],
+    "description": "Rectangular wooden wall frame with blank insert.",
+    "validation": "Master_Control/QUALITY_TRACKER.json",
+    "visual_review": "Single diagnostic view screened; advanced review pending."
+  },
+  {
+    "id": "V61-KAYKIT-FURNITURE-PICTUREFRAME-STANDING-A",
+    "name": "Standing picture frame",
+    "source": "https://github.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0/blob/96d5930a8dbdb363409bbc2d3341718b00e17c9c/addons/kaykit_furniture_bits/Assets/gltf/pictureframe_standing_A.gltf",
+    "download": "https://raw.githubusercontent.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0/96d5930a8dbdb363409bbc2d3341718b00e17c9c/addons/kaykit_furniture_bits/Assets/gltf/pictureframe_standing_A.gltf",
+    "sha256": "214ae94eacc35984cfec9185ef05e6c930bea45c974b3cec013e991b841fae1b",
+    "bytes": 22747,
+    "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-PICTUREFRAME-STANDING-A/pictureframe_standing_A.gltf",
+    "batch": 243,
+    "region": "International",
+    "context": "International generic stylized household furniture or decor; no documented Indian-specific provenance.",
+    "regional_reference": null,
+    "repo": "muse-3d-objects",
+    "category": "objects",
+    "primary_sha256": "214ae94eacc35984cfec9185ef05e6c930bea45c974b3cec013e991b841fae1b",
+    "files": [
+      {
+        "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-PICTUREFRAME-STANDING-A/pictureframe_standing_A.gltf",
+        "sha256": "214ae94eacc35984cfec9185ef05e6c930bea45c974b3cec013e991b841fae1b",
+        "bytes": 3050,
+        "git_blob": "e5964203878a76382f410a1bcfa773113db5ecae",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/e5964203878a76382f410a1bcfa773113db5ecae"
+      },
+      {
+        "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-PICTUREFRAME-STANDING-A/pictureframe_standing_A.bin",
+        "sha256": "5c1f0b5344fea1938b5058bc6f1f5b402593728a6d0b926e3eb542e1de0807d3",
+        "bytes": 4092,
+        "git_blob": "baec4418f6f9dbda0e5e50595a0d7b845aa87b89",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/baec4418f6f9dbda0e5e50595a0d7b845aa87b89"
+      },
+      {
+        "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-PICTUREFRAME-STANDING-A/furniturebits_texture.png",
+        "sha256": "de62db37a80d1801c3d9eb674890ae04b04469e0c149481a51fa250562c628dc",
+        "bytes": 15605,
+        "git_blob": "2ede163e2773ee5cbb1d0cf0d824b427093c2454",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/2ede163e2773ee5cbb1d0cf0d824b427093c2454"
+      }
+    ],
+    "remote_commit": "5001681f228dae49273783d8d2d65b7d278fa282",
+    "remote_verified": true,
+    "master_commit": null,
+    "repository_url": "https://github.com/oddlyloopchannelofficial-max/muse-3d-objects",
+    "preview": "Previews/V61-KAYKIT-FURNITURE-PICTUREFRAME-STANDING-A.jpg",
+    "preview_local": null,
+    "preview_file": {
+      "path": "Previews/V61-KAYKIT-FURNITURE-PICTUREFRAME-STANDING-A.jpg",
+      "bytes": 11460,
+      "sha256": "1e6ccd942cac0096e4accb03665aba49b493c3a4ae381c55a4f04395af1f11cf",
+      "git_blob": "e5f9b5a49036b6d5e9f83e4b952ca4a7a13be6bf"
+    },
+    "preview_url": "https://github.com/oddlyloopchannelofficial-max/muse-3d-objects/blob/5001681f228dae49273783d8d2d65b7d278fa282/Previews/V61-KAYKIT-FURNITURE-PICTUREFRAME-STANDING-A.jpg",
+    "license": "CC0-1.0",
+    "creator": "Kay Lousberg",
+    "evidence": "https://github.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0/blob/96d5930a8dbdb363409bbc2d3341718b00e17c9c/LICENSE.txt",
+    "redistribution": "CC0-1.0",
+    "attribution_required": false,
+    "attribution_notice": "Standing picture frame — Kay Lousberg (KayKit: Furniture Bits 1.0), CC0 1.0 Universal https://creativecommons.org/publicdomain/zero/1.0/.\nOriginal model: https://github.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0/blob/96d5930a8dbdb363409bbc2d3341718b00e17c9c/addons/kaykit_furniture_bits/Assets/gltf/pictureframe_standing_A.gltf\nPublisher pack license: https://github.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0/blob/96d5930a8dbdb363409bbc2d3341718b00e17c9c/LICENSE.txt\nOriginal files and SHA-256: pictureframe_standing_A.gltf 214ae94eacc35984cfec9185ef05e6c930bea45c974b3cec013e991b841fae1b\npictureframe_standing_A.bin 5c1f0b5344fea1938b5058bc6f1f5b402593728a6d0b926e3eb542e1de0807d3\nfurniturebits_texture.png de62db37a80d1801c3d9eb674890ae04b04469e0c149481a51fa250562c628dc\nPublisher CC0 pack grant covers original geometry and included original texture atlas. Diagnostic screen showed no obvious third-party branding; no guarantee of undisclosed rights. Attribution optional. Preserve the verified original dependency paths. Physical scale and production review pending.\n",
+    "quality_grade": "REVIEW_REQUIRED",
+    "status": "REVIEW_REQUIRED",
+    "selectable": false,
+    "counted_download": true,
+    "dependencies": [
+      "Assets/International/V61-243/V61-KAYKIT-FURNITURE-PICTUREFRAME-STANDING-A/pictureframe_standing_A.bin",
+      "Assets/International/V61-243/V61-KAYKIT-FURNITURE-PICTUREFRAME-STANDING-A/furniturebits_texture.png"
+    ],
+    "textures": 1,
+    "muse_compatibility": "LIVE_TEST_PENDING",
+    "tags": [
+      "standing",
+      "picture",
+      "frame",
+      "decor",
+      "objects",
+      "household",
+      "low poly",
+      "international"
+    ],
+    "description": "Small tabletop wooden picture frame with blank insert.",
+    "validation": "Master_Control/QUALITY_TRACKER.json",
+    "visual_review": "Single diagnostic view screened; advanced review pending."
+  },
+  {
+    "id": "V61-KAYKIT-FURNITURE-PILLOW-A",
+    "name": "Rectangular cushion",
+    "source": "https://github.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0/blob/96d5930a8dbdb363409bbc2d3341718b00e17c9c/addons/kaykit_furniture_bits/Assets/gltf/pillow_A.gltf",
+    "download": "https://raw.githubusercontent.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0/96d5930a8dbdb363409bbc2d3341718b00e17c9c/addons/kaykit_furniture_bits/Assets/gltf/pillow_A.gltf",
+    "sha256": "c24247361c709675257b516dfab950708adf8c086710e8a1fc85e572ea5ebb61",
+    "bytes": 21358,
+    "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-PILLOW-A/pillow_A.gltf",
+    "batch": 243,
+    "region": "International",
+    "context": "International generic stylized household furniture or decor; no documented Indian-specific provenance.",
+    "regional_reference": null,
+    "repo": "muse-3d-objects",
+    "category": "objects",
+    "primary_sha256": "c24247361c709675257b516dfab950708adf8c086710e8a1fc85e572ea5ebb61",
+    "files": [
+      {
+        "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-PILLOW-A/pillow_A.gltf",
+        "sha256": "c24247361c709675257b516dfab950708adf8c086710e8a1fc85e572ea5ebb61",
+        "bytes": 3029,
+        "git_blob": "2bb85928c35d15947f881b315f1260d768b80a40",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/2bb85928c35d15947f881b315f1260d768b80a40"
+      },
+      {
+        "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-PILLOW-A/pillow_A.bin",
+        "sha256": "9a295dd293a96e518b0388d3cfcbc7c0ce491e46cfe2c5e3affa016b99e8c0ff",
+        "bytes": 2724,
+        "git_blob": "d37c26eb5aaf1a1feb1a923750e05c7fda88b8a1",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/d37c26eb5aaf1a1feb1a923750e05c7fda88b8a1"
+      },
+      {
+        "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-PILLOW-A/furniturebits_texture.png",
+        "sha256": "de62db37a80d1801c3d9eb674890ae04b04469e0c149481a51fa250562c628dc",
+        "bytes": 15605,
+        "git_blob": "2ede163e2773ee5cbb1d0cf0d824b427093c2454",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/2ede163e2773ee5cbb1d0cf0d824b427093c2454"
+      }
+    ],
+    "remote_commit": "5001681f228dae49273783d8d2d65b7d278fa282",
+    "remote_verified": true,
+    "master_commit": null,
+    "repository_url": "https://github.com/oddlyloopchannelofficial-max/muse-3d-objects",
+    "preview": "Previews/V61-KAYKIT-FURNITURE-PILLOW-A.jpg",
+    "preview_local": null,
+    "preview_file": {
+      "path": "Previews/V61-KAYKIT-FURNITURE-PILLOW-A.jpg",
+      "bytes": 5873,
+      "sha256": "e6968fbcc0de21e1a3329dc787ef34a8b04aa4cf6302628e941542247700ce7c",
+      "git_blob": "8ae345d92fc9bc87fcc2f56c84d03553a910390f"
+    },
+    "preview_url": "https://github.com/oddlyloopchannelofficial-max/muse-3d-objects/blob/5001681f228dae49273783d8d2d65b7d278fa282/Previews/V61-KAYKIT-FURNITURE-PILLOW-A.jpg",
+    "license": "CC0-1.0",
+    "creator": "Kay Lousberg",
+    "evidence": "https://github.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0/blob/96d5930a8dbdb363409bbc2d3341718b00e17c9c/LICENSE.txt",
+    "redistribution": "CC0-1.0",
+    "attribution_required": false,
+    "attribution_notice": "Rectangular cushion — Kay Lousberg (KayKit: Furniture Bits 1.0), CC0 1.0 Universal https://creativecommons.org/publicdomain/zero/1.0/.\nOriginal model: https://github.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0/blob/96d5930a8dbdb363409bbc2d3341718b00e17c9c/addons/kaykit_furniture_bits/Assets/gltf/pillow_A.gltf\nPublisher pack license: https://github.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0/blob/96d5930a8dbdb363409bbc2d3341718b00e17c9c/LICENSE.txt\nOriginal files and SHA-256: pillow_A.gltf c24247361c709675257b516dfab950708adf8c086710e8a1fc85e572ea5ebb61\npillow_A.bin 9a295dd293a96e518b0388d3cfcbc7c0ce491e46cfe2c5e3affa016b99e8c0ff\nfurniturebits_texture.png de62db37a80d1801c3d9eb674890ae04b04469e0c149481a51fa250562c628dc\nPublisher CC0 pack grant covers original geometry and included original texture atlas. Diagnostic screen showed no obvious third-party branding; no guarantee of undisclosed rights. Attribution optional. Preserve the verified original dependency paths. Physical scale and production review pending.\n",
+    "quality_grade": "REVIEW_REQUIRED",
+    "status": "REVIEW_REQUIRED",
+    "selectable": false,
+    "counted_download": true,
+    "dependencies": [
+      "Assets/International/V61-243/V61-KAYKIT-FURNITURE-PILLOW-A/pillow_A.bin",
+      "Assets/International/V61-243/V61-KAYKIT-FURNITURE-PILLOW-A/furniturebits_texture.png"
+    ],
+    "textures": 1,
+    "muse_compatibility": "LIVE_TEST_PENDING",
+    "tags": [
+      "rectangular",
+      "cushion",
+      "furniture",
+      "objects",
+      "household",
+      "low poly",
+      "international"
+    ],
+    "description": "Tan rounded rectangular cushion.",
+    "validation": "Master_Control/QUALITY_TRACKER.json",
+    "visual_review": "Single diagnostic view screened; advanced review pending."
+  },
+  {
+    "id": "V61-KAYKIT-FURNITURE-RUG-OVAL-A",
+    "name": "Oval floor rug",
+    "source": "https://github.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0/blob/96d5930a8dbdb363409bbc2d3341718b00e17c9c/addons/kaykit_furniture_bits/Assets/gltf/rug_oval_A.gltf",
+    "download": "https://raw.githubusercontent.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0/96d5930a8dbdb363409bbc2d3341718b00e17c9c/addons/kaykit_furniture_bits/Assets/gltf/rug_oval_A.gltf",
+    "sha256": "5d49e065dcb89c0585a17c41823b19788c6e41ab2d8dd45299250241911b1231",
+    "bytes": 25135,
+    "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-RUG-OVAL-A/rug_oval_A.gltf",
+    "batch": 243,
+    "region": "International",
+    "context": "International generic stylized household furniture or decor; no documented Indian-specific provenance.",
+    "regional_reference": null,
+    "repo": "muse-3d-objects",
+    "category": "objects",
+    "primary_sha256": "5d49e065dcb89c0585a17c41823b19788c6e41ab2d8dd45299250241911b1231",
+    "files": [
+      {
+        "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-RUG-OVAL-A/rug_oval_A.gltf",
+        "sha256": "5d49e065dcb89c0585a17c41823b19788c6e41ab2d8dd45299250241911b1231",
+        "bytes": 2970,
+        "git_blob": "0ad680b18b502d6c6f2c4a786b2fbabaa4acf6e1",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/0ad680b18b502d6c6f2c4a786b2fbabaa4acf6e1"
+      },
+      {
+        "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-RUG-OVAL-A/rug_oval_A.bin",
+        "sha256": "4d55cba0cc3e86c930b320a14a25d2742e8bd214f298bfbf23f73329b0cea32e",
+        "bytes": 6560,
+        "git_blob": "0d4d3801d00ed26d0c2d3bb755bd78319159d1a6",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/0d4d3801d00ed26d0c2d3bb755bd78319159d1a6"
+      },
+      {
+        "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-RUG-OVAL-A/furniturebits_texture.png",
+        "sha256": "de62db37a80d1801c3d9eb674890ae04b04469e0c149481a51fa250562c628dc",
+        "bytes": 15605,
+        "git_blob": "2ede163e2773ee5cbb1d0cf0d824b427093c2454",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/2ede163e2773ee5cbb1d0cf0d824b427093c2454"
+      }
+    ],
+    "remote_commit": "5001681f228dae49273783d8d2d65b7d278fa282",
+    "remote_verified": true,
+    "master_commit": null,
+    "repository_url": "https://github.com/oddlyloopchannelofficial-max/muse-3d-objects",
+    "preview": "Previews/V61-KAYKIT-FURNITURE-RUG-OVAL-A.jpg",
+    "preview_local": null,
+    "preview_file": {
+      "path": "Previews/V61-KAYKIT-FURNITURE-RUG-OVAL-A.jpg",
+      "bytes": 3989,
+      "sha256": "5c1cb982f1c7157b8c360ccead7853786e91d86ca556f7f82ee1eee4f2a19d96",
+      "git_blob": "82fd7163d48c002e4cf7ecd3ab834af82ed8ddbe"
+    },
+    "preview_url": "https://github.com/oddlyloopchannelofficial-max/muse-3d-objects/blob/5001681f228dae49273783d8d2d65b7d278fa282/Previews/V61-KAYKIT-FURNITURE-RUG-OVAL-A.jpg",
+    "license": "CC0-1.0",
+    "creator": "Kay Lousberg",
+    "evidence": "https://github.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0/blob/96d5930a8dbdb363409bbc2d3341718b00e17c9c/LICENSE.txt",
+    "redistribution": "CC0-1.0",
+    "attribution_required": false,
+    "attribution_notice": "Oval floor rug — Kay Lousberg (KayKit: Furniture Bits 1.0), CC0 1.0 Universal https://creativecommons.org/publicdomain/zero/1.0/.\nOriginal model: https://github.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0/blob/96d5930a8dbdb363409bbc2d3341718b00e17c9c/addons/kaykit_furniture_bits/Assets/gltf/rug_oval_A.gltf\nPublisher pack license: https://github.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0/blob/96d5930a8dbdb363409bbc2d3341718b00e17c9c/LICENSE.txt\nOriginal files and SHA-256: rug_oval_A.gltf 5d49e065dcb89c0585a17c41823b19788c6e41ab2d8dd45299250241911b1231\nrug_oval_A.bin 4d55cba0cc3e86c930b320a14a25d2742e8bd214f298bfbf23f73329b0cea32e\nfurniturebits_texture.png de62db37a80d1801c3d9eb674890ae04b04469e0c149481a51fa250562c628dc\nPublisher CC0 pack grant covers original geometry and included original texture atlas. Diagnostic screen showed no obvious third-party branding; no guarantee of undisclosed rights. Attribution optional. Preserve the verified original dependency paths. Physical scale and production review pending.\n",
+    "quality_grade": "REVIEW_REQUIRED",
+    "status": "REVIEW_REQUIRED",
+    "selectable": false,
+    "counted_download": true,
+    "dependencies": [
+      "Assets/International/V61-243/V61-KAYKIT-FURNITURE-RUG-OVAL-A/rug_oval_A.bin",
+      "Assets/International/V61-243/V61-KAYKIT-FURNITURE-RUG-OVAL-A/furniturebits_texture.png"
+    ],
+    "textures": 1,
+    "muse_compatibility": "LIVE_TEST_PENDING",
+    "tags": [
+      "oval",
+      "floor",
+      "rug",
+      "decor",
+      "objects",
+      "household",
+      "low poly",
+      "international"
+    ],
+    "description": "Thin oval-shaped floor rug.",
+    "validation": "Master_Control/QUALITY_TRACKER.json",
+    "visual_review": "Single diagnostic view screened; advanced review pending."
+  },
+  {
+    "id": "V61-KAYKIT-FURNITURE-RUG-RECTANGLE-A",
+    "name": "Rectangular floor rug",
+    "source": "https://github.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0/blob/96d5930a8dbdb363409bbc2d3341718b00e17c9c/addons/kaykit_furniture_bits/Assets/gltf/rug_rectangle_A.gltf",
+    "download": "https://raw.githubusercontent.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0/96d5930a8dbdb363409bbc2d3341718b00e17c9c/addons/kaykit_furniture_bits/Assets/gltf/rug_rectangle_A.gltf",
+    "sha256": "892417306a01eac711c6af97b148fc152d375940ec3660964b36e10ea2a8cfda",
+    "bytes": 20376,
+    "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-RUG-RECTANGLE-A/rug_rectangle_A.gltf",
+    "batch": 243,
+    "region": "International",
+    "context": "International generic stylized household furniture or decor; no documented Indian-specific provenance.",
+    "regional_reference": null,
+    "repo": "muse-3d-objects",
+    "category": "objects",
+    "primary_sha256": "892417306a01eac711c6af97b148fc152d375940ec3660964b36e10ea2a8cfda",
+    "files": [
+      {
+        "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-RUG-RECTANGLE-A/rug_rectangle_A.gltf",
+        "sha256": "892417306a01eac711c6af97b148fc152d375940ec3660964b36e10ea2a8cfda",
+        "bytes": 2971,
+        "git_blob": "5f35d271c1dd53607d8e15dd041091b2b0cc4098",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/5f35d271c1dd53607d8e15dd041091b2b0cc4098"
+      },
+      {
+        "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-RUG-RECTANGLE-A/rug_rectangle_A.bin",
+        "sha256": "10eb71fc2b20b056b6186526d451ee0a560c425495402d7818f4413795aba506",
+        "bytes": 1800,
+        "git_blob": "08df5e24a4fe389408d8244ef526c5abe3490cdd",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/08df5e24a4fe389408d8244ef526c5abe3490cdd"
+      },
+      {
+        "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-RUG-RECTANGLE-A/furniturebits_texture.png",
+        "sha256": "de62db37a80d1801c3d9eb674890ae04b04469e0c149481a51fa250562c628dc",
+        "bytes": 15605,
+        "git_blob": "2ede163e2773ee5cbb1d0cf0d824b427093c2454",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/2ede163e2773ee5cbb1d0cf0d824b427093c2454"
+      }
+    ],
+    "remote_commit": "5001681f228dae49273783d8d2d65b7d278fa282",
+    "remote_verified": true,
+    "master_commit": null,
+    "repository_url": "https://github.com/oddlyloopchannelofficial-max/muse-3d-objects",
+    "preview": "Previews/V61-KAYKIT-FURNITURE-RUG-RECTANGLE-A.jpg",
+    "preview_local": null,
+    "preview_file": {
+      "path": "Previews/V61-KAYKIT-FURNITURE-RUG-RECTANGLE-A.jpg",
+      "bytes": 4147,
+      "sha256": "ade10a1e96a74c91a73c6d3874748b1a0ee4450fae0a1fb03a5f7156d92753bc",
+      "git_blob": "0c400807286dc9b23bc10dd5cdc64df551b9eea6"
+    },
+    "preview_url": "https://github.com/oddlyloopchannelofficial-max/muse-3d-objects/blob/5001681f228dae49273783d8d2d65b7d278fa282/Previews/V61-KAYKIT-FURNITURE-RUG-RECTANGLE-A.jpg",
+    "license": "CC0-1.0",
+    "creator": "Kay Lousberg",
+    "evidence": "https://github.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0/blob/96d5930a8dbdb363409bbc2d3341718b00e17c9c/LICENSE.txt",
+    "redistribution": "CC0-1.0",
+    "attribution_required": false,
+    "attribution_notice": "Rectangular floor rug — Kay Lousberg (KayKit: Furniture Bits 1.0), CC0 1.0 Universal https://creativecommons.org/publicdomain/zero/1.0/.\nOriginal model: https://github.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0/blob/96d5930a8dbdb363409bbc2d3341718b00e17c9c/addons/kaykit_furniture_bits/Assets/gltf/rug_rectangle_A.gltf\nPublisher pack license: https://github.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0/blob/96d5930a8dbdb363409bbc2d3341718b00e17c9c/LICENSE.txt\nOriginal files and SHA-256: rug_rectangle_A.gltf 892417306a01eac711c6af97b148fc152d375940ec3660964b36e10ea2a8cfda\nrug_rectangle_A.bin 10eb71fc2b20b056b6186526d451ee0a560c425495402d7818f4413795aba506\nfurniturebits_texture.png de62db37a80d1801c3d9eb674890ae04b04469e0c149481a51fa250562c628dc\nPublisher CC0 pack grant covers original geometry and included original texture atlas. Diagnostic screen showed no obvious third-party branding; no guarantee of undisclosed rights. Attribution optional. Preserve the verified original dependency paths. Physical scale and production review pending.\n",
+    "quality_grade": "REVIEW_REQUIRED",
+    "status": "REVIEW_REQUIRED",
+    "selectable": false,
+    "counted_download": true,
+    "dependencies": [
+      "Assets/International/V61-243/V61-KAYKIT-FURNITURE-RUG-RECTANGLE-A/rug_rectangle_A.bin",
+      "Assets/International/V61-243/V61-KAYKIT-FURNITURE-RUG-RECTANGLE-A/furniturebits_texture.png"
+    ],
+    "textures": 1,
+    "muse_compatibility": "LIVE_TEST_PENDING",
+    "tags": [
+      "rectangular",
+      "floor",
+      "rug",
+      "decor",
+      "objects",
+      "household",
+      "low poly",
+      "international"
+    ],
+    "description": "Rectangular floor rug.",
+    "validation": "Master_Control/QUALITY_TRACKER.json",
+    "visual_review": "Single diagnostic view screened; advanced review pending."
+  },
+  {
+    "id": "V61-KAYKIT-FURNITURE-TABLE-LOW",
+    "name": "Low coffee table",
+    "source": "https://github.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0/blob/96d5930a8dbdb363409bbc2d3341718b00e17c9c/addons/kaykit_furniture_bits/Assets/gltf/table_low.gltf",
+    "download": "https://raw.githubusercontent.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0/96d5930a8dbdb363409bbc2d3341718b00e17c9c/addons/kaykit_furniture_bits/Assets/gltf/table_low.gltf",
+    "sha256": "3bf202a3ee70ee95943c26419bd5f540353a16b8b6a0b41449746f85c3319a2a",
+    "bytes": 31003,
+    "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-TABLE-LOW/table_low.gltf",
+    "batch": 243,
+    "region": "International",
+    "context": "International generic stylized household furniture or decor; no documented Indian-specific provenance.",
+    "regional_reference": null,
+    "repo": "muse-3d-objects",
+    "category": "objects",
+    "primary_sha256": "3bf202a3ee70ee95943c26419bd5f540353a16b8b6a0b41449746f85c3319a2a",
+    "files": [
+      {
+        "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-TABLE-LOW/table_low.gltf",
+        "sha256": "3bf202a3ee70ee95943c26419bd5f540353a16b8b6a0b41449746f85c3319a2a",
+        "bytes": 2990,
+        "git_blob": "26fb7a6b82ec77ccb54f4edd420c56efa21f3d5d",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/26fb7a6b82ec77ccb54f4edd420c56efa21f3d5d"
+      },
+      {
+        "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-TABLE-LOW/table_low.bin",
+        "sha256": "e9f604c5676bfa974d6d1bf45757a11d298ac40e8e7981be29d249936c8339cd",
+        "bytes": 12408,
+        "git_blob": "dacfbc772fac624d0b9d153ca07bb5247b29a6d1",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/dacfbc772fac624d0b9d153ca07bb5247b29a6d1"
+      },
+      {
+        "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-TABLE-LOW/furniturebits_texture.png",
+        "sha256": "de62db37a80d1801c3d9eb674890ae04b04469e0c149481a51fa250562c628dc",
+        "bytes": 15605,
+        "git_blob": "2ede163e2773ee5cbb1d0cf0d824b427093c2454",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/2ede163e2773ee5cbb1d0cf0d824b427093c2454"
+      }
+    ],
+    "remote_commit": "5001681f228dae49273783d8d2d65b7d278fa282",
+    "remote_verified": true,
+    "master_commit": null,
+    "repository_url": "https://github.com/oddlyloopchannelofficial-max/muse-3d-objects",
+    "preview": "Previews/V61-KAYKIT-FURNITURE-TABLE-LOW.jpg",
+    "preview_local": null,
+    "preview_file": {
+      "path": "Previews/V61-KAYKIT-FURNITURE-TABLE-LOW.jpg",
+      "bytes": 5700,
+      "sha256": "f0deca6da68f52e18de8e5fd294b4658f06803a8b4ffadcdc523f85b7642ca63",
+      "git_blob": "335d801b38a7f0d17229542fc077e4d3114f8106"
+    },
+    "preview_url": "https://github.com/oddlyloopchannelofficial-max/muse-3d-objects/blob/5001681f228dae49273783d8d2d65b7d278fa282/Previews/V61-KAYKIT-FURNITURE-TABLE-LOW.jpg",
+    "license": "CC0-1.0",
+    "creator": "Kay Lousberg",
+    "evidence": "https://github.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0/blob/96d5930a8dbdb363409bbc2d3341718b00e17c9c/LICENSE.txt",
+    "redistribution": "CC0-1.0",
+    "attribution_required": false,
+    "attribution_notice": "Low coffee table — Kay Lousberg (KayKit: Furniture Bits 1.0), CC0 1.0 Universal https://creativecommons.org/publicdomain/zero/1.0/.\nOriginal model: https://github.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0/blob/96d5930a8dbdb363409bbc2d3341718b00e17c9c/addons/kaykit_furniture_bits/Assets/gltf/table_low.gltf\nPublisher pack license: https://github.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0/blob/96d5930a8dbdb363409bbc2d3341718b00e17c9c/LICENSE.txt\nOriginal files and SHA-256: table_low.gltf 3bf202a3ee70ee95943c26419bd5f540353a16b8b6a0b41449746f85c3319a2a\ntable_low.bin e9f604c5676bfa974d6d1bf45757a11d298ac40e8e7981be29d249936c8339cd\nfurniturebits_texture.png de62db37a80d1801c3d9eb674890ae04b04469e0c149481a51fa250562c628dc\nPublisher CC0 pack grant covers original geometry and included original texture atlas. Diagnostic screen showed no obvious third-party branding; no guarantee of undisclosed rights. Attribution optional. Preserve the verified original dependency paths. Physical scale and production review pending.\n",
+    "quality_grade": "REVIEW_REQUIRED",
+    "status": "REVIEW_REQUIRED",
+    "selectable": false,
+    "counted_download": true,
+    "dependencies": [
+      "Assets/International/V61-243/V61-KAYKIT-FURNITURE-TABLE-LOW/table_low.bin",
+      "Assets/International/V61-243/V61-KAYKIT-FURNITURE-TABLE-LOW/furniturebits_texture.png"
+    ],
+    "textures": 1,
+    "muse_compatibility": "LIVE_TEST_PENDING",
+    "tags": [
+      "low",
+      "coffee",
+      "table",
+      "furniture",
+      "objects",
+      "household",
+      "low poly",
+      "international"
+    ],
+    "description": "Low rectangular wooden coffee table.",
+    "validation": "Master_Control/QUALITY_TRACKER.json",
+    "visual_review": "Single diagnostic view screened; advanced review pending."
+  },
+  {
+    "id": "V61-KAYKIT-FURNITURE-TABLE-MEDIUM",
+    "name": "Wooden dining table",
+    "source": "https://github.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0/blob/96d5930a8dbdb363409bbc2d3341718b00e17c9c/addons/kaykit_furniture_bits/Assets/gltf/table_medium.gltf",
+    "download": "https://raw.githubusercontent.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0/96d5930a8dbdb363409bbc2d3341718b00e17c9c/addons/kaykit_furniture_bits/Assets/gltf/table_medium.gltf",
+    "sha256": "fd5e5fe8bbf1d3729b6bd725165d58490e9cbd8dd46ce42314b01f20951a302b",
+    "bytes": 27906,
+    "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-TABLE-MEDIUM/table_medium.gltf",
+    "batch": 243,
+    "region": "International",
+    "context": "International generic stylized household furniture or decor; no documented Indian-specific provenance.",
+    "regional_reference": null,
+    "repo": "muse-3d-objects",
+    "category": "objects",
+    "primary_sha256": "fd5e5fe8bbf1d3729b6bd725165d58490e9cbd8dd46ce42314b01f20951a302b",
+    "files": [
+      {
+        "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-TABLE-MEDIUM/table_medium.gltf",
+        "sha256": "fd5e5fe8bbf1d3729b6bd725165d58490e9cbd8dd46ce42314b01f20951a302b",
+        "bytes": 2973,
+        "git_blob": "1010ced1225495d02d02a3cc3ee40ec80e05a0b3",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/1010ced1225495d02d02a3cc3ee40ec80e05a0b3"
+      },
+      {
+        "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-TABLE-MEDIUM/table_medium.bin",
+        "sha256": "0e6ba8fd006f673d946979e45487067f4e274be9bbd07816fd371578d2a37518",
+        "bytes": 9328,
+        "git_blob": "36b1651fe09576955a2036f40ea2c01cb8aab599",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/36b1651fe09576955a2036f40ea2c01cb8aab599"
+      },
+      {
+        "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-TABLE-MEDIUM/furniturebits_texture.png",
+        "sha256": "de62db37a80d1801c3d9eb674890ae04b04469e0c149481a51fa250562c628dc",
+        "bytes": 15605,
+        "git_blob": "2ede163e2773ee5cbb1d0cf0d824b427093c2454",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/2ede163e2773ee5cbb1d0cf0d824b427093c2454"
+      }
+    ],
+    "remote_commit": "5001681f228dae49273783d8d2d65b7d278fa282",
+    "remote_verified": true,
+    "master_commit": null,
+    "repository_url": "https://github.com/oddlyloopchannelofficial-max/muse-3d-objects",
+    "preview": "Previews/V61-KAYKIT-FURNITURE-TABLE-MEDIUM.jpg",
+    "preview_local": null,
+    "preview_file": {
+      "path": "Previews/V61-KAYKIT-FURNITURE-TABLE-MEDIUM.jpg",
+      "bytes": 9705,
+      "sha256": "8042bbf13b43f3d79674c358bdfcd85b240943b508e12c920542bfe4bd9fe42e",
+      "git_blob": "8966b86f4040e8b131bc45b4a4906a09b5200c44"
+    },
+    "preview_url": "https://github.com/oddlyloopchannelofficial-max/muse-3d-objects/blob/5001681f228dae49273783d8d2d65b7d278fa282/Previews/V61-KAYKIT-FURNITURE-TABLE-MEDIUM.jpg",
+    "license": "CC0-1.0",
+    "creator": "Kay Lousberg",
+    "evidence": "https://github.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0/blob/96d5930a8dbdb363409bbc2d3341718b00e17c9c/LICENSE.txt",
+    "redistribution": "CC0-1.0",
+    "attribution_required": false,
+    "attribution_notice": "Wooden dining table — Kay Lousberg (KayKit: Furniture Bits 1.0), CC0 1.0 Universal https://creativecommons.org/publicdomain/zero/1.0/.\nOriginal model: https://github.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0/blob/96d5930a8dbdb363409bbc2d3341718b00e17c9c/addons/kaykit_furniture_bits/Assets/gltf/table_medium.gltf\nPublisher pack license: https://github.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0/blob/96d5930a8dbdb363409bbc2d3341718b00e17c9c/LICENSE.txt\nOriginal files and SHA-256: table_medium.gltf fd5e5fe8bbf1d3729b6bd725165d58490e9cbd8dd46ce42314b01f20951a302b\ntable_medium.bin 0e6ba8fd006f673d946979e45487067f4e274be9bbd07816fd371578d2a37518\nfurniturebits_texture.png de62db37a80d1801c3d9eb674890ae04b04469e0c149481a51fa250562c628dc\nPublisher CC0 pack grant covers original geometry and included original texture atlas. Diagnostic screen showed no obvious third-party branding; no guarantee of undisclosed rights. Attribution optional. Preserve the verified original dependency paths. Physical scale and production review pending.\n",
+    "quality_grade": "REVIEW_REQUIRED",
+    "status": "REVIEW_REQUIRED",
+    "selectable": false,
+    "counted_download": true,
+    "dependencies": [
+      "Assets/International/V61-243/V61-KAYKIT-FURNITURE-TABLE-MEDIUM/table_medium.bin",
+      "Assets/International/V61-243/V61-KAYKIT-FURNITURE-TABLE-MEDIUM/furniturebits_texture.png"
+    ],
+    "textures": 1,
+    "muse_compatibility": "LIVE_TEST_PENDING",
+    "tags": [
+      "wooden",
+      "dining",
+      "table",
+      "furniture",
+      "objects",
+      "household",
+      "low poly",
+      "international"
+    ],
+    "description": "Rectangular wooden table with four legs.",
+    "validation": "Master_Control/QUALITY_TRACKER.json",
+    "visual_review": "Single diagnostic view screened; advanced review pending."
   }
 ]
