@@ -250073,5 +250073,76 @@
     ],
     "validation": "Master_Control/QUALITY_TRACKER.json",
     "visual_review": "Single view screened. Production review pending."
+  },
+  {
+    "id": "V32-CMA-101273",
+    "name": "Mold for a Male Head",
+    "source": "https://openaccess-api.clevelandart.org/api/artworks/101273",
+    "download": "https://3d.clevelandart.org/1920.172/mobile/1920.172.glb",
+    "sha256": "46482ae2d58db459f08229049dc576c43f8234cca6e8447e95ab43aa7cceb65f",
+    "bytes": 8351756,
+    "path": "Assets/International/V32-CMA-101273.glb",
+    "batch": 221,
+    "region": "International",
+    "context": "Italy, Roman. Cleveland Museum of Art accession 1920.172",
+    "regional_reference": null,
+    "repo": "muse-3d-objects",
+    "category": "objects",
+    "primary_sha256": "46482ae2d58db459f08229049dc576c43f8234cca6e8447e95ab43aa7cceb65f",
+    "files": [
+      {
+        "path": "Assets/International/V32-CMA-101273.glb",
+        "bytes": 8351756,
+        "sha256": "46482ae2d58db459f08229049dc576c43f8234cca6e8447e95ab43aa7cceb65f",
+        "package": {
+          "path": "Delivery/V25/V32-CMA-101273.glb.gz",
+          "git_blob": "b5120f818fe5dc746fff8d4202e535aa5b2e0261",
+          "sha256": "21baa4a5fdaa402d3b21684338e5916ea9d19cb4ea121aa6856ed25afd4c9b00",
+          "bytes": 8321505,
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/b5120f818fe5dc746fff8d4202e535aa5b2e0261"
+        }
+      }
+    ],
+    "remote_commit": "6434028ad03b24f8eed90382423e3feabd0bdbf7",
+    "remote_verified": true,
+    "master_commit": null,
+    "repository_url": "https://github.com/oddlyloopchannelofficial-max/muse-3d-objects",
+    "preview": "Master_Control/Previews/V32-CMA-101273.jpg",
+    "preview_local": "Previews/V32-CMA-101273.jpg",
+    "preview_file": {
+      "path": "Previews/V32-CMA-101273.jpg",
+      "bytes": 8340,
+      "sha256": "c1ec00209f829f9f8851dea66ab6609d5ef704ae1bd4c17ff98dc1d7e54f9b3a"
+    },
+    "preview_url": "https://github.com/oddlyloopchannelofficial-max/3d_animation/blob/v21-10k-real-acquisition/10K_3D_Asset_Library/Master_Control/Previews/V32-CMA-101273.jpg",
+    "license": "CC0-1.0",
+    "creator": "Cleveland Museum of Art (3D model provider)",
+    "evidence": "https://openaccess-api.clevelandart.org/api/artworks/101273",
+    "redistribution": "CC0-1.0",
+    "attribution_required": false,
+    "quality_grade": "REVIEW_REQUIRED",
+    "status": "REVIEW_REQUIRED",
+    "selectable": false,
+    "counted_download": true,
+    "dependencies": [],
+    "textures": 3,
+    "muse_compatibility": "LIVE_TEST_PENDING",
+    "tags": [
+      "mold",
+      "for",
+      "a",
+      "male",
+      "head",
+      "italy,",
+      "roman.",
+      "cleveland",
+      "museum",
+      "of",
+      "art",
+      "accession",
+      "1920.172"
+    ],
+    "validation": "Master_Control/QUALITY_TRACKER.json",
+    "visual_review": "Single view screened. Production review pending."
   }
 ]

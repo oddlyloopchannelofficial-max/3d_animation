@@ -144633,5 +144633,41 @@
     "muse_compatibility_status": "PENDING",
     "context": "Greek, Siculo-Punic, probably minted at Lilybaion (Sicily). Cleveland Museum of Art accession 1917.980",
     "regional_reference": null
+  },
+  {
+    "asset_id": "V32-CMA-101273",
+    "asset_name": "Mold for a Male Head",
+    "classification": "International",
+    "category": "objects",
+    "batch": 221,
+    "original_source_url": "https://openaccess-api.clevelandart.org/api/artworks/101273",
+    "original_creator": "Cleveland Museum of Art (3D model provider)",
+    "license": "CC0-1.0",
+    "license_evidence": "https://openaccess-api.clevelandart.org/api/artworks/101273",
+    "primary_repository_path": "Assets/International/V32-CMA-101273.glb",
+    "repository": "muse-3d-objects",
+    "revision": "6434028ad03b24f8eed90382423e3feabd0bdbf7",
+    "files": [
+      {
+        "path": "Assets/International/V32-CMA-101273.glb",
+        "bytes": 8351756,
+        "sha256": "46482ae2d58db459f08229049dc576c43f8234cca6e8447e95ab43aa7cceb65f",
+        "package": {
+          "path": "Delivery/V25/V32-CMA-101273.glb.gz",
+          "git_blob": "b5120f818fe5dc746fff8d4202e535aa5b2e0261",
+          "sha256": "21baa4a5fdaa402d3b21684338e5916ea9d19cb4ea121aa6856ed25afd4c9b00",
+          "bytes": 8321505,
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/b5120f818fe5dc746fff8d4202e535aa5b2e0261"
+        }
+      }
+    ],
+    "sha256": "46482ae2d58db459f08229049dc576c43f8234cca6e8447e95ab43aa7cceb65f",
+    "preview_path": "https://github.com/oddlyloopchannelofficial-max/3d_animation/blob/v21-10k-real-acquisition/10K_3D_Asset_Library/Master_Control/Previews/V32-CMA-101273.jpg",
+    "github_verification_status": "PINNED",
+    "validation": "Master_Control/QUALITY_TRACKER.json#V32-CMA-101273",
+    "production_approval_status": "PENDING",
+    "muse_compatibility_status": "PENDING",
+    "context": "Italy, Roman. Cleveland Museum of Art accession 1920.172",
+    "regional_reference": null
   }
 ]

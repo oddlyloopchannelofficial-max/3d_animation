@@ -1,0 +1,40 @@
+{
+  "candidate_review": {
+    "refs": [],
+    "omit": []
+  },
+  "previous_master": "1a9b5a81de83b4fc3c8ad3bdd5916073737e9608",
+  "receipts": [
+    {
+      "sha": "6434028ad03b24f8eed90382423e3feabd0bdbf7",
+      "repo": "oddlyloopchannelofficial-max/muse-3d-objects",
+      "entries": [
+        {
+          "path": "Delivery/V25/V32-CMA-101273.glb.gz",
+          "sha": "b5120f818fe5dc746fff8d4202e535aa5b2e0261",
+          "verified": true,
+          "source": "https://openaccess-api.clevelandart.org/api/artworks/101273",
+          "license": "CC0-1.0",
+          "evidence": "https://openaccess-api.clevelandart.org/api/artworks/101273",
+          "packed_sha256": "21baa4a5fdaa402d3b21684338e5916ea9d19cb4ea121aa6856ed25afd4c9b00",
+          "slug": "101273",
+          "sha256": "46482ae2d58db459f08229049dc576c43f8234cca6e8447e95ab43aa7cceb65f",
+          "ref": null,
+          "url": "https://openaccess-api.clevelandart.org/api/artworks/101273",
+          "download": "https://3d.clevelandart.org/1920.172/mobile/1920.172.glb",
+          "name": "Mold for a Male Head",
+          "geometry": "d06fdf1184b82a9da3e41d57e96d21f0e2dee4bfed420ee96d1590cf4b1e49bd",
+          "scene": "Italy, Roman",
+          "accession": "1920.172",
+          "published_sha256": "46482ae2d58db459f08229049dc576c43f8234cca6e8447e95ab43aa7cceb65f",
+          "artists": [],
+          "rights": "CC0"
+        }
+      ]
+    }
+  ],
+  "original_bytes": 8351756,
+  "packed_bytes": 8321505,
+  "excluded": {},
+  "verification": "Remote Git checkout, blob ID, gzip CRC and catalog byte count and original SHA256, normalized vertices compared against available fingerprints. Blender mesh and image checks. Single view screened."
+}
