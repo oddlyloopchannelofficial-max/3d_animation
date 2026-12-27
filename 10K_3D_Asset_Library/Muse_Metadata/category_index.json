@@ -1,15 +1,19 @@
 {
   "animals": {
-    "count": 121,
+    "count": 127,
     "shards": [
       {
         "path": "records/animals/part-001.jsonl",
         "records": 121
+      },
+      {
+        "path": "records/animals/part-002.jsonl",
+        "records": 6
       }
     ]
   },
   "architecture": {
-    "count": 440,
+    "count": 451,
     "shards": [
       {
         "path": "records/architecture/part-001.jsonl",
@@ -22,29 +26,41 @@
       {
         "path": "records/architecture/part-003.jsonl",
         "records": 40
+      },
+      {
+        "path": "records/architecture/part-004.jsonl",
+        "records": 11
       }
     ]
   },
   "birds aquatic": {
-    "count": 127,
+    "count": 136,
     "shards": [
       {
         "path": "records/birds-aquatic/part-001.jsonl",
         "records": 127
+      },
+      {
+        "path": "records/birds-aquatic/part-002.jsonl",
+        "records": 9
       }
     ]
   },
   "clothing": {
-    "count": 81,
+    "count": 82,
     "shards": [
       {
         "path": "records/clothing/part-001.jsonl",
         "records": 81
+      },
+      {
+        "path": "records/clothing/part-002.jsonl",
+        "records": 1
       }
     ]
   },
   "environments": {
-    "count": 336,
+    "count": 337,
     "shards": [
       {
         "path": "records/environments/part-001.jsonl",
@@ -53,6 +69,10 @@
       {
         "path": "records/environments/part-002.jsonl",
         "records": 136
+      },
+      {
+        "path": "records/environments/part-003.jsonl",
+        "records": 1
       }
     ]
   },
@@ -84,7 +104,7 @@
     ]
   },
   "objects": {
-    "count": 1055,
+    "count": 1174,
     "shards": [
       {
         "path": "records/objects/part-001.jsonl",
@@ -109,11 +129,15 @@
       {
         "path": "records/objects/part-006.jsonl",
         "records": 55
+      },
+      {
+        "path": "records/objects/part-007.jsonl",
+        "records": 119
       }
     ]
   },
   "vehicles machinery": {
-    "count": 722,
+    "count": 723,
     "shards": [
       {
         "path": "records/vehicles-machinery/part-001.jsonl",
@@ -130,6 +154,10 @@
       {
         "path": "records/vehicles-machinery/part-004.jsonl",
         "records": 122
+      },
+      {
+        "path": "records/vehicles-machinery/part-005.jsonl",
+        "records": 1
       }
     ]
   }

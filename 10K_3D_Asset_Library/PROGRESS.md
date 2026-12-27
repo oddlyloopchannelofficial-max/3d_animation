@@ -8,3 +8,7 @@ Regional counts describe scene use. Generic models are not authenticated local o
 
 Blender 4.3.2 imported the new models. Geometry, textures and single views were checked. Scale, cultural context, production approval, rigging, animation and live Muse support require separate review. Additional spend ₹0.
 Batch 109 components independently verified and excluded from standalone totals.
+
+## Metadata reconciliation — 27 December 2026
+
+Reconciled 148 previously registered originals against the master acquisition/index/manifest/quality/license records and all affected current category Git trees. No new acquisition, no changes to original assets, no new commercial clearance. Muse metadata, search and retrieval index and consolidated commercial audit register: 3,148 records. Existing 3,000 records preserved; 148 new rows pending model-specific source, dependency and third-party rights review. Historical source grants matched 2,998; pending 150; commercially cleared 246; pending commercial reviews 2,902. Fresh original byte retrieval not performed for this reconciliation. Next acquisition batch 235; 852 registrations required for 4,000.

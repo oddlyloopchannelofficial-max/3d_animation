@@ -1,5 +1,5 @@
 {
-  "version": 52,
+  "version": 53,
   "repository": "oddlyloopchannelofficial-max/3d_animation",
   "branch": "v21-10k-real-acquisition",
   "verified_prior_master": "4246e8c3365cce2550858787a4acf2069a05d580",
@@ -655,8 +655,8 @@
   "source_grants_matched": 2998,
   "commercially_cleared": 246,
   "standalone_eligible": 246,
-  "source_grants_pending": 2,
-  "dependency_checks_pending": 1416,
+  "source_grants_pending": 150,
+  "dependency_checks_pending": 1564,
   "master_commit_note": "Resolve the commit containing this file from the live master branch; no self-referential commit SHA.",
   "batch_109_component_review": [
     "V41-KENNEY-HOLIDAY-KIT-CABIN-DOOR-ROTATE",
@@ -681,5 +681,13 @@
     "V41-KENNEY-PIRATE-KIT-TOWER-TOP",
     "V41-KENNEY-PIRATE-KIT-TOWER-WATCH"
   ],
-  "batch_109_recovery": "Master_Control/V32_109_recovery.json"
+  "batch_109_recovery": "Master_Control/V32_109_recovery.json",
+  "metadata_records": 3148,
+  "metadata_coverage_percent": 100,
+  "commercial_license_register_records": 3148,
+  "commercial_license_register_coverage_percent": 100,
+  "historical_commercial_reviews_pending": 2902,
+  "reconciled_existing_registrations": 148,
+  "metadata_reconciliation_base": "d893a03af91fc25ffe90b600a316054ccf9c27b9",
+  "metadata_reconciliation_note": "No acquisition count change; 148 prior registrations added to metadata and conservative commercial audit register. Current tree path/blob/size matched; fresh original byte readbacks and final rights reviews pending."
 }

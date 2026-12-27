@@ -1,0 +1,2897 @@
+{
+  "date": "2026-12-27",
+  "prior_master": "d893a03af91fc25ffe90b600a316054ccf9c27b9",
+  "baseline_metadata_commit": "9e4414dd77c6fe10b986512c5c6f55a4bbc08a8c",
+  "previous_metadata_count": 3000,
+  "verified_registered_count": 3148,
+  "reconciled_count": 148,
+  "new_acquisitions": 0,
+  "remaining_to_4000": 852,
+  "remote_pins": [
+    {
+      "repo": "muse-3d-historical-humans",
+      "expected": "6fe35cf34ff1824448f44d70730cace2e3dfeb4e",
+      "actual": "6fe35cf34ff1824448f44d70730cace2e3dfeb4e"
+    },
+    {
+      "repo": "muse-3d-modern-humans",
+      "expected": "994f7dde52020edcd22595a190a5649e5e020d4a",
+      "actual": "994f7dde52020edcd22595a190a5649e5e020d4a"
+    },
+    {
+      "repo": "muse-3d-clothing",
+      "expected": "5fac15d6d05d2e3b8a1b53fa0d538efc2c832eae",
+      "actual": "5fac15d6d05d2e3b8a1b53fa0d538efc2c832eae"
+    },
+    {
+      "repo": "muse-3d-animals",
+      "expected": "00094b58ba5a58f587e26c8a4143620fef64baed",
+      "actual": "00094b58ba5a58f587e26c8a4143620fef64baed"
+    },
+    {
+      "repo": "muse-3d-birds-aquatic",
+      "expected": "ee370dcc132ae4f2ac1671ba47054662f0e90acc",
+      "actual": "ee370dcc132ae4f2ac1671ba47054662f0e90acc"
+    },
+    {
+      "repo": "muse-3d-architecture",
+      "expected": "22604f09c63ab98e0e9c81ae3f81a712c39814fc",
+      "actual": "22604f09c63ab98e0e9c81ae3f81a712c39814fc"
+    },
+    {
+      "repo": "muse-3d-environments",
+      "expected": "394b61f33e37c613188b72aa5c6e8389f04669cd",
+      "actual": "394b61f33e37c613188b72aa5c6e8389f04669cd"
+    },
+    {
+      "repo": "muse-3d-vehicles-machinery",
+      "expected": "7a171a3843a0a92fc1f1578af76432c8ad6b743d",
+      "actual": "7a171a3843a0a92fc1f1578af76432c8ad6b743d"
+    },
+    {
+      "repo": "muse-3d-objects",
+      "expected": "d1cf82967ce4256ff34d575ce592d198e8616b50",
+      "actual": "d1cf82967ce4256ff34d575ce592d198e8616b50"
+    },
+    {
+      "repo": "muse-3d-materials",
+      "expected": "50cc30f5bc4df3c0b37e9321ebda350b9e529e70",
+      "actual": "50cc30f5bc4df3c0b37e9321ebda350b9e529e70"
+    }
+  ],
+  "category_counts": {
+    "vehicles machinery": 723,
+    "objects": 1174,
+    "animals": 127,
+    "birds aquatic": 136,
+    "architecture": 451,
+    "modern humans": 83,
+    "environments": 337,
+    "clothing": 82,
+    "materials": 7,
+    "historical humans": 28
+  },
+  "commercially_cleared": 246,
+  "pending_license_reviews": 2902,
+  "source_grants_matched": 2998,
+  "source_grants_pending": 150,
+  "dependency_checks_verified": 1584,
+  "strict_standalone_eligible": 246,
+  "strict_standalone_pending": 2893,
+  "strict_ineligible_historical": 9,
+  "scope": "Tree blob/path/byte-length match only; not independent original-byte retrieval. No new registrations or new license approvals.",
+  "records": [
+    {
+      "asset_id": "V32-SK-FCB8105839064999BD5EFB44DE4A1817",
+      "category": "objects",
+      "license": "CC-BY-4.0",
+      "registry_match": true,
+      "quality_record_present": true,
+      "manifest_match": true,
+      "remote_tree_match": true,
+      "storage_ref_checks": [
+        {
+          "path": "Delivery/V25/V32-SK-FCB8105839064999BD5EFB44DE4A1817.glb.gz",
+          "expected_blob": "8c53afd53a51f88547ef6e838fd0ce6db228993e",
+          "actual_blob": "8c53afd53a51f88547ef6e838fd0ce6db228993e",
+          "expected_bytes": 9549215,
+          "actual_bytes": 9549215,
+          "match": true
+        }
+      ]
+    },
+    {
+      "asset_id": "V32-CMA-155054",
+      "category": "objects",
+      "license": "CC0-1.0",
+      "registry_match": true,
+      "quality_record_present": true,
+      "manifest_match": true,
+      "remote_tree_match": true,
+      "storage_ref_checks": [
+        {
+          "path": "Delivery/V25/V32-CMA-155054.glb.gz",
+          "expected_blob": "854bf4253b39fd01e812f1c5c11d2d5154d831d5",
+          "actual_blob": "854bf4253b39fd01e812f1c5c11d2d5154d831d5",
+          "expected_bytes": 11867487,
+          "actual_bytes": 11867487,
+          "match": true
+        }
+      ]
+    },
+    {
+      "asset_id": "V32-CMA-117940",
+      "category": "objects",
+      "license": "CC0-1.0",
+      "registry_match": true,
+      "quality_record_present": true,
+      "manifest_match": true,
+      "remote_tree_match": true,
+      "storage_ref_checks": [
+        {
+          "path": "Delivery/V25/V32-CMA-117940.glb.gz",
+          "expected_blob": "fa65e04614357c8db7de897c41c4a00e6f51e4bc",
+          "actual_blob": "fa65e04614357c8db7de897c41c4a00e6f51e4bc",
+          "expected_bytes": 7127844,
+          "actual_bytes": 7127844,
+          "match": true
+        }
+      ]
+    },
+    {
+      "asset_id": "V32-CMA-125101",
+      "category": "objects",
+      "license": "CC0-1.0",
+      "registry_match": true,
+      "quality_record_present": true,
+      "manifest_match": true,
+      "remote_tree_match": true,
+      "storage_ref_checks": [
+        {
+          "path": "Delivery/V25/V32-CMA-125101.glb.gz",
+          "expected_blob": "41b85069a4b60deeaec3028db7dc49b19b34cbf6",
+          "actual_blob": "41b85069a4b60deeaec3028db7dc49b19b34cbf6",
+          "expected_bytes": 4564942,
+          "actual_bytes": 4564942,
+          "match": true
+        }
+      ]
+    },
+    {
+      "asset_id": "V32-CMA-147519",
+      "category": "objects",
+      "license": "CC0-1.0",
+      "registry_match": true,
+      "quality_record_present": true,
+      "manifest_match": true,
+      "remote_tree_match": true,
+      "storage_ref_checks": [
+        {
+          "path": "Delivery/V25/V32-CMA-147519.glb.gz",
+          "expected_blob": "7cb8738ed24605ae4b2be9a1bc07a4e4ef68f777",
+          "actual_blob": "7cb8738ed24605ae4b2be9a1bc07a4e4ef68f777",
+          "expected_bytes": 4211791,
+          "actual_bytes": 4211791,
+          "match": true
+        }
+      ]
+    },
+    {
+      "asset_id": "V32-CMA-163543",
+      "category": "objects",
+      "license": "CC0-1.0",
+      "registry_match": true,
+      "quality_record_present": true,
+      "manifest_match": true,
+      "remote_tree_match": true,
+      "storage_ref_checks": [
+        {
+          "path": "Delivery/V25/V32-CMA-163543.glb.gz",
+          "expected_blob": "d5de7ff6155b5791d783c71bd2b2220984d6f81f",
+          "actual_blob": "d5de7ff6155b5791d783c71bd2b2220984d6f81f",
+          "expected_bytes": 2361734,
+          "actual_bytes": 2361734,
+          "match": true
+        }
+      ]
+    },
+    {
+      "asset_id": "V32-SK-6C666A2BA10040D88A78993A44091447",
+      "category": "objects",
+      "license": "CC-BY-4.0",
+      "registry_match": true,
+      "quality_record_present": true,
+      "manifest_match": true,
+      "remote_tree_match": true,
+      "storage_ref_checks": [
+        {
+          "path": "Delivery/V25/V32-SK-6C666A2BA10040D88A78993A44091447.glb.gz",
+          "expected_blob": "8988427ee2bc0ef38e1003ab5e78133bfccdd2b9",
+          "actual_blob": "8988427ee2bc0ef38e1003ab5e78133bfccdd2b9",
+          "expected_bytes": 2408237,
+          "actual_bytes": 2408237,
+          "match": true
+        }
+      ]
+    },
+    {
+      "asset_id": "V32-SK-AA2283AC6D7F4BCCA1E7D26DA8C1435C",
+      "category": "objects",
+      "license": "CC-BY-4.0",
+      "registry_match": true,
+      "quality_record_present": true,
+      "manifest_match": true,
+      "remote_tree_match": true,
+      "storage_ref_checks": [
+        {
+          "path": "Delivery/V25/V32-SK-AA2283AC6D7F4BCCA1E7D26DA8C1435C.glb.gz",
+          "expected_blob": "d941409b49c3716b5a09a32e119d97dea078626a",
+          "actual_blob": "d941409b49c3716b5a09a32e119d97dea078626a",
+          "expected_bytes": 3872851,
+          "actual_bytes": 3872851,
+          "match": true
+        }
+      ]
+    },
+    {
+      "asset_id": "V32-CMA-126730",
+      "category": "objects",
+      "license": "CC0-1.0",
+      "registry_match": true,
+      "quality_record_present": true,
+      "manifest_match": true,
+      "remote_tree_match": true,
+      "storage_ref_checks": [
+        {
+          "path": "Delivery/V25/V32-CMA-126730.glb.gz",
+          "expected_blob": "57e5a49c39bd30bf3d1daf783d78b36550b5180b",
+          "actual_blob": "57e5a49c39bd30bf3d1daf783d78b36550b5180b",
+          "expected_bytes": 8709121,
+          "actual_bytes": 8709121,
+          "match": true
+        }
+      ]
+    },
+    {
+      "asset_id": "V32-CMA-286706",
+      "category": "objects",
+      "license": "CC0-1.0",
+      "registry_match": true,
+      "quality_record_present": true,
+      "manifest_match": true,
+      "remote_tree_match": true,
+      "storage_ref_checks": [
+        {
+          "path": "Delivery/V25/V32-CMA-286706.glb.gz",
+          "expected_blob": "b4a173b28c3b595ccb1551b1fb0002d77b5107ec",
+          "actual_blob": "b4a173b28c3b595ccb1551b1fb0002d77b5107ec",
+          "expected_bytes": 4777260,
+          "actual_bytes": 4777260,
+          "match": true
+        }
+      ]
+    },
+    {
+      "asset_id": "V32-CMA-150159",
+      "category": "objects",
+      "license": "CC0-1.0",
+      "registry_match": true,
+      "quality_record_present": true,
+      "manifest_match": true,
+      "remote_tree_match": true,
+      "storage_ref_checks": [
+        {
+          "path": "Delivery/V25/V32-CMA-150159.glb.gz",
+          "expected_blob": "09bda2a43917d35a858933ea119873a7a8c99729",
+          "actual_blob": "09bda2a43917d35a858933ea119873a7a8c99729",
+          "expected_bytes": 4003902,
+          "actual_bytes": 4003902,
+          "match": true
+        }
+      ]
+    },
+    {
+      "asset_id": "V32-CMA-150160",
+      "category": "objects",
+      "license": "CC0-1.0",
+      "registry_match": true,
+      "quality_record_present": true,
+      "manifest_match": true,
+      "remote_tree_match": true,
+      "storage_ref_checks": [
+        {
+          "path": "Delivery/V25/V32-CMA-150160.glb.gz",
+          "expected_blob": "528da275e0cd913cd70a4c3c8e58c16d7dfe11e7",
+          "actual_blob": "528da275e0cd913cd70a4c3c8e58c16d7dfe11e7",
+          "expected_bytes": 4017072,
+          "actual_bytes": 4017072,
+          "match": true
+        }
+      ]
+    },
+    {
+      "asset_id": "V32-CMA-150161",
+      "category": "objects",
+      "license": "CC0-1.0",
+      "registry_match": true,
+      "quality_record_present": true,
+      "manifest_match": true,
+      "remote_tree_match": true,
+      "storage_ref_checks": [
+        {
+          "path": "Delivery/V25/V32-CMA-150161.glb.gz",
+          "expected_blob": "650638d1c1d54fb0d6ad4ec6426ad55006dc6efe",
+          "actual_blob": "650638d1c1d54fb0d6ad4ec6426ad55006dc6efe",
+          "expected_bytes": 3987391,
+          "actual_bytes": 3987391,
+          "match": true
+        }
+      ]
+    },
+    {
+      "asset_id": "V32-CMA-150157",
+      "category": "objects",
+      "license": "CC0-1.0",
+      "registry_match": true,
+      "quality_record_present": true,
+      "manifest_match": true,
+      "remote_tree_match": true,
+      "storage_ref_checks": [
+        {
+          "path": "Delivery/V25/V32-CMA-150157.glb.gz",
+          "expected_blob": "d9b028a2911b8e99e19ccd17dd02030341b95514",
+          "actual_blob": "d9b028a2911b8e99e19ccd17dd02030341b95514",
+          "expected_bytes": 3465283,
+          "actual_bytes": 3465283,
+          "match": true
+        }
+      ]
+    },
+    {
+      "asset_id": "V32-CMA-150158",
+      "category": "objects",
+      "license": "CC0-1.0",
+      "registry_match": true,
+      "quality_record_present": true,
+      "manifest_match": true,
+      "remote_tree_match": true,
+      "storage_ref_checks": [
+        {
+          "path": "Delivery/V25/V32-CMA-150158.glb.gz",
+          "expected_blob": "d2c7e9e991908396b87ffaf55a4806d29d4c6efb",
+          "actual_blob": "d2c7e9e991908396b87ffaf55a4806d29d4c6efb",
+          "expected_bytes": 4011786,
+          "actual_bytes": 4011786,
+          "match": true
+        }
+      ]
+    },
+    {
+      "asset_id": "V32-CMA-156113",
+      "category": "objects",
+      "license": "CC0-1.0",
+      "registry_match": true,
+      "quality_record_present": true,
+      "manifest_match": true,
+      "remote_tree_match": true,
+      "storage_ref_checks": [
+        {
+          "path": "Delivery/V25/V32-CMA-156113.glb.gz",
+          "expected_blob": "7e841fe8e672f5c2eb076d257a333e4374b468b7",
+          "actual_blob": "7e841fe8e672f5c2eb076d257a333e4374b468b7",
+          "expected_bytes": 3450309,
+          "actual_bytes": 3450309,
+          "match": true
+        }
+      ]
+    },
+    {
+      "asset_id": "V32-CMA-142647",
+      "category": "objects",
+      "license": "CC0-1.0",
+      "registry_match": true,
+      "quality_record_present": true,
+      "manifest_match": true,
+      "remote_tree_match": true,
+      "storage_ref_checks": [
+        {
+          "path": "Delivery/V25/V32-CMA-142647.glb.gz",
+          "expected_blob": "af5e9914801ca59fd80a98e66764854247e0b1f4",
+          "actual_blob": "af5e9914801ca59fd80a98e66764854247e0b1f4",
+          "expected_bytes": 8780738,
+          "actual_bytes": 8780738,
+          "match": true
+        }
+      ]
+    },
+    {
+      "asset_id": "V32-CMA-152212",
+      "category": "objects",
+      "license": "CC0-1.0",
+      "registry_match": true,
+      "quality_record_present": true,
+      "manifest_match": true,
+      "remote_tree_match": true,
+      "storage_ref_checks": [
+        {
+          "path": "Delivery/V25/V32-CMA-152212.glb.gz",
+          "expected_blob": "f3f2208c8dbcff96b28b282ee86d48d34f78e0e1",
+          "actual_blob": "f3f2208c8dbcff96b28b282ee86d48d34f78e0e1",
+          "expected_bytes": 2392236,
+          "actual_bytes": 2392236,
+          "match": true
+        }
+      ]
+    },
+    {
+      "asset_id": "V32-SK-CD6C69A559D8477D8FFF4778B2F38EBB",
+      "category": "objects",
+      "license": "CC-BY-4.0",
+      "registry_match": true,
+      "quality_record_present": true,
+      "manifest_match": true,
+      "remote_tree_match": true,
+      "storage_ref_checks": [
+        {
+          "path": "Delivery/V25/V32-SK-CD6C69A559D8477D8FFF4778B2F38EBB.glb.gz",
+          "expected_blob": "e1d7afe64741b2fee601edcf779de6084ce4b9ba",
+          "actual_blob": "e1d7afe64741b2fee601edcf779de6084ce4b9ba",
+          "expected_bytes": 12626955,
+          "actual_bytes": 12626955,
+          "match": true
+        }
+      ]
+    },
+    {
+      "asset_id": "V32-SK-FD30810E3FA84866B1B4F767C083EA6D",
+      "category": "objects",
+      "license": "CC-BY-4.0",
+      "registry_match": true,
+      "quality_record_present": true,
+      "manifest_match": true,
+      "remote_tree_match": true,
+      "storage_ref_checks": [
+        {
+          "path": "Delivery/V25/V32-SK-FD30810E3FA84866B1B4F767C083EA6D.glb.gz",
+          "expected_blob": "f0013855df29aa60867167ec8a5f2437ac292e71",
+          "actual_blob": "f0013855df29aa60867167ec8a5f2437ac292e71",
+          "expected_bytes": 34852,
+          "actual_bytes": 34852,
+          "match": true
+        }
+      ]
+    },
+    {
+      "asset_id": "V32-CMA-136423",
+      "category": "objects",
+      "license": "CC0-1.0",
+      "registry_match": true,
+      "quality_record_present": true,
+      "manifest_match": true,
+      "remote_tree_match": true,
+      "storage_ref_checks": [
+        {
+          "path": "Delivery/V25/V32-CMA-136423.glb.gz",
+          "expected_blob": "76f8cc06461046f3bbee8558fc739ab4de3fe8c5",
+          "actual_blob": "76f8cc06461046f3bbee8558fc739ab4de3fe8c5",
+          "expected_bytes": 5867091,
+          "actual_bytes": 5867091,
+          "match": true
+        }
+      ]
+    },
+    {
+      "asset_id": "V32-CMA-149924",
+      "category": "objects",
+      "license": "CC0-1.0",
+      "registry_match": true,
+      "quality_record_present": true,
+      "manifest_match": true,
+      "remote_tree_match": true,
+      "storage_ref_checks": [
+        {
+          "path": "Delivery/V25/V32-CMA-149924.glb.gz",
+          "expected_blob": "52b8723115b074092574b8cd57a3ad24f4b34daf",
+          "actual_blob": "52b8723115b074092574b8cd57a3ad24f4b34daf",
+          "expected_bytes": 10327645,
+          "actual_bytes": 10327645,
+          "match": true
+        }
+      ]
+    },
+    {
+      "asset_id": "V32-CMA-134794",
+      "category": "objects",
+      "license": "CC0-1.0",
+      "registry_match": true,
+      "quality_record_present": true,
+      "manifest_match": true,
+      "remote_tree_match": true,
+      "storage_ref_checks": [
+        {
+          "path": "Delivery/V25/V32-CMA-134794.glb.gz",
+          "expected_blob": "2c1cc2d13a645345517850c462ef85fe490ef9d0",
+          "actual_blob": "2c1cc2d13a645345517850c462ef85fe490ef9d0",
+          "expected_bytes": 12178210,
+          "actual_bytes": 12178210,
+          "match": true
+        }
+      ]
+    },
+    {
+      "asset_id": "V32-CMA-95986",
+      "category": "objects",
+      "license": "CC0-1.0",
+      "registry_match": true,
+      "quality_record_present": true,
+      "manifest_match": true,
+      "remote_tree_match": true,
+      "storage_ref_checks": [
+        {
+          "path": "Delivery/V25/V32-CMA-95986.glb.gz",
+          "expected_blob": "69f18d8fe368adb65564aa2f09dfb9278ca4cdde",
+          "actual_blob": "69f18d8fe368adb65564aa2f09dfb9278ca4cdde",
+          "expected_bytes": 6006615,
+          "actual_bytes": 6006615,
+          "match": true
+        }
+      ]
+    },
+    {
+      "asset_id": "V32-SK-690D77A551834E99A23D8C743EB3369F",
+      "category": "objects",
+      "license": "CC-BY-4.0",
+      "registry_match": true,
+      "quality_record_present": true,
+      "manifest_match": true,
+      "remote_tree_match": true,
+      "storage_ref_checks": [
+        {
+          "path": "Delivery/V25/V32-SK-690D77A551834E99A23D8C743EB3369F.glb.gz",
+          "expected_blob": "04f526983eafb03fc7a2566d6a026f9a7a5d7728",
+          "actual_blob": "04f526983eafb03fc7a2566d6a026f9a7a5d7728",
+          "expected_bytes": 2166564,
+          "actual_bytes": 2166564,
+          "match": true
+        }
+      ]
+    },
+    {
+      "asset_id": "V32-CMA-112319",
+      "category": "objects",
+      "license": "CC0-1.0",
+      "registry_match": true,
+      "quality_record_present": true,
+      "manifest_match": true,
+      "remote_tree_match": true,
+      "storage_ref_checks": [
+        {
+          "path": "Delivery/V25/V32-CMA-112319.glb.gz",
+          "expected_blob": "c7329afd0f00bb1f5db759debbd10eec6a7848a5",
+          "actual_blob": "c7329afd0f00bb1f5db759debbd10eec6a7848a5",
+          "expected_bytes": 3471119,
+          "actual_bytes": 3471119,
+          "match": true
+        }
+      ]
+    },
+    {
+      "asset_id": "V32-CMA-147928",
+      "category": "objects",
+      "license": "CC0-1.0",
+      "registry_match": true,
+      "quality_record_present": true,
+      "manifest_match": true,
+      "remote_tree_match": true,
+      "storage_ref_checks": [
+        {
+          "path": "Delivery/V25/V32-CMA-147928.glb.gz",
+          "expected_blob": "9ee94c716c302fe7bad9732f106b5fd8a4550578",
+          "actual_blob": "9ee94c716c302fe7bad9732f106b5fd8a4550578",
+          "expected_bytes": 5334104,
+          "actual_bytes": 5334104,
+          "match": true
+        }
+      ]
+    },
+    {
+      "asset_id": "V32-CMA-154258",
+      "category": "objects",
+      "license": "CC0-1.0",
+      "registry_match": true,
+      "quality_record_present": true,
+      "manifest_match": true,
+      "remote_tree_match": true,
+      "storage_ref_checks": [
+        {
+          "path": "Delivery/V25/V32-CMA-154258.glb.gz",
+          "expected_blob": "b458fa753d62a3021f6a77b7675ee4707bf40bda",
+          "actual_blob": "b458fa753d62a3021f6a77b7675ee4707bf40bda",
+          "expected_bytes": 2414036,
+          "actual_bytes": 2414036,
+          "match": true
+        }
+      ]
+    },
+    {
+      "asset_id": "V32-SK-07EFD4BF938943CF8D23AC1837B73834",
+      "category": "objects",
+      "license": "CC-BY-4.0",
+      "registry_match": true,
+      "quality_record_present": true,
+      "manifest_match": true,
+      "remote_tree_match": true,
+      "storage_ref_checks": [
+        {
+          "path": "Delivery/V25/V32-SK-07EFD4BF938943CF8D23AC1837B73834.glb.gz",
+          "expected_blob": "6d090df58dd38ed12fd603f941c9246256c7d5b5",
+          "actual_blob": "6d090df58dd38ed12fd603f941c9246256c7d5b5",
+          "expected_bytes": 22673222,
+          "actual_bytes": 22673222,
+          "match": true
+        }
+      ]
+    },
+    {
+      "asset_id": "V32-SK-A3D5C26FCED4444B9F32DD7E76706A99",
+      "category": "objects",
+      "license": "CC-BY-4.0",
+      "registry_match": true,
+      "quality_record_present": true,
+      "manifest_match": true,
+      "remote_tree_match": true,
+      "storage_ref_checks": [
+        {
+          "path": "Delivery/V25/V32-SK-A3D5C26FCED4444B9F32DD7E76706A99.glb.gz",
+          "expected_blob": "8de7cc778cc08809de44ddf6676d59404d1a6f09",
+          "actual_blob": "8de7cc778cc08809de44ddf6676d59404d1a6f09",
+          "expected_bytes": 5205905,
+          "actual_bytes": 5205905,
+          "match": true
+        }
+      ]
+    },
+    {
+      "asset_id": "V32-SK-E63E82DDF18F4FA49C1B03D97D630D78",
+      "category": "objects",
+      "license": "CC-BY-4.0",
+      "registry_match": true,
+      "quality_record_present": true,
+      "manifest_match": true,
+      "remote_tree_match": true,
+      "storage_ref_checks": [
+        {
+          "path": "Delivery/V25/V32-SK-E63E82DDF18F4FA49C1B03D97D630D78.glb.gz",
+          "expected_blob": "0a812a81f8169b349e1178f1acc0264b017a950c",
+          "actual_blob": "0a812a81f8169b349e1178f1acc0264b017a950c",
+          "expected_bytes": 14565485,
+          "actual_bytes": 14565485,
+          "match": true
+        }
+      ]
+    },
+    {
+      "asset_id": "V32-CMA-127717",
+      "category": "objects",
+      "license": "CC0-1.0",
+      "registry_match": true,
+      "quality_record_present": true,
+      "manifest_match": true,
+      "remote_tree_match": true,
+      "storage_ref_checks": [
+        {
+          "path": "Delivery/V25/V32-CMA-127717.glb.gz",
+          "expected_blob": "9bd373befef4c8daca900d63ea29c76fb7e9e424",
+          "actual_blob": "9bd373befef4c8daca900d63ea29c76fb7e9e424",
+          "expected_bytes": 7443578,
+          "actual_bytes": 7443578,
+          "match": true
+        }
+      ]
+    },
+    {
+      "asset_id": "V32-CMA-680766",
+      "category": "objects",
+      "license": "CC0-1.0",
+      "registry_match": true,
+      "quality_record_present": true,
+      "manifest_match": true,
+      "remote_tree_match": true,
+      "storage_ref_checks": [
+        {
+          "path": "Delivery/V25/V32-CMA-680766.glb.gz",
+          "expected_blob": "1856838c012106b79c2483549de45bfd8c97a878",
+          "actual_blob": "1856838c012106b79c2483549de45bfd8c97a878",
+          "expected_bytes": 11774833,
+          "actual_bytes": 11774833,
+          "match": true
+        }
+      ]
+    },
+    {
+      "asset_id": "V32-SK-0E38F4E9FECB4DD49F7E4AA00FCC121D",
+      "category": "objects",
+      "license": "CC-BY-4.0",
+      "registry_match": true,
+      "quality_record_present": true,
+      "manifest_match": true,
+      "remote_tree_match": true,
+      "storage_ref_checks": [
+        {
+          "path": "Delivery/V25/V32-SK-0E38F4E9FECB4DD49F7E4AA00FCC121D.glb.gz",
+          "expected_blob": "fd74baaf870e834df33e74adfecd0a9611479d03",
+          "actual_blob": "fd74baaf870e834df33e74adfecd0a9611479d03",
+          "expected_bytes": 5813149,
+          "actual_bytes": 5813149,
+          "match": true
+        }
+      ]
+    },
+    {
+      "asset_id": "V32-SK-4B27874F0B2544ECB45FAA98B23A3A98",
+      "category": "architecture",
+      "license": "CC-BY-4.0",
+      "registry_match": true,
+      "quality_record_present": true,
+      "manifest_match": true,
+      "remote_tree_match": true,
+      "storage_ref_checks": [
+        {
+          "path": "Delivery/V25/V32-SK-4B27874F0B2544ECB45FAA98B23A3A98.glb.gz",
+          "expected_blob": "80552de7d3de1f7c16f789750850920f91309f74",
+          "actual_blob": "80552de7d3de1f7c16f789750850920f91309f74",
+          "expected_bytes": 19559448,
+          "actual_bytes": 19559448,
+          "match": true
+        }
+      ]
+    },
+    {
+      "asset_id": "V32-SK-04547E66984D44E9A19DD517BBBFF4FB",
+      "category": "architecture",
+      "license": "CC-BY-4.0",
+      "registry_match": true,
+      "quality_record_present": true,
+      "manifest_match": true,
+      "remote_tree_match": true,
+      "storage_ref_checks": [
+        {
+          "path": "Delivery/V25/V32-SK-04547E66984D44E9A19DD517BBBFF4FB.glb.gz",
+          "expected_blob": "70dcff57d6ed3ca9bc703bca455a071816e6bd9b",
+          "actual_blob": "70dcff57d6ed3ca9bc703bca455a071816e6bd9b",
+          "expected_bytes": 9041676,
+          "actual_bytes": 9041676,
+          "match": true
+        }
+      ]
+    },
+    {
+      "asset_id": "V32-SK-12CC33D6353846A189F1EB8AB8291FA4",
+      "category": "environments",
+      "license": "CC-BY-4.0",
+      "registry_match": true,
+      "quality_record_present": true,
+      "manifest_match": true,
+      "remote_tree_match": true,
+      "storage_ref_checks": [
+        {
+          "path": "Delivery/V25/V32-SK-12CC33D6353846A189F1EB8AB8291FA4.glb.gz",
+          "expected_blob": "095eff5f7e51482a18787190a7db3488914d457e",
+          "actual_blob": "095eff5f7e51482a18787190a7db3488914d457e",
+          "expected_bytes": 1775150,
+          "actual_bytes": 1775150,
+          "match": true
+        }
+      ]
+    },
+    {
+      "asset_id": "V32-SK-8561AF19F76042ADBB0B2D5E91772AC5",
+      "category": "objects",
+      "license": "CC-BY-4.0",
+      "registry_match": true,
+      "quality_record_present": true,
+      "manifest_match": true,
+      "remote_tree_match": true,
+      "storage_ref_checks": [
+        {
+          "path": "Delivery/V25/V32-SK-8561AF19F76042ADBB0B2D5E91772AC5.glb.gz",
+          "expected_blob": "0c453208565edfa95e3489797d119708dcdb2202",
+          "actual_blob": "0c453208565edfa95e3489797d119708dcdb2202",
+          "expected_bytes": 5480117,
+          "actual_bytes": 5480117,
+          "match": true
+        }
+      ]
+    },
+    {
+      "asset_id": "V32-SK-C27FEF06A5B54C928D3E9F53A9977EDD",
+      "category": "objects",
+      "license": "CC-BY-4.0",
+      "registry_match": true,
+      "quality_record_present": true,
+      "manifest_match": true,
+      "remote_tree_match": true,
+      "storage_ref_checks": [
+        {
+          "path": "Delivery/V25/V32-SK-C27FEF06A5B54C928D3E9F53A9977EDD.glb.gz",
+          "expected_blob": "f068c8cf778e9e6b7122b41cdb1127530f31a853",
+          "actual_blob": "f068c8cf778e9e6b7122b41cdb1127530f31a853",
+          "expected_bytes": 4727720,
+          "actual_bytes": 4727720,
+          "match": true
+        }
+      ]
+    },
+    {
+      "asset_id": "V32-SK-DEFAC59A212C42D19E2FDD1FA733561C",
+      "category": "vehicles machinery",
+      "license": "CC-BY-4.0",
+      "registry_match": true,
+      "quality_record_present": true,
+      "manifest_match": true,
+      "remote_tree_match": true,
+      "storage_ref_checks": [
+        {
+          "path": "Delivery/V25/V32-SK-DEFAC59A212C42D19E2FDD1FA733561C.glb.gz",
+          "expected_blob": "41211578be5e46a5c7cf18a4deb333716a18b9ce",
+          "actual_blob": "41211578be5e46a5c7cf18a4deb333716a18b9ce",
+          "expected_bytes": 2221962,
+          "actual_bytes": 2221962,
+          "match": true
+        }
+      ]
+    },
+    {
+      "asset_id": "V32-CMA-130217",
+      "category": "objects",
+      "license": "CC0-1.0",
+      "registry_match": true,
+      "quality_record_present": true,
+      "manifest_match": true,
+      "remote_tree_match": true,
+      "storage_ref_checks": [
+        {
+          "path": "Delivery/V25/V32-CMA-130217.glb.gz",
+          "expected_blob": "40d4d5dd2dc58c3bf90a85664b16c6fc5fb69533",
+          "actual_blob": "40d4d5dd2dc58c3bf90a85664b16c6fc5fb69533",
+          "expected_bytes": 16563282,
+          "actual_bytes": 16563282,
+          "match": true
+        }
+      ]
+    },
+    {
+      "asset_id": "V32-CMA-98823",
+      "category": "objects",
+      "license": "CC0-1.0",
+      "registry_match": true,
+      "quality_record_present": true,
+      "manifest_match": true,
+      "remote_tree_match": true,
+      "storage_ref_checks": [
+        {
+          "path": "Delivery/V25/V32-CMA-98823.glb.gz",
+          "expected_blob": "643c0d5f6ad33e17567f361baedbe8daee658e5e",
+          "actual_blob": "643c0d5f6ad33e17567f361baedbe8daee658e5e",
+          "expected_bytes": 5448173,
+          "actual_bytes": 5448173,
+          "match": true
+        }
+      ]
+    },
+    {
+      "asset_id": "V32-CMA-107310",
+      "category": "objects",
+      "license": "CC0-1.0",
+      "registry_match": true,
+      "quality_record_present": true,
+      "manifest_match": true,
+      "remote_tree_match": true,
+      "storage_ref_checks": [
+        {
+          "path": "Delivery/V25/V32-CMA-107310.glb.gz",
+          "expected_blob": "22c615481ea125199ea4aa5cb73e4b5e1cf7aacc",
+          "actual_blob": "22c615481ea125199ea4aa5cb73e4b5e1cf7aacc",
+          "expected_bytes": 8836631,
+          "actual_bytes": 8836631,
+          "match": true
+        }
+      ]
+    },
+    {
+      "asset_id": "V32-CMA-117824",
+      "category": "objects",
+      "license": "CC0-1.0",
+      "registry_match": true,
+      "quality_record_present": true,
+      "manifest_match": true,
+      "remote_tree_match": true,
+      "storage_ref_checks": [
+        {
+          "path": "Delivery/V25/V32-CMA-117824.glb.gz",
+          "expected_blob": "3347e6ab29e7f1c8f871e14053532edeefe27483",
+          "actual_blob": "3347e6ab29e7f1c8f871e14053532edeefe27483",
+          "expected_bytes": 7893382,
+          "actual_bytes": 7893382,
+          "match": true
+        }
+      ]
+    },
+    {
+      "asset_id": "V32-CMA-112316",
+      "category": "objects",
+      "license": "CC0-1.0",
+      "registry_match": true,
+      "quality_record_present": true,
+      "manifest_match": true,
+      "remote_tree_match": true,
+      "storage_ref_checks": [
+        {
+          "path": "Delivery/V25/V32-CMA-112316.glb.gz",
+          "expected_blob": "9082e36f380132ad04abdc28684b953f0b800176",
+          "actual_blob": "9082e36f380132ad04abdc28684b953f0b800176",
+          "expected_bytes": 5397775,
+          "actual_bytes": 5397775,
+          "match": true
+        }
+      ]
+    },
+    {
+      "asset_id": "V32-CMA-150156",
+      "category": "objects",
+      "license": "CC0-1.0",
+      "registry_match": true,
+      "quality_record_present": true,
+      "manifest_match": true,
+      "remote_tree_match": true,
+      "storage_ref_checks": [
+        {
+          "path": "Delivery/V25/V32-CMA-150156.glb.gz",
+          "expected_blob": "c294cbd8b8527fb1ceea66580644bbc374b24f08",
+          "actual_blob": "c294cbd8b8527fb1ceea66580644bbc374b24f08",
+          "expected_bytes": 7735018,
+          "actual_bytes": 7735018,
+          "match": true
+        }
+      ]
+    },
+    {
+      "asset_id": "V32-CMA-156948",
+      "category": "objects",
+      "license": "CC0-1.0",
+      "registry_match": true,
+      "quality_record_present": true,
+      "manifest_match": true,
+      "remote_tree_match": true,
+      "storage_ref_checks": [
+        {
+          "path": "Delivery/V25/V32-CMA-156948.glb.gz",
+          "expected_blob": "b870ce522d38f8a63b06a1faa6a0a9d913c27e18",
+          "actual_blob": "b870ce522d38f8a63b06a1faa6a0a9d913c27e18",
+          "expected_bytes": 12126069,
+          "actual_bytes": 12126069,
+          "match": true
+        }
+      ]
+    },
+    {
+      "asset_id": "V32-SK-1EB09052F6CD421CAEAA6CB3204CB15D",
+      "category": "architecture",
+      "license": "CC-BY-4.0",
+      "registry_match": true,
+      "quality_record_present": true,
+      "manifest_match": true,
+      "remote_tree_match": true,
+      "storage_ref_checks": [
+        {
+          "path": "Delivery/V25/V32-SK-1EB09052F6CD421CAEAA6CB3204CB15D.glb.gz",
+          "expected_blob": "9ddb3d5de8f0ec112b943e607a32a9601684cd9a",
+          "actual_blob": "9ddb3d5de8f0ec112b943e607a32a9601684cd9a",
+          "expected_bytes": 8506843,
+          "actual_bytes": 8506843,
+          "match": true
+        }
+      ]
+    },
+    {
+      "asset_id": "V32-SK-539350435CBB4ADA9BAE412F5B8858B0",
+      "category": "objects",
+      "license": "CC-BY-4.0",
+      "registry_match": true,
+      "quality_record_present": true,
+      "manifest_match": true,
+      "remote_tree_match": true,
+      "storage_ref_checks": [
+        {
+          "path": "Delivery/V25/V32-SK-539350435CBB4ADA9BAE412F5B8858B0.glb.gz",
+          "expected_blob": "0d0a2ddf5ec7b70491c02c1d6a7bf5b383a2d32f",
+          "actual_blob": "0d0a2ddf5ec7b70491c02c1d6a7bf5b383a2d32f",
+          "expected_bytes": 8954222,
+          "actual_bytes": 8954222,
+          "match": true
+        }
+      ]
+    },
+    {
+      "asset_id": "V32-SK-AA6C7820AF324E92AC418236E067A3A8",
+      "category": "architecture",
+      "license": "CC-BY-4.0",
+      "registry_match": true,
+      "quality_record_present": true,
+      "manifest_match": true,
+      "remote_tree_match": true,
+      "storage_ref_checks": [
+        {
+          "path": "Delivery/V25/V32-SK-AA6C7820AF324E92AC418236E067A3A8.glb.gz",
+          "expected_blob": "ae0fa1c3c0cf64d18ee11ac67408f122eefb17a9",
+          "actual_blob": "ae0fa1c3c0cf64d18ee11ac67408f122eefb17a9",
+          "expected_bytes": 2502562,
+          "actual_bytes": 2502562,
+          "match": true
+        }
+      ]
+    },
+    {
+      "asset_id": "V32-SK-25F0176668004FAA98EC351E04E58920",
+      "category": "architecture",
+      "license": "CC-BY-4.0",
+      "registry_match": true,
+      "quality_record_present": true,
+      "manifest_match": true,
+      "remote_tree_match": true,
+      "storage_ref_checks": [
+        {
+          "path": "Delivery/V25/V32-SK-25F0176668004FAA98EC351E04E58920.glb.gz",
+          "expected_blob": "d465d77aec35a81ccab878d8c8192512337a2174",
+          "actual_blob": "d465d77aec35a81ccab878d8c8192512337a2174",
+          "expected_bytes": 1300768,
+          "actual_bytes": 1300768,
+          "match": true
+        }
+      ]
+    },
+    {
+      "asset_id": "V32-SK-C315AC778E2A4EF7A18C3903F6C8C885",
+      "category": "objects",
+      "license": "CC-BY-4.0",
+      "registry_match": true,
+      "quality_record_present": true,
+      "manifest_match": true,
+      "remote_tree_match": true,
+      "storage_ref_checks": [
+        {
+          "path": "Delivery/V25/V32-SK-C315AC778E2A4EF7A18C3903F6C8C885.glb.gz",
+          "expected_blob": "e50fddbac68976bfe6ccba68041f1e45dc9d24a8",
+          "actual_blob": "e50fddbac68976bfe6ccba68041f1e45dc9d24a8",
+          "expected_bytes": 2975361,
+          "actual_bytes": 2975361,
+          "match": true
+        }
+      ]
+    },
+    {
+      "asset_id": "V32-SK-45B29B8409D9405FA52DE50D4D1E1448",
+      "category": "objects",
+      "license": "CC-BY-4.0",
+      "registry_match": true,
+      "quality_record_present": true,
+      "manifest_match": true,
+      "remote_tree_match": true,
+      "storage_ref_checks": [
+        {
+          "path": "Delivery/V25/V32-SK-45B29B8409D9405FA52DE50D4D1E1448.glb.gz",
+          "expected_blob": "86ed8e10a78a8d632413a428a9c31c69a5704be2",
+          "actual_blob": "86ed8e10a78a8d632413a428a9c31c69a5704be2",
+          "expected_bytes": 2979432,
+          "actual_bytes": 2979432,
+          "match": true
+        }
+      ]
+    },
+    {
+      "asset_id": "V32-CMA-111518",
+      "category": "objects",
+      "license": "CC0-1.0",
+      "registry_match": true,
+      "quality_record_present": true,
+      "manifest_match": true,
+      "remote_tree_match": true,
+      "storage_ref_checks": [
+        {
+          "path": "Delivery/V25/V32-CMA-111518.glb.gz",
+          "expected_blob": "193156bdba791558e797982100bf423281495987",
+          "actual_blob": "193156bdba791558e797982100bf423281495987",
+          "expected_bytes": 7718004,
+          "actual_bytes": 7718004,
+          "match": true
+        }
+      ]
+    },
+    {
+      "asset_id": "V32-CMA-164427",
+      "category": "objects",
+      "license": "CC0-1.0",
+      "registry_match": true,
+      "quality_record_present": true,
+      "manifest_match": true,
+      "remote_tree_match": true,
+      "storage_ref_checks": [
+        {
+          "path": "Delivery/V25/V32-CMA-164427.glb.gz",
+          "expected_blob": "db074aae98be7931abbea10625ef628943d33f45",
+          "actual_blob": "db074aae98be7931abbea10625ef628943d33f45",
+          "expected_bytes": 12425716,
+          "actual_bytes": 12425716,
+          "match": true
+        }
+      ]
+    },
+    {
+      "asset_id": "V32-CMA-140080",
+      "category": "objects",
+      "license": "CC0-1.0",
+      "registry_match": true,
+      "quality_record_present": true,
+      "manifest_match": true,
+      "remote_tree_match": true,
+      "storage_ref_checks": [
+        {
+          "path": "Delivery/V25/V32-CMA-140080.glb.gz",
+          "expected_blob": "be78583e7251dc3b3e37daba55ba1f171c19b823",
+          "actual_blob": "be78583e7251dc3b3e37daba55ba1f171c19b823",
+          "expected_bytes": 17338566,
+          "actual_bytes": 17338566,
+          "match": true
+        }
+      ]
+    },
+    {
+      "asset_id": "V32-CMA-112958",
+      "category": "objects",
+      "license": "CC0-1.0",
+      "registry_match": true,
+      "quality_record_present": true,
+      "manifest_match": true,
+      "remote_tree_match": true,
+      "storage_ref_checks": [
+        {
+          "path": "Delivery/V25/V32-CMA-112958.glb.gz",
+          "expected_blob": "8412ff91d5207a526ff7c98137c7ad22368636be",
+          "actual_blob": "8412ff91d5207a526ff7c98137c7ad22368636be",
+          "expected_bytes": 2702164,
+          "actual_bytes": 2702164,
+          "match": true
+        }
+      ]
+    },
+    {
+      "asset_id": "V32-CMA-123458",
+      "category": "objects",
+      "license": "CC0-1.0",
+      "registry_match": true,
+      "quality_record_present": true,
+      "manifest_match": true,
+      "remote_tree_match": true,
+      "storage_ref_checks": [
+        {
+          "path": "Delivery/V25/V32-CMA-123458.glb.gz",
+          "expected_blob": "4db903239a799aba38b3694e59b27368c78ae856",
+          "actual_blob": "4db903239a799aba38b3694e59b27368c78ae856",
+          "expected_bytes": 10706389,
+          "actual_bytes": 10706389,
+          "match": true
+        }
+      ]
+    },
+    {
+      "asset_id": "V32-CMA-143468",
+      "category": "objects",
+      "license": "CC0-1.0",
+      "registry_match": true,
+      "quality_record_present": true,
+      "manifest_match": true,
+      "remote_tree_match": true,
+      "storage_ref_checks": [
+        {
+          "path": "Delivery/V25/V32-CMA-143468.glb.gz",
+          "expected_blob": "09e870ff183c7a2b9db9f28ca4c76d5cdf6ef105",
+          "actual_blob": "09e870ff183c7a2b9db9f28ca4c76d5cdf6ef105",
+          "expected_bytes": 10098681,
+          "actual_bytes": 10098681,
+          "match": true
+        }
+      ]
+    },
+    {
+      "asset_id": "V32-SK-28C6552F266841E481431F168ED2F7D0",
+      "category": "clothing",
+      "license": "CC-BY-4.0",
+      "registry_match": true,
+      "quality_record_present": true,
+      "manifest_match": true,
+      "remote_tree_match": true,
+      "storage_ref_checks": [
+        {
+          "path": "Delivery/V25/V32-SK-28C6552F266841E481431F168ED2F7D0.glb.gz",
+          "expected_blob": "6a072a5ba431757066375813eb3845dcdbad0f30",
+          "actual_blob": "6a072a5ba431757066375813eb3845dcdbad0f30",
+          "expected_bytes": 946950,
+          "actual_bytes": 946950,
+          "match": true
+        }
+      ]
+    },
+    {
+      "asset_id": "V32-CMA-117644",
+      "category": "objects",
+      "license": "CC0-1.0",
+      "registry_match": true,
+      "quality_record_present": true,
+      "manifest_match": true,
+      "remote_tree_match": true,
+      "storage_ref_checks": [
+        {
+          "path": "Delivery/V25/V32-CMA-117644.glb.gz",
+          "expected_blob": "86d8ad585fb7ae07f39de5e26133856455044274",
+          "actual_blob": "86d8ad585fb7ae07f39de5e26133856455044274",
+          "expected_bytes": 12200512,
+          "actual_bytes": 12200512,
+          "match": true
+        }
+      ]
+    },
+    {
+      "asset_id": "V32-CMA-159737",
+      "category": "objects",
+      "license": "CC0-1.0",
+      "registry_match": true,
+      "quality_record_present": true,
+      "manifest_match": true,
+      "remote_tree_match": true,
+      "storage_ref_checks": [
+        {
+          "path": "Delivery/V25/V32-CMA-159737.glb.gz",
+          "expected_blob": "54f4e643223fd80c80ef2833fb54c92e317ab11c",
+          "actual_blob": "54f4e643223fd80c80ef2833fb54c92e317ab11c",
+          "expected_bytes": 6685811,
+          "actual_bytes": 6685811,
+          "match": true
+        }
+      ]
+    },
+    {
+      "asset_id": "V32-SK-BB880D064036496CA14EBAC08A243AF0",
+      "category": "architecture",
+      "license": "CC-BY-4.0",
+      "registry_match": true,
+      "quality_record_present": true,
+      "manifest_match": true,
+      "remote_tree_match": true,
+      "storage_ref_checks": [
+        {
+          "path": "Delivery/V25/V32-SK-BB880D064036496CA14EBAC08A243AF0.glb.gz",
+          "expected_blob": "f4d71cdac2a3f5e459d592edd3352c23872ebcbc",
+          "actual_blob": "f4d71cdac2a3f5e459d592edd3352c23872ebcbc",
+          "expected_bytes": 19201348,
+          "actual_bytes": 19201348,
+          "match": true
+        }
+      ]
+    },
+    {
+      "asset_id": "V32-SK-294BBEDB343144F2BF59497A8DB049FD",
+      "category": "objects",
+      "license": "CC-BY-4.0",
+      "registry_match": true,
+      "quality_record_present": true,
+      "manifest_match": true,
+      "remote_tree_match": true,
+      "storage_ref_checks": [
+        {
+          "path": "Delivery/V25/V32-SK-294BBEDB343144F2BF59497A8DB049FD.glb.gz",
+          "expected_blob": "b06acc34a62a86c3c1e6fd9ec3ded48d110490e6",
+          "actual_blob": "b06acc34a62a86c3c1e6fd9ec3ded48d110490e6",
+          "expected_bytes": 1322297,
+          "actual_bytes": 1322297,
+          "match": true
+        }
+      ]
+    },
+    {
+      "asset_id": "V32-SK-874FDA1F754248659C84605DCCC66E79",
+      "category": "architecture",
+      "license": "CC-BY-4.0",
+      "registry_match": true,
+      "quality_record_present": true,
+      "manifest_match": true,
+      "remote_tree_match": true,
+      "storage_ref_checks": [
+        {
+          "path": "Delivery/V25/V32-SK-874FDA1F754248659C84605DCCC66E79.glb.gz",
+          "expected_blob": "5cfb64c6d29d1d963e48c51e2e9b37dba571a070",
+          "actual_blob": "5cfb64c6d29d1d963e48c51e2e9b37dba571a070",
+          "expected_bytes": 8839493,
+          "actual_bytes": 8839493,
+          "match": true
+        }
+      ]
+    },
+    {
+      "asset_id": "V32-CMA-109043",
+      "category": "objects",
+      "license": "CC0-1.0",
+      "registry_match": true,
+      "quality_record_present": true,
+      "manifest_match": true,
+      "remote_tree_match": true,
+      "storage_ref_checks": [
+        {
+          "path": "Delivery/V25/V32-CMA-109043.glb.gz",
+          "expected_blob": "ef722de725b05dc0b348aa75eb73075289dd725c",
+          "actual_blob": "ef722de725b05dc0b348aa75eb73075289dd725c",
+          "expected_bytes": 8420127,
+          "actual_bytes": 8420127,
+          "match": true
+        }
+      ]
+    },
+    {
+      "asset_id": "V32-CMA-112022",
+      "category": "objects",
+      "license": "CC0-1.0",
+      "registry_match": true,
+      "quality_record_present": true,
+      "manifest_match": true,
+      "remote_tree_match": true,
+      "storage_ref_checks": [
+        {
+          "path": "Delivery/V25/V32-CMA-112022.glb.gz",
+          "expected_blob": "874953f8ee2d550b14d8550c9abf254865c9a518",
+          "actual_blob": "874953f8ee2d550b14d8550c9abf254865c9a518",
+          "expected_bytes": 3249185,
+          "actual_bytes": 3249185,
+          "match": true
+        }
+      ]
+    },
+    {
+      "asset_id": "V32-SK-A5B8541FCC314D61925A1F435F6C4A1B",
+      "category": "objects",
+      "license": "CC-BY-4.0",
+      "registry_match": true,
+      "quality_record_present": true,
+      "manifest_match": true,
+      "remote_tree_match": true,
+      "storage_ref_checks": [
+        {
+          "path": "Delivery/V25/V32-SK-A5B8541FCC314D61925A1F435F6C4A1B.glb.gz",
+          "expected_blob": "28cfe1030146bedd1d2bced36ce7d8aed4a6584c",
+          "actual_blob": "28cfe1030146bedd1d2bced36ce7d8aed4a6584c",
+          "expected_bytes": 2542267,
+          "actual_bytes": 2542267,
+          "match": true
+        }
+      ]
+    },
+    {
+      "asset_id": "V32-SK-C80093E8CA924FDF8EC0A2D7EA36D9D5",
+      "category": "architecture",
+      "license": "CC-BY-4.0",
+      "registry_match": true,
+      "quality_record_present": true,
+      "manifest_match": true,
+      "remote_tree_match": true,
+      "storage_ref_checks": [
+        {
+          "path": "Delivery/V25/V32-SK-C80093E8CA924FDF8EC0A2D7EA36D9D5.glb.gz",
+          "expected_blob": "bda7dfd6302d94b2a3c8bed39b0efe5437590c01",
+          "actual_blob": "bda7dfd6302d94b2a3c8bed39b0efe5437590c01",
+          "expected_bytes": 17002448,
+          "actual_bytes": 17002448,
+          "match": true
+        }
+      ]
+    },
+    {
+      "asset_id": "V32-SK-43CAB28DEA5A47F69F8E30640CB9DD50",
+      "category": "architecture",
+      "license": "CC-BY-4.0",
+      "registry_match": true,
+      "quality_record_present": true,
+      "manifest_match": true,
+      "remote_tree_match": true,
+      "storage_ref_checks": [
+        {
+          "path": "Delivery/V25/V32-SK-43CAB28DEA5A47F69F8E30640CB9DD50.glb.gz",
+          "expected_blob": "b7023dfa86a1b9c50a0dd32733e73c96ce64f14b",
+          "actual_blob": "b7023dfa86a1b9c50a0dd32733e73c96ce64f14b",
+          "expected_bytes": 6655158,
+          "actual_bytes": 6655158,
+          "match": true
+        }
+      ]
+    },
+    {
+      "asset_id": "V32-CMA-154281",
+      "category": "objects",
+      "license": "CC0-1.0",
+      "registry_match": true,
+      "quality_record_present": true,
+      "manifest_match": true,
+      "remote_tree_match": true,
+      "storage_ref_checks": [
+        {
+          "path": "Delivery/V25/V32-CMA-154281.glb.gz",
+          "expected_blob": "497cac254c92a67843d5782a9b4361c27d49e117",
+          "actual_blob": "497cac254c92a67843d5782a9b4361c27d49e117",
+          "expected_bytes": 10427952,
+          "actual_bytes": 10427952,
+          "match": true
+        }
+      ]
+    },
+    {
+      "asset_id": "V32-CMA-146146",
+      "category": "objects",
+      "license": "CC0-1.0",
+      "registry_match": true,
+      "quality_record_present": true,
+      "manifest_match": true,
+      "remote_tree_match": true,
+      "storage_ref_checks": [
+        {
+          "path": "Delivery/V25/V32-CMA-146146.glb.gz",
+          "expected_blob": "449dec8e7fd7eca553c0094344ca12fbb507e244",
+          "actual_blob": "449dec8e7fd7eca553c0094344ca12fbb507e244",
+          "expected_bytes": 9008999,
+          "actual_bytes": 9008999,
+          "match": true
+        }
+      ]
+    },
+    {
+      "asset_id": "V32-CMA-117503",
+      "category": "objects",
+      "license": "CC0-1.0",
+      "registry_match": true,
+      "quality_record_present": true,
+      "manifest_match": true,
+      "remote_tree_match": true,
+      "storage_ref_checks": [
+        {
+          "path": "Delivery/V25/V32-CMA-117503.glb.gz",
+          "expected_blob": "262c86bc5ed8ef9f6afccb073329ad4e3504bbdc",
+          "actual_blob": "262c86bc5ed8ef9f6afccb073329ad4e3504bbdc",
+          "expected_bytes": 11722348,
+          "actual_bytes": 11722348,
+          "match": true
+        }
+      ]
+    },
+    {
+      "asset_id": "V32-SK-1A5EC1E212F9451E80DC051E97164D17",
+      "category": "architecture",
+      "license": "CC-BY-4.0",
+      "registry_match": true,
+      "quality_record_present": true,
+      "manifest_match": true,
+      "remote_tree_match": true,
+      "storage_ref_checks": [
+        {
+          "path": "Delivery/V25/V32-SK-1A5EC1E212F9451E80DC051E97164D17.glb.gz",
+          "expected_blob": "d8f321d4eaf40adedf16eccb9fdf45275dc55c4d",
+          "actual_blob": "d8f321d4eaf40adedf16eccb9fdf45275dc55c4d",
+          "expected_bytes": 6232600,
+          "actual_bytes": 6232600,
+          "match": true
+        }
+      ]
+    },
+    {
+      "asset_id": "V32-SK-212B362C91FA4BF78CF5E717ACE2A9E6",
+      "category": "objects",
+      "license": "CC-BY-4.0",
+      "registry_match": true,
+      "quality_record_present": true,
+      "manifest_match": true,
+      "remote_tree_match": true,
+      "storage_ref_checks": [
+        {
+          "path": "Delivery/V25/V32-SK-212B362C91FA4BF78CF5E717ACE2A9E6.glb.gz",
+          "expected_blob": "3afe3da665adc6090c63847588f41924af0bf054",
+          "actual_blob": "3afe3da665adc6090c63847588f41924af0bf054",
+          "expected_bytes": 16307176,
+          "actual_bytes": 16307176,
+          "match": true
+        }
+      ]
+    },
+    {
+      "asset_id": "V32-SK-1B1D870FE82047578EBB5E0267974414",
+      "category": "architecture",
+      "license": "CC-BY-4.0",
+      "registry_match": true,
+      "quality_record_present": true,
+      "manifest_match": true,
+      "remote_tree_match": true,
+      "storage_ref_checks": [
+        {
+          "path": "Delivery/V25/V32-SK-1B1D870FE82047578EBB5E0267974414.glb.gz",
+          "expected_blob": "012eeadc84cb1612a3c827d9993b5fbe6e6d6fce",
+          "actual_blob": "012eeadc84cb1612a3c827d9993b5fbe6e6d6fce",
+          "expected_bytes": 4004951,
+          "actual_bytes": 4004951,
+          "match": true
+        }
+      ]
+    },
+    {
+      "asset_id": "V32-SK-4B19FCB66DB049A89BF8D1DD3B0C733C",
+      "category": "objects",
+      "license": "CC-BY-4.0",
+      "registry_match": true,
+      "quality_record_present": true,
+      "manifest_match": true,
+      "remote_tree_match": true,
+      "storage_ref_checks": [
+        {
+          "path": "Delivery/V25/V32-SK-4B19FCB66DB049A89BF8D1DD3B0C733C.glb.gz",
+          "expected_blob": "73e01c86231a67638da98d378c5e76426e65554e",
+          "actual_blob": "73e01c86231a67638da98d378c5e76426e65554e",
+          "expected_bytes": 8622958,
+          "actual_bytes": 8622958,
+          "match": true
+        }
+      ]
+    },
+    {
+      "asset_id": "V32-SK-4BE12334D56F436588D778B61B97029F",
+      "category": "objects",
+      "license": "CC-BY-4.0",
+      "registry_match": true,
+      "quality_record_present": true,
+      "manifest_match": true,
+      "remote_tree_match": true,
+      "storage_ref_checks": [
+        {
+          "path": "Delivery/V25/V32-SK-4BE12334D56F436588D778B61B97029F.glb.gz",
+          "expected_blob": "e62056b199cfa878a3fa8eb11b0ac29436ebad50",
+          "actual_blob": "e62056b199cfa878a3fa8eb11b0ac29436ebad50",
+          "expected_bytes": 92014,
+          "actual_bytes": 92014,
+          "match": true
+        }
+      ]
+    },
+    {
+      "asset_id": "V32-CMA-126717",
+      "category": "objects",
+      "license": "CC0-1.0",
+      "registry_match": true,
+      "quality_record_present": true,
+      "manifest_match": true,
+      "remote_tree_match": true,
+      "storage_ref_checks": [
+        {
+          "path": "Delivery/V25/V32-CMA-126717.glb.gz",
+          "expected_blob": "40371de2617ff2b6904d55b2411d9367614ccabd",
+          "actual_blob": "40371de2617ff2b6904d55b2411d9367614ccabd",
+          "expected_bytes": 10962150,
+          "actual_bytes": 10962150,
+          "match": true
+        }
+      ]
+    },
+    {
+      "asset_id": "V32-SK-1D75F15D1CBA49738C1A13E9E2846CB0",
+      "category": "objects",
+      "license": "CC-BY-4.0",
+      "registry_match": true,
+      "quality_record_present": true,
+      "manifest_match": true,
+      "remote_tree_match": true,
+      "storage_ref_checks": [
+        {
+          "path": "Delivery/V25/V32-SK-1D75F15D1CBA49738C1A13E9E2846CB0.glb.gz",
+          "expected_blob": "5bec3eeb7b3d08bf5db25a8592596631e65770c2",
+          "actual_blob": "5bec3eeb7b3d08bf5db25a8592596631e65770c2",
+          "expected_bytes": 5843382,
+          "actual_bytes": 5843382,
+          "match": true
+        }
+      ]
+    },
+    {
+      "asset_id": "V32-SK-C893E9E9E48847268E4EACA7B6661D7F",
+      "category": "objects",
+      "license": "CC-BY-4.0",
+      "registry_match": true,
+      "quality_record_present": true,
+      "manifest_match": true,
+      "remote_tree_match": true,
+      "storage_ref_checks": [
+        {
+          "path": "Delivery/V25/V32-SK-C893E9E9E48847268E4EACA7B6661D7F.glb.gz",
+          "expected_blob": "29158035d7efacaa94f359f512c64074faff4b3b",
+          "actual_blob": "29158035d7efacaa94f359f512c64074faff4b3b",
+          "expected_bytes": 6363628,
+          "actual_bytes": 6363628,
+          "match": true
+        }
+      ]
+    },
+    {
+      "asset_id": "V32-CMA-107461",
+      "category": "objects",
+      "license": "CC0-1.0",
+      "registry_match": true,
+      "quality_record_present": true,
+      "manifest_match": true,
+      "remote_tree_match": true,
+      "storage_ref_checks": [
+        {
+          "path": "Delivery/V25/V32-CMA-107461.glb.gz",
+          "expected_blob": "5cf70b801084a30276dcfd7e03e5e6e325da406c",
+          "actual_blob": "5cf70b801084a30276dcfd7e03e5e6e325da406c",
+          "expected_bytes": 12213764,
+          "actual_bytes": 12213764,
+          "match": true
+        }
+      ]
+    },
+    {
+      "asset_id": "V32-SK-CBFB01CFED7645C99876748B6492E4BD",
+      "category": "objects",
+      "license": "CC-BY-4.0",
+      "registry_match": true,
+      "quality_record_present": true,
+      "manifest_match": true,
+      "remote_tree_match": true,
+      "storage_ref_checks": [
+        {
+          "path": "Delivery/V25/V32-SK-CBFB01CFED7645C99876748B6492E4BD.glb.gz",
+          "expected_blob": "7874d8977769e4ff07488fca7fb9b6b26124fa82",
+          "actual_blob": "7874d8977769e4ff07488fca7fb9b6b26124fa82",
+          "expected_bytes": 1461046,
+          "actual_bytes": 1461046,
+          "match": true
+        }
+      ]
+    },
+    {
+      "asset_id": "V32-CMA-126198",
+      "category": "objects",
+      "license": "CC0-1.0",
+      "registry_match": true,
+      "quality_record_present": true,
+      "manifest_match": true,
+      "remote_tree_match": true,
+      "storage_ref_checks": [
+        {
+          "path": "Delivery/V25/V32-CMA-126198.glb.gz",
+          "expected_blob": "3547b0fa846ca3f8f70e97bf2f24ecd857b0aa21",
+          "actual_blob": "3547b0fa846ca3f8f70e97bf2f24ecd857b0aa21",
+          "expected_bytes": 9171114,
+          "actual_bytes": 9171114,
+          "match": true
+        }
+      ]
+    },
+    {
+      "asset_id": "V32-CMA-153767",
+      "category": "objects",
+      "license": "CC0-1.0",
+      "registry_match": true,
+      "quality_record_present": true,
+      "manifest_match": true,
+      "remote_tree_match": true,
+      "storage_ref_checks": [
+        {
+          "path": "Delivery/V25/V32-CMA-153767.glb.gz",
+          "expected_blob": "86b1aecf10f9a9decbefb070d4ff217d3a2a137a",
+          "actual_blob": "86b1aecf10f9a9decbefb070d4ff217d3a2a137a",
+          "expected_bytes": 10040845,
+          "actual_bytes": 10040845,
+          "match": true
+        }
+      ]
+    },
+    {
+      "asset_id": "V32-CMA-317974",
+      "category": "objects",
+      "license": "CC0-1.0",
+      "registry_match": true,
+      "quality_record_present": true,
+      "manifest_match": true,
+      "remote_tree_match": true,
+      "storage_ref_checks": [
+        {
+          "path": "Delivery/V25/V32-CMA-317974.glb.gz",
+          "expected_blob": "193a46b567d9ec2e3bfec08744b4d0f0fffd3a13",
+          "actual_blob": "193a46b567d9ec2e3bfec08744b4d0f0fffd3a13",
+          "expected_bytes": 11622140,
+          "actual_bytes": 11622140,
+          "match": true
+        }
+      ]
+    },
+    {
+      "asset_id": "V32-CMA-148812",
+      "category": "objects",
+      "license": "CC0-1.0",
+      "registry_match": true,
+      "quality_record_present": true,
+      "manifest_match": true,
+      "remote_tree_match": true,
+      "storage_ref_checks": [
+        {
+          "path": "Delivery/V25/V32-CMA-148812.glb.gz",
+          "expected_blob": "be310b490a6de00a0c9dc16615d3f39cc74fb93a",
+          "actual_blob": "be310b490a6de00a0c9dc16615d3f39cc74fb93a",
+          "expected_bytes": 5414885,
+          "actual_bytes": 5414885,
+          "match": true
+        }
+      ]
+    },
+    {
+      "asset_id": "V32-CMA-125224",
+      "category": "objects",
+      "license": "CC0-1.0",
+      "registry_match": true,
+      "quality_record_present": true,
+      "manifest_match": true,
+      "remote_tree_match": true,
+      "storage_ref_checks": [
+        {
+          "path": "Delivery/V25/V32-CMA-125224.glb.gz",
+          "expected_blob": "83555fe4f960d9dc031bd97e5105449e8ab9e41a",
+          "actual_blob": "83555fe4f960d9dc031bd97e5105449e8ab9e41a",
+          "expected_bytes": 10604513,
+          "actual_bytes": 10604513,
+          "match": true
+        }
+      ]
+    },
+    {
+      "asset_id": "V32-SI-C6CCBFC5EB4E45FAB32C07785A6141F7",
+      "category": "birds aquatic",
+      "license": "CC0",
+      "registry_match": true,
+      "quality_record_present": true,
+      "manifest_match": true,
+      "remote_tree_match": true,
+      "storage_ref_checks": [
+        {
+          "path": "Delivery/V25/V32-SI-C6CCBFC5EB4E45FAB32C07785A6141F7.glb.gz",
+          "expected_blob": "785b73cdeffc59f813cf68a21adb7c1939fb494b",
+          "actual_blob": "785b73cdeffc59f813cf68a21adb7c1939fb494b",
+          "expected_bytes": 1440270,
+          "actual_bytes": 1440270,
+          "match": true
+        }
+      ]
+    },
+    {
+      "asset_id": "V32-SI-D27F453130434E97B0A574775765E716",
+      "category": "birds aquatic",
+      "license": "CC0",
+      "registry_match": true,
+      "quality_record_present": true,
+      "manifest_match": true,
+      "remote_tree_match": true,
+      "storage_ref_checks": [
+        {
+          "path": "Delivery/V25/V32-SI-D27F453130434E97B0A574775765E716.glb.gz",
+          "expected_blob": "0eae379a22fd5a2918a78855ede3cce66ae21349",
+          "actual_blob": "0eae379a22fd5a2918a78855ede3cce66ae21349",
+          "expected_bytes": 1517859,
+          "actual_bytes": 1517859,
+          "match": true
+        }
+      ]
+    },
+    {
+      "asset_id": "V32-SI-1AD5AD755FE8494EBDC67EDEE6960A29",
+      "category": "animals",
+      "license": "CC0",
+      "registry_match": true,
+      "quality_record_present": true,
+      "manifest_match": true,
+      "remote_tree_match": true,
+      "storage_ref_checks": [
+        {
+          "path": "Delivery/V25/V32-SI-1AD5AD755FE8494EBDC67EDEE6960A29.glb.gz",
+          "expected_blob": "25291dbd0046d8c595af22db2a5d54488430083b",
+          "actual_blob": "25291dbd0046d8c595af22db2a5d54488430083b",
+          "expected_bytes": 5108956,
+          "actual_bytes": 5108956,
+          "match": true
+        }
+      ]
+    },
+    {
+      "asset_id": "V32-SI-7B9862030FAC4E4CBB2CEEDD1124B371",
+      "category": "animals",
+      "license": "CC0",
+      "registry_match": true,
+      "quality_record_present": true,
+      "manifest_match": true,
+      "remote_tree_match": true,
+      "storage_ref_checks": [
+        {
+          "path": "Delivery/V25/V32-SI-7B9862030FAC4E4CBB2CEEDD1124B371.glb.gz",
+          "expected_blob": "896c7e059e4114bf02b4ecb4c527a740cd1a3109",
+          "actual_blob": "896c7e059e4114bf02b4ecb4c527a740cd1a3109",
+          "expected_bytes": 4336688,
+          "actual_bytes": 4336688,
+          "match": true
+        }
+      ]
+    },
+    {
+      "asset_id": "V32-SI-B3A05C85B32B40BE8D42B4CB4B8193EF",
+      "category": "birds aquatic",
+      "license": "CC0",
+      "registry_match": true,
+      "quality_record_present": true,
+      "manifest_match": true,
+      "remote_tree_match": true,
+      "storage_ref_checks": [
+        {
+          "path": "Delivery/V25/V32-SI-B3A05C85B32B40BE8D42B4CB4B8193EF.glb.gz",
+          "expected_blob": "7185b526d8483d5083e3ddef0b9485c14de4e667",
+          "actual_blob": "7185b526d8483d5083e3ddef0b9485c14de4e667",
+          "expected_bytes": 2943400,
+          "actual_bytes": 2943400,
+          "match": true
+        }
+      ]
+    },
+    {
+      "asset_id": "V32-SI-BD22E00812BF4E248D0BA8F1E8987881",
+      "category": "birds aquatic",
+      "license": "CC0",
+      "registry_match": true,
+      "quality_record_present": true,
+      "manifest_match": true,
+      "remote_tree_match": true,
+      "storage_ref_checks": [
+        {
+          "path": "Delivery/V25/V32-SI-BD22E00812BF4E248D0BA8F1E8987881.glb.gz",
+          "expected_blob": "5f0474d81fefe35905ace880f25c9436330c7917",
+          "actual_blob": "5f0474d81fefe35905ace880f25c9436330c7917",
+          "expected_bytes": 1192327,
+          "actual_bytes": 1192327,
+          "match": true
+        }
+      ]
+    },
+    {
+      "asset_id": "V32-SI-EE67173080BE4BF290A4D10EC8DF3C92",
+      "category": "birds aquatic",
+      "license": "CC0",
+      "registry_match": true,
+      "quality_record_present": true,
+      "manifest_match": true,
+      "remote_tree_match": true,
+      "storage_ref_checks": [
+        {
+          "path": "Delivery/V25/V32-SI-EE67173080BE4BF290A4D10EC8DF3C92.glb.gz",
+          "expected_blob": "d8088a68ddc96d76c89bd650453ecd14f29071c8",
+          "actual_blob": "d8088a68ddc96d76c89bd650453ecd14f29071c8",
+          "expected_bytes": 1689603,
+          "actual_bytes": 1689603,
+          "match": true
+        }
+      ]
+    },
+    {
+      "asset_id": "V32-SI-2E7E8146A6884ED3A17C48E6A95DED31",
+      "category": "animals",
+      "license": "CC0",
+      "registry_match": true,
+      "quality_record_present": true,
+      "manifest_match": true,
+      "remote_tree_match": true,
+      "storage_ref_checks": [
+        {
+          "path": "Delivery/V25/V32-SI-2E7E8146A6884ED3A17C48E6A95DED31.glb.gz",
+          "expected_blob": "4d5e4c6a397171306f2087b71b01a0961dd3a6ba",
+          "actual_blob": "4d5e4c6a397171306f2087b71b01a0961dd3a6ba",
+          "expected_bytes": 5015187,
+          "actual_bytes": 5015187,
+          "match": true
+        }
+      ]
+    },
+    {
+      "asset_id": "V32-SI-C06B05ACB6FE4691A3324078A6B4BEA2",
+      "category": "animals",
+      "license": "CC0",
+      "registry_match": true,
+      "quality_record_present": true,
+      "manifest_match": true,
+      "remote_tree_match": true,
+      "storage_ref_checks": [
+        {
+          "path": "Delivery/V25/V32-SI-C06B05ACB6FE4691A3324078A6B4BEA2.glb.gz",
+          "expected_blob": "4494b5d599cba8f98e53571bd1b5fa51696202be",
+          "actual_blob": "4494b5d599cba8f98e53571bd1b5fa51696202be",
+          "expected_bytes": 4606043,
+          "actual_bytes": 4606043,
+          "match": true
+        }
+      ]
+    },
+    {
+      "asset_id": "V32-SI-59454F627079489CB43325C8FFD4ECB5",
+      "category": "animals",
+      "license": "CC0",
+      "registry_match": true,
+      "quality_record_present": true,
+      "manifest_match": true,
+      "remote_tree_match": true,
+      "storage_ref_checks": [
+        {
+          "path": "Delivery/V25/V32-SI-59454F627079489CB43325C8FFD4ECB5.glb.gz",
+          "expected_blob": "3c0734a8c416c06ab7cc7a573f964239aacc276c",
+          "actual_blob": "3c0734a8c416c06ab7cc7a573f964239aacc276c",
+          "expected_bytes": 6100332,
+          "actual_bytes": 6100332,
+          "match": true
+        }
+      ]
+    },
+    {
+      "asset_id": "V32-SI-77292EB03A6C4D109313480ABEFDD216",
+      "category": "animals",
+      "license": "CC0",
+      "registry_match": true,
+      "quality_record_present": true,
+      "manifest_match": true,
+      "remote_tree_match": true,
+      "storage_ref_checks": [
+        {
+          "path": "Delivery/V25/V32-SI-77292EB03A6C4D109313480ABEFDD216.glb.gz",
+          "expected_blob": "a7105177e43b26f2ab37d8a399209ada9cfe8e31",
+          "actual_blob": "a7105177e43b26f2ab37d8a399209ada9cfe8e31",
+          "expected_bytes": 2414511,
+          "actual_bytes": 2414511,
+          "match": true
+        }
+      ]
+    },
+    {
+      "asset_id": "V32-SI-158FB92AE0F549B78BAB43CCFF75C184",
+      "category": "birds aquatic",
+      "license": "CC0",
+      "registry_match": true,
+      "quality_record_present": true,
+      "manifest_match": true,
+      "remote_tree_match": true,
+      "storage_ref_checks": [
+        {
+          "path": "Delivery/V25/V32-SI-158FB92AE0F549B78BAB43CCFF75C184.glb.gz",
+          "expected_blob": "27e7f1b3551a8ffda6f3ce45bcd06786d18e6c70",
+          "actual_blob": "27e7f1b3551a8ffda6f3ce45bcd06786d18e6c70",
+          "expected_bytes": 1000837,
+          "actual_bytes": 1000837,
+          "match": true
+        }
+      ]
+    },
+    {
+      "asset_id": "V32-SI-46322C16A04A477CB54050E9DDF9E9D0",
+      "category": "birds aquatic",
+      "license": "CC0",
+      "registry_match": true,
+      "quality_record_present": true,
+      "manifest_match": true,
+      "remote_tree_match": true,
+      "storage_ref_checks": [
+        {
+          "path": "Delivery/V25/V32-SI-46322C16A04A477CB54050E9DDF9E9D0.glb.gz",
+          "expected_blob": "1662f43d07f1353fda15321a7241b4173aafcbd6",
+          "actual_blob": "1662f43d07f1353fda15321a7241b4173aafcbd6",
+          "expected_bytes": 11535940,
+          "actual_bytes": 11535940,
+          "match": true
+        }
+      ]
+    },
+    {
+      "asset_id": "V32-SI-B1012FD66E6147FE85A52451638B1137",
+      "category": "birds aquatic",
+      "license": "CC0",
+      "registry_match": true,
+      "quality_record_present": true,
+      "manifest_match": true,
+      "remote_tree_match": true,
+      "storage_ref_checks": [
+        {
+          "path": "Delivery/V25/V32-SI-B1012FD66E6147FE85A52451638B1137.glb.gz",
+          "expected_blob": "16e0d7745fb7ec4e09aca71aef909e8d71526819",
+          "actual_blob": "16e0d7745fb7ec4e09aca71aef909e8d71526819",
+          "expected_bytes": 879860,
+          "actual_bytes": 879860,
+          "match": true
+        }
+      ]
+    },
+    {
+      "asset_id": "V32-SI-DCCB2168EF9346438C00E113BFCE312A",
+      "category": "birds aquatic",
+      "license": "CC0",
+      "registry_match": true,
+      "quality_record_present": true,
+      "manifest_match": true,
+      "remote_tree_match": true,
+      "storage_ref_checks": [
+        {
+          "path": "Delivery/V25/V32-SI-DCCB2168EF9346438C00E113BFCE312A.glb.gz",
+          "expected_blob": "d4e91b84faff5e79c0b9f932dba6a993707355b5",
+          "actual_blob": "d4e91b84faff5e79c0b9f932dba6a993707355b5",
+          "expected_bytes": 1121526,
+          "actual_bytes": 1121526,
+          "match": true
+        }
+      ]
+    },
+    {
+      "asset_id": "V32-CMA-149367",
+      "category": "objects",
+      "license": "CC0-1.0",
+      "registry_match": true,
+      "quality_record_present": true,
+      "manifest_match": true,
+      "remote_tree_match": true,
+      "storage_ref_checks": [
+        {
+          "path": "Delivery/V25/V32-CMA-149367.glb.gz",
+          "expected_blob": "c90e0d6639ab057618903749951724c92c046e01",
+          "actual_blob": "c90e0d6639ab057618903749951724c92c046e01",
+          "expected_bytes": 8821999,
+          "actual_bytes": 8821999,
+          "match": true
+        }
+      ]
+    },
+    {
+      "asset_id": "V32-CMA-128945",
+      "category": "objects",
+      "license": "CC0-1.0",
+      "registry_match": true,
+      "quality_record_present": true,
+      "manifest_match": true,
+      "remote_tree_match": true,
+      "storage_ref_checks": [
+        {
+          "path": "Delivery/V25/V32-CMA-128945.glb.gz",
+          "expected_blob": "31c162979b6f1ff542365b9d5de0cab9f3084d19",
+          "actual_blob": "31c162979b6f1ff542365b9d5de0cab9f3084d19",
+          "expected_bytes": 8252388,
+          "actual_bytes": 8252388,
+          "match": true
+        }
+      ]
+    },
+    {
+      "asset_id": "V32-CMA-95007",
+      "category": "objects",
+      "license": "CC0-1.0",
+      "registry_match": true,
+      "quality_record_present": true,
+      "manifest_match": true,
+      "remote_tree_match": true,
+      "storage_ref_checks": [
+        {
+          "path": "Delivery/V25/V32-CMA-95007.glb.gz",
+          "expected_blob": "277bd00f3b05726833aee1de7aaf2de13cdedbf8",
+          "actual_blob": "277bd00f3b05726833aee1de7aaf2de13cdedbf8",
+          "expected_bytes": 9356297,
+          "actual_bytes": 9356297,
+          "match": true
+        }
+      ]
+    },
+    {
+      "asset_id": "V32-CMA-105935",
+      "category": "objects",
+      "license": "CC0-1.0",
+      "registry_match": true,
+      "quality_record_present": true,
+      "manifest_match": true,
+      "remote_tree_match": true,
+      "storage_ref_checks": [
+        {
+          "path": "Delivery/V25/V32-CMA-105935.glb.gz",
+          "expected_blob": "35e1d246a2f15ee0a7d8eaa442fbffb01b662794",
+          "actual_blob": "35e1d246a2f15ee0a7d8eaa442fbffb01b662794",
+          "expected_bytes": 10301446,
+          "actual_bytes": 10301446,
+          "match": true
+        }
+      ]
+    },
+    {
+      "asset_id": "V32-CMA-394308",
+      "category": "objects",
+      "license": "CC0-1.0",
+      "registry_match": true,
+      "quality_record_present": true,
+      "manifest_match": true,
+      "remote_tree_match": true,
+      "storage_ref_checks": [
+        {
+          "path": "Delivery/V25/V32-CMA-394308.glb.gz",
+          "expected_blob": "07b16dc3f2b7038adca1a1fe98bbefb2252571dc",
+          "actual_blob": "07b16dc3f2b7038adca1a1fe98bbefb2252571dc",
+          "expected_bytes": 8644057,
+          "actual_bytes": 8644057,
+          "match": true
+        }
+      ]
+    },
+    {
+      "asset_id": "V32-CMA-132407",
+      "category": "objects",
+      "license": "CC0-1.0",
+      "registry_match": true,
+      "quality_record_present": true,
+      "manifest_match": true,
+      "remote_tree_match": true,
+      "storage_ref_checks": [
+        {
+          "path": "Delivery/V25/V32-CMA-132407.glb.gz",
+          "expected_blob": "345eed5e55ed62b2efcb482ae09dab3185e6ef4b",
+          "actual_blob": "345eed5e55ed62b2efcb482ae09dab3185e6ef4b",
+          "expected_bytes": 10966527,
+          "actual_bytes": 10966527,
+          "match": true
+        }
+      ]
+    },
+    {
+      "asset_id": "V32-CMA-144932",
+      "category": "objects",
+      "license": "CC0-1.0",
+      "registry_match": true,
+      "quality_record_present": true,
+      "manifest_match": true,
+      "remote_tree_match": true,
+      "storage_ref_checks": [
+        {
+          "path": "Delivery/V25/V32-CMA-144932.glb.gz",
+          "expected_blob": "8f7d35778c27a395037b4bd297688d53ee64e3ae",
+          "actual_blob": "8f7d35778c27a395037b4bd297688d53ee64e3ae",
+          "expected_bytes": 11537848,
+          "actual_bytes": 11537848,
+          "match": true
+        }
+      ]
+    },
+    {
+      "asset_id": "V32-CMA-112875",
+      "category": "objects",
+      "license": "CC0-1.0",
+      "registry_match": true,
+      "quality_record_present": true,
+      "manifest_match": true,
+      "remote_tree_match": true,
+      "storage_ref_checks": [
+        {
+          "path": "Delivery/V25/V32-CMA-112875.glb.gz",
+          "expected_blob": "761a08a4fe5168a3c9797ab78a410363067ed184",
+          "actual_blob": "761a08a4fe5168a3c9797ab78a410363067ed184",
+          "expected_bytes": 2960514,
+          "actual_bytes": 2960514,
+          "match": true
+        }
+      ]
+    },
+    {
+      "asset_id": "V32-CMA-153607",
+      "category": "objects",
+      "license": "CC0-1.0",
+      "registry_match": true,
+      "quality_record_present": true,
+      "manifest_match": true,
+      "remote_tree_match": true,
+      "storage_ref_checks": [
+        {
+          "path": "Delivery/V25/V32-CMA-153607.glb.gz",
+          "expected_blob": "49c1a4efe88b0a9d5063f1ac01000c6f41f485d9",
+          "actual_blob": "49c1a4efe88b0a9d5063f1ac01000c6f41f485d9",
+          "expected_bytes": 16504828,
+          "actual_bytes": 16504828,
+          "match": true
+        }
+      ]
+    },
+    {
+      "asset_id": "V32-CMA-138016",
+      "category": "objects",
+      "license": "CC0-1.0",
+      "registry_match": true,
+      "quality_record_present": true,
+      "manifest_match": true,
+      "remote_tree_match": true,
+      "storage_ref_checks": [
+        {
+          "path": "Delivery/V25/V32-CMA-138016.glb.gz",
+          "expected_blob": "6e430d8876119009e8441b28256dba48e1dcd8ec",
+          "actual_blob": "6e430d8876119009e8441b28256dba48e1dcd8ec",
+          "expected_bytes": 10622872,
+          "actual_bytes": 10622872,
+          "match": true
+        }
+      ]
+    },
+    {
+      "asset_id": "V32-CMA-112318",
+      "category": "objects",
+      "license": "CC0-1.0",
+      "registry_match": true,
+      "quality_record_present": true,
+      "manifest_match": true,
+      "remote_tree_match": true,
+      "storage_ref_checks": [
+        {
+          "path": "Delivery/V25/V32-CMA-112318.glb.gz",
+          "expected_blob": "10b1e00fbd6ab8fbad9a0f0ce0b5d6bb2ea9e7ea",
+          "actual_blob": "10b1e00fbd6ab8fbad9a0f0ce0b5d6bb2ea9e7ea",
+          "expected_bytes": 3647715,
+          "actual_bytes": 3647715,
+          "match": true
+        }
+      ]
+    },
+    {
+      "asset_id": "V32-CMA-170222",
+      "category": "objects",
+      "license": "CC0-1.0",
+      "registry_match": true,
+      "quality_record_present": true,
+      "manifest_match": true,
+      "remote_tree_match": true,
+      "storage_ref_checks": [
+        {
+          "path": "Delivery/V25/V32-CMA-170222.glb.gz",
+          "expected_blob": "fabfc19d051f07d1f65cad1dcb794a2c9f40424a",
+          "actual_blob": "fabfc19d051f07d1f65cad1dcb794a2c9f40424a",
+          "expected_bytes": 18951814,
+          "actual_bytes": 18951814,
+          "match": true
+        }
+      ]
+    },
+    {
+      "asset_id": "V32-CMA-110126",
+      "category": "objects",
+      "license": "CC0-1.0",
+      "registry_match": true,
+      "quality_record_present": true,
+      "manifest_match": true,
+      "remote_tree_match": true,
+      "storage_ref_checks": [
+        {
+          "path": "Delivery/V25/V32-CMA-110126.glb.gz",
+          "expected_blob": "efb1981741f5aff6895f42f32db76ee0b6cba81c",
+          "actual_blob": "efb1981741f5aff6895f42f32db76ee0b6cba81c",
+          "expected_bytes": 7178612,
+          "actual_bytes": 7178612,
+          "match": true
+        }
+      ]
+    },
+    {
+      "asset_id": "V32-CMA-124087",
+      "category": "objects",
+      "license": "CC0-1.0",
+      "registry_match": true,
+      "quality_record_present": true,
+      "manifest_match": true,
+      "remote_tree_match": true,
+      "storage_ref_checks": [
+        {
+          "path": "Delivery/V25/V32-CMA-124087.glb.gz",
+          "expected_blob": "11be9ebfc9b466f29fc4f7a9b3087415b6f3f65a",
+          "actual_blob": "11be9ebfc9b466f29fc4f7a9b3087415b6f3f65a",
+          "expected_bytes": 20059795,
+          "actual_bytes": 20059795,
+          "match": true
+        }
+      ]
+    },
+    {
+      "asset_id": "V32-CMA-144839",
+      "category": "objects",
+      "license": "CC0-1.0",
+      "registry_match": true,
+      "quality_record_present": true,
+      "manifest_match": true,
+      "remote_tree_match": true,
+      "storage_ref_checks": [
+        {
+          "path": "Delivery/V25/V32-CMA-144839.glb.gz",
+          "expected_blob": "9461ef349e2e27782f7c486f9f317101a64dbfbb",
+          "actual_blob": "9461ef349e2e27782f7c486f9f317101a64dbfbb",
+          "expected_bytes": 1534413,
+          "actual_bytes": 1534413,
+          "match": true
+        }
+      ]
+    },
+    {
+      "asset_id": "V32-CMA-134788",
+      "category": "objects",
+      "license": "CC0-1.0",
+      "registry_match": true,
+      "quality_record_present": true,
+      "manifest_match": true,
+      "remote_tree_match": true,
+      "storage_ref_checks": [
+        {
+          "path": "Delivery/V25/V32-CMA-134788.glb.gz",
+          "expected_blob": "3041614d00586bc766fecd9fa97d2435da414133",
+          "actual_blob": "3041614d00586bc766fecd9fa97d2435da414133",
+          "expected_bytes": 11734945,
+          "actual_bytes": 11734945,
+          "match": true
+        }
+      ]
+    },
+    {
+      "asset_id": "V32-CMA-138880",
+      "category": "objects",
+      "license": "CC0-1.0",
+      "registry_match": true,
+      "quality_record_present": true,
+      "manifest_match": true,
+      "remote_tree_match": true,
+      "storage_ref_checks": [
+        {
+          "path": "Delivery/V25/V32-CMA-138880.glb.gz",
+          "expected_blob": "493669e7952a67c1f2160f1ceec0f15eda008c8f",
+          "actual_blob": "493669e7952a67c1f2160f1ceec0f15eda008c8f",
+          "expected_bytes": 3884991,
+          "actual_bytes": 3884991,
+          "match": true
+        }
+      ]
+    },
+    {
+      "asset_id": "V32-CMA-150120",
+      "category": "objects",
+      "license": "CC0-1.0",
+      "registry_match": true,
+      "quality_record_present": true,
+      "manifest_match": true,
+      "remote_tree_match": true,
+      "storage_ref_checks": [
+        {
+          "path": "Delivery/V25/V32-CMA-150120.glb.gz",
+          "expected_blob": "6c102945ce0332f97d863e577a78dfb6b8ae765c",
+          "actual_blob": "6c102945ce0332f97d863e577a78dfb6b8ae765c",
+          "expected_bytes": 6859061,
+          "actual_bytes": 6859061,
+          "match": true
+        }
+      ]
+    },
+    {
+      "asset_id": "V32-CMA-154750",
+      "category": "objects",
+      "license": "CC0-1.0",
+      "registry_match": true,
+      "quality_record_present": true,
+      "manifest_match": true,
+      "remote_tree_match": true,
+      "storage_ref_checks": [
+        {
+          "path": "Delivery/V25/V32-CMA-154750.glb.gz",
+          "expected_blob": "d1e9bc21c8f596ba013c0e1d9b6eccb9aafec2af",
+          "actual_blob": "d1e9bc21c8f596ba013c0e1d9b6eccb9aafec2af",
+          "expected_bytes": 3716757,
+          "actual_bytes": 3716757,
+          "match": true
+        }
+      ]
+    },
+    {
+      "asset_id": "V32-CMA-140263",
+      "category": "objects",
+      "license": "CC0-1.0",
+      "registry_match": true,
+      "quality_record_present": true,
+      "manifest_match": true,
+      "remote_tree_match": true,
+      "storage_ref_checks": [
+        {
+          "path": "Delivery/V25/V32-CMA-140263.glb.gz",
+          "expected_blob": "939dfcc3bdb911702b4ebf0c82b36b0c08f73c5c",
+          "actual_blob": "939dfcc3bdb911702b4ebf0c82b36b0c08f73c5c",
+          "expected_bytes": 4722136,
+          "actual_bytes": 4722136,
+          "match": true
+        }
+      ]
+    },
+    {
+      "asset_id": "V32-CMA-144926",
+      "category": "objects",
+      "license": "CC0-1.0",
+      "registry_match": true,
+      "quality_record_present": true,
+      "manifest_match": true,
+      "remote_tree_match": true,
+      "storage_ref_checks": [
+        {
+          "path": "Delivery/V25/V32-CMA-144926.glb.gz",
+          "expected_blob": "ffd0f5d422108b9322a2d0daf74dd6ff9e3bf9e8",
+          "actual_blob": "ffd0f5d422108b9322a2d0daf74dd6ff9e3bf9e8",
+          "expected_bytes": 3530930,
+          "actual_bytes": 3530930,
+          "match": true
+        }
+      ]
+    },
+    {
+      "asset_id": "V32-CMA-152323",
+      "category": "objects",
+      "license": "CC0-1.0",
+      "registry_match": true,
+      "quality_record_present": true,
+      "manifest_match": true,
+      "remote_tree_match": true,
+      "storage_ref_checks": [
+        {
+          "path": "Delivery/V25/V32-CMA-152323.glb.gz",
+          "expected_blob": "b8df086f5876a11372cdb1fd161a8216c36af2ea",
+          "actual_blob": "b8df086f5876a11372cdb1fd161a8216c36af2ea",
+          "expected_bytes": 9260819,
+          "actual_bytes": 9260819,
+          "match": true
+        }
+      ]
+    },
+    {
+      "asset_id": "V32-CMA-100025",
+      "category": "objects",
+      "license": "CC0-1.0",
+      "registry_match": true,
+      "quality_record_present": true,
+      "manifest_match": true,
+      "remote_tree_match": true,
+      "storage_ref_checks": [
+        {
+          "path": "Delivery/V25/V32-CMA-100025.glb.gz",
+          "expected_blob": "6c14d130d69e7e5ae11b8b1a8e370009ad868399",
+          "actual_blob": "6c14d130d69e7e5ae11b8b1a8e370009ad868399",
+          "expected_bytes": 23052021,
+          "actual_bytes": 23052021,
+          "match": true
+        }
+      ]
+    },
+    {
+      "asset_id": "V32-CMA-159267",
+      "category": "objects",
+      "license": "CC0-1.0",
+      "registry_match": true,
+      "quality_record_present": true,
+      "manifest_match": true,
+      "remote_tree_match": true,
+      "storage_ref_checks": [
+        {
+          "path": "Delivery/V25/V32-CMA-159267.glb.gz",
+          "expected_blob": "3dd64f02bcd0a3141f36a3e2357a7fbbf0a754ee",
+          "actual_blob": "3dd64f02bcd0a3141f36a3e2357a7fbbf0a754ee",
+          "expected_bytes": 11756517,
+          "actual_bytes": 11756517,
+          "match": true
+        }
+      ]
+    },
+    {
+      "asset_id": "V32-CMA-101845",
+      "category": "objects",
+      "license": "CC0-1.0",
+      "registry_match": true,
+      "quality_record_present": true,
+      "manifest_match": true,
+      "remote_tree_match": true,
+      "storage_ref_checks": [
+        {
+          "path": "Delivery/V25/V32-CMA-101845.glb.gz",
+          "expected_blob": "485d855326207d2a7cc88c4e196c26ced2fc87a2",
+          "actual_blob": "485d855326207d2a7cc88c4e196c26ced2fc87a2",
+          "expected_bytes": 9246156,
+          "actual_bytes": 9246156,
+          "match": true
+        }
+      ]
+    },
+    {
+      "asset_id": "V32-CMA-111714",
+      "category": "objects",
+      "license": "CC0-1.0",
+      "registry_match": true,
+      "quality_record_present": true,
+      "manifest_match": true,
+      "remote_tree_match": true,
+      "storage_ref_checks": [
+        {
+          "path": "Delivery/V25/V32-CMA-111714.glb.gz",
+          "expected_blob": "709d65742db5c936c8b6d63e452be603663ce422",
+          "actual_blob": "709d65742db5c936c8b6d63e452be603663ce422",
+          "expected_bytes": 7852266,
+          "actual_bytes": 7852266,
+          "match": true
+        }
+      ]
+    },
+    {
+      "asset_id": "V32-CMA-101266",
+      "category": "objects",
+      "license": "CC0-1.0",
+      "registry_match": true,
+      "quality_record_present": true,
+      "manifest_match": true,
+      "remote_tree_match": true,
+      "storage_ref_checks": [
+        {
+          "path": "Delivery/V25/V32-CMA-101266.glb.gz",
+          "expected_blob": "038026ffda2368c5bbce3e503e6517b7dd6c5a8c",
+          "actual_blob": "038026ffda2368c5bbce3e503e6517b7dd6c5a8c",
+          "expected_bytes": 10544049,
+          "actual_bytes": 10544049,
+          "match": true
+        }
+      ]
+    },
+    {
+      "asset_id": "V32-CMA-94368",
+      "category": "objects",
+      "license": "CC0-1.0",
+      "registry_match": true,
+      "quality_record_present": true,
+      "manifest_match": true,
+      "remote_tree_match": true,
+      "storage_ref_checks": [
+        {
+          "path": "Delivery/V25/V32-CMA-94368.glb.gz",
+          "expected_blob": "ad8eb4e7e384c64b3c7b95ed046281d0f0b0e2c7",
+          "actual_blob": "ad8eb4e7e384c64b3c7b95ed046281d0f0b0e2c7",
+          "expected_bytes": 3685639,
+          "actual_bytes": 3685639,
+          "match": true
+        }
+      ]
+    },
+    {
+      "asset_id": "V32-CMA-108847",
+      "category": "objects",
+      "license": "CC0-1.0",
+      "registry_match": true,
+      "quality_record_present": true,
+      "manifest_match": true,
+      "remote_tree_match": true,
+      "storage_ref_checks": [
+        {
+          "path": "Delivery/V25/V32-CMA-108847.glb.gz",
+          "expected_blob": "35cf8aa6a0dec9d912956a5df6689dcbf983bc91",
+          "actual_blob": "35cf8aa6a0dec9d912956a5df6689dcbf983bc91",
+          "expected_bytes": 8119778,
+          "actual_bytes": 8119778,
+          "match": true
+        }
+      ]
+    },
+    {
+      "asset_id": "V32-CMA-123189",
+      "category": "objects",
+      "license": "CC0-1.0",
+      "registry_match": true,
+      "quality_record_present": true,
+      "manifest_match": true,
+      "remote_tree_match": true,
+      "storage_ref_checks": [
+        {
+          "path": "Delivery/V25/V32-CMA-123189.glb.gz",
+          "expected_blob": "99a8a34030d9dc5e2d72856a5e6dfb81aa8af04b",
+          "actual_blob": "99a8a34030d9dc5e2d72856a5e6dfb81aa8af04b",
+          "expected_bytes": 6894202,
+          "actual_bytes": 6894202,
+          "match": true
+        }
+      ]
+    },
+    {
+      "asset_id": "V32-CMA-98308",
+      "category": "objects",
+      "license": "CC0-1.0",
+      "registry_match": true,
+      "quality_record_present": true,
+      "manifest_match": true,
+      "remote_tree_match": true,
+      "storage_ref_checks": [
+        {
+          "path": "Delivery/V25/V32-CMA-98308.glb.gz",
+          "expected_blob": "6d0710e71f52bea98bcc0d22aded58b18fe1f52a",
+          "actual_blob": "6d0710e71f52bea98bcc0d22aded58b18fe1f52a",
+          "expected_bytes": 6961880,
+          "actual_bytes": 6961880,
+          "match": true
+        }
+      ]
+    },
+    {
+      "asset_id": "V32-CMA-101273",
+      "category": "objects",
+      "license": "CC0-1.0",
+      "registry_match": true,
+      "quality_record_present": true,
+      "manifest_match": true,
+      "remote_tree_match": true,
+      "storage_ref_checks": [
+        {
+          "path": "Delivery/V25/V32-CMA-101273.glb.gz",
+          "expected_blob": "b5120f818fe5dc746fff8d4202e535aa5b2e0261",
+          "actual_blob": "b5120f818fe5dc746fff8d4202e535aa5b2e0261",
+          "expected_bytes": 8321505,
+          "actual_bytes": 8321505,
+          "match": true
+        }
+      ]
+    },
+    {
+      "asset_id": "V32-CMA-162061",
+      "category": "objects",
+      "license": "CC0-1.0",
+      "registry_match": true,
+      "quality_record_present": true,
+      "manifest_match": true,
+      "remote_tree_match": true,
+      "storage_ref_checks": [
+        {
+          "path": "Delivery/V25/V32-CMA-162061.glb.gz",
+          "expected_blob": "6c4bcde591f76ab41e57e6da2efea68a605cc389",
+          "actual_blob": "6c4bcde591f76ab41e57e6da2efea68a605cc389",
+          "expected_bytes": 8110861,
+          "actual_bytes": 8110861,
+          "match": true
+        }
+      ]
+    },
+    {
+      "asset_id": "V32-CMA-98666",
+      "category": "objects",
+      "license": "CC0-1.0",
+      "registry_match": true,
+      "quality_record_present": true,
+      "manifest_match": true,
+      "remote_tree_match": true,
+      "storage_ref_checks": [
+        {
+          "path": "Delivery/V25/V32-CMA-98666.glb.gz",
+          "expected_blob": "aef7768abe50cb87b5d97bea057490469da8d56c",
+          "actual_blob": "aef7768abe50cb87b5d97bea057490469da8d56c",
+          "expected_bytes": 8618556,
+          "actual_bytes": 8618556,
+          "match": true
+        }
+      ]
+    },
+    {
+      "asset_id": "V32-CMA-96393",
+      "category": "objects",
+      "license": "CC0-1.0",
+      "registry_match": true,
+      "quality_record_present": true,
+      "manifest_match": true,
+      "remote_tree_match": true,
+      "storage_ref_checks": [
+        {
+          "path": "Delivery/V25/V32-CMA-96393.glb.gz",
+          "expected_blob": "5f76584b84cb063eef1208aba8f75a7ac172fa6e",
+          "actual_blob": "5f76584b84cb063eef1208aba8f75a7ac172fa6e",
+          "expected_bytes": 5771003,
+          "actual_bytes": 5771003,
+          "match": true
+        }
+      ]
+    },
+    {
+      "asset_id": "V32-CMA-94035",
+      "category": "objects",
+      "license": "CC0-1.0",
+      "registry_match": true,
+      "quality_record_present": true,
+      "manifest_match": true,
+      "remote_tree_match": true,
+      "storage_ref_checks": [
+        {
+          "path": "Delivery/V25/V32-CMA-94035.glb.gz",
+          "expected_blob": "4aec3af8221c98a6372f402ee42168844af2aafc",
+          "actual_blob": "4aec3af8221c98a6372f402ee42168844af2aafc",
+          "expected_bytes": 4433076,
+          "actual_bytes": 4433076,
+          "match": true
+        }
+      ]
+    },
+    {
+      "asset_id": "V32-CMA-128332",
+      "category": "objects",
+      "license": "CC0-1.0",
+      "registry_match": true,
+      "quality_record_present": true,
+      "manifest_match": true,
+      "remote_tree_match": true,
+      "storage_ref_checks": [
+        {
+          "path": "Delivery/V25/V32-CMA-128332.glb.gz",
+          "expected_blob": "c07e9f0be87c63dc7dc2344b0a259b37a2f5a4b9",
+          "actual_blob": "c07e9f0be87c63dc7dc2344b0a259b37a2f5a4b9",
+          "expected_bytes": 7103835,
+          "actual_bytes": 7103835,
+          "match": true
+        }
+      ]
+    },
+    {
+      "asset_id": "V32-CMA-135539",
+      "category": "objects",
+      "license": "CC0-1.0",
+      "registry_match": true,
+      "quality_record_present": true,
+      "manifest_match": true,
+      "remote_tree_match": true,
+      "storage_ref_checks": [
+        {
+          "path": "Delivery/V25/V32-CMA-135539.glb.gz",
+          "expected_blob": "79baffe81b005448d0838e9a1cade2e6e823f9ca",
+          "actual_blob": "79baffe81b005448d0838e9a1cade2e6e823f9ca",
+          "expected_bytes": 5210782,
+          "actual_bytes": 5210782,
+          "match": true
+        }
+      ]
+    },
+    {
+      "asset_id": "V32-CMA-136813",
+      "category": "objects",
+      "license": "CC0-1.0",
+      "registry_match": true,
+      "quality_record_present": true,
+      "manifest_match": true,
+      "remote_tree_match": true,
+      "storage_ref_checks": [
+        {
+          "path": "Delivery/V25/V32-CMA-136813.glb.gz",
+          "expected_blob": "3a6d29a8510eab87d704f47b648c0feb8ddeb5e7",
+          "actual_blob": "3a6d29a8510eab87d704f47b648c0feb8ddeb5e7",
+          "expected_bytes": 3495838,
+          "actual_bytes": 3495838,
+          "match": true
+        }
+      ]
+    },
+    {
+      "asset_id": "V32-CMA-143450",
+      "category": "objects",
+      "license": "CC0-1.0",
+      "registry_match": true,
+      "quality_record_present": true,
+      "manifest_match": true,
+      "remote_tree_match": true,
+      "storage_ref_checks": [
+        {
+          "path": "Delivery/V25/V32-CMA-143450.glb.gz",
+          "expected_blob": "3e543a03a601282bc13b064d3242a78b963a2a8d",
+          "actual_blob": "3e543a03a601282bc13b064d3242a78b963a2a8d",
+          "expected_bytes": 5452751,
+          "actual_bytes": 5452751,
+          "match": true
+        }
+      ]
+    },
+    {
+      "asset_id": "V32-CMA-119143",
+      "category": "objects",
+      "license": "CC0-1.0",
+      "registry_match": true,
+      "quality_record_present": true,
+      "manifest_match": true,
+      "remote_tree_match": true,
+      "storage_ref_checks": [
+        {
+          "path": "Delivery/V25/V32-CMA-119143.glb.gz",
+          "expected_blob": "214b99aa34ffdc4f63a9bd24c01a6ec23fc51d32",
+          "actual_blob": "214b99aa34ffdc4f63a9bd24c01a6ec23fc51d32",
+          "expected_bytes": 5069616,
+          "actual_bytes": 5069616,
+          "match": true
+        }
+      ]
+    },
+    {
+      "asset_id": "V32-CMA-135538",
+      "category": "objects",
+      "license": "CC0-1.0",
+      "registry_match": true,
+      "quality_record_present": true,
+      "manifest_match": true,
+      "remote_tree_match": true,
+      "storage_ref_checks": [
+        {
+          "path": "Delivery/V25/V32-CMA-135538.glb.gz",
+          "expected_blob": "8108848e05833fed9bcb764186c9e298a560bec7",
+          "actual_blob": "8108848e05833fed9bcb764186c9e298a560bec7",
+          "expected_bytes": 5312221,
+          "actual_bytes": 5312221,
+          "match": true
+        }
+      ]
+    },
+    {
+      "asset_id": "V32-CMA-142316",
+      "category": "objects",
+      "license": "CC0-1.0",
+      "registry_match": true,
+      "quality_record_present": true,
+      "manifest_match": true,
+      "remote_tree_match": true,
+      "storage_ref_checks": [
+        {
+          "path": "Delivery/V25/V32-CMA-142316.glb.gz",
+          "expected_blob": "d2ac99574f2f4de62b09962491c661451994baed",
+          "actual_blob": "d2ac99574f2f4de62b09962491c661451994baed",
+          "expected_bytes": 5061680,
+          "actual_bytes": 5061680,
+          "match": true
+        }
+      ]
+    },
+    {
+      "asset_id": "V32-CMA-128335",
+      "category": "objects",
+      "license": "CC0-1.0",
+      "registry_match": true,
+      "quality_record_present": true,
+      "manifest_match": true,
+      "remote_tree_match": true,
+      "storage_ref_checks": [
+        {
+          "path": "Delivery/V25/V32-CMA-128335.glb.gz",
+          "expected_blob": "0b1520901a3b38e052c1beda07fbb99f6b511fe3",
+          "actual_blob": "0b1520901a3b38e052c1beda07fbb99f6b511fe3",
+          "expected_bytes": 7175633,
+          "actual_bytes": 7175633,
+          "match": true
+        }
+      ]
+    },
+    {
+      "asset_id": "V32-CMA-119132",
+      "category": "objects",
+      "license": "CC0-1.0",
+      "registry_match": true,
+      "quality_record_present": true,
+      "manifest_match": true,
+      "remote_tree_match": true,
+      "storage_ref_checks": [
+        {
+          "path": "Delivery/V25/V32-CMA-119132.glb.gz",
+          "expected_blob": "bfc1ff38ad91768f92a4b04748906125114329f7",
+          "actual_blob": "bfc1ff38ad91768f92a4b04748906125114329f7",
+          "expected_bytes": 5250837,
+          "actual_bytes": 5250837,
+          "match": true
+        }
+      ]
+    }
+  ]
+}
