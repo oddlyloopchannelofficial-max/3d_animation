@@ -1,0 +1,57 @@
+{
+  "candidate_review": {
+    "refs": [],
+    "omit": []
+  },
+  "previous_master": "46fd4e9c0a8f6e9a59cf4d693ca04765c9adb6a1",
+  "receipts": [
+    {
+      "sha": "dfc8d7afc1159cc11bd8224fe8d20f03bf3c9330",
+      "repo": "oddlyloopchannelofficial-max/muse-3d-objects",
+      "entries": [
+        {
+          "path": "Delivery/V25/V32-CMA-128332.glb.gz",
+          "sha": "c07e9f0be87c63dc7dc2344b0a259b37a2f5a4b9",
+          "verified": true,
+          "source": "https://openaccess-api.clevelandart.org/api/artworks/128332",
+          "license": "CC0-1.0",
+          "evidence": "https://openaccess-api.clevelandart.org/api/artworks/128332",
+          "packed_sha256": "ffeeed47ae2a611f75f89f80c67bdaccf150c55b705f2aaa616ff189b3c9b9ee",
+          "slug": "128332",
+          "sha256": "24d3558a26930b5c854c01b703df44c3603f3f786e71a860eb9844c3d2f867f3",
+          "ref": null,
+          "url": "https://openaccess-api.clevelandart.org/api/artworks/128332",
+          "download": "https://3d.clevelandart.org/1951.304/mobile/1951.304.glb",
+          "name": "Cup and Saucer",
+          "geometry": "76ea13cdab3cd7b830c51b6c9bb0a67885e57abc0e835592946bab99b19a5434",
+          "scene": "England, Staffordshire, 18th century",
+          "accession": "1951.304",
+          "published_sha256": "24d3558a26930b5c854c01b703df44c3603f3f786e71a860eb9844c3d2f867f3",
+          "artists": [
+            {
+              "id": 8658,
+              "description": "Wedgwood Factory (British)",
+              "extent": null,
+              "qualifier": null,
+              "role": "made by",
+              "use_in_caption": true,
+              "include_extent": false,
+              "weight": 1,
+              "biography": "The most important English pottery, founded by Josiah Wedgwood at Burslem in Staffordshire in 1750. May also be called Wedgwood &amp; Sons which is the full name used in the later part of the 18th century.",
+              "name_in_original_language": null,
+              "name": "Wedgwood Factory",
+              "origin": "(British)",
+              "gender": "unknown",
+              "last_updated_in_athena": "2018-10-25T12:16:49.143"
+            }
+          ],
+          "rights": "CC0"
+        }
+      ]
+    }
+  ],
+  "original_bytes": 7170664,
+  "packed_bytes": 7103835,
+  "excluded": {},
+  "verification": "Remote Git checkout, blob ID, gzip CRC and catalog byte count and original SHA256, normalized vertices compared against available fingerprints. Blender mesh and image checks. Single view screened."
+}
