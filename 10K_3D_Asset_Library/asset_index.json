@@ -144417,5 +144417,41 @@
     "muse_compatibility_status": "PENDING",
     "context": "Japan, Edo period (1615–1868). Cleveland Museum of Art accession 1920.493",
     "regional_reference": null
+  },
+  {
+    "asset_id": "V32-CMA-111714",
+    "asset_name": "Figurine of a Lady",
+    "classification": "International",
+    "category": "objects",
+    "batch": 215,
+    "original_source_url": "https://openaccess-api.clevelandart.org/api/artworks/111714",
+    "original_creator": "Cleveland Museum of Art (3D model provider)",
+    "license": "CC0-1.0",
+    "license_evidence": "https://openaccess-api.clevelandart.org/api/artworks/111714",
+    "primary_repository_path": "Assets/International/V32-CMA-111714.glb",
+    "repository": "muse-3d-objects",
+    "revision": "54f66d9fda8764aa58d008e01acc29a7bb4d504d",
+    "files": [
+      {
+        "path": "Assets/International/V32-CMA-111714.glb",
+        "bytes": 7872940,
+        "sha256": "514dc43f200d677f7a2775dc81e4facc33c51f7b053fc81811c5db2b095290c6",
+        "package": {
+          "path": "Delivery/V25/V32-CMA-111714.glb.gz",
+          "git_blob": "709d65742db5c936c8b6d63e452be603663ce422",
+          "sha256": "181b8d8b9f7f56840792673705cfad866b3833f508a084fe4328db578804474e",
+          "bytes": 7852266,
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/709d65742db5c936c8b6d63e452be603663ce422"
+        }
+      }
+    ],
+    "sha256": "514dc43f200d677f7a2775dc81e4facc33c51f7b053fc81811c5db2b095290c6",
+    "preview_path": "https://github.com/oddlyloopchannelofficial-max/3d_animation/blob/v21-10k-real-acquisition/10K_3D_Asset_Library/Master_Control/Previews/V32-CMA-111714.jpg",
+    "github_verification_status": "PINNED",
+    "validation": "Master_Control/QUALITY_TRACKER.json#V32-CMA-111714",
+    "production_approval_status": "PENDING",
+    "muse_compatibility_status": "PENDING",
+    "context": "Greece, Tanagra. Cleveland Museum of Art accession 1930.240",
+    "regional_reference": null
   }
 ]

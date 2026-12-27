@@ -249646,5 +249646,75 @@
     ],
     "validation": "Master_Control/QUALITY_TRACKER.json",
     "visual_review": "Single view screened. Production review pending."
+  },
+  {
+    "id": "V32-CMA-111714",
+    "name": "Figurine of a Lady",
+    "source": "https://openaccess-api.clevelandart.org/api/artworks/111714",
+    "download": "https://3d.clevelandart.org/1930.240/mobile/1930.240.glb",
+    "sha256": "514dc43f200d677f7a2775dc81e4facc33c51f7b053fc81811c5db2b095290c6",
+    "bytes": 7872940,
+    "path": "Assets/International/V32-CMA-111714.glb",
+    "batch": 215,
+    "region": "International",
+    "context": "Greece, Tanagra. Cleveland Museum of Art accession 1930.240",
+    "regional_reference": null,
+    "repo": "muse-3d-objects",
+    "category": "objects",
+    "primary_sha256": "514dc43f200d677f7a2775dc81e4facc33c51f7b053fc81811c5db2b095290c6",
+    "files": [
+      {
+        "path": "Assets/International/V32-CMA-111714.glb",
+        "bytes": 7872940,
+        "sha256": "514dc43f200d677f7a2775dc81e4facc33c51f7b053fc81811c5db2b095290c6",
+        "package": {
+          "path": "Delivery/V25/V32-CMA-111714.glb.gz",
+          "git_blob": "709d65742db5c936c8b6d63e452be603663ce422",
+          "sha256": "181b8d8b9f7f56840792673705cfad866b3833f508a084fe4328db578804474e",
+          "bytes": 7852266,
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/709d65742db5c936c8b6d63e452be603663ce422"
+        }
+      }
+    ],
+    "remote_commit": "54f66d9fda8764aa58d008e01acc29a7bb4d504d",
+    "remote_verified": true,
+    "master_commit": null,
+    "repository_url": "https://github.com/oddlyloopchannelofficial-max/muse-3d-objects",
+    "preview": "Master_Control/Previews/V32-CMA-111714.jpg",
+    "preview_local": "Previews/V32-CMA-111714.jpg",
+    "preview_file": {
+      "path": "Previews/V32-CMA-111714.jpg",
+      "bytes": 6121,
+      "sha256": "b1a437540a39b2382ea32afe13959fd25fde926970f068ad0344a3a65f252a0b"
+    },
+    "preview_url": "https://github.com/oddlyloopchannelofficial-max/3d_animation/blob/v21-10k-real-acquisition/10K_3D_Asset_Library/Master_Control/Previews/V32-CMA-111714.jpg",
+    "license": "CC0-1.0",
+    "creator": "Cleveland Museum of Art (3D model provider)",
+    "evidence": "https://openaccess-api.clevelandart.org/api/artworks/111714",
+    "redistribution": "CC0-1.0",
+    "attribution_required": false,
+    "quality_grade": "REVIEW_REQUIRED",
+    "status": "REVIEW_REQUIRED",
+    "selectable": false,
+    "counted_download": true,
+    "dependencies": [],
+    "textures": 3,
+    "muse_compatibility": "LIVE_TEST_PENDING",
+    "tags": [
+      "figurine",
+      "of",
+      "a",
+      "lady",
+      "greece,",
+      "tanagra.",
+      "cleveland",
+      "museum",
+      "of",
+      "art",
+      "accession",
+      "1930.240"
+    ],
+    "validation": "Master_Control/QUALITY_TRACKER.json",
+    "visual_review": "Single view screened. Production review pending."
   }
 ]
