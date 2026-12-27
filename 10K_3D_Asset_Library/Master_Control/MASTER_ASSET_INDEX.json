@@ -250945,5 +250945,76 @@
     ],
     "validation": "Master_Control/QUALITY_TRACKER.json",
     "visual_review": "Single view screened. Production review pending."
+  },
+  {
+    "id": "V32-CMA-128335",
+    "name": "Cup and Saucer",
+    "source": "https://openaccess-api.clevelandart.org/api/artworks/128335",
+    "download": "https://3d.clevelandart.org/1951.305/mobile/1951.305.glb",
+    "sha256": "2aaba699d1b65078c2ac7fdba19aa00b1f4c05a61583af619b194aab66dbb6dd",
+    "bytes": 7240724,
+    "path": "Assets/International/V32-CMA-128335.glb",
+    "batch": 233,
+    "region": "International",
+    "context": "England, Staffordshire, 18th century. Cleveland Museum of Art accession 1951.305",
+    "regional_reference": null,
+    "repo": "muse-3d-objects",
+    "category": "objects",
+    "primary_sha256": "2aaba699d1b65078c2ac7fdba19aa00b1f4c05a61583af619b194aab66dbb6dd",
+    "files": [
+      {
+        "path": "Assets/International/V32-CMA-128335.glb",
+        "bytes": 7240724,
+        "sha256": "2aaba699d1b65078c2ac7fdba19aa00b1f4c05a61583af619b194aab66dbb6dd",
+        "package": {
+          "path": "Delivery/V25/V32-CMA-128335.glb.gz",
+          "git_blob": "0b1520901a3b38e052c1beda07fbb99f6b511fe3",
+          "sha256": "fc8beccbf3e9c8d8725717b3cf0a287b53f62f69b7721a6d50622a931eca8b57",
+          "bytes": 7175633,
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/0b1520901a3b38e052c1beda07fbb99f6b511fe3"
+        }
+      }
+    ],
+    "remote_commit": "59c317bf5cb68d58d6341ef128c854e1f94a22c3",
+    "remote_verified": true,
+    "master_commit": null,
+    "repository_url": "https://github.com/oddlyloopchannelofficial-max/muse-3d-objects",
+    "preview": "Master_Control/Previews/V32-CMA-128335.jpg",
+    "preview_local": "Previews/V32-CMA-128335.jpg",
+    "preview_file": {
+      "path": "Previews/V32-CMA-128335.jpg",
+      "bytes": 8492,
+      "sha256": "7e67de78a0eb342d3ac23ba369c936aec6c00ff685adfbf386303d21959a320a"
+    },
+    "preview_url": "https://github.com/oddlyloopchannelofficial-max/3d_animation/blob/v21-10k-real-acquisition/10K_3D_Asset_Library/Master_Control/Previews/V32-CMA-128335.jpg",
+    "license": "CC0-1.0",
+    "creator": "Cleveland Museum of Art (3D model provider)",
+    "evidence": "https://openaccess-api.clevelandart.org/api/artworks/128335",
+    "redistribution": "CC0-1.0",
+    "attribution_required": false,
+    "quality_grade": "REVIEW_REQUIRED",
+    "status": "REVIEW_REQUIRED",
+    "selectable": false,
+    "counted_download": true,
+    "dependencies": [],
+    "textures": 6,
+    "muse_compatibility": "LIVE_TEST_PENDING",
+    "tags": [
+      "cup",
+      "and",
+      "saucer",
+      "england,",
+      "staffordshire,",
+      "18th",
+      "century.",
+      "cleveland",
+      "museum",
+      "of",
+      "art",
+      "accession",
+      "1951.305"
+    ],
+    "validation": "Master_Control/QUALITY_TRACKER.json",
+    "visual_review": "Single view screened. Production review pending."
   }
 ]

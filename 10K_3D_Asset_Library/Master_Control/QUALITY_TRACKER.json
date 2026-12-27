@@ -110589,5 +110589,85 @@
         2048
       ]
     ]
+  },
+  "V32-CMA-128335": {
+    "vertices": 299982,
+    "faces": 99994,
+    "edges": 299982,
+    "small_faces": 0,
+    "uv": true,
+    "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+    "solid_primitives": 0,
+    "materials": 2,
+    "images": [
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ]
+    ],
+    "bounds": [
+      0.13429,
+      0.13391,
+      0.07204
+    ],
+    "armatures": 0,
+    "actions": 1,
+    "geometry": "ea0d57ee4096aa5b7081c27acf70b79283d9310e6c6e32db1df3e4f9d6e74d36",
+    "blender": "4.3.2",
+    "textures": [
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ]
+    ],
+    "finite_animation_curves_by_action_frame_range_and_count": {
+      "Saucer Movement.001_Wedgwood_Saucer_1": [
+        [
+          1.0,
+          400.0
+        ],
+        7
+      ]
+    }
   }
 }
