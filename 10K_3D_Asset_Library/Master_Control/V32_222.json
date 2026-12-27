@@ -1,0 +1,40 @@
+{
+  "candidate_review": {
+    "refs": [],
+    "omit": []
+  },
+  "previous_master": "a74f5ff959d77929ae1ea6e8fc416c184e6f2de0",
+  "receipts": [
+    {
+      "sha": "7940256914f3aa481f8b0ae39e3add93ac67d06c",
+      "repo": "oddlyloopchannelofficial-max/muse-3d-objects",
+      "entries": [
+        {
+          "path": "Delivery/V25/V32-CMA-162061.glb.gz",
+          "sha": "6c4bcde591f76ab41e57e6da2efea68a605cc389",
+          "verified": true,
+          "source": "https://openaccess-api.clevelandart.org/api/artworks/162061",
+          "license": "CC0-1.0",
+          "evidence": "https://openaccess-api.clevelandart.org/api/artworks/162061",
+          "packed_sha256": "5df2a05bf13046ca91e3416a488ba0c712978ca52585a5e610a9fdd3fa81dd72",
+          "slug": "162061",
+          "sha256": "2882c2dbc520f6312164ba847a8441581c5a42a1c69a2500e51c903abfc3e9a4",
+          "ref": null,
+          "url": "https://openaccess-api.clevelandart.org/api/artworks/162061",
+          "download": "https://3d.clevelandart.org/2001.25/mobile/2001.25.glb",
+          "name": "Scyphate ",
+          "geometry": "6b130dfee484ddb8719ea7cc008858233ff4ee0b9c1cc9dda17a4c831951cddc",
+          "scene": "Byzantium",
+          "accession": "2001.25",
+          "published_sha256": "2882c2dbc520f6312164ba847a8441581c5a42a1c69a2500e51c903abfc3e9a4",
+          "artists": [],
+          "rights": "CC0"
+        }
+      ]
+    }
+  ],
+  "original_bytes": 8128140,
+  "packed_bytes": 8110861,
+  "excluded": {},
+  "verification": "Remote Git checkout, blob ID, gzip CRC and catalog byte count and original SHA256, normalized vertices compared against available fingerprints. Blender mesh and image checks. Single view screened."
+}

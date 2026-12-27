@@ -144669,5 +144669,41 @@
     "muse_compatibility_status": "PENDING",
     "context": "Italy, Roman. Cleveland Museum of Art accession 1920.172",
     "regional_reference": null
+  },
+  {
+    "asset_id": "V32-CMA-162061",
+    "asset_name": "Scyphate ",
+    "classification": "International",
+    "category": "objects",
+    "batch": 222,
+    "original_source_url": "https://openaccess-api.clevelandart.org/api/artworks/162061",
+    "original_creator": "Cleveland Museum of Art (3D model provider)",
+    "license": "CC0-1.0",
+    "license_evidence": "https://openaccess-api.clevelandart.org/api/artworks/162061",
+    "primary_repository_path": "Assets/International/V32-CMA-162061.glb",
+    "repository": "muse-3d-objects",
+    "revision": "7940256914f3aa481f8b0ae39e3add93ac67d06c",
+    "files": [
+      {
+        "path": "Assets/International/V32-CMA-162061.glb",
+        "bytes": 8128140,
+        "sha256": "2882c2dbc520f6312164ba847a8441581c5a42a1c69a2500e51c903abfc3e9a4",
+        "package": {
+          "path": "Delivery/V25/V32-CMA-162061.glb.gz",
+          "git_blob": "6c4bcde591f76ab41e57e6da2efea68a605cc389",
+          "sha256": "5df2a05bf13046ca91e3416a488ba0c712978ca52585a5e610a9fdd3fa81dd72",
+          "bytes": 8110861,
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/6c4bcde591f76ab41e57e6da2efea68a605cc389"
+        }
+      }
+    ],
+    "sha256": "2882c2dbc520f6312164ba847a8441581c5a42a1c69a2500e51c903abfc3e9a4",
+    "preview_path": "https://github.com/oddlyloopchannelofficial-max/3d_animation/blob/v21-10k-real-acquisition/10K_3D_Asset_Library/Master_Control/Previews/V32-CMA-162061.jpg",
+    "github_verification_status": "PINNED",
+    "validation": "Master_Control/QUALITY_TRACKER.json#V32-CMA-162061",
+    "production_approval_status": "PENDING",
+    "muse_compatibility_status": "PENDING",
+    "context": "Byzantium. Cleveland Museum of Art accession 2001.25",
+    "regional_reference": null
   }
 ]

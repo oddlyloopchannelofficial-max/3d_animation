@@ -250144,5 +250144,71 @@
     ],
     "validation": "Master_Control/QUALITY_TRACKER.json",
     "visual_review": "Single view screened. Production review pending."
+  },
+  {
+    "id": "V32-CMA-162061",
+    "name": "Scyphate ",
+    "source": "https://openaccess-api.clevelandart.org/api/artworks/162061",
+    "download": "https://3d.clevelandart.org/2001.25/mobile/2001.25.glb",
+    "sha256": "2882c2dbc520f6312164ba847a8441581c5a42a1c69a2500e51c903abfc3e9a4",
+    "bytes": 8128140,
+    "path": "Assets/International/V32-CMA-162061.glb",
+    "batch": 222,
+    "region": "International",
+    "context": "Byzantium. Cleveland Museum of Art accession 2001.25",
+    "regional_reference": null,
+    "repo": "muse-3d-objects",
+    "category": "objects",
+    "primary_sha256": "2882c2dbc520f6312164ba847a8441581c5a42a1c69a2500e51c903abfc3e9a4",
+    "files": [
+      {
+        "path": "Assets/International/V32-CMA-162061.glb",
+        "bytes": 8128140,
+        "sha256": "2882c2dbc520f6312164ba847a8441581c5a42a1c69a2500e51c903abfc3e9a4",
+        "package": {
+          "path": "Delivery/V25/V32-CMA-162061.glb.gz",
+          "git_blob": "6c4bcde591f76ab41e57e6da2efea68a605cc389",
+          "sha256": "5df2a05bf13046ca91e3416a488ba0c712978ca52585a5e610a9fdd3fa81dd72",
+          "bytes": 8110861,
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/6c4bcde591f76ab41e57e6da2efea68a605cc389"
+        }
+      }
+    ],
+    "remote_commit": "7940256914f3aa481f8b0ae39e3add93ac67d06c",
+    "remote_verified": true,
+    "master_commit": null,
+    "repository_url": "https://github.com/oddlyloopchannelofficial-max/muse-3d-objects",
+    "preview": "Master_Control/Previews/V32-CMA-162061.jpg",
+    "preview_local": "Previews/V32-CMA-162061.jpg",
+    "preview_file": {
+      "path": "Previews/V32-CMA-162061.jpg",
+      "bytes": 13997,
+      "sha256": "84b1d23a48f6130455e380ee222449ebfe4dcbe3d5b8d5307b02febb69d8433d"
+    },
+    "preview_url": "https://github.com/oddlyloopchannelofficial-max/3d_animation/blob/v21-10k-real-acquisition/10K_3D_Asset_Library/Master_Control/Previews/V32-CMA-162061.jpg",
+    "license": "CC0-1.0",
+    "creator": "Cleveland Museum of Art (3D model provider)",
+    "evidence": "https://openaccess-api.clevelandart.org/api/artworks/162061",
+    "redistribution": "CC0-1.0",
+    "attribution_required": false,
+    "quality_grade": "REVIEW_REQUIRED",
+    "status": "REVIEW_REQUIRED",
+    "selectable": false,
+    "counted_download": true,
+    "dependencies": [],
+    "textures": 3,
+    "muse_compatibility": "LIVE_TEST_PENDING",
+    "tags": [
+      "scyphate",
+      "byzantium.",
+      "cleveland",
+      "museum",
+      "of",
+      "art",
+      "accession",
+      "2001.25"
+    ],
+    "validation": "Master_Control/QUALITY_TRACKER.json",
+    "visual_review": "Single view screened. Production review pending."
   }
 ]
