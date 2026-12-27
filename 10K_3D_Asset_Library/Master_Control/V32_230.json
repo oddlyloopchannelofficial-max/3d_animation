@@ -1,0 +1,57 @@
+{
+  "candidate_review": {
+    "refs": [],
+    "omit": []
+  },
+  "previous_master": "af4fe0235c8d9745cb5a575b8aecbb138f9c4b0d",
+  "receipts": [
+    {
+      "sha": "61c23adf97415a7c3defec67f958eb909145214c",
+      "repo": "oddlyloopchannelofficial-max/muse-3d-objects",
+      "entries": [
+        {
+          "path": "Delivery/V25/V32-CMA-119143.glb.gz",
+          "sha": "214b99aa34ffdc4f63a9bd24c01a6ec23fc51d32",
+          "verified": true,
+          "source": "https://openaccess-api.clevelandart.org/api/artworks/119143",
+          "license": "CC0-1.0",
+          "evidence": "https://openaccess-api.clevelandart.org/api/artworks/119143",
+          "packed_sha256": "a653f1b5abc1e02c59870a128fd0756c846fc9712eedca3c16a2d53d6e3ec21d",
+          "slug": "119143",
+          "sha256": "d1f586b104e8a3ebdf06b6b3f3bc5f00327926c56e2ba0e17697b2614c0d37b6",
+          "ref": null,
+          "url": "https://openaccess-api.clevelandart.org/api/artworks/119143",
+          "download": "https://3d.clevelandart.org/1940.129/mobile/1940.129.glb",
+          "name": "Mourner from the Tomb of John the Fearless and Margaret of Bavaria",
+          "geometry": "8835f79f6cee98b7bb8675c76dd3a2dbdb64e34995e6ce2272cd673fc83602d8",
+          "scene": "Spanish, Burgundy, Dijon, 15th century",
+          "accession": "1940.129",
+          "published_sha256": "d1f586b104e8a3ebdf06b6b3f3bc5f00327926c56e2ba0e17697b2614c0d37b6",
+          "artists": [
+            {
+              "id": 9766,
+              "description": "Jean de la Huerta (Spanish, active Burgundy, 1431–62)",
+              "extent": null,
+              "qualifier": null,
+              "role": "artist",
+              "use_in_caption": true,
+              "include_extent": false,
+              "weight": 1,
+              "biography": null,
+              "name_in_original_language": null,
+              "name": "Jean de la Huerta",
+              "origin": "(Spanish, active Burgundy, 1431–62)",
+              "gender": "male",
+              "last_updated_in_athena": "2023-02-22T15:20:20.81"
+            }
+          ],
+          "rights": "CC0"
+        }
+      ]
+    }
+  ],
+  "original_bytes": 5078528,
+  "packed_bytes": 5069616,
+  "excluded": {},
+  "verification": "Remote Git checkout, blob ID, gzip CRC and catalog byte count and original SHA256, normalized vertices compared against available fingerprints. Blender mesh and image checks. Single view screened."
+}

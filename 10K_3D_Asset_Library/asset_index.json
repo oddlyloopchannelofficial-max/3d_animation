@@ -144957,5 +144957,41 @@
     "muse_compatibility_status": "PENDING",
     "context": "Soghdia, Hephtalite period. Cleveland Museum of Art accession 1967.34",
     "regional_reference": null
+  },
+  {
+    "asset_id": "V32-CMA-119143",
+    "asset_name": "Mourner from the Tomb of John the Fearless and Margaret of Bavaria",
+    "classification": "International",
+    "category": "objects",
+    "batch": 230,
+    "original_source_url": "https://openaccess-api.clevelandart.org/api/artworks/119143",
+    "original_creator": "Cleveland Museum of Art (3D model provider)",
+    "license": "CC0-1.0",
+    "license_evidence": "https://openaccess-api.clevelandart.org/api/artworks/119143",
+    "primary_repository_path": "Assets/International/V32-CMA-119143.glb",
+    "repository": "muse-3d-objects",
+    "revision": "61c23adf97415a7c3defec67f958eb909145214c",
+    "files": [
+      {
+        "path": "Assets/International/V32-CMA-119143.glb",
+        "bytes": 5078528,
+        "sha256": "d1f586b104e8a3ebdf06b6b3f3bc5f00327926c56e2ba0e17697b2614c0d37b6",
+        "package": {
+          "path": "Delivery/V25/V32-CMA-119143.glb.gz",
+          "git_blob": "214b99aa34ffdc4f63a9bd24c01a6ec23fc51d32",
+          "sha256": "a653f1b5abc1e02c59870a128fd0756c846fc9712eedca3c16a2d53d6e3ec21d",
+          "bytes": 5069616,
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/214b99aa34ffdc4f63a9bd24c01a6ec23fc51d32"
+        }
+      }
+    ],
+    "sha256": "d1f586b104e8a3ebdf06b6b3f3bc5f00327926c56e2ba0e17697b2614c0d37b6",
+    "preview_path": "https://github.com/oddlyloopchannelofficial-max/3d_animation/blob/v21-10k-real-acquisition/10K_3D_Asset_Library/Master_Control/Previews/V32-CMA-119143.jpg",
+    "github_verification_status": "PINNED",
+    "validation": "Master_Control/QUALITY_TRACKER.json#V32-CMA-119143",
+    "production_approval_status": "PENDING",
+    "muse_compatibility_status": "PENDING",
+    "context": "Spanish, Burgundy, Dijon, 15th century. Cleveland Museum of Art accession 1940.129",
+    "regional_reference": null
   }
 ]
