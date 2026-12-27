@@ -1,0 +1,40 @@
+{
+  "candidate_review": {
+    "refs": [],
+    "omit": []
+  },
+  "previous_master": "c019306c28528d7d8b4b1a7d39f0455b7ac69134",
+  "receipts": [
+    {
+      "sha": "5c2861489c6d9dde492bd52fc8a1fa2ecd1dc810",
+      "repo": "oddlyloopchannelofficial-max/muse-3d-objects",
+      "entries": [
+        {
+          "path": "Delivery/V25/V32-CMA-150120.glb.gz",
+          "sha": "6c102945ce0332f97d863e577a78dfb6b8ae765c",
+          "verified": true,
+          "source": "https://openaccess-api.clevelandart.org/api/artworks/150120",
+          "license": "CC0-1.0",
+          "evidence": "https://openaccess-api.clevelandart.org/api/artworks/150120",
+          "packed_sha256": "4e3d4642646b0a33189b2e744f8233c6d5a14f805f6944357e4128e3bf180b0f",
+          "slug": "150120",
+          "sha256": "9351084067fcf743916df72b3f4db160f88e970a499e902dabf0712a70307bf4",
+          "ref": null,
+          "url": "https://openaccess-api.clevelandart.org/api/artworks/150120",
+          "download": "https://3d.clevelandart.org/1980.41/mobile/1980.41.glb",
+          "name": "Saint Sebastian",
+          "geometry": "a1f62efb3a8c64c1d6ccb62e63bb26f9758e2bd6a40f4d738c45f2b8cb7b7515",
+          "scene": "Germany, early 17th century",
+          "accession": "1980.41",
+          "published_sha256": "9351084067fcf743916df72b3f4db160f88e970a499e902dabf0712a70307bf4",
+          "artists": [],
+          "rights": "CC0"
+        }
+      ]
+    }
+  ],
+  "original_bytes": 6863592,
+  "packed_bytes": 6859061,
+  "excluded": {},
+  "verification": "Remote Git checkout, blob ID, gzip CRC and catalog byte count and original SHA256, normalized vertices compared against available fingerprints. Blender mesh and image checks. Single view screened."
+}

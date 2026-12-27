@@ -249074,5 +249074,75 @@
     ],
     "validation": "Master_Control/QUALITY_TRACKER.json",
     "visual_review": "Single view screened. Production review pending."
+  },
+  {
+    "id": "V32-CMA-150120",
+    "name": "Saint Sebastian",
+    "source": "https://openaccess-api.clevelandart.org/api/artworks/150120",
+    "download": "https://3d.clevelandart.org/1980.41/mobile/1980.41.glb",
+    "sha256": "9351084067fcf743916df72b3f4db160f88e970a499e902dabf0712a70307bf4",
+    "bytes": 6863592,
+    "path": "Assets/International/V32-CMA-150120.glb",
+    "batch": 207,
+    "region": "International",
+    "context": "Germany, early 17th century. Cleveland Museum of Art accession 1980.41",
+    "regional_reference": null,
+    "repo": "muse-3d-objects",
+    "category": "objects",
+    "primary_sha256": "9351084067fcf743916df72b3f4db160f88e970a499e902dabf0712a70307bf4",
+    "files": [
+      {
+        "path": "Assets/International/V32-CMA-150120.glb",
+        "bytes": 6863592,
+        "sha256": "9351084067fcf743916df72b3f4db160f88e970a499e902dabf0712a70307bf4",
+        "package": {
+          "path": "Delivery/V25/V32-CMA-150120.glb.gz",
+          "git_blob": "6c102945ce0332f97d863e577a78dfb6b8ae765c",
+          "sha256": "4e3d4642646b0a33189b2e744f8233c6d5a14f805f6944357e4128e3bf180b0f",
+          "bytes": 6859061,
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/6c102945ce0332f97d863e577a78dfb6b8ae765c"
+        }
+      }
+    ],
+    "remote_commit": "5c2861489c6d9dde492bd52fc8a1fa2ecd1dc810",
+    "remote_verified": true,
+    "master_commit": null,
+    "repository_url": "https://github.com/oddlyloopchannelofficial-max/muse-3d-objects",
+    "preview": "Master_Control/Previews/V32-CMA-150120.jpg",
+    "preview_local": "Previews/V32-CMA-150120.jpg",
+    "preview_file": {
+      "path": "Previews/V32-CMA-150120.jpg",
+      "bytes": 6593,
+      "sha256": "c614e013a88b7a9c37cd521aae49f8e1056d7d0cca14bacb14354964d987deb7"
+    },
+    "preview_url": "https://github.com/oddlyloopchannelofficial-max/3d_animation/blob/v21-10k-real-acquisition/10K_3D_Asset_Library/Master_Control/Previews/V32-CMA-150120.jpg",
+    "license": "CC0-1.0",
+    "creator": "Cleveland Museum of Art (3D model provider)",
+    "evidence": "https://openaccess-api.clevelandart.org/api/artworks/150120",
+    "redistribution": "CC0-1.0",
+    "attribution_required": false,
+    "quality_grade": "REVIEW_REQUIRED",
+    "status": "REVIEW_REQUIRED",
+    "selectable": false,
+    "counted_download": true,
+    "dependencies": [],
+    "textures": 3,
+    "muse_compatibility": "LIVE_TEST_PENDING",
+    "tags": [
+      "saint",
+      "sebastian",
+      "germany,",
+      "early",
+      "17th",
+      "century.",
+      "cleveland",
+      "museum",
+      "of",
+      "art",
+      "accession",
+      "1980.41"
+    ],
+    "validation": "Master_Control/QUALITY_TRACKER.json",
+    "visual_review": "Single view screened. Production review pending."
   }
 ]
