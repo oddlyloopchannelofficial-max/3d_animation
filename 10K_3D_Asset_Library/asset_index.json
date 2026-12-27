@@ -144597,5 +144597,41 @@
     "muse_compatibility_status": "PENDING",
     "context": "Greece, Sicily, Selinus. Cleveland Museum of Art accession 1943.451",
     "regional_reference": null
+  },
+  {
+    "asset_id": "V32-CMA-98308",
+    "asset_name": "Tetradrachm: Head of Tanit-Persephone (obverse); Horse (reverse)",
+    "classification": "International",
+    "category": "objects",
+    "batch": 220,
+    "original_source_url": "https://openaccess-api.clevelandart.org/api/artworks/98308",
+    "original_creator": "Cleveland Museum of Art (3D model provider)",
+    "license": "CC0-1.0",
+    "license_evidence": "https://openaccess-api.clevelandart.org/api/artworks/98308",
+    "primary_repository_path": "Assets/International/V32-CMA-98308.glb",
+    "repository": "muse-3d-objects",
+    "revision": "768fb31166fb1a2553e672840a9fc993d6669796",
+    "files": [
+      {
+        "path": "Assets/International/V32-CMA-98308.glb",
+        "bytes": 6990600,
+        "sha256": "659123ad0d49750d061a210b94af9b94a2e71f0bd79c2b1cdc946e76afdadf40",
+        "package": {
+          "path": "Delivery/V25/V32-CMA-98308.glb.gz",
+          "git_blob": "6d0710e71f52bea98bcc0d22aded58b18fe1f52a",
+          "sha256": "978e3522c1b146a67606f3167695c317ebbb9d619415f5a39a5bdc71e27df308",
+          "bytes": 6961880,
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/6d0710e71f52bea98bcc0d22aded58b18fe1f52a"
+        }
+      }
+    ],
+    "sha256": "659123ad0d49750d061a210b94af9b94a2e71f0bd79c2b1cdc946e76afdadf40",
+    "preview_path": "https://github.com/oddlyloopchannelofficial-max/3d_animation/blob/v21-10k-real-acquisition/10K_3D_Asset_Library/Master_Control/Previews/V32-CMA-98308.jpg",
+    "github_verification_status": "PINNED",
+    "validation": "Master_Control/QUALITY_TRACKER.json#V32-CMA-98308",
+    "production_approval_status": "PENDING",
+    "muse_compatibility_status": "PENDING",
+    "context": "Greek, Siculo-Punic, probably minted at Lilybaion (Sicily). Cleveland Museum of Art accession 1917.980",
+    "regional_reference": null
   }
 ]

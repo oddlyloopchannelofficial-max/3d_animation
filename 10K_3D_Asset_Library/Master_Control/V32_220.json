@@ -1,0 +1,40 @@
+{
+  "candidate_review": {
+    "refs": [],
+    "omit": []
+  },
+  "previous_master": "ec9a234e705c39fb76729518fc69cb0daab895a1",
+  "receipts": [
+    {
+      "sha": "768fb31166fb1a2553e672840a9fc993d6669796",
+      "repo": "oddlyloopchannelofficial-max/muse-3d-objects",
+      "entries": [
+        {
+          "path": "Delivery/V25/V32-CMA-98308.glb.gz",
+          "sha": "6d0710e71f52bea98bcc0d22aded58b18fe1f52a",
+          "verified": true,
+          "source": "https://openaccess-api.clevelandart.org/api/artworks/98308",
+          "license": "CC0-1.0",
+          "evidence": "https://openaccess-api.clevelandart.org/api/artworks/98308",
+          "packed_sha256": "978e3522c1b146a67606f3167695c317ebbb9d619415f5a39a5bdc71e27df308",
+          "slug": "98308",
+          "sha256": "659123ad0d49750d061a210b94af9b94a2e71f0bd79c2b1cdc946e76afdadf40",
+          "ref": null,
+          "url": "https://openaccess-api.clevelandart.org/api/artworks/98308",
+          "download": "https://3d.clevelandart.org/1917.980/mobile/1917.980.glb",
+          "name": "Tetradrachm: Head of Tanit-Persephone (obverse); Horse (reverse)",
+          "geometry": "77ab2b2936f803ff10cec341e328dcdade0160a253f105e010f206e0fbf201a5",
+          "scene": "Greek, Siculo-Punic, probably minted at Lilybaion (Sicily)",
+          "accession": "1917.980",
+          "published_sha256": "659123ad0d49750d061a210b94af9b94a2e71f0bd79c2b1cdc946e76afdadf40",
+          "artists": [],
+          "rights": "CC0"
+        }
+      ]
+    }
+  ],
+  "original_bytes": 6990600,
+  "packed_bytes": 6961880,
+  "excluded": {},
+  "verification": "Remote Git checkout, blob ID, gzip CRC and catalog byte count and original SHA256, normalized vertices compared against available fingerprints. Blender mesh and image checks. Single view screened."
+}
