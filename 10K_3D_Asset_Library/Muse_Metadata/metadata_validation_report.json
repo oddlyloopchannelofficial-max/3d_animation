@@ -1,15 +1,15 @@
 {
-  "checkpoint": "0c8dd657147a806c659243db374c32550fbdc317",
-  "assets": 3212,
-  "canonical_rows": 3212,
+  "checkpoint": "bb882f3261db4a53804d7f6c94d28aefca15497f",
+  "assets": 3216,
+  "canonical_rows": 3216,
   "no_duplicate_ids": true,
   "no_orphan_metadata": true,
   "category_match": true,
   "original_sha256_preserved": true,
   "license_fields_preserved": true,
   "jsonl_csv_parse_pass": true,
-  "search_coverage": 3212,
-  "retrieval_reference_coverage": 3212,
+  "search_coverage": 3216,
+  "retrieval_reference_coverage": 3216,
   "fresh_remote_retrieval_samples": [
     {
       "id": "V38-KENNEY-HOLIDAY-KIT-REINDEER",
@@ -123,9 +123,9 @@
       "errors": []
     }
   ],
-  "existing_quality_measurement_coverage": 3212,
-  "fresh_original_parse_coverage": 1654,
-  "license_registry_consistent": 3212,
+  "existing_quality_measurement_coverage": 3216,
+  "fresh_original_parse_coverage": 1658,
+  "license_registry_consistent": 3216,
   "full_technical_validation": "PENDING",
   "connected_muse_runtime": "NOT_TESTED",
   "noncounted_reference_records": 7,
@@ -140,17 +140,17 @@
     "environments": 337,
     "clothing": 82,
     "materials": 7,
-    "historical humans": 28
+    "historical humans": 32
   },
-  "schema_validation_pass": 3212,
+  "schema_validation_pass": 3216,
   "json_schema_validation": {
     "status": "PASS",
-    "validated_records_this_batch": 15
+    "validated_records_this_batch": 4
   },
-  "previous_canonical_records_preserved_exactly": 3197,
-  "new_canonical_records": 15,
-  "new_pinned_remote_originals_verified": 15,
-  "texture_placements_verified": 15,
+  "previous_canonical_records_preserved_exactly": 3212,
+  "new_canonical_records": 4,
+  "new_pinned_remote_originals_verified": 4,
+  "texture_placements_verified": 4,
   "vehicle_subtype_distribution": {
     "Trains railway": 18,
     "Motorcycles scooters bicycles": 23,
@@ -165,8 +165,500 @@
   "vehicle_details_extension": "Optional additional field allowed by existing V42 schema; untested fields explicitly pending.",
   "prior_search_tests": null,
   "previous_remote_retrieval_samples_reused": true,
-  "prior_remote_retrieval_samples_note": "Historical evidence preserved; 15 original GLTF packages retrieved byte-for-byte.",
+  "prior_remote_retrieval_samples_note": "Historical evidence preserved; 4 original GLBs retrieved byte-for-byte.",
   "new_originals_remote_checks": [
+    {
+      "id": "V59-KAYKIT-ADVENTURE-BARBARIAN",
+      "path": "Assets/International/V59-241/V59-KAYKIT-ADVENTURE-BARBARIAN/Barbarian.glb",
+      "original_sha256": "cefc311a0e10c7858b6141f5ada7e33268727564fb8ac1347aab97d000669cc6",
+      "files": [
+        {
+          "path": "Assets/International/V59-241/V59-KAYKIT-ADVENTURE-BARBARIAN/Barbarian.glb",
+          "sha256": "cefc311a0e10c7858b6141f5ada7e33268727564fb8ac1347aab97d000669cc6",
+          "bytes": 3613268,
+          "git_blob": "66d312ab6dc02b35fb648e7585bfdddb4e02eeef",
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-historical-humans/git/blobs/66d312ab6dc02b35fb648e7585bfdddb4e02eeef"
+        }
+      ],
+      "geometry": "8bbfab2dd2878326d223de219d670af69d741b43e9db22cd68888a8ba8939353",
+      "remote_original_files_verified": 1,
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "V59-KAYKIT-ADVENTURE-KNIGHT",
+      "path": "Assets/International/V59-241/V59-KAYKIT-ADVENTURE-KNIGHT/Knight.glb",
+      "original_sha256": "60428e3abc09ba83e595d256e3af8c5c976b46cdae599f0802fc82b4a3445168",
+      "files": [
+        {
+          "path": "Assets/International/V59-241/V59-KAYKIT-ADVENTURE-KNIGHT/Knight.glb",
+          "sha256": "60428e3abc09ba83e595d256e3af8c5c976b46cdae599f0802fc82b4a3445168",
+          "bytes": 3659532,
+          "git_blob": "717b56ca2b5ff5392679774725201ba03a3eefab",
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-historical-humans/git/blobs/717b56ca2b5ff5392679774725201ba03a3eefab"
+        }
+      ],
+      "geometry": "009927bffd59c78b5384080f348111b90390a7c8d54d533e5d8776ec5af5df03",
+      "remote_original_files_verified": 1,
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "V59-KAYKIT-ADVENTURE-MAGE",
+      "path": "Assets/International/V59-241/V59-KAYKIT-ADVENTURE-MAGE/Mage.glb",
+      "original_sha256": "cf898585da33fab50c724d31605fb931eb2912e6d2280092141e98ca81ad507d",
+      "files": [
+        {
+          "path": "Assets/International/V59-241/V59-KAYKIT-ADVENTURE-MAGE/Mage.glb",
+          "sha256": "cf898585da33fab50c724d31605fb931eb2912e6d2280092141e98ca81ad507d",
+          "bytes": 3589240,
+          "git_blob": "c89f19f6e707f6e07e4632a08876bd6d0172b082",
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-historical-humans/git/blobs/c89f19f6e707f6e07e4632a08876bd6d0172b082"
+        }
+      ],
+      "geometry": "2d596b847afd3ee6269cc430b19c2e609e4ad2c41d5f2577cc0659b55b51663d",
+      "remote_original_files_verified": 1,
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "V59-KAYKIT-ADVENTURE-ROGUE",
+      "path": "Assets/International/V59-241/V59-KAYKIT-ADVENTURE-ROGUE/Rogue.glb",
+      "original_sha256": "e825437cd4d2ee9c1960b517a74a69101e33eb409ae7fa8cedc7134a998fbb7d",
+      "files": [
+        {
+          "path": "Assets/International/V59-241/V59-KAYKIT-ADVENTURE-ROGUE/Rogue.glb",
+          "sha256": "e825437cd4d2ee9c1960b517a74a69101e33eb409ae7fa8cedc7134a998fbb7d",
+          "bytes": 3616284,
+          "git_blob": "c8827661105eef7b2bfbef3bc676d41a47625733",
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-historical-humans/git/blobs/c8827661105eef7b2bfbef3bc676d41a47625733"
+        }
+      ],
+      "geometry": "c8652a24bf7223eb0b85f74cd1870fe8e9e16f5b5f86ecedc79262ab5ba823dd",
+      "remote_original_files_verified": 1,
+      "license": "CC0-1.0"
+    }
+  ],
+  "vehicle_search_tests": [
+    {
+      "query": "Indian passenger train",
+      "results": [
+        {
+          "id": "V20-MINT-INDIAN-PASSENGER-TRAIN",
+          "title": "Indian Passenger Train",
+          "description": "A short train on dark track made of a red and white electric locomotive with a cream stripe and a gold pantograph on the roof, followed by two blue and white passenger coaches.",
+          "classification": "Indian"
+        },
+        {
+          "id": "V31-MINT-DOUBLE-DECKER-PASSENGER-TRAIN-CAR",
+          "title": "Double Decker Passenger Train Car",
+          "description": "Double Decker Passenger Train Car; vehicles machinery asset identified by source title. Visual characteristics not independently inspected.",
+          "classification": "International"
+        },
+        {
+          "id": "V38-KENNEY-SPACE-KIT-MONORAIL_TRAINPASSENGER",
+          "title": "Monorail train Passenger",
+          "description": "Monorail train Passenger; vehicles machinery asset identified by source title. Visual characteristics not independently inspected.",
+          "classification": "International"
+        }
+      ],
+      "status": "PARTIAL",
+      "note": "Matching vehicle type; Indian provenance provisional or modern era not independently supported."
+    },
+    {
+      "query": "Steam locomotive",
+      "results": [
+        {
+          "id": "V24-MINT-BLACK-STEAM-LOCOMOTIVE",
+          "title": "Black Steam Locomotive",
+          "description": "Built in an old American style, this black steam locomotive has a tall flared smokestack, brass domes and bell, a front headlamp, and a slatted cowcatcher.",
+          "classification": "International"
+        },
+        {
+          "id": "V24-MINT-NARROW-GAUGE-STEAM-LOCOMOTIVE",
+          "title": "Narrow Gauge Steam Locomotive",
+          "description": "Compact steam locomotive with a bright green boiler and cab trimmed in thin gold lines, a black smokebox, a flared black funnel and two brass domes.",
+          "classification": "Indian"
+        },
+        {
+          "id": "V29-MINT-STEAM-LOCOMOTIVE-COAL-TENDER",
+          "title": "Steam Locomotive Coal Tender",
+          "description": "Steam Locomotive Coal Tender; vehicles machinery asset identified by source title. Visual characteristics not independently inspected.",
+          "classification": "International"
+        }
+      ],
+      "status": "PASS_SOURCE_TITLE_OR_DESCRIPTION",
+      "note": "Returned a source-supported matching vehicle type; not a production or runtime test."
+    },
+    {
+      "query": "Modern metro train",
+      "results": [
+        {
+          "id": "V31-MINT-BLUE-METRO-TRAIN-CAR",
+          "title": "Blue Metro Train Car",
+          "description": "Blue Metro Train Car; vehicles machinery asset identified by source title. Visual characteristics not independently inspected.",
+          "classification": "International"
+        },
+        {
+          "id": "V38-KENNEY-TRAIN-KIT-TRAIN-TRAM-MODERN",
+          "title": "Train tram modern",
+          "description": "Train tram modern; vehicles machinery asset identified by source title. Visual characteristics not independently inspected.",
+          "classification": "International"
+        },
+        {
+          "id": "V44-3DASSETS-13669",
+          "title": "Tram train unit",
+          "description": "A dual mode tram train that works both street tramways and heavy rail: two lofted sections on three bogies joined by concertina bellows, a 0.66 m floor line, wrap-around screens at both cab ends, four double doors a side, automatic couplers at modern coupler height, a single arm pantograph and collector shoegear on the leading bogie. Wheel flanges rest on y=0 so the rail plane sits at y=0.03; place the vehicle at y=0.57 over a track module to stand it on the railhead. Automatic coupler ports sit at each end at y=1.07. Bounding size 3.06 x 5.71 x 19.86 m (X x Y x Z). Metre units, +Y up, +Z forward, resting at y=0. Named pivot nodes: door-r1-a, door-r1-b, door-r2-a, door-r2-b, door-r3-a, door-r3-b, door-r4-a, door-r4-b, door-l1-a, door-l1-b and 21 more. Rigid node-transform clips: open, close and wheel-roll. No skinning. No collision or navigation data.",
+          "classification": "International"
+        }
+      ],
+      "status": "PARTIAL",
+      "note": "Matching vehicle type; Indian provenance provisional or modern era not independently supported."
+    },
+    {
+      "query": "Red sports car",
+      "results": [
+        {
+          "id": "V44-3DASSETS-32495",
+          "title": "Mid engine sports car",
+          "description": "A mid engine two seat sports car: low nose, cab forward glasshouse, wide rear track and a slatted engine deck. Dimensions 2.14 x 1.33 x 4.62 m (X x Y x Z). Origin centred on the footprint with the tyres resting at ground level; metre units, +Y up, +Z forward, wheel axles along X. Named pivots: steering at (0.4, 0.64, 0.06); door-front-right at (1.02, 0.52, 0.43); door-front-left at (-1.02, 0.52, 0.43); bonnet at (0, 0.79, 0.48); boot at (0, 0.79, -0.76); wheel-front-right at (0.83, 0.38, 1.33); wheel-front-left at (-0.83, 0.38, 1.33); wheel-rear-right at (0.83, 0.38, -1.33); wheel-rear-left at (-0.83, 0.38, -1.33). Wiper arms, suspension travel and any convertible roof mechanism are static: none is reachable with a single rigid node transform. Rigid node-transform clips door-open, door-close, bonnet-open, bonnet-close, boot-open, boot-close, steer, wheel-roll drive named nodes on their own pivots. No skinning and no skeleton. Original generic design: no manufacturer, model, badge, grille signature or wheel design is referenced and every number plate is blank. Realistic road palette of silver, deep blue, signal red, fleet white and graphite paint over dark rubber and plastic trim, tinted glazing, bright alloy, structural steel, grey cabin cloth and poured concrete, with emissive white, red, amber, blue and green lamp surfaces. Free 3D model for Unity, Godot, Unreal, three.js and Blender. No collision or navigation data.",
+          "classification": "International"
+        },
+        {
+          "id": "V44-CIDADE-CARRO",
+          "title": "Red hatchback car",
+          "description": "Red hatchback car — low-poly city kit model, creator-documented.",
+          "classification": "International"
+        },
+        {
+          "id": "V21-MINT-INDIAN-POLICE-CAR",
+          "title": "Indian Police Car",
+          "description": "White SUV police car with a front bull bar, a roof light bar with blue and red sections, dark tinted windows, black wheels and a blue and red stripe along the side.",
+          "classification": "Indian"
+        }
+      ],
+      "status": "FAIL",
+      "note": "Ranked results lack evidence for the combined requested attributes."
+    },
+    {
+      "query": "Electric city bus",
+      "results": [
+        {
+          "id": "V24-MINT-ELECTRIC-CITY-BUS",
+          "title": "Electric City Bus",
+          "description": "Long and smooth-roofed, this electric city bus wears a white body over a bright green lower skirt, with a dark window band running its full length.",
+          "classification": "Indian"
+        },
+        {
+          "id": "V24-MINT-ARTICULATED-CITY-BUS",
+          "title": "Articulated City Bus",
+          "description": "An articulated city bus in white with bright green stripes along the sides and lower body, joined in the middle by a dark gray flexible section.",
+          "classification": "International"
+        },
+        {
+          "id": "V38-KENNEY-TRAIN-KIT-TRAIN-ELECTRIC-CITY-A",
+          "title": "Train electric city a",
+          "description": "Train electric city a; vehicles machinery asset identified by source title. Visual characteristics not independently inspected.",
+          "classification": "International"
+        }
+      ],
+      "status": "PASS_SOURCE_TITLE_OR_DESCRIPTION",
+      "note": "Returned a source-supported matching vehicle type; not a production or runtime test."
+    },
+    {
+      "query": "Auto-rickshaw",
+      "results": [
+        {
+          "id": "V20-MINT-INDIAN-AUTO-RICKSHAW",
+          "title": "Indian Auto Rickshaw",
+          "description": "A three-wheeled auto rickshaw with a glossy black body, a single front wheel with a round chrome headlight, and a curved yellow canopy held up by thin metal posts.",
+          "classification": "Indian"
+        },
+        {
+          "id": "V21-MINT-CARGO-AUTO-RICKSHAW",
+          "title": "Cargo Auto Rickshaw",
+          "description": "A three-wheeled cargo auto rickshaw with a rounded light blue cabin, a large front windshield, a round headlight and a single front wheel.",
+          "classification": "Indian"
+        },
+        {
+          "id": "V21-MINT-CARTOON-AUTO-RICKSHAW",
+          "title": "Cartoon Auto Rickshaw",
+          "description": "A cartoon auto rickshaw with three wheels, painted in yellow and green horizontal bands under a black rounded roof.",
+          "classification": "Indian"
+        }
+      ],
+      "status": "PASS_SOURCE_TITLE_OR_DESCRIPTION",
+      "note": "Returned a source-supported matching vehicle type; not a production or runtime test."
+    },
+    {
+      "query": "Agricultural tractor",
+      "results": [
+        {
+          "id": "V44-3DASSETS-16840",
+          "title": "Mid size row crop tractor",
+          "description": "A four-wheel-drive row-crop tractor of about 150 horsepower with a lofted bonnet, glazed four-post cab, agricultural lug tyres, rear fenders, exhaust and intake stacks, and a full rear three-point linkage with power take-off and drawbar. Measures 2.46 by 2.89 by 4.93 m (X by Y by Z), metre units, +Y up, +Z forward, resting on y=0. Named nodes with their own pivots: cab-door-left, cab-door-right, wheel-rear-right, wheel-rear-left, wheel-front-right, wheel-front-left. The rear hitch port marks the drawbar pin at 0.55 m. Rigid node-transform clips: open, close and wheel-roll. No skinning. No collision or navigation data.",
+          "classification": "International"
+        },
+        {
+          "id": "V44-3DASSETS-16839",
+          "title": "Twin track rubber tracked tractor",
+          "description": "A tracked tractor running on two rubber belts over a drive sprocket, front idler and three mid rollers, with a lofted bonnet, glazed cab and rear three-point linkage. Measures 2.62 by 3.05 by 5.39 m (X by Y by Z), metre units, +Y up, +Z forward, resting on y=0. Named nodes with their own pivots: track-left, track-right, cab-door-left, cab-door-right. Rigid node-transform clips: open and close. No skinning. No collision or navigation data.",
+          "classification": "International"
+        },
+        {
+          "id": "V44-3DASSETS-16844",
+          "title": "Compact utility tractor",
+          "description": "A small open-station utility tractor with a folding roll bar, exposed operator platform, seat and steering wheel, narrow lug tyres and a compact three-point linkage. Measures 1.80 by 1.98 by 3.81 m (X by Y by Z), metre units, +Y up, +Z forward, resting on y=0. Named nodes with their own pivots: steering-wheel, wheel-rear-right, wheel-rear-left, wheel-front-right, wheel-front-left. Rigid node-transform clips: steer and wheel-roll. No skinning. No collision or navigation data.",
+          "classification": "International"
+        }
+      ],
+      "status": "PASS_SOURCE_TITLE_OR_DESCRIPTION",
+      "note": "Returned a source-supported matching vehicle type; not a production or runtime test."
+    },
+    {
+      "query": "Construction excavator",
+      "results": [
+        {
+          "id": "V44-3DASSETS-35686",
+          "title": "Tracked excavator with digging bucket",
+          "description": "Twenty two tonne tracked excavator 9 m long: a yellow house with a glazed cab, a counterweight and a ribbed engine deck on a slew ring, a boom and dipper that raise on the foot pin and a toothed digging bucket parented to them, so the two travel together. Free 3D model for demolition, site clearance and construction game scenes in Unity, Godot, Unreal, three.js and Blender. Overall 2.76 by 4.11 by 8.29 m (X by Y by Z). Metre units, +Y up, the working face toward +Z, resting on y=0 with the origin on the footprint. The bucket hangs off the boom as a parented node, so raising the boom carries the bucket with it. Rigid node-transform clips: boom-open, boom-close, bucket-open and bucket-close. No skinning. The track belts, sprockets, idlers and rollers are modelled solid and never drive, and the boom, dipper and bucket rams are solid stubs that never extend; the dipper is part of the boom node, because a second free joint is not reachable with one rigid transform per node. No plant manufacturer name, badge or model number appears anywhere. No plant manufacturer, demolition contractor or equipment brand name, badge or artwork anywhere: every livery is invented and every sign face and plate is blank.",
+          "classification": "International"
+        },
+        {
+          "id": "V31-MINT-MINI-EXCAVATOR",
+          "title": "Mini Excavator",
+          "description": "Mini Excavator; vehicles machinery asset identified by source title. Visual characteristics not independently inspected.",
+          "classification": "International"
+        },
+        {
+          "id": "V44-3DASSETS-35688",
+          "title": "High reach demolition excavator",
+          "description": "High reach demolition machine 14 m tall on a widened tracked base: a yellow house with a tilting guarded cab and screens, a three piece boom standing up to the top of a building and a pulveriser jaw head parented to it, the machine that takes a structure down floor by floor. Free 3D model for demolition, site clearance and construction game scenes in Unity, Godot, Unreal, three.js and Blender. Overall 4.20 by 13.60 by 7.84 m (X by Y by Z). Metre units, +Y up, the working face toward +Z, resting on y=0 with the origin on the footprint. The pulveriser head hangs off the boom as a parented node, so raising the boom carries the head with it. Rigid node-transform clips: open and close. No skinning. The jaws never close and the cab never tilts: both are separate hydraulic circuits and neither is reachable with one rigid node transform on this node. The track belts, the outrigger pads, the rams and the guarding are modelled solid. No plant manufacturer name, badge or model number appears anywhere. No plant manufacturer, demolition contractor or equipment brand name, badge or artwork anywhere: every livery is invented and every sign face and plate is blank.",
+          "classification": "International"
+        }
+      ],
+      "status": "PASS_SOURCE_TITLE_OR_DESCRIPTION",
+      "note": "Returned a source-supported matching vehicle type; not a production or runtime test."
+    },
+    {
+      "query": "Cargo truck",
+      "results": [
+        {
+          "id": "V21-MINT-INDIAN-DECORATED-TRUCK",
+          "title": "Indian Decorated Truck",
+          "description": "A realistic cargo truck in a hand-painted style, with a red and blue cab, carved wooden ornament above the windshield, and a tall orange wooden cargo bed with plank panels.",
+          "classification": "Indian"
+        },
+        {
+          "id": "V21-MINT-CARGO-AUTO-RICKSHAW",
+          "title": "Cargo Auto Rickshaw",
+          "description": "A three-wheeled cargo auto rickshaw with a rounded light blue cabin, a large front windshield, a round headlight and a single front wheel.",
+          "classification": "Indian"
+        },
+        {
+          "id": "V26-MINT-WATER-TANKER-TRUCK",
+          "title": "Water Tanker Truck",
+          "description": "Water Tanker Truck; vehicles machinery asset identified by source title. Visual characteristics not independently inspected.",
+          "classification": "International"
+        }
+      ],
+      "status": "PASS_SOURCE_TITLE_OR_DESCRIPTION",
+      "note": "Returned a source-supported matching vehicle type; not a production or runtime test."
+    },
+    {
+      "query": "Fishing boat",
+      "results": [
+        {
+          "id": "V38-KENNEY-WATERCRAFT-KIT-BOAT-FISHING-SMALL",
+          "title": "Boat fishing small",
+          "description": "Boat fishing small; vehicles machinery asset identified by source title. Visual characteristics not independently inspected.",
+          "classification": "International"
+        },
+        {
+          "id": "V24-MINT-OUTBOARD-BOAT-MOTOR",
+          "title": "Outboard Boat Motor",
+          "description": "A small outboard boat motor in dark gray, with a boxy engine cowling on top, a tiller handle at the side and clamp screws for mounting to a transom.",
+          "classification": "Indian"
+        },
+        {
+          "id": "V24-MINT-WATER-TAXI-BOAT",
+          "title": "Water Taxi Boat",
+          "description": "A compact motor boat with a bright yellow hull, white gunwale and a boxy yellow wheelhouse with large framed windows and a white roof with rails.",
+          "classification": "Indian"
+        }
+      ],
+      "status": "PASS_SOURCE_TITLE_OR_DESCRIPTION",
+      "note": "Returned a source-supported matching vehicle type; not a production or runtime test."
+    },
+    {
+      "query": "Passenger aircraft",
+      "results": [
+        {
+          "id": "V44-ZUUJIS-AIRCRAFT-CONCORDE",
+          "title": "Concorde passenger aircraft",
+          "description": "Concorde passenger aircraft — creator-published original GLB.",
+          "classification": "International"
+        },
+        {
+          "id": "V44-3DASSETS-18699",
+          "title": "Twin prop commuter",
+          "description": "Twin-engine passenger aircraft with low wings, two nacelles, cabin windows and three-blade propellers. Dimensions 12.20 x 3.60 x 9.30 m (width, height, length). Metres, +Y up, nose toward +Z, footprint centred, lowest geometry at y=0. Mechanical pivot nodes: propeller--2.05/rubber, propeller--2.05/metal, propeller-2.05/rubber, propeller-2.05/metal, landing-main--1/rubber, landing-main--1/metal, landing-main-1/rubber, landing-main-1/metal, landing-nose/rubber, landing-nose/metal. Static geometry; no animation clips, skeletal rig, collision, navigation or simulation data. Interiors are limited to exposed seats and deck equipment. Other doors and control surfaces are fixed. Boats use keel/skirt baseline, not a waterline. Original generic design.",
+          "classification": "International"
+        },
+        {
+          "id": "V44-3DASSETS-18702",
+          "title": "Regional jet airliner",
+          "description": "Regional passenger jet with underwing turbofans, long window rows, winglets, door outlines and landing gear. Dimensions 22.87 x 6.60 x 26.73 m (width, height, length). Metres, +Y up, nose toward +Z, footprint centred, lowest geometry at y=0. Mechanical pivot nodes: landing-main--1/rubber, landing-main--1/metal, landing-main-1/rubber, landing-main-1/metal, landing-nose/rubber, landing-nose/metal. Static geometry; no animation clips, skeletal rig, collision, navigation or simulation data. Interiors are limited to exposed seats and deck equipment. Other doors and control surfaces are fixed. Boats use keel/skirt baseline, not a waterline. Original generic design.",
+          "classification": "International"
+        }
+      ],
+      "status": "PASS_SOURCE_TITLE_OR_DESCRIPTION",
+      "note": "Returned a source-supported matching vehicle type; not a production or runtime test."
+    },
+    {
+      "query": "Rescue helicopter",
+      "results": [
+        {
+          "id": "V31-MINT-COASTAL-RESCUE-BOAT",
+          "title": "Coastal Rescue Boat",
+          "description": "Coastal Rescue Boat; vehicles machinery asset identified by source title. Visual characteristics not independently inspected.",
+          "classification": "International"
+        },
+        {
+          "id": "V44-3DASSETS-18712",
+          "title": "Utility helicopter",
+          "description": "Sculpted helicopter cabin with curved glazing, exhausts, rotor mast links, skids and separate main and tail rotors. Dimensions 8.50 x 3.11 x 9.56 m (width, height, length). Metres, +Y up, nose toward +Z, footprint centred, lowest geometry at y=0. Mechanical pivot nodes: main-rotor/rubber, main-rotor/metal, tail-rotor/rubber, tail-rotor/metal. Static geometry; no animation clips, skeletal rig, collision, navigation or simulation data. Interiors are limited to exposed seats and deck equipment. Other doors and control surfaces are fixed. Boats use keel/skirt baseline, not a waterline. Original generic design.",
+          "classification": "International"
+        },
+        {
+          "id": "V44-3DASSETS-18711",
+          "title": "Tandem cargo helicopter",
+          "description": "Long cargo fuselage with two elevated rotor pylons, side sponsons and four landing wheels. Dimensions 6.71 x 4.00 x 13.99 m (width, height, length). Metres, +Y up, nose toward +Z, footprint centred, lowest geometry at y=0. Mechanical pivot nodes: landing--1--2.9/rubber, landing--1--2.9/metal, landing--1-2.6/rubber, landing--1-2.6/metal, landing-1--2.9/rubber, landing-1--2.9/metal, landing-1-2.6/rubber, landing-1-2.6/metal, rotor--3.5/rubber, rotor--3.5/metal, rotor-2.8/rubber, rotor-2.8/metal. Static geometry; no animation clips, skeletal rig, collision, navigation or simulation data. Interiors are limited to exposed seats and deck equipment. Other doors and control surfaces are fixed. Boats use keel/skirt baseline, not a waterline. Original generic design.",
+          "classification": "International"
+        }
+      ],
+      "status": "FAIL",
+      "note": "Ranked results lack evidence for the combined requested attributes."
+    },
+    {
+      "query": "Ambulance",
+      "results": [
+        {
+          "id": "V38-KENNEY-CAR-KIT-AMBULANCE",
+          "title": "Ambulance",
+          "description": "Ambulance; vehicles machinery asset identified by source title. Visual characteristics not independently inspected.",
+          "classification": "International"
+        },
+        {
+          "id": "V44-3DASSETS-24905",
+          "title": "Ambulance",
+          "description": "Ambulance from the vehicles chapter. Solid cubic construction in metres, +Y up and +Z front. Dimensions 2.52 × 2.80 × 5.85 m. Cubic wheels turn on their own axles with a rigid wheel-roll clip; no skinning, collision or navigation data.",
+          "classification": "International"
+        },
+        {
+          "id": "V44-CIDADE-AMBULANCIA",
+          "title": "Ambulance",
+          "description": "Ambulance — low-poly city kit model, creator-documented.",
+          "classification": "International"
+        }
+      ],
+      "status": "PASS_SOURCE_TITLE_OR_DESCRIPTION",
+      "note": "Returned a source-supported matching vehicle type; not a production or runtime test."
+    },
+    {
+      "query": "Fire engine",
+      "results": [
+        {
+          "id": "V44-3DASSETS-24904",
+          "title": "Fire Engine",
+          "description": "Fire Engine from the vehicles chapter. Solid cubic construction in metres, +Y up and +Z front. Dimensions 2.82 × 3.20 × 7.35 m. Cubic wheels turn on their own axles with a rigid wheel-roll clip; no skinning, collision or navigation data.",
+          "classification": "International"
+        },
+        {
+          "id": "V31-MINT-AERIAL-LADDER-FIRE-TRUCK",
+          "title": "Aerial Ladder Fire Truck",
+          "description": "Aerial Ladder Fire Truck; vehicles machinery asset identified by source title. Visual characteristics not independently inspected.",
+          "classification": "International"
+        },
+        {
+          "id": "V44-3DASSETS-32495",
+          "title": "Mid engine sports car",
+          "description": "A mid engine two seat sports car: low nose, cab forward glasshouse, wide rear track and a slatted engine deck. Dimensions 2.14 x 1.33 x 4.62 m (X x Y x Z). Origin centred on the footprint with the tyres resting at ground level; metre units, +Y up, +Z forward, wheel axles along X. Named pivots: steering at (0.4, 0.64, 0.06); door-front-right at (1.02, 0.52, 0.43); door-front-left at (-1.02, 0.52, 0.43); bonnet at (0, 0.79, 0.48); boot at (0, 0.79, -0.76); wheel-front-right at (0.83, 0.38, 1.33); wheel-front-left at (-0.83, 0.38, 1.33); wheel-rear-right at (0.83, 0.38, -1.33); wheel-rear-left at (-0.83, 0.38, -1.33). Wiper arms, suspension travel and any convertible roof mechanism are static: none is reachable with a single rigid node transform. Rigid node-transform clips door-open, door-close, bonnet-open, bonnet-close, boot-open, boot-close, steer, wheel-roll drive named nodes on their own pivots. No skinning and no skeleton. Original generic design: no manufacturer, model, badge, grille signature or wheel design is referenced and every number plate is blank. Realistic road palette of silver, deep blue, signal red, fleet white and graphite paint over dark rubber and plastic trim, tinted glazing, bright alloy, structural steel, grey cabin cloth and poured concrete, with emissive white, red, amber, blue and green lamp surfaces. Free 3D model for Unity, Godot, Unreal, three.js and Blender. No collision or navigation data.",
+          "classification": "International"
+        }
+      ],
+      "status": "PASS_SOURCE_TITLE_OR_DESCRIPTION",
+      "note": "Returned a source-supported matching vehicle type; not a production or runtime test."
+    },
+    {
+      "query": "Vintage motorcycle",
+      "results": [
+        {
+          "id": "V44-3DASSETS-18683",
+          "title": "Road motorcycle",
+          "description": "Exposed-frame motorcycle with finned engine, fork, swingarm, exhaust, curved mudguards and handlebar pivot. Dimensions 0.83 x 1.33 x 2.25 m (width, height, length). Metres, +Y up, nose toward +Z, footprint centred, lowest geometry at y=0. Mechanical pivot nodes: wheel-rear/rubber, wheel-rear/metal, wheel-rear/accent, wheel-front/rubber, wheel-front/metal, wheel-front/accent, handlebars, headlight/metal. Static geometry; no animation clips, skeletal rig, collision, navigation or simulation data. Interiors are limited to exposed seats and deck equipment. Other doors and control surfaces are fixed. Boats use keel/skirt baseline, not a waterline. Original generic design.",
+          "classification": "International"
+        },
+        {
+          "id": "V24-MINT-VINTAGE-PASSENGER-RAILCAR",
+          "title": "Vintage Passenger Railcar",
+          "description": "Old-fashioned passenger railcar with dark green wooden sides, thin gold trim lines and a curved roof dotted with small vents.",
+          "classification": "Indian"
+        },
+        {
+          "id": "V24-MINT-VINTAGE-STEAM-TUGBOAT",
+          "title": "Vintage Steam Tugboat",
+          "description": "This compact steam tugboat has a rounded black hull with a white rim, a two-level wooden cabin with portholes and dark windows, and a tall red funnel with a black top.",
+          "classification": "International"
+        }
+      ],
+      "status": "FAIL",
+      "note": "Ranked results lack evidence for the combined requested attributes."
+    }
+  ],
+  "vehicle_search_summary": {
+    "PASS": 10,
+    "PARTIAL": 2,
+    "FAIL": 3
+  },
+  "license_record_coverage": 3216,
+  "license_record_coverage_percent": 100,
+  "commercial_clearance_count": 314,
+  "source_grants_matched": 3066,
+  "license_audit_pending": 2902,
+  "remaining_source_grants": 150,
+  "dependency_checks_verified": 1652,
+  "source_checkpoint": "bb882f3261db4a53804d7f6c94d28aefca15497f",
+  "new_verified_assets": 4,
+  "category_commit": "e2ed6131acaaba531079ad02b58731156612e27e",
+  "category_head": "e2ed6131acaaba531079ad02b58731156612e27e",
+  "supplemental_source_matches_reconciled": 32,
+  "prior_canonical_records_preserved_with_evidence_updates": 32,
+  "existing_verified_assets": 3216,
+  "metadata_records": 3216,
+  "enriched_metadata_records": 3216,
+  "metadata_record_coverage_percent": 100,
+  "records_with_unknown_pending_fields": 3216,
+  "prior_measurement_coverage": 3216,
+  "license_registry_consistency_coverage": 3216,
+  "search_index_coverage": 3216,
+  "retrieval_index_coverage": 3216,
+  "category_coverage": {
+    "vehicles machinery": 728,
+    "objects": 1196,
+    "animals": 127,
+    "birds aquatic": 136,
+    "architecture": 488,
+    "modern humans": 83,
+    "environments": 337,
+    "clothing": 82,
+    "materials": 7,
+    "historical humans": 32
+  },
+  "completed_metadata_batches": 34,
+  "reconciled_existing_registrations": 148,
+  "new_original_byte_readbacks": 4,
+  "new_remote_tree_matches": 4,
+  "previous_metadata_commit": "bb882f3261db4a53804d7f6c94d28aefca15497f",
+  "additional_expenditure_INR": 0,
+  "historical_prior_new_originals_remote_checks": [
     {
       "id": "V58-KAYKIT-MEDIEVAL-HEX-BUILDING-ARCHERYRANGE-BLUE",
       "path": "Assets/International/V58-240/V58-KAYKIT-MEDIEVAL-HEX-BUILDING-ARCHERYRANGE-BLUE/building_archeryrange_blue.gltf",
@@ -633,668 +1125,6 @@
       "license": "CC0-1.0"
     }
   ],
-  "vehicle_search_tests": [
-    {
-      "query": "Indian passenger train",
-      "results": [
-        {
-          "id": "V20-MINT-INDIAN-PASSENGER-TRAIN",
-          "title": "Indian Passenger Train",
-          "description": "A short train on dark track made of a red and white electric locomotive with a cream stripe and a gold pantograph on the roof, followed by two blue and white passenger coaches.",
-          "classification": "Indian"
-        },
-        {
-          "id": "V31-MINT-DOUBLE-DECKER-PASSENGER-TRAIN-CAR",
-          "title": "Double Decker Passenger Train Car",
-          "description": "Double Decker Passenger Train Car; vehicles machinery asset identified by source title. Visual characteristics not independently inspected.",
-          "classification": "International"
-        },
-        {
-          "id": "V38-KENNEY-SPACE-KIT-MONORAIL_TRAINPASSENGER",
-          "title": "Monorail train Passenger",
-          "description": "Monorail train Passenger; vehicles machinery asset identified by source title. Visual characteristics not independently inspected.",
-          "classification": "International"
-        }
-      ],
-      "status": "PARTIAL",
-      "note": "Matching vehicle type; Indian provenance provisional or modern era not independently supported."
-    },
-    {
-      "query": "Steam locomotive",
-      "results": [
-        {
-          "id": "V24-MINT-BLACK-STEAM-LOCOMOTIVE",
-          "title": "Black Steam Locomotive",
-          "description": "Built in an old American style, this black steam locomotive has a tall flared smokestack, brass domes and bell, a front headlamp, and a slatted cowcatcher.",
-          "classification": "International"
-        },
-        {
-          "id": "V24-MINT-NARROW-GAUGE-STEAM-LOCOMOTIVE",
-          "title": "Narrow Gauge Steam Locomotive",
-          "description": "Compact steam locomotive with a bright green boiler and cab trimmed in thin gold lines, a black smokebox, a flared black funnel and two brass domes.",
-          "classification": "Indian"
-        },
-        {
-          "id": "V29-MINT-STEAM-LOCOMOTIVE-COAL-TENDER",
-          "title": "Steam Locomotive Coal Tender",
-          "description": "Steam Locomotive Coal Tender; vehicles machinery asset identified by source title. Visual characteristics not independently inspected.",
-          "classification": "International"
-        }
-      ],
-      "status": "PASS_SOURCE_TITLE_OR_DESCRIPTION",
-      "note": "Returned a source-supported matching vehicle type; not a production or runtime test."
-    },
-    {
-      "query": "Modern metro train",
-      "results": [
-        {
-          "id": "V31-MINT-BLUE-METRO-TRAIN-CAR",
-          "title": "Blue Metro Train Car",
-          "description": "Blue Metro Train Car; vehicles machinery asset identified by source title. Visual characteristics not independently inspected.",
-          "classification": "International"
-        },
-        {
-          "id": "V38-KENNEY-TRAIN-KIT-TRAIN-TRAM-MODERN",
-          "title": "Train tram modern",
-          "description": "Train tram modern; vehicles machinery asset identified by source title. Visual characteristics not independently inspected.",
-          "classification": "International"
-        },
-        {
-          "id": "V44-3DASSETS-13669",
-          "title": "Tram train unit",
-          "description": "A dual mode tram train that works both street tramways and heavy rail: two lofted sections on three bogies joined by concertina bellows, a 0.66 m floor line, wrap-around screens at both cab ends, four double doors a side, automatic couplers at modern coupler height, a single arm pantograph and collector shoegear on the leading bogie. Wheel flanges rest on y=0 so the rail plane sits at y=0.03; place the vehicle at y=0.57 over a track module to stand it on the railhead. Automatic coupler ports sit at each end at y=1.07. Bounding size 3.06 x 5.71 x 19.86 m (X x Y x Z). Metre units, +Y up, +Z forward, resting at y=0. Named pivot nodes: door-r1-a, door-r1-b, door-r2-a, door-r2-b, door-r3-a, door-r3-b, door-r4-a, door-r4-b, door-l1-a, door-l1-b and 21 more. Rigid node-transform clips: open, close and wheel-roll. No skinning. No collision or navigation data.",
-          "classification": "International"
-        }
-      ],
-      "status": "PARTIAL",
-      "note": "Matching vehicle type; Indian provenance provisional or modern era not independently supported."
-    },
-    {
-      "query": "Red sports car",
-      "results": [
-        {
-          "id": "V44-3DASSETS-32495",
-          "title": "Mid engine sports car",
-          "description": "A mid engine two seat sports car: low nose, cab forward glasshouse, wide rear track and a slatted engine deck. Dimensions 2.14 x 1.33 x 4.62 m (X x Y x Z). Origin centred on the footprint with the tyres resting at ground level; metre units, +Y up, +Z forward, wheel axles along X. Named pivots: steering at (0.4, 0.64, 0.06); door-front-right at (1.02, 0.52, 0.43); door-front-left at (-1.02, 0.52, 0.43); bonnet at (0, 0.79, 0.48); boot at (0, 0.79, -0.76); wheel-front-right at (0.83, 0.38, 1.33); wheel-front-left at (-0.83, 0.38, 1.33); wheel-rear-right at (0.83, 0.38, -1.33); wheel-rear-left at (-0.83, 0.38, -1.33). Wiper arms, suspension travel and any convertible roof mechanism are static: none is reachable with a single rigid node transform. Rigid node-transform clips door-open, door-close, bonnet-open, bonnet-close, boot-open, boot-close, steer, wheel-roll drive named nodes on their own pivots. No skinning and no skeleton. Original generic design: no manufacturer, model, badge, grille signature or wheel design is referenced and every number plate is blank. Realistic road palette of silver, deep blue, signal red, fleet white and graphite paint over dark rubber and plastic trim, tinted glazing, bright alloy, structural steel, grey cabin cloth and poured concrete, with emissive white, red, amber, blue and green lamp surfaces. Free 3D model for Unity, Godot, Unreal, three.js and Blender. No collision or navigation data.",
-          "classification": "International"
-        },
-        {
-          "id": "V44-CIDADE-CARRO",
-          "title": "Red hatchback car",
-          "description": "Red hatchback car — low-poly city kit model, creator-documented.",
-          "classification": "International"
-        },
-        {
-          "id": "V21-MINT-INDIAN-POLICE-CAR",
-          "title": "Indian Police Car",
-          "description": "White SUV police car with a front bull bar, a roof light bar with blue and red sections, dark tinted windows, black wheels and a blue and red stripe along the side.",
-          "classification": "Indian"
-        }
-      ],
-      "status": "FAIL",
-      "note": "Ranked results lack evidence for the combined requested attributes."
-    },
-    {
-      "query": "Electric city bus",
-      "results": [
-        {
-          "id": "V24-MINT-ELECTRIC-CITY-BUS",
-          "title": "Electric City Bus",
-          "description": "Long and smooth-roofed, this electric city bus wears a white body over a bright green lower skirt, with a dark window band running its full length.",
-          "classification": "Indian"
-        },
-        {
-          "id": "V24-MINT-ARTICULATED-CITY-BUS",
-          "title": "Articulated City Bus",
-          "description": "An articulated city bus in white with bright green stripes along the sides and lower body, joined in the middle by a dark gray flexible section.",
-          "classification": "International"
-        },
-        {
-          "id": "V38-KENNEY-TRAIN-KIT-TRAIN-ELECTRIC-CITY-A",
-          "title": "Train electric city a",
-          "description": "Train electric city a; vehicles machinery asset identified by source title. Visual characteristics not independently inspected.",
-          "classification": "International"
-        }
-      ],
-      "status": "PASS_SOURCE_TITLE_OR_DESCRIPTION",
-      "note": "Returned a source-supported matching vehicle type; not a production or runtime test."
-    },
-    {
-      "query": "Auto-rickshaw",
-      "results": [
-        {
-          "id": "V20-MINT-INDIAN-AUTO-RICKSHAW",
-          "title": "Indian Auto Rickshaw",
-          "description": "A three-wheeled auto rickshaw with a glossy black body, a single front wheel with a round chrome headlight, and a curved yellow canopy held up by thin metal posts.",
-          "classification": "Indian"
-        },
-        {
-          "id": "V21-MINT-CARGO-AUTO-RICKSHAW",
-          "title": "Cargo Auto Rickshaw",
-          "description": "A three-wheeled cargo auto rickshaw with a rounded light blue cabin, a large front windshield, a round headlight and a single front wheel.",
-          "classification": "Indian"
-        },
-        {
-          "id": "V21-MINT-CARTOON-AUTO-RICKSHAW",
-          "title": "Cartoon Auto Rickshaw",
-          "description": "A cartoon auto rickshaw with three wheels, painted in yellow and green horizontal bands under a black rounded roof.",
-          "classification": "Indian"
-        }
-      ],
-      "status": "PASS_SOURCE_TITLE_OR_DESCRIPTION",
-      "note": "Returned a source-supported matching vehicle type; not a production or runtime test."
-    },
-    {
-      "query": "Agricultural tractor",
-      "results": [
-        {
-          "id": "V44-3DASSETS-16840",
-          "title": "Mid size row crop tractor",
-          "description": "A four-wheel-drive row-crop tractor of about 150 horsepower with a lofted bonnet, glazed four-post cab, agricultural lug tyres, rear fenders, exhaust and intake stacks, and a full rear three-point linkage with power take-off and drawbar. Measures 2.46 by 2.89 by 4.93 m (X by Y by Z), metre units, +Y up, +Z forward, resting on y=0. Named nodes with their own pivots: cab-door-left, cab-door-right, wheel-rear-right, wheel-rear-left, wheel-front-right, wheel-front-left. The rear hitch port marks the drawbar pin at 0.55 m. Rigid node-transform clips: open, close and wheel-roll. No skinning. No collision or navigation data.",
-          "classification": "International"
-        },
-        {
-          "id": "V44-3DASSETS-16839",
-          "title": "Twin track rubber tracked tractor",
-          "description": "A tracked tractor running on two rubber belts over a drive sprocket, front idler and three mid rollers, with a lofted bonnet, glazed cab and rear three-point linkage. Measures 2.62 by 3.05 by 5.39 m (X by Y by Z), metre units, +Y up, +Z forward, resting on y=0. Named nodes with their own pivots: track-left, track-right, cab-door-left, cab-door-right. Rigid node-transform clips: open and close. No skinning. No collision or navigation data.",
-          "classification": "International"
-        },
-        {
-          "id": "V44-3DASSETS-16844",
-          "title": "Compact utility tractor",
-          "description": "A small open-station utility tractor with a folding roll bar, exposed operator platform, seat and steering wheel, narrow lug tyres and a compact three-point linkage. Measures 1.80 by 1.98 by 3.81 m (X by Y by Z), metre units, +Y up, +Z forward, resting on y=0. Named nodes with their own pivots: steering-wheel, wheel-rear-right, wheel-rear-left, wheel-front-right, wheel-front-left. Rigid node-transform clips: steer and wheel-roll. No skinning. No collision or navigation data.",
-          "classification": "International"
-        }
-      ],
-      "status": "PASS_SOURCE_TITLE_OR_DESCRIPTION",
-      "note": "Returned a source-supported matching vehicle type; not a production or runtime test."
-    },
-    {
-      "query": "Construction excavator",
-      "results": [
-        {
-          "id": "V44-3DASSETS-35686",
-          "title": "Tracked excavator with digging bucket",
-          "description": "Twenty two tonne tracked excavator 9 m long: a yellow house with a glazed cab, a counterweight and a ribbed engine deck on a slew ring, a boom and dipper that raise on the foot pin and a toothed digging bucket parented to them, so the two travel together. Free 3D model for demolition, site clearance and construction game scenes in Unity, Godot, Unreal, three.js and Blender. Overall 2.76 by 4.11 by 8.29 m (X by Y by Z). Metre units, +Y up, the working face toward +Z, resting on y=0 with the origin on the footprint. The bucket hangs off the boom as a parented node, so raising the boom carries the bucket with it. Rigid node-transform clips: boom-open, boom-close, bucket-open and bucket-close. No skinning. The track belts, sprockets, idlers and rollers are modelled solid and never drive, and the boom, dipper and bucket rams are solid stubs that never extend; the dipper is part of the boom node, because a second free joint is not reachable with one rigid transform per node. No plant manufacturer name, badge or model number appears anywhere. No plant manufacturer, demolition contractor or equipment brand name, badge or artwork anywhere: every livery is invented and every sign face and plate is blank.",
-          "classification": "International"
-        },
-        {
-          "id": "V31-MINT-MINI-EXCAVATOR",
-          "title": "Mini Excavator",
-          "description": "Mini Excavator; vehicles machinery asset identified by source title. Visual characteristics not independently inspected.",
-          "classification": "International"
-        },
-        {
-          "id": "V44-3DASSETS-35688",
-          "title": "High reach demolition excavator",
-          "description": "High reach demolition machine 14 m tall on a widened tracked base: a yellow house with a tilting guarded cab and screens, a three piece boom standing up to the top of a building and a pulveriser jaw head parented to it, the machine that takes a structure down floor by floor. Free 3D model for demolition, site clearance and construction game scenes in Unity, Godot, Unreal, three.js and Blender. Overall 4.20 by 13.60 by 7.84 m (X by Y by Z). Metre units, +Y up, the working face toward +Z, resting on y=0 with the origin on the footprint. The pulveriser head hangs off the boom as a parented node, so raising the boom carries the head with it. Rigid node-transform clips: open and close. No skinning. The jaws never close and the cab never tilts: both are separate hydraulic circuits and neither is reachable with one rigid node transform on this node. The track belts, the outrigger pads, the rams and the guarding are modelled solid. No plant manufacturer name, badge or model number appears anywhere. No plant manufacturer, demolition contractor or equipment brand name, badge or artwork anywhere: every livery is invented and every sign face and plate is blank.",
-          "classification": "International"
-        }
-      ],
-      "status": "PASS_SOURCE_TITLE_OR_DESCRIPTION",
-      "note": "Returned a source-supported matching vehicle type; not a production or runtime test."
-    },
-    {
-      "query": "Cargo truck",
-      "results": [
-        {
-          "id": "V21-MINT-INDIAN-DECORATED-TRUCK",
-          "title": "Indian Decorated Truck",
-          "description": "A realistic cargo truck in a hand-painted style, with a red and blue cab, carved wooden ornament above the windshield, and a tall orange wooden cargo bed with plank panels.",
-          "classification": "Indian"
-        },
-        {
-          "id": "V21-MINT-CARGO-AUTO-RICKSHAW",
-          "title": "Cargo Auto Rickshaw",
-          "description": "A three-wheeled cargo auto rickshaw with a rounded light blue cabin, a large front windshield, a round headlight and a single front wheel.",
-          "classification": "Indian"
-        },
-        {
-          "id": "V26-MINT-WATER-TANKER-TRUCK",
-          "title": "Water Tanker Truck",
-          "description": "Water Tanker Truck; vehicles machinery asset identified by source title. Visual characteristics not independently inspected.",
-          "classification": "International"
-        }
-      ],
-      "status": "PASS_SOURCE_TITLE_OR_DESCRIPTION",
-      "note": "Returned a source-supported matching vehicle type; not a production or runtime test."
-    },
-    {
-      "query": "Fishing boat",
-      "results": [
-        {
-          "id": "V38-KENNEY-WATERCRAFT-KIT-BOAT-FISHING-SMALL",
-          "title": "Boat fishing small",
-          "description": "Boat fishing small; vehicles machinery asset identified by source title. Visual characteristics not independently inspected.",
-          "classification": "International"
-        },
-        {
-          "id": "V24-MINT-OUTBOARD-BOAT-MOTOR",
-          "title": "Outboard Boat Motor",
-          "description": "A small outboard boat motor in dark gray, with a boxy engine cowling on top, a tiller handle at the side and clamp screws for mounting to a transom.",
-          "classification": "Indian"
-        },
-        {
-          "id": "V24-MINT-WATER-TAXI-BOAT",
-          "title": "Water Taxi Boat",
-          "description": "A compact motor boat with a bright yellow hull, white gunwale and a boxy yellow wheelhouse with large framed windows and a white roof with rails.",
-          "classification": "Indian"
-        }
-      ],
-      "status": "PASS_SOURCE_TITLE_OR_DESCRIPTION",
-      "note": "Returned a source-supported matching vehicle type; not a production or runtime test."
-    },
-    {
-      "query": "Passenger aircraft",
-      "results": [
-        {
-          "id": "V44-ZUUJIS-AIRCRAFT-CONCORDE",
-          "title": "Concorde passenger aircraft",
-          "description": "Concorde passenger aircraft — creator-published original GLB.",
-          "classification": "International"
-        },
-        {
-          "id": "V44-3DASSETS-18699",
-          "title": "Twin prop commuter",
-          "description": "Twin-engine passenger aircraft with low wings, two nacelles, cabin windows and three-blade propellers. Dimensions 12.20 x 3.60 x 9.30 m (width, height, length). Metres, +Y up, nose toward +Z, footprint centred, lowest geometry at y=0. Mechanical pivot nodes: propeller--2.05/rubber, propeller--2.05/metal, propeller-2.05/rubber, propeller-2.05/metal, landing-main--1/rubber, landing-main--1/metal, landing-main-1/rubber, landing-main-1/metal, landing-nose/rubber, landing-nose/metal. Static geometry; no animation clips, skeletal rig, collision, navigation or simulation data. Interiors are limited to exposed seats and deck equipment. Other doors and control surfaces are fixed. Boats use keel/skirt baseline, not a waterline. Original generic design.",
-          "classification": "International"
-        },
-        {
-          "id": "V44-3DASSETS-18702",
-          "title": "Regional jet airliner",
-          "description": "Regional passenger jet with underwing turbofans, long window rows, winglets, door outlines and landing gear. Dimensions 22.87 x 6.60 x 26.73 m (width, height, length). Metres, +Y up, nose toward +Z, footprint centred, lowest geometry at y=0. Mechanical pivot nodes: landing-main--1/rubber, landing-main--1/metal, landing-main-1/rubber, landing-main-1/metal, landing-nose/rubber, landing-nose/metal. Static geometry; no animation clips, skeletal rig, collision, navigation or simulation data. Interiors are limited to exposed seats and deck equipment. Other doors and control surfaces are fixed. Boats use keel/skirt baseline, not a waterline. Original generic design.",
-          "classification": "International"
-        }
-      ],
-      "status": "PASS_SOURCE_TITLE_OR_DESCRIPTION",
-      "note": "Returned a source-supported matching vehicle type; not a production or runtime test."
-    },
-    {
-      "query": "Rescue helicopter",
-      "results": [
-        {
-          "id": "V31-MINT-COASTAL-RESCUE-BOAT",
-          "title": "Coastal Rescue Boat",
-          "description": "Coastal Rescue Boat; vehicles machinery asset identified by source title. Visual characteristics not independently inspected.",
-          "classification": "International"
-        },
-        {
-          "id": "V44-3DASSETS-18712",
-          "title": "Utility helicopter",
-          "description": "Sculpted helicopter cabin with curved glazing, exhausts, rotor mast links, skids and separate main and tail rotors. Dimensions 8.50 x 3.11 x 9.56 m (width, height, length). Metres, +Y up, nose toward +Z, footprint centred, lowest geometry at y=0. Mechanical pivot nodes: main-rotor/rubber, main-rotor/metal, tail-rotor/rubber, tail-rotor/metal. Static geometry; no animation clips, skeletal rig, collision, navigation or simulation data. Interiors are limited to exposed seats and deck equipment. Other doors and control surfaces are fixed. Boats use keel/skirt baseline, not a waterline. Original generic design.",
-          "classification": "International"
-        },
-        {
-          "id": "V44-3DASSETS-18711",
-          "title": "Tandem cargo helicopter",
-          "description": "Long cargo fuselage with two elevated rotor pylons, side sponsons and four landing wheels. Dimensions 6.71 x 4.00 x 13.99 m (width, height, length). Metres, +Y up, nose toward +Z, footprint centred, lowest geometry at y=0. Mechanical pivot nodes: landing--1--2.9/rubber, landing--1--2.9/metal, landing--1-2.6/rubber, landing--1-2.6/metal, landing-1--2.9/rubber, landing-1--2.9/metal, landing-1-2.6/rubber, landing-1-2.6/metal, rotor--3.5/rubber, rotor--3.5/metal, rotor-2.8/rubber, rotor-2.8/metal. Static geometry; no animation clips, skeletal rig, collision, navigation or simulation data. Interiors are limited to exposed seats and deck equipment. Other doors and control surfaces are fixed. Boats use keel/skirt baseline, not a waterline. Original generic design.",
-          "classification": "International"
-        }
-      ],
-      "status": "FAIL",
-      "note": "Ranked results lack evidence for the combined requested attributes."
-    },
-    {
-      "query": "Ambulance",
-      "results": [
-        {
-          "id": "V38-KENNEY-CAR-KIT-AMBULANCE",
-          "title": "Ambulance",
-          "description": "Ambulance; vehicles machinery asset identified by source title. Visual characteristics not independently inspected.",
-          "classification": "International"
-        },
-        {
-          "id": "V44-3DASSETS-24905",
-          "title": "Ambulance",
-          "description": "Ambulance from the vehicles chapter. Solid cubic construction in metres, +Y up and +Z front. Dimensions 2.52 × 2.80 × 5.85 m. Cubic wheels turn on their own axles with a rigid wheel-roll clip; no skinning, collision or navigation data.",
-          "classification": "International"
-        },
-        {
-          "id": "V44-CIDADE-AMBULANCIA",
-          "title": "Ambulance",
-          "description": "Ambulance — low-poly city kit model, creator-documented.",
-          "classification": "International"
-        }
-      ],
-      "status": "PASS_SOURCE_TITLE_OR_DESCRIPTION",
-      "note": "Returned a source-supported matching vehicle type; not a production or runtime test."
-    },
-    {
-      "query": "Fire engine",
-      "results": [
-        {
-          "id": "V44-3DASSETS-24904",
-          "title": "Fire Engine",
-          "description": "Fire Engine from the vehicles chapter. Solid cubic construction in metres, +Y up and +Z front. Dimensions 2.82 × 3.20 × 7.35 m. Cubic wheels turn on their own axles with a rigid wheel-roll clip; no skinning, collision or navigation data.",
-          "classification": "International"
-        },
-        {
-          "id": "V31-MINT-AERIAL-LADDER-FIRE-TRUCK",
-          "title": "Aerial Ladder Fire Truck",
-          "description": "Aerial Ladder Fire Truck; vehicles machinery asset identified by source title. Visual characteristics not independently inspected.",
-          "classification": "International"
-        },
-        {
-          "id": "V44-3DASSETS-32495",
-          "title": "Mid engine sports car",
-          "description": "A mid engine two seat sports car: low nose, cab forward glasshouse, wide rear track and a slatted engine deck. Dimensions 2.14 x 1.33 x 4.62 m (X x Y x Z). Origin centred on the footprint with the tyres resting at ground level; metre units, +Y up, +Z forward, wheel axles along X. Named pivots: steering at (0.4, 0.64, 0.06); door-front-right at (1.02, 0.52, 0.43); door-front-left at (-1.02, 0.52, 0.43); bonnet at (0, 0.79, 0.48); boot at (0, 0.79, -0.76); wheel-front-right at (0.83, 0.38, 1.33); wheel-front-left at (-0.83, 0.38, 1.33); wheel-rear-right at (0.83, 0.38, -1.33); wheel-rear-left at (-0.83, 0.38, -1.33). Wiper arms, suspension travel and any convertible roof mechanism are static: none is reachable with a single rigid node transform. Rigid node-transform clips door-open, door-close, bonnet-open, bonnet-close, boot-open, boot-close, steer, wheel-roll drive named nodes on their own pivots. No skinning and no skeleton. Original generic design: no manufacturer, model, badge, grille signature or wheel design is referenced and every number plate is blank. Realistic road palette of silver, deep blue, signal red, fleet white and graphite paint over dark rubber and plastic trim, tinted glazing, bright alloy, structural steel, grey cabin cloth and poured concrete, with emissive white, red, amber, blue and green lamp surfaces. Free 3D model for Unity, Godot, Unreal, three.js and Blender. No collision or navigation data.",
-          "classification": "International"
-        }
-      ],
-      "status": "PASS_SOURCE_TITLE_OR_DESCRIPTION",
-      "note": "Returned a source-supported matching vehicle type; not a production or runtime test."
-    },
-    {
-      "query": "Vintage motorcycle",
-      "results": [
-        {
-          "id": "V44-3DASSETS-18683",
-          "title": "Road motorcycle",
-          "description": "Exposed-frame motorcycle with finned engine, fork, swingarm, exhaust, curved mudguards and handlebar pivot. Dimensions 0.83 x 1.33 x 2.25 m (width, height, length). Metres, +Y up, nose toward +Z, footprint centred, lowest geometry at y=0. Mechanical pivot nodes: wheel-rear/rubber, wheel-rear/metal, wheel-rear/accent, wheel-front/rubber, wheel-front/metal, wheel-front/accent, handlebars, headlight/metal. Static geometry; no animation clips, skeletal rig, collision, navigation or simulation data. Interiors are limited to exposed seats and deck equipment. Other doors and control surfaces are fixed. Boats use keel/skirt baseline, not a waterline. Original generic design.",
-          "classification": "International"
-        },
-        {
-          "id": "V24-MINT-VINTAGE-PASSENGER-RAILCAR",
-          "title": "Vintage Passenger Railcar",
-          "description": "Old-fashioned passenger railcar with dark green wooden sides, thin gold trim lines and a curved roof dotted with small vents.",
-          "classification": "Indian"
-        },
-        {
-          "id": "V24-MINT-VINTAGE-STEAM-TUGBOAT",
-          "title": "Vintage Steam Tugboat",
-          "description": "This compact steam tugboat has a rounded black hull with a white rim, a two-level wooden cabin with portholes and dark windows, and a tall red funnel with a black top.",
-          "classification": "International"
-        }
-      ],
-      "status": "FAIL",
-      "note": "Ranked results lack evidence for the combined requested attributes."
-    }
-  ],
-  "vehicle_search_summary": {
-    "PASS": 10,
-    "PARTIAL": 2,
-    "FAIL": 3
-  },
-  "license_record_coverage": 3212,
-  "license_record_coverage_percent": 100,
-  "commercial_clearance_count": 310,
-  "source_grants_matched": 3062,
-  "license_audit_pending": 2902,
-  "remaining_source_grants": 150,
-  "dependency_checks_verified": 1648,
-  "source_checkpoint": "0c8dd657147a806c659243db374c32550fbdc317",
-  "new_verified_assets": 15,
-  "category_commit": "28b0e5e26e7f56727d61cd3b38baeedbf980bede",
-  "category_head": "28b0e5e26e7f56727d61cd3b38baeedbf980bede",
-  "supplemental_source_matches_reconciled": 32,
-  "prior_canonical_records_preserved_with_evidence_updates": 32,
-  "existing_verified_assets": 3212,
-  "metadata_records": 3212,
-  "enriched_metadata_records": 3212,
-  "metadata_record_coverage_percent": 100,
-  "records_with_unknown_pending_fields": 3212,
-  "prior_measurement_coverage": 3212,
-  "license_registry_consistency_coverage": 3212,
-  "search_index_coverage": 3212,
-  "retrieval_index_coverage": 3212,
-  "category_coverage": {
-    "vehicles machinery": 728,
-    "objects": 1196,
-    "animals": 127,
-    "birds aquatic": 136,
-    "architecture": 488,
-    "modern humans": 83,
-    "environments": 337,
-    "clothing": 82,
-    "materials": 7,
-    "historical humans": 28
-  },
-  "completed_metadata_batches": 33,
-  "reconciled_existing_registrations": 148,
-  "new_original_byte_readbacks": 15,
-  "new_remote_tree_matches": 15,
-  "previous_metadata_commit": "0c8dd657147a806c659243db374c32550fbdc317",
-  "additional_expenditure_INR": 0,
-  "historical_prior_new_originals_remote_checks": [
-    {
-      "id": "V57-KAYKIT-DUNGEON-BARRIER-CORNER",
-      "path": "Assets/International/V57-239/V57-KAYKIT-DUNGEON-BARRIER-CORNER/barrier_corner.gltf.glb",
-      "original_sha256": "b78a21661f4acd0d76176cf0dc11fcfc3f5bd8a2de72d251f1551497aa78598c",
-      "files": [
-        {
-          "path": "Assets/International/V57-239/V57-KAYKIT-DUNGEON-BARRIER-CORNER/barrier_corner.gltf.glb",
-          "sha256": "b78a21661f4acd0d76176cf0dc11fcfc3f5bd8a2de72d251f1551497aa78598c",
-          "bytes": 26116,
-          "git_blob": "9222c56f87c3db72f5f254fddd36dd43276b14fd",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/9222c56f87c3db72f5f254fddd36dd43276b14fd"
-        }
-      ],
-      "geometry": "088e3d7c928b48fc31a3ada9bda5ac9186722bac379b902687dfad9cef255468",
-      "remote_original_files_verified": 1,
-      "license": "CC0-1.0"
-    },
-    {
-      "id": "V57-KAYKIT-DUNGEON-FLOOR-FOUNDATION-ALLSIDES",
-      "path": "Assets/International/V57-239/V57-KAYKIT-DUNGEON-FLOOR-FOUNDATION-ALLSIDES/floor_foundation_allsides.gltf.glb",
-      "original_sha256": "5b167b3f5fbc0d8a61c5681d028590e78f27f15ff3da3e171ba9c898ed051408",
-      "files": [
-        {
-          "path": "Assets/International/V57-239/V57-KAYKIT-DUNGEON-FLOOR-FOUNDATION-ALLSIDES/floor_foundation_allsides.gltf.glb",
-          "sha256": "5b167b3f5fbc0d8a61c5681d028590e78f27f15ff3da3e171ba9c898ed051408",
-          "bytes": 44944,
-          "git_blob": "7d9366690a13d07c199db97014f6f6025f5ce261",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/7d9366690a13d07c199db97014f6f6025f5ce261"
-        }
-      ],
-      "geometry": "8f31aa677f5ac21e7287bab4b700e2e3b1b372ff9821232571db4b54d77730b4",
-      "remote_original_files_verified": 1,
-      "license": "CC0-1.0"
-    },
-    {
-      "id": "V57-KAYKIT-DUNGEON-FLOOR-TILE-BIG-GRATE",
-      "path": "Assets/International/V57-239/V57-KAYKIT-DUNGEON-FLOOR-TILE-BIG-GRATE/floor_tile_big_grate.gltf.glb",
-      "original_sha256": "6c393b10cb00ad69177f58d1b30af05f3c7f350bc331508529ef6323ff9efae3",
-      "files": [
-        {
-          "path": "Assets/International/V57-239/V57-KAYKIT-DUNGEON-FLOOR-TILE-BIG-GRATE/floor_tile_big_grate.gltf.glb",
-          "sha256": "6c393b10cb00ad69177f58d1b30af05f3c7f350bc331508529ef6323ff9efae3",
-          "bytes": 36296,
-          "git_blob": "56ff3f57b0130ecf695fdce200b94d1505b4a638",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/56ff3f57b0130ecf695fdce200b94d1505b4a638"
-        }
-      ],
-      "geometry": "c9aedb1cb2e8fba4fd6d35aeb47a1ea8fa6920ed28a1f39cff8f594ffc74c1bc",
-      "remote_original_files_verified": 1,
-      "license": "CC0-1.0"
-    },
-    {
-      "id": "V57-KAYKIT-DUNGEON-FLOOR-TILE-SMALL-DECORATED",
-      "path": "Assets/International/V57-239/V57-KAYKIT-DUNGEON-FLOOR-TILE-SMALL-DECORATED/floor_tile_small_decorated.gltf.glb",
-      "original_sha256": "4dd8a74dc00c2272957938f1612c730e06bfddca7a9d9cdc6f316594d4a0f3cf",
-      "files": [
-        {
-          "path": "Assets/International/V57-239/V57-KAYKIT-DUNGEON-FLOOR-TILE-SMALL-DECORATED/floor_tile_small_decorated.gltf.glb",
-          "sha256": "4dd8a74dc00c2272957938f1612c730e06bfddca7a9d9cdc6f316594d4a0f3cf",
-          "bytes": 40812,
-          "git_blob": "47e9eebb55f0cd6f10c02419ba361adca39fb81d",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/47e9eebb55f0cd6f10c02419ba361adca39fb81d"
-        }
-      ],
-      "geometry": "6430598294e11e8987357b8371dbd9cb654934cae7557d0a47a475689d53063f",
-      "remote_original_files_verified": 1,
-      "license": "CC0-1.0"
-    },
-    {
-      "id": "V57-KAYKIT-DUNGEON-PILLAR-DECORATED",
-      "path": "Assets/International/V57-239/V57-KAYKIT-DUNGEON-PILLAR-DECORATED/pillar_decorated.gltf.glb",
-      "original_sha256": "eecf7d454a1b6767a113e2490cb1536134abea0b57329a50cf2250d3ed8e2f65",
-      "files": [
-        {
-          "path": "Assets/International/V57-239/V57-KAYKIT-DUNGEON-PILLAR-DECORATED/pillar_decorated.gltf.glb",
-          "sha256": "eecf7d454a1b6767a113e2490cb1536134abea0b57329a50cf2250d3ed8e2f65",
-          "bytes": 62460,
-          "git_blob": "7eda56c427e1824bca02b03f1eca93696302a1aa",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/7eda56c427e1824bca02b03f1eca93696302a1aa"
-        }
-      ],
-      "geometry": "ac5f0e301e3091ae7c5fa97aac528a023365f24bc4c6209f21e312ff4307309a",
-      "remote_original_files_verified": 1,
-      "license": "CC0-1.0"
-    },
-    {
-      "id": "V57-KAYKIT-DUNGEON-STAIRS-WALLED",
-      "path": "Assets/International/V57-239/V57-KAYKIT-DUNGEON-STAIRS-WALLED/stairs_walled.gltf.glb",
-      "original_sha256": "1ebdaebab2d79cfb717ebfc4ccf889c0a5a391d7f847281d849f5171b8bce658",
-      "files": [
-        {
-          "path": "Assets/International/V57-239/V57-KAYKIT-DUNGEON-STAIRS-WALLED/stairs_walled.gltf.glb",
-          "sha256": "1ebdaebab2d79cfb717ebfc4ccf889c0a5a391d7f847281d849f5171b8bce658",
-          "bytes": 72072,
-          "git_blob": "1b7da3c55996a77ede474fadcc93c1bb06aea41b",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/1b7da3c55996a77ede474fadcc93c1bb06aea41b"
-        }
-      ],
-      "geometry": "5e7b766de5d049a39eab028d6060a6e736d050b1f5834541497d08c460855b56",
-      "remote_original_files_verified": 1,
-      "license": "CC0-1.0"
-    },
-    {
-      "id": "V57-KAYKIT-DUNGEON-STAIRS-WOOD",
-      "path": "Assets/International/V57-239/V57-KAYKIT-DUNGEON-STAIRS-WOOD/stairs_wood.gltf.glb",
-      "original_sha256": "3b2cf5c08aec60ea7b217e1c499885d803419dc39a2968e8da0da5e725adb140",
-      "files": [
-        {
-          "path": "Assets/International/V57-239/V57-KAYKIT-DUNGEON-STAIRS-WOOD/stairs_wood.gltf.glb",
-          "sha256": "3b2cf5c08aec60ea7b217e1c499885d803419dc39a2968e8da0da5e725adb140",
-          "bytes": 34632,
-          "git_blob": "1852cd6ec6994479d0a3f25090943c51ab35297c",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/1852cd6ec6994479d0a3f25090943c51ab35297c"
-        }
-      ],
-      "geometry": "25944344b17a66ececf4468ade91136719a2bdae7014b8a8c70da5bcdcd28edd",
-      "remote_original_files_verified": 1,
-      "license": "CC0-1.0"
-    },
-    {
-      "id": "V57-KAYKIT-DUNGEON-WALL-ARCHED",
-      "path": "Assets/International/V57-239/V57-KAYKIT-DUNGEON-WALL-ARCHED/wall_arched.gltf.glb",
-      "original_sha256": "916a7d81b8d6ebddb069440a0f9ecb14c9c2a1e5cd7769acf2218d630bd56cb8",
-      "files": [
-        {
-          "path": "Assets/International/V57-239/V57-KAYKIT-DUNGEON-WALL-ARCHED/wall_arched.gltf.glb",
-          "sha256": "916a7d81b8d6ebddb069440a0f9ecb14c9c2a1e5cd7769acf2218d630bd56cb8",
-          "bytes": 69124,
-          "git_blob": "d049ace889b606edb5d638b9996aeb580f095387",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/d049ace889b606edb5d638b9996aeb580f095387"
-        }
-      ],
-      "geometry": "8f1ac59ad045b74734b2cc78db534e909683b0be63ae18f081e89ee0c264d892",
-      "remote_original_files_verified": 1,
-      "license": "CC0-1.0"
-    },
-    {
-      "id": "V57-KAYKIT-DUNGEON-WALL-ARCHEDWINDOW-GATED",
-      "path": "Assets/International/V57-239/V57-KAYKIT-DUNGEON-WALL-ARCHEDWINDOW-GATED/wall_archedwindow_gated.gltf.glb",
-      "original_sha256": "4edf28602a00b2666a9044322eeae170fe1dd606dfae7846ecda357f1b9eb266",
-      "files": [
-        {
-          "path": "Assets/International/V57-239/V57-KAYKIT-DUNGEON-WALL-ARCHEDWINDOW-GATED/wall_archedwindow_gated.gltf.glb",
-          "sha256": "4edf28602a00b2666a9044322eeae170fe1dd606dfae7846ecda357f1b9eb266",
-          "bytes": 64752,
-          "git_blob": "5ebea6d493f274297edc16b571e6acc738f28442",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/5ebea6d493f274297edc16b571e6acc738f28442"
-        }
-      ],
-      "geometry": "a6d4598926565d6a1192c81411f13017af41f42b060d5e459c60c0f2177b3a2a",
-      "remote_original_files_verified": 1,
-      "license": "CC0-1.0"
-    },
-    {
-      "id": "V57-KAYKIT-DUNGEON-WALL-BROKEN",
-      "path": "Assets/International/V57-239/V57-KAYKIT-DUNGEON-WALL-BROKEN/wall_broken.gltf.glb",
-      "original_sha256": "ee7598ef2b88aaeb7b61e46d5f1da1a059de3860b080b38b7a507ca2f461302c",
-      "files": [
-        {
-          "path": "Assets/International/V57-239/V57-KAYKIT-DUNGEON-WALL-BROKEN/wall_broken.gltf.glb",
-          "sha256": "ee7598ef2b88aaeb7b61e46d5f1da1a059de3860b080b38b7a507ca2f461302c",
-          "bytes": 69276,
-          "git_blob": "c67687c36ed383eed5708580cd7c80977f6ace3f",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/c67687c36ed383eed5708580cd7c80977f6ace3f"
-        }
-      ],
-      "geometry": "8317dabe339b1aa368315dc1f00e75f296a382e1015c30a8872a6fb2d1e3c86e",
-      "remote_original_files_verified": 1,
-      "license": "CC0-1.0"
-    },
-    {
-      "id": "V57-KAYKIT-DUNGEON-WALL-CROSSING",
-      "path": "Assets/International/V57-239/V57-KAYKIT-DUNGEON-WALL-CROSSING/wall_crossing.gltf.glb",
-      "original_sha256": "ec4d4efc6dccc2ac74c26977797df4f50926329e67dfb7a56bce7bc2466695ab",
-      "files": [
-        {
-          "path": "Assets/International/V57-239/V57-KAYKIT-DUNGEON-WALL-CROSSING/wall_crossing.gltf.glb",
-          "sha256": "ec4d4efc6dccc2ac74c26977797df4f50926329e67dfb7a56bce7bc2466695ab",
-          "bytes": 66856,
-          "git_blob": "bcf02be1a5f5c10d2e70f4eae8fce87638bb0677",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/bcf02be1a5f5c10d2e70f4eae8fce87638bb0677"
-        }
-      ],
-      "geometry": "b0d09aa17967a7d456467a275c0f63b22e8005a7c5936162825b2cb52dc5d1a8",
-      "remote_original_files_verified": 1,
-      "license": "CC0-1.0"
-    },
-    {
-      "id": "V57-KAYKIT-DUNGEON-WALL-DOORWAY",
-      "path": "Assets/International/V57-239/V57-KAYKIT-DUNGEON-WALL-DOORWAY/wall_doorway.glb",
-      "original_sha256": "2be5369a2d1d1d8795150b2156d8343b3e37620d78de256cb03276c54ea70c97",
-      "files": [
-        {
-          "path": "Assets/International/V57-239/V57-KAYKIT-DUNGEON-WALL-DOORWAY/wall_doorway.glb",
-          "sha256": "2be5369a2d1d1d8795150b2156d8343b3e37620d78de256cb03276c54ea70c97",
-          "bytes": 100596,
-          "git_blob": "bce214e25088ec62599bde0c18569b2d26a22e7a",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/bce214e25088ec62599bde0c18569b2d26a22e7a"
-        }
-      ],
-      "geometry": "95bb1e6ffcfc4c011938d3c90f946008d4f3217c20c3f436e5f249b76dfabaf8",
-      "remote_original_files_verified": 1,
-      "license": "CC0-1.0"
-    },
-    {
-      "id": "V57-KAYKIT-DUNGEON-WALL-GATED",
-      "path": "Assets/International/V57-239/V57-KAYKIT-DUNGEON-WALL-GATED/wall_gated.gltf.glb",
-      "original_sha256": "68e766c2b4eb05c4bf2c0fcd908ea5dc5192dda56cfdd5d56b7cbf446063220c",
-      "files": [
-        {
-          "path": "Assets/International/V57-239/V57-KAYKIT-DUNGEON-WALL-GATED/wall_gated.gltf.glb",
-          "sha256": "68e766c2b4eb05c4bf2c0fcd908ea5dc5192dda56cfdd5d56b7cbf446063220c",
-          "bytes": 46364,
-          "git_blob": "9213fa89f7e78d86271d159d8f5a0e1db0d0c86c",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/9213fa89f7e78d86271d159d8f5a0e1db0d0c86c"
-        }
-      ],
-      "geometry": "5f12058741730a49aeb781e6260abce0f4a569f435b0bd1ad0f38c2e4624d54f",
-      "remote_original_files_verified": 1,
-      "license": "CC0-1.0"
-    },
-    {
-      "id": "V57-KAYKIT-DUNGEON-WALL-WINDOW-CLOSED",
-      "path": "Assets/International/V57-239/V57-KAYKIT-DUNGEON-WALL-WINDOW-CLOSED/wall_window_closed.gltf.glb",
-      "original_sha256": "c20ce2a7db1430810774caeb337b8d3d94af936ca0fea5be8b063a28695686e5",
-      "files": [
-        {
-          "path": "Assets/International/V57-239/V57-KAYKIT-DUNGEON-WALL-WINDOW-CLOSED/wall_window_closed.gltf.glb",
-          "sha256": "c20ce2a7db1430810774caeb337b8d3d94af936ca0fea5be8b063a28695686e5",
-          "bytes": 61460,
-          "git_blob": "7b8894bef4f7ed0ab958ae4d0455701e9cea100e",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/7b8894bef4f7ed0ab958ae4d0455701e9cea100e"
-        }
-      ],
-      "geometry": "d5cb3653b2df72c47e51c84d4d859ba1c502f061ebe8cc8390f69e1d1abc9c0f",
-      "remote_original_files_verified": 1,
-      "license": "CC0-1.0"
-    }
-  ],
   "reconciliation_scope": "Metadata and registry consistency; not a fresh 3D model or commercial rights audit.",
-  "new_pinned_tree_checks": 15
+  "new_pinned_tree_checks": 4
 }

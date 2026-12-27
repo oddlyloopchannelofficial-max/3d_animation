@@ -138337,5 +138337,125 @@
     "license_evidence_sha256": "3c6cb12983e56b3c43c8dd1347eb1785460ce3b1d30cdda8bb7858996d9db827",
     "dependency_evidence_ref": "license_policy_evidence/v58_240_dependency_review.jsonl#V58-KAYKIT-MEDIEVAL-HEX-BUILDING-WINDMILL-BLUE",
     "dependency_evidence_sha256": "677d5fa9134868bdc53b7bb97e9e6f2fe8c1422d91f0017dd030f71c45050b1a"
+  },
+  "V59-KAYKIT-ADVENTURE-BARBARIAN": {
+    "repository": "muse-3d-historical-humans",
+    "revision": "e2ed6131acaaba531079ad02b58731156612e27e",
+    "original_sha256": "cefc311a0e10c7858b6141f5ada7e33268727564fb8ac1347aab97d000669cc6",
+    "primary_path": "Assets/International/V59-241/V59-KAYKIT-ADVENTURE-BARBARIAN/Barbarian.glb",
+    "record": {
+      "path": "records/historical-humans/part-001.jsonl",
+      "line": 29
+    },
+    "manifest_ref": "Master_Control/MASTER_MANIFEST.json#V59-KAYKIT-ADVENTURE-BARBARIAN",
+    "files": [
+      {
+        "path": "Assets/International/V59-241/V59-KAYKIT-ADVENTURE-BARBARIAN/Barbarian.glb",
+        "sha256": "cefc311a0e10c7858b6141f5ada7e33268727564fb8ac1347aab97d000669cc6",
+        "bytes": 3613268,
+        "git_blob": "66d312ab6dc02b35fb648e7585bfdddb4e02eeef",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-historical-humans/git/blobs/66d312ab6dc02b35fb648e7585bfdddb4e02eeef"
+      }
+    ],
+    "attribution_required": false,
+    "notice": "Fantasy barbarian — Kay Lousberg (KayKit: Adventurers Character Pack 1.0), CC0 1.0 Universal https://creativecommons.org/publicdomain/zero/1.0/.\nOriginal model: https://github.com/KayKit-Game-Assets/KayKit-Character-Pack-Adventures-1.0/blob/672074b73ba276876a19e8816ecdc5241817ab47/addons/kaykit_character_pack_adventures/Characters/gltf/Barbarian.glb\nPublisher pack license: https://github.com/KayKit-Game-Assets/KayKit-Character-Pack-Adventures-1.0/blob/672074b73ba276876a19e8816ecdc5241817ab47/LICENSE.txt\nOriginal file and SHA-256: Barbarian.glb cefc311a0e10c7858b6141f5ada7e33268727564fb8ac1347aab97d000669cc6\nPublisher CC0 pack grant covers original geometry and embedded image texture. Diagnostic screen showed no obvious third-party branding; no guarantee of undisclosed rights. Attribution optional. No external resource URI. Physical scale and production review pending.\n",
+    "license_name": "CC0-1.0",
+    "license_verification_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_eligibility_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_production_selectable": false,
+    "license_evidence_path": "../Commercial_License_Register/license_policy_evidence/v59_241_source_review.jsonl#V59-KAYKIT-ADVENTURE-BARBARIAN",
+    "license_evidence_sha256": "f642b18d439b95aacf0179ab604b48b9901d532db73e1547fb5c23b1ae970e8c",
+    "dependency_evidence_ref": "license_policy_evidence/v59_241_dependency_review.jsonl#V59-KAYKIT-ADVENTURE-BARBARIAN",
+    "dependency_evidence_sha256": "fc725559b311bbbd13818d8a6c854c0c85bb59ff5751d286d2214e5ab8b7f818"
+  },
+  "V59-KAYKIT-ADVENTURE-KNIGHT": {
+    "repository": "muse-3d-historical-humans",
+    "revision": "e2ed6131acaaba531079ad02b58731156612e27e",
+    "original_sha256": "60428e3abc09ba83e595d256e3af8c5c976b46cdae599f0802fc82b4a3445168",
+    "primary_path": "Assets/International/V59-241/V59-KAYKIT-ADVENTURE-KNIGHT/Knight.glb",
+    "record": {
+      "path": "records/historical-humans/part-001.jsonl",
+      "line": 30
+    },
+    "manifest_ref": "Master_Control/MASTER_MANIFEST.json#V59-KAYKIT-ADVENTURE-KNIGHT",
+    "files": [
+      {
+        "path": "Assets/International/V59-241/V59-KAYKIT-ADVENTURE-KNIGHT/Knight.glb",
+        "sha256": "60428e3abc09ba83e595d256e3af8c5c976b46cdae599f0802fc82b4a3445168",
+        "bytes": 3659532,
+        "git_blob": "717b56ca2b5ff5392679774725201ba03a3eefab",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-historical-humans/git/blobs/717b56ca2b5ff5392679774725201ba03a3eefab"
+      }
+    ],
+    "attribution_required": false,
+    "notice": "Fantasy knight — Kay Lousberg (KayKit: Adventurers Character Pack 1.0), CC0 1.0 Universal https://creativecommons.org/publicdomain/zero/1.0/.\nOriginal model: https://github.com/KayKit-Game-Assets/KayKit-Character-Pack-Adventures-1.0/blob/672074b73ba276876a19e8816ecdc5241817ab47/addons/kaykit_character_pack_adventures/Characters/gltf/Knight.glb\nPublisher pack license: https://github.com/KayKit-Game-Assets/KayKit-Character-Pack-Adventures-1.0/blob/672074b73ba276876a19e8816ecdc5241817ab47/LICENSE.txt\nOriginal file and SHA-256: Knight.glb 60428e3abc09ba83e595d256e3af8c5c976b46cdae599f0802fc82b4a3445168\nPublisher CC0 pack grant covers original geometry and embedded image texture. Diagnostic screen showed no obvious third-party branding; no guarantee of undisclosed rights. Attribution optional. No external resource URI. Physical scale and production review pending.\n",
+    "license_name": "CC0-1.0",
+    "license_verification_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_eligibility_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_production_selectable": false,
+    "license_evidence_path": "../Commercial_License_Register/license_policy_evidence/v59_241_source_review.jsonl#V59-KAYKIT-ADVENTURE-KNIGHT",
+    "license_evidence_sha256": "7b5cd6a977ed5b4a4e0486919a359fc3db7297c6b024d130a921a076871b9fb9",
+    "dependency_evidence_ref": "license_policy_evidence/v59_241_dependency_review.jsonl#V59-KAYKIT-ADVENTURE-KNIGHT",
+    "dependency_evidence_sha256": "fe6c65d8c35e76834a00ae5ae6df5635ad2bf29cd87989b521a6f9be9b432ab9"
+  },
+  "V59-KAYKIT-ADVENTURE-MAGE": {
+    "repository": "muse-3d-historical-humans",
+    "revision": "e2ed6131acaaba531079ad02b58731156612e27e",
+    "original_sha256": "cf898585da33fab50c724d31605fb931eb2912e6d2280092141e98ca81ad507d",
+    "primary_path": "Assets/International/V59-241/V59-KAYKIT-ADVENTURE-MAGE/Mage.glb",
+    "record": {
+      "path": "records/historical-humans/part-001.jsonl",
+      "line": 31
+    },
+    "manifest_ref": "Master_Control/MASTER_MANIFEST.json#V59-KAYKIT-ADVENTURE-MAGE",
+    "files": [
+      {
+        "path": "Assets/International/V59-241/V59-KAYKIT-ADVENTURE-MAGE/Mage.glb",
+        "sha256": "cf898585da33fab50c724d31605fb931eb2912e6d2280092141e98ca81ad507d",
+        "bytes": 3589240,
+        "git_blob": "c89f19f6e707f6e07e4632a08876bd6d0172b082",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-historical-humans/git/blobs/c89f19f6e707f6e07e4632a08876bd6d0172b082"
+      }
+    ],
+    "attribution_required": false,
+    "notice": "Fantasy mage — Kay Lousberg (KayKit: Adventurers Character Pack 1.0), CC0 1.0 Universal https://creativecommons.org/publicdomain/zero/1.0/.\nOriginal model: https://github.com/KayKit-Game-Assets/KayKit-Character-Pack-Adventures-1.0/blob/672074b73ba276876a19e8816ecdc5241817ab47/addons/kaykit_character_pack_adventures/Characters/gltf/Mage.glb\nPublisher pack license: https://github.com/KayKit-Game-Assets/KayKit-Character-Pack-Adventures-1.0/blob/672074b73ba276876a19e8816ecdc5241817ab47/LICENSE.txt\nOriginal file and SHA-256: Mage.glb cf898585da33fab50c724d31605fb931eb2912e6d2280092141e98ca81ad507d\nPublisher CC0 pack grant covers original geometry and embedded image texture. Diagnostic screen showed no obvious third-party branding; no guarantee of undisclosed rights. Attribution optional. No external resource URI. Physical scale and production review pending.\n",
+    "license_name": "CC0-1.0",
+    "license_verification_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_eligibility_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_production_selectable": false,
+    "license_evidence_path": "../Commercial_License_Register/license_policy_evidence/v59_241_source_review.jsonl#V59-KAYKIT-ADVENTURE-MAGE",
+    "license_evidence_sha256": "af4b474b325fd358b151ce210076a826eb8e120141e4df0dbfd50c22bf085b87",
+    "dependency_evidence_ref": "license_policy_evidence/v59_241_dependency_review.jsonl#V59-KAYKIT-ADVENTURE-MAGE",
+    "dependency_evidence_sha256": "3043f3ade8cae1a7a000317101b42487e52e8b668b1371c949ff32097df6fdbd"
+  },
+  "V59-KAYKIT-ADVENTURE-ROGUE": {
+    "repository": "muse-3d-historical-humans",
+    "revision": "e2ed6131acaaba531079ad02b58731156612e27e",
+    "original_sha256": "e825437cd4d2ee9c1960b517a74a69101e33eb409ae7fa8cedc7134a998fbb7d",
+    "primary_path": "Assets/International/V59-241/V59-KAYKIT-ADVENTURE-ROGUE/Rogue.glb",
+    "record": {
+      "path": "records/historical-humans/part-001.jsonl",
+      "line": 32
+    },
+    "manifest_ref": "Master_Control/MASTER_MANIFEST.json#V59-KAYKIT-ADVENTURE-ROGUE",
+    "files": [
+      {
+        "path": "Assets/International/V59-241/V59-KAYKIT-ADVENTURE-ROGUE/Rogue.glb",
+        "sha256": "e825437cd4d2ee9c1960b517a74a69101e33eb409ae7fa8cedc7134a998fbb7d",
+        "bytes": 3616284,
+        "git_blob": "c8827661105eef7b2bfbef3bc676d41a47625733",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-historical-humans/git/blobs/c8827661105eef7b2bfbef3bc676d41a47625733"
+      }
+    ],
+    "attribution_required": false,
+    "notice": "Fantasy rogue — Kay Lousberg (KayKit: Adventurers Character Pack 1.0), CC0 1.0 Universal https://creativecommons.org/publicdomain/zero/1.0/.\nOriginal model: https://github.com/KayKit-Game-Assets/KayKit-Character-Pack-Adventures-1.0/blob/672074b73ba276876a19e8816ecdc5241817ab47/addons/kaykit_character_pack_adventures/Characters/gltf/Rogue.glb\nPublisher pack license: https://github.com/KayKit-Game-Assets/KayKit-Character-Pack-Adventures-1.0/blob/672074b73ba276876a19e8816ecdc5241817ab47/LICENSE.txt\nOriginal file and SHA-256: Rogue.glb e825437cd4d2ee9c1960b517a74a69101e33eb409ae7fa8cedc7134a998fbb7d\nPublisher CC0 pack grant covers original geometry and embedded image texture. Diagnostic screen showed no obvious third-party branding; no guarantee of undisclosed rights. Attribution optional. No external resource URI. Physical scale and production review pending.\n",
+    "license_name": "CC0-1.0",
+    "license_verification_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_eligibility_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_production_selectable": false,
+    "license_evidence_path": "../Commercial_License_Register/license_policy_evidence/v59_241_source_review.jsonl#V59-KAYKIT-ADVENTURE-ROGUE",
+    "license_evidence_sha256": "0736801d0ac2a24fd3ba295e972884cd3125c1f5619a2ade5e4863757a4cd82e",
+    "dependency_evidence_ref": "license_policy_evidence/v59_241_dependency_review.jsonl#V59-KAYKIT-ADVENTURE-ROGUE",
+    "dependency_evidence_sha256": "4faa005a797172e2d352921a9a9c86c5cc55615e45cc7263421c5ee4a07e9951"
   }
 }

@@ -113052,5 +113052,145 @@
     "model_structure": "VALID_GLTF_WITH_VERIFIED_DEPENDENCIES",
     "texture_check": "Original external texture references and Blender import verified",
     "visual_review": "Single diagnostic view screened; advanced review pending"
+  },
+  "V59-KAYKIT-ADVENTURE-BARBARIAN": {
+    "vertices": 5964,
+    "faces": 6623,
+    "edges": 12296,
+    "small_faces": 0,
+    "uv": true,
+    "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+    "solid_primitives": 0,
+    "materials": 1,
+    "images": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "bounds": [
+      1.94251,
+      2.43009,
+      3.38531
+    ],
+    "armatures": 1,
+    "actions": 76,
+    "geometry": "8bbfab2dd2878326d223de219d670af69d741b43e9db22cd68888a8ba8939353",
+    "blender": "4.3.2",
+    "textures": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "basic_status": "PASS_MINIMUM_INTEGRITY",
+    "model_structure": "VALID_GLB_EMBEDDED_RESOURCES",
+    "texture_check": "Embedded original texture references and Blender import verified",
+    "visual_review": "Single diagnostic view screened; advanced review pending"
+  },
+  "V59-KAYKIT-ADVENTURE-KNIGHT": {
+    "vertices": 7066,
+    "faces": 7032,
+    "edges": 13641,
+    "small_faces": 0,
+    "uv": true,
+    "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+    "solid_primitives": 0,
+    "materials": 1,
+    "images": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "bounds": [
+      1.95883,
+      3.09376,
+      3.45311
+    ],
+    "armatures": 1,
+    "actions": 76,
+    "geometry": "009927bffd59c78b5384080f348111b90390a7c8d54d533e5d8776ec5af5df03",
+    "blender": "4.3.2",
+    "textures": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "basic_status": "PASS_MINIMUM_INTEGRITY",
+    "model_structure": "VALID_GLB_EMBEDDED_RESOURCES",
+    "texture_check": "Embedded original texture references and Blender import verified",
+    "visual_review": "Single diagnostic view screened; advanced review pending"
+  },
+  "V59-KAYKIT-ADVENTURE-MAGE": {
+    "vertices": 5321,
+    "faces": 5763,
+    "edges": 10794,
+    "small_faces": 0,
+    "uv": true,
+    "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+    "solid_primitives": 0,
+    "materials": 1,
+    "images": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "bounds": [
+      2.102,
+      2.386,
+      3.6989
+    ],
+    "armatures": 1,
+    "actions": 76,
+    "geometry": "2d596b847afd3ee6269cc430b19c2e609e4ad2c41d5f2577cc0659b55b51663d",
+    "blender": "4.3.2",
+    "textures": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "basic_status": "PASS_MINIMUM_INTEGRITY",
+    "model_structure": "VALID_GLB_EMBEDDED_RESOURCES",
+    "texture_check": "Embedded original texture references and Blender import verified",
+    "visual_review": "Single diagnostic view screened; advanced review pending"
+  },
+  "V59-KAYKIT-ADVENTURE-ROGUE": {
+    "vertices": 5943,
+    "faces": 6457,
+    "edges": 12102,
+    "small_faces": 0,
+    "uv": true,
+    "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+    "solid_primitives": 0,
+    "materials": 1,
+    "images": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "bounds": [
+      2.07372,
+      2.08633,
+      3.18698
+    ],
+    "armatures": 1,
+    "actions": 76,
+    "geometry": "c8652a24bf7223eb0b85f74cd1870fe8e9e16f5b5f86ecedc79262ab5ba823dd",
+    "blender": "4.3.2",
+    "textures": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "basic_status": "PASS_MINIMUM_INTEGRITY",
+    "model_structure": "VALID_GLB_EMBEDDED_RESOURCES",
+    "texture_check": "Embedded original texture references and Blender import verified",
+    "visual_review": "Single diagnostic view screened; advanced review pending"
   }
 }

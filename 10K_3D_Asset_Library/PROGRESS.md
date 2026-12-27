@@ -36,3 +36,7 @@ Eight publisher-original KayKit City Builder Bits CC0 architecture assets: Two-s
 ## Batch 240 — 27 December 2026
 
 15 original publisher CC0 KayKit Medieval Hexagon Pack architecture GLTF packages verified byte-for-byte independently at 28b0e5e26e7f56727d61cd3b38baeedbf980bede. Archery range; Barracks; Blacksmith workshop; Medieval castle; Medieval church; Gabled medieval house; Second medieval house design; Lumber mill; Medieval market; Mine entrance; Medieval tavern; Watchtower; Watermill; Stone well; Windmill. Minimum geometry and texture checks passed, no exact or available normalized geometry fingerprint matches. All International; 3212 registrations, 576 Indian-focused, 2636 international. Metadata, license, search and retrieval 3212/3212; 310 commercially cleared, 2902 historical reviews pending. Production and live Muse runtime not approved. Next batch 241; ₹0 additional expenditure.
+
+## Batch 241 — 27 December 2026
+
+4 original publisher CC0 KayKit Adventurers Character Pack historical humans GLBs verified byte-for-byte independently at e2ed6131acaaba531079ad02b58731156612e27e. Fantasy barbarian; Fantasy knight; Fantasy mage; Fantasy rogue. Minimum geometry and texture checks passed, no exact or available normalized geometry fingerprint matches. All International; 3216 registrations, 576 Indian-focused, 2640 international. Metadata, license, search and retrieval 3216/3216; 314 commercially cleared, 2902 historical reviews pending. Production and live Muse runtime not approved. Next batch 242; ₹0 additional expenditure.

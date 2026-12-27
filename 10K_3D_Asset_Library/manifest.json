@@ -1,11 +1,11 @@
 {
   "library": "10K_3D_Asset_Library",
   "target": 10000,
-  "actual_downloaded": 3212,
-  "International": 2636,
+  "actual_downloaded": 3216,
+  "International": 2640,
   "Indian": 576,
-  "github_stored_verified": 3212,
-  "latest_completed_batch": 240,
+  "github_stored_verified": 3216,
+  "latest_completed_batch": 241,
   "asset_ids": [
     "V20-MINT-AC-GENERATOR-MODEL",
     "V20-MINT-ADJUSTABLE-WRENCH",
@@ -3218,11 +3218,15 @@
     "V58-KAYKIT-MEDIEVAL-HEX-BUILDING-TOWER-A-BLUE",
     "V58-KAYKIT-MEDIEVAL-HEX-BUILDING-WATERMILL-BLUE",
     "V58-KAYKIT-MEDIEVAL-HEX-BUILDING-WELL-BLUE",
-    "V58-KAYKIT-MEDIEVAL-HEX-BUILDING-WINDMILL-BLUE"
+    "V58-KAYKIT-MEDIEVAL-HEX-BUILDING-WINDMILL-BLUE",
+    "V59-KAYKIT-ADVENTURE-BARBARIAN",
+    "V59-KAYKIT-ADVENTURE-KNIGHT",
+    "V59-KAYKIT-ADVENTURE-MAGE",
+    "V59-KAYKIT-ADVENTURE-ROGUE"
   ],
-  "asset_bytes": 5213381857,
-  "asset_index_sha256": "532ae0fdeb0d1cf8defae025fb3c2ec6ced03e5eb1cdaf2f96acc06ff696d36e",
-  "master_catalog_sha256": "d840a93e6cfb8a06401437c3ad6319cc1ca03de9c12290af5a3e720f6b38e7a0",
+  "asset_bytes": 5227860181,
+  "asset_index_sha256": "bf55b0733987dbd27b02cb6d92b72c69f330aa9b492958730f60a8dd9ac471d7",
+  "master_catalog_sha256": "9fc6e8808312784fccb1e1ee068f0d60cc22f3e9a7a61b0debd03ee0479f10d4",
   "categories": {
     "vehicles machinery": 728,
     "objects": 1196,
@@ -3233,6 +3237,6 @@
     "environments": 337,
     "clothing": 82,
     "materials": 7,
-    "historical humans": 28
+    "historical humans": 32
   }
 }
