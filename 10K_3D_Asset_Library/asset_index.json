@@ -144201,5 +144201,41 @@
     "muse_compatibility_status": "PENDING",
     "context": "China, Qing dynasty (1644-1911), Qianlong mark and reign (1736-95). Cleveland Museum of Art accession 1989.330",
     "regional_reference": null
+  },
+  {
+    "asset_id": "V32-CMA-140263",
+    "asset_name": "Female Figure with Crane and Squirrel",
+    "classification": "International",
+    "category": "objects",
+    "batch": 209,
+    "original_source_url": "https://openaccess-api.clevelandart.org/api/artworks/140263",
+    "original_creator": "Cleveland Museum of Art (3D model provider)",
+    "license": "CC0-1.0",
+    "license_evidence": "https://openaccess-api.clevelandart.org/api/artworks/140263",
+    "primary_repository_path": "Assets/International/V32-CMA-140263.glb",
+    "repository": "muse-3d-objects",
+    "revision": "cf1f0dccd8772029a253499e5b63d3852881b9ae",
+    "files": [
+      {
+        "path": "Assets/International/V32-CMA-140263.glb",
+        "bytes": 4739104,
+        "sha256": "1c29c4465d92483725201bb615dc1b94b4c1c57fe551949559e58fd08b91c16c",
+        "package": {
+          "path": "Delivery/V25/V32-CMA-140263.glb.gz",
+          "git_blob": "939dfcc3bdb911702b4ebf0c82b36b0c08f73c5c",
+          "sha256": "4ff6e88dcd663afd817994f57e8c9f314624c43cbbf7303c52c6b33797a868a8",
+          "bytes": 4722136,
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/939dfcc3bdb911702b4ebf0c82b36b0c08f73c5c"
+        }
+      }
+    ],
+    "sha256": "1c29c4465d92483725201bb615dc1b94b4c1c57fe551949559e58fd08b91c16c",
+    "preview_path": "https://github.com/oddlyloopchannelofficial-max/3d_animation/blob/v21-10k-real-acquisition/10K_3D_Asset_Library/Master_Control/Previews/V32-CMA-140263.jpg",
+    "github_verification_status": "PINNED",
+    "validation": "Master_Control/QUALITY_TRACKER.json#V32-CMA-140263",
+    "production_approval_status": "PENDING",
+    "muse_compatibility_status": "PENDING",
+    "context": "China, Qing dynasty (1644-1911), Kangxi reign (1662-1722). Cleveland Museum of Art accession 1964.240",
+    "regional_reference": null
   }
 ]

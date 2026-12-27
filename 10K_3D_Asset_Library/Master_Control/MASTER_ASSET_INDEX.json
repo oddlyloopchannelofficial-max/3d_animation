@@ -249220,5 +249220,82 @@
     ],
     "validation": "Master_Control/QUALITY_TRACKER.json",
     "visual_review": "Single view screened. Production review pending."
+  },
+  {
+    "id": "V32-CMA-140263",
+    "name": "Female Figure with Crane and Squirrel",
+    "source": "https://openaccess-api.clevelandart.org/api/artworks/140263",
+    "download": "https://3d.clevelandart.org/1964.240/mobile/1964.240.glb",
+    "sha256": "1c29c4465d92483725201bb615dc1b94b4c1c57fe551949559e58fd08b91c16c",
+    "bytes": 4739104,
+    "path": "Assets/International/V32-CMA-140263.glb",
+    "batch": 209,
+    "region": "International",
+    "context": "China, Qing dynasty (1644-1911), Kangxi reign (1662-1722). Cleveland Museum of Art accession 1964.240",
+    "regional_reference": null,
+    "repo": "muse-3d-objects",
+    "category": "objects",
+    "primary_sha256": "1c29c4465d92483725201bb615dc1b94b4c1c57fe551949559e58fd08b91c16c",
+    "files": [
+      {
+        "path": "Assets/International/V32-CMA-140263.glb",
+        "bytes": 4739104,
+        "sha256": "1c29c4465d92483725201bb615dc1b94b4c1c57fe551949559e58fd08b91c16c",
+        "package": {
+          "path": "Delivery/V25/V32-CMA-140263.glb.gz",
+          "git_blob": "939dfcc3bdb911702b4ebf0c82b36b0c08f73c5c",
+          "sha256": "4ff6e88dcd663afd817994f57e8c9f314624c43cbbf7303c52c6b33797a868a8",
+          "bytes": 4722136,
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/939dfcc3bdb911702b4ebf0c82b36b0c08f73c5c"
+        }
+      }
+    ],
+    "remote_commit": "cf1f0dccd8772029a253499e5b63d3852881b9ae",
+    "remote_verified": true,
+    "master_commit": null,
+    "repository_url": "https://github.com/oddlyloopchannelofficial-max/muse-3d-objects",
+    "preview": "Master_Control/Previews/V32-CMA-140263.jpg",
+    "preview_local": "Previews/V32-CMA-140263.jpg",
+    "preview_file": {
+      "path": "Previews/V32-CMA-140263.jpg",
+      "bytes": 8490,
+      "sha256": "f117de26ee5368ab6f5f05549a4b34c1a414f8a04cdfdbd124dcfd0f4dd7b006"
+    },
+    "preview_url": "https://github.com/oddlyloopchannelofficial-max/3d_animation/blob/v21-10k-real-acquisition/10K_3D_Asset_Library/Master_Control/Previews/V32-CMA-140263.jpg",
+    "license": "CC0-1.0",
+    "creator": "Cleveland Museum of Art (3D model provider)",
+    "evidence": "https://openaccess-api.clevelandart.org/api/artworks/140263",
+    "redistribution": "CC0-1.0",
+    "attribution_required": false,
+    "quality_grade": "REVIEW_REQUIRED",
+    "status": "REVIEW_REQUIRED",
+    "selectable": false,
+    "counted_download": true,
+    "dependencies": [],
+    "textures": 3,
+    "muse_compatibility": "LIVE_TEST_PENDING",
+    "tags": [
+      "female",
+      "figure",
+      "with",
+      "crane",
+      "and",
+      "squirrel",
+      "china,",
+      "qing",
+      "dynasty",
+      "(1644-1911),",
+      "kangxi",
+      "reign",
+      "(1662-1722).",
+      "cleveland",
+      "museum",
+      "of",
+      "art",
+      "accession",
+      "1964.240"
+    ],
+    "validation": "Master_Control/QUALITY_TRACKER.json",
+    "visual_review": "Single view screened. Production review pending."
   }
 ]

@@ -1,0 +1,40 @@
+{
+  "candidate_review": {
+    "refs": [],
+    "omit": []
+  },
+  "previous_master": "1f36238f801fe50ffd7268f636991dc09c27e9d0",
+  "receipts": [
+    {
+      "sha": "cf1f0dccd8772029a253499e5b63d3852881b9ae",
+      "repo": "oddlyloopchannelofficial-max/muse-3d-objects",
+      "entries": [
+        {
+          "path": "Delivery/V25/V32-CMA-140263.glb.gz",
+          "sha": "939dfcc3bdb911702b4ebf0c82b36b0c08f73c5c",
+          "verified": true,
+          "source": "https://openaccess-api.clevelandart.org/api/artworks/140263",
+          "license": "CC0-1.0",
+          "evidence": "https://openaccess-api.clevelandart.org/api/artworks/140263",
+          "packed_sha256": "4ff6e88dcd663afd817994f57e8c9f314624c43cbbf7303c52c6b33797a868a8",
+          "slug": "140263",
+          "sha256": "1c29c4465d92483725201bb615dc1b94b4c1c57fe551949559e58fd08b91c16c",
+          "ref": null,
+          "url": "https://openaccess-api.clevelandart.org/api/artworks/140263",
+          "download": "https://3d.clevelandart.org/1964.240/mobile/1964.240.glb",
+          "name": "Female Figure with Crane and Squirrel",
+          "geometry": "97eed41d1cae2f7c51bbb7cad33a6b95e0b5bc7c399c2d4ae4c2ce28fc082832",
+          "scene": "China, Qing dynasty (1644-1911), Kangxi reign (1662-1722)",
+          "accession": "1964.240",
+          "published_sha256": "1c29c4465d92483725201bb615dc1b94b4c1c57fe551949559e58fd08b91c16c",
+          "artists": [],
+          "rights": "CC0"
+        }
+      ]
+    }
+  ],
+  "original_bytes": 4739104,
+  "packed_bytes": 4722136,
+  "excluded": {},
+  "verification": "Remote Git checkout, blob ID, gzip CRC and catalog byte count and original SHA256, normalized vertices compared against available fingerprints. Blender mesh and image checks. Single view screened."
+}
