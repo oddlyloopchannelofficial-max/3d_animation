@@ -1,0 +1,40 @@
+{
+  "candidate_review": {
+    "refs": [],
+    "omit": []
+  },
+  "previous_master": "73d1e77757a1f557d528937411bfa8b6dd1b2201",
+  "receipts": [
+    {
+      "sha": "2f8f39d3fde63e67588871f5fad234a837af1bc0",
+      "repo": "oddlyloopchannelofficial-max/muse-3d-objects",
+      "entries": [
+        {
+          "path": "Delivery/V25/V32-CMA-138016.glb.gz",
+          "sha": "6e430d8876119009e8441b28256dba48e1dcd8ec",
+          "verified": true,
+          "source": "https://openaccess-api.clevelandart.org/api/artworks/138016",
+          "license": "CC0-1.0",
+          "evidence": "https://openaccess-api.clevelandart.org/api/artworks/138016",
+          "packed_sha256": "32fae5b29d654bf38f220cc322ea0d094516bbefc7bbfe8918eaebed85d7cf74",
+          "slug": "138016",
+          "sha256": "84acab684aa1989aa885b118ddf6773b5981e041afc21259037b60e3abcaec38",
+          "ref": null,
+          "url": "https://openaccess-api.clevelandart.org/api/artworks/138016",
+          "download": "https://3d.clevelandart.org/1962.281/mobile/1962.281.glb",
+          "name": "Tripod (Ding)",
+          "geometry": "4da95b5c09a15e4ecfcd16c73ac1e764497570d5623197e5b5241c1a44086a8e",
+          "scene": "China, Shang dynasty (c. 1600–c. 1046 BCE), Anyang phase (c. 1250–1046 BCE)",
+          "accession": "1962.281",
+          "published_sha256": "84acab684aa1989aa885b118ddf6773b5981e041afc21259037b60e3abcaec38",
+          "artists": [],
+          "rights": "CC0"
+        }
+      ]
+    }
+  ],
+  "original_bytes": 10688216,
+  "packed_bytes": 10622872,
+  "excluded": {},
+  "verification": "Remote Git checkout, blob ID, gzip CRC and catalog byte count and original SHA256, normalized vertices compared against available fingerprints. Blender mesh and image checks. Single view screened."
+}

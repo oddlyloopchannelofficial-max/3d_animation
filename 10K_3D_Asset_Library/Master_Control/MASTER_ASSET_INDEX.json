@@ -248490,5 +248490,83 @@
     ],
     "validation": "Master_Control/QUALITY_TRACKER.json",
     "visual_review": "Single view screened. Production review pending."
+  },
+  {
+    "id": "V32-CMA-138016",
+    "name": "Tripod (Ding)",
+    "source": "https://openaccess-api.clevelandart.org/api/artworks/138016",
+    "download": "https://3d.clevelandart.org/1962.281/mobile/1962.281.glb",
+    "sha256": "84acab684aa1989aa885b118ddf6773b5981e041afc21259037b60e3abcaec38",
+    "bytes": 10688216,
+    "path": "Assets/International/V32-CMA-138016.glb",
+    "batch": 199,
+    "region": "International",
+    "context": "China, Shang dynasty (c. 1600–c. 1046 BCE), Anyang phase (c. 1250–1046 BCE). Cleveland Museum of Art accession 1962.281",
+    "regional_reference": null,
+    "repo": "muse-3d-objects",
+    "category": "objects",
+    "primary_sha256": "84acab684aa1989aa885b118ddf6773b5981e041afc21259037b60e3abcaec38",
+    "files": [
+      {
+        "path": "Assets/International/V32-CMA-138016.glb",
+        "bytes": 10688216,
+        "sha256": "84acab684aa1989aa885b118ddf6773b5981e041afc21259037b60e3abcaec38",
+        "package": {
+          "path": "Delivery/V25/V32-CMA-138016.glb.gz",
+          "git_blob": "6e430d8876119009e8441b28256dba48e1dcd8ec",
+          "sha256": "32fae5b29d654bf38f220cc322ea0d094516bbefc7bbfe8918eaebed85d7cf74",
+          "bytes": 10622872,
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/6e430d8876119009e8441b28256dba48e1dcd8ec"
+        }
+      }
+    ],
+    "remote_commit": "2f8f39d3fde63e67588871f5fad234a837af1bc0",
+    "remote_verified": true,
+    "master_commit": null,
+    "repository_url": "https://github.com/oddlyloopchannelofficial-max/muse-3d-objects",
+    "preview": "Master_Control/Previews/V32-CMA-138016.jpg",
+    "preview_local": "Previews/V32-CMA-138016.jpg",
+    "preview_file": {
+      "path": "Previews/V32-CMA-138016.jpg",
+      "bytes": 10570,
+      "sha256": "52fcbe2fb67a880a3addac0d9a5771fc2466f099928781d40f0ebf1a72dc08de"
+    },
+    "preview_url": "https://github.com/oddlyloopchannelofficial-max/3d_animation/blob/v21-10k-real-acquisition/10K_3D_Asset_Library/Master_Control/Previews/V32-CMA-138016.jpg",
+    "license": "CC0-1.0",
+    "creator": "Cleveland Museum of Art (3D model provider)",
+    "evidence": "https://openaccess-api.clevelandart.org/api/artworks/138016",
+    "redistribution": "CC0-1.0",
+    "attribution_required": false,
+    "quality_grade": "REVIEW_REQUIRED",
+    "status": "REVIEW_REQUIRED",
+    "selectable": false,
+    "counted_download": true,
+    "dependencies": [],
+    "textures": 4,
+    "muse_compatibility": "LIVE_TEST_PENDING",
+    "tags": [
+      "tripod",
+      "(ding)",
+      "china,",
+      "shang",
+      "dynasty",
+      "(c.",
+      "1600–c.",
+      "1046",
+      "bce),",
+      "anyang",
+      "phase",
+      "(c.",
+      "1250–1046",
+      "bce).",
+      "cleveland",
+      "museum",
+      "of",
+      "art",
+      "accession",
+      "1962.281"
+    ],
+    "validation": "Master_Control/QUALITY_TRACKER.json",
+    "visual_review": "Single view screened. Production review pending."
   }
 ]

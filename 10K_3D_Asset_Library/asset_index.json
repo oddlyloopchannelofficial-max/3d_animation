@@ -143841,5 +143841,41 @@
     "muse_compatibility_status": "PENDING",
     "context": "Cambodia, probably Angkor. Cleveland Museum of Art accession 1987.14",
     "regional_reference": null
+  },
+  {
+    "asset_id": "V32-CMA-138016",
+    "asset_name": "Tripod (Ding)",
+    "classification": "International",
+    "category": "objects",
+    "batch": 199,
+    "original_source_url": "https://openaccess-api.clevelandart.org/api/artworks/138016",
+    "original_creator": "Cleveland Museum of Art (3D model provider)",
+    "license": "CC0-1.0",
+    "license_evidence": "https://openaccess-api.clevelandart.org/api/artworks/138016",
+    "primary_repository_path": "Assets/International/V32-CMA-138016.glb",
+    "repository": "muse-3d-objects",
+    "revision": "2f8f39d3fde63e67588871f5fad234a837af1bc0",
+    "files": [
+      {
+        "path": "Assets/International/V32-CMA-138016.glb",
+        "bytes": 10688216,
+        "sha256": "84acab684aa1989aa885b118ddf6773b5981e041afc21259037b60e3abcaec38",
+        "package": {
+          "path": "Delivery/V25/V32-CMA-138016.glb.gz",
+          "git_blob": "6e430d8876119009e8441b28256dba48e1dcd8ec",
+          "sha256": "32fae5b29d654bf38f220cc322ea0d094516bbefc7bbfe8918eaebed85d7cf74",
+          "bytes": 10622872,
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/6e430d8876119009e8441b28256dba48e1dcd8ec"
+        }
+      }
+    ],
+    "sha256": "84acab684aa1989aa885b118ddf6773b5981e041afc21259037b60e3abcaec38",
+    "preview_path": "https://github.com/oddlyloopchannelofficial-max/3d_animation/blob/v21-10k-real-acquisition/10K_3D_Asset_Library/Master_Control/Previews/V32-CMA-138016.jpg",
+    "github_verification_status": "PINNED",
+    "validation": "Master_Control/QUALITY_TRACKER.json#V32-CMA-138016",
+    "production_approval_status": "PENDING",
+    "muse_compatibility_status": "PENDING",
+    "context": "China, Shang dynasty (c. 1600–c. 1046 BCE), Anyang phase (c. 1250–1046 BCE). Cleveland Museum of Art accession 1962.281",
+    "regional_reference": null
   }
 ]
