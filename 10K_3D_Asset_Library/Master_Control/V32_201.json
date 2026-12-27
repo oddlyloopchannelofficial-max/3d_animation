@@ -1,0 +1,40 @@
+{
+  "candidate_review": {
+    "refs": [],
+    "omit": []
+  },
+  "previous_master": "1639d5727199828a06f5f96c00f6bd28713c26dd",
+  "receipts": [
+    {
+      "sha": "d403b146eedf7bc069fc20a502890a3451cd4b1c",
+      "repo": "oddlyloopchannelofficial-max/muse-3d-objects",
+      "entries": [
+        {
+          "path": "Delivery/V25/V32-CMA-170222.glb.gz",
+          "sha": "fabfc19d051f07d1f65cad1dcb794a2c9f40424a",
+          "verified": true,
+          "source": "https://openaccess-api.clevelandart.org/api/artworks/170222",
+          "license": "CC0-1.0",
+          "evidence": "https://openaccess-api.clevelandart.org/api/artworks/170222",
+          "packed_sha256": "00ad682ad71a632b415ef5ad8f483c30592c6443d109b4ef2afd5dbd90be1ee7",
+          "slug": "170222",
+          "sha256": "7c10d31cdc2a3f9bab381b7e0410c77afcd3a4da9b1502cc6249a3b52b4c609d",
+          "ref": null,
+          "url": "https://openaccess-api.clevelandart.org/api/artworks/170222",
+          "download": "https://3d.clevelandart.org/2012.40/mobile/2012.40.glb",
+          "name": "Seated Zenki and Koki",
+          "geometry": "ea07af36de2f4f5a619a88297ae0bbba24881be9cfb6d8456bf947f27d6c767a",
+          "scene": "Japan, Muromachi period (1392–1573)",
+          "accession": "2012.40",
+          "published_sha256": "7c10d31cdc2a3f9bab381b7e0410c77afcd3a4da9b1502cc6249a3b52b4c609d",
+          "artists": [],
+          "rights": "CC0"
+        }
+      ]
+    }
+  ],
+  "original_bytes": 18991892,
+  "packed_bytes": 18951814,
+  "excluded": {},
+  "verification": "Remote Git checkout, blob ID, gzip CRC and catalog byte count and original SHA256, normalized vertices compared against available fingerprints. Blender mesh and image checks. Single view screened."
+}

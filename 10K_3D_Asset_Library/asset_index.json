@@ -143913,5 +143913,41 @@
     "muse_compatibility_status": "PENDING",
     "context": "South Italy or Sicily, 12th century. Cleveland Museum of Art accession 1930.740",
     "regional_reference": null
+  },
+  {
+    "asset_id": "V32-CMA-170222",
+    "asset_name": "Seated Zenki and Koki",
+    "classification": "International",
+    "category": "objects",
+    "batch": 201,
+    "original_source_url": "https://openaccess-api.clevelandart.org/api/artworks/170222",
+    "original_creator": "Cleveland Museum of Art (3D model provider)",
+    "license": "CC0-1.0",
+    "license_evidence": "https://openaccess-api.clevelandart.org/api/artworks/170222",
+    "primary_repository_path": "Assets/International/V32-CMA-170222.glb",
+    "repository": "muse-3d-objects",
+    "revision": "d403b146eedf7bc069fc20a502890a3451cd4b1c",
+    "files": [
+      {
+        "path": "Assets/International/V32-CMA-170222.glb",
+        "bytes": 18991892,
+        "sha256": "7c10d31cdc2a3f9bab381b7e0410c77afcd3a4da9b1502cc6249a3b52b4c609d",
+        "package": {
+          "path": "Delivery/V25/V32-CMA-170222.glb.gz",
+          "git_blob": "fabfc19d051f07d1f65cad1dcb794a2c9f40424a",
+          "sha256": "00ad682ad71a632b415ef5ad8f483c30592c6443d109b4ef2afd5dbd90be1ee7",
+          "bytes": 18951814,
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/fabfc19d051f07d1f65cad1dcb794a2c9f40424a"
+        }
+      }
+    ],
+    "sha256": "7c10d31cdc2a3f9bab381b7e0410c77afcd3a4da9b1502cc6249a3b52b4c609d",
+    "preview_path": "https://github.com/oddlyloopchannelofficial-max/3d_animation/blob/v21-10k-real-acquisition/10K_3D_Asset_Library/Master_Control/Previews/V32-CMA-170222.jpg",
+    "github_verification_status": "PINNED",
+    "validation": "Master_Control/QUALITY_TRACKER.json#V32-CMA-170222",
+    "production_approval_status": "PENDING",
+    "muse_compatibility_status": "PENDING",
+    "context": "Japan, Muromachi period (1392–1573). Cleveland Museum of Art accession 2012.40",
+    "regional_reference": null
   }
 ]

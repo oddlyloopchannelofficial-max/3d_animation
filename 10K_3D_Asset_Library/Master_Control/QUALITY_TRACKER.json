@@ -108866,5 +108866,85 @@
         2048
       ]
     ]
+  },
+  "V32-CMA-170222": {
+    "vertices": 408204,
+    "faces": 136068,
+    "edges": 408204,
+    "small_faces": 0,
+    "uv": true,
+    "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+    "solid_primitives": 0,
+    "materials": 2,
+    "images": [
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ]
+    ],
+    "bounds": [
+      0.59716,
+      0.30161,
+      0.30368
+    ],
+    "armatures": 0,
+    "actions": 1,
+    "geometry": "ea07af36de2f4f5a619a88297ae0bbba24881be9cfb6d8456bf947f27d6c767a",
+    "blender": "4.3.2",
+    "textures": [
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ]
+    ],
+    "finite_animation_curves_by_action_frame_range_and_count": {
+      "Axe Animation_Axe Controller_3": [
+        [
+          1.0,
+          500.0
+        ],
+        7
+      ]
+    }
   }
 }
