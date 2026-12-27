@@ -249856,5 +249856,76 @@
     ],
     "validation": "Master_Control/QUALITY_TRACKER.json",
     "visual_review": "Single view screened. Production review pending."
+  },
+  {
+    "id": "V32-CMA-108847",
+    "name": "Figurine of Demeter with Pig",
+    "source": "https://openaccess-api.clevelandart.org/api/artworks/108847",
+    "download": "https://3d.clevelandart.org/1926.521/mobile/1926.521.glb",
+    "sha256": "67db4b224c55910de4a9c3e4992eaf8eed358dadde67e520c12bff8bde40c2a0",
+    "bytes": 8142000,
+    "path": "Assets/International/V32-CMA-108847.glb",
+    "batch": 218,
+    "region": "International",
+    "context": "Greece, Athens. Cleveland Museum of Art accession 1926.521",
+    "regional_reference": null,
+    "repo": "muse-3d-objects",
+    "category": "objects",
+    "primary_sha256": "67db4b224c55910de4a9c3e4992eaf8eed358dadde67e520c12bff8bde40c2a0",
+    "files": [
+      {
+        "path": "Assets/International/V32-CMA-108847.glb",
+        "bytes": 8142000,
+        "sha256": "67db4b224c55910de4a9c3e4992eaf8eed358dadde67e520c12bff8bde40c2a0",
+        "package": {
+          "path": "Delivery/V25/V32-CMA-108847.glb.gz",
+          "git_blob": "35cf8aa6a0dec9d912956a5df6689dcbf983bc91",
+          "sha256": "40179f19fec3a7eab7393c301feb3a58b27bdb6c578618d67419c744f9416561",
+          "bytes": 8119778,
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/35cf8aa6a0dec9d912956a5df6689dcbf983bc91"
+        }
+      }
+    ],
+    "remote_commit": "8dd599360a1d3b0260c1450a0807dd9f112201e8",
+    "remote_verified": true,
+    "master_commit": null,
+    "repository_url": "https://github.com/oddlyloopchannelofficial-max/muse-3d-objects",
+    "preview": "Master_Control/Previews/V32-CMA-108847.jpg",
+    "preview_local": "Previews/V32-CMA-108847.jpg",
+    "preview_file": {
+      "path": "Previews/V32-CMA-108847.jpg",
+      "bytes": 6769,
+      "sha256": "98fcc13b6cf6bfb4be8a899f698fc73628d087071e50dd56dcb993855dcaace9"
+    },
+    "preview_url": "https://github.com/oddlyloopchannelofficial-max/3d_animation/blob/v21-10k-real-acquisition/10K_3D_Asset_Library/Master_Control/Previews/V32-CMA-108847.jpg",
+    "license": "CC0-1.0",
+    "creator": "Cleveland Museum of Art (3D model provider)",
+    "evidence": "https://openaccess-api.clevelandart.org/api/artworks/108847",
+    "redistribution": "CC0-1.0",
+    "attribution_required": false,
+    "quality_grade": "REVIEW_REQUIRED",
+    "status": "REVIEW_REQUIRED",
+    "selectable": false,
+    "counted_download": true,
+    "dependencies": [],
+    "textures": 3,
+    "muse_compatibility": "LIVE_TEST_PENDING",
+    "tags": [
+      "figurine",
+      "of",
+      "demeter",
+      "with",
+      "pig",
+      "greece,",
+      "athens.",
+      "cleveland",
+      "museum",
+      "of",
+      "art",
+      "accession",
+      "1926.521"
+    ],
+    "validation": "Master_Control/QUALITY_TRACKER.json",
+    "visual_review": "Single view screened. Production review pending."
   }
 ]

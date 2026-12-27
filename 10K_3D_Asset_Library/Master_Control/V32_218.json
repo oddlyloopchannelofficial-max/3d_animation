@@ -1,0 +1,40 @@
+{
+  "candidate_review": {
+    "refs": [],
+    "omit": []
+  },
+  "previous_master": "c990c80682c05a8df1867b7ccb6865fd5436b8fa",
+  "receipts": [
+    {
+      "sha": "8dd599360a1d3b0260c1450a0807dd9f112201e8",
+      "repo": "oddlyloopchannelofficial-max/muse-3d-objects",
+      "entries": [
+        {
+          "path": "Delivery/V25/V32-CMA-108847.glb.gz",
+          "sha": "35cf8aa6a0dec9d912956a5df6689dcbf983bc91",
+          "verified": true,
+          "source": "https://openaccess-api.clevelandart.org/api/artworks/108847",
+          "license": "CC0-1.0",
+          "evidence": "https://openaccess-api.clevelandart.org/api/artworks/108847",
+          "packed_sha256": "40179f19fec3a7eab7393c301feb3a58b27bdb6c578618d67419c744f9416561",
+          "slug": "108847",
+          "sha256": "67db4b224c55910de4a9c3e4992eaf8eed358dadde67e520c12bff8bde40c2a0",
+          "ref": null,
+          "url": "https://openaccess-api.clevelandart.org/api/artworks/108847",
+          "download": "https://3d.clevelandart.org/1926.521/mobile/1926.521.glb",
+          "name": "Figurine of Demeter with Pig",
+          "geometry": "8d0bd46170727332e62df3ebacc97089ad6bb82ddae9e14e3b366995d8caec95",
+          "scene": "Greece, Athens",
+          "accession": "1926.521",
+          "published_sha256": "67db4b224c55910de4a9c3e4992eaf8eed358dadde67e520c12bff8bde40c2a0",
+          "artists": [],
+          "rights": "CC0"
+        }
+      ]
+    }
+  ],
+  "original_bytes": 8142000,
+  "packed_bytes": 8119778,
+  "excluded": {},
+  "verification": "Remote Git checkout, blob ID, gzip CRC and catalog byte count and original SHA256, normalized vertices compared against available fingerprints. Blender mesh and image checks. Single view screened."
+}
