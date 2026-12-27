@@ -1,0 +1,59 @@
+{
+  "candidate_review": {
+    "refs": [],
+    "omit": []
+  },
+  "previous_master": "4246e8c3365cce2550858787a4acf2069a05d580",
+  "receipts": [
+    {
+      "sha": "d1cf82967ce4256ff34d575ce592d198e8616b50",
+      "repo": "oddlyloopchannelofficial-max/muse-3d-objects",
+      "entries": [
+        {
+          "path": "Delivery/V25/V32-CMA-119132.glb.gz",
+          "sha": "bfc1ff38ad91768f92a4b04748906125114329f7",
+          "verified": true,
+          "source": "https://openaccess-api.clevelandart.org/api/artworks/119132",
+          "license": "CC0-1.0",
+          "evidence": "https://openaccess-api.clevelandart.org/api/artworks/119132",
+          "packed_sha256": "3966c1e11e6bcee91feaa3b06c6436ed687d1b2dff13f53a8be530b50b24c93a",
+          "slug": "119132",
+          "sha256": "63c5f403f3a0435e07d587dedcb6b9622d4199741a893497f16ef90fe081312d",
+          "ref": null,
+          "url": "https://openaccess-api.clevelandart.org/api/artworks/119132",
+          "download": "https://3d.clevelandart.org/1940.128/mobile/1940.128.glb",
+          "name": "Mourner from the Tomb of Philip the Bold, Duke of Burgundy (1364–1404)",
+          "geometry": "f76469ade060e486c9fe8d55f4c6661c67cb53b1bf723f1080a52713d383b34c",
+          "scene": "Netherlands, active Dijon, 15th century",
+          "accession": "1940.128",
+          "published_sha256": "63c5f403f3a0435e07d587dedcb6b9622d4199741a893497f16ef90fe081312d",
+          "artists": [
+            {
+              "id": 9759,
+              "description": "Claus de Werve (Netherlandish, 1380–1439)",
+              "extent": null,
+              "qualifier": null,
+              "role": "artist",
+              "use_in_caption": true,
+              "include_extent": false,
+              "weight": 1,
+              "biography": "active in Burgundy (mostly Dijon) from 1396 until his death.",
+              "name_in_original_language": null,
+              "name": "Claus de Werve",
+              "origin": "(Netherlandish, 1380–1439)",
+              "birth_year": "1380",
+              "death_year": "1439",
+              "gender": "male",
+              "last_updated_in_athena": "2022-09-21T17:22:07.5"
+            }
+          ],
+          "rights": "CC0"
+        }
+      ]
+    }
+  ],
+  "original_bytes": 5255940,
+  "packed_bytes": 5250837,
+  "excluded": {},
+  "verification": "Remote Git checkout, blob ID, gzip CRC and catalog byte count and original SHA256, normalized vertices compared against available fingerprints. Blender mesh and image checks. Single view screened."
+}
