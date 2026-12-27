@@ -1,0 +1,40 @@
+{
+  "candidate_review": {
+    "refs": [],
+    "omit": []
+  },
+  "previous_master": "6b2794d84e8426610c8cf2dffc45c48cb5b7d62a",
+  "receipts": [
+    {
+      "sha": "1cb6163bf28f7e1fd5845d4c5a6246c957bb91cf",
+      "repo": "oddlyloopchannelofficial-max/muse-3d-objects",
+      "entries": [
+        {
+          "path": "Delivery/V25/V32-CMA-98666.glb.gz",
+          "sha": "aef7768abe50cb87b5d97bea057490469da8d56c",
+          "verified": true,
+          "source": "https://openaccess-api.clevelandart.org/api/artworks/98666",
+          "license": "CC0-1.0",
+          "evidence": "https://openaccess-api.clevelandart.org/api/artworks/98666",
+          "packed_sha256": "10c8c12740f899a8cb67e8eb8628267189b49fda4199724b4ccbec1b5c32d339",
+          "slug": "98666",
+          "sha256": "f3ec1ee9c172b1cbbaae3aa94d2dbc071e5f846c442b9fb77e10a2122c6ceac6",
+          "ref": null,
+          "url": "https://openaccess-api.clevelandart.org/api/artworks/98666",
+          "download": "https://3d.clevelandart.org/1918.362/mobile/1918.362.glb",
+          "name": "Lute",
+          "geometry": "c8977f82a90079b06dbf76f929ecccc88f100c6406aa9d3fb76e37f9f66cbef9",
+          "scene": "Italy, Venice",
+          "accession": "1918.362",
+          "published_sha256": "f3ec1ee9c172b1cbbaae3aa94d2dbc071e5f846c442b9fb77e10a2122c6ceac6",
+          "artists": [],
+          "rights": "CC0"
+        }
+      ]
+    }
+  ],
+  "original_bytes": 8631476,
+  "packed_bytes": 8618556,
+  "excluded": {},
+  "verification": "Remote Git checkout, blob ID, gzip CRC and catalog byte count and original SHA256, normalized vertices compared against available fingerprints. Blender mesh and image checks. Single view screened."
+}

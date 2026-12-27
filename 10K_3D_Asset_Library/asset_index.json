@@ -144705,5 +144705,41 @@
     "muse_compatibility_status": "PENDING",
     "context": "Byzantium. Cleveland Museum of Art accession 2001.25",
     "regional_reference": null
+  },
+  {
+    "asset_id": "V32-CMA-98666",
+    "asset_name": "Lute",
+    "classification": "International",
+    "category": "objects",
+    "batch": 223,
+    "original_source_url": "https://openaccess-api.clevelandart.org/api/artworks/98666",
+    "original_creator": "Cleveland Museum of Art (3D model provider)",
+    "license": "CC0-1.0",
+    "license_evidence": "https://openaccess-api.clevelandart.org/api/artworks/98666",
+    "primary_repository_path": "Assets/International/V32-CMA-98666.glb",
+    "repository": "muse-3d-objects",
+    "revision": "1cb6163bf28f7e1fd5845d4c5a6246c957bb91cf",
+    "files": [
+      {
+        "path": "Assets/International/V32-CMA-98666.glb",
+        "bytes": 8631476,
+        "sha256": "f3ec1ee9c172b1cbbaae3aa94d2dbc071e5f846c442b9fb77e10a2122c6ceac6",
+        "package": {
+          "path": "Delivery/V25/V32-CMA-98666.glb.gz",
+          "git_blob": "aef7768abe50cb87b5d97bea057490469da8d56c",
+          "sha256": "10c8c12740f899a8cb67e8eb8628267189b49fda4199724b4ccbec1b5c32d339",
+          "bytes": 8618556,
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/aef7768abe50cb87b5d97bea057490469da8d56c"
+        }
+      }
+    ],
+    "sha256": "f3ec1ee9c172b1cbbaae3aa94d2dbc071e5f846c442b9fb77e10a2122c6ceac6",
+    "preview_path": "https://github.com/oddlyloopchannelofficial-max/3d_animation/blob/v21-10k-real-acquisition/10K_3D_Asset_Library/Master_Control/Previews/V32-CMA-98666.jpg",
+    "github_verification_status": "PINNED",
+    "validation": "Master_Control/QUALITY_TRACKER.json#V32-CMA-98666",
+    "production_approval_status": "PENDING",
+    "muse_compatibility_status": "PENDING",
+    "context": "Italy, Venice. Cleveland Museum of Art accession 1918.362",
+    "regional_reference": null
   }
 ]
