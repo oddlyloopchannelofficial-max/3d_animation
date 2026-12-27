@@ -1,0 +1,40 @@
+{
+  "candidate_review": {
+    "refs": [],
+    "omit": []
+  },
+  "previous_master": "5cf85ad43afa05c795726b3b95614f195b820328",
+  "receipts": [
+    {
+      "sha": "749befae00cfbeb938557f29e6b2fddf2e5a6cc1",
+      "repo": "oddlyloopchannelofficial-max/muse-3d-objects",
+      "entries": [
+        {
+          "path": "Delivery/V25/V32-CMA-153607.glb.gz",
+          "sha": "49c1a4efe88b0a9d5063f1ac01000c6f41f485d9",
+          "verified": true,
+          "source": "https://openaccess-api.clevelandart.org/api/artworks/153607",
+          "license": "CC0-1.0",
+          "evidence": "https://openaccess-api.clevelandart.org/api/artworks/153607",
+          "packed_sha256": "510a06364640fa41d34eb5d149d099db4a82db2ee429bb8713ce3a03870f0cc1",
+          "slug": "153607",
+          "sha256": "a03ba592c63444ae26569d79614cc0bd7f32d6cdac5a5d76492ff1f34ba2a12f",
+          "ref": null,
+          "url": "https://openaccess-api.clevelandart.org/api/artworks/153607",
+          "download": "https://3d.clevelandart.org/1987.14/mobile/1987.14.glb",
+          "name": "Pair of naga finials",
+          "geometry": "8bf0297b9638582f9955dd5af3d3c856430b6b064e8c56f9cd64cc6a47fdcd0a",
+          "scene": "Cambodia, probably Angkor",
+          "accession": "1987.14",
+          "published_sha256": "a03ba592c63444ae26569d79614cc0bd7f32d6cdac5a5d76492ff1f34ba2a12f",
+          "artists": [],
+          "rights": "CC0"
+        }
+      ]
+    }
+  ],
+  "original_bytes": 16524340,
+  "packed_bytes": 16504828,
+  "excluded": {},
+  "verification": "Remote Git checkout, blob ID, gzip CRC and catalog byte count and original SHA256, normalized vertices compared against available fingerprints. Blender mesh and image checks. Single view screened."
+}

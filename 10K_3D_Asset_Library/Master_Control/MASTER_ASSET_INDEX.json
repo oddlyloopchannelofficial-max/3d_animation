@@ -248419,5 +248419,76 @@
     ],
     "validation": "Master_Control/QUALITY_TRACKER.json",
     "visual_review": "Single view screened. Production review pending."
+  },
+  {
+    "id": "V32-CMA-153607",
+    "name": "Pair of naga finials",
+    "source": "https://openaccess-api.clevelandart.org/api/artworks/153607",
+    "download": "https://3d.clevelandart.org/1987.14/mobile/1987.14.glb",
+    "sha256": "a03ba592c63444ae26569d79614cc0bd7f32d6cdac5a5d76492ff1f34ba2a12f",
+    "bytes": 16524340,
+    "path": "Assets/International/V32-CMA-153607.glb",
+    "batch": 198,
+    "region": "International",
+    "context": "Cambodia, probably Angkor. Cleveland Museum of Art accession 1987.14",
+    "regional_reference": null,
+    "repo": "muse-3d-objects",
+    "category": "objects",
+    "primary_sha256": "a03ba592c63444ae26569d79614cc0bd7f32d6cdac5a5d76492ff1f34ba2a12f",
+    "files": [
+      {
+        "path": "Assets/International/V32-CMA-153607.glb",
+        "bytes": 16524340,
+        "sha256": "a03ba592c63444ae26569d79614cc0bd7f32d6cdac5a5d76492ff1f34ba2a12f",
+        "package": {
+          "path": "Delivery/V25/V32-CMA-153607.glb.gz",
+          "git_blob": "49c1a4efe88b0a9d5063f1ac01000c6f41f485d9",
+          "sha256": "510a06364640fa41d34eb5d149d099db4a82db2ee429bb8713ce3a03870f0cc1",
+          "bytes": 16504828,
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/49c1a4efe88b0a9d5063f1ac01000c6f41f485d9"
+        }
+      }
+    ],
+    "remote_commit": "749befae00cfbeb938557f29e6b2fddf2e5a6cc1",
+    "remote_verified": true,
+    "master_commit": null,
+    "repository_url": "https://github.com/oddlyloopchannelofficial-max/muse-3d-objects",
+    "preview": "Master_Control/Previews/V32-CMA-153607.jpg",
+    "preview_local": "Previews/V32-CMA-153607.jpg",
+    "preview_file": {
+      "path": "Previews/V32-CMA-153607.jpg",
+      "bytes": 5720,
+      "sha256": "5feb0de483db85a2c58a1a7f2fc4e2bd8a8b1d39abf6852e07bc4250d7fcc1ca"
+    },
+    "preview_url": "https://github.com/oddlyloopchannelofficial-max/3d_animation/blob/v21-10k-real-acquisition/10K_3D_Asset_Library/Master_Control/Previews/V32-CMA-153607.jpg",
+    "license": "CC0-1.0",
+    "creator": "Cleveland Museum of Art (3D model provider)",
+    "evidence": "https://openaccess-api.clevelandart.org/api/artworks/153607",
+    "redistribution": "CC0-1.0",
+    "attribution_required": false,
+    "quality_grade": "REVIEW_REQUIRED",
+    "status": "REVIEW_REQUIRED",
+    "selectable": false,
+    "counted_download": true,
+    "dependencies": [],
+    "textures": 6,
+    "muse_compatibility": "LIVE_TEST_PENDING",
+    "tags": [
+      "pair",
+      "of",
+      "naga",
+      "finials",
+      "cambodia,",
+      "probably",
+      "angkor.",
+      "cleveland",
+      "museum",
+      "of",
+      "art",
+      "accession",
+      "1987.14"
+    ],
+    "validation": "Master_Control/QUALITY_TRACKER.json",
+    "visual_review": "Single view screened. Production review pending."
   }
 ]

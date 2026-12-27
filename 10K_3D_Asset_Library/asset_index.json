@@ -143805,5 +143805,41 @@
     "muse_compatibility_status": "PENDING",
     "context": "Germany, Lower Saxony?, Romanesque period, 11th century. Cleveland Museum of Art accession 1931.461",
     "regional_reference": null
+  },
+  {
+    "asset_id": "V32-CMA-153607",
+    "asset_name": "Pair of naga finials",
+    "classification": "International",
+    "category": "objects",
+    "batch": 198,
+    "original_source_url": "https://openaccess-api.clevelandart.org/api/artworks/153607",
+    "original_creator": "Cleveland Museum of Art (3D model provider)",
+    "license": "CC0-1.0",
+    "license_evidence": "https://openaccess-api.clevelandart.org/api/artworks/153607",
+    "primary_repository_path": "Assets/International/V32-CMA-153607.glb",
+    "repository": "muse-3d-objects",
+    "revision": "749befae00cfbeb938557f29e6b2fddf2e5a6cc1",
+    "files": [
+      {
+        "path": "Assets/International/V32-CMA-153607.glb",
+        "bytes": 16524340,
+        "sha256": "a03ba592c63444ae26569d79614cc0bd7f32d6cdac5a5d76492ff1f34ba2a12f",
+        "package": {
+          "path": "Delivery/V25/V32-CMA-153607.glb.gz",
+          "git_blob": "49c1a4efe88b0a9d5063f1ac01000c6f41f485d9",
+          "sha256": "510a06364640fa41d34eb5d149d099db4a82db2ee429bb8713ce3a03870f0cc1",
+          "bytes": 16504828,
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/49c1a4efe88b0a9d5063f1ac01000c6f41f485d9"
+        }
+      }
+    ],
+    "sha256": "a03ba592c63444ae26569d79614cc0bd7f32d6cdac5a5d76492ff1f34ba2a12f",
+    "preview_path": "https://github.com/oddlyloopchannelofficial-max/3d_animation/blob/v21-10k-real-acquisition/10K_3D_Asset_Library/Master_Control/Previews/V32-CMA-153607.jpg",
+    "github_verification_status": "PINNED",
+    "validation": "Master_Control/QUALITY_TRACKER.json#V32-CMA-153607",
+    "production_approval_status": "PENDING",
+    "muse_compatibility_status": "PENDING",
+    "context": "Cambodia, probably Angkor. Cleveland Museum of Art accession 1987.14",
+    "regional_reference": null
   }
 ]
