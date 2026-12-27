@@ -1,0 +1,40 @@
+{
+  "candidate_review": {
+    "refs": [],
+    "omit": []
+  },
+  "previous_master": "9b9e79337ed55e07fdea3f34b3863aa95829a31a",
+  "receipts": [
+    {
+      "sha": "0b0beb452f3699f0cf3b182d10a34e1a747403c3",
+      "repo": "oddlyloopchannelofficial-max/muse-3d-objects",
+      "entries": [
+        {
+          "path": "Delivery/V25/V32-CMA-94368.glb.gz",
+          "sha": "ad8eb4e7e384c64b3c7b95ed046281d0f0b0e2c7",
+          "verified": true,
+          "source": "https://openaccess-api.clevelandart.org/api/artworks/94368",
+          "license": "CC0-1.0",
+          "evidence": "https://openaccess-api.clevelandart.org/api/artworks/94368",
+          "packed_sha256": "10f5878dea041bd1dc317870f34b111d904fbab230c630363cde12e3f0e7ed6d",
+          "slug": "94368",
+          "sha256": "a994909d74baacd3fe6580dfe354f8854dc17ac2f23887eb8f33b9d3f0e774cd",
+          "ref": null,
+          "url": "https://openaccess-api.clevelandart.org/api/artworks/94368",
+          "download": "https://3d.clevelandart.org/1914.748/mobile/1914.748.glb",
+          "name": "Scarab",
+          "geometry": "ad7b4085b6439e7e04ef9b555bebb354a1010dec47e41677edb82bf97afa15d2",
+          "scene": "Egypt, Middle Kingdom (2040–1648 BCE), Dynasty 12",
+          "accession": "1914.748",
+          "published_sha256": "a994909d74baacd3fe6580dfe354f8854dc17ac2f23887eb8f33b9d3f0e774cd",
+          "artists": [],
+          "rights": "CC0"
+        }
+      ]
+    }
+  ],
+  "original_bytes": 3720432,
+  "packed_bytes": 3685639,
+  "excluded": {},
+  "verification": "Remote Git checkout, blob ID, gzip CRC and catalog byte count and original SHA256, normalized vertices compared against available fingerprints. Blender mesh and image checks. Single view screened."
+}
