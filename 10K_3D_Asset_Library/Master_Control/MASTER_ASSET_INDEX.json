@@ -249437,5 +249437,74 @@
     ],
     "validation": "Master_Control/QUALITY_TRACKER.json",
     "visual_review": "Single view screened. Production review pending."
+  },
+  {
+    "id": "V32-CMA-100025",
+    "name": "Burial Urn",
+    "source": "https://openaccess-api.clevelandart.org/api/artworks/100025",
+    "download": "https://3d.clevelandart.org/1919.573/mobile/1919.573.glb",
+    "sha256": "09f4d49756a502d281a78967c5376704c287950f290a1b89a3658327d5daa094",
+    "bytes": 23160092,
+    "path": "Assets/International/V32-CMA-100025.glb",
+    "batch": 212,
+    "region": "International",
+    "context": "Siam, 19th century. Cleveland Museum of Art accession 1919.573",
+    "regional_reference": null,
+    "repo": "muse-3d-objects",
+    "category": "objects",
+    "primary_sha256": "09f4d49756a502d281a78967c5376704c287950f290a1b89a3658327d5daa094",
+    "files": [
+      {
+        "path": "Assets/International/V32-CMA-100025.glb",
+        "bytes": 23160092,
+        "sha256": "09f4d49756a502d281a78967c5376704c287950f290a1b89a3658327d5daa094",
+        "package": {
+          "path": "Delivery/V25/V32-CMA-100025.glb.gz",
+          "git_blob": "6c14d130d69e7e5ae11b8b1a8e370009ad868399",
+          "sha256": "50bbfa1372c368667fe62cc9b88ebe0a15409282a841d26eb3c757c7e2455889",
+          "bytes": 23052021,
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/6c14d130d69e7e5ae11b8b1a8e370009ad868399"
+        }
+      }
+    ],
+    "remote_commit": "b1b08c6f911c669b6015a48dd6097ae503668fbf",
+    "remote_verified": true,
+    "master_commit": null,
+    "repository_url": "https://github.com/oddlyloopchannelofficial-max/muse-3d-objects",
+    "preview": "Master_Control/Previews/V32-CMA-100025.jpg",
+    "preview_local": "Previews/V32-CMA-100025.jpg",
+    "preview_file": {
+      "path": "Previews/V32-CMA-100025.jpg",
+      "bytes": 5355,
+      "sha256": "79749db6b356fedb139de741ba7f31155719f847639476b6b8a7afdbe6f92778"
+    },
+    "preview_url": "https://github.com/oddlyloopchannelofficial-max/3d_animation/blob/v21-10k-real-acquisition/10K_3D_Asset_Library/Master_Control/Previews/V32-CMA-100025.jpg",
+    "license": "CC0-1.0",
+    "creator": "Cleveland Museum of Art (3D model provider)",
+    "evidence": "https://openaccess-api.clevelandart.org/api/artworks/100025",
+    "redistribution": "CC0-1.0",
+    "attribution_required": false,
+    "quality_grade": "REVIEW_REQUIRED",
+    "status": "REVIEW_REQUIRED",
+    "selectable": false,
+    "counted_download": true,
+    "dependencies": [],
+    "textures": 8,
+    "muse_compatibility": "LIVE_TEST_PENDING",
+    "tags": [
+      "burial",
+      "urn",
+      "siam,",
+      "19th",
+      "century.",
+      "cleveland",
+      "museum",
+      "of",
+      "art",
+      "accession",
+      "1919.573"
+    ],
+    "validation": "Master_Control/QUALITY_TRACKER.json",
+    "visual_review": "Single view screened. Production review pending."
   }
 ]

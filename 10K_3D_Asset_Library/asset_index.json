@@ -144309,5 +144309,41 @@
     "muse_compatibility_status": "PENDING",
     "context": "Pakistan, Gandhara, Kushan period. Cleveland Museum of Art accession 1985.185",
     "regional_reference": null
+  },
+  {
+    "asset_id": "V32-CMA-100025",
+    "asset_name": "Burial Urn",
+    "classification": "International",
+    "category": "objects",
+    "batch": 212,
+    "original_source_url": "https://openaccess-api.clevelandart.org/api/artworks/100025",
+    "original_creator": "Cleveland Museum of Art (3D model provider)",
+    "license": "CC0-1.0",
+    "license_evidence": "https://openaccess-api.clevelandart.org/api/artworks/100025",
+    "primary_repository_path": "Assets/International/V32-CMA-100025.glb",
+    "repository": "muse-3d-objects",
+    "revision": "b1b08c6f911c669b6015a48dd6097ae503668fbf",
+    "files": [
+      {
+        "path": "Assets/International/V32-CMA-100025.glb",
+        "bytes": 23160092,
+        "sha256": "09f4d49756a502d281a78967c5376704c287950f290a1b89a3658327d5daa094",
+        "package": {
+          "path": "Delivery/V25/V32-CMA-100025.glb.gz",
+          "git_blob": "6c14d130d69e7e5ae11b8b1a8e370009ad868399",
+          "sha256": "50bbfa1372c368667fe62cc9b88ebe0a15409282a841d26eb3c757c7e2455889",
+          "bytes": 23052021,
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/6c14d130d69e7e5ae11b8b1a8e370009ad868399"
+        }
+      }
+    ],
+    "sha256": "09f4d49756a502d281a78967c5376704c287950f290a1b89a3658327d5daa094",
+    "preview_path": "https://github.com/oddlyloopchannelofficial-max/3d_animation/blob/v21-10k-real-acquisition/10K_3D_Asset_Library/Master_Control/Previews/V32-CMA-100025.jpg",
+    "github_verification_status": "PINNED",
+    "validation": "Master_Control/QUALITY_TRACKER.json#V32-CMA-100025",
+    "production_approval_status": "PENDING",
+    "muse_compatibility_status": "PENDING",
+    "context": "Siam, 19th century. Cleveland Museum of Art accession 1919.573",
+    "regional_reference": null
   }
 ]

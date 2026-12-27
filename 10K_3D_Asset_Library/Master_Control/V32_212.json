@@ -1,0 +1,40 @@
+{
+  "candidate_review": {
+    "refs": [],
+    "omit": []
+  },
+  "previous_master": "d8463c12403a9730653a1a82fce15c048f2504c8",
+  "receipts": [
+    {
+      "sha": "b1b08c6f911c669b6015a48dd6097ae503668fbf",
+      "repo": "oddlyloopchannelofficial-max/muse-3d-objects",
+      "entries": [
+        {
+          "path": "Delivery/V25/V32-CMA-100025.glb.gz",
+          "sha": "6c14d130d69e7e5ae11b8b1a8e370009ad868399",
+          "verified": true,
+          "source": "https://openaccess-api.clevelandart.org/api/artworks/100025",
+          "license": "CC0-1.0",
+          "evidence": "https://openaccess-api.clevelandart.org/api/artworks/100025",
+          "packed_sha256": "50bbfa1372c368667fe62cc9b88ebe0a15409282a841d26eb3c757c7e2455889",
+          "slug": "100025",
+          "sha256": "09f4d49756a502d281a78967c5376704c287950f290a1b89a3658327d5daa094",
+          "ref": null,
+          "url": "https://openaccess-api.clevelandart.org/api/artworks/100025",
+          "download": "https://3d.clevelandart.org/1919.573/mobile/1919.573.glb",
+          "name": "Burial Urn",
+          "geometry": "130900f205c959b918718fa461eb1c01f587338e5f2537369adbf1b10fe258e1",
+          "scene": "Siam, 19th century",
+          "accession": "1919.573",
+          "published_sha256": "09f4d49756a502d281a78967c5376704c287950f290a1b89a3658327d5daa094",
+          "artists": [],
+          "rights": "CC0"
+        }
+      ]
+    }
+  ],
+  "original_bytes": 23160092,
+  "packed_bytes": 23052021,
+  "excluded": {},
+  "verification": "Remote Git checkout, blob ID, gzip CRC and catalog byte count and original SHA256, normalized vertices compared against available fingerprints. Blender mesh and image checks. Single view screened."
+}
