@@ -144021,5 +144021,41 @@
     "muse_compatibility_status": "PENDING",
     "context": "Italy, late 15th Century. Cleveland Museum of Art accession 1944.89",
     "regional_reference": null
+  },
+  {
+    "asset_id": "V32-CMA-144839",
+    "asset_name": "Male Atlantean figure",
+    "classification": "International",
+    "category": "objects",
+    "batch": 204,
+    "original_source_url": "https://openaccess-api.clevelandart.org/api/artworks/144839",
+    "original_creator": "Cleveland Museum of Art (3D model provider)",
+    "license": "CC0-1.0",
+    "license_evidence": "https://openaccess-api.clevelandart.org/api/artworks/144839",
+    "primary_repository_path": "Assets/International/V32-CMA-144839.glb",
+    "repository": "muse-3d-objects",
+    "revision": "e14a033f487c3f93bcacd28108931a3a199f883a",
+    "files": [
+      {
+        "path": "Assets/International/V32-CMA-144839.glb",
+        "bytes": 1709220,
+        "sha256": "10c0700a052bd03624fd7c56f6f83aa846fef8f485b2883ffc05e14ff6f30406",
+        "package": {
+          "path": "Delivery/V25/V32-CMA-144839.glb.gz",
+          "git_blob": "9461ef349e2e27782f7c486f9f317101a64dbfbb",
+          "sha256": "5d34c41a4705ffcbeb306eb9cd00ddb985ac40f39428f92260ba10687c1597d5",
+          "bytes": 1534413,
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/9461ef349e2e27782f7c486f9f317101a64dbfbb"
+        }
+      }
+    ],
+    "sha256": "10c0700a052bd03624fd7c56f6f83aa846fef8f485b2883ffc05e14ff6f30406",
+    "preview_path": "https://github.com/oddlyloopchannelofficial-max/3d_animation/blob/v21-10k-real-acquisition/10K_3D_Asset_Library/Master_Control/Previews/V32-CMA-144839.jpg",
+    "github_verification_status": "PINNED",
+    "validation": "Master_Control/QUALITY_TRACKER.json#V32-CMA-144839",
+    "production_approval_status": "PENDING",
+    "muse_compatibility_status": "PENDING",
+    "context": "Afghanistan, Hadda. Cleveland Museum of Art accession 1969.64",
+    "regional_reference": null
   }
 ]

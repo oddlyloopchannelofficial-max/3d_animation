@@ -1,0 +1,40 @@
+{
+  "candidate_review": {
+    "refs": [],
+    "omit": []
+  },
+  "previous_master": "fd23b1a3cbefeac4386fa9cced079bed53b01ba7",
+  "receipts": [
+    {
+      "sha": "e14a033f487c3f93bcacd28108931a3a199f883a",
+      "repo": "oddlyloopchannelofficial-max/muse-3d-objects",
+      "entries": [
+        {
+          "path": "Delivery/V25/V32-CMA-144839.glb.gz",
+          "sha": "9461ef349e2e27782f7c486f9f317101a64dbfbb",
+          "verified": true,
+          "source": "https://openaccess-api.clevelandart.org/api/artworks/144839",
+          "license": "CC0-1.0",
+          "evidence": "https://openaccess-api.clevelandart.org/api/artworks/144839",
+          "packed_sha256": "5d34c41a4705ffcbeb306eb9cd00ddb985ac40f39428f92260ba10687c1597d5",
+          "slug": "144839",
+          "sha256": "10c0700a052bd03624fd7c56f6f83aa846fef8f485b2883ffc05e14ff6f30406",
+          "ref": null,
+          "url": "https://openaccess-api.clevelandart.org/api/artworks/144839",
+          "download": "https://3d.clevelandart.org/1969.64/mobile/1969.64.glb",
+          "name": "Male Atlantean figure",
+          "geometry": "80fa84a1186a080c4971baf1118b716188a9294f09edce403774d6f9a0ad9634",
+          "scene": "Afghanistan, Hadda",
+          "accession": "1969.64",
+          "published_sha256": "10c0700a052bd03624fd7c56f6f83aa846fef8f485b2883ffc05e14ff6f30406",
+          "artists": [],
+          "rights": "CC0"
+        }
+      ]
+    }
+  ],
+  "original_bytes": 1709220,
+  "packed_bytes": 1534413,
+  "excluded": {},
+  "verification": "Remote Git checkout, blob ID, gzip CRC and catalog byte count and original SHA256, normalized vertices compared against available fingerprints. Blender mesh and image checks. Single view screened."
+}

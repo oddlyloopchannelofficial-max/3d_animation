@@ -248863,5 +248863,74 @@
     ],
     "validation": "Master_Control/QUALITY_TRACKER.json",
     "visual_review": "Single view screened. Production review pending."
+  },
+  {
+    "id": "V32-CMA-144839",
+    "name": "Male Atlantean figure",
+    "source": "https://openaccess-api.clevelandart.org/api/artworks/144839",
+    "download": "https://3d.clevelandart.org/1969.64/mobile/1969.64.glb",
+    "sha256": "10c0700a052bd03624fd7c56f6f83aa846fef8f485b2883ffc05e14ff6f30406",
+    "bytes": 1709220,
+    "path": "Assets/International/V32-CMA-144839.glb",
+    "batch": 204,
+    "region": "International",
+    "context": "Afghanistan, Hadda. Cleveland Museum of Art accession 1969.64",
+    "regional_reference": null,
+    "repo": "muse-3d-objects",
+    "category": "objects",
+    "primary_sha256": "10c0700a052bd03624fd7c56f6f83aa846fef8f485b2883ffc05e14ff6f30406",
+    "files": [
+      {
+        "path": "Assets/International/V32-CMA-144839.glb",
+        "bytes": 1709220,
+        "sha256": "10c0700a052bd03624fd7c56f6f83aa846fef8f485b2883ffc05e14ff6f30406",
+        "package": {
+          "path": "Delivery/V25/V32-CMA-144839.glb.gz",
+          "git_blob": "9461ef349e2e27782f7c486f9f317101a64dbfbb",
+          "sha256": "5d34c41a4705ffcbeb306eb9cd00ddb985ac40f39428f92260ba10687c1597d5",
+          "bytes": 1534413,
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/9461ef349e2e27782f7c486f9f317101a64dbfbb"
+        }
+      }
+    ],
+    "remote_commit": "e14a033f487c3f93bcacd28108931a3a199f883a",
+    "remote_verified": true,
+    "master_commit": null,
+    "repository_url": "https://github.com/oddlyloopchannelofficial-max/muse-3d-objects",
+    "preview": "Master_Control/Previews/V32-CMA-144839.jpg",
+    "preview_local": "Previews/V32-CMA-144839.jpg",
+    "preview_file": {
+      "path": "Previews/V32-CMA-144839.jpg",
+      "bytes": 7663,
+      "sha256": "3a05a2ec5eeb16078a4f694f3737d8a62259530e53f0baa0c91988132866db00"
+    },
+    "preview_url": "https://github.com/oddlyloopchannelofficial-max/3d_animation/blob/v21-10k-real-acquisition/10K_3D_Asset_Library/Master_Control/Previews/V32-CMA-144839.jpg",
+    "license": "CC0-1.0",
+    "creator": "Cleveland Museum of Art (3D model provider)",
+    "evidence": "https://openaccess-api.clevelandart.org/api/artworks/144839",
+    "redistribution": "CC0-1.0",
+    "attribution_required": false,
+    "quality_grade": "REVIEW_REQUIRED",
+    "status": "REVIEW_REQUIRED",
+    "selectable": false,
+    "counted_download": true,
+    "dependencies": [],
+    "textures": 4,
+    "muse_compatibility": "LIVE_TEST_PENDING",
+    "tags": [
+      "male",
+      "atlantean",
+      "figure",
+      "afghanistan,",
+      "hadda.",
+      "cleveland",
+      "museum",
+      "of",
+      "art",
+      "accession",
+      "1969.64"
+    ],
+    "validation": "Master_Control/QUALITY_TRACKER.json",
+    "visual_review": "Single view screened. Production review pending."
   }
 ]
