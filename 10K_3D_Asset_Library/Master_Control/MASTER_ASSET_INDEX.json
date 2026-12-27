@@ -249573,5 +249573,78 @@
     ],
     "validation": "Master_Control/QUALITY_TRACKER.json",
     "visual_review": "Single view screened. Production review pending."
+  },
+  {
+    "id": "V32-CMA-101845",
+    "name": "Tengu Travelling as a Priest",
+    "source": "https://openaccess-api.clevelandart.org/api/artworks/101845",
+    "download": "https://3d.clevelandart.org/1920.493/mobile/1920.493.glb",
+    "sha256": "de3145d9859bc1101b5378a9994c37c444862b973f0fffd529242396797f27f3",
+    "bytes": 9256964,
+    "path": "Assets/International/V32-CMA-101845.glb",
+    "batch": 214,
+    "region": "International",
+    "context": "Japan, Edo period (1615–1868). Cleveland Museum of Art accession 1920.493",
+    "regional_reference": null,
+    "repo": "muse-3d-objects",
+    "category": "objects",
+    "primary_sha256": "de3145d9859bc1101b5378a9994c37c444862b973f0fffd529242396797f27f3",
+    "files": [
+      {
+        "path": "Assets/International/V32-CMA-101845.glb",
+        "bytes": 9256964,
+        "sha256": "de3145d9859bc1101b5378a9994c37c444862b973f0fffd529242396797f27f3",
+        "package": {
+          "path": "Delivery/V25/V32-CMA-101845.glb.gz",
+          "git_blob": "485d855326207d2a7cc88c4e196c26ced2fc87a2",
+          "sha256": "f54659df36504fdf507817725d8c9e27891728cb79215fc88415457a69dbb1d7",
+          "bytes": 9246156,
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/485d855326207d2a7cc88c4e196c26ced2fc87a2"
+        }
+      }
+    ],
+    "remote_commit": "39e2c526c1837510f1adb8c6771cfceb12f6c053",
+    "remote_verified": true,
+    "master_commit": null,
+    "repository_url": "https://github.com/oddlyloopchannelofficial-max/muse-3d-objects",
+    "preview": "Master_Control/Previews/V32-CMA-101845.jpg",
+    "preview_local": "Previews/V32-CMA-101845.jpg",
+    "preview_file": {
+      "path": "Previews/V32-CMA-101845.jpg",
+      "bytes": 10667,
+      "sha256": "63482f4c24265edd8af240d03cb8cce4eb55bf64d1268fcd6a67be6238e9a7c9"
+    },
+    "preview_url": "https://github.com/oddlyloopchannelofficial-max/3d_animation/blob/v21-10k-real-acquisition/10K_3D_Asset_Library/Master_Control/Previews/V32-CMA-101845.jpg",
+    "license": "CC0-1.0",
+    "creator": "Cleveland Museum of Art (3D model provider)",
+    "evidence": "https://openaccess-api.clevelandart.org/api/artworks/101845",
+    "redistribution": "CC0-1.0",
+    "attribution_required": false,
+    "quality_grade": "REVIEW_REQUIRED",
+    "status": "REVIEW_REQUIRED",
+    "selectable": false,
+    "counted_download": true,
+    "dependencies": [],
+    "textures": 3,
+    "muse_compatibility": "LIVE_TEST_PENDING",
+    "tags": [
+      "tengu",
+      "travelling",
+      "as",
+      "a",
+      "priest",
+      "japan,",
+      "edo",
+      "period",
+      "(1615–1868).",
+      "cleveland",
+      "museum",
+      "of",
+      "art",
+      "accession",
+      "1920.493"
+    ],
+    "validation": "Master_Control/QUALITY_TRACKER.json",
+    "visual_review": "Single view screened. Production review pending."
   }
 ]

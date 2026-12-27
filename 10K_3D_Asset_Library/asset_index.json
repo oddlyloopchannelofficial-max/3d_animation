@@ -144381,5 +144381,41 @@
     "muse_compatibility_status": "PENDING",
     "context": "Italy, Roman. Cleveland Museum of Art accession 1995.63",
     "regional_reference": null
+  },
+  {
+    "asset_id": "V32-CMA-101845",
+    "asset_name": "Tengu Travelling as a Priest",
+    "classification": "International",
+    "category": "objects",
+    "batch": 214,
+    "original_source_url": "https://openaccess-api.clevelandart.org/api/artworks/101845",
+    "original_creator": "Cleveland Museum of Art (3D model provider)",
+    "license": "CC0-1.0",
+    "license_evidence": "https://openaccess-api.clevelandart.org/api/artworks/101845",
+    "primary_repository_path": "Assets/International/V32-CMA-101845.glb",
+    "repository": "muse-3d-objects",
+    "revision": "39e2c526c1837510f1adb8c6771cfceb12f6c053",
+    "files": [
+      {
+        "path": "Assets/International/V32-CMA-101845.glb",
+        "bytes": 9256964,
+        "sha256": "de3145d9859bc1101b5378a9994c37c444862b973f0fffd529242396797f27f3",
+        "package": {
+          "path": "Delivery/V25/V32-CMA-101845.glb.gz",
+          "git_blob": "485d855326207d2a7cc88c4e196c26ced2fc87a2",
+          "sha256": "f54659df36504fdf507817725d8c9e27891728cb79215fc88415457a69dbb1d7",
+          "bytes": 9246156,
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/485d855326207d2a7cc88c4e196c26ced2fc87a2"
+        }
+      }
+    ],
+    "sha256": "de3145d9859bc1101b5378a9994c37c444862b973f0fffd529242396797f27f3",
+    "preview_path": "https://github.com/oddlyloopchannelofficial-max/3d_animation/blob/v21-10k-real-acquisition/10K_3D_Asset_Library/Master_Control/Previews/V32-CMA-101845.jpg",
+    "github_verification_status": "PINNED",
+    "validation": "Master_Control/QUALITY_TRACKER.json#V32-CMA-101845",
+    "production_approval_status": "PENDING",
+    "muse_compatibility_status": "PENDING",
+    "context": "Japan, Edo period (1615–1868). Cleveland Museum of Art accession 1920.493",
+    "regional_reference": null
   }
 ]

@@ -1,0 +1,40 @@
+{
+  "candidate_review": {
+    "refs": [],
+    "omit": []
+  },
+  "previous_master": "006ba832afed7566a3244b1e3325b747041d8f91",
+  "receipts": [
+    {
+      "sha": "39e2c526c1837510f1adb8c6771cfceb12f6c053",
+      "repo": "oddlyloopchannelofficial-max/muse-3d-objects",
+      "entries": [
+        {
+          "path": "Delivery/V25/V32-CMA-101845.glb.gz",
+          "sha": "485d855326207d2a7cc88c4e196c26ced2fc87a2",
+          "verified": true,
+          "source": "https://openaccess-api.clevelandart.org/api/artworks/101845",
+          "license": "CC0-1.0",
+          "evidence": "https://openaccess-api.clevelandart.org/api/artworks/101845",
+          "packed_sha256": "f54659df36504fdf507817725d8c9e27891728cb79215fc88415457a69dbb1d7",
+          "slug": "101845",
+          "sha256": "de3145d9859bc1101b5378a9994c37c444862b973f0fffd529242396797f27f3",
+          "ref": null,
+          "url": "https://openaccess-api.clevelandart.org/api/artworks/101845",
+          "download": "https://3d.clevelandart.org/1920.493/mobile/1920.493.glb",
+          "name": "Tengu Travelling as a Priest",
+          "geometry": "273dc8416ea2fc1e5258850e3bbe8fe784ed89744d87c51f384d471a4ce1fd44",
+          "scene": "Japan, Edo period (1615–1868)",
+          "accession": "1920.493",
+          "published_sha256": "de3145d9859bc1101b5378a9994c37c444862b973f0fffd529242396797f27f3",
+          "artists": [],
+          "rights": "CC0"
+        }
+      ]
+    }
+  ],
+  "original_bytes": 9256964,
+  "packed_bytes": 9246156,
+  "excluded": {},
+  "verification": "Remote Git checkout, blob ID, gzip CRC and catalog byte count and original SHA256, normalized vertices compared against available fingerprints. Blender mesh and image checks. Single view screened."
+}
