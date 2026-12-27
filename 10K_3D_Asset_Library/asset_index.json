@@ -144993,5 +144993,41 @@
     "muse_compatibility_status": "PENDING",
     "context": "Spanish, Burgundy, Dijon, 15th century. Cleveland Museum of Art accession 1940.129",
     "regional_reference": null
+  },
+  {
+    "asset_id": "V32-CMA-135538",
+    "asset_name": "Mourner from the Tomb of Philip the Bold, Duke of Burgundy (1364–1404)",
+    "classification": "International",
+    "category": "objects",
+    "batch": 231,
+    "original_source_url": "https://openaccess-api.clevelandart.org/api/artworks/135538",
+    "original_creator": "Cleveland Museum of Art (3D model provider)",
+    "license": "CC0-1.0",
+    "license_evidence": "https://openaccess-api.clevelandart.org/api/artworks/135538",
+    "primary_repository_path": "Assets/International/V32-CMA-135538.glb",
+    "repository": "muse-3d-objects",
+    "revision": "dfa6fa31d088964546c05b3779f09994c020219d",
+    "files": [
+      {
+        "path": "Assets/International/V32-CMA-135538.glb",
+        "bytes": 5318000,
+        "sha256": "ccc9393da51bfa227e564752bae5bca2cd98540b8bb96f13874569a0c205adfa",
+        "package": {
+          "path": "Delivery/V25/V32-CMA-135538.glb.gz",
+          "git_blob": "8108848e05833fed9bcb764186c9e298a560bec7",
+          "sha256": "5921dcc26481523f1cd3b95f2c23827b8017e8881c18829df3e781b1c86a76c3",
+          "bytes": 5312221,
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/8108848e05833fed9bcb764186c9e298a560bec7"
+        }
+      }
+    ],
+    "sha256": "ccc9393da51bfa227e564752bae5bca2cd98540b8bb96f13874569a0c205adfa",
+    "preview_path": "https://github.com/oddlyloopchannelofficial-max/3d_animation/blob/v21-10k-real-acquisition/10K_3D_Asset_Library/Master_Control/Previews/V32-CMA-135538.jpg",
+    "github_verification_status": "PINNED",
+    "validation": "Master_Control/QUALITY_TRACKER.json#V32-CMA-135538",
+    "production_approval_status": "PENDING",
+    "muse_compatibility_status": "PENDING",
+    "context": "Netherlands, active Dijon, 15th century. Cleveland Museum of Art accession 1958.66",
+    "regional_reference": null
   }
 ]
