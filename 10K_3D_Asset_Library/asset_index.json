@@ -144165,5 +144165,41 @@
     "muse_compatibility_status": "PENDING",
     "context": "Germany, early 17th century. Cleveland Museum of Art accession 1980.41",
     "regional_reference": null
+  },
+  {
+    "asset_id": "V32-CMA-154750",
+    "asset_name": "Miniature Garden Seat",
+    "classification": "International",
+    "category": "objects",
+    "batch": 208,
+    "original_source_url": "https://openaccess-api.clevelandart.org/api/artworks/154750",
+    "original_creator": "Cleveland Museum of Art (3D model provider)",
+    "license": "CC0-1.0",
+    "license_evidence": "https://openaccess-api.clevelandart.org/api/artworks/154750",
+    "primary_repository_path": "Assets/International/V32-CMA-154750.glb",
+    "repository": "muse-3d-objects",
+    "revision": "7b6749feda84bdbd3654c6a02b575e662a839fb3",
+    "files": [
+      {
+        "path": "Assets/International/V32-CMA-154750.glb",
+        "bytes": 3735652,
+        "sha256": "3cce15adc6a0d46ad73273333b6f5be017f06df54b1fbc5057d88a0364f4f891",
+        "package": {
+          "path": "Delivery/V25/V32-CMA-154750.glb.gz",
+          "git_blob": "d1e9bc21c8f596ba013c0e1d9b6eccb9aafec2af",
+          "sha256": "e2dd6e4ce2d6ae3a9ad4f3468c62a44318409eff212e1c518699a1929990315b",
+          "bytes": 3716757,
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/d1e9bc21c8f596ba013c0e1d9b6eccb9aafec2af"
+        }
+      }
+    ],
+    "sha256": "3cce15adc6a0d46ad73273333b6f5be017f06df54b1fbc5057d88a0364f4f891",
+    "preview_path": "https://github.com/oddlyloopchannelofficial-max/3d_animation/blob/v21-10k-real-acquisition/10K_3D_Asset_Library/Master_Control/Previews/V32-CMA-154750.jpg",
+    "github_verification_status": "PINNED",
+    "validation": "Master_Control/QUALITY_TRACKER.json#V32-CMA-154750",
+    "production_approval_status": "PENDING",
+    "muse_compatibility_status": "PENDING",
+    "context": "China, Qing dynasty (1644-1911), Qianlong mark and reign (1736-95). Cleveland Museum of Art accession 1989.330",
+    "regional_reference": null
   }
 ]

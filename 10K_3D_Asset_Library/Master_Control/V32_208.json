@@ -1,0 +1,40 @@
+{
+  "candidate_review": {
+    "refs": [],
+    "omit": []
+  },
+  "previous_master": "ecb56e70a9a04b92e9eeffae829bb91040659971",
+  "receipts": [
+    {
+      "sha": "7b6749feda84bdbd3654c6a02b575e662a839fb3",
+      "repo": "oddlyloopchannelofficial-max/muse-3d-objects",
+      "entries": [
+        {
+          "path": "Delivery/V25/V32-CMA-154750.glb.gz",
+          "sha": "d1e9bc21c8f596ba013c0e1d9b6eccb9aafec2af",
+          "verified": true,
+          "source": "https://openaccess-api.clevelandart.org/api/artworks/154750",
+          "license": "CC0-1.0",
+          "evidence": "https://openaccess-api.clevelandart.org/api/artworks/154750",
+          "packed_sha256": "e2dd6e4ce2d6ae3a9ad4f3468c62a44318409eff212e1c518699a1929990315b",
+          "slug": "154750",
+          "sha256": "3cce15adc6a0d46ad73273333b6f5be017f06df54b1fbc5057d88a0364f4f891",
+          "ref": null,
+          "url": "https://openaccess-api.clevelandart.org/api/artworks/154750",
+          "download": "https://3d.clevelandart.org/1989.330/mobile/1989.330.glb",
+          "name": "Miniature Garden Seat",
+          "geometry": "0965ce6e45d9f0a1f2e218bbe57dcbe21f902ea97e7ba2d0dea9a2620d56a88e",
+          "scene": "China, Qing dynasty (1644-1911), Qianlong mark and reign (1736-95)",
+          "accession": "1989.330",
+          "published_sha256": "3cce15adc6a0d46ad73273333b6f5be017f06df54b1fbc5057d88a0364f4f891",
+          "artists": [],
+          "rights": "CC0"
+        }
+      ]
+    }
+  ],
+  "original_bytes": 3735652,
+  "packed_bytes": 3716757,
+  "excluded": {},
+  "verification": "Remote Git checkout, blob ID, gzip CRC and catalog byte count and original SHA256, normalized vertices compared against available fingerprints. Blender mesh and image checks. Single view screened."
+}
