@@ -1,0 +1,40 @@
+{
+  "candidate_review": {
+    "refs": [],
+    "omit": []
+  },
+  "previous_master": "d7a9a42cebe9298c6ddcf8b4e064cf91fcdda537",
+  "receipts": [
+    {
+      "sha": "8ac4e9e528552d49c22375679cfc3c16ec94767d",
+      "repo": "oddlyloopchannelofficial-max/muse-3d-objects",
+      "entries": [
+        {
+          "path": "Delivery/V25/V32-CMA-152323.glb.gz",
+          "sha": "b8df086f5876a11372cdb1fd161a8216c36af2ea",
+          "verified": true,
+          "source": "https://openaccess-api.clevelandart.org/api/artworks/152323",
+          "license": "CC0-1.0",
+          "evidence": "https://openaccess-api.clevelandart.org/api/artworks/152323",
+          "packed_sha256": "c6e1b25e5648e8ad1c14808d49d524e24674eb9327432ca39e42836175cf7f46",
+          "slug": "152323",
+          "sha256": "79dd703ab9e12e07acd55847c9e888f65660e149799157121e5365c24356d142",
+          "ref": null,
+          "url": "https://openaccess-api.clevelandart.org/api/artworks/152323",
+          "download": "https://3d.clevelandart.org/1985.185/mobile/1985.185.glb",
+          "name": "Sword Hilt",
+          "geometry": "7fa7e204fd13cdeb06ce8c956fef7ab258eca3c5109e49c53adc101f0bf67388",
+          "scene": "Pakistan, Gandhara, Kushan period",
+          "accession": "1985.185",
+          "published_sha256": "79dd703ab9e12e07acd55847c9e888f65660e149799157121e5365c24356d142",
+          "artists": [],
+          "rights": "CC0"
+        }
+      ]
+    }
+  ],
+  "original_bytes": 9350812,
+  "packed_bytes": 9260819,
+  "excluded": {},
+  "verification": "Remote Git checkout, blob ID, gzip CRC and catalog byte count and original SHA256, normalized vertices compared against available fingerprints. Blender mesh and image checks. Single view screened."
+}

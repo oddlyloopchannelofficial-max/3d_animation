@@ -144273,5 +144273,41 @@
     "muse_compatibility_status": "PENDING",
     "context": "China, Qing dynasty (1644-1911). Cleveland Museum of Art accession 1970.131",
     "regional_reference": null
+  },
+  {
+    "asset_id": "V32-CMA-152323",
+    "asset_name": "Sword Hilt",
+    "classification": "International",
+    "category": "objects",
+    "batch": 211,
+    "original_source_url": "https://openaccess-api.clevelandart.org/api/artworks/152323",
+    "original_creator": "Cleveland Museum of Art (3D model provider)",
+    "license": "CC0-1.0",
+    "license_evidence": "https://openaccess-api.clevelandart.org/api/artworks/152323",
+    "primary_repository_path": "Assets/International/V32-CMA-152323.glb",
+    "repository": "muse-3d-objects",
+    "revision": "8ac4e9e528552d49c22375679cfc3c16ec94767d",
+    "files": [
+      {
+        "path": "Assets/International/V32-CMA-152323.glb",
+        "bytes": 9350812,
+        "sha256": "79dd703ab9e12e07acd55847c9e888f65660e149799157121e5365c24356d142",
+        "package": {
+          "path": "Delivery/V25/V32-CMA-152323.glb.gz",
+          "git_blob": "b8df086f5876a11372cdb1fd161a8216c36af2ea",
+          "sha256": "c6e1b25e5648e8ad1c14808d49d524e24674eb9327432ca39e42836175cf7f46",
+          "bytes": 9260819,
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/b8df086f5876a11372cdb1fd161a8216c36af2ea"
+        }
+      }
+    ],
+    "sha256": "79dd703ab9e12e07acd55847c9e888f65660e149799157121e5365c24356d142",
+    "preview_path": "https://github.com/oddlyloopchannelofficial-max/3d_animation/blob/v21-10k-real-acquisition/10K_3D_Asset_Library/Master_Control/Previews/V32-CMA-152323.jpg",
+    "github_verification_status": "PINNED",
+    "validation": "Master_Control/QUALITY_TRACKER.json#V32-CMA-152323",
+    "production_approval_status": "PENDING",
+    "muse_compatibility_status": "PENDING",
+    "context": "Pakistan, Gandhara, Kushan period. Cleveland Museum of Art accession 1985.185",
+    "regional_reference": null
   }
 ]

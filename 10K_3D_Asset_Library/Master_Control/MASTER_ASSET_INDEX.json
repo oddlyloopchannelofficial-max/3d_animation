@@ -249367,5 +249367,75 @@
     ],
     "validation": "Master_Control/QUALITY_TRACKER.json",
     "visual_review": "Single view screened. Production review pending."
+  },
+  {
+    "id": "V32-CMA-152323",
+    "name": "Sword Hilt",
+    "source": "https://openaccess-api.clevelandart.org/api/artworks/152323",
+    "download": "https://3d.clevelandart.org/1985.185/mobile/1985.185.glb",
+    "sha256": "79dd703ab9e12e07acd55847c9e888f65660e149799157121e5365c24356d142",
+    "bytes": 9350812,
+    "path": "Assets/International/V32-CMA-152323.glb",
+    "batch": 211,
+    "region": "International",
+    "context": "Pakistan, Gandhara, Kushan period. Cleveland Museum of Art accession 1985.185",
+    "regional_reference": null,
+    "repo": "muse-3d-objects",
+    "category": "objects",
+    "primary_sha256": "79dd703ab9e12e07acd55847c9e888f65660e149799157121e5365c24356d142",
+    "files": [
+      {
+        "path": "Assets/International/V32-CMA-152323.glb",
+        "bytes": 9350812,
+        "sha256": "79dd703ab9e12e07acd55847c9e888f65660e149799157121e5365c24356d142",
+        "package": {
+          "path": "Delivery/V25/V32-CMA-152323.glb.gz",
+          "git_blob": "b8df086f5876a11372cdb1fd161a8216c36af2ea",
+          "sha256": "c6e1b25e5648e8ad1c14808d49d524e24674eb9327432ca39e42836175cf7f46",
+          "bytes": 9260819,
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/b8df086f5876a11372cdb1fd161a8216c36af2ea"
+        }
+      }
+    ],
+    "remote_commit": "8ac4e9e528552d49c22375679cfc3c16ec94767d",
+    "remote_verified": true,
+    "master_commit": null,
+    "repository_url": "https://github.com/oddlyloopchannelofficial-max/muse-3d-objects",
+    "preview": "Master_Control/Previews/V32-CMA-152323.jpg",
+    "preview_local": "Previews/V32-CMA-152323.jpg",
+    "preview_file": {
+      "path": "Previews/V32-CMA-152323.jpg",
+      "bytes": 11165,
+      "sha256": "60db85023fe5b7227169fb0bbbbd4953095a75e7b500bf947828681263490686"
+    },
+    "preview_url": "https://github.com/oddlyloopchannelofficial-max/3d_animation/blob/v21-10k-real-acquisition/10K_3D_Asset_Library/Master_Control/Previews/V32-CMA-152323.jpg",
+    "license": "CC0-1.0",
+    "creator": "Cleveland Museum of Art (3D model provider)",
+    "evidence": "https://openaccess-api.clevelandart.org/api/artworks/152323",
+    "redistribution": "CC0-1.0",
+    "attribution_required": false,
+    "quality_grade": "REVIEW_REQUIRED",
+    "status": "REVIEW_REQUIRED",
+    "selectable": false,
+    "counted_download": true,
+    "dependencies": [],
+    "textures": 4,
+    "muse_compatibility": "LIVE_TEST_PENDING",
+    "tags": [
+      "sword",
+      "hilt",
+      "pakistan,",
+      "gandhara,",
+      "kushan",
+      "period.",
+      "cleveland",
+      "museum",
+      "of",
+      "art",
+      "accession",
+      "1985.185"
+    ],
+    "validation": "Master_Control/QUALITY_TRACKER.json",
+    "visual_review": "Single view screened. Production review pending."
   }
 ]
