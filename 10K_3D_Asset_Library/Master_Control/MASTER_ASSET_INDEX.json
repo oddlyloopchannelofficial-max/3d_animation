@@ -249506,5 +249506,72 @@
     ],
     "validation": "Master_Control/QUALITY_TRACKER.json",
     "visual_review": "Single view screened. Production review pending."
+  },
+  {
+    "id": "V32-CMA-159267",
+    "name": "Olpe",
+    "source": "https://openaccess-api.clevelandart.org/api/artworks/159267",
+    "download": "https://3d.clevelandart.org/1995.63/mobile/1995.63.glb",
+    "sha256": "238ce2bdaec482f5517df10a20f13cc3f75196ede133abbd2757264dd1e999bf",
+    "bytes": 11814916,
+    "path": "Assets/International/V32-CMA-159267.glb",
+    "batch": 213,
+    "region": "International",
+    "context": "Italy, Roman. Cleveland Museum of Art accession 1995.63",
+    "regional_reference": null,
+    "repo": "muse-3d-objects",
+    "category": "objects",
+    "primary_sha256": "238ce2bdaec482f5517df10a20f13cc3f75196ede133abbd2757264dd1e999bf",
+    "files": [
+      {
+        "path": "Assets/International/V32-CMA-159267.glb",
+        "bytes": 11814916,
+        "sha256": "238ce2bdaec482f5517df10a20f13cc3f75196ede133abbd2757264dd1e999bf",
+        "package": {
+          "path": "Delivery/V25/V32-CMA-159267.glb.gz",
+          "git_blob": "3dd64f02bcd0a3141f36a3e2357a7fbbf0a754ee",
+          "sha256": "669dfbc6de78c067fe376cb7490ebd3434de68b3c4f23f52d948a7374b106d1e",
+          "bytes": 11756517,
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/3dd64f02bcd0a3141f36a3e2357a7fbbf0a754ee"
+        }
+      }
+    ],
+    "remote_commit": "d024074a6aa893d9285e8ff4fae9b5bac580a9c4",
+    "remote_verified": true,
+    "master_commit": null,
+    "repository_url": "https://github.com/oddlyloopchannelofficial-max/muse-3d-objects",
+    "preview": "Master_Control/Previews/V32-CMA-159267.jpg",
+    "preview_local": "Previews/V32-CMA-159267.jpg",
+    "preview_file": {
+      "path": "Previews/V32-CMA-159267.jpg",
+      "bytes": 7238,
+      "sha256": "6edf2830eba17047a9a04acccba727a62d320f8e49ac29e90b76e4bfd5361694"
+    },
+    "preview_url": "https://github.com/oddlyloopchannelofficial-max/3d_animation/blob/v21-10k-real-acquisition/10K_3D_Asset_Library/Master_Control/Previews/V32-CMA-159267.jpg",
+    "license": "CC0-1.0",
+    "creator": "Cleveland Museum of Art (3D model provider)",
+    "evidence": "https://openaccess-api.clevelandart.org/api/artworks/159267",
+    "redistribution": "CC0-1.0",
+    "attribution_required": false,
+    "quality_grade": "REVIEW_REQUIRED",
+    "status": "REVIEW_REQUIRED",
+    "selectable": false,
+    "counted_download": true,
+    "dependencies": [],
+    "textures": 4,
+    "muse_compatibility": "LIVE_TEST_PENDING",
+    "tags": [
+      "olpe",
+      "italy,",
+      "roman.",
+      "cleveland",
+      "museum",
+      "of",
+      "art",
+      "accession",
+      "1995.63"
+    ],
+    "validation": "Master_Control/QUALITY_TRACKER.json",
+    "visual_review": "Single view screened. Production review pending."
   }
 ]

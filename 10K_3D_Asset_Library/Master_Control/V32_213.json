@@ -1,0 +1,40 @@
+{
+  "candidate_review": {
+    "refs": [],
+    "omit": []
+  },
+  "previous_master": "3a4dd246e00c5f7b77761aea15d6d824014953d1",
+  "receipts": [
+    {
+      "sha": "d024074a6aa893d9285e8ff4fae9b5bac580a9c4",
+      "repo": "oddlyloopchannelofficial-max/muse-3d-objects",
+      "entries": [
+        {
+          "path": "Delivery/V25/V32-CMA-159267.glb.gz",
+          "sha": "3dd64f02bcd0a3141f36a3e2357a7fbbf0a754ee",
+          "verified": true,
+          "source": "https://openaccess-api.clevelandart.org/api/artworks/159267",
+          "license": "CC0-1.0",
+          "evidence": "https://openaccess-api.clevelandart.org/api/artworks/159267",
+          "packed_sha256": "669dfbc6de78c067fe376cb7490ebd3434de68b3c4f23f52d948a7374b106d1e",
+          "slug": "159267",
+          "sha256": "238ce2bdaec482f5517df10a20f13cc3f75196ede133abbd2757264dd1e999bf",
+          "ref": null,
+          "url": "https://openaccess-api.clevelandart.org/api/artworks/159267",
+          "download": "https://3d.clevelandart.org/1995.63/mobile/1995.63.glb",
+          "name": "Olpe",
+          "geometry": "cdb531e6891adcab67a0d25474ebcc50f4374e049739292dd451f482268594fd",
+          "scene": "Italy, Roman",
+          "accession": "1995.63",
+          "published_sha256": "238ce2bdaec482f5517df10a20f13cc3f75196ede133abbd2757264dd1e999bf",
+          "artists": [],
+          "rights": "CC0"
+        }
+      ]
+    }
+  ],
+  "original_bytes": 11814916,
+  "packed_bytes": 11756517,
+  "excluded": {},
+  "verification": "Remote Git checkout, blob ID, gzip CRC and catalog byte count and original SHA256, normalized vertices compared against available fingerprints. Blender mesh and image checks. Single view screened."
+}
