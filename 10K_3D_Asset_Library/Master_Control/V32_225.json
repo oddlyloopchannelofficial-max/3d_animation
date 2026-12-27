@@ -1,0 +1,40 @@
+{
+  "candidate_review": {
+    "refs": [],
+    "omit": []
+  },
+  "previous_master": "33e5ce5617795ecf8a46c8e54ede3dddd6ca2455",
+  "receipts": [
+    {
+      "sha": "61cc799cc75abe17ea037150a716537c6208e12c",
+      "repo": "oddlyloopchannelofficial-max/muse-3d-objects",
+      "entries": [
+        {
+          "path": "Delivery/V25/V32-CMA-94035.glb.gz",
+          "sha": "4aec3af8221c98a6372f402ee42168844af2aafc",
+          "verified": true,
+          "source": "https://openaccess-api.clevelandart.org/api/artworks/94035",
+          "license": "CC0-1.0",
+          "evidence": "https://openaccess-api.clevelandart.org/api/artworks/94035",
+          "packed_sha256": "4925492ceca7628003b58680fb122c93dfb6116a0a13904f3c30e4dcedce68fa",
+          "slug": "94035",
+          "sha256": "d1b664bc7af957ab94dcad5eeaac72231e0ebede5b0f82199f3dbffd13ba35e4",
+          "ref": null,
+          "url": "https://openaccess-api.clevelandart.org/api/artworks/94035",
+          "download": "https://3d.clevelandart.org/1914.603/mobile/1914.603.glb",
+          "name": "Female Statuette",
+          "geometry": "50967c9c51c5b13411cd46cdc091aace9cd34852c0d48ec775faf43111909d92",
+          "scene": "Egypt, Middle Kingdom (2040–1648 BCE), Dynasties 11–12",
+          "accession": "1914.603",
+          "published_sha256": "d1b664bc7af957ab94dcad5eeaac72231e0ebede5b0f82199f3dbffd13ba35e4",
+          "artists": [],
+          "rights": "CC0"
+        }
+      ]
+    }
+  ],
+  "original_bytes": 4453972,
+  "packed_bytes": 4433076,
+  "excluded": {},
+  "verification": "Remote Git checkout, blob ID, gzip CRC and catalog byte count and original SHA256, normalized vertices compared against available fingerprints. Blender mesh and image checks. Single view screened."
+}
