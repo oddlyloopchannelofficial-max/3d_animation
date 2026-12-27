@@ -1,0 +1,40 @@
+{
+  "candidate_review": {
+    "refs": [],
+    "omit": []
+  },
+  "previous_master": "f4d751623dcfc049f0aa6dcc9ad419b1076e16e6",
+  "receipts": [
+    {
+      "sha": "5e7c1b325013b86c43c12013afc834094716e665",
+      "repo": "oddlyloopchannelofficial-max/muse-3d-objects",
+      "entries": [
+        {
+          "path": "Delivery/V25/V32-CMA-144926.glb.gz",
+          "sha": "ffd0f5d422108b9322a2d0daf74dd6ff9e3bf9e8",
+          "verified": true,
+          "source": "https://openaccess-api.clevelandart.org/api/artworks/144926",
+          "license": "CC0-1.0",
+          "evidence": "https://openaccess-api.clevelandart.org/api/artworks/144926",
+          "packed_sha256": "46d0b9b24d7bf6c38a3d89123e254ea7679c8336cbdd49e7d63e8cf2714201b6",
+          "slug": "144926",
+          "sha256": "d079be7acfbd6fd6e3b1170b93c2202d9e2f6148a118b80224e30022ec9f1b46",
+          "ref": null,
+          "url": "https://openaccess-api.clevelandart.org/api/artworks/144926",
+          "download": "https://3d.clevelandart.org/1970.131/mobile/1970.131.glb",
+          "name": "Li Taibo",
+          "geometry": "6478acf04f26d182ae336488296bc641faade1ba9a39b50a51d4d0461012e7c2",
+          "scene": "China, Qing dynasty (1644-1911)",
+          "accession": "1970.131",
+          "published_sha256": "d079be7acfbd6fd6e3b1170b93c2202d9e2f6148a118b80224e30022ec9f1b46",
+          "artists": [],
+          "rights": "CC0"
+        }
+      ]
+    }
+  ],
+  "original_bytes": 3557704,
+  "packed_bytes": 3530930,
+  "excluded": {},
+  "verification": "Remote Git checkout, blob ID, gzip CRC and catalog byte count and original SHA256, normalized vertices compared against available fingerprints. Blender mesh and image checks. Single view screened."
+}

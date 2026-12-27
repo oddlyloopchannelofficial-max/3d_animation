@@ -144237,5 +144237,41 @@
     "muse_compatibility_status": "PENDING",
     "context": "China, Qing dynasty (1644-1911), Kangxi reign (1662-1722). Cleveland Museum of Art accession 1964.240",
     "regional_reference": null
+  },
+  {
+    "asset_id": "V32-CMA-144926",
+    "asset_name": "Li Taibo",
+    "classification": "International",
+    "category": "objects",
+    "batch": 210,
+    "original_source_url": "https://openaccess-api.clevelandart.org/api/artworks/144926",
+    "original_creator": "Cleveland Museum of Art (3D model provider)",
+    "license": "CC0-1.0",
+    "license_evidence": "https://openaccess-api.clevelandart.org/api/artworks/144926",
+    "primary_repository_path": "Assets/International/V32-CMA-144926.glb",
+    "repository": "muse-3d-objects",
+    "revision": "5e7c1b325013b86c43c12013afc834094716e665",
+    "files": [
+      {
+        "path": "Assets/International/V32-CMA-144926.glb",
+        "bytes": 3557704,
+        "sha256": "d079be7acfbd6fd6e3b1170b93c2202d9e2f6148a118b80224e30022ec9f1b46",
+        "package": {
+          "path": "Delivery/V25/V32-CMA-144926.glb.gz",
+          "git_blob": "ffd0f5d422108b9322a2d0daf74dd6ff9e3bf9e8",
+          "sha256": "46d0b9b24d7bf6c38a3d89123e254ea7679c8336cbdd49e7d63e8cf2714201b6",
+          "bytes": 3530930,
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/ffd0f5d422108b9322a2d0daf74dd6ff9e3bf9e8"
+        }
+      }
+    ],
+    "sha256": "d079be7acfbd6fd6e3b1170b93c2202d9e2f6148a118b80224e30022ec9f1b46",
+    "preview_path": "https://github.com/oddlyloopchannelofficial-max/3d_animation/blob/v21-10k-real-acquisition/10K_3D_Asset_Library/Master_Control/Previews/V32-CMA-144926.jpg",
+    "github_verification_status": "PINNED",
+    "validation": "Master_Control/QUALITY_TRACKER.json#V32-CMA-144926",
+    "production_approval_status": "PENDING",
+    "muse_compatibility_status": "PENDING",
+    "context": "China, Qing dynasty (1644-1911). Cleveland Museum of Art accession 1970.131",
+    "regional_reference": null
   }
 ]
