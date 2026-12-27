@@ -115257,5 +115257,390 @@
     "model_structure": "VALID_GLTF_WITH_VERIFIED_DEPENDENCIES",
     "texture_check": "Original external texture references and Blender import verified",
     "visual_review": "Single diagnostic view screened; advanced review pending"
+  },
+  "V62-KAYKIT-HALLOWEEN-BENCH": {
+    "vertices": 308,
+    "faces": 172,
+    "edges": 412,
+    "small_faces": 0,
+    "uv": true,
+    "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+    "solid_primitives": 0,
+    "materials": 1,
+    "images": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "bounds": [
+      2.00001,
+      0.75,
+      0.5
+    ],
+    "armatures": 0,
+    "actions": 0,
+    "geometry": "0bcd070a0fec3a24cc45d0b721ce433113f16c0cfd2b8f99a49bb67112396c5b",
+    "blender": "4.3.2",
+    "textures": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "basic_status": "PASS_MINIMUM_INTEGRITY",
+    "model_structure": "VALID_GLTF_WITH_VERIFIED_DEPENDENCIES",
+    "texture_check": "Original external texture references and Blender import verified",
+    "visual_review": "Single diagnostic view screened; advanced review pending"
+  },
+  "V62-KAYKIT-HALLOWEEN-BONE-A": {
+    "vertices": 199,
+    "faces": 204,
+    "edges": 398,
+    "small_faces": 0,
+    "uv": true,
+    "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+    "solid_primitives": 0,
+    "materials": 1,
+    "images": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "bounds": [
+      0.70699,
+      0.20067,
+      0.27608
+    ],
+    "armatures": 0,
+    "actions": 0,
+    "geometry": "b20ce611c35200951d73ae53075ae754d33256af0d5127605806a8fd86db39e2",
+    "blender": "4.3.2",
+    "textures": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "basic_status": "PASS_MINIMUM_INTEGRITY",
+    "model_structure": "VALID_GLTF_WITH_VERIFIED_DEPENDENCIES",
+    "texture_check": "Original external texture references and Blender import verified",
+    "visual_review": "Single diagnostic view screened; advanced review pending"
+  },
+  "V62-KAYKIT-HALLOWEEN-COFFIN": {
+    "vertices": 506,
+    "faces": 316,
+    "edges": 726,
+    "small_faces": 0,
+    "uv": true,
+    "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+    "solid_primitives": 0,
+    "materials": 1,
+    "images": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "bounds": [
+      2,
+      3,
+      1.32241
+    ],
+    "armatures": 0,
+    "actions": 0,
+    "geometry": "e612e229b4208eb3cddbdaf1c465b43a6ffd53c85d6af71a9a7f698d9d26e5ed",
+    "blender": "4.3.2",
+    "textures": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "basic_status": "PASS_MINIMUM_INTEGRITY",
+    "model_structure": "VALID_GLTF_WITH_VERIFIED_DEPENDENCIES",
+    "texture_check": "Original external texture references and Blender import verified",
+    "visual_review": "Single diagnostic view screened; advanced review pending"
+  },
+  "V62-KAYKIT-HALLOWEEN-GRAVEMARKER-A": {
+    "vertices": 115,
+    "faces": 56,
+    "edges": 146,
+    "small_faces": 0,
+    "uv": true,
+    "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+    "solid_primitives": 0,
+    "materials": 1,
+    "images": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "bounds": [
+      0.80596,
+      0.27818,
+      1.1961
+    ],
+    "armatures": 0,
+    "actions": 0,
+    "geometry": "8a3cbe2500c6af7b7bccf8e0258bab48956ac35530f7c4d343e3872494747d9c",
+    "blender": "4.3.2",
+    "textures": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "basic_status": "PASS_MINIMUM_INTEGRITY",
+    "model_structure": "VALID_GLTF_WITH_VERIFIED_DEPENDENCIES",
+    "texture_check": "Original external texture references and Blender import verified",
+    "visual_review": "Single diagnostic view screened; advanced review pending"
+  },
+  "V62-KAYKIT-HALLOWEEN-GRAVESTONE": {
+    "vertices": 334,
+    "faces": 271,
+    "edges": 571,
+    "small_faces": 0,
+    "uv": true,
+    "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+    "solid_primitives": 0,
+    "materials": 1,
+    "images": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "bounds": [
+      1.4,
+      0.4,
+      1.6
+    ],
+    "armatures": 0,
+    "actions": 0,
+    "geometry": "e5cb784e1e65d56297fba2e21d4f2b9440a2c34d4822862d5a953c583e7d0753",
+    "blender": "4.3.2",
+    "textures": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "basic_status": "PASS_MINIMUM_INTEGRITY",
+    "model_structure": "VALID_GLTF_WITH_VERIFIED_DEPENDENCIES",
+    "texture_check": "Original external texture references and Blender import verified",
+    "visual_review": "Single diagnostic view screened; advanced review pending"
+  },
+  "V62-KAYKIT-HALLOWEEN-LANTERN-HANGING": {
+    "vertices": 520,
+    "faces": 472,
+    "edges": 938,
+    "small_faces": 0,
+    "uv": true,
+    "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+    "solid_primitives": 0,
+    "materials": 1,
+    "images": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "bounds": [
+      0.64002,
+      0.64002,
+      1.40858
+    ],
+    "armatures": 0,
+    "actions": 0,
+    "geometry": "38cb508efdea03ae352ac5418d58cae1854d320b81de8e25b2573a1f689a5380",
+    "blender": "4.3.2",
+    "textures": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "basic_status": "PASS_MINIMUM_INTEGRITY",
+    "model_structure": "VALID_GLTF_WITH_VERIFIED_DEPENDENCIES",
+    "texture_check": "Original external texture references and Blender import verified",
+    "visual_review": "Single diagnostic view screened; advanced review pending"
+  },
+  "V62-KAYKIT-HALLOWEEN-PLAQUE": {
+    "vertices": 160,
+    "faces": 88,
+    "edges": 212,
+    "small_faces": 0,
+    "uv": true,
+    "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+    "solid_primitives": 0,
+    "materials": 1,
+    "images": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "bounds": [
+      2,
+      2,
+      0.4
+    ],
+    "armatures": 0,
+    "actions": 0,
+    "geometry": "e7e2391ed1e18eba1b5f641a74da6f34b92647fc96a3406071c7ed6525777402",
+    "blender": "4.3.2",
+    "textures": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "basic_status": "PASS_MINIMUM_INTEGRITY",
+    "model_structure": "VALID_GLTF_WITH_VERIFIED_DEPENDENCIES",
+    "texture_check": "Original external texture references and Blender import verified",
+    "visual_review": "Single diagnostic view screened; advanced review pending"
+  },
+  "V62-KAYKIT-HALLOWEEN-PUMPKIN-ORANGE": {
+    "vertices": 212,
+    "faces": 306,
+    "edges": 540,
+    "small_faces": 0,
+    "uv": true,
+    "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+    "solid_primitives": 0,
+    "materials": 1,
+    "images": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "bounds": [
+      1.00174,
+      1.00174,
+      0.7
+    ],
+    "armatures": 0,
+    "actions": 0,
+    "geometry": "e68afeafd654aa510a95069f1ca0f1f8794ecb7411c7c3f06b5f10940874b327",
+    "blender": "4.3.2",
+    "textures": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "basic_status": "PASS_MINIMUM_INTEGRITY",
+    "model_structure": "VALID_GLTF_WITH_VERIFIED_DEPENDENCIES",
+    "texture_check": "Original external texture references and Blender import verified",
+    "visual_review": "Single diagnostic view screened; advanced review pending"
+  },
+  "V62-KAYKIT-HALLOWEEN-PUMPKIN-ORANGE-JACKOLANTERN": {
+    "vertices": 347,
+    "faces": 374,
+    "edges": 711,
+    "small_faces": 0,
+    "uv": true,
+    "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+    "solid_primitives": 0,
+    "materials": 1,
+    "images": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "bounds": [
+      1.5,
+      1.4,
+      1.3
+    ],
+    "armatures": 0,
+    "actions": 0,
+    "geometry": "c4bc041121142b1b86dd685bc9c209af55725bbdd5be873fca7d5d72382dd96b",
+    "blender": "4.3.2",
+    "textures": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "basic_status": "PASS_MINIMUM_INTEGRITY",
+    "model_structure": "VALID_GLTF_WITH_VERIFIED_DEPENDENCIES",
+    "texture_check": "Original external texture references and Blender import verified",
+    "visual_review": "Single diagnostic view screened; advanced review pending"
+  },
+  "V62-KAYKIT-HALLOWEEN-RIBCAGE": {
+    "vertices": 1401,
+    "faces": 1240,
+    "edges": 2567,
+    "small_faces": 0,
+    "uv": true,
+    "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+    "solid_primitives": 0,
+    "materials": 1,
+    "images": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "bounds": [
+      0.8456,
+      0.74683,
+      0.85823
+    ],
+    "armatures": 0,
+    "actions": 0,
+    "geometry": "26fcaefc2eaa77d109e44a39710874c18cfafe599d26bb9bef3d96c1b617969b",
+    "blender": "4.3.2",
+    "textures": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "basic_status": "PASS_MINIMUM_INTEGRITY",
+    "model_structure": "VALID_GLTF_WITH_VERIFIED_DEPENDENCIES",
+    "texture_check": "Original external texture references and Blender import verified",
+    "visual_review": "Single diagnostic view screened; advanced review pending"
+  },
+  "V62-KAYKIT-HALLOWEEN-SKULL": {
+    "vertices": 328,
+    "faces": 344,
+    "edges": 643,
+    "small_faces": 0,
+    "uv": true,
+    "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+    "solid_primitives": 0,
+    "materials": 1,
+    "images": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "bounds": [
+      0.91757,
+      0.90717,
+      0.89824
+    ],
+    "armatures": 0,
+    "actions": 0,
+    "geometry": "2bb65127d6495d88a10adc1b8ececafdf4942f5bee54f72e70febfc2124597da",
+    "blender": "4.3.2",
+    "textures": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "basic_status": "PASS_MINIMUM_INTEGRITY",
+    "model_structure": "VALID_GLTF_WITH_VERIFIED_DEPENDENCIES",
+    "texture_check": "Original external texture references and Blender import verified",
+    "visual_review": "Single diagnostic view screened; advanced review pending"
   }
 }

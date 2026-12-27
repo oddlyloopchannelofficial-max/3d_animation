@@ -260656,5 +260656,892 @@
     "description": "Rectangular wooden table with four legs.",
     "validation": "Master_Control/QUALITY_TRACKER.json",
     "visual_review": "Single diagnostic view screened; advanced review pending."
+  },
+  {
+    "id": "V62-KAYKIT-HALLOWEEN-BENCH",
+    "name": "Wooden backless bench",
+    "source": "https://github.com/KayKit-Game-Assets/KayKit-Halloween-Bits-1.0/blob/6dc69bf6b2fa766a985754f35ec6a0324090e6c6/addons/kaykit_halloween_bits/Assets/gltf/bench.gltf",
+    "download": "https://raw.githubusercontent.com/KayKit-Game-Assets/KayKit-Halloween-Bits-1.0/6dc69bf6b2fa766a985754f35ec6a0324090e6c6/addons/kaykit_halloween_bits/Assets/gltf/bench.gltf",
+    "sha256": "3d01b23bf2cb341b16304c4264053248863af9df4d94c72e09793621dea79a06",
+    "bytes": 29016,
+    "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-BENCH/bench.gltf",
+    "batch": 244,
+    "region": "International",
+    "context": "International generic stylized Halloween, cemetery or anatomical prop; no documented Indian-specific provenance.",
+    "regional_reference": null,
+    "repo": "muse-3d-objects",
+    "category": "objects",
+    "primary_sha256": "3d01b23bf2cb341b16304c4264053248863af9df4d94c72e09793621dea79a06",
+    "files": [
+      {
+        "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-BENCH/bench.gltf",
+        "sha256": "3d01b23bf2cb341b16304c4264053248863af9df4d94c72e09793621dea79a06",
+        "bytes": 3035,
+        "git_blob": "ddb2c41c4ec5fa272621618d371829c9aef19908",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/ddb2c41c4ec5fa272621618d371829c9aef19908"
+      },
+      {
+        "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-BENCH/bench.bin",
+        "sha256": "9176f239a3783d116b6cc5f68f4000a17c891d0f944841ccf06c6f9dbc1e734e",
+        "bytes": 10888,
+        "git_blob": "21117bfbfb2be0393dc0ecca5ec410fb72db6fc5",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/21117bfbfb2be0393dc0ecca5ec410fb72db6fc5"
+      },
+      {
+        "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-BENCH/halloweenbits_texture.png",
+        "sha256": "1e671e9b176b290a35ce8f5f22c773b3f5e9c7a9cf0e1991de51e44dd3a23e7c",
+        "bytes": 15093,
+        "git_blob": "82313b530486a944133d4aaacfeaf099f07218c3",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/82313b530486a944133d4aaacfeaf099f07218c3"
+      }
+    ],
+    "remote_commit": "b89640ff1e070f4c9e82c84934b8a98d167a44ef",
+    "remote_verified": true,
+    "master_commit": null,
+    "repository_url": "https://github.com/oddlyloopchannelofficial-max/muse-3d-objects",
+    "preview": "Previews/V62-KAYKIT-HALLOWEEN-BENCH.jpg",
+    "preview_local": null,
+    "preview_file": {
+      "path": "Previews/V62-KAYKIT-HALLOWEEN-BENCH.jpg",
+      "bytes": 6099,
+      "sha256": "0f3d0401a12c16375f839ae93318243ee3a3a3c76b439a06167d8e826479e7a0",
+      "git_blob": "debb128f4b1fe3156364454ebe642d4e1123a9ca"
+    },
+    "preview_url": "https://github.com/oddlyloopchannelofficial-max/muse-3d-objects/blob/b89640ff1e070f4c9e82c84934b8a98d167a44ef/Previews/V62-KAYKIT-HALLOWEEN-BENCH.jpg",
+    "license": "CC0-1.0",
+    "creator": "Kay Lousberg",
+    "evidence": "https://github.com/KayKit-Game-Assets/KayKit-Halloween-Bits-1.0/blob/6dc69bf6b2fa766a985754f35ec6a0324090e6c6/LICENSE.txt",
+    "redistribution": "CC0-1.0",
+    "attribution_required": false,
+    "attribution_notice": "Wooden backless bench — Kay Lousberg (KayKit: Halloween Bits 1.0), CC0 1.0 Universal https://creativecommons.org/publicdomain/zero/1.0/.\nOriginal model: https://github.com/KayKit-Game-Assets/KayKit-Halloween-Bits-1.0/blob/6dc69bf6b2fa766a985754f35ec6a0324090e6c6/addons/kaykit_halloween_bits/Assets/gltf/bench.gltf\nPublisher pack license: https://github.com/KayKit-Game-Assets/KayKit-Halloween-Bits-1.0/blob/6dc69bf6b2fa766a985754f35ec6a0324090e6c6/LICENSE.txt\nOriginal files and SHA-256: bench.gltf 3d01b23bf2cb341b16304c4264053248863af9df4d94c72e09793621dea79a06\nbench.bin 9176f239a3783d116b6cc5f68f4000a17c891d0f944841ccf06c6f9dbc1e734e\nhalloweenbits_texture.png 1e671e9b176b290a35ce8f5f22c773b3f5e9c7a9cf0e1991de51e44dd3a23e7c\nPublisher CC0 pack grant covers original geometry and included original texture atlas. Diagnostic screen showed no obvious third-party branding; no guarantee of undisclosed rights. Attribution optional. Preserve the verified original dependency paths. Physical scale and production review pending.\n",
+    "quality_grade": "REVIEW_REQUIRED",
+    "status": "REVIEW_REQUIRED",
+    "selectable": false,
+    "counted_download": true,
+    "dependencies": [
+      "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-BENCH/bench.bin",
+      "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-BENCH/halloweenbits_texture.png"
+    ],
+    "textures": 1,
+    "muse_compatibility": "LIVE_TEST_PENDING",
+    "tags": [
+      "wooden",
+      "backless",
+      "bench",
+      "furniture",
+      "objects",
+      "decor",
+      "low poly",
+      "international"
+    ],
+    "description": "Stylized backless bench.",
+    "validation": "Master_Control/QUALITY_TRACKER.json",
+    "visual_review": "Single diagnostic view screened; advanced review pending."
+  },
+  {
+    "id": "V62-KAYKIT-HALLOWEEN-BONE-A",
+    "name": "Stylized long bone",
+    "source": "https://github.com/KayKit-Game-Assets/KayKit-Halloween-Bits-1.0/blob/6dc69bf6b2fa766a985754f35ec6a0324090e6c6/addons/kaykit_halloween_bits/Assets/gltf/bone_A.gltf",
+    "download": "https://raw.githubusercontent.com/KayKit-Game-Assets/KayKit-Halloween-Bits-1.0/6dc69bf6b2fa766a985754f35ec6a0324090e6c6/addons/kaykit_halloween_bits/Assets/gltf/bone_A.gltf",
+    "sha256": "c6b8c11d07feb98d777d7327c7634f2b40c2d23e0d27018f2477f9d6eca02c00",
+    "bytes": 25744,
+    "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-BONE-A/bone_A.gltf",
+    "batch": 244,
+    "region": "International",
+    "context": "International generic stylized Halloween, cemetery or anatomical prop; no documented Indian-specific provenance.",
+    "regional_reference": null,
+    "repo": "muse-3d-objects",
+    "category": "objects",
+    "primary_sha256": "c6b8c11d07feb98d777d7327c7634f2b40c2d23e0d27018f2477f9d6eca02c00",
+    "files": [
+      {
+        "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-BONE-A/bone_A.gltf",
+        "sha256": "c6b8c11d07feb98d777d7327c7634f2b40c2d23e0d27018f2477f9d6eca02c00",
+        "bytes": 3059,
+        "git_blob": "3d4ddb16756b6068208999650a39fd540afa7583",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/3d4ddb16756b6068208999650a39fd540afa7583"
+      },
+      {
+        "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-BONE-A/bone_A.bin",
+        "sha256": "a39dcfc6f52655f8d93b8af90626e7a7aca0565584df2e35cef9ff305964523b",
+        "bytes": 7592,
+        "git_blob": "d2c7934af0a44491b1f9b48dc69bc5cd116566e7",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/d2c7934af0a44491b1f9b48dc69bc5cd116566e7"
+      },
+      {
+        "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-BONE-A/halloweenbits_texture.png",
+        "sha256": "1e671e9b176b290a35ce8f5f22c773b3f5e9c7a9cf0e1991de51e44dd3a23e7c",
+        "bytes": 15093,
+        "git_blob": "82313b530486a944133d4aaacfeaf099f07218c3",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/82313b530486a944133d4aaacfeaf099f07218c3"
+      }
+    ],
+    "remote_commit": "b89640ff1e070f4c9e82c84934b8a98d167a44ef",
+    "remote_verified": true,
+    "master_commit": null,
+    "repository_url": "https://github.com/oddlyloopchannelofficial-max/muse-3d-objects",
+    "preview": "Previews/V62-KAYKIT-HALLOWEEN-BONE-A.jpg",
+    "preview_local": null,
+    "preview_file": {
+      "path": "Previews/V62-KAYKIT-HALLOWEEN-BONE-A.jpg",
+      "bytes": 4363,
+      "sha256": "b2b805791e1a072e61a650f63b6f63b18c61103cae885eab3388f5a7cd9b4e03",
+      "git_blob": "ee642185b4d98b0d507ea5eabc5f3604ae1638eb"
+    },
+    "preview_url": "https://github.com/oddlyloopchannelofficial-max/muse-3d-objects/blob/b89640ff1e070f4c9e82c84934b8a98d167a44ef/Previews/V62-KAYKIT-HALLOWEEN-BONE-A.jpg",
+    "license": "CC0-1.0",
+    "creator": "Kay Lousberg",
+    "evidence": "https://github.com/KayKit-Game-Assets/KayKit-Halloween-Bits-1.0/blob/6dc69bf6b2fa766a985754f35ec6a0324090e6c6/LICENSE.txt",
+    "redistribution": "CC0-1.0",
+    "attribution_required": false,
+    "attribution_notice": "Stylized long bone — Kay Lousberg (KayKit: Halloween Bits 1.0), CC0 1.0 Universal https://creativecommons.org/publicdomain/zero/1.0/.\nOriginal model: https://github.com/KayKit-Game-Assets/KayKit-Halloween-Bits-1.0/blob/6dc69bf6b2fa766a985754f35ec6a0324090e6c6/addons/kaykit_halloween_bits/Assets/gltf/bone_A.gltf\nPublisher pack license: https://github.com/KayKit-Game-Assets/KayKit-Halloween-Bits-1.0/blob/6dc69bf6b2fa766a985754f35ec6a0324090e6c6/LICENSE.txt\nOriginal files and SHA-256: bone_A.gltf c6b8c11d07feb98d777d7327c7634f2b40c2d23e0d27018f2477f9d6eca02c00\nbone_A.bin a39dcfc6f52655f8d93b8af90626e7a7aca0565584df2e35cef9ff305964523b\nhalloweenbits_texture.png 1e671e9b176b290a35ce8f5f22c773b3f5e9c7a9cf0e1991de51e44dd3a23e7c\nPublisher CC0 pack grant covers original geometry and included original texture atlas. Diagnostic screen showed no obvious third-party branding; no guarantee of undisclosed rights. Attribution optional. Preserve the verified original dependency paths. Physical scale and production review pending.\n",
+    "quality_grade": "REVIEW_REQUIRED",
+    "status": "REVIEW_REQUIRED",
+    "selectable": false,
+    "counted_download": true,
+    "dependencies": [
+      "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-BONE-A/bone_A.bin",
+      "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-BONE-A/halloweenbits_texture.png"
+    ],
+    "textures": 1,
+    "muse_compatibility": "LIVE_TEST_PENDING",
+    "tags": [
+      "stylized",
+      "long",
+      "bone",
+      "anatomical prop",
+      "objects",
+      "decor",
+      "low poly",
+      "international"
+    ],
+    "description": "Simplified stylized long bone; not medically validated.",
+    "validation": "Master_Control/QUALITY_TRACKER.json",
+    "visual_review": "Single diagnostic view screened; advanced review pending."
+  },
+  {
+    "id": "V62-KAYKIT-HALLOWEEN-COFFIN",
+    "name": "Wooden coffin",
+    "source": "https://github.com/KayKit-Game-Assets/KayKit-Halloween-Bits-1.0/blob/6dc69bf6b2fa766a985754f35ec6a0324090e6c6/addons/kaykit_halloween_bits/Assets/gltf/coffin.gltf",
+    "download": "https://raw.githubusercontent.com/KayKit-Game-Assets/KayKit-Halloween-Bits-1.0/6dc69bf6b2fa766a985754f35ec6a0324090e6c6/addons/kaykit_halloween_bits/Assets/gltf/coffin.gltf",
+    "sha256": "cde76bb035c737376745b0285b2fdf8306c716bcd03945aff9cf9c85fa3713cb",
+    "bytes": 38009,
+    "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-COFFIN/coffin.gltf",
+    "batch": 244,
+    "region": "International",
+    "context": "International generic stylized Halloween, cemetery or anatomical prop; no documented Indian-specific provenance.",
+    "regional_reference": null,
+    "repo": "muse-3d-objects",
+    "category": "objects",
+    "primary_sha256": "cde76bb035c737376745b0285b2fdf8306c716bcd03945aff9cf9c85fa3713cb",
+    "files": [
+      {
+        "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-COFFIN/coffin.gltf",
+        "sha256": "cde76bb035c737376745b0285b2fdf8306c716bcd03945aff9cf9c85fa3713cb",
+        "bytes": 4828,
+        "git_blob": "74b92de704805235c33e1446db9cfefe760df371",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/74b92de704805235c33e1446db9cfefe760df371"
+      },
+      {
+        "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-COFFIN/coffin.bin",
+        "sha256": "e1ec36f8d362cb55423ec9b87397c67cbbe68e5ee71c3508e069b591cf9c27b8",
+        "bytes": 18088,
+        "git_blob": "4b9e4c07ed0bb6ddb660d06a072f0e57f1c7a2ae",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/4b9e4c07ed0bb6ddb660d06a072f0e57f1c7a2ae"
+      },
+      {
+        "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-COFFIN/halloweenbits_texture.png",
+        "sha256": "1e671e9b176b290a35ce8f5f22c773b3f5e9c7a9cf0e1991de51e44dd3a23e7c",
+        "bytes": 15093,
+        "git_blob": "82313b530486a944133d4aaacfeaf099f07218c3",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/82313b530486a944133d4aaacfeaf099f07218c3"
+      }
+    ],
+    "remote_commit": "b89640ff1e070f4c9e82c84934b8a98d167a44ef",
+    "remote_verified": true,
+    "master_commit": null,
+    "repository_url": "https://github.com/oddlyloopchannelofficial-max/muse-3d-objects",
+    "preview": "Previews/V62-KAYKIT-HALLOWEEN-COFFIN.jpg",
+    "preview_local": null,
+    "preview_file": {
+      "path": "Previews/V62-KAYKIT-HALLOWEEN-COFFIN.jpg",
+      "bytes": 6395,
+      "sha256": "cc917528631f2f270fa0a329ecb68fafef3b1ed89b6c85f3af1801daa6f3cf06",
+      "git_blob": "b0386fe9ff6b5e6b7b7d88471ad109eda1e2caa9"
+    },
+    "preview_url": "https://github.com/oddlyloopchannelofficial-max/muse-3d-objects/blob/b89640ff1e070f4c9e82c84934b8a98d167a44ef/Previews/V62-KAYKIT-HALLOWEEN-COFFIN.jpg",
+    "license": "CC0-1.0",
+    "creator": "Kay Lousberg",
+    "evidence": "https://github.com/KayKit-Game-Assets/KayKit-Halloween-Bits-1.0/blob/6dc69bf6b2fa766a985754f35ec6a0324090e6c6/LICENSE.txt",
+    "redistribution": "CC0-1.0",
+    "attribution_required": false,
+    "attribution_notice": "Wooden coffin — Kay Lousberg (KayKit: Halloween Bits 1.0), CC0 1.0 Universal https://creativecommons.org/publicdomain/zero/1.0/.\nOriginal model: https://github.com/KayKit-Game-Assets/KayKit-Halloween-Bits-1.0/blob/6dc69bf6b2fa766a985754f35ec6a0324090e6c6/addons/kaykit_halloween_bits/Assets/gltf/coffin.gltf\nPublisher pack license: https://github.com/KayKit-Game-Assets/KayKit-Halloween-Bits-1.0/blob/6dc69bf6b2fa766a985754f35ec6a0324090e6c6/LICENSE.txt\nOriginal files and SHA-256: coffin.gltf cde76bb035c737376745b0285b2fdf8306c716bcd03945aff9cf9c85fa3713cb\ncoffin.bin e1ec36f8d362cb55423ec9b87397c67cbbe68e5ee71c3508e069b591cf9c27b8\nhalloweenbits_texture.png 1e671e9b176b290a35ce8f5f22c773b3f5e9c7a9cf0e1991de51e44dd3a23e7c\nPublisher CC0 pack grant covers original geometry and included original texture atlas. Diagnostic screen showed no obvious third-party branding; no guarantee of undisclosed rights. Attribution optional. Preserve the verified original dependency paths. Physical scale and production review pending.\n",
+    "quality_grade": "REVIEW_REQUIRED",
+    "status": "REVIEW_REQUIRED",
+    "selectable": false,
+    "counted_download": true,
+    "dependencies": [
+      "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-COFFIN/coffin.bin",
+      "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-COFFIN/halloweenbits_texture.png"
+    ],
+    "textures": 1,
+    "muse_compatibility": "LIVE_TEST_PENDING",
+    "tags": [
+      "wooden",
+      "coffin",
+      "cemetery prop",
+      "objects",
+      "decor",
+      "low poly",
+      "international"
+    ],
+    "description": "Stylized closed wooden coffin.",
+    "validation": "Master_Control/QUALITY_TRACKER.json",
+    "visual_review": "Single diagnostic view screened; advanced review pending."
+  },
+  {
+    "id": "V62-KAYKIT-HALLOWEEN-GRAVEMARKER-A",
+    "name": "Wooden cross grave marker",
+    "source": "https://github.com/KayKit-Game-Assets/KayKit-Halloween-Bits-1.0/blob/6dc69bf6b2fa766a985754f35ec6a0324090e6c6/addons/kaykit_halloween_bits/Assets/gltf/gravemarker_A.gltf",
+    "download": "https://raw.githubusercontent.com/KayKit-Game-Assets/KayKit-Halloween-Bits-1.0/6dc69bf6b2fa766a985754f35ec6a0324090e6c6/addons/kaykit_halloween_bits/Assets/gltf/gravemarker_A.gltf",
+    "sha256": "484a0a06f912d8d9b97e556decbb8fd557bcdcc867ec35ff392bff629b4fa25b",
+    "bytes": 22159,
+    "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-GRAVEMARKER-A/gravemarker_A.gltf",
+    "batch": 244,
+    "region": "International",
+    "context": "International generic stylized Halloween, cemetery or anatomical prop; no documented Indian-specific provenance.",
+    "regional_reference": null,
+    "repo": "muse-3d-objects",
+    "category": "objects",
+    "primary_sha256": "484a0a06f912d8d9b97e556decbb8fd557bcdcc867ec35ff392bff629b4fa25b",
+    "files": [
+      {
+        "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-GRAVEMARKER-A/gravemarker_A.gltf",
+        "sha256": "484a0a06f912d8d9b97e556decbb8fd557bcdcc867ec35ff392bff629b4fa25b",
+        "bytes": 3050,
+        "git_blob": "c517b7563b0a7e7aa6f25e45a8cf647a7511054b",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/c517b7563b0a7e7aa6f25e45a8cf647a7511054b"
+      },
+      {
+        "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-GRAVEMARKER-A/gravemarker_A.bin",
+        "sha256": "3eef9a77e7df1b3eec41220aa5cd8fb3e91003a2f0e55b77ee70e74afe2c38fb",
+        "bytes": 4016,
+        "git_blob": "c2520ff4fc8f97ac799f57eb0c0d54dd227ccd7f",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/c2520ff4fc8f97ac799f57eb0c0d54dd227ccd7f"
+      },
+      {
+        "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-GRAVEMARKER-A/halloweenbits_texture.png",
+        "sha256": "1e671e9b176b290a35ce8f5f22c773b3f5e9c7a9cf0e1991de51e44dd3a23e7c",
+        "bytes": 15093,
+        "git_blob": "82313b530486a944133d4aaacfeaf099f07218c3",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/82313b530486a944133d4aaacfeaf099f07218c3"
+      }
+    ],
+    "remote_commit": "b89640ff1e070f4c9e82c84934b8a98d167a44ef",
+    "remote_verified": true,
+    "master_commit": null,
+    "repository_url": "https://github.com/oddlyloopchannelofficial-max/muse-3d-objects",
+    "preview": "Previews/V62-KAYKIT-HALLOWEEN-GRAVEMARKER-A.jpg",
+    "preview_local": null,
+    "preview_file": {
+      "path": "Previews/V62-KAYKIT-HALLOWEEN-GRAVEMARKER-A.jpg",
+      "bytes": 6031,
+      "sha256": "d38bb539e30e543a0f04e721919f1212e5401d4c48fa5ea9b073554a0a5c91d7",
+      "git_blob": "053c5670d158d6af9f52c5aa262e9adc90df9a71"
+    },
+    "preview_url": "https://github.com/oddlyloopchannelofficial-max/muse-3d-objects/blob/b89640ff1e070f4c9e82c84934b8a98d167a44ef/Previews/V62-KAYKIT-HALLOWEEN-GRAVEMARKER-A.jpg",
+    "license": "CC0-1.0",
+    "creator": "Kay Lousberg",
+    "evidence": "https://github.com/KayKit-Game-Assets/KayKit-Halloween-Bits-1.0/blob/6dc69bf6b2fa766a985754f35ec6a0324090e6c6/LICENSE.txt",
+    "redistribution": "CC0-1.0",
+    "attribution_required": false,
+    "attribution_notice": "Wooden cross grave marker — Kay Lousberg (KayKit: Halloween Bits 1.0), CC0 1.0 Universal https://creativecommons.org/publicdomain/zero/1.0/.\nOriginal model: https://github.com/KayKit-Game-Assets/KayKit-Halloween-Bits-1.0/blob/6dc69bf6b2fa766a985754f35ec6a0324090e6c6/addons/kaykit_halloween_bits/Assets/gltf/gravemarker_A.gltf\nPublisher pack license: https://github.com/KayKit-Game-Assets/KayKit-Halloween-Bits-1.0/blob/6dc69bf6b2fa766a985754f35ec6a0324090e6c6/LICENSE.txt\nOriginal files and SHA-256: gravemarker_A.gltf 484a0a06f912d8d9b97e556decbb8fd557bcdcc867ec35ff392bff629b4fa25b\ngravemarker_A.bin 3eef9a77e7df1b3eec41220aa5cd8fb3e91003a2f0e55b77ee70e74afe2c38fb\nhalloweenbits_texture.png 1e671e9b176b290a35ce8f5f22c773b3f5e9c7a9cf0e1991de51e44dd3a23e7c\nPublisher CC0 pack grant covers original geometry and included original texture atlas. Diagnostic screen showed no obvious third-party branding; no guarantee of undisclosed rights. Attribution optional. Preserve the verified original dependency paths. Physical scale and production review pending.\n",
+    "quality_grade": "REVIEW_REQUIRED",
+    "status": "REVIEW_REQUIRED",
+    "selectable": false,
+    "counted_download": true,
+    "dependencies": [
+      "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-GRAVEMARKER-A/gravemarker_A.bin",
+      "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-GRAVEMARKER-A/halloweenbits_texture.png"
+    ],
+    "textures": 1,
+    "muse_compatibility": "LIVE_TEST_PENDING",
+    "tags": [
+      "wooden",
+      "cross",
+      "grave",
+      "marker",
+      "cemetery prop",
+      "objects",
+      "decor",
+      "low poly",
+      "international"
+    ],
+    "description": "Cross-shaped wooden grave marker.",
+    "validation": "Master_Control/QUALITY_TRACKER.json",
+    "visual_review": "Single diagnostic view screened; advanced review pending."
+  },
+  {
+    "id": "V62-KAYKIT-HALLOWEEN-GRAVESTONE",
+    "name": "Decorated gray gravestone",
+    "source": "https://github.com/KayKit-Game-Assets/KayKit-Halloween-Bits-1.0/blob/6dc69bf6b2fa766a985754f35ec6a0324090e6c6/addons/kaykit_halloween_bits/Assets/gltf/gravestone.gltf",
+    "download": "https://raw.githubusercontent.com/KayKit-Game-Assets/KayKit-Halloween-Bits-1.0/6dc69bf6b2fa766a985754f35ec6a0324090e6c6/addons/kaykit_halloween_bits/Assets/gltf/gravestone.gltf",
+    "sha256": "9c82f5161bdd4f06391f174ef92b82b21f18a6e5a00d386b254ed3cd124f1c21",
+    "bytes": 30475,
+    "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-GRAVESTONE/gravestone.gltf",
+    "batch": 244,
+    "region": "International",
+    "context": "International generic stylized Halloween, cemetery or anatomical prop; no documented Indian-specific provenance.",
+    "regional_reference": null,
+    "repo": "muse-3d-objects",
+    "category": "objects",
+    "primary_sha256": "9c82f5161bdd4f06391f174ef92b82b21f18a6e5a00d386b254ed3cd124f1c21",
+    "files": [
+      {
+        "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-GRAVESTONE/gravestone.gltf",
+        "sha256": "9c82f5161bdd4f06391f174ef92b82b21f18a6e5a00d386b254ed3cd124f1c21",
+        "bytes": 3066,
+        "git_blob": "7dd75f961293be878d6396873ece88801b8b5dd6",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/7dd75f961293be878d6396873ece88801b8b5dd6"
+      },
+      {
+        "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-GRAVESTONE/gravestone.bin",
+        "sha256": "364c48d60407096299870b727b45e2db3f71a8a36c8ce3933262da72b8a26844",
+        "bytes": 12316,
+        "git_blob": "f033d9beb2bd56a80474ce2fd1987d650633506e",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/f033d9beb2bd56a80474ce2fd1987d650633506e"
+      },
+      {
+        "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-GRAVESTONE/halloweenbits_texture.png",
+        "sha256": "1e671e9b176b290a35ce8f5f22c773b3f5e9c7a9cf0e1991de51e44dd3a23e7c",
+        "bytes": 15093,
+        "git_blob": "82313b530486a944133d4aaacfeaf099f07218c3",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/82313b530486a944133d4aaacfeaf099f07218c3"
+      }
+    ],
+    "remote_commit": "b89640ff1e070f4c9e82c84934b8a98d167a44ef",
+    "remote_verified": true,
+    "master_commit": null,
+    "repository_url": "https://github.com/oddlyloopchannelofficial-max/muse-3d-objects",
+    "preview": "Previews/V62-KAYKIT-HALLOWEEN-GRAVESTONE.jpg",
+    "preview_local": null,
+    "preview_file": {
+      "path": "Previews/V62-KAYKIT-HALLOWEEN-GRAVESTONE.jpg",
+      "bytes": 11822,
+      "sha256": "41b4e0691e0941970b0b75a9ec7356d17646a9d85f01fc9575b3870776e67eab",
+      "git_blob": "e9a54693e7a7dd8ac3f03b14cecba9ea9ba6a45d"
+    },
+    "preview_url": "https://github.com/oddlyloopchannelofficial-max/muse-3d-objects/blob/b89640ff1e070f4c9e82c84934b8a98d167a44ef/Previews/V62-KAYKIT-HALLOWEEN-GRAVESTONE.jpg",
+    "license": "CC0-1.0",
+    "creator": "Kay Lousberg",
+    "evidence": "https://github.com/KayKit-Game-Assets/KayKit-Halloween-Bits-1.0/blob/6dc69bf6b2fa766a985754f35ec6a0324090e6c6/LICENSE.txt",
+    "redistribution": "CC0-1.0",
+    "attribution_required": false,
+    "attribution_notice": "Decorated gray gravestone — Kay Lousberg (KayKit: Halloween Bits 1.0), CC0 1.0 Universal https://creativecommons.org/publicdomain/zero/1.0/.\nOriginal model: https://github.com/KayKit-Game-Assets/KayKit-Halloween-Bits-1.0/blob/6dc69bf6b2fa766a985754f35ec6a0324090e6c6/addons/kaykit_halloween_bits/Assets/gltf/gravestone.gltf\nPublisher pack license: https://github.com/KayKit-Game-Assets/KayKit-Halloween-Bits-1.0/blob/6dc69bf6b2fa766a985754f35ec6a0324090e6c6/LICENSE.txt\nOriginal files and SHA-256: gravestone.gltf 9c82f5161bdd4f06391f174ef92b82b21f18a6e5a00d386b254ed3cd124f1c21\ngravestone.bin 364c48d60407096299870b727b45e2db3f71a8a36c8ce3933262da72b8a26844\nhalloweenbits_texture.png 1e671e9b176b290a35ce8f5f22c773b3f5e9c7a9cf0e1991de51e44dd3a23e7c\nPublisher CC0 pack grant covers original geometry and included original texture atlas. Diagnostic screen showed no obvious third-party branding; no guarantee of undisclosed rights. Attribution optional. Preserve the verified original dependency paths. Physical scale and production review pending.\n",
+    "quality_grade": "REVIEW_REQUIRED",
+    "status": "REVIEW_REQUIRED",
+    "selectable": false,
+    "counted_download": true,
+    "dependencies": [
+      "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-GRAVESTONE/gravestone.bin",
+      "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-GRAVESTONE/halloweenbits_texture.png"
+    ],
+    "textures": 1,
+    "muse_compatibility": "LIVE_TEST_PENDING",
+    "tags": [
+      "decorated",
+      "gray",
+      "gravestone",
+      "cemetery prop",
+      "objects",
+      "decor",
+      "low poly",
+      "international"
+    ],
+    "description": "Arched stone grave marker with skull relief.",
+    "validation": "Master_Control/QUALITY_TRACKER.json",
+    "visual_review": "Single diagnostic view screened; advanced review pending."
+  },
+  {
+    "id": "V62-KAYKIT-HALLOWEEN-LANTERN-HANGING",
+    "name": "Hanging chain lantern",
+    "source": "https://github.com/KayKit-Game-Assets/KayKit-Halloween-Bits-1.0/blob/6dc69bf6b2fa766a985754f35ec6a0324090e6c6/addons/kaykit_halloween_bits/Assets/gltf/lantern_hanging.gltf",
+    "download": "https://raw.githubusercontent.com/KayKit-Game-Assets/KayKit-Halloween-Bits-1.0/6dc69bf6b2fa766a985754f35ec6a0324090e6c6/addons/kaykit_halloween_bits/Assets/gltf/lantern_hanging.gltf",
+    "sha256": "b78ac136d5e7edc169247f42d3ddc87478bb9c511c80b6830a666fcfc745b054",
+    "bytes": 37645,
+    "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-LANTERN-HANGING/lantern_hanging.gltf",
+    "batch": 244,
+    "region": "International",
+    "context": "International generic stylized Halloween, cemetery or anatomical prop; no documented Indian-specific provenance.",
+    "regional_reference": null,
+    "repo": "muse-3d-objects",
+    "category": "objects",
+    "primary_sha256": "b78ac136d5e7edc169247f42d3ddc87478bb9c511c80b6830a666fcfc745b054",
+    "files": [
+      {
+        "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-LANTERN-HANGING/lantern_hanging.gltf",
+        "sha256": "b78ac136d5e7edc169247f42d3ddc87478bb9c511c80b6830a666fcfc745b054",
+        "bytes": 3080,
+        "git_blob": "1d2c98e5d060740493d92000f7d4adabb5505971",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/1d2c98e5d060740493d92000f7d4adabb5505971"
+      },
+      {
+        "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-LANTERN-HANGING/lantern_hanging.bin",
+        "sha256": "70b22bad9a65b155b5f574ea523e63fa576b1946a4b77c6645e8023c82ac18db",
+        "bytes": 19472,
+        "git_blob": "07ceac5548aebbdf0cc2b6ece236da6e38eec45a",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/07ceac5548aebbdf0cc2b6ece236da6e38eec45a"
+      },
+      {
+        "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-LANTERN-HANGING/halloweenbits_texture.png",
+        "sha256": "1e671e9b176b290a35ce8f5f22c773b3f5e9c7a9cf0e1991de51e44dd3a23e7c",
+        "bytes": 15093,
+        "git_blob": "82313b530486a944133d4aaacfeaf099f07218c3",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/82313b530486a944133d4aaacfeaf099f07218c3"
+      }
+    ],
+    "remote_commit": "b89640ff1e070f4c9e82c84934b8a98d167a44ef",
+    "remote_verified": true,
+    "master_commit": null,
+    "repository_url": "https://github.com/oddlyloopchannelofficial-max/muse-3d-objects",
+    "preview": "Previews/V62-KAYKIT-HALLOWEEN-LANTERN-HANGING.jpg",
+    "preview_local": null,
+    "preview_file": {
+      "path": "Previews/V62-KAYKIT-HALLOWEEN-LANTERN-HANGING.jpg",
+      "bytes": 6555,
+      "sha256": "36d1fd31c91c7a1b009d609d3706ccb6ae9d1183a928dad9fbe7c8b9d20658de",
+      "git_blob": "1ff8c413a6b113bf43fa219ec1ad2a1f952d804e"
+    },
+    "preview_url": "https://github.com/oddlyloopchannelofficial-max/muse-3d-objects/blob/b89640ff1e070f4c9e82c84934b8a98d167a44ef/Previews/V62-KAYKIT-HALLOWEEN-LANTERN-HANGING.jpg",
+    "license": "CC0-1.0",
+    "creator": "Kay Lousberg",
+    "evidence": "https://github.com/KayKit-Game-Assets/KayKit-Halloween-Bits-1.0/blob/6dc69bf6b2fa766a985754f35ec6a0324090e6c6/LICENSE.txt",
+    "redistribution": "CC0-1.0",
+    "attribution_required": false,
+    "attribution_notice": "Hanging chain lantern — Kay Lousberg (KayKit: Halloween Bits 1.0), CC0 1.0 Universal https://creativecommons.org/publicdomain/zero/1.0/.\nOriginal model: https://github.com/KayKit-Game-Assets/KayKit-Halloween-Bits-1.0/blob/6dc69bf6b2fa766a985754f35ec6a0324090e6c6/addons/kaykit_halloween_bits/Assets/gltf/lantern_hanging.gltf\nPublisher pack license: https://github.com/KayKit-Game-Assets/KayKit-Halloween-Bits-1.0/blob/6dc69bf6b2fa766a985754f35ec6a0324090e6c6/LICENSE.txt\nOriginal files and SHA-256: lantern_hanging.gltf b78ac136d5e7edc169247f42d3ddc87478bb9c511c80b6830a666fcfc745b054\nlantern_hanging.bin 70b22bad9a65b155b5f574ea523e63fa576b1946a4b77c6645e8023c82ac18db\nhalloweenbits_texture.png 1e671e9b176b290a35ce8f5f22c773b3f5e9c7a9cf0e1991de51e44dd3a23e7c\nPublisher CC0 pack grant covers original geometry and included original texture atlas. Diagnostic screen showed no obvious third-party branding; no guarantee of undisclosed rights. Attribution optional. Preserve the verified original dependency paths. Physical scale and production review pending.\n",
+    "quality_grade": "REVIEW_REQUIRED",
+    "status": "REVIEW_REQUIRED",
+    "selectable": false,
+    "counted_download": true,
+    "dependencies": [
+      "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-LANTERN-HANGING/lantern_hanging.bin",
+      "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-LANTERN-HANGING/halloweenbits_texture.png"
+    ],
+    "textures": 1,
+    "muse_compatibility": "LIVE_TEST_PENDING",
+    "tags": [
+      "hanging",
+      "chain",
+      "lantern",
+      "lighting",
+      "objects",
+      "decor",
+      "low poly",
+      "international"
+    ],
+    "description": "Stylized illuminated lantern on a hanging chain.",
+    "validation": "Master_Control/QUALITY_TRACKER.json",
+    "visual_review": "Single diagnostic view screened; advanced review pending."
+  },
+  {
+    "id": "V62-KAYKIT-HALLOWEEN-PLAQUE",
+    "name": "Stone ground plaque",
+    "source": "https://github.com/KayKit-Game-Assets/KayKit-Halloween-Bits-1.0/blob/6dc69bf6b2fa766a985754f35ec6a0324090e6c6/addons/kaykit_halloween_bits/Assets/gltf/plaque.gltf",
+    "download": "https://raw.githubusercontent.com/KayKit-Game-Assets/KayKit-Halloween-Bits-1.0/6dc69bf6b2fa766a985754f35ec6a0324090e6c6/addons/kaykit_halloween_bits/Assets/gltf/plaque.gltf",
+    "sha256": "02a11d33633f81b2104c5ef6832ed8a23eec538e13700d060550a3f474eae229",
+    "bytes": 23725,
+    "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-PLAQUE/plaque.gltf",
+    "batch": 244,
+    "region": "International",
+    "context": "International generic stylized Halloween, cemetery or anatomical prop; no documented Indian-specific provenance.",
+    "regional_reference": null,
+    "repo": "muse-3d-objects",
+    "category": "objects",
+    "primary_sha256": "02a11d33633f81b2104c5ef6832ed8a23eec538e13700d060550a3f474eae229",
+    "files": [
+      {
+        "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-PLAQUE/plaque.gltf",
+        "sha256": "02a11d33633f81b2104c5ef6832ed8a23eec538e13700d060550a3f474eae229",
+        "bytes": 2984,
+        "git_blob": "a11f6f8098d3c042553e0966b0848ec7534bf1ad",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/a11f6f8098d3c042553e0966b0848ec7534bf1ad"
+      },
+      {
+        "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-PLAQUE/plaque.bin",
+        "sha256": "9f1d79db02d7ff6d242fa42239d85bbfa31bc9af4635280172567bc5e4d1efe9",
+        "bytes": 5648,
+        "git_blob": "0160eb3fe804f2114ba1da9d52b3b247e509f125",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/0160eb3fe804f2114ba1da9d52b3b247e509f125"
+      },
+      {
+        "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-PLAQUE/halloweenbits_texture.png",
+        "sha256": "1e671e9b176b290a35ce8f5f22c773b3f5e9c7a9cf0e1991de51e44dd3a23e7c",
+        "bytes": 15093,
+        "git_blob": "82313b530486a944133d4aaacfeaf099f07218c3",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/82313b530486a944133d4aaacfeaf099f07218c3"
+      }
+    ],
+    "remote_commit": "b89640ff1e070f4c9e82c84934b8a98d167a44ef",
+    "remote_verified": true,
+    "master_commit": null,
+    "repository_url": "https://github.com/oddlyloopchannelofficial-max/muse-3d-objects",
+    "preview": "Previews/V62-KAYKIT-HALLOWEEN-PLAQUE.jpg",
+    "preview_local": null,
+    "preview_file": {
+      "path": "Previews/V62-KAYKIT-HALLOWEEN-PLAQUE.jpg",
+      "bytes": 6749,
+      "sha256": "0fad2e0c9175819511a420797ae6e0e96b48b5ef385f90e28fcc659d8c1a0b41",
+      "git_blob": "42a5519be277b81b70ff0cb6c50255d3554bbd7f"
+    },
+    "preview_url": "https://github.com/oddlyloopchannelofficial-max/muse-3d-objects/blob/b89640ff1e070f4c9e82c84934b8a98d167a44ef/Previews/V62-KAYKIT-HALLOWEEN-PLAQUE.jpg",
+    "license": "CC0-1.0",
+    "creator": "Kay Lousberg",
+    "evidence": "https://github.com/KayKit-Game-Assets/KayKit-Halloween-Bits-1.0/blob/6dc69bf6b2fa766a985754f35ec6a0324090e6c6/LICENSE.txt",
+    "redistribution": "CC0-1.0",
+    "attribution_required": false,
+    "attribution_notice": "Stone ground plaque — Kay Lousberg (KayKit: Halloween Bits 1.0), CC0 1.0 Universal https://creativecommons.org/publicdomain/zero/1.0/.\nOriginal model: https://github.com/KayKit-Game-Assets/KayKit-Halloween-Bits-1.0/blob/6dc69bf6b2fa766a985754f35ec6a0324090e6c6/addons/kaykit_halloween_bits/Assets/gltf/plaque.gltf\nPublisher pack license: https://github.com/KayKit-Game-Assets/KayKit-Halloween-Bits-1.0/blob/6dc69bf6b2fa766a985754f35ec6a0324090e6c6/LICENSE.txt\nOriginal files and SHA-256: plaque.gltf 02a11d33633f81b2104c5ef6832ed8a23eec538e13700d060550a3f474eae229\nplaque.bin 9f1d79db02d7ff6d242fa42239d85bbfa31bc9af4635280172567bc5e4d1efe9\nhalloweenbits_texture.png 1e671e9b176b290a35ce8f5f22c773b3f5e9c7a9cf0e1991de51e44dd3a23e7c\nPublisher CC0 pack grant covers original geometry and included original texture atlas. Diagnostic screen showed no obvious third-party branding; no guarantee of undisclosed rights. Attribution optional. Preserve the verified original dependency paths. Physical scale and production review pending.\n",
+    "quality_grade": "REVIEW_REQUIRED",
+    "status": "REVIEW_REQUIRED",
+    "selectable": false,
+    "counted_download": true,
+    "dependencies": [
+      "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-PLAQUE/plaque.bin",
+      "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-PLAQUE/halloweenbits_texture.png"
+    ],
+    "textures": 1,
+    "muse_compatibility": "LIVE_TEST_PENDING",
+    "tags": [
+      "stone",
+      "ground",
+      "plaque",
+      "cemetery prop",
+      "objects",
+      "decor",
+      "low poly",
+      "international"
+    ],
+    "description": "Low rectangular stone plaque on base.",
+    "validation": "Master_Control/QUALITY_TRACKER.json",
+    "visual_review": "Single diagnostic view screened; advanced review pending."
+  },
+  {
+    "id": "V62-KAYKIT-HALLOWEEN-PUMPKIN-ORANGE",
+    "name": "Orange pumpkin",
+    "source": "https://github.com/KayKit-Game-Assets/KayKit-Halloween-Bits-1.0/blob/6dc69bf6b2fa766a985754f35ec6a0324090e6c6/addons/kaykit_halloween_bits/Assets/gltf/pumpkin_orange.gltf",
+    "download": "https://raw.githubusercontent.com/KayKit-Game-Assets/KayKit-Halloween-Bits-1.0/6dc69bf6b2fa766a985754f35ec6a0324090e6c6/addons/kaykit_halloween_bits/Assets/gltf/pumpkin_orange.gltf",
+    "sha256": "24dfa16da34b7a1b742a016f2005f480cae04aea2f9ede421b7f700282b19934",
+    "bytes": 26785,
+    "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-PUMPKIN-ORANGE/pumpkin_orange.gltf",
+    "batch": 244,
+    "region": "International",
+    "context": "International generic stylized Halloween, cemetery or anatomical prop; no documented Indian-specific provenance.",
+    "regional_reference": null,
+    "repo": "muse-3d-objects",
+    "category": "objects",
+    "primary_sha256": "24dfa16da34b7a1b742a016f2005f480cae04aea2f9ede421b7f700282b19934",
+    "files": [
+      {
+        "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-PUMPKIN-ORANGE/pumpkin_orange.gltf",
+        "sha256": "24dfa16da34b7a1b742a016f2005f480cae04aea2f9ede421b7f700282b19934",
+        "bytes": 3072,
+        "git_blob": "47cf5c0326faf3ceda2dd978d3c75573f092b22a",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/47cf5c0326faf3ceda2dd978d3c75573f092b22a"
+      },
+      {
+        "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-PUMPKIN-ORANGE/pumpkin_orange.bin",
+        "sha256": "1fef3bb917a745dd76b89550b7a3003ea6f902a8dd1d0ebeace8817a77f0cf69",
+        "bytes": 8620,
+        "git_blob": "ead8675d5ecabb551c06959cb054ff9692601089",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/ead8675d5ecabb551c06959cb054ff9692601089"
+      },
+      {
+        "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-PUMPKIN-ORANGE/halloweenbits_texture.png",
+        "sha256": "1e671e9b176b290a35ce8f5f22c773b3f5e9c7a9cf0e1991de51e44dd3a23e7c",
+        "bytes": 15093,
+        "git_blob": "82313b530486a944133d4aaacfeaf099f07218c3",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/82313b530486a944133d4aaacfeaf099f07218c3"
+      }
+    ],
+    "remote_commit": "b89640ff1e070f4c9e82c84934b8a98d167a44ef",
+    "remote_verified": true,
+    "master_commit": null,
+    "repository_url": "https://github.com/oddlyloopchannelofficial-max/muse-3d-objects",
+    "preview": "Previews/V62-KAYKIT-HALLOWEEN-PUMPKIN-ORANGE.jpg",
+    "preview_local": null,
+    "preview_file": {
+      "path": "Previews/V62-KAYKIT-HALLOWEEN-PUMPKIN-ORANGE.jpg",
+      "bytes": 9605,
+      "sha256": "3d481eaa860b2a3b5caf80cb8edda352281d6336a2c11000661f59a58bd6314f",
+      "git_blob": "739243536122414c8055df688d556f07f5599b79"
+    },
+    "preview_url": "https://github.com/oddlyloopchannelofficial-max/muse-3d-objects/blob/b89640ff1e070f4c9e82c84934b8a98d167a44ef/Previews/V62-KAYKIT-HALLOWEEN-PUMPKIN-ORANGE.jpg",
+    "license": "CC0-1.0",
+    "creator": "Kay Lousberg",
+    "evidence": "https://github.com/KayKit-Game-Assets/KayKit-Halloween-Bits-1.0/blob/6dc69bf6b2fa766a985754f35ec6a0324090e6c6/LICENSE.txt",
+    "redistribution": "CC0-1.0",
+    "attribution_required": false,
+    "attribution_notice": "Orange pumpkin — Kay Lousberg (KayKit: Halloween Bits 1.0), CC0 1.0 Universal https://creativecommons.org/publicdomain/zero/1.0/.\nOriginal model: https://github.com/KayKit-Game-Assets/KayKit-Halloween-Bits-1.0/blob/6dc69bf6b2fa766a985754f35ec6a0324090e6c6/addons/kaykit_halloween_bits/Assets/gltf/pumpkin_orange.gltf\nPublisher pack license: https://github.com/KayKit-Game-Assets/KayKit-Halloween-Bits-1.0/blob/6dc69bf6b2fa766a985754f35ec6a0324090e6c6/LICENSE.txt\nOriginal files and SHA-256: pumpkin_orange.gltf 24dfa16da34b7a1b742a016f2005f480cae04aea2f9ede421b7f700282b19934\npumpkin_orange.bin 1fef3bb917a745dd76b89550b7a3003ea6f902a8dd1d0ebeace8817a77f0cf69\nhalloweenbits_texture.png 1e671e9b176b290a35ce8f5f22c773b3f5e9c7a9cf0e1991de51e44dd3a23e7c\nPublisher CC0 pack grant covers original geometry and included original texture atlas. Diagnostic screen showed no obvious third-party branding; no guarantee of undisclosed rights. Attribution optional. Preserve the verified original dependency paths. Physical scale and production review pending.\n",
+    "quality_grade": "REVIEW_REQUIRED",
+    "status": "REVIEW_REQUIRED",
+    "selectable": false,
+    "counted_download": true,
+    "dependencies": [
+      "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-PUMPKIN-ORANGE/pumpkin_orange.bin",
+      "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-PUMPKIN-ORANGE/halloweenbits_texture.png"
+    ],
+    "textures": 1,
+    "muse_compatibility": "LIVE_TEST_PENDING",
+    "tags": [
+      "orange",
+      "pumpkin",
+      "plants and food",
+      "objects",
+      "decor",
+      "low poly",
+      "international"
+    ],
+    "description": "Stylized round orange pumpkin with stem.",
+    "validation": "Master_Control/QUALITY_TRACKER.json",
+    "visual_review": "Single diagnostic view screened; advanced review pending."
+  },
+  {
+    "id": "V62-KAYKIT-HALLOWEEN-PUMPKIN-ORANGE-JACKOLANTERN",
+    "name": "Carved jack-o-lantern",
+    "source": "https://github.com/KayKit-Game-Assets/KayKit-Halloween-Bits-1.0/blob/6dc69bf6b2fa766a985754f35ec6a0324090e6c6/addons/kaykit_halloween_bits/Assets/gltf/pumpkin_orange_jackolantern.gltf",
+    "download": "https://raw.githubusercontent.com/KayKit-Game-Assets/KayKit-Halloween-Bits-1.0/6dc69bf6b2fa766a985754f35ec6a0324090e6c6/addons/kaykit_halloween_bits/Assets/gltf/pumpkin_orange_jackolantern.gltf",
+    "sha256": "c4e5b93034bef551664517da7ac0c86b2d315e833ef54444e3ad50f21f6501ec",
+    "bytes": 31530,
+    "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-PUMPKIN-ORANGE-JACKOLANTERN/pumpkin_orange_jackolantern.gltf",
+    "batch": 244,
+    "region": "International",
+    "context": "International generic stylized Halloween, cemetery or anatomical prop; no documented Indian-specific provenance.",
+    "regional_reference": null,
+    "repo": "muse-3d-objects",
+    "category": "objects",
+    "primary_sha256": "c4e5b93034bef551664517da7ac0c86b2d315e833ef54444e3ad50f21f6501ec",
+    "files": [
+      {
+        "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-PUMPKIN-ORANGE-JACKOLANTERN/pumpkin_orange_jackolantern.gltf",
+        "sha256": "c4e5b93034bef551664517da7ac0c86b2d315e833ef54444e3ad50f21f6501ec",
+        "bytes": 3089,
+        "git_blob": "af4059a5557a367bc810dd31466883e30cc7a79b",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/af4059a5557a367bc810dd31466883e30cc7a79b"
+      },
+      {
+        "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-PUMPKIN-ORANGE-JACKOLANTERN/pumpkin_orange_jackolantern.bin",
+        "sha256": "9e9cd94a6a979604193f6f06de353548f20b875700637f7b375a1c63053e78a6",
+        "bytes": 13348,
+        "git_blob": "1c32262ea7e928884c420437f4ae52b0402d26c2",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/1c32262ea7e928884c420437f4ae52b0402d26c2"
+      },
+      {
+        "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-PUMPKIN-ORANGE-JACKOLANTERN/halloweenbits_texture.png",
+        "sha256": "1e671e9b176b290a35ce8f5f22c773b3f5e9c7a9cf0e1991de51e44dd3a23e7c",
+        "bytes": 15093,
+        "git_blob": "82313b530486a944133d4aaacfeaf099f07218c3",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/82313b530486a944133d4aaacfeaf099f07218c3"
+      }
+    ],
+    "remote_commit": "b89640ff1e070f4c9e82c84934b8a98d167a44ef",
+    "remote_verified": true,
+    "master_commit": null,
+    "repository_url": "https://github.com/oddlyloopchannelofficial-max/muse-3d-objects",
+    "preview": "Previews/V62-KAYKIT-HALLOWEEN-PUMPKIN-ORANGE-JACKOLANTERN.jpg",
+    "preview_local": null,
+    "preview_file": {
+      "path": "Previews/V62-KAYKIT-HALLOWEEN-PUMPKIN-ORANGE-JACKOLANTERN.jpg",
+      "bytes": 11093,
+      "sha256": "e4309fd2dbf027cea338343bf82d120cc9af636219bf6cce4721520bbb986f23",
+      "git_blob": "8fa339184d049286a1d7a36aa8da4f7be3600bf8"
+    },
+    "preview_url": "https://github.com/oddlyloopchannelofficial-max/muse-3d-objects/blob/b89640ff1e070f4c9e82c84934b8a98d167a44ef/Previews/V62-KAYKIT-HALLOWEEN-PUMPKIN-ORANGE-JACKOLANTERN.jpg",
+    "license": "CC0-1.0",
+    "creator": "Kay Lousberg",
+    "evidence": "https://github.com/KayKit-Game-Assets/KayKit-Halloween-Bits-1.0/blob/6dc69bf6b2fa766a985754f35ec6a0324090e6c6/LICENSE.txt",
+    "redistribution": "CC0-1.0",
+    "attribution_required": false,
+    "attribution_notice": "Carved jack-o-lantern — Kay Lousberg (KayKit: Halloween Bits 1.0), CC0 1.0 Universal https://creativecommons.org/publicdomain/zero/1.0/.\nOriginal model: https://github.com/KayKit-Game-Assets/KayKit-Halloween-Bits-1.0/blob/6dc69bf6b2fa766a985754f35ec6a0324090e6c6/addons/kaykit_halloween_bits/Assets/gltf/pumpkin_orange_jackolantern.gltf\nPublisher pack license: https://github.com/KayKit-Game-Assets/KayKit-Halloween-Bits-1.0/blob/6dc69bf6b2fa766a985754f35ec6a0324090e6c6/LICENSE.txt\nOriginal files and SHA-256: pumpkin_orange_jackolantern.gltf c4e5b93034bef551664517da7ac0c86b2d315e833ef54444e3ad50f21f6501ec\npumpkin_orange_jackolantern.bin 9e9cd94a6a979604193f6f06de353548f20b875700637f7b375a1c63053e78a6\nhalloweenbits_texture.png 1e671e9b176b290a35ce8f5f22c773b3f5e9c7a9cf0e1991de51e44dd3a23e7c\nPublisher CC0 pack grant covers original geometry and included original texture atlas. Diagnostic screen showed no obvious third-party branding; no guarantee of undisclosed rights. Attribution optional. Preserve the verified original dependency paths. Physical scale and production review pending.\n",
+    "quality_grade": "REVIEW_REQUIRED",
+    "status": "REVIEW_REQUIRED",
+    "selectable": false,
+    "counted_download": true,
+    "dependencies": [
+      "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-PUMPKIN-ORANGE-JACKOLANTERN/pumpkin_orange_jackolantern.bin",
+      "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-PUMPKIN-ORANGE-JACKOLANTERN/halloweenbits_texture.png"
+    ],
+    "textures": 1,
+    "muse_compatibility": "LIVE_TEST_PENDING",
+    "tags": [
+      "carved",
+      "jack-o-lantern",
+      "decor",
+      "objects",
+      "low poly",
+      "international"
+    ],
+    "description": "Orange pumpkin with triangular eyes and carved mouth; distinct geometry.",
+    "validation": "Master_Control/QUALITY_TRACKER.json",
+    "visual_review": "Single diagnostic view screened; advanced review pending."
+  },
+  {
+    "id": "V62-KAYKIT-HALLOWEEN-RIBCAGE",
+    "name": "Stylized rib cage",
+    "source": "https://github.com/KayKit-Game-Assets/KayKit-Halloween-Bits-1.0/blob/6dc69bf6b2fa766a985754f35ec6a0324090e6c6/addons/kaykit_halloween_bits/Assets/gltf/ribcage.gltf",
+    "download": "https://raw.githubusercontent.com/KayKit-Game-Assets/KayKit-Halloween-Bits-1.0/6dc69bf6b2fa766a985754f35ec6a0324090e6c6/addons/kaykit_halloween_bits/Assets/gltf/ribcage.gltf",
+    "sha256": "ff40320e576fe686a815c43aea656fcd9202a6a944d047182c821300a0aaec6e",
+    "bytes": 70436,
+    "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-RIBCAGE/ribcage.gltf",
+    "batch": 244,
+    "region": "International",
+    "context": "International generic stylized Halloween, cemetery or anatomical prop; no documented Indian-specific provenance.",
+    "regional_reference": null,
+    "repo": "muse-3d-objects",
+    "category": "objects",
+    "primary_sha256": "ff40320e576fe686a815c43aea656fcd9202a6a944d047182c821300a0aaec6e",
+    "files": [
+      {
+        "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-RIBCAGE/ribcage.gltf",
+        "sha256": "ff40320e576fe686a815c43aea656fcd9202a6a944d047182c821300a0aaec6e",
+        "bytes": 3071,
+        "git_blob": "8c737852082a2213a44e0bf4404ae343dea82f9a",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/8c737852082a2213a44e0bf4404ae343dea82f9a"
+      },
+      {
+        "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-RIBCAGE/ribcage.bin",
+        "sha256": "71f60385c15b987d2549cc44d0e5ec4b44b41987c0803c05b612d818062f9ea9",
+        "bytes": 52272,
+        "git_blob": "754ae4f0eed54f41c6a9dcaf41e152d2e56dd43f",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/754ae4f0eed54f41c6a9dcaf41e152d2e56dd43f"
+      },
+      {
+        "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-RIBCAGE/halloweenbits_texture.png",
+        "sha256": "1e671e9b176b290a35ce8f5f22c773b3f5e9c7a9cf0e1991de51e44dd3a23e7c",
+        "bytes": 15093,
+        "git_blob": "82313b530486a944133d4aaacfeaf099f07218c3",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/82313b530486a944133d4aaacfeaf099f07218c3"
+      }
+    ],
+    "remote_commit": "b89640ff1e070f4c9e82c84934b8a98d167a44ef",
+    "remote_verified": true,
+    "master_commit": null,
+    "repository_url": "https://github.com/oddlyloopchannelofficial-max/muse-3d-objects",
+    "preview": "Previews/V62-KAYKIT-HALLOWEEN-RIBCAGE.jpg",
+    "preview_local": null,
+    "preview_file": {
+      "path": "Previews/V62-KAYKIT-HALLOWEEN-RIBCAGE.jpg",
+      "bytes": 9876,
+      "sha256": "bac57515504e4130fa9d5849f508ad1c4b75723bca1b1ec847f1a48453df3b66",
+      "git_blob": "2c02932dcbeefe7f9b4f6aac00ccdb2b52c5823e"
+    },
+    "preview_url": "https://github.com/oddlyloopchannelofficial-max/muse-3d-objects/blob/b89640ff1e070f4c9e82c84934b8a98d167a44ef/Previews/V62-KAYKIT-HALLOWEEN-RIBCAGE.jpg",
+    "license": "CC0-1.0",
+    "creator": "Kay Lousberg",
+    "evidence": "https://github.com/KayKit-Game-Assets/KayKit-Halloween-Bits-1.0/blob/6dc69bf6b2fa766a985754f35ec6a0324090e6c6/LICENSE.txt",
+    "redistribution": "CC0-1.0",
+    "attribution_required": false,
+    "attribution_notice": "Stylized rib cage — Kay Lousberg (KayKit: Halloween Bits 1.0), CC0 1.0 Universal https://creativecommons.org/publicdomain/zero/1.0/.\nOriginal model: https://github.com/KayKit-Game-Assets/KayKit-Halloween-Bits-1.0/blob/6dc69bf6b2fa766a985754f35ec6a0324090e6c6/addons/kaykit_halloween_bits/Assets/gltf/ribcage.gltf\nPublisher pack license: https://github.com/KayKit-Game-Assets/KayKit-Halloween-Bits-1.0/blob/6dc69bf6b2fa766a985754f35ec6a0324090e6c6/LICENSE.txt\nOriginal files and SHA-256: ribcage.gltf ff40320e576fe686a815c43aea656fcd9202a6a944d047182c821300a0aaec6e\nribcage.bin 71f60385c15b987d2549cc44d0e5ec4b44b41987c0803c05b612d818062f9ea9\nhalloweenbits_texture.png 1e671e9b176b290a35ce8f5f22c773b3f5e9c7a9cf0e1991de51e44dd3a23e7c\nPublisher CC0 pack grant covers original geometry and included original texture atlas. Diagnostic screen showed no obvious third-party branding; no guarantee of undisclosed rights. Attribution optional. Preserve the verified original dependency paths. Physical scale and production review pending.\n",
+    "quality_grade": "REVIEW_REQUIRED",
+    "status": "REVIEW_REQUIRED",
+    "selectable": false,
+    "counted_download": true,
+    "dependencies": [
+      "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-RIBCAGE/ribcage.bin",
+      "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-RIBCAGE/halloweenbits_texture.png"
+    ],
+    "textures": 1,
+    "muse_compatibility": "LIVE_TEST_PENDING",
+    "tags": [
+      "stylized",
+      "rib",
+      "cage",
+      "anatomical prop",
+      "objects",
+      "decor",
+      "low poly",
+      "international"
+    ],
+    "description": "Simplified rib cage and spine; not medically validated.",
+    "validation": "Master_Control/QUALITY_TRACKER.json",
+    "visual_review": "Single diagnostic view screened; advanced review pending."
+  },
+  {
+    "id": "V62-KAYKIT-HALLOWEEN-SKULL",
+    "name": "Stylized skull",
+    "source": "https://github.com/KayKit-Game-Assets/KayKit-Halloween-Bits-1.0/blob/6dc69bf6b2fa766a985754f35ec6a0324090e6c6/addons/kaykit_halloween_bits/Assets/gltf/skull.gltf",
+    "download": "https://raw.githubusercontent.com/KayKit-Game-Assets/KayKit-Halloween-Bits-1.0/6dc69bf6b2fa766a985754f35ec6a0324090e6c6/addons/kaykit_halloween_bits/Assets/gltf/skull.gltf",
+    "sha256": "d8660d809db38d5b8279e01b1014eb58a2302e3d18316dd4ce784eb7431ef36e",
+    "bytes": 30711,
+    "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-SKULL/skull.gltf",
+    "batch": 244,
+    "region": "International",
+    "context": "International generic stylized Halloween, cemetery or anatomical prop; no documented Indian-specific provenance.",
+    "regional_reference": null,
+    "repo": "muse-3d-objects",
+    "category": "objects",
+    "primary_sha256": "d8660d809db38d5b8279e01b1014eb58a2302e3d18316dd4ce784eb7431ef36e",
+    "files": [
+      {
+        "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-SKULL/skull.gltf",
+        "sha256": "d8660d809db38d5b8279e01b1014eb58a2302e3d18316dd4ce784eb7431ef36e",
+        "bytes": 3058,
+        "git_blob": "c045e51034bf3d51fe2021fe6c5be7eeed917a3d",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/c045e51034bf3d51fe2021fe6c5be7eeed917a3d"
+      },
+      {
+        "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-SKULL/skull.bin",
+        "sha256": "8ae758022680edf252cb6c17a51baabd0ce1be355676dfe79a57e7374482cc9c",
+        "bytes": 12560,
+        "git_blob": "a3f407457824ef45909e66717a0d90815e6adf04",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/a3f407457824ef45909e66717a0d90815e6adf04"
+      },
+      {
+        "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-SKULL/halloweenbits_texture.png",
+        "sha256": "1e671e9b176b290a35ce8f5f22c773b3f5e9c7a9cf0e1991de51e44dd3a23e7c",
+        "bytes": 15093,
+        "git_blob": "82313b530486a944133d4aaacfeaf099f07218c3",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/82313b530486a944133d4aaacfeaf099f07218c3"
+      }
+    ],
+    "remote_commit": "b89640ff1e070f4c9e82c84934b8a98d167a44ef",
+    "remote_verified": true,
+    "master_commit": null,
+    "repository_url": "https://github.com/oddlyloopchannelofficial-max/muse-3d-objects",
+    "preview": "Previews/V62-KAYKIT-HALLOWEEN-SKULL.jpg",
+    "preview_local": null,
+    "preview_file": {
+      "path": "Previews/V62-KAYKIT-HALLOWEEN-SKULL.jpg",
+      "bytes": 10091,
+      "sha256": "840118da36019586cd0bacc5892369adec959c09a2a263b2c0362e1b0c762749",
+      "git_blob": "734656d665fa03a7134b5e0981f842e065b300ff"
+    },
+    "preview_url": "https://github.com/oddlyloopchannelofficial-max/muse-3d-objects/blob/b89640ff1e070f4c9e82c84934b8a98d167a44ef/Previews/V62-KAYKIT-HALLOWEEN-SKULL.jpg",
+    "license": "CC0-1.0",
+    "creator": "Kay Lousberg",
+    "evidence": "https://github.com/KayKit-Game-Assets/KayKit-Halloween-Bits-1.0/blob/6dc69bf6b2fa766a985754f35ec6a0324090e6c6/LICENSE.txt",
+    "redistribution": "CC0-1.0",
+    "attribution_required": false,
+    "attribution_notice": "Stylized skull — Kay Lousberg (KayKit: Halloween Bits 1.0), CC0 1.0 Universal https://creativecommons.org/publicdomain/zero/1.0/.\nOriginal model: https://github.com/KayKit-Game-Assets/KayKit-Halloween-Bits-1.0/blob/6dc69bf6b2fa766a985754f35ec6a0324090e6c6/addons/kaykit_halloween_bits/Assets/gltf/skull.gltf\nPublisher pack license: https://github.com/KayKit-Game-Assets/KayKit-Halloween-Bits-1.0/blob/6dc69bf6b2fa766a985754f35ec6a0324090e6c6/LICENSE.txt\nOriginal files and SHA-256: skull.gltf d8660d809db38d5b8279e01b1014eb58a2302e3d18316dd4ce784eb7431ef36e\nskull.bin 8ae758022680edf252cb6c17a51baabd0ce1be355676dfe79a57e7374482cc9c\nhalloweenbits_texture.png 1e671e9b176b290a35ce8f5f22c773b3f5e9c7a9cf0e1991de51e44dd3a23e7c\nPublisher CC0 pack grant covers original geometry and included original texture atlas. Diagnostic screen showed no obvious third-party branding; no guarantee of undisclosed rights. Attribution optional. Preserve the verified original dependency paths. Physical scale and production review pending.\n",
+    "quality_grade": "REVIEW_REQUIRED",
+    "status": "REVIEW_REQUIRED",
+    "selectable": false,
+    "counted_download": true,
+    "dependencies": [
+      "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-SKULL/skull.bin",
+      "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-SKULL/halloweenbits_texture.png"
+    ],
+    "textures": 1,
+    "muse_compatibility": "LIVE_TEST_PENDING",
+    "tags": [
+      "stylized",
+      "skull",
+      "anatomical prop",
+      "objects",
+      "decor",
+      "low poly",
+      "international"
+    ],
+    "description": "Simplified stylized skull; not medically validated.",
+    "validation": "Master_Control/QUALITY_TRACKER.json",
+    "visual_review": "Single diagnostic view screened; advanced review pending."
   }
 ]

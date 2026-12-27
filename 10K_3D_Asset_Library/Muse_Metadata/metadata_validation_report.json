@@ -1,15 +1,15 @@
 {
-  "checkpoint": "15866478b77f1aa449f69339adf3a0b64d286b86",
-  "assets": 3275,
-  "canonical_rows": 3275,
+  "checkpoint": "46bbf36dec01aeb407438e5621cb110f15624a49",
+  "assets": 3286,
+  "canonical_rows": 3286,
   "no_duplicate_ids": true,
   "no_orphan_metadata": true,
   "category_match": true,
   "original_sha256_preserved": true,
   "license_fields_preserved": true,
   "jsonl_csv_parse_pass": true,
-  "search_coverage": 3275,
-  "retrieval_reference_coverage": 3275,
+  "search_coverage": 3286,
+  "retrieval_reference_coverage": 3286,
   "fresh_remote_retrieval_samples": [
     {
       "id": "V38-KENNEY-HOLIDAY-KIT-REINDEER",
@@ -123,16 +123,16 @@
       "errors": []
     }
   ],
-  "existing_quality_measurement_coverage": 3275,
-  "fresh_original_parse_coverage": 1717,
-  "license_registry_consistent": 3275,
+  "existing_quality_measurement_coverage": 3286,
+  "fresh_original_parse_coverage": 1728,
+  "license_registry_consistent": 3286,
   "full_technical_validation": "PENDING",
   "connected_muse_runtime": "NOT_TESTED",
   "noncounted_reference_records": 7,
   "provisional_indian_records": 495,
   "category_counts": {
     "vehicles machinery": 728,
-    "objects": 1255,
+    "objects": 1266,
     "animals": 127,
     "birds aquatic": 136,
     "architecture": 488,
@@ -142,15 +142,15 @@
     "materials": 7,
     "historical humans": 32
   },
-  "schema_validation_pass": 3275,
+  "schema_validation_pass": 3286,
   "json_schema_validation": {
     "status": "PASS",
-    "validated_records_this_batch": 20
+    "validated_records_this_batch": 11
   },
-  "previous_canonical_records_preserved_exactly": 3255,
-  "new_canonical_records": 20,
-  "new_pinned_remote_originals_verified": 20,
-  "texture_placements_verified": 20,
+  "previous_canonical_records_preserved_exactly": 3275,
+  "new_canonical_records": 11,
+  "new_pinned_remote_originals_verified": 11,
+  "texture_placements_verified": 11,
   "vehicle_subtype_distribution": {
     "Trains railway": 18,
     "Motorcycles scooters bicycles": 23,
@@ -165,8 +165,773 @@
   "vehicle_details_extension": "Optional additional field allowed by existing V42 schema; untested fields explicitly pending.",
   "prior_search_tests": null,
   "previous_remote_retrieval_samples_reused": true,
-  "prior_remote_retrieval_samples_note": "Historical evidence preserved; 20 original GLTF packages retrieved byte-for-byte.",
+  "prior_remote_retrieval_samples_note": "Historical evidence preserved; 11 original GLTF packages retrieved byte-for-byte.",
   "new_originals_remote_checks": [
+    {
+      "id": "V62-KAYKIT-HALLOWEEN-BENCH",
+      "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-BENCH/bench.gltf",
+      "original_sha256": "3d01b23bf2cb341b16304c4264053248863af9df4d94c72e09793621dea79a06",
+      "files": [
+        {
+          "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-BENCH/bench.gltf",
+          "sha256": "3d01b23bf2cb341b16304c4264053248863af9df4d94c72e09793621dea79a06",
+          "bytes": 3035,
+          "git_blob": "ddb2c41c4ec5fa272621618d371829c9aef19908",
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/ddb2c41c4ec5fa272621618d371829c9aef19908"
+        },
+        {
+          "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-BENCH/bench.bin",
+          "sha256": "9176f239a3783d116b6cc5f68f4000a17c891d0f944841ccf06c6f9dbc1e734e",
+          "bytes": 10888,
+          "git_blob": "21117bfbfb2be0393dc0ecca5ec410fb72db6fc5",
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/21117bfbfb2be0393dc0ecca5ec410fb72db6fc5"
+        },
+        {
+          "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-BENCH/halloweenbits_texture.png",
+          "sha256": "1e671e9b176b290a35ce8f5f22c773b3f5e9c7a9cf0e1991de51e44dd3a23e7c",
+          "bytes": 15093,
+          "git_blob": "82313b530486a944133d4aaacfeaf099f07218c3",
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/82313b530486a944133d4aaacfeaf099f07218c3"
+        }
+      ],
+      "geometry": "0bcd070a0fec3a24cc45d0b721ce433113f16c0cfd2b8f99a49bb67112396c5b",
+      "remote_original_files_verified": 3,
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "V62-KAYKIT-HALLOWEEN-BONE-A",
+      "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-BONE-A/bone_A.gltf",
+      "original_sha256": "c6b8c11d07feb98d777d7327c7634f2b40c2d23e0d27018f2477f9d6eca02c00",
+      "files": [
+        {
+          "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-BONE-A/bone_A.gltf",
+          "sha256": "c6b8c11d07feb98d777d7327c7634f2b40c2d23e0d27018f2477f9d6eca02c00",
+          "bytes": 3059,
+          "git_blob": "3d4ddb16756b6068208999650a39fd540afa7583",
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/3d4ddb16756b6068208999650a39fd540afa7583"
+        },
+        {
+          "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-BONE-A/bone_A.bin",
+          "sha256": "a39dcfc6f52655f8d93b8af90626e7a7aca0565584df2e35cef9ff305964523b",
+          "bytes": 7592,
+          "git_blob": "d2c7934af0a44491b1f9b48dc69bc5cd116566e7",
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/d2c7934af0a44491b1f9b48dc69bc5cd116566e7"
+        },
+        {
+          "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-BONE-A/halloweenbits_texture.png",
+          "sha256": "1e671e9b176b290a35ce8f5f22c773b3f5e9c7a9cf0e1991de51e44dd3a23e7c",
+          "bytes": 15093,
+          "git_blob": "82313b530486a944133d4aaacfeaf099f07218c3",
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/82313b530486a944133d4aaacfeaf099f07218c3"
+        }
+      ],
+      "geometry": "b20ce611c35200951d73ae53075ae754d33256af0d5127605806a8fd86db39e2",
+      "remote_original_files_verified": 3,
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "V62-KAYKIT-HALLOWEEN-COFFIN",
+      "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-COFFIN/coffin.gltf",
+      "original_sha256": "cde76bb035c737376745b0285b2fdf8306c716bcd03945aff9cf9c85fa3713cb",
+      "files": [
+        {
+          "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-COFFIN/coffin.gltf",
+          "sha256": "cde76bb035c737376745b0285b2fdf8306c716bcd03945aff9cf9c85fa3713cb",
+          "bytes": 4828,
+          "git_blob": "74b92de704805235c33e1446db9cfefe760df371",
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/74b92de704805235c33e1446db9cfefe760df371"
+        },
+        {
+          "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-COFFIN/coffin.bin",
+          "sha256": "e1ec36f8d362cb55423ec9b87397c67cbbe68e5ee71c3508e069b591cf9c27b8",
+          "bytes": 18088,
+          "git_blob": "4b9e4c07ed0bb6ddb660d06a072f0e57f1c7a2ae",
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/4b9e4c07ed0bb6ddb660d06a072f0e57f1c7a2ae"
+        },
+        {
+          "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-COFFIN/halloweenbits_texture.png",
+          "sha256": "1e671e9b176b290a35ce8f5f22c773b3f5e9c7a9cf0e1991de51e44dd3a23e7c",
+          "bytes": 15093,
+          "git_blob": "82313b530486a944133d4aaacfeaf099f07218c3",
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/82313b530486a944133d4aaacfeaf099f07218c3"
+        }
+      ],
+      "geometry": "e612e229b4208eb3cddbdaf1c465b43a6ffd53c85d6af71a9a7f698d9d26e5ed",
+      "remote_original_files_verified": 3,
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "V62-KAYKIT-HALLOWEEN-GRAVEMARKER-A",
+      "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-GRAVEMARKER-A/gravemarker_A.gltf",
+      "original_sha256": "484a0a06f912d8d9b97e556decbb8fd557bcdcc867ec35ff392bff629b4fa25b",
+      "files": [
+        {
+          "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-GRAVEMARKER-A/gravemarker_A.gltf",
+          "sha256": "484a0a06f912d8d9b97e556decbb8fd557bcdcc867ec35ff392bff629b4fa25b",
+          "bytes": 3050,
+          "git_blob": "c517b7563b0a7e7aa6f25e45a8cf647a7511054b",
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/c517b7563b0a7e7aa6f25e45a8cf647a7511054b"
+        },
+        {
+          "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-GRAVEMARKER-A/gravemarker_A.bin",
+          "sha256": "3eef9a77e7df1b3eec41220aa5cd8fb3e91003a2f0e55b77ee70e74afe2c38fb",
+          "bytes": 4016,
+          "git_blob": "c2520ff4fc8f97ac799f57eb0c0d54dd227ccd7f",
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/c2520ff4fc8f97ac799f57eb0c0d54dd227ccd7f"
+        },
+        {
+          "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-GRAVEMARKER-A/halloweenbits_texture.png",
+          "sha256": "1e671e9b176b290a35ce8f5f22c773b3f5e9c7a9cf0e1991de51e44dd3a23e7c",
+          "bytes": 15093,
+          "git_blob": "82313b530486a944133d4aaacfeaf099f07218c3",
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/82313b530486a944133d4aaacfeaf099f07218c3"
+        }
+      ],
+      "geometry": "8a3cbe2500c6af7b7bccf8e0258bab48956ac35530f7c4d343e3872494747d9c",
+      "remote_original_files_verified": 3,
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "V62-KAYKIT-HALLOWEEN-GRAVESTONE",
+      "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-GRAVESTONE/gravestone.gltf",
+      "original_sha256": "9c82f5161bdd4f06391f174ef92b82b21f18a6e5a00d386b254ed3cd124f1c21",
+      "files": [
+        {
+          "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-GRAVESTONE/gravestone.gltf",
+          "sha256": "9c82f5161bdd4f06391f174ef92b82b21f18a6e5a00d386b254ed3cd124f1c21",
+          "bytes": 3066,
+          "git_blob": "7dd75f961293be878d6396873ece88801b8b5dd6",
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/7dd75f961293be878d6396873ece88801b8b5dd6"
+        },
+        {
+          "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-GRAVESTONE/gravestone.bin",
+          "sha256": "364c48d60407096299870b727b45e2db3f71a8a36c8ce3933262da72b8a26844",
+          "bytes": 12316,
+          "git_blob": "f033d9beb2bd56a80474ce2fd1987d650633506e",
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/f033d9beb2bd56a80474ce2fd1987d650633506e"
+        },
+        {
+          "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-GRAVESTONE/halloweenbits_texture.png",
+          "sha256": "1e671e9b176b290a35ce8f5f22c773b3f5e9c7a9cf0e1991de51e44dd3a23e7c",
+          "bytes": 15093,
+          "git_blob": "82313b530486a944133d4aaacfeaf099f07218c3",
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/82313b530486a944133d4aaacfeaf099f07218c3"
+        }
+      ],
+      "geometry": "e5cb784e1e65d56297fba2e21d4f2b9440a2c34d4822862d5a953c583e7d0753",
+      "remote_original_files_verified": 3,
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "V62-KAYKIT-HALLOWEEN-LANTERN-HANGING",
+      "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-LANTERN-HANGING/lantern_hanging.gltf",
+      "original_sha256": "b78ac136d5e7edc169247f42d3ddc87478bb9c511c80b6830a666fcfc745b054",
+      "files": [
+        {
+          "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-LANTERN-HANGING/lantern_hanging.gltf",
+          "sha256": "b78ac136d5e7edc169247f42d3ddc87478bb9c511c80b6830a666fcfc745b054",
+          "bytes": 3080,
+          "git_blob": "1d2c98e5d060740493d92000f7d4adabb5505971",
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/1d2c98e5d060740493d92000f7d4adabb5505971"
+        },
+        {
+          "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-LANTERN-HANGING/lantern_hanging.bin",
+          "sha256": "70b22bad9a65b155b5f574ea523e63fa576b1946a4b77c6645e8023c82ac18db",
+          "bytes": 19472,
+          "git_blob": "07ceac5548aebbdf0cc2b6ece236da6e38eec45a",
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/07ceac5548aebbdf0cc2b6ece236da6e38eec45a"
+        },
+        {
+          "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-LANTERN-HANGING/halloweenbits_texture.png",
+          "sha256": "1e671e9b176b290a35ce8f5f22c773b3f5e9c7a9cf0e1991de51e44dd3a23e7c",
+          "bytes": 15093,
+          "git_blob": "82313b530486a944133d4aaacfeaf099f07218c3",
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/82313b530486a944133d4aaacfeaf099f07218c3"
+        }
+      ],
+      "geometry": "38cb508efdea03ae352ac5418d58cae1854d320b81de8e25b2573a1f689a5380",
+      "remote_original_files_verified": 3,
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "V62-KAYKIT-HALLOWEEN-PLAQUE",
+      "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-PLAQUE/plaque.gltf",
+      "original_sha256": "02a11d33633f81b2104c5ef6832ed8a23eec538e13700d060550a3f474eae229",
+      "files": [
+        {
+          "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-PLAQUE/plaque.gltf",
+          "sha256": "02a11d33633f81b2104c5ef6832ed8a23eec538e13700d060550a3f474eae229",
+          "bytes": 2984,
+          "git_blob": "a11f6f8098d3c042553e0966b0848ec7534bf1ad",
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/a11f6f8098d3c042553e0966b0848ec7534bf1ad"
+        },
+        {
+          "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-PLAQUE/plaque.bin",
+          "sha256": "9f1d79db02d7ff6d242fa42239d85bbfa31bc9af4635280172567bc5e4d1efe9",
+          "bytes": 5648,
+          "git_blob": "0160eb3fe804f2114ba1da9d52b3b247e509f125",
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/0160eb3fe804f2114ba1da9d52b3b247e509f125"
+        },
+        {
+          "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-PLAQUE/halloweenbits_texture.png",
+          "sha256": "1e671e9b176b290a35ce8f5f22c773b3f5e9c7a9cf0e1991de51e44dd3a23e7c",
+          "bytes": 15093,
+          "git_blob": "82313b530486a944133d4aaacfeaf099f07218c3",
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/82313b530486a944133d4aaacfeaf099f07218c3"
+        }
+      ],
+      "geometry": "e7e2391ed1e18eba1b5f641a74da6f34b92647fc96a3406071c7ed6525777402",
+      "remote_original_files_verified": 3,
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "V62-KAYKIT-HALLOWEEN-PUMPKIN-ORANGE",
+      "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-PUMPKIN-ORANGE/pumpkin_orange.gltf",
+      "original_sha256": "24dfa16da34b7a1b742a016f2005f480cae04aea2f9ede421b7f700282b19934",
+      "files": [
+        {
+          "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-PUMPKIN-ORANGE/pumpkin_orange.gltf",
+          "sha256": "24dfa16da34b7a1b742a016f2005f480cae04aea2f9ede421b7f700282b19934",
+          "bytes": 3072,
+          "git_blob": "47cf5c0326faf3ceda2dd978d3c75573f092b22a",
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/47cf5c0326faf3ceda2dd978d3c75573f092b22a"
+        },
+        {
+          "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-PUMPKIN-ORANGE/pumpkin_orange.bin",
+          "sha256": "1fef3bb917a745dd76b89550b7a3003ea6f902a8dd1d0ebeace8817a77f0cf69",
+          "bytes": 8620,
+          "git_blob": "ead8675d5ecabb551c06959cb054ff9692601089",
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/ead8675d5ecabb551c06959cb054ff9692601089"
+        },
+        {
+          "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-PUMPKIN-ORANGE/halloweenbits_texture.png",
+          "sha256": "1e671e9b176b290a35ce8f5f22c773b3f5e9c7a9cf0e1991de51e44dd3a23e7c",
+          "bytes": 15093,
+          "git_blob": "82313b530486a944133d4aaacfeaf099f07218c3",
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/82313b530486a944133d4aaacfeaf099f07218c3"
+        }
+      ],
+      "geometry": "e68afeafd654aa510a95069f1ca0f1f8794ecb7411c7c3f06b5f10940874b327",
+      "remote_original_files_verified": 3,
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "V62-KAYKIT-HALLOWEEN-PUMPKIN-ORANGE-JACKOLANTERN",
+      "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-PUMPKIN-ORANGE-JACKOLANTERN/pumpkin_orange_jackolantern.gltf",
+      "original_sha256": "c4e5b93034bef551664517da7ac0c86b2d315e833ef54444e3ad50f21f6501ec",
+      "files": [
+        {
+          "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-PUMPKIN-ORANGE-JACKOLANTERN/pumpkin_orange_jackolantern.gltf",
+          "sha256": "c4e5b93034bef551664517da7ac0c86b2d315e833ef54444e3ad50f21f6501ec",
+          "bytes": 3089,
+          "git_blob": "af4059a5557a367bc810dd31466883e30cc7a79b",
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/af4059a5557a367bc810dd31466883e30cc7a79b"
+        },
+        {
+          "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-PUMPKIN-ORANGE-JACKOLANTERN/pumpkin_orange_jackolantern.bin",
+          "sha256": "9e9cd94a6a979604193f6f06de353548f20b875700637f7b375a1c63053e78a6",
+          "bytes": 13348,
+          "git_blob": "1c32262ea7e928884c420437f4ae52b0402d26c2",
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/1c32262ea7e928884c420437f4ae52b0402d26c2"
+        },
+        {
+          "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-PUMPKIN-ORANGE-JACKOLANTERN/halloweenbits_texture.png",
+          "sha256": "1e671e9b176b290a35ce8f5f22c773b3f5e9c7a9cf0e1991de51e44dd3a23e7c",
+          "bytes": 15093,
+          "git_blob": "82313b530486a944133d4aaacfeaf099f07218c3",
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/82313b530486a944133d4aaacfeaf099f07218c3"
+        }
+      ],
+      "geometry": "c4bc041121142b1b86dd685bc9c209af55725bbdd5be873fca7d5d72382dd96b",
+      "remote_original_files_verified": 3,
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "V62-KAYKIT-HALLOWEEN-RIBCAGE",
+      "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-RIBCAGE/ribcage.gltf",
+      "original_sha256": "ff40320e576fe686a815c43aea656fcd9202a6a944d047182c821300a0aaec6e",
+      "files": [
+        {
+          "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-RIBCAGE/ribcage.gltf",
+          "sha256": "ff40320e576fe686a815c43aea656fcd9202a6a944d047182c821300a0aaec6e",
+          "bytes": 3071,
+          "git_blob": "8c737852082a2213a44e0bf4404ae343dea82f9a",
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/8c737852082a2213a44e0bf4404ae343dea82f9a"
+        },
+        {
+          "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-RIBCAGE/ribcage.bin",
+          "sha256": "71f60385c15b987d2549cc44d0e5ec4b44b41987c0803c05b612d818062f9ea9",
+          "bytes": 52272,
+          "git_blob": "754ae4f0eed54f41c6a9dcaf41e152d2e56dd43f",
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/754ae4f0eed54f41c6a9dcaf41e152d2e56dd43f"
+        },
+        {
+          "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-RIBCAGE/halloweenbits_texture.png",
+          "sha256": "1e671e9b176b290a35ce8f5f22c773b3f5e9c7a9cf0e1991de51e44dd3a23e7c",
+          "bytes": 15093,
+          "git_blob": "82313b530486a944133d4aaacfeaf099f07218c3",
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/82313b530486a944133d4aaacfeaf099f07218c3"
+        }
+      ],
+      "geometry": "26fcaefc2eaa77d109e44a39710874c18cfafe599d26bb9bef3d96c1b617969b",
+      "remote_original_files_verified": 3,
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "V62-KAYKIT-HALLOWEEN-SKULL",
+      "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-SKULL/skull.gltf",
+      "original_sha256": "d8660d809db38d5b8279e01b1014eb58a2302e3d18316dd4ce784eb7431ef36e",
+      "files": [
+        {
+          "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-SKULL/skull.gltf",
+          "sha256": "d8660d809db38d5b8279e01b1014eb58a2302e3d18316dd4ce784eb7431ef36e",
+          "bytes": 3058,
+          "git_blob": "c045e51034bf3d51fe2021fe6c5be7eeed917a3d",
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/c045e51034bf3d51fe2021fe6c5be7eeed917a3d"
+        },
+        {
+          "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-SKULL/skull.bin",
+          "sha256": "8ae758022680edf252cb6c17a51baabd0ce1be355676dfe79a57e7374482cc9c",
+          "bytes": 12560,
+          "git_blob": "a3f407457824ef45909e66717a0d90815e6adf04",
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/a3f407457824ef45909e66717a0d90815e6adf04"
+        },
+        {
+          "path": "Assets/International/V62-244/V62-KAYKIT-HALLOWEEN-SKULL/halloweenbits_texture.png",
+          "sha256": "1e671e9b176b290a35ce8f5f22c773b3f5e9c7a9cf0e1991de51e44dd3a23e7c",
+          "bytes": 15093,
+          "git_blob": "82313b530486a944133d4aaacfeaf099f07218c3",
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/82313b530486a944133d4aaacfeaf099f07218c3"
+        }
+      ],
+      "geometry": "2bb65127d6495d88a10adc1b8ececafdf4942f5bee54f72e70febfc2124597da",
+      "remote_original_files_verified": 3,
+      "license": "CC0-1.0"
+    }
+  ],
+  "vehicle_search_tests": [
+    {
+      "query": "Indian passenger train",
+      "results": [
+        {
+          "id": "V20-MINT-INDIAN-PASSENGER-TRAIN",
+          "title": "Indian Passenger Train",
+          "description": "A short train on dark track made of a red and white electric locomotive with a cream stripe and a gold pantograph on the roof, followed by two blue and white passenger coaches.",
+          "classification": "Indian"
+        },
+        {
+          "id": "V31-MINT-DOUBLE-DECKER-PASSENGER-TRAIN-CAR",
+          "title": "Double Decker Passenger Train Car",
+          "description": "Double Decker Passenger Train Car; vehicles machinery asset identified by source title. Visual characteristics not independently inspected.",
+          "classification": "International"
+        },
+        {
+          "id": "V38-KENNEY-SPACE-KIT-MONORAIL_TRAINPASSENGER",
+          "title": "Monorail train Passenger",
+          "description": "Monorail train Passenger; vehicles machinery asset identified by source title. Visual characteristics not independently inspected.",
+          "classification": "International"
+        }
+      ],
+      "status": "PARTIAL",
+      "note": "Matching vehicle type; Indian provenance provisional or modern era not independently supported."
+    },
+    {
+      "query": "Steam locomotive",
+      "results": [
+        {
+          "id": "V24-MINT-BLACK-STEAM-LOCOMOTIVE",
+          "title": "Black Steam Locomotive",
+          "description": "Built in an old American style, this black steam locomotive has a tall flared smokestack, brass domes and bell, a front headlamp, and a slatted cowcatcher.",
+          "classification": "International"
+        },
+        {
+          "id": "V24-MINT-NARROW-GAUGE-STEAM-LOCOMOTIVE",
+          "title": "Narrow Gauge Steam Locomotive",
+          "description": "Compact steam locomotive with a bright green boiler and cab trimmed in thin gold lines, a black smokebox, a flared black funnel and two brass domes.",
+          "classification": "Indian"
+        },
+        {
+          "id": "V29-MINT-STEAM-LOCOMOTIVE-COAL-TENDER",
+          "title": "Steam Locomotive Coal Tender",
+          "description": "Steam Locomotive Coal Tender; vehicles machinery asset identified by source title. Visual characteristics not independently inspected.",
+          "classification": "International"
+        }
+      ],
+      "status": "PASS_SOURCE_TITLE_OR_DESCRIPTION",
+      "note": "Returned a source-supported matching vehicle type; not a production or runtime test."
+    },
+    {
+      "query": "Modern metro train",
+      "results": [
+        {
+          "id": "V31-MINT-BLUE-METRO-TRAIN-CAR",
+          "title": "Blue Metro Train Car",
+          "description": "Blue Metro Train Car; vehicles machinery asset identified by source title. Visual characteristics not independently inspected.",
+          "classification": "International"
+        },
+        {
+          "id": "V38-KENNEY-TRAIN-KIT-TRAIN-TRAM-MODERN",
+          "title": "Train tram modern",
+          "description": "Train tram modern; vehicles machinery asset identified by source title. Visual characteristics not independently inspected.",
+          "classification": "International"
+        },
+        {
+          "id": "V44-3DASSETS-13669",
+          "title": "Tram train unit",
+          "description": "A dual mode tram train that works both street tramways and heavy rail: two lofted sections on three bogies joined by concertina bellows, a 0.66 m floor line, wrap-around screens at both cab ends, four double doors a side, automatic couplers at modern coupler height, a single arm pantograph and collector shoegear on the leading bogie. Wheel flanges rest on y=0 so the rail plane sits at y=0.03; place the vehicle at y=0.57 over a track module to stand it on the railhead. Automatic coupler ports sit at each end at y=1.07. Bounding size 3.06 x 5.71 x 19.86 m (X x Y x Z). Metre units, +Y up, +Z forward, resting at y=0. Named pivot nodes: door-r1-a, door-r1-b, door-r2-a, door-r2-b, door-r3-a, door-r3-b, door-r4-a, door-r4-b, door-l1-a, door-l1-b and 21 more. Rigid node-transform clips: open, close and wheel-roll. No skinning. No collision or navigation data.",
+          "classification": "International"
+        }
+      ],
+      "status": "PARTIAL",
+      "note": "Matching vehicle type; Indian provenance provisional or modern era not independently supported."
+    },
+    {
+      "query": "Red sports car",
+      "results": [
+        {
+          "id": "V44-3DASSETS-32495",
+          "title": "Mid engine sports car",
+          "description": "A mid engine two seat sports car: low nose, cab forward glasshouse, wide rear track and a slatted engine deck. Dimensions 2.14 x 1.33 x 4.62 m (X x Y x Z). Origin centred on the footprint with the tyres resting at ground level; metre units, +Y up, +Z forward, wheel axles along X. Named pivots: steering at (0.4, 0.64, 0.06); door-front-right at (1.02, 0.52, 0.43); door-front-left at (-1.02, 0.52, 0.43); bonnet at (0, 0.79, 0.48); boot at (0, 0.79, -0.76); wheel-front-right at (0.83, 0.38, 1.33); wheel-front-left at (-0.83, 0.38, 1.33); wheel-rear-right at (0.83, 0.38, -1.33); wheel-rear-left at (-0.83, 0.38, -1.33). Wiper arms, suspension travel and any convertible roof mechanism are static: none is reachable with a single rigid node transform. Rigid node-transform clips door-open, door-close, bonnet-open, bonnet-close, boot-open, boot-close, steer, wheel-roll drive named nodes on their own pivots. No skinning and no skeleton. Original generic design: no manufacturer, model, badge, grille signature or wheel design is referenced and every number plate is blank. Realistic road palette of silver, deep blue, signal red, fleet white and graphite paint over dark rubber and plastic trim, tinted glazing, bright alloy, structural steel, grey cabin cloth and poured concrete, with emissive white, red, amber, blue and green lamp surfaces. Free 3D model for Unity, Godot, Unreal, three.js and Blender. No collision or navigation data.",
+          "classification": "International"
+        },
+        {
+          "id": "V44-CIDADE-CARRO",
+          "title": "Red hatchback car",
+          "description": "Red hatchback car — low-poly city kit model, creator-documented.",
+          "classification": "International"
+        },
+        {
+          "id": "V21-MINT-INDIAN-POLICE-CAR",
+          "title": "Indian Police Car",
+          "description": "White SUV police car with a front bull bar, a roof light bar with blue and red sections, dark tinted windows, black wheels and a blue and red stripe along the side.",
+          "classification": "Indian"
+        }
+      ],
+      "status": "FAIL",
+      "note": "Ranked results lack evidence for the combined requested attributes."
+    },
+    {
+      "query": "Electric city bus",
+      "results": [
+        {
+          "id": "V24-MINT-ELECTRIC-CITY-BUS",
+          "title": "Electric City Bus",
+          "description": "Long and smooth-roofed, this electric city bus wears a white body over a bright green lower skirt, with a dark window band running its full length.",
+          "classification": "Indian"
+        },
+        {
+          "id": "V24-MINT-ARTICULATED-CITY-BUS",
+          "title": "Articulated City Bus",
+          "description": "An articulated city bus in white with bright green stripes along the sides and lower body, joined in the middle by a dark gray flexible section.",
+          "classification": "International"
+        },
+        {
+          "id": "V38-KENNEY-TRAIN-KIT-TRAIN-ELECTRIC-CITY-A",
+          "title": "Train electric city a",
+          "description": "Train electric city a; vehicles machinery asset identified by source title. Visual characteristics not independently inspected.",
+          "classification": "International"
+        }
+      ],
+      "status": "PASS_SOURCE_TITLE_OR_DESCRIPTION",
+      "note": "Returned a source-supported matching vehicle type; not a production or runtime test."
+    },
+    {
+      "query": "Auto-rickshaw",
+      "results": [
+        {
+          "id": "V20-MINT-INDIAN-AUTO-RICKSHAW",
+          "title": "Indian Auto Rickshaw",
+          "description": "A three-wheeled auto rickshaw with a glossy black body, a single front wheel with a round chrome headlight, and a curved yellow canopy held up by thin metal posts.",
+          "classification": "Indian"
+        },
+        {
+          "id": "V21-MINT-CARGO-AUTO-RICKSHAW",
+          "title": "Cargo Auto Rickshaw",
+          "description": "A three-wheeled cargo auto rickshaw with a rounded light blue cabin, a large front windshield, a round headlight and a single front wheel.",
+          "classification": "Indian"
+        },
+        {
+          "id": "V21-MINT-CARTOON-AUTO-RICKSHAW",
+          "title": "Cartoon Auto Rickshaw",
+          "description": "A cartoon auto rickshaw with three wheels, painted in yellow and green horizontal bands under a black rounded roof.",
+          "classification": "Indian"
+        }
+      ],
+      "status": "PASS_SOURCE_TITLE_OR_DESCRIPTION",
+      "note": "Returned a source-supported matching vehicle type; not a production or runtime test."
+    },
+    {
+      "query": "Agricultural tractor",
+      "results": [
+        {
+          "id": "V44-3DASSETS-16840",
+          "title": "Mid size row crop tractor",
+          "description": "A four-wheel-drive row-crop tractor of about 150 horsepower with a lofted bonnet, glazed four-post cab, agricultural lug tyres, rear fenders, exhaust and intake stacks, and a full rear three-point linkage with power take-off and drawbar. Measures 2.46 by 2.89 by 4.93 m (X by Y by Z), metre units, +Y up, +Z forward, resting on y=0. Named nodes with their own pivots: cab-door-left, cab-door-right, wheel-rear-right, wheel-rear-left, wheel-front-right, wheel-front-left. The rear hitch port marks the drawbar pin at 0.55 m. Rigid node-transform clips: open, close and wheel-roll. No skinning. No collision or navigation data.",
+          "classification": "International"
+        },
+        {
+          "id": "V44-3DASSETS-16839",
+          "title": "Twin track rubber tracked tractor",
+          "description": "A tracked tractor running on two rubber belts over a drive sprocket, front idler and three mid rollers, with a lofted bonnet, glazed cab and rear three-point linkage. Measures 2.62 by 3.05 by 5.39 m (X by Y by Z), metre units, +Y up, +Z forward, resting on y=0. Named nodes with their own pivots: track-left, track-right, cab-door-left, cab-door-right. Rigid node-transform clips: open and close. No skinning. No collision or navigation data.",
+          "classification": "International"
+        },
+        {
+          "id": "V44-3DASSETS-16844",
+          "title": "Compact utility tractor",
+          "description": "A small open-station utility tractor with a folding roll bar, exposed operator platform, seat and steering wheel, narrow lug tyres and a compact three-point linkage. Measures 1.80 by 1.98 by 3.81 m (X by Y by Z), metre units, +Y up, +Z forward, resting on y=0. Named nodes with their own pivots: steering-wheel, wheel-rear-right, wheel-rear-left, wheel-front-right, wheel-front-left. Rigid node-transform clips: steer and wheel-roll. No skinning. No collision or navigation data.",
+          "classification": "International"
+        }
+      ],
+      "status": "PASS_SOURCE_TITLE_OR_DESCRIPTION",
+      "note": "Returned a source-supported matching vehicle type; not a production or runtime test."
+    },
+    {
+      "query": "Construction excavator",
+      "results": [
+        {
+          "id": "V44-3DASSETS-35686",
+          "title": "Tracked excavator with digging bucket",
+          "description": "Twenty two tonne tracked excavator 9 m long: a yellow house with a glazed cab, a counterweight and a ribbed engine deck on a slew ring, a boom and dipper that raise on the foot pin and a toothed digging bucket parented to them, so the two travel together. Free 3D model for demolition, site clearance and construction game scenes in Unity, Godot, Unreal, three.js and Blender. Overall 2.76 by 4.11 by 8.29 m (X by Y by Z). Metre units, +Y up, the working face toward +Z, resting on y=0 with the origin on the footprint. The bucket hangs off the boom as a parented node, so raising the boom carries the bucket with it. Rigid node-transform clips: boom-open, boom-close, bucket-open and bucket-close. No skinning. The track belts, sprockets, idlers and rollers are modelled solid and never drive, and the boom, dipper and bucket rams are solid stubs that never extend; the dipper is part of the boom node, because a second free joint is not reachable with one rigid transform per node. No plant manufacturer name, badge or model number appears anywhere. No plant manufacturer, demolition contractor or equipment brand name, badge or artwork anywhere: every livery is invented and every sign face and plate is blank.",
+          "classification": "International"
+        },
+        {
+          "id": "V31-MINT-MINI-EXCAVATOR",
+          "title": "Mini Excavator",
+          "description": "Mini Excavator; vehicles machinery asset identified by source title. Visual characteristics not independently inspected.",
+          "classification": "International"
+        },
+        {
+          "id": "V44-3DASSETS-35688",
+          "title": "High reach demolition excavator",
+          "description": "High reach demolition machine 14 m tall on a widened tracked base: a yellow house with a tilting guarded cab and screens, a three piece boom standing up to the top of a building and a pulveriser jaw head parented to it, the machine that takes a structure down floor by floor. Free 3D model for demolition, site clearance and construction game scenes in Unity, Godot, Unreal, three.js and Blender. Overall 4.20 by 13.60 by 7.84 m (X by Y by Z). Metre units, +Y up, the working face toward +Z, resting on y=0 with the origin on the footprint. The pulveriser head hangs off the boom as a parented node, so raising the boom carries the head with it. Rigid node-transform clips: open and close. No skinning. The jaws never close and the cab never tilts: both are separate hydraulic circuits and neither is reachable with one rigid node transform on this node. The track belts, the outrigger pads, the rams and the guarding are modelled solid. No plant manufacturer name, badge or model number appears anywhere. No plant manufacturer, demolition contractor or equipment brand name, badge or artwork anywhere: every livery is invented and every sign face and plate is blank.",
+          "classification": "International"
+        }
+      ],
+      "status": "PASS_SOURCE_TITLE_OR_DESCRIPTION",
+      "note": "Returned a source-supported matching vehicle type; not a production or runtime test."
+    },
+    {
+      "query": "Cargo truck",
+      "results": [
+        {
+          "id": "V21-MINT-INDIAN-DECORATED-TRUCK",
+          "title": "Indian Decorated Truck",
+          "description": "A realistic cargo truck in a hand-painted style, with a red and blue cab, carved wooden ornament above the windshield, and a tall orange wooden cargo bed with plank panels.",
+          "classification": "Indian"
+        },
+        {
+          "id": "V21-MINT-CARGO-AUTO-RICKSHAW",
+          "title": "Cargo Auto Rickshaw",
+          "description": "A three-wheeled cargo auto rickshaw with a rounded light blue cabin, a large front windshield, a round headlight and a single front wheel.",
+          "classification": "Indian"
+        },
+        {
+          "id": "V26-MINT-WATER-TANKER-TRUCK",
+          "title": "Water Tanker Truck",
+          "description": "Water Tanker Truck; vehicles machinery asset identified by source title. Visual characteristics not independently inspected.",
+          "classification": "International"
+        }
+      ],
+      "status": "PASS_SOURCE_TITLE_OR_DESCRIPTION",
+      "note": "Returned a source-supported matching vehicle type; not a production or runtime test."
+    },
+    {
+      "query": "Fishing boat",
+      "results": [
+        {
+          "id": "V38-KENNEY-WATERCRAFT-KIT-BOAT-FISHING-SMALL",
+          "title": "Boat fishing small",
+          "description": "Boat fishing small; vehicles machinery asset identified by source title. Visual characteristics not independently inspected.",
+          "classification": "International"
+        },
+        {
+          "id": "V24-MINT-OUTBOARD-BOAT-MOTOR",
+          "title": "Outboard Boat Motor",
+          "description": "A small outboard boat motor in dark gray, with a boxy engine cowling on top, a tiller handle at the side and clamp screws for mounting to a transom.",
+          "classification": "Indian"
+        },
+        {
+          "id": "V24-MINT-WATER-TAXI-BOAT",
+          "title": "Water Taxi Boat",
+          "description": "A compact motor boat with a bright yellow hull, white gunwale and a boxy yellow wheelhouse with large framed windows and a white roof with rails.",
+          "classification": "Indian"
+        }
+      ],
+      "status": "PASS_SOURCE_TITLE_OR_DESCRIPTION",
+      "note": "Returned a source-supported matching vehicle type; not a production or runtime test."
+    },
+    {
+      "query": "Passenger aircraft",
+      "results": [
+        {
+          "id": "V44-ZUUJIS-AIRCRAFT-CONCORDE",
+          "title": "Concorde passenger aircraft",
+          "description": "Concorde passenger aircraft — creator-published original GLB.",
+          "classification": "International"
+        },
+        {
+          "id": "V44-3DASSETS-18699",
+          "title": "Twin prop commuter",
+          "description": "Twin-engine passenger aircraft with low wings, two nacelles, cabin windows and three-blade propellers. Dimensions 12.20 x 3.60 x 9.30 m (width, height, length). Metres, +Y up, nose toward +Z, footprint centred, lowest geometry at y=0. Mechanical pivot nodes: propeller--2.05/rubber, propeller--2.05/metal, propeller-2.05/rubber, propeller-2.05/metal, landing-main--1/rubber, landing-main--1/metal, landing-main-1/rubber, landing-main-1/metal, landing-nose/rubber, landing-nose/metal. Static geometry; no animation clips, skeletal rig, collision, navigation or simulation data. Interiors are limited to exposed seats and deck equipment. Other doors and control surfaces are fixed. Boats use keel/skirt baseline, not a waterline. Original generic design.",
+          "classification": "International"
+        },
+        {
+          "id": "V44-3DASSETS-18702",
+          "title": "Regional jet airliner",
+          "description": "Regional passenger jet with underwing turbofans, long window rows, winglets, door outlines and landing gear. Dimensions 22.87 x 6.60 x 26.73 m (width, height, length). Metres, +Y up, nose toward +Z, footprint centred, lowest geometry at y=0. Mechanical pivot nodes: landing-main--1/rubber, landing-main--1/metal, landing-main-1/rubber, landing-main-1/metal, landing-nose/rubber, landing-nose/metal. Static geometry; no animation clips, skeletal rig, collision, navigation or simulation data. Interiors are limited to exposed seats and deck equipment. Other doors and control surfaces are fixed. Boats use keel/skirt baseline, not a waterline. Original generic design.",
+          "classification": "International"
+        }
+      ],
+      "status": "PASS_SOURCE_TITLE_OR_DESCRIPTION",
+      "note": "Returned a source-supported matching vehicle type; not a production or runtime test."
+    },
+    {
+      "query": "Rescue helicopter",
+      "results": [
+        {
+          "id": "V31-MINT-COASTAL-RESCUE-BOAT",
+          "title": "Coastal Rescue Boat",
+          "description": "Coastal Rescue Boat; vehicles machinery asset identified by source title. Visual characteristics not independently inspected.",
+          "classification": "International"
+        },
+        {
+          "id": "V44-3DASSETS-18712",
+          "title": "Utility helicopter",
+          "description": "Sculpted helicopter cabin with curved glazing, exhausts, rotor mast links, skids and separate main and tail rotors. Dimensions 8.50 x 3.11 x 9.56 m (width, height, length). Metres, +Y up, nose toward +Z, footprint centred, lowest geometry at y=0. Mechanical pivot nodes: main-rotor/rubber, main-rotor/metal, tail-rotor/rubber, tail-rotor/metal. Static geometry; no animation clips, skeletal rig, collision, navigation or simulation data. Interiors are limited to exposed seats and deck equipment. Other doors and control surfaces are fixed. Boats use keel/skirt baseline, not a waterline. Original generic design.",
+          "classification": "International"
+        },
+        {
+          "id": "V44-3DASSETS-18711",
+          "title": "Tandem cargo helicopter",
+          "description": "Long cargo fuselage with two elevated rotor pylons, side sponsons and four landing wheels. Dimensions 6.71 x 4.00 x 13.99 m (width, height, length). Metres, +Y up, nose toward +Z, footprint centred, lowest geometry at y=0. Mechanical pivot nodes: landing--1--2.9/rubber, landing--1--2.9/metal, landing--1-2.6/rubber, landing--1-2.6/metal, landing-1--2.9/rubber, landing-1--2.9/metal, landing-1-2.6/rubber, landing-1-2.6/metal, rotor--3.5/rubber, rotor--3.5/metal, rotor-2.8/rubber, rotor-2.8/metal. Static geometry; no animation clips, skeletal rig, collision, navigation or simulation data. Interiors are limited to exposed seats and deck equipment. Other doors and control surfaces are fixed. Boats use keel/skirt baseline, not a waterline. Original generic design.",
+          "classification": "International"
+        }
+      ],
+      "status": "FAIL",
+      "note": "Ranked results lack evidence for the combined requested attributes."
+    },
+    {
+      "query": "Ambulance",
+      "results": [
+        {
+          "id": "V38-KENNEY-CAR-KIT-AMBULANCE",
+          "title": "Ambulance",
+          "description": "Ambulance; vehicles machinery asset identified by source title. Visual characteristics not independently inspected.",
+          "classification": "International"
+        },
+        {
+          "id": "V44-3DASSETS-24905",
+          "title": "Ambulance",
+          "description": "Ambulance from the vehicles chapter. Solid cubic construction in metres, +Y up and +Z front. Dimensions 2.52 × 2.80 × 5.85 m. Cubic wheels turn on their own axles with a rigid wheel-roll clip; no skinning, collision or navigation data.",
+          "classification": "International"
+        },
+        {
+          "id": "V44-CIDADE-AMBULANCIA",
+          "title": "Ambulance",
+          "description": "Ambulance — low-poly city kit model, creator-documented.",
+          "classification": "International"
+        }
+      ],
+      "status": "PASS_SOURCE_TITLE_OR_DESCRIPTION",
+      "note": "Returned a source-supported matching vehicle type; not a production or runtime test."
+    },
+    {
+      "query": "Fire engine",
+      "results": [
+        {
+          "id": "V44-3DASSETS-24904",
+          "title": "Fire Engine",
+          "description": "Fire Engine from the vehicles chapter. Solid cubic construction in metres, +Y up and +Z front. Dimensions 2.82 × 3.20 × 7.35 m. Cubic wheels turn on their own axles with a rigid wheel-roll clip; no skinning, collision or navigation data.",
+          "classification": "International"
+        },
+        {
+          "id": "V31-MINT-AERIAL-LADDER-FIRE-TRUCK",
+          "title": "Aerial Ladder Fire Truck",
+          "description": "Aerial Ladder Fire Truck; vehicles machinery asset identified by source title. Visual characteristics not independently inspected.",
+          "classification": "International"
+        },
+        {
+          "id": "V44-3DASSETS-32495",
+          "title": "Mid engine sports car",
+          "description": "A mid engine two seat sports car: low nose, cab forward glasshouse, wide rear track and a slatted engine deck. Dimensions 2.14 x 1.33 x 4.62 m (X x Y x Z). Origin centred on the footprint with the tyres resting at ground level; metre units, +Y up, +Z forward, wheel axles along X. Named pivots: steering at (0.4, 0.64, 0.06); door-front-right at (1.02, 0.52, 0.43); door-front-left at (-1.02, 0.52, 0.43); bonnet at (0, 0.79, 0.48); boot at (0, 0.79, -0.76); wheel-front-right at (0.83, 0.38, 1.33); wheel-front-left at (-0.83, 0.38, 1.33); wheel-rear-right at (0.83, 0.38, -1.33); wheel-rear-left at (-0.83, 0.38, -1.33). Wiper arms, suspension travel and any convertible roof mechanism are static: none is reachable with a single rigid node transform. Rigid node-transform clips door-open, door-close, bonnet-open, bonnet-close, boot-open, boot-close, steer, wheel-roll drive named nodes on their own pivots. No skinning and no skeleton. Original generic design: no manufacturer, model, badge, grille signature or wheel design is referenced and every number plate is blank. Realistic road palette of silver, deep blue, signal red, fleet white and graphite paint over dark rubber and plastic trim, tinted glazing, bright alloy, structural steel, grey cabin cloth and poured concrete, with emissive white, red, amber, blue and green lamp surfaces. Free 3D model for Unity, Godot, Unreal, three.js and Blender. No collision or navigation data.",
+          "classification": "International"
+        }
+      ],
+      "status": "PASS_SOURCE_TITLE_OR_DESCRIPTION",
+      "note": "Returned a source-supported matching vehicle type; not a production or runtime test."
+    },
+    {
+      "query": "Vintage motorcycle",
+      "results": [
+        {
+          "id": "V44-3DASSETS-18683",
+          "title": "Road motorcycle",
+          "description": "Exposed-frame motorcycle with finned engine, fork, swingarm, exhaust, curved mudguards and handlebar pivot. Dimensions 0.83 x 1.33 x 2.25 m (width, height, length). Metres, +Y up, nose toward +Z, footprint centred, lowest geometry at y=0. Mechanical pivot nodes: wheel-rear/rubber, wheel-rear/metal, wheel-rear/accent, wheel-front/rubber, wheel-front/metal, wheel-front/accent, handlebars, headlight/metal. Static geometry; no animation clips, skeletal rig, collision, navigation or simulation data. Interiors are limited to exposed seats and deck equipment. Other doors and control surfaces are fixed. Boats use keel/skirt baseline, not a waterline. Original generic design.",
+          "classification": "International"
+        },
+        {
+          "id": "V24-MINT-VINTAGE-PASSENGER-RAILCAR",
+          "title": "Vintage Passenger Railcar",
+          "description": "Old-fashioned passenger railcar with dark green wooden sides, thin gold trim lines and a curved roof dotted with small vents.",
+          "classification": "Indian"
+        },
+        {
+          "id": "V24-MINT-VINTAGE-STEAM-TUGBOAT",
+          "title": "Vintage Steam Tugboat",
+          "description": "This compact steam tugboat has a rounded black hull with a white rim, a two-level wooden cabin with portholes and dark windows, and a tall red funnel with a black top.",
+          "classification": "International"
+        }
+      ],
+      "status": "FAIL",
+      "note": "Ranked results lack evidence for the combined requested attributes."
+    }
+  ],
+  "vehicle_search_summary": {
+    "PASS": 10,
+    "PARTIAL": 2,
+    "FAIL": 3
+  },
+  "license_record_coverage": 3286,
+  "license_record_coverage_percent": 100,
+  "commercial_clearance_count": 384,
+  "source_grants_matched": 3136,
+  "license_audit_pending": 2902,
+  "remaining_source_grants": 150,
+  "dependency_checks_verified": 1722,
+  "source_checkpoint": "46bbf36dec01aeb407438e5621cb110f15624a49",
+  "new_verified_assets": 11,
+  "category_commit": "b89640ff1e070f4c9e82c84934b8a98d167a44ef",
+  "category_head": "b89640ff1e070f4c9e82c84934b8a98d167a44ef",
+  "supplemental_source_matches_reconciled": 32,
+  "prior_canonical_records_preserved_with_evidence_updates": 32,
+  "existing_verified_assets": 3286,
+  "metadata_records": 3286,
+  "enriched_metadata_records": 3286,
+  "metadata_record_coverage_percent": 100,
+  "records_with_unknown_pending_fields": 3286,
+  "prior_measurement_coverage": 3286,
+  "license_registry_consistency_coverage": 3286,
+  "search_index_coverage": 3286,
+  "retrieval_index_coverage": 3286,
+  "category_coverage": {
+    "vehicles machinery": 728,
+    "objects": 1266,
+    "animals": 127,
+    "birds aquatic": 136,
+    "architecture": 488,
+    "modern humans": 83,
+    "environments": 337,
+    "clothing": 82,
+    "materials": 7,
+    "historical humans": 32
+  },
+  "completed_metadata_batches": 37,
+  "reconciled_existing_registrations": 148,
+  "new_original_byte_readbacks": 11,
+  "new_remote_tree_matches": 11,
+  "previous_metadata_commit": "46bbf36dec01aeb407438e5621cb110f15624a49",
+  "additional_expenditure_INR": 0,
+  "historical_prior_new_originals_remote_checks": [
     {
       "id": "V61-KAYKIT-FURNITURE-ARMCHAIR",
       "path": "Assets/International/V61-243/V61-KAYKIT-FURNITURE-ARMCHAIR/armchair.gltf",
@@ -788,1639 +1553,6 @@
       "license": "CC0-1.0"
     }
   ],
-  "vehicle_search_tests": [
-    {
-      "query": "Indian passenger train",
-      "results": [
-        {
-          "id": "V20-MINT-INDIAN-PASSENGER-TRAIN",
-          "title": "Indian Passenger Train",
-          "description": "A short train on dark track made of a red and white electric locomotive with a cream stripe and a gold pantograph on the roof, followed by two blue and white passenger coaches.",
-          "classification": "Indian"
-        },
-        {
-          "id": "V31-MINT-DOUBLE-DECKER-PASSENGER-TRAIN-CAR",
-          "title": "Double Decker Passenger Train Car",
-          "description": "Double Decker Passenger Train Car; vehicles machinery asset identified by source title. Visual characteristics not independently inspected.",
-          "classification": "International"
-        },
-        {
-          "id": "V38-KENNEY-SPACE-KIT-MONORAIL_TRAINPASSENGER",
-          "title": "Monorail train Passenger",
-          "description": "Monorail train Passenger; vehicles machinery asset identified by source title. Visual characteristics not independently inspected.",
-          "classification": "International"
-        }
-      ],
-      "status": "PARTIAL",
-      "note": "Matching vehicle type; Indian provenance provisional or modern era not independently supported."
-    },
-    {
-      "query": "Steam locomotive",
-      "results": [
-        {
-          "id": "V24-MINT-BLACK-STEAM-LOCOMOTIVE",
-          "title": "Black Steam Locomotive",
-          "description": "Built in an old American style, this black steam locomotive has a tall flared smokestack, brass domes and bell, a front headlamp, and a slatted cowcatcher.",
-          "classification": "International"
-        },
-        {
-          "id": "V24-MINT-NARROW-GAUGE-STEAM-LOCOMOTIVE",
-          "title": "Narrow Gauge Steam Locomotive",
-          "description": "Compact steam locomotive with a bright green boiler and cab trimmed in thin gold lines, a black smokebox, a flared black funnel and two brass domes.",
-          "classification": "Indian"
-        },
-        {
-          "id": "V29-MINT-STEAM-LOCOMOTIVE-COAL-TENDER",
-          "title": "Steam Locomotive Coal Tender",
-          "description": "Steam Locomotive Coal Tender; vehicles machinery asset identified by source title. Visual characteristics not independently inspected.",
-          "classification": "International"
-        }
-      ],
-      "status": "PASS_SOURCE_TITLE_OR_DESCRIPTION",
-      "note": "Returned a source-supported matching vehicle type; not a production or runtime test."
-    },
-    {
-      "query": "Modern metro train",
-      "results": [
-        {
-          "id": "V31-MINT-BLUE-METRO-TRAIN-CAR",
-          "title": "Blue Metro Train Car",
-          "description": "Blue Metro Train Car; vehicles machinery asset identified by source title. Visual characteristics not independently inspected.",
-          "classification": "International"
-        },
-        {
-          "id": "V38-KENNEY-TRAIN-KIT-TRAIN-TRAM-MODERN",
-          "title": "Train tram modern",
-          "description": "Train tram modern; vehicles machinery asset identified by source title. Visual characteristics not independently inspected.",
-          "classification": "International"
-        },
-        {
-          "id": "V44-3DASSETS-13669",
-          "title": "Tram train unit",
-          "description": "A dual mode tram train that works both street tramways and heavy rail: two lofted sections on three bogies joined by concertina bellows, a 0.66 m floor line, wrap-around screens at both cab ends, four double doors a side, automatic couplers at modern coupler height, a single arm pantograph and collector shoegear on the leading bogie. Wheel flanges rest on y=0 so the rail plane sits at y=0.03; place the vehicle at y=0.57 over a track module to stand it on the railhead. Automatic coupler ports sit at each end at y=1.07. Bounding size 3.06 x 5.71 x 19.86 m (X x Y x Z). Metre units, +Y up, +Z forward, resting at y=0. Named pivot nodes: door-r1-a, door-r1-b, door-r2-a, door-r2-b, door-r3-a, door-r3-b, door-r4-a, door-r4-b, door-l1-a, door-l1-b and 21 more. Rigid node-transform clips: open, close and wheel-roll. No skinning. No collision or navigation data.",
-          "classification": "International"
-        }
-      ],
-      "status": "PARTIAL",
-      "note": "Matching vehicle type; Indian provenance provisional or modern era not independently supported."
-    },
-    {
-      "query": "Red sports car",
-      "results": [
-        {
-          "id": "V44-3DASSETS-32495",
-          "title": "Mid engine sports car",
-          "description": "A mid engine two seat sports car: low nose, cab forward glasshouse, wide rear track and a slatted engine deck. Dimensions 2.14 x 1.33 x 4.62 m (X x Y x Z). Origin centred on the footprint with the tyres resting at ground level; metre units, +Y up, +Z forward, wheel axles along X. Named pivots: steering at (0.4, 0.64, 0.06); door-front-right at (1.02, 0.52, 0.43); door-front-left at (-1.02, 0.52, 0.43); bonnet at (0, 0.79, 0.48); boot at (0, 0.79, -0.76); wheel-front-right at (0.83, 0.38, 1.33); wheel-front-left at (-0.83, 0.38, 1.33); wheel-rear-right at (0.83, 0.38, -1.33); wheel-rear-left at (-0.83, 0.38, -1.33). Wiper arms, suspension travel and any convertible roof mechanism are static: none is reachable with a single rigid node transform. Rigid node-transform clips door-open, door-close, bonnet-open, bonnet-close, boot-open, boot-close, steer, wheel-roll drive named nodes on their own pivots. No skinning and no skeleton. Original generic design: no manufacturer, model, badge, grille signature or wheel design is referenced and every number plate is blank. Realistic road palette of silver, deep blue, signal red, fleet white and graphite paint over dark rubber and plastic trim, tinted glazing, bright alloy, structural steel, grey cabin cloth and poured concrete, with emissive white, red, amber, blue and green lamp surfaces. Free 3D model for Unity, Godot, Unreal, three.js and Blender. No collision or navigation data.",
-          "classification": "International"
-        },
-        {
-          "id": "V44-CIDADE-CARRO",
-          "title": "Red hatchback car",
-          "description": "Red hatchback car — low-poly city kit model, creator-documented.",
-          "classification": "International"
-        },
-        {
-          "id": "V21-MINT-INDIAN-POLICE-CAR",
-          "title": "Indian Police Car",
-          "description": "White SUV police car with a front bull bar, a roof light bar with blue and red sections, dark tinted windows, black wheels and a blue and red stripe along the side.",
-          "classification": "Indian"
-        }
-      ],
-      "status": "FAIL",
-      "note": "Ranked results lack evidence for the combined requested attributes."
-    },
-    {
-      "query": "Electric city bus",
-      "results": [
-        {
-          "id": "V24-MINT-ELECTRIC-CITY-BUS",
-          "title": "Electric City Bus",
-          "description": "Long and smooth-roofed, this electric city bus wears a white body over a bright green lower skirt, with a dark window band running its full length.",
-          "classification": "Indian"
-        },
-        {
-          "id": "V24-MINT-ARTICULATED-CITY-BUS",
-          "title": "Articulated City Bus",
-          "description": "An articulated city bus in white with bright green stripes along the sides and lower body, joined in the middle by a dark gray flexible section.",
-          "classification": "International"
-        },
-        {
-          "id": "V38-KENNEY-TRAIN-KIT-TRAIN-ELECTRIC-CITY-A",
-          "title": "Train electric city a",
-          "description": "Train electric city a; vehicles machinery asset identified by source title. Visual characteristics not independently inspected.",
-          "classification": "International"
-        }
-      ],
-      "status": "PASS_SOURCE_TITLE_OR_DESCRIPTION",
-      "note": "Returned a source-supported matching vehicle type; not a production or runtime test."
-    },
-    {
-      "query": "Auto-rickshaw",
-      "results": [
-        {
-          "id": "V20-MINT-INDIAN-AUTO-RICKSHAW",
-          "title": "Indian Auto Rickshaw",
-          "description": "A three-wheeled auto rickshaw with a glossy black body, a single front wheel with a round chrome headlight, and a curved yellow canopy held up by thin metal posts.",
-          "classification": "Indian"
-        },
-        {
-          "id": "V21-MINT-CARGO-AUTO-RICKSHAW",
-          "title": "Cargo Auto Rickshaw",
-          "description": "A three-wheeled cargo auto rickshaw with a rounded light blue cabin, a large front windshield, a round headlight and a single front wheel.",
-          "classification": "Indian"
-        },
-        {
-          "id": "V21-MINT-CARTOON-AUTO-RICKSHAW",
-          "title": "Cartoon Auto Rickshaw",
-          "description": "A cartoon auto rickshaw with three wheels, painted in yellow and green horizontal bands under a black rounded roof.",
-          "classification": "Indian"
-        }
-      ],
-      "status": "PASS_SOURCE_TITLE_OR_DESCRIPTION",
-      "note": "Returned a source-supported matching vehicle type; not a production or runtime test."
-    },
-    {
-      "query": "Agricultural tractor",
-      "results": [
-        {
-          "id": "V44-3DASSETS-16840",
-          "title": "Mid size row crop tractor",
-          "description": "A four-wheel-drive row-crop tractor of about 150 horsepower with a lofted bonnet, glazed four-post cab, agricultural lug tyres, rear fenders, exhaust and intake stacks, and a full rear three-point linkage with power take-off and drawbar. Measures 2.46 by 2.89 by 4.93 m (X by Y by Z), metre units, +Y up, +Z forward, resting on y=0. Named nodes with their own pivots: cab-door-left, cab-door-right, wheel-rear-right, wheel-rear-left, wheel-front-right, wheel-front-left. The rear hitch port marks the drawbar pin at 0.55 m. Rigid node-transform clips: open, close and wheel-roll. No skinning. No collision or navigation data.",
-          "classification": "International"
-        },
-        {
-          "id": "V44-3DASSETS-16839",
-          "title": "Twin track rubber tracked tractor",
-          "description": "A tracked tractor running on two rubber belts over a drive sprocket, front idler and three mid rollers, with a lofted bonnet, glazed cab and rear three-point linkage. Measures 2.62 by 3.05 by 5.39 m (X by Y by Z), metre units, +Y up, +Z forward, resting on y=0. Named nodes with their own pivots: track-left, track-right, cab-door-left, cab-door-right. Rigid node-transform clips: open and close. No skinning. No collision or navigation data.",
-          "classification": "International"
-        },
-        {
-          "id": "V44-3DASSETS-16844",
-          "title": "Compact utility tractor",
-          "description": "A small open-station utility tractor with a folding roll bar, exposed operator platform, seat and steering wheel, narrow lug tyres and a compact three-point linkage. Measures 1.80 by 1.98 by 3.81 m (X by Y by Z), metre units, +Y up, +Z forward, resting on y=0. Named nodes with their own pivots: steering-wheel, wheel-rear-right, wheel-rear-left, wheel-front-right, wheel-front-left. Rigid node-transform clips: steer and wheel-roll. No skinning. No collision or navigation data.",
-          "classification": "International"
-        }
-      ],
-      "status": "PASS_SOURCE_TITLE_OR_DESCRIPTION",
-      "note": "Returned a source-supported matching vehicle type; not a production or runtime test."
-    },
-    {
-      "query": "Construction excavator",
-      "results": [
-        {
-          "id": "V44-3DASSETS-35686",
-          "title": "Tracked excavator with digging bucket",
-          "description": "Twenty two tonne tracked excavator 9 m long: a yellow house with a glazed cab, a counterweight and a ribbed engine deck on a slew ring, a boom and dipper that raise on the foot pin and a toothed digging bucket parented to them, so the two travel together. Free 3D model for demolition, site clearance and construction game scenes in Unity, Godot, Unreal, three.js and Blender. Overall 2.76 by 4.11 by 8.29 m (X by Y by Z). Metre units, +Y up, the working face toward +Z, resting on y=0 with the origin on the footprint. The bucket hangs off the boom as a parented node, so raising the boom carries the bucket with it. Rigid node-transform clips: boom-open, boom-close, bucket-open and bucket-close. No skinning. The track belts, sprockets, idlers and rollers are modelled solid and never drive, and the boom, dipper and bucket rams are solid stubs that never extend; the dipper is part of the boom node, because a second free joint is not reachable with one rigid transform per node. No plant manufacturer name, badge or model number appears anywhere. No plant manufacturer, demolition contractor or equipment brand name, badge or artwork anywhere: every livery is invented and every sign face and plate is blank.",
-          "classification": "International"
-        },
-        {
-          "id": "V31-MINT-MINI-EXCAVATOR",
-          "title": "Mini Excavator",
-          "description": "Mini Excavator; vehicles machinery asset identified by source title. Visual characteristics not independently inspected.",
-          "classification": "International"
-        },
-        {
-          "id": "V44-3DASSETS-35688",
-          "title": "High reach demolition excavator",
-          "description": "High reach demolition machine 14 m tall on a widened tracked base: a yellow house with a tilting guarded cab and screens, a three piece boom standing up to the top of a building and a pulveriser jaw head parented to it, the machine that takes a structure down floor by floor. Free 3D model for demolition, site clearance and construction game scenes in Unity, Godot, Unreal, three.js and Blender. Overall 4.20 by 13.60 by 7.84 m (X by Y by Z). Metre units, +Y up, the working face toward +Z, resting on y=0 with the origin on the footprint. The pulveriser head hangs off the boom as a parented node, so raising the boom carries the head with it. Rigid node-transform clips: open and close. No skinning. The jaws never close and the cab never tilts: both are separate hydraulic circuits and neither is reachable with one rigid node transform on this node. The track belts, the outrigger pads, the rams and the guarding are modelled solid. No plant manufacturer name, badge or model number appears anywhere. No plant manufacturer, demolition contractor or equipment brand name, badge or artwork anywhere: every livery is invented and every sign face and plate is blank.",
-          "classification": "International"
-        }
-      ],
-      "status": "PASS_SOURCE_TITLE_OR_DESCRIPTION",
-      "note": "Returned a source-supported matching vehicle type; not a production or runtime test."
-    },
-    {
-      "query": "Cargo truck",
-      "results": [
-        {
-          "id": "V21-MINT-INDIAN-DECORATED-TRUCK",
-          "title": "Indian Decorated Truck",
-          "description": "A realistic cargo truck in a hand-painted style, with a red and blue cab, carved wooden ornament above the windshield, and a tall orange wooden cargo bed with plank panels.",
-          "classification": "Indian"
-        },
-        {
-          "id": "V21-MINT-CARGO-AUTO-RICKSHAW",
-          "title": "Cargo Auto Rickshaw",
-          "description": "A three-wheeled cargo auto rickshaw with a rounded light blue cabin, a large front windshield, a round headlight and a single front wheel.",
-          "classification": "Indian"
-        },
-        {
-          "id": "V26-MINT-WATER-TANKER-TRUCK",
-          "title": "Water Tanker Truck",
-          "description": "Water Tanker Truck; vehicles machinery asset identified by source title. Visual characteristics not independently inspected.",
-          "classification": "International"
-        }
-      ],
-      "status": "PASS_SOURCE_TITLE_OR_DESCRIPTION",
-      "note": "Returned a source-supported matching vehicle type; not a production or runtime test."
-    },
-    {
-      "query": "Fishing boat",
-      "results": [
-        {
-          "id": "V38-KENNEY-WATERCRAFT-KIT-BOAT-FISHING-SMALL",
-          "title": "Boat fishing small",
-          "description": "Boat fishing small; vehicles machinery asset identified by source title. Visual characteristics not independently inspected.",
-          "classification": "International"
-        },
-        {
-          "id": "V24-MINT-OUTBOARD-BOAT-MOTOR",
-          "title": "Outboard Boat Motor",
-          "description": "A small outboard boat motor in dark gray, with a boxy engine cowling on top, a tiller handle at the side and clamp screws for mounting to a transom.",
-          "classification": "Indian"
-        },
-        {
-          "id": "V24-MINT-WATER-TAXI-BOAT",
-          "title": "Water Taxi Boat",
-          "description": "A compact motor boat with a bright yellow hull, white gunwale and a boxy yellow wheelhouse with large framed windows and a white roof with rails.",
-          "classification": "Indian"
-        }
-      ],
-      "status": "PASS_SOURCE_TITLE_OR_DESCRIPTION",
-      "note": "Returned a source-supported matching vehicle type; not a production or runtime test."
-    },
-    {
-      "query": "Passenger aircraft",
-      "results": [
-        {
-          "id": "V44-ZUUJIS-AIRCRAFT-CONCORDE",
-          "title": "Concorde passenger aircraft",
-          "description": "Concorde passenger aircraft — creator-published original GLB.",
-          "classification": "International"
-        },
-        {
-          "id": "V44-3DASSETS-18699",
-          "title": "Twin prop commuter",
-          "description": "Twin-engine passenger aircraft with low wings, two nacelles, cabin windows and three-blade propellers. Dimensions 12.20 x 3.60 x 9.30 m (width, height, length). Metres, +Y up, nose toward +Z, footprint centred, lowest geometry at y=0. Mechanical pivot nodes: propeller--2.05/rubber, propeller--2.05/metal, propeller-2.05/rubber, propeller-2.05/metal, landing-main--1/rubber, landing-main--1/metal, landing-main-1/rubber, landing-main-1/metal, landing-nose/rubber, landing-nose/metal. Static geometry; no animation clips, skeletal rig, collision, navigation or simulation data. Interiors are limited to exposed seats and deck equipment. Other doors and control surfaces are fixed. Boats use keel/skirt baseline, not a waterline. Original generic design.",
-          "classification": "International"
-        },
-        {
-          "id": "V44-3DASSETS-18702",
-          "title": "Regional jet airliner",
-          "description": "Regional passenger jet with underwing turbofans, long window rows, winglets, door outlines and landing gear. Dimensions 22.87 x 6.60 x 26.73 m (width, height, length). Metres, +Y up, nose toward +Z, footprint centred, lowest geometry at y=0. Mechanical pivot nodes: landing-main--1/rubber, landing-main--1/metal, landing-main-1/rubber, landing-main-1/metal, landing-nose/rubber, landing-nose/metal. Static geometry; no animation clips, skeletal rig, collision, navigation or simulation data. Interiors are limited to exposed seats and deck equipment. Other doors and control surfaces are fixed. Boats use keel/skirt baseline, not a waterline. Original generic design.",
-          "classification": "International"
-        }
-      ],
-      "status": "PASS_SOURCE_TITLE_OR_DESCRIPTION",
-      "note": "Returned a source-supported matching vehicle type; not a production or runtime test."
-    },
-    {
-      "query": "Rescue helicopter",
-      "results": [
-        {
-          "id": "V31-MINT-COASTAL-RESCUE-BOAT",
-          "title": "Coastal Rescue Boat",
-          "description": "Coastal Rescue Boat; vehicles machinery asset identified by source title. Visual characteristics not independently inspected.",
-          "classification": "International"
-        },
-        {
-          "id": "V44-3DASSETS-18712",
-          "title": "Utility helicopter",
-          "description": "Sculpted helicopter cabin with curved glazing, exhausts, rotor mast links, skids and separate main and tail rotors. Dimensions 8.50 x 3.11 x 9.56 m (width, height, length). Metres, +Y up, nose toward +Z, footprint centred, lowest geometry at y=0. Mechanical pivot nodes: main-rotor/rubber, main-rotor/metal, tail-rotor/rubber, tail-rotor/metal. Static geometry; no animation clips, skeletal rig, collision, navigation or simulation data. Interiors are limited to exposed seats and deck equipment. Other doors and control surfaces are fixed. Boats use keel/skirt baseline, not a waterline. Original generic design.",
-          "classification": "International"
-        },
-        {
-          "id": "V44-3DASSETS-18711",
-          "title": "Tandem cargo helicopter",
-          "description": "Long cargo fuselage with two elevated rotor pylons, side sponsons and four landing wheels. Dimensions 6.71 x 4.00 x 13.99 m (width, height, length). Metres, +Y up, nose toward +Z, footprint centred, lowest geometry at y=0. Mechanical pivot nodes: landing--1--2.9/rubber, landing--1--2.9/metal, landing--1-2.6/rubber, landing--1-2.6/metal, landing-1--2.9/rubber, landing-1--2.9/metal, landing-1-2.6/rubber, landing-1-2.6/metal, rotor--3.5/rubber, rotor--3.5/metal, rotor-2.8/rubber, rotor-2.8/metal. Static geometry; no animation clips, skeletal rig, collision, navigation or simulation data. Interiors are limited to exposed seats and deck equipment. Other doors and control surfaces are fixed. Boats use keel/skirt baseline, not a waterline. Original generic design.",
-          "classification": "International"
-        }
-      ],
-      "status": "FAIL",
-      "note": "Ranked results lack evidence for the combined requested attributes."
-    },
-    {
-      "query": "Ambulance",
-      "results": [
-        {
-          "id": "V38-KENNEY-CAR-KIT-AMBULANCE",
-          "title": "Ambulance",
-          "description": "Ambulance; vehicles machinery asset identified by source title. Visual characteristics not independently inspected.",
-          "classification": "International"
-        },
-        {
-          "id": "V44-3DASSETS-24905",
-          "title": "Ambulance",
-          "description": "Ambulance from the vehicles chapter. Solid cubic construction in metres, +Y up and +Z front. Dimensions 2.52 × 2.80 × 5.85 m. Cubic wheels turn on their own axles with a rigid wheel-roll clip; no skinning, collision or navigation data.",
-          "classification": "International"
-        },
-        {
-          "id": "V44-CIDADE-AMBULANCIA",
-          "title": "Ambulance",
-          "description": "Ambulance — low-poly city kit model, creator-documented.",
-          "classification": "International"
-        }
-      ],
-      "status": "PASS_SOURCE_TITLE_OR_DESCRIPTION",
-      "note": "Returned a source-supported matching vehicle type; not a production or runtime test."
-    },
-    {
-      "query": "Fire engine",
-      "results": [
-        {
-          "id": "V44-3DASSETS-24904",
-          "title": "Fire Engine",
-          "description": "Fire Engine from the vehicles chapter. Solid cubic construction in metres, +Y up and +Z front. Dimensions 2.82 × 3.20 × 7.35 m. Cubic wheels turn on their own axles with a rigid wheel-roll clip; no skinning, collision or navigation data.",
-          "classification": "International"
-        },
-        {
-          "id": "V31-MINT-AERIAL-LADDER-FIRE-TRUCK",
-          "title": "Aerial Ladder Fire Truck",
-          "description": "Aerial Ladder Fire Truck; vehicles machinery asset identified by source title. Visual characteristics not independently inspected.",
-          "classification": "International"
-        },
-        {
-          "id": "V44-3DASSETS-32495",
-          "title": "Mid engine sports car",
-          "description": "A mid engine two seat sports car: low nose, cab forward glasshouse, wide rear track and a slatted engine deck. Dimensions 2.14 x 1.33 x 4.62 m (X x Y x Z). Origin centred on the footprint with the tyres resting at ground level; metre units, +Y up, +Z forward, wheel axles along X. Named pivots: steering at (0.4, 0.64, 0.06); door-front-right at (1.02, 0.52, 0.43); door-front-left at (-1.02, 0.52, 0.43); bonnet at (0, 0.79, 0.48); boot at (0, 0.79, -0.76); wheel-front-right at (0.83, 0.38, 1.33); wheel-front-left at (-0.83, 0.38, 1.33); wheel-rear-right at (0.83, 0.38, -1.33); wheel-rear-left at (-0.83, 0.38, -1.33). Wiper arms, suspension travel and any convertible roof mechanism are static: none is reachable with a single rigid node transform. Rigid node-transform clips door-open, door-close, bonnet-open, bonnet-close, boot-open, boot-close, steer, wheel-roll drive named nodes on their own pivots. No skinning and no skeleton. Original generic design: no manufacturer, model, badge, grille signature or wheel design is referenced and every number plate is blank. Realistic road palette of silver, deep blue, signal red, fleet white and graphite paint over dark rubber and plastic trim, tinted glazing, bright alloy, structural steel, grey cabin cloth and poured concrete, with emissive white, red, amber, blue and green lamp surfaces. Free 3D model for Unity, Godot, Unreal, three.js and Blender. No collision or navigation data.",
-          "classification": "International"
-        }
-      ],
-      "status": "PASS_SOURCE_TITLE_OR_DESCRIPTION",
-      "note": "Returned a source-supported matching vehicle type; not a production or runtime test."
-    },
-    {
-      "query": "Vintage motorcycle",
-      "results": [
-        {
-          "id": "V44-3DASSETS-18683",
-          "title": "Road motorcycle",
-          "description": "Exposed-frame motorcycle with finned engine, fork, swingarm, exhaust, curved mudguards and handlebar pivot. Dimensions 0.83 x 1.33 x 2.25 m (width, height, length). Metres, +Y up, nose toward +Z, footprint centred, lowest geometry at y=0. Mechanical pivot nodes: wheel-rear/rubber, wheel-rear/metal, wheel-rear/accent, wheel-front/rubber, wheel-front/metal, wheel-front/accent, handlebars, headlight/metal. Static geometry; no animation clips, skeletal rig, collision, navigation or simulation data. Interiors are limited to exposed seats and deck equipment. Other doors and control surfaces are fixed. Boats use keel/skirt baseline, not a waterline. Original generic design.",
-          "classification": "International"
-        },
-        {
-          "id": "V24-MINT-VINTAGE-PASSENGER-RAILCAR",
-          "title": "Vintage Passenger Railcar",
-          "description": "Old-fashioned passenger railcar with dark green wooden sides, thin gold trim lines and a curved roof dotted with small vents.",
-          "classification": "Indian"
-        },
-        {
-          "id": "V24-MINT-VINTAGE-STEAM-TUGBOAT",
-          "title": "Vintage Steam Tugboat",
-          "description": "This compact steam tugboat has a rounded black hull with a white rim, a two-level wooden cabin with portholes and dark windows, and a tall red funnel with a black top.",
-          "classification": "International"
-        }
-      ],
-      "status": "FAIL",
-      "note": "Ranked results lack evidence for the combined requested attributes."
-    }
-  ],
-  "vehicle_search_summary": {
-    "PASS": 10,
-    "PARTIAL": 2,
-    "FAIL": 3
-  },
-  "license_record_coverage": 3275,
-  "license_record_coverage_percent": 100,
-  "commercial_clearance_count": 373,
-  "source_grants_matched": 3125,
-  "license_audit_pending": 2902,
-  "remaining_source_grants": 150,
-  "dependency_checks_verified": 1711,
-  "source_checkpoint": "15866478b77f1aa449f69339adf3a0b64d286b86",
-  "new_verified_assets": 20,
-  "category_commit": "5001681f228dae49273783d8d2d65b7d278fa282",
-  "category_head": "5001681f228dae49273783d8d2d65b7d278fa282",
-  "supplemental_source_matches_reconciled": 32,
-  "prior_canonical_records_preserved_with_evidence_updates": 32,
-  "existing_verified_assets": 3275,
-  "metadata_records": 3275,
-  "enriched_metadata_records": 3275,
-  "metadata_record_coverage_percent": 100,
-  "records_with_unknown_pending_fields": 3275,
-  "prior_measurement_coverage": 3275,
-  "license_registry_consistency_coverage": 3275,
-  "search_index_coverage": 3275,
-  "retrieval_index_coverage": 3275,
-  "category_coverage": {
-    "vehicles machinery": 728,
-    "objects": 1255,
-    "animals": 127,
-    "birds aquatic": 136,
-    "architecture": 488,
-    "modern humans": 83,
-    "environments": 337,
-    "clothing": 82,
-    "materials": 7,
-    "historical humans": 32
-  },
-  "completed_metadata_batches": 36,
-  "reconciled_existing_registrations": 148,
-  "new_original_byte_readbacks": 20,
-  "new_remote_tree_matches": 20,
-  "previous_metadata_commit": "15866478b77f1aa449f69339adf3a0b64d286b86",
-  "additional_expenditure_INR": 0,
-  "historical_prior_new_originals_remote_checks": [
-    {
-      "id": "V60-KAYKIT-RESTAURANT-BOWL",
-      "path": "Assets/International/V60-242/V60-KAYKIT-RESTAURANT-BOWL/bowl.gltf",
-      "original_sha256": "cc10f197bd52be38352c1c7bf1371a577ca5e9a64f05059cae357eff138f8916",
-      "files": [
-        {
-          "path": "Assets/International/V60-242/V60-KAYKIT-RESTAURANT-BOWL/bowl.gltf",
-          "sha256": "cc10f197bd52be38352c1c7bf1371a577ca5e9a64f05059cae357eff138f8916",
-          "bytes": 3041,
-          "git_blob": "f3e91172ece5498aec9ad0d44fada63759d099df",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/f3e91172ece5498aec9ad0d44fada63759d099df"
-        },
-        {
-          "path": "Assets/International/V60-242/V60-KAYKIT-RESTAURANT-BOWL/bowl.bin",
-          "sha256": "63e58259e0f92cad6d4cab88ac89609b1ee877b059c2f9658343e809b543fe73",
-          "bytes": 8256,
-          "git_blob": "6fb88cc771fae541dc7c374bf6b372316922b8b5",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/6fb88cc771fae541dc7c374bf6b372316922b8b5"
-        },
-        {
-          "path": "Assets/International/V60-242/V60-KAYKIT-RESTAURANT-BOWL/restaurantbits_texture.png",
-          "sha256": "1bfff8f880c5e5e1b793bc46fa1f91149b7f70766174a817b3d5962495c5e40f",
-          "bytes": 21070,
-          "git_blob": "9ecd59c7d79d45ee7de2e6b7a05a2c0039a04c79",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/9ecd59c7d79d45ee7de2e6b7a05a2c0039a04c79"
-        }
-      ],
-      "geometry": "0dcf8de097cd3d038fac5bd1ce09c3a2405e96b18765b1506d00e9429a94dd73",
-      "remote_original_files_verified": 3,
-      "license": "CC0-1.0"
-    },
-    {
-      "id": "V60-KAYKIT-RESTAURANT-CHAIR-A",
-      "path": "Assets/International/V60-242/V60-KAYKIT-RESTAURANT-CHAIR-A/chair_A.gltf",
-      "original_sha256": "0d0abdc382abedb3e4bc2e0260af663c16ff2dab0d441f09d675e0709a7a7310",
-      "files": [
-        {
-          "path": "Assets/International/V60-242/V60-KAYKIT-RESTAURANT-CHAIR-A/chair_A.gltf",
-          "sha256": "0d0abdc382abedb3e4bc2e0260af663c16ff2dab0d441f09d675e0709a7a7310",
-          "bytes": 3037,
-          "git_blob": "c63e0274bed38bcb0ac4a08f7379d37befaaeb8e",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/c63e0274bed38bcb0ac4a08f7379d37befaaeb8e"
-        },
-        {
-          "path": "Assets/International/V60-242/V60-KAYKIT-RESTAURANT-CHAIR-A/chair_A.bin",
-          "sha256": "c95a15bc30e2bb9f122762590819c99934db31b7e7dbf3e54b68eb105e36148b",
-          "bytes": 16872,
-          "git_blob": "ef4fd26fb518956135017594ee6d15c7b9a2ed6b",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/ef4fd26fb518956135017594ee6d15c7b9a2ed6b"
-        },
-        {
-          "path": "Assets/International/V60-242/V60-KAYKIT-RESTAURANT-CHAIR-A/restaurantbits_texture.png",
-          "sha256": "1bfff8f880c5e5e1b793bc46fa1f91149b7f70766174a817b3d5962495c5e40f",
-          "bytes": 21070,
-          "git_blob": "9ecd59c7d79d45ee7de2e6b7a05a2c0039a04c79",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/9ecd59c7d79d45ee7de2e6b7a05a2c0039a04c79"
-        }
-      ],
-      "geometry": "359394a03e5e4c9f77ad80447aac6604e39c610f8e9f80e31a85e5d01c71aa45",
-      "remote_original_files_verified": 3,
-      "license": "CC0-1.0"
-    },
-    {
-      "id": "V60-KAYKIT-RESTAURANT-CHAIR-STOOL",
-      "path": "Assets/International/V60-242/V60-KAYKIT-RESTAURANT-CHAIR-STOOL/chair_stool.gltf",
-      "original_sha256": "6b224ab4884e7fff7083c02f630afc63cad698dbd4a99860d6f8988f308069b6",
-      "files": [
-        {
-          "path": "Assets/International/V60-242/V60-KAYKIT-RESTAURANT-CHAIR-STOOL/chair_stool.gltf",
-          "sha256": "6b224ab4884e7fff7083c02f630afc63cad698dbd4a99860d6f8988f308069b6",
-          "bytes": 3009,
-          "git_blob": "d2dca7650a5241550325fade546a60e8e0170318",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/d2dca7650a5241550325fade546a60e8e0170318"
-        },
-        {
-          "path": "Assets/International/V60-242/V60-KAYKIT-RESTAURANT-CHAIR-STOOL/chair_stool.bin",
-          "sha256": "dc5b44cad6aece8dc5c6de343f76ff6d600a8bf3c24da27dc44e62a583176325",
-          "bytes": 10016,
-          "git_blob": "5055b23a2c13df94c52ca36334185c2e8f1bc3fa",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/5055b23a2c13df94c52ca36334185c2e8f1bc3fa"
-        },
-        {
-          "path": "Assets/International/V60-242/V60-KAYKIT-RESTAURANT-CHAIR-STOOL/restaurantbits_texture.png",
-          "sha256": "1bfff8f880c5e5e1b793bc46fa1f91149b7f70766174a817b3d5962495c5e40f",
-          "bytes": 21070,
-          "git_blob": "9ecd59c7d79d45ee7de2e6b7a05a2c0039a04c79",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/9ecd59c7d79d45ee7de2e6b7a05a2c0039a04c79"
-        }
-      ],
-      "geometry": "86c774b17618bb5d02e9717b08f0af5198d70eb9a5e3e730ce8194076f80e13c",
-      "remote_original_files_verified": 3,
-      "license": "CC0-1.0"
-    },
-    {
-      "id": "V60-KAYKIT-RESTAURANT-CRATE",
-      "path": "Assets/International/V60-242/V60-KAYKIT-RESTAURANT-CRATE/crate.gltf",
-      "original_sha256": "f745014f6239147f2528ac24ef988a5833d048bd3aede81085f4c4fc879a8e16",
-      "files": [
-        {
-          "path": "Assets/International/V60-242/V60-KAYKIT-RESTAURANT-CRATE/crate.gltf",
-          "sha256": "f745014f6239147f2528ac24ef988a5833d048bd3aede81085f4c4fc879a8e16",
-          "bytes": 3017,
-          "git_blob": "289ef60c5ce1cb522b2ff9971a2111005c48b2dc",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/289ef60c5ce1cb522b2ff9971a2111005c48b2dc"
-        },
-        {
-          "path": "Assets/International/V60-242/V60-KAYKIT-RESTAURANT-CRATE/crate.bin",
-          "sha256": "252687039209b62a3283319d2836d0e0d6745dd638ea53e2315df981c75a6c07",
-          "bytes": 8984,
-          "git_blob": "6b991ec1232f255da396b7c929abc9f4100b460c",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/6b991ec1232f255da396b7c929abc9f4100b460c"
-        },
-        {
-          "path": "Assets/International/V60-242/V60-KAYKIT-RESTAURANT-CRATE/restaurantbits_texture.png",
-          "sha256": "1bfff8f880c5e5e1b793bc46fa1f91149b7f70766174a817b3d5962495c5e40f",
-          "bytes": 21070,
-          "git_blob": "9ecd59c7d79d45ee7de2e6b7a05a2c0039a04c79",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/9ecd59c7d79d45ee7de2e6b7a05a2c0039a04c79"
-        }
-      ],
-      "geometry": "edc65293de35c2e8ee16211a4fc7b92c78d9c0293e9b1e5522f7a2b8043a3b1f",
-      "remote_original_files_verified": 3,
-      "license": "CC0-1.0"
-    },
-    {
-      "id": "V60-KAYKIT-RESTAURANT-CUTTINGBOARD",
-      "path": "Assets/International/V60-242/V60-KAYKIT-RESTAURANT-CUTTINGBOARD/cuttingboard.gltf",
-      "original_sha256": "8e21f1d8ed779beb58dc7e159adba88a0a0317b53ce3d75e380841ff393b0072",
-      "files": [
-        {
-          "path": "Assets/International/V60-242/V60-KAYKIT-RESTAURANT-CUTTINGBOARD/cuttingboard.gltf",
-          "sha256": "8e21f1d8ed779beb58dc7e159adba88a0a0317b53ce3d75e380841ff393b0072",
-          "bytes": 2966,
-          "git_blob": "6b78eff8564c7efae32d37fe1c522f62312f21dc",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/6b78eff8564c7efae32d37fe1c522f62312f21dc"
-        },
-        {
-          "path": "Assets/International/V60-242/V60-KAYKIT-RESTAURANT-CUTTINGBOARD/cuttingboard.bin",
-          "sha256": "5b2e7f063f3ddea8ef54e9d248cd18966d11e4a5ce4e2aa2486fc1e4ed9efb26",
-          "bytes": 2212,
-          "git_blob": "512101c6147b00c295194f65651de3308e152b83",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/512101c6147b00c295194f65651de3308e152b83"
-        },
-        {
-          "path": "Assets/International/V60-242/V60-KAYKIT-RESTAURANT-CUTTINGBOARD/restaurantbits_texture.png",
-          "sha256": "1bfff8f880c5e5e1b793bc46fa1f91149b7f70766174a817b3d5962495c5e40f",
-          "bytes": 21070,
-          "git_blob": "9ecd59c7d79d45ee7de2e6b7a05a2c0039a04c79",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/9ecd59c7d79d45ee7de2e6b7a05a2c0039a04c79"
-        }
-      ],
-      "geometry": "1f0ddb2cdbbb6824d1f8dbc02f340634cd4ea7644685a69d5d4edaea315f2b0a",
-      "remote_original_files_verified": 3,
-      "license": "CC0-1.0"
-    },
-    {
-      "id": "V60-KAYKIT-RESTAURANT-DISHRACK",
-      "path": "Assets/International/V60-242/V60-KAYKIT-RESTAURANT-DISHRACK/dishrack.gltf",
-      "original_sha256": "cda49e3619b21fe5cc75b5114d59cc1ab8996b48aedf2b063bcd84c09d163419",
-      "files": [
-        {
-          "path": "Assets/International/V60-242/V60-KAYKIT-RESTAURANT-DISHRACK/dishrack.gltf",
-          "sha256": "cda49e3619b21fe5cc75b5114d59cc1ab8996b48aedf2b063bcd84c09d163419",
-          "bytes": 3030,
-          "git_blob": "93bd26919e182aa813d47be80a564277435b239e",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/93bd26919e182aa813d47be80a564277435b239e"
-        },
-        {
-          "path": "Assets/International/V60-242/V60-KAYKIT-RESTAURANT-DISHRACK/dishrack.bin",
-          "sha256": "dcbe7a3b18e73f9bc33a2fca40d422cc1e7a82a0c384753302601239b40c7367",
-          "bytes": 13344,
-          "git_blob": "fe18867d9eb9987c61ad619edd225f1dd432d2f7",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/fe18867d9eb9987c61ad619edd225f1dd432d2f7"
-        },
-        {
-          "path": "Assets/International/V60-242/V60-KAYKIT-RESTAURANT-DISHRACK/restaurantbits_texture.png",
-          "sha256": "1bfff8f880c5e5e1b793bc46fa1f91149b7f70766174a817b3d5962495c5e40f",
-          "bytes": 21070,
-          "git_blob": "9ecd59c7d79d45ee7de2e6b7a05a2c0039a04c79",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/9ecd59c7d79d45ee7de2e6b7a05a2c0039a04c79"
-        }
-      ],
-      "geometry": "aed64882661a515bb9cc31c2ff5ac42baa34b32f77cc92c653179fc215be5301",
-      "remote_original_files_verified": 3,
-      "license": "CC0-1.0"
-    },
-    {
-      "id": "V60-KAYKIT-RESTAURANT-EXTRACTORHOOD",
-      "path": "Assets/International/V60-242/V60-KAYKIT-RESTAURANT-EXTRACTORHOOD/extractorhood.gltf",
-      "original_sha256": "eef870be46217dcf23c6b644b3505626b302d6ff877fa0165932b65d5c4fccaa",
-      "files": [
-        {
-          "path": "Assets/International/V60-242/V60-KAYKIT-RESTAURANT-EXTRACTORHOOD/extractorhood.gltf",
-          "sha256": "eef870be46217dcf23c6b644b3505626b302d6ff877fa0165932b65d5c4fccaa",
-          "bytes": 2967,
-          "git_blob": "3d87ba2d71f732c9d3f88ccc79c8387ee06e74da",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/3d87ba2d71f732c9d3f88ccc79c8387ee06e74da"
-        },
-        {
-          "path": "Assets/International/V60-242/V60-KAYKIT-RESTAURANT-EXTRACTORHOOD/extractorhood.bin",
-          "sha256": "d9a31db725f770ee6099fd3e5d84bef651c315fec104b32c87f17e13831ee319",
-          "bytes": 11912,
-          "git_blob": "5d3b9350e0e02c2e0ab84837a6c81cdac65eed5c",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/5d3b9350e0e02c2e0ab84837a6c81cdac65eed5c"
-        },
-        {
-          "path": "Assets/International/V60-242/V60-KAYKIT-RESTAURANT-EXTRACTORHOOD/restaurantbits_texture.png",
-          "sha256": "1bfff8f880c5e5e1b793bc46fa1f91149b7f70766174a817b3d5962495c5e40f",
-          "bytes": 21070,
-          "git_blob": "9ecd59c7d79d45ee7de2e6b7a05a2c0039a04c79",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/9ecd59c7d79d45ee7de2e6b7a05a2c0039a04c79"
-        }
-      ],
-      "geometry": "1294e80ba37578af3026931f8d121b9b5dd9cfb20138a804127fed9ec2d7ba08",
-      "remote_original_files_verified": 3,
-      "license": "CC0-1.0"
-    },
-    {
-      "id": "V60-KAYKIT-RESTAURANT-FOOD-BURGER",
-      "path": "Assets/International/V60-242/V60-KAYKIT-RESTAURANT-FOOD-BURGER/food_burger.gltf",
-      "original_sha256": "1d2f6b52ead42cb513f5ae7a71b56a98286c68035518b746857abd95ecdf28f6",
-      "files": [
-        {
-          "path": "Assets/International/V60-242/V60-KAYKIT-RESTAURANT-FOOD-BURGER/food_burger.gltf",
-          "sha256": "1d2f6b52ead42cb513f5ae7a71b56a98286c68035518b746857abd95ecdf28f6",
-          "bytes": 3066,
-          "git_blob": "bf35f8cba3c92d30ba34680ef8d04d4dda38699f",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/bf35f8cba3c92d30ba34680ef8d04d4dda38699f"
-        },
-        {
-          "path": "Assets/International/V60-242/V60-KAYKIT-RESTAURANT-FOOD-BURGER/food_burger.bin",
-          "sha256": "449ac7849b4bfb2dac8858d8c54435bd452a6115b5c1393cb555357cc5b1c861",
-          "bytes": 62308,
-          "git_blob": "2971d012d30b09aca881c1a8571e9d88de93dc90",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/2971d012d30b09aca881c1a8571e9d88de93dc90"
-        },
-        {
-          "path": "Assets/International/V60-242/V60-KAYKIT-RESTAURANT-FOOD-BURGER/restaurantbits_texture.png",
-          "sha256": "1bfff8f880c5e5e1b793bc46fa1f91149b7f70766174a817b3d5962495c5e40f",
-          "bytes": 21070,
-          "git_blob": "9ecd59c7d79d45ee7de2e6b7a05a2c0039a04c79",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/9ecd59c7d79d45ee7de2e6b7a05a2c0039a04c79"
-        }
-      ],
-      "geometry": "b01526b6dd65fe1c6b5d7e9949fd8c3ea3a3fbd3b9551959bb724e0ed20353f2",
-      "remote_original_files_verified": 3,
-      "license": "CC0-1.0"
-    },
-    {
-      "id": "V60-KAYKIT-RESTAURANT-FOOD-INGREDIENT-BUN",
-      "path": "Assets/International/V60-242/V60-KAYKIT-RESTAURANT-FOOD-INGREDIENT-BUN/food_ingredient_bun.gltf",
-      "original_sha256": "d535883d1395208132a441a264c6bb91f0fb045a4a2bac613ba599fca7ca7c06",
-      "files": [
-        {
-          "path": "Assets/International/V60-242/V60-KAYKIT-RESTAURANT-FOOD-INGREDIENT-BUN/food_ingredient_bun.gltf",
-          "sha256": "d535883d1395208132a441a264c6bb91f0fb045a4a2bac613ba599fca7ca7c06",
-          "bytes": 3071,
-          "git_blob": "225d92d011d482ad4dfb89c2f405e07d26d7d5ed",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/225d92d011d482ad4dfb89c2f405e07d26d7d5ed"
-        },
-        {
-          "path": "Assets/International/V60-242/V60-KAYKIT-RESTAURANT-FOOD-INGREDIENT-BUN/food_ingredient_bun.bin",
-          "sha256": "a49d342c9dad3f2318798f7dddd72298ea3d364cc76a6440efacd46ffb473fe8",
-          "bytes": 15632,
-          "git_blob": "98ba04a47a3d9347b0f1efdfd4e3142ddc4955cc",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/98ba04a47a3d9347b0f1efdfd4e3142ddc4955cc"
-        },
-        {
-          "path": "Assets/International/V60-242/V60-KAYKIT-RESTAURANT-FOOD-INGREDIENT-BUN/restaurantbits_texture.png",
-          "sha256": "1bfff8f880c5e5e1b793bc46fa1f91149b7f70766174a817b3d5962495c5e40f",
-          "bytes": 21070,
-          "git_blob": "9ecd59c7d79d45ee7de2e6b7a05a2c0039a04c79",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/9ecd59c7d79d45ee7de2e6b7a05a2c0039a04c79"
-        }
-      ],
-      "geometry": "0efd2b250ea135dd23578f21168a72cb712ff8c5dc5670f7c6fa4c755ab0919b",
-      "remote_original_files_verified": 3,
-      "license": "CC0-1.0"
-    },
-    {
-      "id": "V60-KAYKIT-RESTAURANT-FOOD-INGREDIENT-CARROT",
-      "path": "Assets/International/V60-242/V60-KAYKIT-RESTAURANT-FOOD-INGREDIENT-CARROT/food_ingredient_carrot.gltf",
-      "original_sha256": "8c794b3ee8326723ed7b86fec1f5df4e8784d4816140ff1df7cb816d89a6696c",
-      "files": [
-        {
-          "path": "Assets/International/V60-242/V60-KAYKIT-RESTAURANT-FOOD-INGREDIENT-CARROT/food_ingredient_carrot.gltf",
-          "sha256": "8c794b3ee8326723ed7b86fec1f5df4e8784d4816140ff1df7cb816d89a6696c",
-          "bytes": 3076,
-          "git_blob": "7d3694a35b4f8822579f316da4f9975c36bb5a24",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/7d3694a35b4f8822579f316da4f9975c36bb5a24"
-        },
-        {
-          "path": "Assets/International/V60-242/V60-KAYKIT-RESTAURANT-FOOD-INGREDIENT-CARROT/food_ingredient_carrot.bin",
-          "sha256": "eb86af3ba6189850e98e399ae69cc836cbba741f6a20492f84a9b1504d84c44d",
-          "bytes": 10072,
-          "git_blob": "4cfd2de89e033bed7e9865df58e20a79d024c5f4",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/4cfd2de89e033bed7e9865df58e20a79d024c5f4"
-        },
-        {
-          "path": "Assets/International/V60-242/V60-KAYKIT-RESTAURANT-FOOD-INGREDIENT-CARROT/restaurantbits_texture.png",
-          "sha256": "1bfff8f880c5e5e1b793bc46fa1f91149b7f70766174a817b3d5962495c5e40f",
-          "bytes": 21070,
-          "git_blob": "9ecd59c7d79d45ee7de2e6b7a05a2c0039a04c79",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/9ecd59c7d79d45ee7de2e6b7a05a2c0039a04c79"
-        }
-      ],
-      "geometry": "31ab8bb8312a235c83b1d3976f6eacb5a2f0c926c0fbada535900b0e6a6340c0",
-      "remote_original_files_verified": 3,
-      "license": "CC0-1.0"
-    },
-    {
-      "id": "V60-KAYKIT-RESTAURANT-FOOD-INGREDIENT-CHEESE",
-      "path": "Assets/International/V60-242/V60-KAYKIT-RESTAURANT-FOOD-INGREDIENT-CHEESE/food_ingredient_cheese.gltf",
-      "original_sha256": "d229e1ab2c74629c4df80250aced5acbc69e5811d4809ba1e52569ee6c825816",
-      "files": [
-        {
-          "path": "Assets/International/V60-242/V60-KAYKIT-RESTAURANT-FOOD-INGREDIENT-CHEESE/food_ingredient_cheese.gltf",
-          "sha256": "d229e1ab2c74629c4df80250aced5acbc69e5811d4809ba1e52569ee6c825816",
-          "bytes": 3061,
-          "git_blob": "6b4d4fe52b3f3ebb39a4d15f55e54813d3558731",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/6b4d4fe52b3f3ebb39a4d15f55e54813d3558731"
-        },
-        {
-          "path": "Assets/International/V60-242/V60-KAYKIT-RESTAURANT-FOOD-INGREDIENT-CHEESE/food_ingredient_cheese.bin",
-          "sha256": "07af05a4bd7e1f117c30cb7367f07e5181469803b16833825bc1c843e69948fd",
-          "bytes": 10060,
-          "git_blob": "7995a9eab65bd57f0665e013024d0f5b8ea6b64b",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/7995a9eab65bd57f0665e013024d0f5b8ea6b64b"
-        },
-        {
-          "path": "Assets/International/V60-242/V60-KAYKIT-RESTAURANT-FOOD-INGREDIENT-CHEESE/restaurantbits_texture.png",
-          "sha256": "1bfff8f880c5e5e1b793bc46fa1f91149b7f70766174a817b3d5962495c5e40f",
-          "bytes": 21070,
-          "git_blob": "9ecd59c7d79d45ee7de2e6b7a05a2c0039a04c79",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/9ecd59c7d79d45ee7de2e6b7a05a2c0039a04c79"
-        }
-      ],
-      "geometry": "b9899b30308d0c8d43c4c0eb3d34e1f55896957c6c4b5db5473b4d0a8aa1b10c",
-      "remote_original_files_verified": 3,
-      "license": "CC0-1.0"
-    },
-    {
-      "id": "V60-KAYKIT-RESTAURANT-FOOD-INGREDIENT-HAM",
-      "path": "Assets/International/V60-242/V60-KAYKIT-RESTAURANT-FOOD-INGREDIENT-HAM/food_ingredient_ham.gltf",
-      "original_sha256": "4d1d9a9661a7872bdb85c52e3d9f8d7ad99fdc5cc4ea2665f0dd5c788a2fcba8",
-      "files": [
-        {
-          "path": "Assets/International/V60-242/V60-KAYKIT-RESTAURANT-FOOD-INGREDIENT-HAM/food_ingredient_ham.gltf",
-          "sha256": "4d1d9a9661a7872bdb85c52e3d9f8d7ad99fdc5cc4ea2665f0dd5c788a2fcba8",
-          "bytes": 3068,
-          "git_blob": "ca9e7854d1c20a9ca87bfdbf9185b7c3416de70f",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/ca9e7854d1c20a9ca87bfdbf9185b7c3416de70f"
-        },
-        {
-          "path": "Assets/International/V60-242/V60-KAYKIT-RESTAURANT-FOOD-INGREDIENT-HAM/food_ingredient_ham.bin",
-          "sha256": "bc2c518205770c71a4a775ad53dc3579bb84b01cf572605fc32c2d9dd84425f1",
-          "bytes": 8672,
-          "git_blob": "8b25380b33b81382827f0f1ed29a62bbfeef5d23",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/8b25380b33b81382827f0f1ed29a62bbfeef5d23"
-        },
-        {
-          "path": "Assets/International/V60-242/V60-KAYKIT-RESTAURANT-FOOD-INGREDIENT-HAM/restaurantbits_texture.png",
-          "sha256": "1bfff8f880c5e5e1b793bc46fa1f91149b7f70766174a817b3d5962495c5e40f",
-          "bytes": 21070,
-          "git_blob": "9ecd59c7d79d45ee7de2e6b7a05a2c0039a04c79",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/9ecd59c7d79d45ee7de2e6b7a05a2c0039a04c79"
-        }
-      ],
-      "geometry": "7ea754f3d53897491e9fb336d1db2b1d40fe4ed66c996c0181ab364f8b0883f8",
-      "remote_original_files_verified": 3,
-      "license": "CC0-1.0"
-    },
-    {
-      "id": "V60-KAYKIT-RESTAURANT-FOOD-INGREDIENT-LETTUCE",
-      "path": "Assets/International/V60-242/V60-KAYKIT-RESTAURANT-FOOD-INGREDIENT-LETTUCE/food_ingredient_lettuce.gltf",
-      "original_sha256": "ec904de2db1021eb234a1d700a4f6fe6f6ef4ab6125b9c8bae4fb6cf3bcb135d",
-      "files": [
-        {
-          "path": "Assets/International/V60-242/V60-KAYKIT-RESTAURANT-FOOD-INGREDIENT-LETTUCE/food_ingredient_lettuce.gltf",
-          "sha256": "ec904de2db1021eb234a1d700a4f6fe6f6ef4ab6125b9c8bae4fb6cf3bcb135d",
-          "bytes": 3193,
-          "git_blob": "ecaf4a3be6f487939ec2d6498081a11fa36b55c1",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/ecaf4a3be6f487939ec2d6498081a11fa36b55c1"
-        },
-        {
-          "path": "Assets/International/V60-242/V60-KAYKIT-RESTAURANT-FOOD-INGREDIENT-LETTUCE/food_ingredient_lettuce.bin",
-          "sha256": "9bcd2d629c76503367863108f771e0faca1b04a0a7a2d1b3138534c1c6928c46",
-          "bytes": 14932,
-          "git_blob": "734f43cebb581b2acfd0785bcac10604da75474e",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/734f43cebb581b2acfd0785bcac10604da75474e"
-        },
-        {
-          "path": "Assets/International/V60-242/V60-KAYKIT-RESTAURANT-FOOD-INGREDIENT-LETTUCE/restaurantbits_texture.png",
-          "sha256": "1bfff8f880c5e5e1b793bc46fa1f91149b7f70766174a817b3d5962495c5e40f",
-          "bytes": 21070,
-          "git_blob": "9ecd59c7d79d45ee7de2e6b7a05a2c0039a04c79",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/9ecd59c7d79d45ee7de2e6b7a05a2c0039a04c79"
-        }
-      ],
-      "geometry": "b88e6c5ee8ebf52544283b9bf91e7d458d1b5cf5730c8c8a33cf6bc608786f69",
-      "remote_original_files_verified": 3,
-      "license": "CC0-1.0"
-    },
-    {
-      "id": "V60-KAYKIT-RESTAURANT-FOOD-INGREDIENT-ONION",
-      "path": "Assets/International/V60-242/V60-KAYKIT-RESTAURANT-FOOD-INGREDIENT-ONION/food_ingredient_onion.gltf",
-      "original_sha256": "b507c3964dfa8c4f6679c104d62ebd51a99c49296c6ccd823b5b7958d21df08f",
-      "files": [
-        {
-          "path": "Assets/International/V60-242/V60-KAYKIT-RESTAURANT-FOOD-INGREDIENT-ONION/food_ingredient_onion.gltf",
-          "sha256": "b507c3964dfa8c4f6679c104d62ebd51a99c49296c6ccd823b5b7958d21df08f",
-          "bytes": 3060,
-          "git_blob": "40de883b678c4c99560d0d3e0953c2756f331b7a",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/40de883b678c4c99560d0d3e0953c2756f331b7a"
-        },
-        {
-          "path": "Assets/International/V60-242/V60-KAYKIT-RESTAURANT-FOOD-INGREDIENT-ONION/food_ingredient_onion.bin",
-          "sha256": "d7146fca7faa3f78797c852fbbbc3bda8fe1d2e0274e20f2d12d639735aec9f0",
-          "bytes": 10336,
-          "git_blob": "6e79116773e6ebdfe60070cc0c6c5f874c030062",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/6e79116773e6ebdfe60070cc0c6c5f874c030062"
-        },
-        {
-          "path": "Assets/International/V60-242/V60-KAYKIT-RESTAURANT-FOOD-INGREDIENT-ONION/restaurantbits_texture.png",
-          "sha256": "1bfff8f880c5e5e1b793bc46fa1f91149b7f70766174a817b3d5962495c5e40f",
-          "bytes": 21070,
-          "git_blob": "9ecd59c7d79d45ee7de2e6b7a05a2c0039a04c79",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/9ecd59c7d79d45ee7de2e6b7a05a2c0039a04c79"
-        }
-      ],
-      "geometry": "46c2f6245bbe74b64c370f75750244ef5111a3940bf9fb8b821badf064bf20e6",
-      "remote_original_files_verified": 3,
-      "license": "CC0-1.0"
-    },
-    {
-      "id": "V60-KAYKIT-RESTAURANT-FOOD-INGREDIENT-POTATO",
-      "path": "Assets/International/V60-242/V60-KAYKIT-RESTAURANT-FOOD-INGREDIENT-POTATO/food_ingredient_potato.gltf",
-      "original_sha256": "978e456df24110a4ac9f7469bd24a9e65ecc5a312a0475e34cb2567ce19d8f40",
-      "files": [
-        {
-          "path": "Assets/International/V60-242/V60-KAYKIT-RESTAURANT-FOOD-INGREDIENT-POTATO/food_ingredient_potato.gltf",
-          "sha256": "978e456df24110a4ac9f7469bd24a9e65ecc5a312a0475e34cb2567ce19d8f40",
-          "bytes": 3064,
-          "git_blob": "fdec602cb70e7fb0c315af52ce254ddfaff27fab",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/fdec602cb70e7fb0c315af52ce254ddfaff27fab"
-        },
-        {
-          "path": "Assets/International/V60-242/V60-KAYKIT-RESTAURANT-FOOD-INGREDIENT-POTATO/food_ingredient_potato.bin",
-          "sha256": "905ad1d4c25e9b6a4b4eb20c994f485cd3a48f72cb1ce94a34fe37ccb49dc182",
-          "bytes": 3496,
-          "git_blob": "cd4a8c3052c43b036eea2c1f2d6ab97c1bc4bc9d",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/cd4a8c3052c43b036eea2c1f2d6ab97c1bc4bc9d"
-        },
-        {
-          "path": "Assets/International/V60-242/V60-KAYKIT-RESTAURANT-FOOD-INGREDIENT-POTATO/restaurantbits_texture.png",
-          "sha256": "1bfff8f880c5e5e1b793bc46fa1f91149b7f70766174a817b3d5962495c5e40f",
-          "bytes": 21070,
-          "git_blob": "9ecd59c7d79d45ee7de2e6b7a05a2c0039a04c79",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/9ecd59c7d79d45ee7de2e6b7a05a2c0039a04c79"
-        }
-      ],
-      "geometry": "a148cd42f76553e0a2bf680315f0e8ef09a0fcfc5d54f722d43765d17b680271",
-      "remote_original_files_verified": 3,
-      "license": "CC0-1.0"
-    },
-    {
-      "id": "V60-KAYKIT-RESTAURANT-FOOD-INGREDIENT-STEAK",
-      "path": "Assets/International/V60-242/V60-KAYKIT-RESTAURANT-FOOD-INGREDIENT-STEAK/food_ingredient_steak.gltf",
-      "original_sha256": "651a04027439cb47c814db3b943cc28f10f7093e74695214ba86441d212873f3",
-      "files": [
-        {
-          "path": "Assets/International/V60-242/V60-KAYKIT-RESTAURANT-FOOD-INGREDIENT-STEAK/food_ingredient_steak.gltf",
-          "sha256": "651a04027439cb47c814db3b943cc28f10f7093e74695214ba86441d212873f3",
-          "bytes": 3077,
-          "git_blob": "64e527e51d6d0d6131ca41ebf3bcd1a1bc22d66f",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/64e527e51d6d0d6131ca41ebf3bcd1a1bc22d66f"
-        },
-        {
-          "path": "Assets/International/V60-242/V60-KAYKIT-RESTAURANT-FOOD-INGREDIENT-STEAK/food_ingredient_steak.bin",
-          "sha256": "6196cd9e50e6c2db8fdf0472f0cf031245e898cc4fe98424cfad8b207cedb717",
-          "bytes": 13440,
-          "git_blob": "301d33e67259ef0e4ef0ab5d3a3faeac1eaee29f",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/301d33e67259ef0e4ef0ab5d3a3faeac1eaee29f"
-        },
-        {
-          "path": "Assets/International/V60-242/V60-KAYKIT-RESTAURANT-FOOD-INGREDIENT-STEAK/restaurantbits_texture.png",
-          "sha256": "1bfff8f880c5e5e1b793bc46fa1f91149b7f70766174a817b3d5962495c5e40f",
-          "bytes": 21070,
-          "git_blob": "9ecd59c7d79d45ee7de2e6b7a05a2c0039a04c79",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/9ecd59c7d79d45ee7de2e6b7a05a2c0039a04c79"
-        }
-      ],
-      "geometry": "ebb3eb3e9bf3d15a4e93caa6ab80f6a6c10c29e012b267d56c1842b2fc7e6c6e",
-      "remote_original_files_verified": 3,
-      "license": "CC0-1.0"
-    },
-    {
-      "id": "V60-KAYKIT-RESTAURANT-FOOD-INGREDIENT-TOMATO",
-      "path": "Assets/International/V60-242/V60-KAYKIT-RESTAURANT-FOOD-INGREDIENT-TOMATO/food_ingredient_tomato.gltf",
-      "original_sha256": "563c960cbc6a7a0580a75e24e964cab4426fdeda90f602912e57be2fe568c90d",
-      "files": [
-        {
-          "path": "Assets/International/V60-242/V60-KAYKIT-RESTAURANT-FOOD-INGREDIENT-TOMATO/food_ingredient_tomato.gltf",
-          "sha256": "563c960cbc6a7a0580a75e24e964cab4426fdeda90f602912e57be2fe568c90d",
-          "bytes": 3082,
-          "git_blob": "72d070682e18d279f845253cc3fc914d55d1c9a1",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/72d070682e18d279f845253cc3fc914d55d1c9a1"
-        },
-        {
-          "path": "Assets/International/V60-242/V60-KAYKIT-RESTAURANT-FOOD-INGREDIENT-TOMATO/food_ingredient_tomato.bin",
-          "sha256": "82a2319e73119c1dbb9e35eb357b205936bf6f185b9bbf1bf66b5025109925b2",
-          "bytes": 13304,
-          "git_blob": "c950d91529394f5878584ae6c7ade7ef63305656",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/c950d91529394f5878584ae6c7ade7ef63305656"
-        },
-        {
-          "path": "Assets/International/V60-242/V60-KAYKIT-RESTAURANT-FOOD-INGREDIENT-TOMATO/restaurantbits_texture.png",
-          "sha256": "1bfff8f880c5e5e1b793bc46fa1f91149b7f70766174a817b3d5962495c5e40f",
-          "bytes": 21070,
-          "git_blob": "9ecd59c7d79d45ee7de2e6b7a05a2c0039a04c79",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/9ecd59c7d79d45ee7de2e6b7a05a2c0039a04c79"
-        }
-      ],
-      "geometry": "ad73c8d24158e513461f620922eafb7e51afe7e083927b77255bd56c9ad74267",
-      "remote_original_files_verified": 3,
-      "license": "CC0-1.0"
-    },
-    {
-      "id": "V60-KAYKIT-RESTAURANT-FOOD-STEW",
-      "path": "Assets/International/V60-242/V60-KAYKIT-RESTAURANT-FOOD-STEW/food_stew.gltf",
-      "original_sha256": "753f6b30842589c744f959f5ddb90bf07fba4aba30c5d72dc0ba300549b5bff4",
-      "files": [
-        {
-          "path": "Assets/International/V60-242/V60-KAYKIT-RESTAURANT-FOOD-STEW/food_stew.gltf",
-          "sha256": "753f6b30842589c744f959f5ddb90bf07fba4aba30c5d72dc0ba300549b5bff4",
-          "bytes": 3056,
-          "git_blob": "1b52a2205c8d025aae153698050160a7a82366a7",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/1b52a2205c8d025aae153698050160a7a82366a7"
-        },
-        {
-          "path": "Assets/International/V60-242/V60-KAYKIT-RESTAURANT-FOOD-STEW/food_stew.bin",
-          "sha256": "74cd8cfe414a46bc5308e93e37bb810694f752e9924ec2abcbb165874cb396eb",
-          "bytes": 22944,
-          "git_blob": "da5ae8baeb5681c724659f92285cd07eb20f4b49",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/da5ae8baeb5681c724659f92285cd07eb20f4b49"
-        },
-        {
-          "path": "Assets/International/V60-242/V60-KAYKIT-RESTAURANT-FOOD-STEW/restaurantbits_texture.png",
-          "sha256": "1bfff8f880c5e5e1b793bc46fa1f91149b7f70766174a817b3d5962495c5e40f",
-          "bytes": 21070,
-          "git_blob": "9ecd59c7d79d45ee7de2e6b7a05a2c0039a04c79",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/9ecd59c7d79d45ee7de2e6b7a05a2c0039a04c79"
-        }
-      ],
-      "geometry": "80b955eeaceacbe30f9206ed1ff568a9836266abcdcff5a4e4fee75f30ccf663",
-      "remote_original_files_verified": 3,
-      "license": "CC0-1.0"
-    },
-    {
-      "id": "V60-KAYKIT-RESTAURANT-FRIDGE-A",
-      "path": "Assets/International/V60-242/V60-KAYKIT-RESTAURANT-FRIDGE-A/fridge_A.gltf",
-      "original_sha256": "a1835597180f9636dd23669900c1f07fd38813fc5a50685e1d4a7ac1b988ae62",
-      "files": [
-        {
-          "path": "Assets/International/V60-242/V60-KAYKIT-RESTAURANT-FRIDGE-A/fridge_A.gltf",
-          "sha256": "a1835597180f9636dd23669900c1f07fd38813fc5a50685e1d4a7ac1b988ae62",
-          "bytes": 7062,
-          "git_blob": "5e676411bb9b6fa68ec26256a4b19656d01150ed",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/5e676411bb9b6fa68ec26256a4b19656d01150ed"
-        },
-        {
-          "path": "Assets/International/V60-242/V60-KAYKIT-RESTAURANT-FRIDGE-A/fridge_A.bin",
-          "sha256": "58448d94b0c4799586344b2802fdb2c83dbdd80a350778621b0da096c7c77459",
-          "bytes": 26980,
-          "git_blob": "b40a61bee9f4b5ffe4284db90c579e6ada236058",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/b40a61bee9f4b5ffe4284db90c579e6ada236058"
-        },
-        {
-          "path": "Assets/International/V60-242/V60-KAYKIT-RESTAURANT-FRIDGE-A/restaurantbits_texture.png",
-          "sha256": "1bfff8f880c5e5e1b793bc46fa1f91149b7f70766174a817b3d5962495c5e40f",
-          "bytes": 21070,
-          "git_blob": "9ecd59c7d79d45ee7de2e6b7a05a2c0039a04c79",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/9ecd59c7d79d45ee7de2e6b7a05a2c0039a04c79"
-        }
-      ],
-      "geometry": "b084278fc73ae76ac4f87b1055a4fe71fd047d336d2f78bfd9239e80e7b854cb",
-      "remote_original_files_verified": 3,
-      "license": "CC0-1.0"
-    },
-    {
-      "id": "V60-KAYKIT-RESTAURANT-FRIDGE-B",
-      "path": "Assets/International/V60-242/V60-KAYKIT-RESTAURANT-FRIDGE-B/fridge_B.gltf",
-      "original_sha256": "44944244748e6cba62aaee738c35a6cfea65bfbff00f0c5930550481bd8172f0",
-      "files": [
-        {
-          "path": "Assets/International/V60-242/V60-KAYKIT-RESTAURANT-FRIDGE-B/fridge_B.gltf",
-          "sha256": "44944244748e6cba62aaee738c35a6cfea65bfbff00f0c5930550481bd8172f0",
-          "bytes": 5016,
-          "git_blob": "68458ba2612b7a76923736e8b94e65c92b4ccf9c",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/68458ba2612b7a76923736e8b94e65c92b4ccf9c"
-        },
-        {
-          "path": "Assets/International/V60-242/V60-KAYKIT-RESTAURANT-FRIDGE-B/fridge_B.bin",
-          "sha256": "b0ddf72a0e50233999a36f8eccc64609fe21d4d12b09371818540d5268e90925",
-          "bytes": 19324,
-          "git_blob": "ade010ac8167787b300a315d96fa0352cf016df6",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/ade010ac8167787b300a315d96fa0352cf016df6"
-        },
-        {
-          "path": "Assets/International/V60-242/V60-KAYKIT-RESTAURANT-FRIDGE-B/restaurantbits_texture.png",
-          "sha256": "1bfff8f880c5e5e1b793bc46fa1f91149b7f70766174a817b3d5962495c5e40f",
-          "bytes": 21070,
-          "git_blob": "9ecd59c7d79d45ee7de2e6b7a05a2c0039a04c79",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/9ecd59c7d79d45ee7de2e6b7a05a2c0039a04c79"
-        }
-      ],
-      "geometry": "a8594e985fada2cd3c93ce458dce4e2875a22e870c21761dbf5528b2ac0929d6",
-      "remote_original_files_verified": 3,
-      "license": "CC0-1.0"
-    },
-    {
-      "id": "V60-KAYKIT-RESTAURANT-JAR-A-LARGE",
-      "path": "Assets/International/V60-242/V60-KAYKIT-RESTAURANT-JAR-A-LARGE/jar_A_large.gltf",
-      "original_sha256": "593f586c816ff1cf542a4e249da8f27c39ebc22511a75dacc692a0f4092cb60b",
-      "files": [
-        {
-          "path": "Assets/International/V60-242/V60-KAYKIT-RESTAURANT-JAR-A-LARGE/jar_A_large.gltf",
-          "sha256": "593f586c816ff1cf542a4e249da8f27c39ebc22511a75dacc692a0f4092cb60b",
-          "bytes": 3027,
-          "git_blob": "7c1637b91ee57b7389195a1bf44a42428289e546",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/7c1637b91ee57b7389195a1bf44a42428289e546"
-        },
-        {
-          "path": "Assets/International/V60-242/V60-KAYKIT-RESTAURANT-JAR-A-LARGE/jar_A_large.bin",
-          "sha256": "d8c85da629a0a80823720e64bc2885fd8b85783db569a333185f1e5c1534050f",
-          "bytes": 6448,
-          "git_blob": "21b90326bbe05825a07717d67d99ac08669b7248",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/21b90326bbe05825a07717d67d99ac08669b7248"
-        },
-        {
-          "path": "Assets/International/V60-242/V60-KAYKIT-RESTAURANT-JAR-A-LARGE/restaurantbits_texture.png",
-          "sha256": "1bfff8f880c5e5e1b793bc46fa1f91149b7f70766174a817b3d5962495c5e40f",
-          "bytes": 21070,
-          "git_blob": "9ecd59c7d79d45ee7de2e6b7a05a2c0039a04c79",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/9ecd59c7d79d45ee7de2e6b7a05a2c0039a04c79"
-        }
-      ],
-      "geometry": "88e694efd5dae507021acbf753f7b477ad2d41998510228ae59bc0fe9b05dc34",
-      "remote_original_files_verified": 3,
-      "license": "CC0-1.0"
-    },
-    {
-      "id": "V60-KAYKIT-RESTAURANT-KETCHUP",
-      "path": "Assets/International/V60-242/V60-KAYKIT-RESTAURANT-KETCHUP/ketchup.gltf",
-      "original_sha256": "85418b12838767b9368a328c34008324c7cea7ca1a2aac2a6acf98185cf49462",
-      "files": [
-        {
-          "path": "Assets/International/V60-242/V60-KAYKIT-RESTAURANT-KETCHUP/ketchup.gltf",
-          "sha256": "85418b12838767b9368a328c34008324c7cea7ca1a2aac2a6acf98185cf49462",
-          "bytes": 3030,
-          "git_blob": "e6706cdb1cce2848927cb4b87035008d1b41fca1",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/e6706cdb1cce2848927cb4b87035008d1b41fca1"
-        },
-        {
-          "path": "Assets/International/V60-242/V60-KAYKIT-RESTAURANT-KETCHUP/ketchup.bin",
-          "sha256": "d6c747356caaf2dea8058a8568463499d5130c82505f3cecea5e119a3a972bd5",
-          "bytes": 6448,
-          "git_blob": "b44fddf585377580824a311c196b32e9f34f19a0",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/b44fddf585377580824a311c196b32e9f34f19a0"
-        },
-        {
-          "path": "Assets/International/V60-242/V60-KAYKIT-RESTAURANT-KETCHUP/restaurantbits_texture.png",
-          "sha256": "1bfff8f880c5e5e1b793bc46fa1f91149b7f70766174a817b3d5962495c5e40f",
-          "bytes": 21070,
-          "git_blob": "9ecd59c7d79d45ee7de2e6b7a05a2c0039a04c79",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/9ecd59c7d79d45ee7de2e6b7a05a2c0039a04c79"
-        }
-      ],
-      "geometry": "21912d5395c02a0f3168fccc38a2b8e1c30f5db99a5a5f9772f62f488cacc015",
-      "remote_original_files_verified": 3,
-      "license": "CC0-1.0"
-    },
-    {
-      "id": "V60-KAYKIT-RESTAURANT-KITCHENCABINET",
-      "path": "Assets/International/V60-242/V60-KAYKIT-RESTAURANT-KITCHENCABINET/kitchencabinet.gltf",
-      "original_sha256": "73969db052be1f37717012874f43c2dace7e011bf9b59179d8e0d3a40f5c24c1",
-      "files": [
-        {
-          "path": "Assets/International/V60-242/V60-KAYKIT-RESTAURANT-KITCHENCABINET/kitchencabinet.gltf",
-          "sha256": "73969db052be1f37717012874f43c2dace7e011bf9b59179d8e0d3a40f5c24c1",
-          "bytes": 2965,
-          "git_blob": "d10882ebf1c486e25c5e31e26daeb533acaafa74",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/d10882ebf1c486e25c5e31e26daeb533acaafa74"
-        },
-        {
-          "path": "Assets/International/V60-242/V60-KAYKIT-RESTAURANT-KITCHENCABINET/kitchencabinet.bin",
-          "sha256": "a25d0ba886e4bf558ea4afc636f1b62cbd0e45ee4c6a7cc3e488022f98dfc136",
-          "bytes": 7400,
-          "git_blob": "8156b886356b7bdf847482c5e3294337b8e18274",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/8156b886356b7bdf847482c5e3294337b8e18274"
-        },
-        {
-          "path": "Assets/International/V60-242/V60-KAYKIT-RESTAURANT-KITCHENCABINET/restaurantbits_texture.png",
-          "sha256": "1bfff8f880c5e5e1b793bc46fa1f91149b7f70766174a817b3d5962495c5e40f",
-          "bytes": 21070,
-          "git_blob": "9ecd59c7d79d45ee7de2e6b7a05a2c0039a04c79",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/9ecd59c7d79d45ee7de2e6b7a05a2c0039a04c79"
-        }
-      ],
-      "geometry": "5fd84e4cc001815949c65049d9ba485d06f95c4a6d123ed6de33b53dfb303b4c",
-      "remote_original_files_verified": 3,
-      "license": "CC0-1.0"
-    },
-    {
-      "id": "V60-KAYKIT-RESTAURANT-KITCHENCOUNTER-SINK",
-      "path": "Assets/International/V60-242/V60-KAYKIT-RESTAURANT-KITCHENCOUNTER-SINK/kitchencounter_sink.gltf",
-      "original_sha256": "41e576c8211cd3e6a33d8622e195b583795b47c671f13bf636e344f037d0f56c",
-      "files": [
-        {
-          "path": "Assets/International/V60-242/V60-KAYKIT-RESTAURANT-KITCHENCOUNTER-SINK/kitchencounter_sink.gltf",
-          "sha256": "41e576c8211cd3e6a33d8622e195b583795b47c671f13bf636e344f037d0f56c",
-          "bytes": 3000,
-          "git_blob": "e619e90da82a6a9fc721abea51f4610570b345a5",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/e619e90da82a6a9fc721abea51f4610570b345a5"
-        },
-        {
-          "path": "Assets/International/V60-242/V60-KAYKIT-RESTAURANT-KITCHENCOUNTER-SINK/kitchencounter_sink.bin",
-          "sha256": "a0d0ca0667dedccea5af25a4b69c272a4dfdff2b45dc99f3bfe95f512072630f",
-          "bytes": 29228,
-          "git_blob": "37a5c0b41709796f5bedf27e9a39f2484d12faa3",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/37a5c0b41709796f5bedf27e9a39f2484d12faa3"
-        },
-        {
-          "path": "Assets/International/V60-242/V60-KAYKIT-RESTAURANT-KITCHENCOUNTER-SINK/restaurantbits_texture.png",
-          "sha256": "1bfff8f880c5e5e1b793bc46fa1f91149b7f70766174a817b3d5962495c5e40f",
-          "bytes": 21070,
-          "git_blob": "9ecd59c7d79d45ee7de2e6b7a05a2c0039a04c79",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/9ecd59c7d79d45ee7de2e6b7a05a2c0039a04c79"
-        }
-      ],
-      "geometry": "e203765b0302f931732cf30d841e66d51eb99f5bfdc6571e8b82d75155a1c8c9",
-      "remote_original_files_verified": 3,
-      "license": "CC0-1.0"
-    },
-    {
-      "id": "V60-KAYKIT-RESTAURANT-KITCHENCOUNTER-STRAIGHT-A",
-      "path": "Assets/International/V60-242/V60-KAYKIT-RESTAURANT-KITCHENCOUNTER-STRAIGHT-A/kitchencounter_straight_A.gltf",
-      "original_sha256": "500afffa4c87a579a046b67f10c8b2b7907a3dd0983544643c581b95153d6008",
-      "files": [
-        {
-          "path": "Assets/International/V60-242/V60-KAYKIT-RESTAURANT-KITCHENCOUNTER-STRAIGHT-A/kitchencounter_straight_A.gltf",
-          "sha256": "500afffa4c87a579a046b67f10c8b2b7907a3dd0983544643c581b95153d6008",
-          "bytes": 2989,
-          "git_blob": "7b02414b744e65cac48ddd3f5f52af6a598d2ccb",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/7b02414b744e65cac48ddd3f5f52af6a598d2ccb"
-        },
-        {
-          "path": "Assets/International/V60-242/V60-KAYKIT-RESTAURANT-KITCHENCOUNTER-STRAIGHT-A/kitchencounter_straight_A.bin",
-          "sha256": "78e3e82538faf0f03d0799b7980f006f1fe7a45ab7c64ae401d66dee576ebb19",
-          "bytes": 8400,
-          "git_blob": "6393decfb278c7d8afa41fa1a05c74bec6574707",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/6393decfb278c7d8afa41fa1a05c74bec6574707"
-        },
-        {
-          "path": "Assets/International/V60-242/V60-KAYKIT-RESTAURANT-KITCHENCOUNTER-STRAIGHT-A/restaurantbits_texture.png",
-          "sha256": "1bfff8f880c5e5e1b793bc46fa1f91149b7f70766174a817b3d5962495c5e40f",
-          "bytes": 21070,
-          "git_blob": "9ecd59c7d79d45ee7de2e6b7a05a2c0039a04c79",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/9ecd59c7d79d45ee7de2e6b7a05a2c0039a04c79"
-        }
-      ],
-      "geometry": "3c8ea26d694cbce4c5440f4cdcbe1222f9f6a1d858ac974db4370a4a7297831d",
-      "remote_original_files_verified": 3,
-      "license": "CC0-1.0"
-    },
-    {
-      "id": "V60-KAYKIT-RESTAURANT-KITCHENTABLE-A",
-      "path": "Assets/International/V60-242/V60-KAYKIT-RESTAURANT-KITCHENTABLE-A/kitchentable_A.gltf",
-      "original_sha256": "cbd7b5f1d3c093307840ecdc72b62ff1eb6d966bbda2ca49a16786ae83d79734",
-      "files": [
-        {
-          "path": "Assets/International/V60-242/V60-KAYKIT-RESTAURANT-KITCHENTABLE-A/kitchentable_A.gltf",
-          "sha256": "cbd7b5f1d3c093307840ecdc72b62ff1eb6d966bbda2ca49a16786ae83d79734",
-          "bytes": 2974,
-          "git_blob": "2f86d87fcb03a29ad361712f688b554fa5c13924",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/2f86d87fcb03a29ad361712f688b554fa5c13924"
-        },
-        {
-          "path": "Assets/International/V60-242/V60-KAYKIT-RESTAURANT-KITCHENTABLE-A/kitchentable_A.bin",
-          "sha256": "fc3669ecd8395b01661f2f44b68a07acc960f6026ef46b033d31acfd7782f162",
-          "bytes": 11752,
-          "git_blob": "6dd1ece0db0565ca042ba3d4113f3b832e5b3d76",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/6dd1ece0db0565ca042ba3d4113f3b832e5b3d76"
-        },
-        {
-          "path": "Assets/International/V60-242/V60-KAYKIT-RESTAURANT-KITCHENTABLE-A/restaurantbits_texture.png",
-          "sha256": "1bfff8f880c5e5e1b793bc46fa1f91149b7f70766174a817b3d5962495c5e40f",
-          "bytes": 21070,
-          "git_blob": "9ecd59c7d79d45ee7de2e6b7a05a2c0039a04c79",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/9ecd59c7d79d45ee7de2e6b7a05a2c0039a04c79"
-        }
-      ],
-      "geometry": "6ab6c9f63fa77216e05dbde5aae6c6d09166302f9d69906344a5fa23cba31ad4",
-      "remote_original_files_verified": 3,
-      "license": "CC0-1.0"
-    },
-    {
-      "id": "V60-KAYKIT-RESTAURANT-KITCHENTABLE-SINK",
-      "path": "Assets/International/V60-242/V60-KAYKIT-RESTAURANT-KITCHENTABLE-SINK/kitchentable_sink.gltf",
-      "original_sha256": "647338eeda6099e6f6203a7a5b33c8b6e707d8485516ac5c7f43560680135d0a",
-      "files": [
-        {
-          "path": "Assets/International/V60-242/V60-KAYKIT-RESTAURANT-KITCHENTABLE-SINK/kitchentable_sink.gltf",
-          "sha256": "647338eeda6099e6f6203a7a5b33c8b6e707d8485516ac5c7f43560680135d0a",
-          "bytes": 3002,
-          "git_blob": "9ead0fb8ac455d21ea92d6882db8fe754274525c",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/9ead0fb8ac455d21ea92d6882db8fe754274525c"
-        },
-        {
-          "path": "Assets/International/V60-242/V60-KAYKIT-RESTAURANT-KITCHENTABLE-SINK/kitchentable_sink.bin",
-          "sha256": "c4a8f52959322cfb0980bee9dbd5a078157b9b9246abefe01e34691ebfdb2d3b",
-          "bytes": 32580,
-          "git_blob": "048d8a0e4de162042fec071754b75049c7cda0a0",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/048d8a0e4de162042fec071754b75049c7cda0a0"
-        },
-        {
-          "path": "Assets/International/V60-242/V60-KAYKIT-RESTAURANT-KITCHENTABLE-SINK/restaurantbits_texture.png",
-          "sha256": "1bfff8f880c5e5e1b793bc46fa1f91149b7f70766174a817b3d5962495c5e40f",
-          "bytes": 21070,
-          "git_blob": "9ecd59c7d79d45ee7de2e6b7a05a2c0039a04c79",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/9ecd59c7d79d45ee7de2e6b7a05a2c0039a04c79"
-        }
-      ],
-      "geometry": "b7a75a63cfd3183b8fa644c66195ffb8d66056d3dbbdec749e2547767f9217c3",
-      "remote_original_files_verified": 3,
-      "license": "CC0-1.0"
-    },
-    {
-      "id": "V60-KAYKIT-RESTAURANT-KNIFE",
-      "path": "Assets/International/V60-242/V60-KAYKIT-RESTAURANT-KNIFE/knife.gltf",
-      "original_sha256": "5e2b8210e96da58603f7a03460243d3eafe5123942a0a3feaf9730092bc43022",
-      "files": [
-        {
-          "path": "Assets/International/V60-242/V60-KAYKIT-RESTAURANT-KNIFE/knife.gltf",
-          "sha256": "5e2b8210e96da58603f7a03460243d3eafe5123942a0a3feaf9730092bc43022",
-          "bytes": 3039,
-          "git_blob": "c05d0f39e5068eed52b37daa96028ff19dc30258",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/c05d0f39e5068eed52b37daa96028ff19dc30258"
-        },
-        {
-          "path": "Assets/International/V60-242/V60-KAYKIT-RESTAURANT-KNIFE/knife.bin",
-          "sha256": "6aedd2b31bb2162725ce1a58e3e7ee4d909fc9bebeeb28dc2447243e5f8bbc20",
-          "bytes": 4560,
-          "git_blob": "429bb183c265b1a86bfb2929fff9b81daf8d0d5d",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/429bb183c265b1a86bfb2929fff9b81daf8d0d5d"
-        },
-        {
-          "path": "Assets/International/V60-242/V60-KAYKIT-RESTAURANT-KNIFE/restaurantbits_texture.png",
-          "sha256": "1bfff8f880c5e5e1b793bc46fa1f91149b7f70766174a817b3d5962495c5e40f",
-          "bytes": 21070,
-          "git_blob": "9ecd59c7d79d45ee7de2e6b7a05a2c0039a04c79",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/9ecd59c7d79d45ee7de2e6b7a05a2c0039a04c79"
-        }
-      ],
-      "geometry": "4c60b7c0ec31db7a8c7718f4bf8e64468045d4ede045a9e46ec111ac27b19881",
-      "remote_original_files_verified": 3,
-      "license": "CC0-1.0"
-    },
-    {
-      "id": "V60-KAYKIT-RESTAURANT-LID-A",
-      "path": "Assets/International/V60-242/V60-KAYKIT-RESTAURANT-LID-A/lid_A.gltf",
-      "original_sha256": "a862c0220ccfbf1faafca3fd0aec848c3e4b036da9c5c039a8d08c1db0372f20",
-      "files": [
-        {
-          "path": "Assets/International/V60-242/V60-KAYKIT-RESTAURANT-LID-A/lid_A.gltf",
-          "sha256": "a862c0220ccfbf1faafca3fd0aec848c3e4b036da9c5c039a8d08c1db0372f20",
-          "bytes": 2984,
-          "git_blob": "e380f6d6dad5649c9d975d5b3d4fc1d483d0518b",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/e380f6d6dad5649c9d975d5b3d4fc1d483d0518b"
-        },
-        {
-          "path": "Assets/International/V60-242/V60-KAYKIT-RESTAURANT-LID-A/lid_A.bin",
-          "sha256": "7b938218aabfd0f42780a7ef55745ad392908511c6f9501089c58b338afe8d07",
-          "bytes": 7184,
-          "git_blob": "6c877b21a0d3b5cef27b0abd3a670bf671e5d446",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/6c877b21a0d3b5cef27b0abd3a670bf671e5d446"
-        },
-        {
-          "path": "Assets/International/V60-242/V60-KAYKIT-RESTAURANT-LID-A/restaurantbits_texture.png",
-          "sha256": "1bfff8f880c5e5e1b793bc46fa1f91149b7f70766174a817b3d5962495c5e40f",
-          "bytes": 21070,
-          "git_blob": "9ecd59c7d79d45ee7de2e6b7a05a2c0039a04c79",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/9ecd59c7d79d45ee7de2e6b7a05a2c0039a04c79"
-        }
-      ],
-      "geometry": "dd230ea8d5c69586fabab0ea955160620a33a596718de8649a44225965e3957a",
-      "remote_original_files_verified": 3,
-      "license": "CC0-1.0"
-    },
-    {
-      "id": "V60-KAYKIT-RESTAURANT-MENU",
-      "path": "Assets/International/V60-242/V60-KAYKIT-RESTAURANT-MENU/menu.gltf",
-      "original_sha256": "8f71400aa63c18c893dc85144e5ea5fa4f152525510548d68e0f6f5f5d3966fb",
-      "files": [
-        {
-          "path": "Assets/International/V60-242/V60-KAYKIT-RESTAURANT-MENU/menu.gltf",
-          "sha256": "8f71400aa63c18c893dc85144e5ea5fa4f152525510548d68e0f6f5f5d3966fb",
-          "bytes": 2990,
-          "git_blob": "62163d92add320d45e37caab03b66f93ac663904",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/62163d92add320d45e37caab03b66f93ac663904"
-        },
-        {
-          "path": "Assets/International/V60-242/V60-KAYKIT-RESTAURANT-MENU/menu.bin",
-          "sha256": "56bee60b3e949e829f4801d9c01dae2706d9a3f36d326b336881c9ec21cc5650",
-          "bytes": 5448,
-          "git_blob": "89de0eff56716f4c67cc73b5bff35696f2f477ce",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/89de0eff56716f4c67cc73b5bff35696f2f477ce"
-        },
-        {
-          "path": "Assets/International/V60-242/V60-KAYKIT-RESTAURANT-MENU/restaurantbits_texture.png",
-          "sha256": "1bfff8f880c5e5e1b793bc46fa1f91149b7f70766174a817b3d5962495c5e40f",
-          "bytes": 21070,
-          "git_blob": "9ecd59c7d79d45ee7de2e6b7a05a2c0039a04c79",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/9ecd59c7d79d45ee7de2e6b7a05a2c0039a04c79"
-        }
-      ],
-      "geometry": "840035bf0d7f7e2867d0c5030309e99ad310fa994bed45d2b87f7b65da140df7",
-      "remote_original_files_verified": 3,
-      "license": "CC0-1.0"
-    },
-    {
-      "id": "V60-KAYKIT-RESTAURANT-OVEN",
-      "path": "Assets/International/V60-242/V60-KAYKIT-RESTAURANT-OVEN/oven.gltf",
-      "original_sha256": "bec7709fbf8d2e92269ce5efc4f564769216966720eee35febadcf6f0f42a35a",
-      "files": [
-        {
-          "path": "Assets/International/V60-242/V60-KAYKIT-RESTAURANT-OVEN/oven.gltf",
-          "sha256": "bec7709fbf8d2e92269ce5efc4f564769216966720eee35febadcf6f0f42a35a",
-          "bytes": 5058,
-          "git_blob": "e79766fcfe5f21f18718d6b3acba811588f8722a",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/e79766fcfe5f21f18718d6b3acba811588f8722a"
-        },
-        {
-          "path": "Assets/International/V60-242/V60-KAYKIT-RESTAURANT-OVEN/oven.bin",
-          "sha256": "974435f9fe0148975c972baef5ca8cc928858baff4ebe71e362cf171ebd1d9fe",
-          "bytes": 34580,
-          "git_blob": "7edf59225d798e85c2a817554d93bb06c05e7862",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/7edf59225d798e85c2a817554d93bb06c05e7862"
-        },
-        {
-          "path": "Assets/International/V60-242/V60-KAYKIT-RESTAURANT-OVEN/restaurantbits_texture.png",
-          "sha256": "1bfff8f880c5e5e1b793bc46fa1f91149b7f70766174a817b3d5962495c5e40f",
-          "bytes": 21070,
-          "git_blob": "9ecd59c7d79d45ee7de2e6b7a05a2c0039a04c79",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/9ecd59c7d79d45ee7de2e6b7a05a2c0039a04c79"
-        }
-      ],
-      "geometry": "85d2f5da2a73973b7f216991f050dce84263cb328e3a916976ec97e3fb9bdac7",
-      "remote_original_files_verified": 3,
-      "license": "CC0-1.0"
-    },
-    {
-      "id": "V60-KAYKIT-RESTAURANT-PAN-A",
-      "path": "Assets/International/V60-242/V60-KAYKIT-RESTAURANT-PAN-A/pan_A.gltf",
-      "original_sha256": "565176e530c59893cb2080c6d18becd4c963e55edb1748c80cdab942d82e4da1",
-      "files": [
-        {
-          "path": "Assets/International/V60-242/V60-KAYKIT-RESTAURANT-PAN-A/pan_A.gltf",
-          "sha256": "565176e530c59893cb2080c6d18becd4c963e55edb1748c80cdab942d82e4da1",
-          "bytes": 2947,
-          "git_blob": "850ac665a82b8042e017e38d8c592ded6c7153f1",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/850ac665a82b8042e017e38d8c592ded6c7153f1"
-        },
-        {
-          "path": "Assets/International/V60-242/V60-KAYKIT-RESTAURANT-PAN-A/pan_A.bin",
-          "sha256": "b37ea391f9aeaf17a73dc951c7401460edd33fcfbeef0e9f6c07a7abb666e186",
-          "bytes": 11108,
-          "git_blob": "abde7105934ceef908c33838fa9ddf45e97d7eef",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/abde7105934ceef908c33838fa9ddf45e97d7eef"
-        },
-        {
-          "path": "Assets/International/V60-242/V60-KAYKIT-RESTAURANT-PAN-A/restaurantbits_texture.png",
-          "sha256": "1bfff8f880c5e5e1b793bc46fa1f91149b7f70766174a817b3d5962495c5e40f",
-          "bytes": 21070,
-          "git_blob": "9ecd59c7d79d45ee7de2e6b7a05a2c0039a04c79",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/9ecd59c7d79d45ee7de2e6b7a05a2c0039a04c79"
-        }
-      ],
-      "geometry": "48455bcf19bb7ee4a78d978d3f6ddbefd2832383609586aa6b80ef1e0b62d693",
-      "remote_original_files_verified": 3,
-      "license": "CC0-1.0"
-    },
-    {
-      "id": "V60-KAYKIT-RESTAURANT-PAPERTOWEL",
-      "path": "Assets/International/V60-242/V60-KAYKIT-RESTAURANT-PAPERTOWEL/papertowel.gltf",
-      "original_sha256": "9338e202654e1100c14f72ae2726a502231f5729ce3be72932f56aaaae1fa7ce",
-      "files": [
-        {
-          "path": "Assets/International/V60-242/V60-KAYKIT-RESTAURANT-PAPERTOWEL/papertowel.gltf",
-          "sha256": "9338e202654e1100c14f72ae2726a502231f5729ce3be72932f56aaaae1fa7ce",
-          "bytes": 2995,
-          "git_blob": "d0a50e3b2cd47973a60bdf2ee99039a3b0d0befb",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/d0a50e3b2cd47973a60bdf2ee99039a3b0d0befb"
-        },
-        {
-          "path": "Assets/International/V60-242/V60-KAYKIT-RESTAURANT-PAPERTOWEL/papertowel.bin",
-          "sha256": "0f2f650d63f20b75a594c359a43419b539ca654ea9e1663b167dc8eb629f8510",
-          "bytes": 8536,
-          "git_blob": "536f743af73235b77049b60a782b5c17328a5f65",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/536f743af73235b77049b60a782b5c17328a5f65"
-        },
-        {
-          "path": "Assets/International/V60-242/V60-KAYKIT-RESTAURANT-PAPERTOWEL/restaurantbits_texture.png",
-          "sha256": "1bfff8f880c5e5e1b793bc46fa1f91149b7f70766174a817b3d5962495c5e40f",
-          "bytes": 21070,
-          "git_blob": "9ecd59c7d79d45ee7de2e6b7a05a2c0039a04c79",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/9ecd59c7d79d45ee7de2e6b7a05a2c0039a04c79"
-        }
-      ],
-      "geometry": "c4586babd9fba205032e836fb0641f573236aaf418a8ed12bb8bba62dd3dc2af",
-      "remote_original_files_verified": 3,
-      "license": "CC0-1.0"
-    },
-    {
-      "id": "V60-KAYKIT-RESTAURANT-POT-A",
-      "path": "Assets/International/V60-242/V60-KAYKIT-RESTAURANT-POT-A/pot_A.gltf",
-      "original_sha256": "3dc03eff7a73860aa61f41d49d118811c75ca74113ce49f27446a8f99040df1c",
-      "files": [
-        {
-          "path": "Assets/International/V60-242/V60-KAYKIT-RESTAURANT-POT-A/pot_A.gltf",
-          "sha256": "3dc03eff7a73860aa61f41d49d118811c75ca74113ce49f27446a8f99040df1c",
-          "bytes": 2977,
-          "git_blob": "451036770af657b65ff63e88715d12cca1936300",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/451036770af657b65ff63e88715d12cca1936300"
-        },
-        {
-          "path": "Assets/International/V60-242/V60-KAYKIT-RESTAURANT-POT-A/pot_A.bin",
-          "sha256": "1a60075faf796fae6897bb4c97e09d326bb755a6d16369658994332cc582404d",
-          "bytes": 13016,
-          "git_blob": "cbd44eb65309f81e71551d6bbc2f9c0b2ffc301c",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/cbd44eb65309f81e71551d6bbc2f9c0b2ffc301c"
-        },
-        {
-          "path": "Assets/International/V60-242/V60-KAYKIT-RESTAURANT-POT-A/restaurantbits_texture.png",
-          "sha256": "1bfff8f880c5e5e1b793bc46fa1f91149b7f70766174a817b3d5962495c5e40f",
-          "bytes": 21070,
-          "git_blob": "9ecd59c7d79d45ee7de2e6b7a05a2c0039a04c79",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/9ecd59c7d79d45ee7de2e6b7a05a2c0039a04c79"
-        }
-      ],
-      "geometry": "18b590d40176f737fed63c5081d620dc807b3273406c3b93eb41e37495deac18",
-      "remote_original_files_verified": 3,
-      "license": "CC0-1.0"
-    },
-    {
-      "id": "V60-KAYKIT-RESTAURANT-SHELF-PAPERTOWEL",
-      "path": "Assets/International/V60-242/V60-KAYKIT-RESTAURANT-SHELF-PAPERTOWEL/shelf_papertowel.gltf",
-      "original_sha256": "1a957220b5da4267672432fbf2d65403e8d6265fc41a83a74f127b69d4808f1d",
-      "files": [
-        {
-          "path": "Assets/International/V60-242/V60-KAYKIT-RESTAURANT-SHELF-PAPERTOWEL/shelf_papertowel.gltf",
-          "sha256": "1a957220b5da4267672432fbf2d65403e8d6265fc41a83a74f127b69d4808f1d",
-          "bytes": 3009,
-          "git_blob": "6ac0c075a21c5d95ad399e50514d87db370f496f",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/6ac0c075a21c5d95ad399e50514d87db370f496f"
-        },
-        {
-          "path": "Assets/International/V60-242/V60-KAYKIT-RESTAURANT-SHELF-PAPERTOWEL/shelf_papertowel.bin",
-          "sha256": "54d5759c0bb43dd2a35d48c177fd1889161752d1344d6a3dd32919470abe2927",
-          "bytes": 14184,
-          "git_blob": "32caa5a31059eed055dc33217fed1fe412ebb39c",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/32caa5a31059eed055dc33217fed1fe412ebb39c"
-        },
-        {
-          "path": "Assets/International/V60-242/V60-KAYKIT-RESTAURANT-SHELF-PAPERTOWEL/restaurantbits_texture.png",
-          "sha256": "1bfff8f880c5e5e1b793bc46fa1f91149b7f70766174a817b3d5962495c5e40f",
-          "bytes": 21070,
-          "git_blob": "9ecd59c7d79d45ee7de2e6b7a05a2c0039a04c79",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/9ecd59c7d79d45ee7de2e6b7a05a2c0039a04c79"
-        }
-      ],
-      "geometry": "5aef861eb1fd0b1715ecca927286231397e5809212bc12b7f1e107a748c620a1",
-      "remote_original_files_verified": 3,
-      "license": "CC0-1.0"
-    },
-    {
-      "id": "V60-KAYKIT-RESTAURANT-STOVE-MULTI",
-      "path": "Assets/International/V60-242/V60-KAYKIT-RESTAURANT-STOVE-MULTI/stove_multi.gltf",
-      "original_sha256": "5b197d1dc28b2c4d0e4bf70446451d63e079da9d768835ad6897f41c711c18f9",
-      "files": [
-        {
-          "path": "Assets/International/V60-242/V60-KAYKIT-RESTAURANT-STOVE-MULTI/stove_multi.gltf",
-          "sha256": "5b197d1dc28b2c4d0e4bf70446451d63e079da9d768835ad6897f41c711c18f9",
-          "bytes": 3006,
-          "git_blob": "099e8abecd8f1cbb3a28cb1d8a584345b083e3e6",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/099e8abecd8f1cbb3a28cb1d8a584345b083e3e6"
-        },
-        {
-          "path": "Assets/International/V60-242/V60-KAYKIT-RESTAURANT-STOVE-MULTI/stove_multi.bin",
-          "sha256": "d1f2211797b53f491a4e3020602f9761c6207fc30b681fdf464c7e0e89b58893",
-          "bytes": 54696,
-          "git_blob": "e800bd0681548bfffcee2409836ba60ba84dea30",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/e800bd0681548bfffcee2409836ba60ba84dea30"
-        },
-        {
-          "path": "Assets/International/V60-242/V60-KAYKIT-RESTAURANT-STOVE-MULTI/restaurantbits_texture.png",
-          "sha256": "1bfff8f880c5e5e1b793bc46fa1f91149b7f70766174a817b3d5962495c5e40f",
-          "bytes": 21070,
-          "git_blob": "9ecd59c7d79d45ee7de2e6b7a05a2c0039a04c79",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/9ecd59c7d79d45ee7de2e6b7a05a2c0039a04c79"
-        }
-      ],
-      "geometry": "54dcb0bb2c6fe8340058f6ba43279af4904f7582e77a5e241890e525c7ebaec1",
-      "remote_original_files_verified": 3,
-      "license": "CC0-1.0"
-    },
-    {
-      "id": "V60-KAYKIT-RESTAURANT-STOVE-SINGLE",
-      "path": "Assets/International/V60-242/V60-KAYKIT-RESTAURANT-STOVE-SINGLE/stove_single.gltf",
-      "original_sha256": "cce0730ec2025399a68cb6afaa8acb2f54fcb3d70537a26f62564f6f7754f679",
-      "files": [
-        {
-          "path": "Assets/International/V60-242/V60-KAYKIT-RESTAURANT-STOVE-SINGLE/stove_single.gltf",
-          "sha256": "cce0730ec2025399a68cb6afaa8acb2f54fcb3d70537a26f62564f6f7754f679",
-          "bytes": 3008,
-          "git_blob": "d5a28a1a417eee7e1f23454614980c9332f8b3c8",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/d5a28a1a417eee7e1f23454614980c9332f8b3c8"
-        },
-        {
-          "path": "Assets/International/V60-242/V60-KAYKIT-RESTAURANT-STOVE-SINGLE/stove_single.bin",
-          "sha256": "a388f9f1668f7deec37dedf9b45113e593a4f0876d25454d9c22decd0edbaf28",
-          "bytes": 36368,
-          "git_blob": "a43f5a05c8fb7c3f48e8e241c05cff24e5663038",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/a43f5a05c8fb7c3f48e8e241c05cff24e5663038"
-        },
-        {
-          "path": "Assets/International/V60-242/V60-KAYKIT-RESTAURANT-STOVE-SINGLE/restaurantbits_texture.png",
-          "sha256": "1bfff8f880c5e5e1b793bc46fa1f91149b7f70766174a817b3d5962495c5e40f",
-          "bytes": 21070,
-          "git_blob": "9ecd59c7d79d45ee7de2e6b7a05a2c0039a04c79",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/9ecd59c7d79d45ee7de2e6b7a05a2c0039a04c79"
-        }
-      ],
-      "geometry": "19c15d260d712a130709c793bf5496f3d83ca78ec9514c231ed843006f3d8f9e",
-      "remote_original_files_verified": 3,
-      "license": "CC0-1.0"
-    },
-    {
-      "id": "V60-KAYKIT-RESTAURANT-TABLE-ROUND-A",
-      "path": "Assets/International/V60-242/V60-KAYKIT-RESTAURANT-TABLE-ROUND-A/table_round_A.gltf",
-      "original_sha256": "20a3b1b8d1cf6cad642f3f9590667bb9b7fa3c318dd603604280a3254be5cf33",
-      "files": [
-        {
-          "path": "Assets/International/V60-242/V60-KAYKIT-RESTAURANT-TABLE-ROUND-A/table_round_A.gltf",
-          "sha256": "20a3b1b8d1cf6cad642f3f9590667bb9b7fa3c318dd603604280a3254be5cf33",
-          "bytes": 3001,
-          "git_blob": "c22afe354f054ef5d269a47b6600c720a926b72a",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/c22afe354f054ef5d269a47b6600c720a926b72a"
-        },
-        {
-          "path": "Assets/International/V60-242/V60-KAYKIT-RESTAURANT-TABLE-ROUND-A/table_round_A.bin",
-          "sha256": "d6122d1b2b5c5b7348f033b97e6cac7f897dd0978a4b7a9c383d2f15a02a5844",
-          "bytes": 12528,
-          "git_blob": "3f0b88e69d212ffdb67b49ce5a48fcc98ff1bb43",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/3f0b88e69d212ffdb67b49ce5a48fcc98ff1bb43"
-        },
-        {
-          "path": "Assets/International/V60-242/V60-KAYKIT-RESTAURANT-TABLE-ROUND-A/restaurantbits_texture.png",
-          "sha256": "1bfff8f880c5e5e1b793bc46fa1f91149b7f70766174a817b3d5962495c5e40f",
-          "bytes": 21070,
-          "git_blob": "9ecd59c7d79d45ee7de2e6b7a05a2c0039a04c79",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/9ecd59c7d79d45ee7de2e6b7a05a2c0039a04c79"
-        }
-      ],
-      "geometry": "c08a957140438c3b169d4093a983e357437775316674bd5066068c5d07ec5d9e",
-      "remote_original_files_verified": 3,
-      "license": "CC0-1.0"
-    },
-    {
-      "id": "V60-KAYKIT-RESTAURANT-TOWELRAIL",
-      "path": "Assets/International/V60-242/V60-KAYKIT-RESTAURANT-TOWELRAIL/towelrail.gltf",
-      "original_sha256": "33dbdc1e08863fc41e1dbda7eaafe660c0ca77a76af9533a6807fc52b5df70bb",
-      "files": [
-        {
-          "path": "Assets/International/V60-242/V60-KAYKIT-RESTAURANT-TOWELRAIL/towelrail.gltf",
-          "sha256": "33dbdc1e08863fc41e1dbda7eaafe660c0ca77a76af9533a6807fc52b5df70bb",
-          "bytes": 3041,
-          "git_blob": "c6d1dfa8c4144cba97aad8cb9a9e8968a53b5bee",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/c6d1dfa8c4144cba97aad8cb9a9e8968a53b5bee"
-        },
-        {
-          "path": "Assets/International/V60-242/V60-KAYKIT-RESTAURANT-TOWELRAIL/towelrail.bin",
-          "sha256": "612423f3d557ecc6333acdf1a489618ad8b48d39aa6f1952549375091988b120",
-          "bytes": 8056,
-          "git_blob": "95a8d9f4c6a2170bf695f7d266ba09794e983416",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/95a8d9f4c6a2170bf695f7d266ba09794e983416"
-        },
-        {
-          "path": "Assets/International/V60-242/V60-KAYKIT-RESTAURANT-TOWELRAIL/restaurantbits_texture.png",
-          "sha256": "1bfff8f880c5e5e1b793bc46fa1f91149b7f70766174a817b3d5962495c5e40f",
-          "bytes": 21070,
-          "git_blob": "9ecd59c7d79d45ee7de2e6b7a05a2c0039a04c79",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/9ecd59c7d79d45ee7de2e6b7a05a2c0039a04c79"
-        }
-      ],
-      "geometry": "50e54e0e1f452e201153cc3de63c2b80d8a55e5aab79c291ac3c8dd50fde61b7",
-      "remote_original_files_verified": 3,
-      "license": "CC0-1.0"
-    }
-  ],
   "reconciliation_scope": "Metadata and registry consistency; not a fresh 3D model or commercial rights audit.",
-  "new_pinned_tree_checks": 20
+  "new_pinned_tree_checks": 11
 }
