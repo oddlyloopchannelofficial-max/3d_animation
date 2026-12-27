@@ -249927,5 +249927,73 @@
     ],
     "validation": "Master_Control/QUALITY_TRACKER.json",
     "visual_review": "Single view screened. Production review pending."
+  },
+  {
+    "id": "V32-CMA-123189",
+    "name": "Mask",
+    "source": "https://openaccess-api.clevelandart.org/api/artworks/123189",
+    "download": "https://3d.clevelandart.org/1943.451/mobile/1943.451.glb",
+    "sha256": "71319e69c9d2c2dace61136a31211562a3a2f6c5e73cfda947c917f97b6f5d44",
+    "bytes": 6973020,
+    "path": "Assets/International/V32-CMA-123189.glb",
+    "batch": 219,
+    "region": "International",
+    "context": "Greece, Sicily, Selinus. Cleveland Museum of Art accession 1943.451",
+    "regional_reference": null,
+    "repo": "muse-3d-objects",
+    "category": "objects",
+    "primary_sha256": "71319e69c9d2c2dace61136a31211562a3a2f6c5e73cfda947c917f97b6f5d44",
+    "files": [
+      {
+        "path": "Assets/International/V32-CMA-123189.glb",
+        "bytes": 6973020,
+        "sha256": "71319e69c9d2c2dace61136a31211562a3a2f6c5e73cfda947c917f97b6f5d44",
+        "package": {
+          "path": "Delivery/V25/V32-CMA-123189.glb.gz",
+          "git_blob": "99a8a34030d9dc5e2d72856a5e6dfb81aa8af04b",
+          "sha256": "5bbe48e279ed89410eebd8c36dcce3e9da1581b40a7b9922a83df00c84e8d7a5",
+          "bytes": 6894202,
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/99a8a34030d9dc5e2d72856a5e6dfb81aa8af04b"
+        }
+      }
+    ],
+    "remote_commit": "4332e0654a5d5ded323bad8287739b34c5464605",
+    "remote_verified": true,
+    "master_commit": null,
+    "repository_url": "https://github.com/oddlyloopchannelofficial-max/muse-3d-objects",
+    "preview": "Master_Control/Previews/V32-CMA-123189.jpg",
+    "preview_local": "Previews/V32-CMA-123189.jpg",
+    "preview_file": {
+      "path": "Previews/V32-CMA-123189.jpg",
+      "bytes": 8193,
+      "sha256": "28db6e681f2074b3828cadf5658b40f6f317801eb93397c72b46ba3df882d0e2"
+    },
+    "preview_url": "https://github.com/oddlyloopchannelofficial-max/3d_animation/blob/v21-10k-real-acquisition/10K_3D_Asset_Library/Master_Control/Previews/V32-CMA-123189.jpg",
+    "license": "CC0-1.0",
+    "creator": "Cleveland Museum of Art (3D model provider)",
+    "evidence": "https://openaccess-api.clevelandart.org/api/artworks/123189",
+    "redistribution": "CC0-1.0",
+    "attribution_required": false,
+    "quality_grade": "REVIEW_REQUIRED",
+    "status": "REVIEW_REQUIRED",
+    "selectable": false,
+    "counted_download": true,
+    "dependencies": [],
+    "textures": 4,
+    "muse_compatibility": "LIVE_TEST_PENDING",
+    "tags": [
+      "mask",
+      "greece,",
+      "sicily,",
+      "selinus.",
+      "cleveland",
+      "museum",
+      "of",
+      "art",
+      "accession",
+      "1943.451"
+    ],
+    "validation": "Master_Control/QUALITY_TRACKER.json",
+    "visual_review": "Single view screened. Production review pending."
   }
 ]

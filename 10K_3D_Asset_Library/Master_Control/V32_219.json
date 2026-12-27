@@ -1,0 +1,40 @@
+{
+  "candidate_review": {
+    "refs": [],
+    "omit": []
+  },
+  "previous_master": "6ef435debd7f78217a0f86d253dd5bd0babc3fc2",
+  "receipts": [
+    {
+      "sha": "4332e0654a5d5ded323bad8287739b34c5464605",
+      "repo": "oddlyloopchannelofficial-max/muse-3d-objects",
+      "entries": [
+        {
+          "path": "Delivery/V25/V32-CMA-123189.glb.gz",
+          "sha": "99a8a34030d9dc5e2d72856a5e6dfb81aa8af04b",
+          "verified": true,
+          "source": "https://openaccess-api.clevelandart.org/api/artworks/123189",
+          "license": "CC0-1.0",
+          "evidence": "https://openaccess-api.clevelandart.org/api/artworks/123189",
+          "packed_sha256": "5bbe48e279ed89410eebd8c36dcce3e9da1581b40a7b9922a83df00c84e8d7a5",
+          "slug": "123189",
+          "sha256": "71319e69c9d2c2dace61136a31211562a3a2f6c5e73cfda947c917f97b6f5d44",
+          "ref": null,
+          "url": "https://openaccess-api.clevelandart.org/api/artworks/123189",
+          "download": "https://3d.clevelandart.org/1943.451/mobile/1943.451.glb",
+          "name": "Mask",
+          "geometry": "af2d68448bd71cf07792fa6d6fe7f701ae42241ab1388ec8d0963d4e0eab3d74",
+          "scene": "Greece, Sicily, Selinus",
+          "accession": "1943.451",
+          "published_sha256": "71319e69c9d2c2dace61136a31211562a3a2f6c5e73cfda947c917f97b6f5d44",
+          "artists": [],
+          "rights": "CC0"
+        }
+      ]
+    }
+  ],
+  "original_bytes": 6973020,
+  "packed_bytes": 6894202,
+  "excluded": {},
+  "verification": "Remote Git checkout, blob ID, gzip CRC and catalog byte count and original SHA256, normalized vertices compared against available fingerprints. Blender mesh and image checks. Single view screened."
+}
