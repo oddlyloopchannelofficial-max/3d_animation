@@ -248568,5 +248568,81 @@
     ],
     "validation": "Master_Control/QUALITY_TRACKER.json",
     "visual_review": "Single view screened. Production review pending."
+  },
+  {
+    "id": "V32-CMA-112318",
+    "name": "The So-called Horn of Saint Blaise",
+    "source": "https://openaccess-api.clevelandart.org/api/artworks/112318",
+    "download": "https://3d.clevelandart.org/1930.740/mobile/1930.740.glb",
+    "sha256": "c0f4d8be6ce46bf1bf768553fb2792be9034bcebbdc6966569c5b95f8673c24b",
+    "bytes": 3676308,
+    "path": "Assets/International/V32-CMA-112318.glb",
+    "batch": 200,
+    "region": "International",
+    "context": "South Italy or Sicily, 12th century. Cleveland Museum of Art accession 1930.740",
+    "regional_reference": null,
+    "repo": "muse-3d-objects",
+    "category": "objects",
+    "primary_sha256": "c0f4d8be6ce46bf1bf768553fb2792be9034bcebbdc6966569c5b95f8673c24b",
+    "files": [
+      {
+        "path": "Assets/International/V32-CMA-112318.glb",
+        "bytes": 3676308,
+        "sha256": "c0f4d8be6ce46bf1bf768553fb2792be9034bcebbdc6966569c5b95f8673c24b",
+        "package": {
+          "path": "Delivery/V25/V32-CMA-112318.glb.gz",
+          "git_blob": "10b1e00fbd6ab8fbad9a0f0ce0b5d6bb2ea9e7ea",
+          "sha256": "3015a87c28fe7586c9b130c81bcf433569e639c3e4d5a0895e4ef3395117069c",
+          "bytes": 3647715,
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/10b1e00fbd6ab8fbad9a0f0ce0b5d6bb2ea9e7ea"
+        }
+      }
+    ],
+    "remote_commit": "43fbc1ec71b62317eea266165bb1c6f32d422cdb",
+    "remote_verified": true,
+    "master_commit": null,
+    "repository_url": "https://github.com/oddlyloopchannelofficial-max/muse-3d-objects",
+    "preview": "Master_Control/Previews/V32-CMA-112318.jpg",
+    "preview_local": "Previews/V32-CMA-112318.jpg",
+    "preview_file": {
+      "path": "Previews/V32-CMA-112318.jpg",
+      "bytes": 4256,
+      "sha256": "dcdbb83535b66346fc82799f6a933843449299027ca0abf69734c7939fc218cf"
+    },
+    "preview_url": "https://github.com/oddlyloopchannelofficial-max/3d_animation/blob/v21-10k-real-acquisition/10K_3D_Asset_Library/Master_Control/Previews/V32-CMA-112318.jpg",
+    "license": "CC0-1.0",
+    "creator": "Cleveland Museum of Art (3D model provider)",
+    "evidence": "https://openaccess-api.clevelandart.org/api/artworks/112318",
+    "redistribution": "CC0-1.0",
+    "attribution_required": false,
+    "quality_grade": "REVIEW_REQUIRED",
+    "status": "REVIEW_REQUIRED",
+    "selectable": false,
+    "counted_download": true,
+    "dependencies": [],
+    "textures": 3,
+    "muse_compatibility": "LIVE_TEST_PENDING",
+    "tags": [
+      "the",
+      "so-called",
+      "horn",
+      "of",
+      "saint",
+      "blaise",
+      "south",
+      "italy",
+      "or",
+      "sicily,",
+      "12th",
+      "century.",
+      "cleveland",
+      "museum",
+      "of",
+      "art",
+      "accession",
+      "1930.740"
+    ],
+    "validation": "Master_Control/QUALITY_TRACKER.json",
+    "visual_review": "Single view screened. Production review pending."
   }
 ]

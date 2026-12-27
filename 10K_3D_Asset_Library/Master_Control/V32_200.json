@@ -1,0 +1,40 @@
+{
+  "candidate_review": {
+    "refs": [],
+    "omit": []
+  },
+  "previous_master": "98ef5ebc7a3a40e8a652ecb6d4df2910f8809b8f",
+  "receipts": [
+    {
+      "sha": "43fbc1ec71b62317eea266165bb1c6f32d422cdb",
+      "repo": "oddlyloopchannelofficial-max/muse-3d-objects",
+      "entries": [
+        {
+          "path": "Delivery/V25/V32-CMA-112318.glb.gz",
+          "sha": "10b1e00fbd6ab8fbad9a0f0ce0b5d6bb2ea9e7ea",
+          "verified": true,
+          "source": "https://openaccess-api.clevelandart.org/api/artworks/112318",
+          "license": "CC0-1.0",
+          "evidence": "https://openaccess-api.clevelandart.org/api/artworks/112318",
+          "packed_sha256": "3015a87c28fe7586c9b130c81bcf433569e639c3e4d5a0895e4ef3395117069c",
+          "slug": "112318",
+          "sha256": "c0f4d8be6ce46bf1bf768553fb2792be9034bcebbdc6966569c5b95f8673c24b",
+          "ref": null,
+          "url": "https://openaccess-api.clevelandart.org/api/artworks/112318",
+          "download": "https://3d.clevelandart.org/1930.740/mobile/1930.740.glb",
+          "name": "The So-called Horn of Saint Blaise",
+          "geometry": "c07e27f28ae41a7db03bf440093b6fa74562514db6c1c67d97b5cf67e4c45542",
+          "scene": "South Italy or Sicily, 12th century",
+          "accession": "1930.740",
+          "published_sha256": "c0f4d8be6ce46bf1bf768553fb2792be9034bcebbdc6966569c5b95f8673c24b",
+          "artists": [],
+          "rights": "CC0"
+        }
+      ]
+    }
+  ],
+  "original_bytes": 3676308,
+  "packed_bytes": 3647715,
+  "excluded": {},
+  "verification": "Remote Git checkout, blob ID, gzip CRC and catalog byte count and original SHA256, normalized vertices compared against available fingerprints. Blender mesh and image checks. Single view screened."
+}

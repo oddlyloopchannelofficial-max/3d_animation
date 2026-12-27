@@ -143877,5 +143877,41 @@
     "muse_compatibility_status": "PENDING",
     "context": "China, Shang dynasty (c. 1600–c. 1046 BCE), Anyang phase (c. 1250–1046 BCE). Cleveland Museum of Art accession 1962.281",
     "regional_reference": null
+  },
+  {
+    "asset_id": "V32-CMA-112318",
+    "asset_name": "The So-called Horn of Saint Blaise",
+    "classification": "International",
+    "category": "objects",
+    "batch": 200,
+    "original_source_url": "https://openaccess-api.clevelandart.org/api/artworks/112318",
+    "original_creator": "Cleveland Museum of Art (3D model provider)",
+    "license": "CC0-1.0",
+    "license_evidence": "https://openaccess-api.clevelandart.org/api/artworks/112318",
+    "primary_repository_path": "Assets/International/V32-CMA-112318.glb",
+    "repository": "muse-3d-objects",
+    "revision": "43fbc1ec71b62317eea266165bb1c6f32d422cdb",
+    "files": [
+      {
+        "path": "Assets/International/V32-CMA-112318.glb",
+        "bytes": 3676308,
+        "sha256": "c0f4d8be6ce46bf1bf768553fb2792be9034bcebbdc6966569c5b95f8673c24b",
+        "package": {
+          "path": "Delivery/V25/V32-CMA-112318.glb.gz",
+          "git_blob": "10b1e00fbd6ab8fbad9a0f0ce0b5d6bb2ea9e7ea",
+          "sha256": "3015a87c28fe7586c9b130c81bcf433569e639c3e4d5a0895e4ef3395117069c",
+          "bytes": 3647715,
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/10b1e00fbd6ab8fbad9a0f0ce0b5d6bb2ea9e7ea"
+        }
+      }
+    ],
+    "sha256": "c0f4d8be6ce46bf1bf768553fb2792be9034bcebbdc6966569c5b95f8673c24b",
+    "preview_path": "https://github.com/oddlyloopchannelofficial-max/3d_animation/blob/v21-10k-real-acquisition/10K_3D_Asset_Library/Master_Control/Previews/V32-CMA-112318.jpg",
+    "github_verification_status": "PINNED",
+    "validation": "Master_Control/QUALITY_TRACKER.json#V32-CMA-112318",
+    "production_approval_status": "PENDING",
+    "muse_compatibility_status": "PENDING",
+    "context": "South Italy or Sicily, 12th century. Cleveland Museum of Art accession 1930.740",
+    "regional_reference": null
   }
 ]
