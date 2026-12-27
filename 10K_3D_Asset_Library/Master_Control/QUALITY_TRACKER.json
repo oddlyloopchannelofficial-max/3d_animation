@@ -113192,5 +113192,1370 @@
     "model_structure": "VALID_GLB_EMBEDDED_RESOURCES",
     "texture_check": "Embedded original texture references and Blender import verified",
     "visual_review": "Single diagnostic view screened; advanced review pending"
+  },
+  "V60-KAYKIT-RESTAURANT-BOWL": {
+    "vertices": 210,
+    "faces": 256,
+    "edges": 464,
+    "small_faces": 0,
+    "uv": true,
+    "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+    "solid_primitives": 0,
+    "materials": 1,
+    "images": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "bounds": [
+      0.95,
+      0.95,
+      0.3
+    ],
+    "armatures": 0,
+    "actions": 0,
+    "geometry": "0dcf8de097cd3d038fac5bd1ce09c3a2405e96b18765b1506d00e9429a94dd73",
+    "blender": "4.3.2",
+    "textures": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "basic_status": "PASS_MINIMUM_INTEGRITY",
+    "model_structure": "VALID_GLTF_WITH_VERIFIED_DEPENDENCIES",
+    "texture_check": "Original external texture references and Blender import verified",
+    "visual_review": "Single diagnostic view screened; advanced review pending"
+  },
+  "V60-KAYKIT-RESTAURANT-CHAIR-A": {
+    "vertices": 447,
+    "faces": 428,
+    "edges": 838,
+    "small_faces": 0,
+    "uv": true,
+    "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+    "solid_primitives": 0,
+    "materials": 1,
+    "images": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "bounds": [
+      0.75001,
+      0.79623,
+      1.20803
+    ],
+    "armatures": 0,
+    "actions": 0,
+    "geometry": "359394a03e5e4c9f77ad80447aac6604e39c610f8e9f80e31a85e5d01c71aa45",
+    "blender": "4.3.2",
+    "textures": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "basic_status": "PASS_MINIMUM_INTEGRITY",
+    "model_structure": "VALID_GLTF_WITH_VERIFIED_DEPENDENCIES",
+    "texture_check": "Original external texture references and Blender import verified",
+    "visual_review": "Single diagnostic view screened; advanced review pending"
+  },
+  "V60-KAYKIT-RESTAURANT-CHAIR-STOOL": {
+    "vertices": 262,
+    "faces": 272,
+    "edges": 528,
+    "small_faces": 0,
+    "uv": true,
+    "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+    "solid_primitives": 0,
+    "materials": 1,
+    "images": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "bounds": [
+      0.75,
+      0.75,
+      0.5
+    ],
+    "armatures": 0,
+    "actions": 0,
+    "geometry": "86c774b17618bb5d02e9717b08f0af5198d70eb9a5e3e730ce8194076f80e13c",
+    "blender": "4.3.2",
+    "textures": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "basic_status": "PASS_MINIMUM_INTEGRITY",
+    "model_structure": "VALID_GLTF_WITH_VERIFIED_DEPENDENCIES",
+    "texture_check": "Original external texture references and Blender import verified",
+    "visual_review": "Single diagnostic view screened; advanced review pending"
+  },
+  "V60-KAYKIT-RESTAURANT-CRATE": {
+    "vertices": 256,
+    "faces": 132,
+    "edges": 326,
+    "small_faces": 0,
+    "uv": true,
+    "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+    "solid_primitives": 0,
+    "materials": 1,
+    "images": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "bounds": [
+      2,
+      2,
+      0.8
+    ],
+    "armatures": 0,
+    "actions": 0,
+    "geometry": "edc65293de35c2e8ee16211a4fc7b92c78d9c0293e9b1e5522f7a2b8043a3b1f",
+    "blender": "4.3.2",
+    "textures": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "basic_status": "PASS_MINIMUM_INTEGRITY",
+    "model_structure": "VALID_GLTF_WITH_VERIFIED_DEPENDENCIES",
+    "texture_check": "Original external texture references and Blender import verified",
+    "visual_review": "Single diagnostic view screened; advanced review pending"
+  },
+  "V60-KAYKIT-RESTAURANT-CUTTINGBOARD": {
+    "vertices": 62,
+    "faces": 38,
+    "edges": 88,
+    "small_faces": 0,
+    "uv": true,
+    "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+    "solid_primitives": 0,
+    "materials": 1,
+    "images": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "bounds": [
+      1.5,
+      1,
+      0.15
+    ],
+    "armatures": 0,
+    "actions": 0,
+    "geometry": "1f0ddb2cdbbb6824d1f8dbc02f340634cd4ea7644685a69d5d4edaea315f2b0a",
+    "blender": "4.3.2",
+    "textures": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "basic_status": "PASS_MINIMUM_INTEGRITY",
+    "model_structure": "VALID_GLTF_WITH_VERIFIED_DEPENDENCIES",
+    "texture_check": "Original external texture references and Blender import verified",
+    "visual_review": "Single diagnostic view screened; advanced review pending"
+  },
+  "V60-KAYKIT-RESTAURANT-DISHRACK": {
+    "vertices": 372,
+    "faces": 240,
+    "edges": 546,
+    "small_faces": 0,
+    "uv": true,
+    "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+    "solid_primitives": 0,
+    "materials": 1,
+    "images": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "bounds": [
+      1.2,
+      1.2,
+      0.6
+    ],
+    "armatures": 0,
+    "actions": 0,
+    "geometry": "aed64882661a515bb9cc31c2ff5ac42baa34b32f77cc92c653179fc215be5301",
+    "blender": "4.3.2",
+    "textures": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "basic_status": "PASS_MINIMUM_INTEGRITY",
+    "model_structure": "VALID_GLTF_WITH_VERIFIED_DEPENDENCIES",
+    "texture_check": "Original external texture references and Blender import verified",
+    "visual_review": "Single diagnostic view screened; advanced review pending"
+  },
+  "V60-KAYKIT-RESTAURANT-EXTRACTORHOOD": {
+    "vertices": 334,
+    "faces": 204,
+    "edges": 483,
+    "small_faces": 0,
+    "uv": true,
+    "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+    "solid_primitives": 0,
+    "materials": 1,
+    "images": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "bounds": [
+      2,
+      1.60887,
+      2
+    ],
+    "armatures": 0,
+    "actions": 0,
+    "geometry": "1294e80ba37578af3026931f8d121b9b5dd9cfb20138a804127fed9ec2d7ba08",
+    "blender": "4.3.2",
+    "textures": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "basic_status": "PASS_MINIMUM_INTEGRITY",
+    "model_structure": "VALID_GLTF_WITH_VERIFIED_DEPENDENCIES",
+    "texture_check": "Original external texture references and Blender import verified",
+    "visual_review": "Single diagnostic view screened; advanced review pending"
+  },
+  "V60-KAYKIT-RESTAURANT-FOOD-BURGER": {
+    "vertices": 1643,
+    "faces": 1622,
+    "edges": 3189,
+    "small_faces": 0,
+    "uv": true,
+    "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+    "solid_primitives": 0,
+    "materials": 1,
+    "images": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "bounds": [
+      0.95,
+      0.95,
+      0.8572
+    ],
+    "armatures": 0,
+    "actions": 0,
+    "geometry": "b01526b6dd65fe1c6b5d7e9949fd8c3ea3a3fbd3b9551959bb724e0ed20353f2",
+    "blender": "4.3.2",
+    "textures": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "basic_status": "PASS_MINIMUM_INTEGRITY",
+    "model_structure": "VALID_GLTF_WITH_VERIFIED_DEPENDENCIES",
+    "texture_check": "Original external texture references and Blender import verified",
+    "visual_review": "Single diagnostic view screened; advanced review pending"
+  },
+  "V60-KAYKIT-RESTAURANT-FOOD-INGREDIENT-BUN": {
+    "vertices": 406,
+    "faces": 440,
+    "edges": 820,
+    "small_faces": 0,
+    "uv": true,
+    "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+    "solid_primitives": 0,
+    "materials": 1,
+    "images": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "bounds": [
+      0.7,
+      0.7,
+      0.5072
+    ],
+    "armatures": 0,
+    "actions": 0,
+    "geometry": "0efd2b250ea135dd23578f21168a72cb712ff8c5dc5670f7c6fa4c755ab0919b",
+    "blender": "4.3.2",
+    "textures": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "basic_status": "PASS_MINIMUM_INTEGRITY",
+    "model_structure": "VALID_GLTF_WITH_VERIFIED_DEPENDENCIES",
+    "texture_check": "Original external texture references and Blender import verified",
+    "visual_review": "Single diagnostic view screened; advanced review pending"
+  },
+  "V60-KAYKIT-RESTAURANT-FOOD-INGREDIENT-CARROT": {
+    "vertices": 254,
+    "faces": 324,
+    "edges": 570,
+    "small_faces": 0,
+    "uv": true,
+    "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+    "solid_primitives": 0,
+    "materials": 1,
+    "images": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "bounds": [
+      0.56,
+      0.5529,
+      1.27
+    ],
+    "armatures": 0,
+    "actions": 0,
+    "geometry": "31ab8bb8312a235c83b1d3976f6eacb5a2f0c926c0fbada535900b0e6a6340c0",
+    "blender": "4.3.2",
+    "textures": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "basic_status": "PASS_MINIMUM_INTEGRITY",
+    "model_structure": "VALID_GLTF_WITH_VERIFIED_DEPENDENCIES",
+    "texture_check": "Original external texture references and Blender import verified",
+    "visual_review": "Single diagnostic view screened; advanced review pending"
+  },
+  "V60-KAYKIT-RESTAURANT-FOOD-INGREDIENT-CHEESE": {
+    "vertices": 266,
+    "faces": 258,
+    "edges": 511,
+    "small_faces": 0,
+    "uv": true,
+    "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+    "solid_primitives": 0,
+    "materials": 1,
+    "images": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "bounds": [
+      0.9766,
+      0.72199,
+      0.5
+    ],
+    "armatures": 0,
+    "actions": 0,
+    "geometry": "b9899b30308d0c8d43c4c0eb3d34e1f55896957c6c4b5db5473b4d0a8aa1b10c",
+    "blender": "4.3.2",
+    "textures": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "basic_status": "PASS_MINIMUM_INTEGRITY",
+    "model_structure": "VALID_GLTF_WITH_VERIFIED_DEPENDENCIES",
+    "texture_check": "Original external texture references and Blender import verified",
+    "visual_review": "Single diagnostic view screened; advanced review pending"
+  },
+  "V60-KAYKIT-RESTAURANT-FOOD-INGREDIENT-HAM": {
+    "vertices": 220,
+    "faces": 272,
+    "edges": 484,
+    "small_faces": 0,
+    "uv": true,
+    "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+    "solid_primitives": 0,
+    "materials": 1,
+    "images": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "bounds": [
+      1.3911,
+      0.83,
+      0.83
+    ],
+    "armatures": 0,
+    "actions": 0,
+    "geometry": "7ea754f3d53897491e9fb336d1db2b1d40fe4ed66c996c0181ab364f8b0883f8",
+    "blender": "4.3.2",
+    "textures": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "basic_status": "PASS_MINIMUM_INTEGRITY",
+    "model_structure": "VALID_GLTF_WITH_VERIFIED_DEPENDENCIES",
+    "texture_check": "Original external texture references and Blender import verified",
+    "visual_review": "Single diagnostic view screened; advanced review pending"
+  },
+  "V60-KAYKIT-RESTAURANT-FOOD-INGREDIENT-LETTUCE": {
+    "vertices": 380,
+    "faces": 462,
+    "edges": 838,
+    "small_faces": 0,
+    "uv": true,
+    "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+    "solid_primitives": 0,
+    "materials": 1,
+    "images": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "bounds": [
+      1.10452,
+      1.1334,
+      0.82052
+    ],
+    "armatures": 0,
+    "actions": 0,
+    "geometry": "b88e6c5ee8ebf52544283b9bf91e7d458d1b5cf5730c8c8a33cf6bc608786f69",
+    "blender": "4.3.2",
+    "textures": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "basic_status": "PASS_MINIMUM_INTEGRITY",
+    "model_structure": "VALID_GLTF_WITH_VERIFIED_DEPENDENCIES",
+    "texture_check": "Original external texture references and Blender import verified",
+    "visual_review": "Single diagnostic view screened; advanced review pending"
+  },
+  "V60-KAYKIT-RESTAURANT-FOOD-INGREDIENT-ONION": {
+    "vertices": 266,
+    "faces": 304,
+    "edges": 560,
+    "small_faces": 0,
+    "uv": true,
+    "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+    "solid_primitives": 0,
+    "materials": 1,
+    "images": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "bounds": [
+      0.75,
+      0.75,
+      0.8624
+    ],
+    "armatures": 0,
+    "actions": 0,
+    "geometry": "46c2f6245bbe74b64c370f75750244ef5111a3940bf9fb8b821badf064bf20e6",
+    "blender": "4.3.2",
+    "textures": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "basic_status": "PASS_MINIMUM_INTEGRITY",
+    "model_structure": "VALID_GLTF_WITH_VERIFIED_DEPENDENCIES",
+    "texture_check": "Original external texture references and Blender import verified",
+    "visual_review": "Single diagnostic view screened; advanced review pending"
+  },
+  "V60-KAYKIT-RESTAURANT-FOOD-INGREDIENT-POTATO": {
+    "vertices": 80,
+    "faces": 156,
+    "edges": 234,
+    "small_faces": 0,
+    "uv": true,
+    "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+    "solid_primitives": 0,
+    "materials": 1,
+    "images": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "bounds": [
+      0.6,
+      0.68,
+      0.78
+    ],
+    "armatures": 0,
+    "actions": 0,
+    "geometry": "a148cd42f76553e0a2bf680315f0e8ef09a0fcfc5d54f722d43765d17b680271",
+    "blender": "4.3.2",
+    "textures": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "basic_status": "PASS_MINIMUM_INTEGRITY",
+    "model_structure": "VALID_GLTF_WITH_VERIFIED_DEPENDENCIES",
+    "texture_check": "Original external texture references and Blender import verified",
+    "visual_review": "Single diagnostic view screened; advanced review pending"
+  },
+  "V60-KAYKIT-RESTAURANT-FOOD-INGREDIENT-STEAK": {
+    "vertices": 354,
+    "faces": 352,
+    "edges": 704,
+    "small_faces": 0,
+    "uv": true,
+    "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+    "solid_primitives": 0,
+    "materials": 1,
+    "images": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "bounds": [
+      1.05208,
+      0.90253,
+      0.28325
+    ],
+    "armatures": 0,
+    "actions": 0,
+    "geometry": "ebb3eb3e9bf3d15a4e93caa6ab80f6a6c10c29e012b267d56c1842b2fc7e6c6e",
+    "blender": "4.3.2",
+    "textures": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "basic_status": "PASS_MINIMUM_INTEGRITY",
+    "model_structure": "VALID_GLTF_WITH_VERIFIED_DEPENDENCIES",
+    "texture_check": "Original external texture references and Blender import verified",
+    "visual_review": "Single diagnostic view screened; advanced review pending"
+  },
+  "V60-KAYKIT-RESTAURANT-FOOD-INGREDIENT-TOMATO": {
+    "vertices": 343,
+    "faces": 388,
+    "edges": 704,
+    "small_faces": 0,
+    "uv": true,
+    "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+    "solid_primitives": 0,
+    "materials": 1,
+    "images": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "bounds": [
+      0.75,
+      0.75,
+      0.7
+    ],
+    "armatures": 0,
+    "actions": 0,
+    "geometry": "ad73c8d24158e513461f620922eafb7e51afe7e083927b77255bd56c9ad74267",
+    "blender": "4.3.2",
+    "textures": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "basic_status": "PASS_MINIMUM_INTEGRITY",
+    "model_structure": "VALID_GLTF_WITH_VERIFIED_DEPENDENCIES",
+    "texture_check": "Original external texture references and Blender import verified",
+    "visual_review": "Single diagnostic view screened; advanced review pending"
+  },
+  "V60-KAYKIT-RESTAURANT-FOOD-STEW": {
+    "vertices": 612,
+    "faces": 560,
+    "edges": 1125,
+    "small_faces": 0,
+    "uv": true,
+    "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+    "solid_primitives": 0,
+    "materials": 1,
+    "images": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "bounds": [
+      0.95,
+      0.95,
+      0.36969
+    ],
+    "armatures": 0,
+    "actions": 0,
+    "geometry": "80b955eeaceacbe30f9206ed1ff568a9836266abcdcff5a4e4fee75f30ccf663",
+    "blender": "4.3.2",
+    "textures": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "basic_status": "PASS_MINIMUM_INTEGRITY",
+    "model_structure": "VALID_GLTF_WITH_VERIFIED_DEPENDENCIES",
+    "texture_check": "Original external texture references and Blender import verified",
+    "visual_review": "Single diagnostic view screened; advanced review pending"
+  },
+  "V60-KAYKIT-RESTAURANT-FRIDGE-A": {
+    "vertices": 728,
+    "faces": 614,
+    "edges": 1266,
+    "small_faces": 0,
+    "uv": true,
+    "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+    "solid_primitives": 0,
+    "materials": 1,
+    "images": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "bounds": [
+      2,
+      2.24003,
+      2.5
+    ],
+    "armatures": 0,
+    "actions": 0,
+    "geometry": "b084278fc73ae76ac4f87b1055a4fe71fd047d336d2f78bfd9239e80e7b854cb",
+    "blender": "4.3.2",
+    "textures": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "basic_status": "PASS_MINIMUM_INTEGRITY",
+    "model_structure": "VALID_GLTF_WITH_VERIFIED_DEPENDENCIES",
+    "texture_check": "Original external texture references and Blender import verified",
+    "visual_review": "Single diagnostic view screened; advanced review pending"
+  },
+  "V60-KAYKIT-RESTAURANT-FRIDGE-B": {
+    "vertices": 524,
+    "faces": 426,
+    "edges": 889,
+    "small_faces": 0,
+    "uv": true,
+    "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+    "solid_primitives": 0,
+    "materials": 1,
+    "images": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "bounds": [
+      2,
+      2.24003,
+      2.5
+    ],
+    "armatures": 0,
+    "actions": 0,
+    "geometry": "a8594e985fada2cd3c93ce458dce4e2875a22e870c21761dbf5528b2ac0929d6",
+    "blender": "4.3.2",
+    "textures": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "basic_status": "PASS_MINIMUM_INTEGRITY",
+    "model_structure": "VALID_GLTF_WITH_VERIFIED_DEPENDENCIES",
+    "texture_check": "Original external texture references and Blender import verified",
+    "visual_review": "Single diagnostic view screened; advanced review pending"
+  },
+  "V60-KAYKIT-RESTAURANT-JAR-A-LARGE": {
+    "vertices": 170,
+    "faces": 168,
+    "edges": 336,
+    "small_faces": 0,
+    "uv": true,
+    "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+    "solid_primitives": 0,
+    "materials": 1,
+    "images": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "bounds": [
+      0.5,
+      0.5,
+      0.75
+    ],
+    "armatures": 0,
+    "actions": 0,
+    "geometry": "88e694efd5dae507021acbf753f7b477ad2d41998510228ae59bc0fe9b05dc34",
+    "blender": "4.3.2",
+    "textures": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "basic_status": "PASS_MINIMUM_INTEGRITY",
+    "model_structure": "VALID_GLTF_WITH_VERIFIED_DEPENDENCIES",
+    "texture_check": "Original external texture references and Blender import verified",
+    "visual_review": "Single diagnostic view screened; advanced review pending"
+  },
+  "V60-KAYKIT-RESTAURANT-KETCHUP": {
+    "vertices": 170,
+    "faces": 168,
+    "edges": 336,
+    "small_faces": 0,
+    "uv": true,
+    "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+    "solid_primitives": 0,
+    "materials": 1,
+    "images": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "bounds": [
+      0.3,
+      0.3,
+      0.77851
+    ],
+    "armatures": 0,
+    "actions": 0,
+    "geometry": "21912d5395c02a0f3168fccc38a2b8e1c30f5db99a5a5f9772f62f488cacc015",
+    "blender": "4.3.2",
+    "textures": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "basic_status": "PASS_MINIMUM_INTEGRITY",
+    "model_structure": "VALID_GLTF_WITH_VERIFIED_DEPENDENCIES",
+    "texture_check": "Original external texture references and Blender import verified",
+    "visual_review": "Single diagnostic view screened; advanced review pending"
+  },
+  "V60-KAYKIT-RESTAURANT-KITCHENCABINET": {
+    "vertices": 202,
+    "faces": 156,
+    "edges": 334,
+    "small_faces": 0,
+    "uv": true,
+    "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+    "solid_primitives": 0,
+    "materials": 1,
+    "images": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "bounds": [
+      2,
+      1.0419,
+      2
+    ],
+    "armatures": 0,
+    "actions": 0,
+    "geometry": "5fd84e4cc001815949c65049d9ba485d06f95c4a6d123ed6de33b53dfb303b4c",
+    "blender": "4.3.2",
+    "textures": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "basic_status": "PASS_MINIMUM_INTEGRITY",
+    "model_structure": "VALID_GLTF_WITH_VERIFIED_DEPENDENCIES",
+    "texture_check": "Original external texture references and Blender import verified",
+    "visual_review": "Single diagnostic view screened; advanced review pending"
+  },
+  "V60-KAYKIT-RESTAURANT-KITCHENCOUNTER-SINK": {
+    "vertices": 787,
+    "faces": 674,
+    "edges": 1402,
+    "small_faces": 0,
+    "uv": true,
+    "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+    "solid_primitives": 0,
+    "materials": 1,
+    "images": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "bounds": [
+      2,
+      2.0419,
+      1.80163
+    ],
+    "armatures": 0,
+    "actions": 0,
+    "geometry": "e203765b0302f931732cf30d841e66d51eb99f5bfdc6571e8b82d75155a1c8c9",
+    "blender": "4.3.2",
+    "textures": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "basic_status": "PASS_MINIMUM_INTEGRITY",
+    "model_structure": "VALID_GLTF_WITH_VERIFIED_DEPENDENCIES",
+    "texture_check": "Original external texture references and Blender import verified",
+    "visual_review": "Single diagnostic view screened; advanced review pending"
+  },
+  "V60-KAYKIT-RESTAURANT-KITCHENCOUNTER-STRAIGHT-A": {
+    "vertices": 231,
+    "faces": 168,
+    "edges": 367,
+    "small_faces": 0,
+    "uv": true,
+    "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+    "solid_primitives": 0,
+    "materials": 1,
+    "images": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "bounds": [
+      2,
+      2.0419,
+      1
+    ],
+    "armatures": 0,
+    "actions": 0,
+    "geometry": "3c8ea26d694cbce4c5440f4cdcbe1222f9f6a1d858ac974db4370a4a7297831d",
+    "blender": "4.3.2",
+    "textures": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "basic_status": "PASS_MINIMUM_INTEGRITY",
+    "model_structure": "VALID_GLTF_WITH_VERIFIED_DEPENDENCIES",
+    "texture_check": "Original external texture references and Blender import verified",
+    "visual_review": "Single diagnostic view screened; advanced review pending"
+  },
+  "V60-KAYKIT-RESTAURANT-KITCHENTABLE-A": {
+    "vertices": 323,
+    "faces": 236,
+    "edges": 521,
+    "small_faces": 0,
+    "uv": true,
+    "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+    "solid_primitives": 0,
+    "materials": 1,
+    "images": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "bounds": [
+      2,
+      2,
+      1.00375
+    ],
+    "armatures": 0,
+    "actions": 0,
+    "geometry": "6ab6c9f63fa77216e05dbde5aae6c6d09166302f9d69906344a5fa23cba31ad4",
+    "blender": "4.3.2",
+    "textures": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "basic_status": "PASS_MINIMUM_INTEGRITY",
+    "model_structure": "VALID_GLTF_WITH_VERIFIED_DEPENDENCIES",
+    "texture_check": "Original external texture references and Blender import verified",
+    "visual_review": "Single diagnostic view screened; advanced review pending"
+  },
+  "V60-KAYKIT-RESTAURANT-KITCHENTABLE-SINK": {
+    "vertices": 879,
+    "faces": 742,
+    "edges": 1556,
+    "small_faces": 0,
+    "uv": true,
+    "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+    "solid_primitives": 0,
+    "materials": 1,
+    "images": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "bounds": [
+      2,
+      2,
+      1.80538
+    ],
+    "armatures": 0,
+    "actions": 0,
+    "geometry": "b7a75a63cfd3183b8fa644c66195ffb8d66056d3dbbdec749e2547767f9217c3",
+    "blender": "4.3.2",
+    "textures": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "basic_status": "PASS_MINIMUM_INTEGRITY",
+    "model_structure": "VALID_GLTF_WITH_VERIFIED_DEPENDENCIES",
+    "texture_check": "Original external texture references and Blender import verified",
+    "visual_review": "Single diagnostic view screened; advanced review pending"
+  },
+  "V60-KAYKIT-RESTAURANT-KNIFE": {
+    "vertices": 123,
+    "faces": 104,
+    "edges": 215,
+    "small_faces": 0,
+    "uv": true,
+    "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+    "solid_primitives": 0,
+    "materials": 1,
+    "images": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "bounds": [
+      0.25,
+      0.1,
+      1.15
+    ],
+    "armatures": 0,
+    "actions": 0,
+    "geometry": "4c60b7c0ec31db7a8c7718f4bf8e64468045d4ede045a9e46ec111ac27b19881",
+    "blender": "4.3.2",
+    "textures": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "basic_status": "PASS_MINIMUM_INTEGRITY",
+    "model_structure": "VALID_GLTF_WITH_VERIFIED_DEPENDENCIES",
+    "texture_check": "Original external texture references and Blender import verified",
+    "visual_review": "Single diagnostic view screened; advanced review pending"
+  },
+  "V60-KAYKIT-RESTAURANT-LID-A": {
+    "vertices": 187,
+    "faces": 200,
+    "edges": 380,
+    "small_faces": 0,
+    "uv": true,
+    "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+    "solid_primitives": 0,
+    "materials": 1,
+    "images": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "bounds": [
+      1,
+      1,
+      0.20038
+    ],
+    "armatures": 0,
+    "actions": 0,
+    "geometry": "dd230ea8d5c69586fabab0ea955160620a33a596718de8649a44225965e3957a",
+    "blender": "4.3.2",
+    "textures": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "basic_status": "PASS_MINIMUM_INTEGRITY",
+    "model_structure": "VALID_GLTF_WITH_VERIFIED_DEPENDENCIES",
+    "texture_check": "Original external texture references and Blender import verified",
+    "visual_review": "Single diagnostic view screened; advanced review pending"
+  },
+  "V60-KAYKIT-RESTAURANT-MENU": {
+    "vertices": 150,
+    "faces": 108,
+    "edges": 238,
+    "small_faces": 0,
+    "uv": true,
+    "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+    "solid_primitives": 0,
+    "materials": 1,
+    "images": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "bounds": [
+      0.5,
+      0.3,
+      0.8
+    ],
+    "armatures": 0,
+    "actions": 0,
+    "geometry": "840035bf0d7f7e2867d0c5030309e99ad310fa994bed45d2b87f7b65da140df7",
+    "blender": "4.3.2",
+    "textures": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "basic_status": "PASS_MINIMUM_INTEGRITY",
+    "model_structure": "VALID_GLTF_WITH_VERIFIED_DEPENDENCIES",
+    "texture_check": "Original external texture references and Blender import verified",
+    "visual_review": "Single diagnostic view screened; advanced review pending"
+  },
+  "V60-KAYKIT-RESTAURANT-OVEN": {
+    "vertices": 979,
+    "faces": 542,
+    "edges": 1306,
+    "small_faces": 0,
+    "uv": true,
+    "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+    "solid_primitives": 0,
+    "materials": 1,
+    "images": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "bounds": [
+      2,
+      2.34787,
+      2.01998
+    ],
+    "armatures": 0,
+    "actions": 0,
+    "geometry": "85d2f5da2a73973b7f216991f050dce84263cb328e3a916976ec97e3fb9bdac7",
+    "blender": "4.3.2",
+    "textures": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "basic_status": "PASS_MINIMUM_INTEGRITY",
+    "model_structure": "VALID_GLTF_WITH_VERIFIED_DEPENDENCIES",
+    "texture_check": "Original external texture references and Blender import verified",
+    "visual_review": "Single diagnostic view screened; advanced review pending"
+  },
+  "V60-KAYKIT-RESTAURANT-PAN-A": {
+    "vertices": 289,
+    "faces": 310,
+    "edges": 592,
+    "small_faces": 0,
+    "uv": true,
+    "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+    "solid_primitives": 0,
+    "materials": 1,
+    "images": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "bounds": [
+      1,
+      1.5,
+      0.25
+    ],
+    "armatures": 0,
+    "actions": 0,
+    "geometry": "48455bcf19bb7ee4a78d978d3f6ddbefd2832383609586aa6b80ef1e0b62d693",
+    "blender": "4.3.2",
+    "textures": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "basic_status": "PASS_MINIMUM_INTEGRITY",
+    "model_structure": "VALID_GLTF_WITH_VERIFIED_DEPENDENCIES",
+    "texture_check": "Original external texture references and Blender import verified",
+    "visual_review": "Single diagnostic view screened; advanced review pending"
+  },
+  "V60-KAYKIT-RESTAURANT-PAPERTOWEL": {
+    "vertices": 224,
+    "faces": 228,
+    "edges": 450,
+    "small_faces": 0,
+    "uv": true,
+    "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+    "solid_primitives": 0,
+    "materials": 1,
+    "images": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "bounds": [
+      0.5,
+      0.5,
+      0.91375
+    ],
+    "armatures": 0,
+    "actions": 0,
+    "geometry": "c4586babd9fba205032e836fb0641f573236aaf418a8ed12bb8bba62dd3dc2af",
+    "blender": "4.3.2",
+    "textures": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "basic_status": "PASS_MINIMUM_INTEGRITY",
+    "model_structure": "VALID_GLTF_WITH_VERIFIED_DEPENDENCIES",
+    "texture_check": "Original external texture references and Blender import verified",
+    "visual_review": "Single diagnostic view screened; advanced review pending"
+  },
+  "V60-KAYKIT-RESTAURANT-POT-A": {
+    "vertices": 346,
+    "faces": 324,
+    "edges": 658,
+    "small_faces": 0,
+    "uv": true,
+    "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+    "solid_primitives": 0,
+    "materials": 1,
+    "images": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "bounds": [
+      1.4,
+      1,
+      0.5
+    ],
+    "armatures": 0,
+    "actions": 0,
+    "geometry": "18b590d40176f737fed63c5081d620dc807b3273406c3b93eb41e37495deac18",
+    "blender": "4.3.2",
+    "textures": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "basic_status": "PASS_MINIMUM_INTEGRITY",
+    "model_structure": "VALID_GLTF_WITH_VERIFIED_DEPENDENCIES",
+    "texture_check": "Original external texture references and Blender import verified",
+    "visual_review": "Single diagnostic view screened; advanced review pending"
+  },
+  "V60-KAYKIT-RESTAURANT-SHELF-PAPERTOWEL": {
+    "vertices": 390,
+    "faces": 284,
+    "edges": 622,
+    "small_faces": 0,
+    "uv": true,
+    "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+    "solid_primitives": 0,
+    "materials": 1,
+    "images": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "bounds": [
+      2,
+      0.6,
+      1.05967
+    ],
+    "armatures": 0,
+    "actions": 0,
+    "geometry": "5aef861eb1fd0b1715ecca927286231397e5809212bc12b7f1e107a748c620a1",
+    "blender": "4.3.2",
+    "textures": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "basic_status": "PASS_MINIMUM_INTEGRITY",
+    "model_structure": "VALID_GLTF_WITH_VERIFIED_DEPENDENCIES",
+    "texture_check": "Original external texture references and Blender import verified",
+    "visual_review": "Single diagnostic view screened; advanced review pending"
+  },
+  "V60-KAYKIT-RESTAURANT-STOVE-MULTI": {
+    "vertices": 1506,
+    "faces": 1084,
+    "edges": 2375,
+    "small_faces": 0,
+    "uv": true,
+    "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+    "solid_primitives": 0,
+    "materials": 1,
+    "images": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "bounds": [
+      2,
+      2.28786,
+      1.2
+    ],
+    "armatures": 0,
+    "actions": 0,
+    "geometry": "54dcb0bb2c6fe8340058f6ba43279af4904f7582e77a5e241890e525c7ebaec1",
+    "blender": "4.3.2",
+    "textures": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "basic_status": "PASS_MINIMUM_INTEGRITY",
+    "model_structure": "VALID_GLTF_WITH_VERIFIED_DEPENDENCIES",
+    "texture_check": "Original external texture references and Blender import verified",
+    "visual_review": "Single diagnostic view screened; advanced review pending"
+  },
+  "V60-KAYKIT-RESTAURANT-STOVE-SINGLE": {
+    "vertices": 1009,
+    "faces": 680,
+    "edges": 1524,
+    "small_faces": 0,
+    "uv": true,
+    "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+    "solid_primitives": 0,
+    "materials": 1,
+    "images": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "bounds": [
+      2,
+      2.28786,
+      1.20769
+    ],
+    "armatures": 0,
+    "actions": 0,
+    "geometry": "19c15d260d712a130709c793bf5496f3d83ca78ec9514c231ed843006f3d8f9e",
+    "blender": "4.3.2",
+    "textures": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "basic_status": "PASS_MINIMUM_INTEGRITY",
+    "model_structure": "VALID_GLTF_WITH_VERIFIED_DEPENDENCIES",
+    "texture_check": "Original external texture references and Blender import verified",
+    "visual_review": "Single diagnostic view screened; advanced review pending"
+  },
+  "V60-KAYKIT-RESTAURANT-TABLE-ROUND-A": {
+    "vertices": 333,
+    "faces": 312,
+    "edges": 636,
+    "small_faces": 0,
+    "uv": true,
+    "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+    "solid_primitives": 0,
+    "materials": 1,
+    "images": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "bounds": [
+      3,
+      3,
+      1
+    ],
+    "armatures": 0,
+    "actions": 0,
+    "geometry": "c08a957140438c3b169d4093a983e357437775316674bd5066068c5d07ec5d9e",
+    "blender": "4.3.2",
+    "textures": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "basic_status": "PASS_MINIMUM_INTEGRITY",
+    "model_structure": "VALID_GLTF_WITH_VERIFIED_DEPENDENCIES",
+    "texture_check": "Original external texture references and Blender import verified",
+    "visual_review": "Single diagnostic view screened; advanced review pending"
+  },
+  "V60-KAYKIT-RESTAURANT-TOWELRAIL": {
+    "vertices": 218,
+    "faces": 180,
+    "edges": 373,
+    "small_faces": 0,
+    "uv": true,
+    "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+    "solid_primitives": 0,
+    "materials": 1,
+    "images": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "bounds": [
+      1.6,
+      0.46343,
+      0.58288
+    ],
+    "armatures": 0,
+    "actions": 0,
+    "geometry": "50e54e0e1f452e201153cc3de63c2b80d8a55e5aab79c291ac3c8dd50fde61b7",
+    "blender": "4.3.2",
+    "textures": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "basic_status": "PASS_MINIMUM_INTEGRITY",
+    "model_structure": "VALID_GLTF_WITH_VERIFIED_DEPENDENCIES",
+    "texture_check": "Original external texture references and Blender import verified",
+    "visual_review": "Single diagnostic view screened; advanced review pending"
   }
 }
