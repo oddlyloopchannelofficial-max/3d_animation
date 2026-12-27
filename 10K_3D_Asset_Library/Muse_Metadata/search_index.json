@@ -149975,5 +149975,134 @@
     "license_evidence_sha256": null,
     "dependency_evidence_ref": null,
     "dependency_evidence_sha256": null
+  },
+  "V53-KHR-DIFFUSETRANSMISSIONTEACUP": {
+    "title": "Diffuse transmission ceramic teacup and saucer",
+    "keywords": [
+      "diffuse",
+      "transmission",
+      "ceramic",
+      "teacup",
+      "and",
+      "saucer",
+      "kitchenware",
+      "objects",
+      "international"
+    ],
+    "synonyms": [],
+    "description": "Ceramic teacup and saucer demonstrating thin-surface diffuse transmission. The underlying open model is Poly Haven Tea Set 01; source GLB published by Khronos was acquired unchanged.",
+    "category": "objects",
+    "region": "International",
+    "license": "CC0-1.0",
+    "format": "GLB",
+    "style": "UNKNOWN",
+    "colors": "UNKNOWN",
+    "materials": "UNKNOWN",
+    "period": "UNKNOWN",
+    "rigged": false,
+    "animations": 0,
+    "scene": [
+      "prop or object scene"
+    ],
+    "regional_names": [],
+    "record": {
+      "path": "records/objects/part-007.jsonl",
+      "line": 120
+    },
+    "selectable": false,
+    "license_name": "CC0-1.0",
+    "license_verification_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_eligibility_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_production_selectable": false,
+    "attribution_required": false,
+    "license_evidence_path": "../Commercial_License_Register/license_policy_evidence/v53_235_source_review.jsonl#V53-KHR-DIFFUSETRANSMISSIONTEACUP",
+    "license_evidence_sha256": "3f0e09b909cc45c1b8821dffc8bceb1a764eb2b24da81d8b8197756b66208cb1",
+    "dependency_evidence_ref": "license_policy_evidence/v53_235_dependency_review.jsonl#V53-KHR-DIFFUSETRANSMISSIONTEACUP",
+    "dependency_evidence_sha256": "0cf82f5392eba451d02ebd16291393830e3c0d652bed5c6d2fb18a1abce022f1"
+  },
+  "V53-KHR-SHEENCHAIR": {
+    "title": "Wood-framed velvet sheen chair",
+    "keywords": [
+      "wood",
+      "framed",
+      "velvet",
+      "sheen",
+      "chair",
+      "furniture",
+      "objects",
+      "international"
+    ],
+    "synonyms": [],
+    "description": "Wood-framed seat with tufted fabric, metal hardware and two fabric material variants within one model. Creator states this is not a real product; source describes uniquely created/public-domain/personal-photo textures.",
+    "category": "objects",
+    "region": "International",
+    "license": "CC0-1.0",
+    "format": "GLB",
+    "style": "UNKNOWN",
+    "colors": "UNKNOWN",
+    "materials": "UNKNOWN",
+    "period": "UNKNOWN",
+    "rigged": false,
+    "animations": 0,
+    "scene": [
+      "prop or object scene"
+    ],
+    "regional_names": [],
+    "record": {
+      "path": "records/objects/part-007.jsonl",
+      "line": 121
+    },
+    "selectable": false,
+    "license_name": "CC0-1.0",
+    "license_verification_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_eligibility_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_production_selectable": false,
+    "attribution_required": false,
+    "license_evidence_path": "../Commercial_License_Register/license_policy_evidence/v53_235_source_review.jsonl#V53-KHR-SHEENCHAIR",
+    "license_evidence_sha256": "b1920178cf5daeca6cfe6b1cbf87bed8ec638d743fa8725b270516af1f3d59c6",
+    "dependency_evidence_ref": "license_policy_evidence/v53_235_dependency_review.jsonl#V53-KHR-SHEENCHAIR",
+    "dependency_evidence_sha256": "0a0f433a190d311b2591eb9329cf412ef041a6799e6ccb9e70284b44fefb3b48"
+  },
+  "V53-KHR-SPECULARSILKPOUF": {
+    "title": "Specular shot-silk pouf",
+    "keywords": [
+      "specular",
+      "shot",
+      "silk",
+      "pouf",
+      "furniture",
+      "objects",
+      "international"
+    ],
+    "synonyms": [],
+    "description": "Shot-silk fabric pouf pillow demonstrating sheen and specular glTF material extensions. README reference photograph is not included in acquired GLB; source grants model and material rights.",
+    "category": "objects",
+    "region": "International",
+    "license": "CC-BY-4.0",
+    "format": "GLB",
+    "style": "UNKNOWN",
+    "colors": "UNKNOWN",
+    "materials": "UNKNOWN",
+    "period": "UNKNOWN",
+    "rigged": false,
+    "animations": 0,
+    "scene": [
+      "prop or object scene"
+    ],
+    "regional_names": [],
+    "record": {
+      "path": "records/objects/part-007.jsonl",
+      "line": 122
+    },
+    "selectable": false,
+    "license_name": "CC-BY-4.0",
+    "license_verification_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_eligibility_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_production_selectable": false,
+    "attribution_required": true,
+    "license_evidence_path": "../Commercial_License_Register/license_policy_evidence/v53_235_source_review.jsonl#V53-KHR-SPECULARSILKPOUF",
+    "license_evidence_sha256": "02713fd3ccdc6eae0bb8df79729f60e0bba9d9c44dcef0f086f79c24e8f022e0",
+    "dependency_evidence_ref": "license_policy_evidence/v53_235_dependency_review.jsonl#V53-KHR-SPECULARSILKPOUF",
+    "dependency_evidence_sha256": "d3ccb170f170697288e4ca72cb2ed129b1cbbb820a47853f350db2bede1b5d42"
   }
 }

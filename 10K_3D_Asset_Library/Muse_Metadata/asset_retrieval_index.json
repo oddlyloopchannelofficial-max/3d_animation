@@ -136025,5 +136025,95 @@
     "license_evidence_sha256": null,
     "dependency_evidence_ref": null,
     "dependency_evidence_sha256": null
+  },
+  "V53-KHR-DIFFUSETRANSMISSIONTEACUP": {
+    "repository": "muse-3d-objects",
+    "revision": "6809ba7bd1067609dc96d7ed6a64563f6e3ff9a8",
+    "original_sha256": "d4f567186fea262819aac6664cb9d7cef7f4600406038046771a69e10363935b",
+    "primary_path": "Assets/International/V53-235/V53-KHR-DIFFUSETRANSMISSIONTEACUP/DiffuseTransmissionTeacup.glb",
+    "record": {
+      "path": "records/objects/part-007.jsonl",
+      "line": 120
+    },
+    "manifest_ref": "Master_Control/MASTER_MANIFEST.json#V53-KHR-DIFFUSETRANSMISSIONTEACUP",
+    "files": [
+      {
+        "path": "Assets/International/V53-235/V53-KHR-DIFFUSETRANSMISSIONTEACUP/DiffuseTransmissionTeacup.glb",
+        "sha256": "d4f567186fea262819aac6664cb9d7cef7f4600406038046771a69e10363935b",
+        "bytes": 4795028,
+        "git_blob": "62a65993057147a8cb0c4a60a33d0062d522ad1f",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/62a65993057147a8cb0c4a60a33d0062d522ad1f"
+      }
+    ],
+    "attribution_required": false,
+    "notice": "Diffuse transmission ceramic teacup and saucer — Poly Haven; Eric Chadwick (glTF edits). CC0-1.0: https://creativecommons.org/publicdomain/zero/1.0/.\nPublished source: https://github.com/KhronosGroup/glTF-Sample-Assets/tree/6927e3f720516e33929f0361d564a2c075f4b3d2/Models/DiffuseTransmissionTeacup\nModel-specific source license evidence: https://github.com/KhronosGroup/glTF-Sample-Assets/blob/6927e3f720516e33929f0361d564a2c075f4b3d2/Models/DiffuseTransmissionTeacup/README.md#legal\nUpstream/creation reference: https://polyhaven.com/a/tea_set_01\nOriginal published GLB preserved unchanged: https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/6927e3f720516e33929f0361d564a2c075f4b3d2/Models/DiffuseTransmissionTeacup/glTF-Binary/DiffuseTransmissionTeacup.glb\nOriginal SHA-256: d4f567186fea262819aac6664cb9d7cef7f4600406038046771a69e10363935b\nAttribution not required by CC0; preserve source credit for provenance.\nSource GLB references no external resources; embedded model/texture grant documented. Diagnostic visual screen showed no obvious third-party branding. No guarantee of undisclosed rights; runtime and advanced validation pending.\n",
+    "license_name": "CC0-1.0",
+    "license_verification_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_eligibility_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_production_selectable": false,
+    "license_evidence_path": "../Commercial_License_Register/license_policy_evidence/v53_235_source_review.jsonl#V53-KHR-DIFFUSETRANSMISSIONTEACUP",
+    "license_evidence_sha256": "3f0e09b909cc45c1b8821dffc8bceb1a764eb2b24da81d8b8197756b66208cb1",
+    "dependency_evidence_ref": "license_policy_evidence/v53_235_dependency_review.jsonl#V53-KHR-DIFFUSETRANSMISSIONTEACUP",
+    "dependency_evidence_sha256": "0cf82f5392eba451d02ebd16291393830e3c0d652bed5c6d2fb18a1abce022f1"
+  },
+  "V53-KHR-SHEENCHAIR": {
+    "repository": "muse-3d-objects",
+    "revision": "6809ba7bd1067609dc96d7ed6a64563f6e3ff9a8",
+    "original_sha256": "f0af2a2b102d28d540236306ae19f8fb36842df76bd38cf76f063f9bd2853399",
+    "primary_path": "Assets/International/V53-235/V53-KHR-SHEENCHAIR/SheenChair.glb",
+    "record": {
+      "path": "records/objects/part-007.jsonl",
+      "line": 121
+    },
+    "manifest_ref": "Master_Control/MASTER_MANIFEST.json#V53-KHR-SHEENCHAIR",
+    "files": [
+      {
+        "path": "Assets/International/V53-235/V53-KHR-SHEENCHAIR/SheenChair.glb",
+        "sha256": "f0af2a2b102d28d540236306ae19f8fb36842df76bd38cf76f063f9bd2853399",
+        "bytes": 4125648,
+        "git_blob": "6652347f769f090f76688b727134aef92a9213b9",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/6652347f769f090f76688b727134aef92a9213b9"
+      }
+    ],
+    "attribution_required": false,
+    "notice": "Wood-framed velvet sheen chair — Eric Chadwick; Wayfair, LLC. CC0-1.0: https://creativecommons.org/publicdomain/zero/1.0/.\nPublished source: https://github.com/KhronosGroup/glTF-Sample-Assets/tree/6927e3f720516e33929f0361d564a2c075f4b3d2/Models/SheenChair\nModel-specific source license evidence: https://github.com/KhronosGroup/glTF-Sample-Assets/blob/6927e3f720516e33929f0361d564a2c075f4b3d2/Models/SheenChair/README.md#legal\nUpstream/creation reference: https://github.com/KhronosGroup/glTF-Sample-Assets/tree/6927e3f720516e33929f0361d564a2c075f4b3d2/Models/SheenChair\nOriginal published GLB preserved unchanged: https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/6927e3f720516e33929f0361d564a2c075f4b3d2/Models/SheenChair/glTF-Binary/SheenChair.glb\nOriginal SHA-256: f0af2a2b102d28d540236306ae19f8fb36842df76bd38cf76f063f9bd2853399\nAttribution not required by CC0; preserve source credit for provenance.\nSource GLB references no external resources; embedded model/texture grant documented. Diagnostic visual screen showed no obvious third-party branding. No guarantee of undisclosed rights; runtime and advanced validation pending.\n",
+    "license_name": "CC0-1.0",
+    "license_verification_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_eligibility_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_production_selectable": false,
+    "license_evidence_path": "../Commercial_License_Register/license_policy_evidence/v53_235_source_review.jsonl#V53-KHR-SHEENCHAIR",
+    "license_evidence_sha256": "b1920178cf5daeca6cfe6b1cbf87bed8ec638d743fa8725b270516af1f3d59c6",
+    "dependency_evidence_ref": "license_policy_evidence/v53_235_dependency_review.jsonl#V53-KHR-SHEENCHAIR",
+    "dependency_evidence_sha256": "0a0f433a190d311b2591eb9329cf412ef041a6799e6ccb9e70284b44fefb3b48"
+  },
+  "V53-KHR-SPECULARSILKPOUF": {
+    "repository": "muse-3d-objects",
+    "revision": "6809ba7bd1067609dc96d7ed6a64563f6e3ff9a8",
+    "original_sha256": "a028bc6a7ac8981044fba414c1de633ac775b53602ad386f8ece74aec81d1006",
+    "primary_path": "Assets/International/V53-235/V53-KHR-SPECULARSILKPOUF/SpecularSilkPouf.glb",
+    "record": {
+      "path": "records/objects/part-007.jsonl",
+      "line": 122
+    },
+    "manifest_ref": "Master_Control/MASTER_MANIFEST.json#V53-KHR-SPECULARSILKPOUF",
+    "files": [
+      {
+        "path": "Assets/International/V53-235/V53-KHR-SPECULARSILKPOUF/SpecularSilkPouf.glb",
+        "sha256": "a028bc6a7ac8981044fba414c1de633ac775b53602ad386f8ece74aec81d1006",
+        "bytes": 4632512,
+        "git_blob": "42cf2085131b308464d829cb3bf12f11958fa67d",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/42cf2085131b308464d829cb3bf12f11958fa67d"
+      }
+    ],
+    "attribution_required": true,
+    "notice": "Specular shot-silk pouf — Eric Chadwick; Wayfair, LLC. CC-BY-4.0: https://creativecommons.org/licenses/by/4.0/.\nPublished source: https://github.com/KhronosGroup/glTF-Sample-Assets/tree/6927e3f720516e33929f0361d564a2c075f4b3d2/Models/SpecularSilkPouf\nModel-specific source license evidence: https://github.com/KhronosGroup/glTF-Sample-Assets/blob/6927e3f720516e33929f0361d564a2c075f4b3d2/Models/SpecularSilkPouf/README.md#legal\nUpstream/creation reference: https://github.com/KhronosGroup/glTF-Sample-Assets/tree/6927e3f720516e33929f0361d564a2c075f4b3d2/Models/SpecularSilkPouf\nOriginal published GLB preserved unchanged: https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/6927e3f720516e33929f0361d564a2c075f4b3d2/Models/SpecularSilkPouf/glTF-Binary/SpecularSilkPouf.glb\nOriginal SHA-256: a028bc6a7ac8981044fba414c1de633ac775b53602ad386f8ece74aec81d1006\nRetain creator, source, license and change notices upon redistribution.\nSource GLB references no external resources; embedded model/texture grant documented. Diagnostic visual screen showed no obvious third-party branding. No guarantee of undisclosed rights; runtime and advanced validation pending.\n",
+    "license_name": "CC-BY-4.0",
+    "license_verification_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_eligibility_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_production_selectable": false,
+    "license_evidence_path": "../Commercial_License_Register/license_policy_evidence/v53_235_source_review.jsonl#V53-KHR-SPECULARSILKPOUF",
+    "license_evidence_sha256": "02713fd3ccdc6eae0bb8df79729f60e0bba9d9c44dcef0f086f79c24e8f022e0",
+    "dependency_evidence_ref": "license_policy_evidence/v53_235_dependency_review.jsonl#V53-KHR-SPECULARSILKPOUF",
+    "dependency_evidence_sha256": "d3ccb170f170697288e4ca72cb2ed129b1cbbb820a47853f350db2bede1b5d42"
   }
 }

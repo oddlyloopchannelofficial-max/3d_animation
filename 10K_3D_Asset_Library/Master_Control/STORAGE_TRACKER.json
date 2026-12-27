@@ -1,5 +1,5 @@
 {
-  "version": 52,
+  "version": 53,
   "categories": {
     "muse-3d-historical-humans": {
       "remote_commit": "6fe35cf34ff1824448f44d70730cace2e3dfeb4e",
@@ -59,11 +59,11 @@
       "tracked_bytes_measurement_status": "HISTORICAL_NOT_RECOMPUTED"
     },
     "muse-3d-objects": {
-      "remote_commit": "d1cf82967ce4256ff34d575ce592d198e8616b50",
-      "downloads": 1174,
-      "raw_bytes": 3065869358,
-      "tracked_bytes": 2802435142,
-      "tracked_bytes_measurement_status": "HISTORICAL_NOT_RECOMPUTED"
+      "remote_commit": "6809ba7bd1067609dc96d7ed6a64563f6e3ff9a8",
+      "downloads": 1177,
+      "raw_bytes": 3079422546,
+      "tracked_bytes": 2816016198,
+      "tracked_bytes_measurement_status": "HISTORICAL_PLUS_VERIFIED_BATCH_235_ADDITIONS"
     },
     "muse-3d-materials": {
       "remote_commit": "50cc30f5bc4df3c0b37e9321ebda350b9e529e70",
@@ -78,8 +78,8 @@
   "projection_raw": 16501909470,
   "guaranteed_capacity": null,
   "actual_capacity_gap": null,
-  "tracked_snapshot_bytes": 3772892187,
-  "scope": "Category working trees from prior measurements plus packed additions. Excludes Git history and central repository. Actual free quota unknown.",
+  "tracked_snapshot_bytes": 3786473243,
+  "scope": "Category working trees from prior measurements plus packed additions. Excludes Git history and central repository. Actual free quota unknown. Three original GLBs, sidecars and previews added to historical estimate; no actual quota claim.",
   "additional_projected_raw_bytes": 22553098329,
   "limits": "https://docs.github.com/en/repositories/creating-and-managing-repositories/repository-limits",
   "limits_summary": "GitHub file enforcement 100 MB, push limit 2 GB, recommended repository size 10 GB. Check history size and provider restrictions before scaling.",

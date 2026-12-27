@@ -1,0 +1,171 @@
+{
+  "batch": 235,
+  "previous_master": "a6fa4c1161baa19d23d281065f28e5bed461706e",
+  "category_commit": "6809ba7bd1067609dc96d7ed6a64563f6e3ff9a8",
+  "category_repository": "oddlyloopchannelofficial-max/muse-3d-objects",
+  "new_registered": 3,
+  "old_registered": 3148,
+  "new_total": 3151,
+  "remaining_to_4000": 849,
+  "Indian": 576,
+  "International": 2575,
+  "original_bytes": 13553188,
+  "additional_expenditure_INR": 0,
+  "receipts": [
+    {
+      "id": "V53-KHR-DIFFUSETRANSMISSIONTEACUP",
+      "path": "Assets/International/V53-235/V53-KHR-DIFFUSETRANSMISSIONTEACUP/DiffuseTransmissionTeacup.glb",
+      "git_blob": "62a65993057147a8cb0c4a60a33d0062d522ad1f",
+      "original_sha256": "d4f567186fea262819aac6664cb9d7cef7f4600406038046771a69e10363935b",
+      "bytes": 4795028,
+      "byte_for_byte_match": true,
+      "pinned_commit": "6809ba7bd1067609dc96d7ed6a64563f6e3ff9a8"
+    },
+    {
+      "id": "V53-KHR-SHEENCHAIR",
+      "path": "Assets/International/V53-235/V53-KHR-SHEENCHAIR/SheenChair.glb",
+      "git_blob": "6652347f769f090f76688b727134aef92a9213b9",
+      "original_sha256": "f0af2a2b102d28d540236306ae19f8fb36842df76bd38cf76f063f9bd2853399",
+      "bytes": 4125648,
+      "byte_for_byte_match": true,
+      "pinned_commit": "6809ba7bd1067609dc96d7ed6a64563f6e3ff9a8"
+    },
+    {
+      "id": "V53-KHR-SPECULARSILKPOUF",
+      "path": "Assets/International/V53-235/V53-KHR-SPECULARSILKPOUF/SpecularSilkPouf.glb",
+      "git_blob": "42cf2085131b308464d829cb3bf12f11958fa67d",
+      "original_sha256": "a028bc6a7ac8981044fba414c1de633ac775b53602ad386f8ece74aec81d1006",
+      "bytes": 4632512,
+      "byte_for_byte_match": true,
+      "pinned_commit": "6809ba7bd1067609dc96d7ed6a64563f6e3ff9a8"
+    }
+  ],
+  "source_license_evidence": [
+    {
+      "asset_id": "V53-KHR-DIFFUSETRANSMISSIONTEACUP",
+      "source_url": "https://github.com/KhronosGroup/glTF-Sample-Assets/tree/6927e3f720516e33929f0361d564a2c075f4b3d2/Models/DiffuseTransmissionTeacup",
+      "source_download": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/6927e3f720516e33929f0361d564a2c075f4b3d2/Models/DiffuseTransmissionTeacup/glTF-Binary/DiffuseTransmissionTeacup.glb",
+      "source_commit": "6927e3f720516e33929f0361d564a2c075f4b3d2",
+      "model_specific_readme_url": "https://github.com/KhronosGroup/glTF-Sample-Assets/blob/6927e3f720516e33929f0361d564a2c075f4b3d2/Models/DiffuseTransmissionTeacup/README.md#legal",
+      "source_readme_git_blob": "44977f77c33e1944a714e4dc01278d465656084b",
+      "license": "CC0-1.0",
+      "official_license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_creator": "Poly Haven; Eric Chadwick (glTF edits)",
+      "publisher": "Khronos Group sample asset; Poly Haven original",
+      "source_notice_path": "Licenses/V53-KHR-DIFFUSETRANSMISSIONTEACUP.txt",
+      "source_notice_sha256": "43b8de03f79b468ed16e39ed1ab05944ad09375f15ee88de3621a6479e7b1a39",
+      "source_grant": "MODEL_SPECIFIC_GRANT_MATCHED",
+      "underlying_source": "https://polyhaven.com/a/tea_set_01",
+      "third_party_review": "Source legal section covers model and textures; no external resource URIs; single diagnostic render screened for obvious branding; no guarantee of undisclosed rights.",
+      "commercial_use": true,
+      "redistribution": true,
+      "modification": true,
+      "attribution_required": false,
+      "review_date": "2026-12-27"
+    },
+    {
+      "asset_id": "V53-KHR-SHEENCHAIR",
+      "source_url": "https://github.com/KhronosGroup/glTF-Sample-Assets/tree/6927e3f720516e33929f0361d564a2c075f4b3d2/Models/SheenChair",
+      "source_download": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/6927e3f720516e33929f0361d564a2c075f4b3d2/Models/SheenChair/glTF-Binary/SheenChair.glb",
+      "source_commit": "6927e3f720516e33929f0361d564a2c075f4b3d2",
+      "model_specific_readme_url": "https://github.com/KhronosGroup/glTF-Sample-Assets/blob/6927e3f720516e33929f0361d564a2c075f4b3d2/Models/SheenChair/README.md#legal",
+      "source_readme_git_blob": "65214853928f23b9f3aae80473b67a3b4af15e3f",
+      "license": "CC0-1.0",
+      "official_license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_creator": "Eric Chadwick; Wayfair, LLC",
+      "publisher": "Khronos Group sample assets",
+      "source_notice_path": "Licenses/V53-KHR-SHEENCHAIR.txt",
+      "source_notice_sha256": "a525e5b70ee78fe75b69d7308dee4a9bc6a5071aa645c238ecdba5c41edd07b9",
+      "source_grant": "MODEL_SPECIFIC_GRANT_MATCHED",
+      "underlying_source": "https://github.com/KhronosGroup/glTF-Sample-Assets/tree/6927e3f720516e33929f0361d564a2c075f4b3d2/Models/SheenChair",
+      "third_party_review": "Source legal section covers model and textures; no external resource URIs; single diagnostic render screened for obvious branding; no guarantee of undisclosed rights.",
+      "commercial_use": true,
+      "redistribution": true,
+      "modification": true,
+      "attribution_required": false,
+      "review_date": "2026-12-27"
+    },
+    {
+      "asset_id": "V53-KHR-SPECULARSILKPOUF",
+      "source_url": "https://github.com/KhronosGroup/glTF-Sample-Assets/tree/6927e3f720516e33929f0361d564a2c075f4b3d2/Models/SpecularSilkPouf",
+      "source_download": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/6927e3f720516e33929f0361d564a2c075f4b3d2/Models/SpecularSilkPouf/glTF-Binary/SpecularSilkPouf.glb",
+      "source_commit": "6927e3f720516e33929f0361d564a2c075f4b3d2",
+      "model_specific_readme_url": "https://github.com/KhronosGroup/glTF-Sample-Assets/blob/6927e3f720516e33929f0361d564a2c075f4b3d2/Models/SpecularSilkPouf/README.md#legal",
+      "source_readme_git_blob": "72b690c602af1e02e1df9247b96e613fec403b45",
+      "license": "CC-BY-4.0",
+      "official_license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_creator": "Eric Chadwick; Wayfair, LLC",
+      "publisher": "Khronos Group sample assets",
+      "source_notice_path": "Licenses/V53-KHR-SPECULARSILKPOUF.txt",
+      "source_notice_sha256": "46ef6daa87e09e665b38d026bcd97851c820ec75079dc134165cfa6824f1204c",
+      "source_grant": "MODEL_SPECIFIC_GRANT_MATCHED",
+      "underlying_source": "https://github.com/KhronosGroup/glTF-Sample-Assets/tree/6927e3f720516e33929f0361d564a2c075f4b3d2/Models/SpecularSilkPouf",
+      "third_party_review": "Source legal section covers model and textures; no external resource URIs; single diagnostic render screened for obvious branding; no guarantee of undisclosed rights.",
+      "commercial_use": true,
+      "redistribution": true,
+      "modification": true,
+      "attribution_required": true,
+      "review_date": "2026-12-27"
+    }
+  ],
+  "dependency_evidence": [
+    {
+      "asset_id": "V53-KHR-DIFFUSETRANSMISSIONTEACUP",
+      "original_sha256": "d4f567186fea262819aac6664cb9d7cef7f4600406038046771a69e10363935b",
+      "format": "GLB",
+      "external_uris": [],
+      "images": 6,
+      "textures": 6,
+      "all_resources_embedded": true,
+      "license_dependency_basis": "Model-specific source credits and licenses include model and textures. No external references in GLB. No README reference photographs redistributed.",
+      "verification": "GLB header, buffers, image references and Blender import inspected; SHA-256 computed on local original; independent remote GitHub readback matched source bytes exactly.",
+      "review_date": "2026-12-27"
+    },
+    {
+      "asset_id": "V53-KHR-SHEENCHAIR",
+      "original_sha256": "f0af2a2b102d28d540236306ae19f8fb36842df76bd38cf76f063f9bd2853399",
+      "format": "GLB",
+      "external_uris": [],
+      "images": 7,
+      "textures": 7,
+      "all_resources_embedded": true,
+      "license_dependency_basis": "Model-specific source credits and licenses include model and textures. No external references in GLB. No README reference photographs redistributed.",
+      "verification": "GLB header, buffers, image references and Blender import inspected; SHA-256 computed on local original; independent remote GitHub readback matched source bytes exactly.",
+      "review_date": "2026-12-27"
+    },
+    {
+      "asset_id": "V53-KHR-SPECULARSILKPOUF",
+      "original_sha256": "a028bc6a7ac8981044fba414c1de633ac775b53602ad386f8ece74aec81d1006",
+      "format": "GLB",
+      "external_uris": [],
+      "images": 2,
+      "textures": 2,
+      "all_resources_embedded": true,
+      "license_dependency_basis": "Model-specific source credits and licenses include model and textures. No external references in GLB. No README reference photographs redistributed.",
+      "verification": "GLB header, buffers, image references and Blender import inspected; SHA-256 computed on local original; independent remote GitHub readback matched source bytes exactly.",
+      "review_date": "2026-12-27"
+    }
+  ],
+  "visual_review": "Single diagnostic view per candidate, prior Blender script",
+  "duplicate_checks": {
+    "exact_hash_matches": 0,
+    "normalized_fingerprint_matches": 0,
+    "prior_available_geometry_fingerprints": 3146,
+    "source_identity_matches": 0
+  },
+  "held_candidates": [
+    {
+      "name": "TrafficCone",
+      "status": "HOLD_NOT_COUNTED",
+      "reason": "Comparative extension test scene containing two repeated cone models; strict standalone eligibility not accepted."
+    },
+    {
+      "name": "ScatterAnemone",
+      "status": "NOT_ACQUIRED",
+      "reason": "Source binary fetch transport closed; no original downloaded."
+    }
+  ],
+  "fresh_originals_byte_matched": true,
+  "production_approved": 0,
+  "muse_runtime_tested": false
+}
