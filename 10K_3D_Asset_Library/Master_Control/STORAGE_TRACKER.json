@@ -1,5 +1,5 @@
 {
-  "version": 57,
+  "version": 58,
   "categories": {
     "muse-3d-historical-humans": {
       "remote_commit": "6fe35cf34ff1824448f44d70730cace2e3dfeb4e",
@@ -37,11 +37,11 @@
       "tracked_bytes_measurement_status": "HISTORICAL_NOT_RECOMPUTED"
     },
     "muse-3d-architecture": {
-      "remote_commit": "7e23c7687f6afc0905f966b8426fb3d19f04471b",
-      "downloads": 473,
-      "raw_bytes": 596293454,
-      "tracked_bytes": 543606166,
-      "tracked_bytes_measurement_status": "HISTORICAL_PLUS_VERIFIED_BATCH_239_ADDITIONS",
+      "remote_commit": "28b0e5e26e7f56727d61cd3b38baeedbf980bede",
+      "downloads": 488,
+      "raw_bytes": 598652678,
+      "tracked_bytes": 546146689,
+      "tracked_bytes_measurement_status": "HISTORICAL_PLUS_VERIFIED_BATCH_240_ADDITIONS",
       "supplementary_109_archive_bytes": 1054153
     },
     "muse-3d-environments": {
@@ -78,7 +78,7 @@
   "projection_raw": 16501909470,
   "guaranteed_capacity": null,
   "actual_capacity_gap": null,
-  "tracked_snapshot_bytes": 3789663179,
+  "tracked_snapshot_bytes": 3792203702,
   "scope": "Historical path-byte estimates plus verified new batch additions; actual Git history/storage quota not measured.",
   "additional_projected_raw_bytes": 22553098329,
   "limits": "https://docs.github.com/en/repositories/creating-and-managing-repositories/repository-limits",

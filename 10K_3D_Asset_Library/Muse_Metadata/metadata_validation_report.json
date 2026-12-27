@@ -1,15 +1,15 @@
 {
-  "checkpoint": "cb18af5f7c8e9fb6065178b4e4bfb1938696f7a4",
-  "assets": 3197,
-  "canonical_rows": 3197,
+  "checkpoint": "0c8dd657147a806c659243db374c32550fbdc317",
+  "assets": 3212,
+  "canonical_rows": 3212,
   "no_duplicate_ids": true,
   "no_orphan_metadata": true,
   "category_match": true,
   "original_sha256_preserved": true,
   "license_fields_preserved": true,
   "jsonl_csv_parse_pass": true,
-  "search_coverage": 3197,
-  "retrieval_reference_coverage": 3197,
+  "search_coverage": 3212,
+  "retrieval_reference_coverage": 3212,
   "fresh_remote_retrieval_samples": [
     {
       "id": "V38-KENNEY-HOLIDAY-KIT-REINDEER",
@@ -123,9 +123,9 @@
       "errors": []
     }
   ],
-  "existing_quality_measurement_coverage": 3197,
-  "fresh_original_parse_coverage": 1639,
-  "license_registry_consistent": 3197,
+  "existing_quality_measurement_coverage": 3212,
+  "fresh_original_parse_coverage": 1654,
+  "license_registry_consistent": 3212,
   "full_technical_validation": "PENDING",
   "connected_muse_runtime": "NOT_TESTED",
   "noncounted_reference_records": 7,
@@ -135,22 +135,22 @@
     "objects": 1196,
     "animals": 127,
     "birds aquatic": 136,
-    "architecture": 473,
+    "architecture": 488,
     "modern humans": 83,
     "environments": 337,
     "clothing": 82,
     "materials": 7,
     "historical humans": 28
   },
-  "schema_validation_pass": 3197,
+  "schema_validation_pass": 3212,
   "json_schema_validation": {
     "status": "PASS",
-    "validated_records_this_batch": 14
+    "validated_records_this_batch": 15
   },
-  "previous_canonical_records_preserved_exactly": 3183,
-  "new_canonical_records": 14,
-  "new_pinned_remote_originals_verified": 14,
-  "texture_placements_verified": 14,
+  "previous_canonical_records_preserved_exactly": 3197,
+  "new_canonical_records": 15,
+  "new_pinned_remote_originals_verified": 15,
+  "texture_placements_verified": 15,
   "vehicle_subtype_distribution": {
     "Trains railway": 18,
     "Motorcycles scooters bicycles": 23,
@@ -165,244 +165,471 @@
   "vehicle_details_extension": "Optional additional field allowed by existing V42 schema; untested fields explicitly pending.",
   "prior_search_tests": null,
   "previous_remote_retrieval_samples_reused": true,
-  "prior_remote_retrieval_samples_note": "Historical evidence preserved; 14 original GLBs retrieved byte-for-byte.",
+  "prior_remote_retrieval_samples_note": "Historical evidence preserved; 15 original GLTF packages retrieved byte-for-byte.",
   "new_originals_remote_checks": [
     {
-      "id": "V57-KAYKIT-DUNGEON-BARRIER-CORNER",
-      "path": "Assets/International/V57-239/V57-KAYKIT-DUNGEON-BARRIER-CORNER/barrier_corner.gltf.glb",
-      "original_sha256": "b78a21661f4acd0d76176cf0dc11fcfc3f5bd8a2de72d251f1551497aa78598c",
+      "id": "V58-KAYKIT-MEDIEVAL-HEX-BUILDING-ARCHERYRANGE-BLUE",
+      "path": "Assets/International/V58-240/V58-KAYKIT-MEDIEVAL-HEX-BUILDING-ARCHERYRANGE-BLUE/building_archeryrange_blue.gltf",
+      "original_sha256": "d1bda2174779c08e01ef3ea79695a8bad11ba710ce19f49c3934386568eedb85",
       "files": [
         {
-          "path": "Assets/International/V57-239/V57-KAYKIT-DUNGEON-BARRIER-CORNER/barrier_corner.gltf.glb",
-          "sha256": "b78a21661f4acd0d76176cf0dc11fcfc3f5bd8a2de72d251f1551497aa78598c",
-          "bytes": 26116,
-          "git_blob": "9222c56f87c3db72f5f254fddd36dd43276b14fd",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/9222c56f87c3db72f5f254fddd36dd43276b14fd"
+          "path": "Assets/International/V58-240/V58-KAYKIT-MEDIEVAL-HEX-BUILDING-ARCHERYRANGE-BLUE/building_archeryrange_blue.gltf",
+          "sha256": "d1bda2174779c08e01ef3ea79695a8bad11ba710ce19f49c3934386568eedb85",
+          "bytes": 3090,
+          "git_blob": "10a446ddbf2ef737d0d2a1873cd21236b40c10fd",
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/10a446ddbf2ef737d0d2a1873cd21236b40c10fd"
+        },
+        {
+          "path": "Assets/International/V58-240/V58-KAYKIT-MEDIEVAL-HEX-BUILDING-ARCHERYRANGE-BLUE/building_archeryrange_blue.bin",
+          "sha256": "10c8477c5c7d53e8d6062e9dd45f24e79114fe44bdd1b94b0cb5152c3e6fb3a9",
+          "bytes": 202372,
+          "git_blob": "b6e277bcd60acef938ad2e7fa0235f2541dc056e",
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/b6e277bcd60acef938ad2e7fa0235f2541dc056e"
+        },
+        {
+          "path": "Assets/International/V58-240/V58-KAYKIT-MEDIEVAL-HEX-BUILDING-ARCHERYRANGE-BLUE/hexagons_medieval.png",
+          "sha256": "5301a06866ba3be68dcc14cc429bd6d0f69004b72884283715d7e233f2e9782e",
+          "bytes": 15783,
+          "git_blob": "14cdc253646e4dba3cb7a267a6f7399b78ba2231",
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/14cdc253646e4dba3cb7a267a6f7399b78ba2231"
         }
       ],
-      "geometry": "088e3d7c928b48fc31a3ada9bda5ac9186722bac379b902687dfad9cef255468",
-      "remote_original_files_verified": 1,
+      "geometry": "01fa1fe8f04983a41144e62b149cd8e63911128efdee5354eb1497b489dfb1ba",
+      "remote_original_files_verified": 3,
       "license": "CC0-1.0"
     },
     {
-      "id": "V57-KAYKIT-DUNGEON-FLOOR-FOUNDATION-ALLSIDES",
-      "path": "Assets/International/V57-239/V57-KAYKIT-DUNGEON-FLOOR-FOUNDATION-ALLSIDES/floor_foundation_allsides.gltf.glb",
-      "original_sha256": "5b167b3f5fbc0d8a61c5681d028590e78f27f15ff3da3e171ba9c898ed051408",
+      "id": "V58-KAYKIT-MEDIEVAL-HEX-BUILDING-BARRACKS-BLUE",
+      "path": "Assets/International/V58-240/V58-KAYKIT-MEDIEVAL-HEX-BUILDING-BARRACKS-BLUE/building_barracks_blue.gltf",
+      "original_sha256": "a4f3aaa7ebb33cf0d86a139941b350e580e3e1376e3ead99a5aaecb5de2f3817",
       "files": [
         {
-          "path": "Assets/International/V57-239/V57-KAYKIT-DUNGEON-FLOOR-FOUNDATION-ALLSIDES/floor_foundation_allsides.gltf.glb",
-          "sha256": "5b167b3f5fbc0d8a61c5681d028590e78f27f15ff3da3e171ba9c898ed051408",
-          "bytes": 44944,
-          "git_blob": "7d9366690a13d07c199db97014f6f6025f5ce261",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/7d9366690a13d07c199db97014f6f6025f5ce261"
+          "path": "Assets/International/V58-240/V58-KAYKIT-MEDIEVAL-HEX-BUILDING-BARRACKS-BLUE/building_barracks_blue.gltf",
+          "sha256": "a4f3aaa7ebb33cf0d86a139941b350e580e3e1376e3ead99a5aaecb5de2f3817",
+          "bytes": 3078,
+          "git_blob": "aee98cc91e1315ed2dc983c5b7838a3b3b9f4d8f",
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/aee98cc91e1315ed2dc983c5b7838a3b3b9f4d8f"
+        },
+        {
+          "path": "Assets/International/V58-240/V58-KAYKIT-MEDIEVAL-HEX-BUILDING-BARRACKS-BLUE/building_barracks_blue.bin",
+          "sha256": "e3613795eeb9a6366920771b7b1c2b67b2b1df8c39b3ac82edc22d816c18499e",
+          "bytes": 229676,
+          "git_blob": "1346c5db6f8faf3995212bade3c095464ce1503d",
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/1346c5db6f8faf3995212bade3c095464ce1503d"
+        },
+        {
+          "path": "Assets/International/V58-240/V58-KAYKIT-MEDIEVAL-HEX-BUILDING-BARRACKS-BLUE/hexagons_medieval.png",
+          "sha256": "5301a06866ba3be68dcc14cc429bd6d0f69004b72884283715d7e233f2e9782e",
+          "bytes": 15783,
+          "git_blob": "14cdc253646e4dba3cb7a267a6f7399b78ba2231",
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/14cdc253646e4dba3cb7a267a6f7399b78ba2231"
         }
       ],
-      "geometry": "8f31aa677f5ac21e7287bab4b700e2e3b1b372ff9821232571db4b54d77730b4",
-      "remote_original_files_verified": 1,
+      "geometry": "53eeb2aea249901b8b05d23ed8aca49e278b496bce3a6363e689e2ce66e80f8c",
+      "remote_original_files_verified": 3,
       "license": "CC0-1.0"
     },
     {
-      "id": "V57-KAYKIT-DUNGEON-FLOOR-TILE-BIG-GRATE",
-      "path": "Assets/International/V57-239/V57-KAYKIT-DUNGEON-FLOOR-TILE-BIG-GRATE/floor_tile_big_grate.gltf.glb",
-      "original_sha256": "6c393b10cb00ad69177f58d1b30af05f3c7f350bc331508529ef6323ff9efae3",
+      "id": "V58-KAYKIT-MEDIEVAL-HEX-BUILDING-BLACKSMITH-BLUE",
+      "path": "Assets/International/V58-240/V58-KAYKIT-MEDIEVAL-HEX-BUILDING-BLACKSMITH-BLUE/building_blacksmith_blue.gltf",
+      "original_sha256": "b9b76474cde5a379334b31cf8ef108c26e8051b6f7560402cd7c2a100fb4bf54",
       "files": [
         {
-          "path": "Assets/International/V57-239/V57-KAYKIT-DUNGEON-FLOOR-TILE-BIG-GRATE/floor_tile_big_grate.gltf.glb",
-          "sha256": "6c393b10cb00ad69177f58d1b30af05f3c7f350bc331508529ef6323ff9efae3",
-          "bytes": 36296,
-          "git_blob": "56ff3f57b0130ecf695fdce200b94d1505b4a638",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/56ff3f57b0130ecf695fdce200b94d1505b4a638"
+          "path": "Assets/International/V58-240/V58-KAYKIT-MEDIEVAL-HEX-BUILDING-BLACKSMITH-BLUE/building_blacksmith_blue.gltf",
+          "sha256": "b9b76474cde5a379334b31cf8ef108c26e8051b6f7560402cd7c2a100fb4bf54",
+          "bytes": 3103,
+          "git_blob": "e428d9e8ab287b41537b8985f6521580c678db4b",
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/e428d9e8ab287b41537b8985f6521580c678db4b"
+        },
+        {
+          "path": "Assets/International/V58-240/V58-KAYKIT-MEDIEVAL-HEX-BUILDING-BLACKSMITH-BLUE/building_blacksmith_blue.bin",
+          "sha256": "2b5f91972249f3b4acee5d293b0291769213f3bd6272bd3fdacbd2b113b82853",
+          "bytes": 123036,
+          "git_blob": "d2b30606ea933e0afeb5bc7cb707dcd7e1cc2c8e",
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/d2b30606ea933e0afeb5bc7cb707dcd7e1cc2c8e"
+        },
+        {
+          "path": "Assets/International/V58-240/V58-KAYKIT-MEDIEVAL-HEX-BUILDING-BLACKSMITH-BLUE/hexagons_medieval.png",
+          "sha256": "5301a06866ba3be68dcc14cc429bd6d0f69004b72884283715d7e233f2e9782e",
+          "bytes": 15783,
+          "git_blob": "14cdc253646e4dba3cb7a267a6f7399b78ba2231",
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/14cdc253646e4dba3cb7a267a6f7399b78ba2231"
         }
       ],
-      "geometry": "c9aedb1cb2e8fba4fd6d35aeb47a1ea8fa6920ed28a1f39cff8f594ffc74c1bc",
-      "remote_original_files_verified": 1,
+      "geometry": "a3f1e3826f1db8a26ff1df164bfb0095c93213af43d4b5ac502547a484cd4e60",
+      "remote_original_files_verified": 3,
       "license": "CC0-1.0"
     },
     {
-      "id": "V57-KAYKIT-DUNGEON-FLOOR-TILE-SMALL-DECORATED",
-      "path": "Assets/International/V57-239/V57-KAYKIT-DUNGEON-FLOOR-TILE-SMALL-DECORATED/floor_tile_small_decorated.gltf.glb",
-      "original_sha256": "4dd8a74dc00c2272957938f1612c730e06bfddca7a9d9cdc6f316594d4a0f3cf",
+      "id": "V58-KAYKIT-MEDIEVAL-HEX-BUILDING-CASTLE-BLUE",
+      "path": "Assets/International/V58-240/V58-KAYKIT-MEDIEVAL-HEX-BUILDING-CASTLE-BLUE/building_castle_blue.gltf",
+      "original_sha256": "f23ede8641122d2226f02a5fdb4957dfedec99accf27240f07ef7fb312696759",
       "files": [
         {
-          "path": "Assets/International/V57-239/V57-KAYKIT-DUNGEON-FLOOR-TILE-SMALL-DECORATED/floor_tile_small_decorated.gltf.glb",
-          "sha256": "4dd8a74dc00c2272957938f1612c730e06bfddca7a9d9cdc6f316594d4a0f3cf",
-          "bytes": 40812,
-          "git_blob": "47e9eebb55f0cd6f10c02419ba361adca39fb81d",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/47e9eebb55f0cd6f10c02419ba361adca39fb81d"
+          "path": "Assets/International/V58-240/V58-KAYKIT-MEDIEVAL-HEX-BUILDING-CASTLE-BLUE/building_castle_blue.gltf",
+          "sha256": "f23ede8641122d2226f02a5fdb4957dfedec99accf27240f07ef7fb312696759",
+          "bytes": 3072,
+          "git_blob": "4bef1d6389808a1d9c9b0987dfb77292f65a4145",
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/4bef1d6389808a1d9c9b0987dfb77292f65a4145"
+        },
+        {
+          "path": "Assets/International/V58-240/V58-KAYKIT-MEDIEVAL-HEX-BUILDING-CASTLE-BLUE/building_castle_blue.bin",
+          "sha256": "519004b02fe38eeadecf1f12722e47e40c342fa4bb01ade370734c63936d66a5",
+          "bytes": 317732,
+          "git_blob": "b1c22c0fffc91d18d0d198d4d09eb9c0c890bdb9",
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/b1c22c0fffc91d18d0d198d4d09eb9c0c890bdb9"
+        },
+        {
+          "path": "Assets/International/V58-240/V58-KAYKIT-MEDIEVAL-HEX-BUILDING-CASTLE-BLUE/hexagons_medieval.png",
+          "sha256": "5301a06866ba3be68dcc14cc429bd6d0f69004b72884283715d7e233f2e9782e",
+          "bytes": 15783,
+          "git_blob": "14cdc253646e4dba3cb7a267a6f7399b78ba2231",
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/14cdc253646e4dba3cb7a267a6f7399b78ba2231"
         }
       ],
-      "geometry": "6430598294e11e8987357b8371dbd9cb654934cae7557d0a47a475689d53063f",
-      "remote_original_files_verified": 1,
+      "geometry": "12952d5a4a60caec74e42d38a2a141b953fc1df349cd82c7d188c1c5776d1aca",
+      "remote_original_files_verified": 3,
       "license": "CC0-1.0"
     },
     {
-      "id": "V57-KAYKIT-DUNGEON-PILLAR-DECORATED",
-      "path": "Assets/International/V57-239/V57-KAYKIT-DUNGEON-PILLAR-DECORATED/pillar_decorated.gltf.glb",
-      "original_sha256": "eecf7d454a1b6767a113e2490cb1536134abea0b57329a50cf2250d3ed8e2f65",
+      "id": "V58-KAYKIT-MEDIEVAL-HEX-BUILDING-CHURCH-BLUE",
+      "path": "Assets/International/V58-240/V58-KAYKIT-MEDIEVAL-HEX-BUILDING-CHURCH-BLUE/building_church_blue.gltf",
+      "original_sha256": "ac2d9dfbdcffd1604e1522ddb26fe27c1feae2bc01bf90664c8044b22926867b",
       "files": [
         {
-          "path": "Assets/International/V57-239/V57-KAYKIT-DUNGEON-PILLAR-DECORATED/pillar_decorated.gltf.glb",
-          "sha256": "eecf7d454a1b6767a113e2490cb1536134abea0b57329a50cf2250d3ed8e2f65",
-          "bytes": 62460,
-          "git_blob": "7eda56c427e1824bca02b03f1eca93696302a1aa",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/7eda56c427e1824bca02b03f1eca93696302a1aa"
+          "path": "Assets/International/V58-240/V58-KAYKIT-MEDIEVAL-HEX-BUILDING-CHURCH-BLUE/building_church_blue.gltf",
+          "sha256": "ac2d9dfbdcffd1604e1522ddb26fe27c1feae2bc01bf90664c8044b22926867b",
+          "bytes": 3089,
+          "git_blob": "df0c0308da6d739ecadefa731385d66b0e5cc916",
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/df0c0308da6d739ecadefa731385d66b0e5cc916"
+        },
+        {
+          "path": "Assets/International/V58-240/V58-KAYKIT-MEDIEVAL-HEX-BUILDING-CHURCH-BLUE/building_church_blue.bin",
+          "sha256": "f1609a2910972dd82f948b7265e65646a93cbe303d5deb7c69d5b3d6f4f50dda",
+          "bytes": 89736,
+          "git_blob": "7ed9f2419a33cc2cf6ddf88544939facb15ecf03",
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/7ed9f2419a33cc2cf6ddf88544939facb15ecf03"
+        },
+        {
+          "path": "Assets/International/V58-240/V58-KAYKIT-MEDIEVAL-HEX-BUILDING-CHURCH-BLUE/hexagons_medieval.png",
+          "sha256": "5301a06866ba3be68dcc14cc429bd6d0f69004b72884283715d7e233f2e9782e",
+          "bytes": 15783,
+          "git_blob": "14cdc253646e4dba3cb7a267a6f7399b78ba2231",
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/14cdc253646e4dba3cb7a267a6f7399b78ba2231"
         }
       ],
-      "geometry": "ac5f0e301e3091ae7c5fa97aac528a023365f24bc4c6209f21e312ff4307309a",
-      "remote_original_files_verified": 1,
+      "geometry": "ff9c0f9b917f4113a34c4c3c9bdbd74e84dd9f188a9d6df0a1c7645d2e91c261",
+      "remote_original_files_verified": 3,
       "license": "CC0-1.0"
     },
     {
-      "id": "V57-KAYKIT-DUNGEON-STAIRS-WALLED",
-      "path": "Assets/International/V57-239/V57-KAYKIT-DUNGEON-STAIRS-WALLED/stairs_walled.gltf.glb",
-      "original_sha256": "1ebdaebab2d79cfb717ebfc4ccf889c0a5a391d7f847281d849f5171b8bce658",
+      "id": "V58-KAYKIT-MEDIEVAL-HEX-BUILDING-HOME-A-BLUE",
+      "path": "Assets/International/V58-240/V58-KAYKIT-MEDIEVAL-HEX-BUILDING-HOME-A-BLUE/building_home_A_blue.gltf",
+      "original_sha256": "60b3568e086d586b491eed8168c46acb61bb9670fb2c296faa64929b18dfcbea",
       "files": [
         {
-          "path": "Assets/International/V57-239/V57-KAYKIT-DUNGEON-STAIRS-WALLED/stairs_walled.gltf.glb",
-          "sha256": "1ebdaebab2d79cfb717ebfc4ccf889c0a5a391d7f847281d849f5171b8bce658",
-          "bytes": 72072,
-          "git_blob": "1b7da3c55996a77ede474fadcc93c1bb06aea41b",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/1b7da3c55996a77ede474fadcc93c1bb06aea41b"
+          "path": "Assets/International/V58-240/V58-KAYKIT-MEDIEVAL-HEX-BUILDING-HOME-A-BLUE/building_home_A_blue.gltf",
+          "sha256": "60b3568e086d586b491eed8168c46acb61bb9670fb2c296faa64929b18dfcbea",
+          "bytes": 3090,
+          "git_blob": "885c5741a74ac355cdf136d7d6753d0ac0eb0568",
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/885c5741a74ac355cdf136d7d6753d0ac0eb0568"
+        },
+        {
+          "path": "Assets/International/V58-240/V58-KAYKIT-MEDIEVAL-HEX-BUILDING-HOME-A-BLUE/building_home_A_blue.bin",
+          "sha256": "31c30bc9d4fb9ac6182e20331f2501ec153131ca01a57d8412a6b8e6219c23fd",
+          "bytes": 55348,
+          "git_blob": "e39e8b69221983fa326441b148cfe06318aa6720",
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/e39e8b69221983fa326441b148cfe06318aa6720"
+        },
+        {
+          "path": "Assets/International/V58-240/V58-KAYKIT-MEDIEVAL-HEX-BUILDING-HOME-A-BLUE/hexagons_medieval.png",
+          "sha256": "5301a06866ba3be68dcc14cc429bd6d0f69004b72884283715d7e233f2e9782e",
+          "bytes": 15783,
+          "git_blob": "14cdc253646e4dba3cb7a267a6f7399b78ba2231",
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/14cdc253646e4dba3cb7a267a6f7399b78ba2231"
         }
       ],
-      "geometry": "5e7b766de5d049a39eab028d6060a6e736d050b1f5834541497d08c460855b56",
-      "remote_original_files_verified": 1,
+      "geometry": "9bff6ac81edc304f12f6ffcdc4c5650cf9fe0897012ae9c03e3ded98943048b3",
+      "remote_original_files_verified": 3,
       "license": "CC0-1.0"
     },
     {
-      "id": "V57-KAYKIT-DUNGEON-STAIRS-WOOD",
-      "path": "Assets/International/V57-239/V57-KAYKIT-DUNGEON-STAIRS-WOOD/stairs_wood.gltf.glb",
-      "original_sha256": "3b2cf5c08aec60ea7b217e1c499885d803419dc39a2968e8da0da5e725adb140",
+      "id": "V58-KAYKIT-MEDIEVAL-HEX-BUILDING-HOME-B-BLUE",
+      "path": "Assets/International/V58-240/V58-KAYKIT-MEDIEVAL-HEX-BUILDING-HOME-B-BLUE/building_home_B_blue.gltf",
+      "original_sha256": "bf503f4edcd3a744a021ccdd5b9215f6c8934ef87fa44d95632cb653422797eb",
       "files": [
         {
-          "path": "Assets/International/V57-239/V57-KAYKIT-DUNGEON-STAIRS-WOOD/stairs_wood.gltf.glb",
-          "sha256": "3b2cf5c08aec60ea7b217e1c499885d803419dc39a2968e8da0da5e725adb140",
-          "bytes": 34632,
-          "git_blob": "1852cd6ec6994479d0a3f25090943c51ab35297c",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/1852cd6ec6994479d0a3f25090943c51ab35297c"
+          "path": "Assets/International/V58-240/V58-KAYKIT-MEDIEVAL-HEX-BUILDING-HOME-B-BLUE/building_home_B_blue.gltf",
+          "sha256": "bf503f4edcd3a744a021ccdd5b9215f6c8934ef87fa44d95632cb653422797eb",
+          "bytes": 3090,
+          "git_blob": "c566f9b0f3d8ca6c2356be1d45dfc9d937b0ca37",
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/c566f9b0f3d8ca6c2356be1d45dfc9d937b0ca37"
+        },
+        {
+          "path": "Assets/International/V58-240/V58-KAYKIT-MEDIEVAL-HEX-BUILDING-HOME-B-BLUE/building_home_B_blue.bin",
+          "sha256": "a9736eef43b33d8963f1f54b709eb4395cd5069aa6317b09856687d4045059ca",
+          "bytes": 82120,
+          "git_blob": "c0384f0fc724de5342a3ce9bc583ba3b2af5d66e",
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/c0384f0fc724de5342a3ce9bc583ba3b2af5d66e"
+        },
+        {
+          "path": "Assets/International/V58-240/V58-KAYKIT-MEDIEVAL-HEX-BUILDING-HOME-B-BLUE/hexagons_medieval.png",
+          "sha256": "5301a06866ba3be68dcc14cc429bd6d0f69004b72884283715d7e233f2e9782e",
+          "bytes": 15783,
+          "git_blob": "14cdc253646e4dba3cb7a267a6f7399b78ba2231",
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/14cdc253646e4dba3cb7a267a6f7399b78ba2231"
         }
       ],
-      "geometry": "25944344b17a66ececf4468ade91136719a2bdae7014b8a8c70da5bcdcd28edd",
-      "remote_original_files_verified": 1,
+      "geometry": "eec4e9ac7bb8324debc777c6109bcd808d86ec13d88d2a65d6b4d8225b8ce30a",
+      "remote_original_files_verified": 3,
       "license": "CC0-1.0"
     },
     {
-      "id": "V57-KAYKIT-DUNGEON-WALL-ARCHED",
-      "path": "Assets/International/V57-239/V57-KAYKIT-DUNGEON-WALL-ARCHED/wall_arched.gltf.glb",
-      "original_sha256": "916a7d81b8d6ebddb069440a0f9ecb14c9c2a1e5cd7769acf2218d630bd56cb8",
+      "id": "V58-KAYKIT-MEDIEVAL-HEX-BUILDING-LUMBERMILL-BLUE",
+      "path": "Assets/International/V58-240/V58-KAYKIT-MEDIEVAL-HEX-BUILDING-LUMBERMILL-BLUE/building_lumbermill_blue.gltf",
+      "original_sha256": "bf6ff5811c7e4aac10dbd32d0cb26b2dda6e31b894726bf9d567371a0fb1f1b4",
       "files": [
         {
-          "path": "Assets/International/V57-239/V57-KAYKIT-DUNGEON-WALL-ARCHED/wall_arched.gltf.glb",
-          "sha256": "916a7d81b8d6ebddb069440a0f9ecb14c9c2a1e5cd7769acf2218d630bd56cb8",
-          "bytes": 69124,
-          "git_blob": "d049ace889b606edb5d638b9996aeb580f095387",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/d049ace889b606edb5d638b9996aeb580f095387"
+          "path": "Assets/International/V58-240/V58-KAYKIT-MEDIEVAL-HEX-BUILDING-LUMBERMILL-BLUE/building_lumbermill_blue.gltf",
+          "sha256": "bf6ff5811c7e4aac10dbd32d0cb26b2dda6e31b894726bf9d567371a0fb1f1b4",
+          "bytes": 7358,
+          "git_blob": "af4545b1ccdc46aabc46bfc563dba0798b1441eb",
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/af4545b1ccdc46aabc46bfc563dba0798b1441eb"
+        },
+        {
+          "path": "Assets/International/V58-240/V58-KAYKIT-MEDIEVAL-HEX-BUILDING-LUMBERMILL-BLUE/building_lumbermill_blue.bin",
+          "sha256": "48833c0baee78d6f896fbeda6210492b303101dd5aea686b529614ebb9888247",
+          "bytes": 166284,
+          "git_blob": "b94da3082e7fe10f842bd4c055ca40b5a97cf2b1",
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/b94da3082e7fe10f842bd4c055ca40b5a97cf2b1"
+        },
+        {
+          "path": "Assets/International/V58-240/V58-KAYKIT-MEDIEVAL-HEX-BUILDING-LUMBERMILL-BLUE/hexagons_medieval.png",
+          "sha256": "5301a06866ba3be68dcc14cc429bd6d0f69004b72884283715d7e233f2e9782e",
+          "bytes": 15783,
+          "git_blob": "14cdc253646e4dba3cb7a267a6f7399b78ba2231",
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/14cdc253646e4dba3cb7a267a6f7399b78ba2231"
         }
       ],
-      "geometry": "8f1ac59ad045b74734b2cc78db534e909683b0be63ae18f081e89ee0c264d892",
-      "remote_original_files_verified": 1,
+      "geometry": "fe31f56fe4d42bb2bc7814cbf42c3a5c148ee25171210ced52a74a5831e28c1c",
+      "remote_original_files_verified": 3,
       "license": "CC0-1.0"
     },
     {
-      "id": "V57-KAYKIT-DUNGEON-WALL-ARCHEDWINDOW-GATED",
-      "path": "Assets/International/V57-239/V57-KAYKIT-DUNGEON-WALL-ARCHEDWINDOW-GATED/wall_archedwindow_gated.gltf.glb",
-      "original_sha256": "4edf28602a00b2666a9044322eeae170fe1dd606dfae7846ecda357f1b9eb266",
+      "id": "V58-KAYKIT-MEDIEVAL-HEX-BUILDING-MARKET-BLUE",
+      "path": "Assets/International/V58-240/V58-KAYKIT-MEDIEVAL-HEX-BUILDING-MARKET-BLUE/building_market_blue.gltf",
+      "original_sha256": "24874a4651dfff0d1aea31e15a32b9c35122958764c6f968ca55f286285ffbe9",
       "files": [
         {
-          "path": "Assets/International/V57-239/V57-KAYKIT-DUNGEON-WALL-ARCHEDWINDOW-GATED/wall_archedwindow_gated.gltf.glb",
-          "sha256": "4edf28602a00b2666a9044322eeae170fe1dd606dfae7846ecda357f1b9eb266",
-          "bytes": 64752,
-          "git_blob": "5ebea6d493f274297edc16b571e6acc738f28442",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/5ebea6d493f274297edc16b571e6acc738f28442"
+          "path": "Assets/International/V58-240/V58-KAYKIT-MEDIEVAL-HEX-BUILDING-MARKET-BLUE/building_market_blue.gltf",
+          "sha256": "24874a4651dfff0d1aea31e15a32b9c35122958764c6f968ca55f286285ffbe9",
+          "bytes": 3091,
+          "git_blob": "cc62f9f07150afdf1176c032dfc69a362cc548ed",
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/cc62f9f07150afdf1176c032dfc69a362cc548ed"
+        },
+        {
+          "path": "Assets/International/V58-240/V58-KAYKIT-MEDIEVAL-HEX-BUILDING-MARKET-BLUE/building_market_blue.bin",
+          "sha256": "35713e17b24a26274ba38def66f17fe838987e4e8f803cf680140b3754676442",
+          "bytes": 152160,
+          "git_blob": "829581688aa11d2a137120558aba187eba232f63",
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/829581688aa11d2a137120558aba187eba232f63"
+        },
+        {
+          "path": "Assets/International/V58-240/V58-KAYKIT-MEDIEVAL-HEX-BUILDING-MARKET-BLUE/hexagons_medieval.png",
+          "sha256": "5301a06866ba3be68dcc14cc429bd6d0f69004b72884283715d7e233f2e9782e",
+          "bytes": 15783,
+          "git_blob": "14cdc253646e4dba3cb7a267a6f7399b78ba2231",
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/14cdc253646e4dba3cb7a267a6f7399b78ba2231"
         }
       ],
-      "geometry": "a6d4598926565d6a1192c81411f13017af41f42b060d5e459c60c0f2177b3a2a",
-      "remote_original_files_verified": 1,
+      "geometry": "ead721ebd5920737423cc997c5fe5749c210b7a4bfd7d8ff50b8310e78428f7b",
+      "remote_original_files_verified": 3,
       "license": "CC0-1.0"
     },
     {
-      "id": "V57-KAYKIT-DUNGEON-WALL-BROKEN",
-      "path": "Assets/International/V57-239/V57-KAYKIT-DUNGEON-WALL-BROKEN/wall_broken.gltf.glb",
-      "original_sha256": "ee7598ef2b88aaeb7b61e46d5f1da1a059de3860b080b38b7a507ca2f461302c",
+      "id": "V58-KAYKIT-MEDIEVAL-HEX-BUILDING-MINE-BLUE",
+      "path": "Assets/International/V58-240/V58-KAYKIT-MEDIEVAL-HEX-BUILDING-MINE-BLUE/building_mine_blue.gltf",
+      "original_sha256": "fe21db192f3ee7d40bd5f64a1d3782c6301b92a6676ca8a4d43e8c3e85ab7695",
       "files": [
         {
-          "path": "Assets/International/V57-239/V57-KAYKIT-DUNGEON-WALL-BROKEN/wall_broken.gltf.glb",
-          "sha256": "ee7598ef2b88aaeb7b61e46d5f1da1a059de3860b080b38b7a507ca2f461302c",
-          "bytes": 69276,
-          "git_blob": "c67687c36ed383eed5708580cd7c80977f6ace3f",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/c67687c36ed383eed5708580cd7c80977f6ace3f"
+          "path": "Assets/International/V58-240/V58-KAYKIT-MEDIEVAL-HEX-BUILDING-MINE-BLUE/building_mine_blue.gltf",
+          "sha256": "fe21db192f3ee7d40bd5f64a1d3782c6301b92a6676ca8a4d43e8c3e85ab7695",
+          "bytes": 3084,
+          "git_blob": "cd08245bd343e733b6afdd18ab5b78524882304c",
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/cd08245bd343e733b6afdd18ab5b78524882304c"
+        },
+        {
+          "path": "Assets/International/V58-240/V58-KAYKIT-MEDIEVAL-HEX-BUILDING-MINE-BLUE/building_mine_blue.bin",
+          "sha256": "aaceea5aebc4039839feeade050616c9dd49e1c67d0f90442fa9a24f5aef186e",
+          "bytes": 66020,
+          "git_blob": "bb0678b7635b2857abf79ed4b1861a4a0646bdf7",
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/bb0678b7635b2857abf79ed4b1861a4a0646bdf7"
+        },
+        {
+          "path": "Assets/International/V58-240/V58-KAYKIT-MEDIEVAL-HEX-BUILDING-MINE-BLUE/hexagons_medieval.png",
+          "sha256": "5301a06866ba3be68dcc14cc429bd6d0f69004b72884283715d7e233f2e9782e",
+          "bytes": 15783,
+          "git_blob": "14cdc253646e4dba3cb7a267a6f7399b78ba2231",
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/14cdc253646e4dba3cb7a267a6f7399b78ba2231"
         }
       ],
-      "geometry": "8317dabe339b1aa368315dc1f00e75f296a382e1015c30a8872a6fb2d1e3c86e",
-      "remote_original_files_verified": 1,
+      "geometry": "a593c11db59d280a8e4edfd9052563100874df703bc66319ed368cb03fa2e75c",
+      "remote_original_files_verified": 3,
       "license": "CC0-1.0"
     },
     {
-      "id": "V57-KAYKIT-DUNGEON-WALL-CROSSING",
-      "path": "Assets/International/V57-239/V57-KAYKIT-DUNGEON-WALL-CROSSING/wall_crossing.gltf.glb",
-      "original_sha256": "ec4d4efc6dccc2ac74c26977797df4f50926329e67dfb7a56bce7bc2466695ab",
+      "id": "V58-KAYKIT-MEDIEVAL-HEX-BUILDING-TAVERN-BLUE",
+      "path": "Assets/International/V58-240/V58-KAYKIT-MEDIEVAL-HEX-BUILDING-TAVERN-BLUE/building_tavern_blue.gltf",
+      "original_sha256": "58a3573cf468f9c5f1d03a6da74fbc884f5f662ccddbfef2a10860abfe50109b",
       "files": [
         {
-          "path": "Assets/International/V57-239/V57-KAYKIT-DUNGEON-WALL-CROSSING/wall_crossing.gltf.glb",
-          "sha256": "ec4d4efc6dccc2ac74c26977797df4f50926329e67dfb7a56bce7bc2466695ab",
-          "bytes": 66856,
-          "git_blob": "bcf02be1a5f5c10d2e70f4eae8fce87638bb0677",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/bcf02be1a5f5c10d2e70f4eae8fce87638bb0677"
+          "path": "Assets/International/V58-240/V58-KAYKIT-MEDIEVAL-HEX-BUILDING-TAVERN-BLUE/building_tavern_blue.gltf",
+          "sha256": "58a3573cf468f9c5f1d03a6da74fbc884f5f662ccddbfef2a10860abfe50109b",
+          "bytes": 3093,
+          "git_blob": "f28fb0881fe8fcd2bec6d785edf38cd5a623f4a9",
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/f28fb0881fe8fcd2bec6d785edf38cd5a623f4a9"
+        },
+        {
+          "path": "Assets/International/V58-240/V58-KAYKIT-MEDIEVAL-HEX-BUILDING-TAVERN-BLUE/building_tavern_blue.bin",
+          "sha256": "00a4f91c275d168a4fcaea5f35cd4839047b498232f5f807d29ec17aa9490fe9",
+          "bytes": 170848,
+          "git_blob": "27863154a272c67647972fff3e8f63217e77b7d0",
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/27863154a272c67647972fff3e8f63217e77b7d0"
+        },
+        {
+          "path": "Assets/International/V58-240/V58-KAYKIT-MEDIEVAL-HEX-BUILDING-TAVERN-BLUE/hexagons_medieval.png",
+          "sha256": "5301a06866ba3be68dcc14cc429bd6d0f69004b72884283715d7e233f2e9782e",
+          "bytes": 15783,
+          "git_blob": "14cdc253646e4dba3cb7a267a6f7399b78ba2231",
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/14cdc253646e4dba3cb7a267a6f7399b78ba2231"
         }
       ],
-      "geometry": "b0d09aa17967a7d456467a275c0f63b22e8005a7c5936162825b2cb52dc5d1a8",
-      "remote_original_files_verified": 1,
+      "geometry": "1f2181fdbf94f3f4fd0f42d268412fafc2dd9d3a034222d0908d6bd703d31576",
+      "remote_original_files_verified": 3,
       "license": "CC0-1.0"
     },
     {
-      "id": "V57-KAYKIT-DUNGEON-WALL-DOORWAY",
-      "path": "Assets/International/V57-239/V57-KAYKIT-DUNGEON-WALL-DOORWAY/wall_doorway.glb",
-      "original_sha256": "2be5369a2d1d1d8795150b2156d8343b3e37620d78de256cb03276c54ea70c97",
+      "id": "V58-KAYKIT-MEDIEVAL-HEX-BUILDING-TOWER-A-BLUE",
+      "path": "Assets/International/V58-240/V58-KAYKIT-MEDIEVAL-HEX-BUILDING-TOWER-A-BLUE/building_tower_A_blue.gltf",
+      "original_sha256": "792eee30a2c4524a1c26eace28cd7b324ef86a72120766399e695923ea06058c",
       "files": [
         {
-          "path": "Assets/International/V57-239/V57-KAYKIT-DUNGEON-WALL-DOORWAY/wall_doorway.glb",
-          "sha256": "2be5369a2d1d1d8795150b2156d8343b3e37620d78de256cb03276c54ea70c97",
-          "bytes": 100596,
-          "git_blob": "bce214e25088ec62599bde0c18569b2d26a22e7a",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/bce214e25088ec62599bde0c18569b2d26a22e7a"
+          "path": "Assets/International/V58-240/V58-KAYKIT-MEDIEVAL-HEX-BUILDING-TOWER-A-BLUE/building_tower_A_blue.gltf",
+          "sha256": "792eee30a2c4524a1c26eace28cd7b324ef86a72120766399e695923ea06058c",
+          "bytes": 5047,
+          "git_blob": "db031eb0466f5e551837516b381cf32c1b46baab",
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/db031eb0466f5e551837516b381cf32c1b46baab"
+        },
+        {
+          "path": "Assets/International/V58-240/V58-KAYKIT-MEDIEVAL-HEX-BUILDING-TOWER-A-BLUE/building_tower_A_blue.bin",
+          "sha256": "5feb3e59e0a48d3bfaf852374c870b28452526c795ac54c344a23e57f4e5211d",
+          "bytes": 112860,
+          "git_blob": "f97ed43cd0aa1527ffda15efa6e0cd03a484ca61",
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/f97ed43cd0aa1527ffda15efa6e0cd03a484ca61"
+        },
+        {
+          "path": "Assets/International/V58-240/V58-KAYKIT-MEDIEVAL-HEX-BUILDING-TOWER-A-BLUE/hexagons_medieval.png",
+          "sha256": "5301a06866ba3be68dcc14cc429bd6d0f69004b72884283715d7e233f2e9782e",
+          "bytes": 15783,
+          "git_blob": "14cdc253646e4dba3cb7a267a6f7399b78ba2231",
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/14cdc253646e4dba3cb7a267a6f7399b78ba2231"
         }
       ],
-      "geometry": "95bb1e6ffcfc4c011938d3c90f946008d4f3217c20c3f436e5f249b76dfabaf8",
-      "remote_original_files_verified": 1,
+      "geometry": "c606d4a12f67e28dd5a22eb927429492c94d02ec71136d9cf7b97ecccea86d54",
+      "remote_original_files_verified": 3,
       "license": "CC0-1.0"
     },
     {
-      "id": "V57-KAYKIT-DUNGEON-WALL-GATED",
-      "path": "Assets/International/V57-239/V57-KAYKIT-DUNGEON-WALL-GATED/wall_gated.gltf.glb",
-      "original_sha256": "68e766c2b4eb05c4bf2c0fcd908ea5dc5192dda56cfdd5d56b7cbf446063220c",
+      "id": "V58-KAYKIT-MEDIEVAL-HEX-BUILDING-WATERMILL-BLUE",
+      "path": "Assets/International/V58-240/V58-KAYKIT-MEDIEVAL-HEX-BUILDING-WATERMILL-BLUE/building_watermill_blue.gltf",
+      "original_sha256": "281a21d9965f3c09126482412a52442b8c008a26a148ee51a73d6dd090bc3d78",
       "files": [
         {
-          "path": "Assets/International/V57-239/V57-KAYKIT-DUNGEON-WALL-GATED/wall_gated.gltf.glb",
-          "sha256": "68e766c2b4eb05c4bf2c0fcd908ea5dc5192dda56cfdd5d56b7cbf446063220c",
-          "bytes": 46364,
-          "git_blob": "9213fa89f7e78d86271d159d8f5a0e1db0d0c86c",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/9213fa89f7e78d86271d159d8f5a0e1db0d0c86c"
+          "path": "Assets/International/V58-240/V58-KAYKIT-MEDIEVAL-HEX-BUILDING-WATERMILL-BLUE/building_watermill_blue.gltf",
+          "sha256": "281a21d9965f3c09126482412a52442b8c008a26a148ee51a73d6dd090bc3d78",
+          "bytes": 5235,
+          "git_blob": "b11bfe895e5e97719ffd090634e0146153b0b606",
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/b11bfe895e5e97719ffd090634e0146153b0b606"
+        },
+        {
+          "path": "Assets/International/V58-240/V58-KAYKIT-MEDIEVAL-HEX-BUILDING-WATERMILL-BLUE/building_watermill_blue.bin",
+          "sha256": "043cdc74fab6d256ddac1eeb512c99d03f1cefd6ef90b7b2ac8d572effdae003",
+          "bytes": 111336,
+          "git_blob": "cb96d5a291a0d5599afaeca60f3df7a843177290",
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/cb96d5a291a0d5599afaeca60f3df7a843177290"
+        },
+        {
+          "path": "Assets/International/V58-240/V58-KAYKIT-MEDIEVAL-HEX-BUILDING-WATERMILL-BLUE/hexagons_medieval.png",
+          "sha256": "5301a06866ba3be68dcc14cc429bd6d0f69004b72884283715d7e233f2e9782e",
+          "bytes": 15783,
+          "git_blob": "14cdc253646e4dba3cb7a267a6f7399b78ba2231",
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/14cdc253646e4dba3cb7a267a6f7399b78ba2231"
         }
       ],
-      "geometry": "5f12058741730a49aeb781e6260abce0f4a569f435b0bd1ad0f38c2e4624d54f",
-      "remote_original_files_verified": 1,
+      "geometry": "f4bceb1b6d7002b31b8fda5d60ac548407c00dc99ebe8a2357ae374138c7c193",
+      "remote_original_files_verified": 3,
       "license": "CC0-1.0"
     },
     {
-      "id": "V57-KAYKIT-DUNGEON-WALL-WINDOW-CLOSED",
-      "path": "Assets/International/V57-239/V57-KAYKIT-DUNGEON-WALL-WINDOW-CLOSED/wall_window_closed.gltf.glb",
-      "original_sha256": "c20ce2a7db1430810774caeb337b8d3d94af936ca0fea5be8b063a28695686e5",
+      "id": "V58-KAYKIT-MEDIEVAL-HEX-BUILDING-WELL-BLUE",
+      "path": "Assets/International/V58-240/V58-KAYKIT-MEDIEVAL-HEX-BUILDING-WELL-BLUE/building_well_blue.gltf",
+      "original_sha256": "66305823322b2e6a7f1cb8d8bf0d91ed9b94b8d96f61d0f7af77bd0d09f6463e",
       "files": [
         {
-          "path": "Assets/International/V57-239/V57-KAYKIT-DUNGEON-WALL-WINDOW-CLOSED/wall_window_closed.gltf.glb",
-          "sha256": "c20ce2a7db1430810774caeb337b8d3d94af936ca0fea5be8b063a28695686e5",
-          "bytes": 61460,
-          "git_blob": "7b8894bef4f7ed0ab958ae4d0455701e9cea100e",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/7b8894bef4f7ed0ab958ae4d0455701e9cea100e"
+          "path": "Assets/International/V58-240/V58-KAYKIT-MEDIEVAL-HEX-BUILDING-WELL-BLUE/building_well_blue.gltf",
+          "sha256": "66305823322b2e6a7f1cb8d8bf0d91ed9b94b8d96f61d0f7af77bd0d09f6463e",
+          "bytes": 3083,
+          "git_blob": "f946bc0981abd4dfc7a303491f2ff9303362c2f3",
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/f946bc0981abd4dfc7a303491f2ff9303362c2f3"
+        },
+        {
+          "path": "Assets/International/V58-240/V58-KAYKIT-MEDIEVAL-HEX-BUILDING-WELL-BLUE/building_well_blue.bin",
+          "sha256": "5c50811c6666df2a9b43afc1a83ccccf19678c0f8e40c3ca0bf341722dc5133f",
+          "bytes": 42340,
+          "git_blob": "318facf88857f72122f5f79d17a3ad04b7bb6360",
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/318facf88857f72122f5f79d17a3ad04b7bb6360"
+        },
+        {
+          "path": "Assets/International/V58-240/V58-KAYKIT-MEDIEVAL-HEX-BUILDING-WELL-BLUE/hexagons_medieval.png",
+          "sha256": "5301a06866ba3be68dcc14cc429bd6d0f69004b72884283715d7e233f2e9782e",
+          "bytes": 15783,
+          "git_blob": "14cdc253646e4dba3cb7a267a6f7399b78ba2231",
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/14cdc253646e4dba3cb7a267a6f7399b78ba2231"
         }
       ],
-      "geometry": "d5cb3653b2df72c47e51c84d4d859ba1c502f061ebe8cc8390f69e1d1abc9c0f",
-      "remote_original_files_verified": 1,
+      "geometry": "ebc5d62b20f3190a667d321e75e9af09ab492e5e83d516f3bae8a3504922613d",
+      "remote_original_files_verified": 3,
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "V58-KAYKIT-MEDIEVAL-HEX-BUILDING-WINDMILL-BLUE",
+      "path": "Assets/International/V58-240/V58-KAYKIT-MEDIEVAL-HEX-BUILDING-WINDMILL-BLUE/building_windmill_blue.gltf",
+      "original_sha256": "a98412d4bcd016ce63f66b5d7193adf664867c3649829707b04586fb73e31f38",
+      "files": [
+        {
+          "path": "Assets/International/V58-240/V58-KAYKIT-MEDIEVAL-HEX-BUILDING-WINDMILL-BLUE/building_windmill_blue.gltf",
+          "sha256": "a98412d4bcd016ce63f66b5d7193adf664867c3649829707b04586fb73e31f38",
+          "bytes": 7328,
+          "git_blob": "e06dbffe42909541c9b918b8116f7eafea944135",
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/e06dbffe42909541c9b918b8116f7eafea944135"
+        },
+        {
+          "path": "Assets/International/V58-240/V58-KAYKIT-MEDIEVAL-HEX-BUILDING-WINDMILL-BLUE/building_windmill_blue.bin",
+          "sha256": "ced3ff9447703352a7d57e2beb5b5e6f0c661c4d6c623a5d4efc22740103f467",
+          "bytes": 141680,
+          "git_blob": "3d64f2c27864643af0ffe571f96c77cea58da63a",
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/3d64f2c27864643af0ffe571f96c77cea58da63a"
+        },
+        {
+          "path": "Assets/International/V58-240/V58-KAYKIT-MEDIEVAL-HEX-BUILDING-WINDMILL-BLUE/hexagons_medieval.png",
+          "sha256": "5301a06866ba3be68dcc14cc429bd6d0f69004b72884283715d7e233f2e9782e",
+          "bytes": 15783,
+          "git_blob": "14cdc253646e4dba3cb7a267a6f7399b78ba2231",
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/14cdc253646e4dba3cb7a267a6f7399b78ba2231"
+        }
+      ],
+      "geometry": "a4973edf092fc5d9e365b126efd4769ce561e6105a9000cd92b6da6170eae2ea",
+      "remote_original_files_verified": 3,
       "license": "CC0-1.0"
     }
   ],
@@ -788,371 +1015,286 @@
     "PARTIAL": 2,
     "FAIL": 3
   },
-  "license_record_coverage": 3197,
+  "license_record_coverage": 3212,
   "license_record_coverage_percent": 100,
-  "commercial_clearance_count": 295,
-  "source_grants_matched": 3047,
+  "commercial_clearance_count": 310,
+  "source_grants_matched": 3062,
   "license_audit_pending": 2902,
   "remaining_source_grants": 150,
-  "dependency_checks_verified": 1633,
-  "source_checkpoint": "cb18af5f7c8e9fb6065178b4e4bfb1938696f7a4",
-  "new_verified_assets": 14,
-  "category_commit": "7e23c7687f6afc0905f966b8426fb3d19f04471b",
-  "category_head": "7e23c7687f6afc0905f966b8426fb3d19f04471b",
+  "dependency_checks_verified": 1648,
+  "source_checkpoint": "0c8dd657147a806c659243db374c32550fbdc317",
+  "new_verified_assets": 15,
+  "category_commit": "28b0e5e26e7f56727d61cd3b38baeedbf980bede",
+  "category_head": "28b0e5e26e7f56727d61cd3b38baeedbf980bede",
   "supplemental_source_matches_reconciled": 32,
   "prior_canonical_records_preserved_with_evidence_updates": 32,
-  "existing_verified_assets": 3197,
-  "metadata_records": 3197,
-  "enriched_metadata_records": 3197,
+  "existing_verified_assets": 3212,
+  "metadata_records": 3212,
+  "enriched_metadata_records": 3212,
   "metadata_record_coverage_percent": 100,
-  "records_with_unknown_pending_fields": 3197,
-  "prior_measurement_coverage": 3197,
-  "license_registry_consistency_coverage": 3197,
-  "search_index_coverage": 3197,
-  "retrieval_index_coverage": 3197,
+  "records_with_unknown_pending_fields": 3212,
+  "prior_measurement_coverage": 3212,
+  "license_registry_consistency_coverage": 3212,
+  "search_index_coverage": 3212,
+  "retrieval_index_coverage": 3212,
   "category_coverage": {
     "vehicles machinery": 728,
     "objects": 1196,
     "animals": 127,
     "birds aquatic": 136,
-    "architecture": 473,
+    "architecture": 488,
     "modern humans": 83,
     "environments": 337,
     "clothing": 82,
     "materials": 7,
     "historical humans": 28
   },
-  "completed_metadata_batches": 32,
+  "completed_metadata_batches": 33,
   "reconciled_existing_registrations": 148,
-  "new_original_byte_readbacks": 14,
-  "new_remote_tree_matches": 14,
-  "previous_metadata_commit": "cb18af5f7c8e9fb6065178b4e4bfb1938696f7a4",
+  "new_original_byte_readbacks": 15,
+  "new_remote_tree_matches": 15,
+  "previous_metadata_commit": "0c8dd657147a806c659243db374c32550fbdc317",
   "additional_expenditure_INR": 0,
   "historical_prior_new_originals_remote_checks": [
     {
-      "id": "V56-KAYKIT-DUNGEON-BANNER-SHIELD-BLUE",
-      "path": "Assets/International/V56-238/V56-KAYKIT-DUNGEON-BANNER-SHIELD-BLUE/banner_shield_blue.gltf.glb",
-      "original_sha256": "27fc58e296e15ce180f212be6998677ab191b5055d194d2b062c95ce8c7acef7",
+      "id": "V57-KAYKIT-DUNGEON-BARRIER-CORNER",
+      "path": "Assets/International/V57-239/V57-KAYKIT-DUNGEON-BARRIER-CORNER/barrier_corner.gltf.glb",
+      "original_sha256": "b78a21661f4acd0d76176cf0dc11fcfc3f5bd8a2de72d251f1551497aa78598c",
       "files": [
         {
-          "path": "Assets/International/V56-238/V56-KAYKIT-DUNGEON-BANNER-SHIELD-BLUE/banner_shield_blue.gltf.glb",
-          "sha256": "27fc58e296e15ce180f212be6998677ab191b5055d194d2b062c95ce8c7acef7",
-          "bytes": 55104,
-          "git_blob": "ee9cb3f4575ba011fd5d0e3279458c80cbf7e151",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/ee9cb3f4575ba011fd5d0e3279458c80cbf7e151"
+          "path": "Assets/International/V57-239/V57-KAYKIT-DUNGEON-BARRIER-CORNER/barrier_corner.gltf.glb",
+          "sha256": "b78a21661f4acd0d76176cf0dc11fcfc3f5bd8a2de72d251f1551497aa78598c",
+          "bytes": 26116,
+          "git_blob": "9222c56f87c3db72f5f254fddd36dd43276b14fd",
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/9222c56f87c3db72f5f254fddd36dd43276b14fd"
         }
       ],
-      "geometry": "400622943fdc87a238b3976067780036eb290b4edf6910c4299a0f73495a1e73",
+      "geometry": "088e3d7c928b48fc31a3ada9bda5ac9186722bac379b902687dfad9cef255468",
       "remote_original_files_verified": 1,
       "license": "CC0-1.0"
     },
     {
-      "id": "V56-KAYKIT-DUNGEON-BARREL-LARGE",
-      "path": "Assets/International/V56-238/V56-KAYKIT-DUNGEON-BARREL-LARGE/barrel_large.gltf.glb",
-      "original_sha256": "9fae6a79056241baf253fe9272dc7a7ddb174e1caf153eb5013c58a596722148",
+      "id": "V57-KAYKIT-DUNGEON-FLOOR-FOUNDATION-ALLSIDES",
+      "path": "Assets/International/V57-239/V57-KAYKIT-DUNGEON-FLOOR-FOUNDATION-ALLSIDES/floor_foundation_allsides.gltf.glb",
+      "original_sha256": "5b167b3f5fbc0d8a61c5681d028590e78f27f15ff3da3e171ba9c898ed051408",
       "files": [
         {
-          "path": "Assets/International/V56-238/V56-KAYKIT-DUNGEON-BARREL-LARGE/barrel_large.gltf.glb",
-          "sha256": "9fae6a79056241baf253fe9272dc7a7ddb174e1caf153eb5013c58a596722148",
-          "bytes": 44292,
-          "git_blob": "7a88d9bcca79d21b2033a1681b71577fe06e8717",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/7a88d9bcca79d21b2033a1681b71577fe06e8717"
+          "path": "Assets/International/V57-239/V57-KAYKIT-DUNGEON-FLOOR-FOUNDATION-ALLSIDES/floor_foundation_allsides.gltf.glb",
+          "sha256": "5b167b3f5fbc0d8a61c5681d028590e78f27f15ff3da3e171ba9c898ed051408",
+          "bytes": 44944,
+          "git_blob": "7d9366690a13d07c199db97014f6f6025f5ce261",
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/7d9366690a13d07c199db97014f6f6025f5ce261"
         }
       ],
-      "geometry": "eb974430ac5c02957888e37da70b60f9b28d75ca65161fb4b3b24af5aab0ee13",
+      "geometry": "8f31aa677f5ac21e7287bab4b700e2e3b1b372ff9821232571db4b54d77730b4",
       "remote_original_files_verified": 1,
       "license": "CC0-1.0"
     },
     {
-      "id": "V56-KAYKIT-DUNGEON-BED-DECORATED",
-      "path": "Assets/International/V56-238/V56-KAYKIT-DUNGEON-BED-DECORATED/bed_decorated.gltf.glb",
-      "original_sha256": "253e40b87607ac3646c0b3ecf6d252a198e175dd7cd89fd47fec64a7dcb545c4",
+      "id": "V57-KAYKIT-DUNGEON-FLOOR-TILE-BIG-GRATE",
+      "path": "Assets/International/V57-239/V57-KAYKIT-DUNGEON-FLOOR-TILE-BIG-GRATE/floor_tile_big_grate.gltf.glb",
+      "original_sha256": "6c393b10cb00ad69177f58d1b30af05f3c7f350bc331508529ef6323ff9efae3",
       "files": [
         {
-          "path": "Assets/International/V56-238/V56-KAYKIT-DUNGEON-BED-DECORATED/bed_decorated.gltf.glb",
-          "sha256": "253e40b87607ac3646c0b3ecf6d252a198e175dd7cd89fd47fec64a7dcb545c4",
-          "bytes": 94688,
-          "git_blob": "b7195b9fad17836ed2140f5ae15f45bb118e87e1",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/b7195b9fad17836ed2140f5ae15f45bb118e87e1"
+          "path": "Assets/International/V57-239/V57-KAYKIT-DUNGEON-FLOOR-TILE-BIG-GRATE/floor_tile_big_grate.gltf.glb",
+          "sha256": "6c393b10cb00ad69177f58d1b30af05f3c7f350bc331508529ef6323ff9efae3",
+          "bytes": 36296,
+          "git_blob": "56ff3f57b0130ecf695fdce200b94d1505b4a638",
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/56ff3f57b0130ecf695fdce200b94d1505b4a638"
         }
       ],
-      "geometry": "e743bc1af37c68dce1b14c89688e4b4ee3aa820a07f3f5e4549f75723e9c6dca",
+      "geometry": "c9aedb1cb2e8fba4fd6d35aeb47a1ea8fa6920ed28a1f39cff8f594ffc74c1bc",
       "remote_original_files_verified": 1,
       "license": "CC0-1.0"
     },
     {
-      "id": "V56-KAYKIT-DUNGEON-BOTTLE-A-BROWN",
-      "path": "Assets/International/V56-238/V56-KAYKIT-DUNGEON-BOTTLE-A-BROWN/bottle_A_brown.gltf.glb",
-      "original_sha256": "14180809d494fdd48fd3771e02c36a076e8e729b5efb3bea18e1e157d1c11874",
+      "id": "V57-KAYKIT-DUNGEON-FLOOR-TILE-SMALL-DECORATED",
+      "path": "Assets/International/V57-239/V57-KAYKIT-DUNGEON-FLOOR-TILE-SMALL-DECORATED/floor_tile_small_decorated.gltf.glb",
+      "original_sha256": "4dd8a74dc00c2272957938f1612c730e06bfddca7a9d9cdc6f316594d4a0f3cf",
       "files": [
         {
-          "path": "Assets/International/V56-238/V56-KAYKIT-DUNGEON-BOTTLE-A-BROWN/bottle_A_brown.gltf.glb",
-          "sha256": "14180809d494fdd48fd3771e02c36a076e8e729b5efb3bea18e1e157d1c11874",
-          "bytes": 26140,
-          "git_blob": "34209142a8f15d1e205e753a9f42e754ba92d51f",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/34209142a8f15d1e205e753a9f42e754ba92d51f"
+          "path": "Assets/International/V57-239/V57-KAYKIT-DUNGEON-FLOOR-TILE-SMALL-DECORATED/floor_tile_small_decorated.gltf.glb",
+          "sha256": "4dd8a74dc00c2272957938f1612c730e06bfddca7a9d9cdc6f316594d4a0f3cf",
+          "bytes": 40812,
+          "git_blob": "47e9eebb55f0cd6f10c02419ba361adca39fb81d",
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/47e9eebb55f0cd6f10c02419ba361adca39fb81d"
         }
       ],
-      "geometry": "d003ddce69efc01fd23a4153a7fa8a37ccc61c77bdb6fde5bc21b3d0726779b2",
+      "geometry": "6430598294e11e8987357b8371dbd9cb654934cae7557d0a47a475689d53063f",
       "remote_original_files_verified": 1,
       "license": "CC0-1.0"
     },
     {
-      "id": "V56-KAYKIT-DUNGEON-BOX-LARGE",
-      "path": "Assets/International/V56-238/V56-KAYKIT-DUNGEON-BOX-LARGE/box_large.gltf.glb",
-      "original_sha256": "6dacda267f04769f8ebbb7e991885785054923ea3d5eb19e833768a911d5b661",
+      "id": "V57-KAYKIT-DUNGEON-PILLAR-DECORATED",
+      "path": "Assets/International/V57-239/V57-KAYKIT-DUNGEON-PILLAR-DECORATED/pillar_decorated.gltf.glb",
+      "original_sha256": "eecf7d454a1b6767a113e2490cb1536134abea0b57329a50cf2250d3ed8e2f65",
       "files": [
         {
-          "path": "Assets/International/V56-238/V56-KAYKIT-DUNGEON-BOX-LARGE/box_large.gltf.glb",
-          "sha256": "6dacda267f04769f8ebbb7e991885785054923ea3d5eb19e833768a911d5b661",
-          "bytes": 28740,
-          "git_blob": "ba2666dcffae6e59f6c36e592d84f0732f369b07",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/ba2666dcffae6e59f6c36e592d84f0732f369b07"
+          "path": "Assets/International/V57-239/V57-KAYKIT-DUNGEON-PILLAR-DECORATED/pillar_decorated.gltf.glb",
+          "sha256": "eecf7d454a1b6767a113e2490cb1536134abea0b57329a50cf2250d3ed8e2f65",
+          "bytes": 62460,
+          "git_blob": "7eda56c427e1824bca02b03f1eca93696302a1aa",
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/7eda56c427e1824bca02b03f1eca93696302a1aa"
         }
       ],
-      "geometry": "cb57ae1b22353e642e2b286503fb2f3f619a1ecca4c98048054222133e52c551",
+      "geometry": "ac5f0e301e3091ae7c5fa97aac528a023365f24bc4c6209f21e312ff4307309a",
       "remote_original_files_verified": 1,
       "license": "CC0-1.0"
     },
     {
-      "id": "V56-KAYKIT-DUNGEON-CANDLE",
-      "path": "Assets/International/V56-238/V56-KAYKIT-DUNGEON-CANDLE/candle.gltf.glb",
-      "original_sha256": "0c1dfc1e792ed64193a166f4c39ed301f00277703041063daa847c3d4526b9bb",
+      "id": "V57-KAYKIT-DUNGEON-STAIRS-WALLED",
+      "path": "Assets/International/V57-239/V57-KAYKIT-DUNGEON-STAIRS-WALLED/stairs_walled.gltf.glb",
+      "original_sha256": "1ebdaebab2d79cfb717ebfc4ccf889c0a5a391d7f847281d849f5171b8bce658",
       "files": [
         {
-          "path": "Assets/International/V56-238/V56-KAYKIT-DUNGEON-CANDLE/candle.gltf.glb",
-          "sha256": "0c1dfc1e792ed64193a166f4c39ed301f00277703041063daa847c3d4526b9bb",
-          "bytes": 20784,
-          "git_blob": "a991df53d0560d1d9ed787cd324cb499afd0bffa",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/a991df53d0560d1d9ed787cd324cb499afd0bffa"
+          "path": "Assets/International/V57-239/V57-KAYKIT-DUNGEON-STAIRS-WALLED/stairs_walled.gltf.glb",
+          "sha256": "1ebdaebab2d79cfb717ebfc4ccf889c0a5a391d7f847281d849f5171b8bce658",
+          "bytes": 72072,
+          "git_blob": "1b7da3c55996a77ede474fadcc93c1bb06aea41b",
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/1b7da3c55996a77ede474fadcc93c1bb06aea41b"
         }
       ],
-      "geometry": "aa739d152ea774cba6bec7efdbb766cebb0461d5617db620a649980f3e7646c3",
+      "geometry": "5e7b766de5d049a39eab028d6060a6e736d050b1f5834541497d08c460855b56",
       "remote_original_files_verified": 1,
       "license": "CC0-1.0"
     },
     {
-      "id": "V56-KAYKIT-DUNGEON-CHAIR",
-      "path": "Assets/International/V56-238/V56-KAYKIT-DUNGEON-CHAIR/chair.gltf.glb",
-      "original_sha256": "5f133281686d398304c0a458c4d407dd483eeea8aba67220b585ceb89366efa2",
+      "id": "V57-KAYKIT-DUNGEON-STAIRS-WOOD",
+      "path": "Assets/International/V57-239/V57-KAYKIT-DUNGEON-STAIRS-WOOD/stairs_wood.gltf.glb",
+      "original_sha256": "3b2cf5c08aec60ea7b217e1c499885d803419dc39a2968e8da0da5e725adb140",
       "files": [
         {
-          "path": "Assets/International/V56-238/V56-KAYKIT-DUNGEON-CHAIR/chair.gltf.glb",
-          "sha256": "5f133281686d398304c0a458c4d407dd483eeea8aba67220b585ceb89366efa2",
-          "bytes": 36252,
-          "git_blob": "d714e3eace33b64d3a2190025a57dd9762e50a6f",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/d714e3eace33b64d3a2190025a57dd9762e50a6f"
+          "path": "Assets/International/V57-239/V57-KAYKIT-DUNGEON-STAIRS-WOOD/stairs_wood.gltf.glb",
+          "sha256": "3b2cf5c08aec60ea7b217e1c499885d803419dc39a2968e8da0da5e725adb140",
+          "bytes": 34632,
+          "git_blob": "1852cd6ec6994479d0a3f25090943c51ab35297c",
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/1852cd6ec6994479d0a3f25090943c51ab35297c"
         }
       ],
-      "geometry": "8dff3f43922afc9bd8ee15b1a49846b75f84a4c552f205a8214341a25a51e71d",
+      "geometry": "25944344b17a66ececf4468ade91136719a2bdae7014b8a8c70da5bcdcd28edd",
       "remote_original_files_verified": 1,
       "license": "CC0-1.0"
     },
     {
-      "id": "V56-KAYKIT-DUNGEON-CHEST",
-      "path": "Assets/International/V56-238/V56-KAYKIT-DUNGEON-CHEST/chest.glb",
-      "original_sha256": "f72fd2201cd42ad399928a0b7bcc34d5b0e6d0624aeaf824fef81852109955f8",
+      "id": "V57-KAYKIT-DUNGEON-WALL-ARCHED",
+      "path": "Assets/International/V57-239/V57-KAYKIT-DUNGEON-WALL-ARCHED/wall_arched.gltf.glb",
+      "original_sha256": "916a7d81b8d6ebddb069440a0f9ecb14c9c2a1e5cd7769acf2218d630bd56cb8",
       "files": [
         {
-          "path": "Assets/International/V56-238/V56-KAYKIT-DUNGEON-CHEST/chest.glb",
-          "sha256": "f72fd2201cd42ad399928a0b7bcc34d5b0e6d0624aeaf824fef81852109955f8",
-          "bytes": 81412,
-          "git_blob": "534c76a794d4b531a91619871845e92e3ca6e432",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/534c76a794d4b531a91619871845e92e3ca6e432"
+          "path": "Assets/International/V57-239/V57-KAYKIT-DUNGEON-WALL-ARCHED/wall_arched.gltf.glb",
+          "sha256": "916a7d81b8d6ebddb069440a0f9ecb14c9c2a1e5cd7769acf2218d630bd56cb8",
+          "bytes": 69124,
+          "git_blob": "d049ace889b606edb5d638b9996aeb580f095387",
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/d049ace889b606edb5d638b9996aeb580f095387"
         }
       ],
-      "geometry": "92ca47a7c886c2a0155d3e78e29e1095c403f764e61ae63f40b13798eac7d460",
+      "geometry": "8f1ac59ad045b74734b2cc78db534e909683b0be63ae18f081e89ee0c264d892",
       "remote_original_files_verified": 1,
       "license": "CC0-1.0"
     },
     {
-      "id": "V56-KAYKIT-DUNGEON-COIN",
-      "path": "Assets/International/V56-238/V56-KAYKIT-DUNGEON-COIN/coin.gltf.glb",
-      "original_sha256": "97d3abdd239d8fa365b14957f7bf45c892aad9d211b3c3b47b4b2311bf947297",
+      "id": "V57-KAYKIT-DUNGEON-WALL-ARCHEDWINDOW-GATED",
+      "path": "Assets/International/V57-239/V57-KAYKIT-DUNGEON-WALL-ARCHEDWINDOW-GATED/wall_archedwindow_gated.gltf.glb",
+      "original_sha256": "4edf28602a00b2666a9044322eeae170fe1dd606dfae7846ecda357f1b9eb266",
       "files": [
         {
-          "path": "Assets/International/V56-238/V56-KAYKIT-DUNGEON-COIN/coin.gltf.glb",
-          "sha256": "97d3abdd239d8fa365b14957f7bf45c892aad9d211b3c3b47b4b2311bf947297",
-          "bytes": 21776,
-          "git_blob": "f7cdef3c8bf9d08b6a5c644b049a0bb7e98cd8af",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/f7cdef3c8bf9d08b6a5c644b049a0bb7e98cd8af"
+          "path": "Assets/International/V57-239/V57-KAYKIT-DUNGEON-WALL-ARCHEDWINDOW-GATED/wall_archedwindow_gated.gltf.glb",
+          "sha256": "4edf28602a00b2666a9044322eeae170fe1dd606dfae7846ecda357f1b9eb266",
+          "bytes": 64752,
+          "git_blob": "5ebea6d493f274297edc16b571e6acc738f28442",
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/5ebea6d493f274297edc16b571e6acc738f28442"
         }
       ],
-      "geometry": "ef7fde5a987b86ddc579642d34ed8c3e9c572935869bd16c0b1ebe7154a58e2a",
+      "geometry": "a6d4598926565d6a1192c81411f13017af41f42b060d5e459c60c0f2177b3a2a",
       "remote_original_files_verified": 1,
       "license": "CC0-1.0"
     },
     {
-      "id": "V56-KAYKIT-DUNGEON-KEG",
-      "path": "Assets/International/V56-238/V56-KAYKIT-DUNGEON-KEG/keg.gltf.glb",
-      "original_sha256": "cc620e27439ab8dbbf93b1c4bd94d1d634798757c0314b2c9f12bb445afd0f51",
+      "id": "V57-KAYKIT-DUNGEON-WALL-BROKEN",
+      "path": "Assets/International/V57-239/V57-KAYKIT-DUNGEON-WALL-BROKEN/wall_broken.gltf.glb",
+      "original_sha256": "ee7598ef2b88aaeb7b61e46d5f1da1a059de3860b080b38b7a507ca2f461302c",
       "files": [
         {
-          "path": "Assets/International/V56-238/V56-KAYKIT-DUNGEON-KEG/keg.gltf.glb",
-          "sha256": "cc620e27439ab8dbbf93b1c4bd94d1d634798757c0314b2c9f12bb445afd0f51",
-          "bytes": 59912,
-          "git_blob": "47a84fa90788c644a022c2394fe16c2b4e912706",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/47a84fa90788c644a022c2394fe16c2b4e912706"
+          "path": "Assets/International/V57-239/V57-KAYKIT-DUNGEON-WALL-BROKEN/wall_broken.gltf.glb",
+          "sha256": "ee7598ef2b88aaeb7b61e46d5f1da1a059de3860b080b38b7a507ca2f461302c",
+          "bytes": 69276,
+          "git_blob": "c67687c36ed383eed5708580cd7c80977f6ace3f",
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/c67687c36ed383eed5708580cd7c80977f6ace3f"
         }
       ],
-      "geometry": "89438568e1e258d9721e0b1ece1573f81c1ab9b71d236e14a16dfe2440e6d937",
+      "geometry": "8317dabe339b1aa368315dc1f00e75f296a382e1015c30a8872a6fb2d1e3c86e",
       "remote_original_files_verified": 1,
       "license": "CC0-1.0"
     },
     {
-      "id": "V56-KAYKIT-DUNGEON-KEY",
-      "path": "Assets/International/V56-238/V56-KAYKIT-DUNGEON-KEY/key.gltf.glb",
-      "original_sha256": "e9ea072e6e5f8b1f049677f62144d9ae1dcc1cfd2252aec54b42bec29d518dff",
+      "id": "V57-KAYKIT-DUNGEON-WALL-CROSSING",
+      "path": "Assets/International/V57-239/V57-KAYKIT-DUNGEON-WALL-CROSSING/wall_crossing.gltf.glb",
+      "original_sha256": "ec4d4efc6dccc2ac74c26977797df4f50926329e67dfb7a56bce7bc2466695ab",
       "files": [
         {
-          "path": "Assets/International/V56-238/V56-KAYKIT-DUNGEON-KEY/key.gltf.glb",
-          "sha256": "e9ea072e6e5f8b1f049677f62144d9ae1dcc1cfd2252aec54b42bec29d518dff",
-          "bytes": 24432,
-          "git_blob": "4686f074eb25d66451c537084ebda255d4954c38",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/4686f074eb25d66451c537084ebda255d4954c38"
+          "path": "Assets/International/V57-239/V57-KAYKIT-DUNGEON-WALL-CROSSING/wall_crossing.gltf.glb",
+          "sha256": "ec4d4efc6dccc2ac74c26977797df4f50926329e67dfb7a56bce7bc2466695ab",
+          "bytes": 66856,
+          "git_blob": "bcf02be1a5f5c10d2e70f4eae8fce87638bb0677",
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/bcf02be1a5f5c10d2e70f4eae8fce87638bb0677"
         }
       ],
-      "geometry": "254c88c14403ac6cb3faba14271c421dcbe1bbb927da41eb020be389ea841426",
+      "geometry": "b0d09aa17967a7d456467a275c0f63b22e8005a7c5936162825b2cb52dc5d1a8",
       "remote_original_files_verified": 1,
       "license": "CC0-1.0"
     },
     {
-      "id": "V56-KAYKIT-DUNGEON-PLATE",
-      "path": "Assets/International/V56-238/V56-KAYKIT-DUNGEON-PLATE/plate.gltf.glb",
-      "original_sha256": "c4c0e52b75a8f283e724f9e7695870f8fad7b608e0f67c90db0c1781406d3f38",
+      "id": "V57-KAYKIT-DUNGEON-WALL-DOORWAY",
+      "path": "Assets/International/V57-239/V57-KAYKIT-DUNGEON-WALL-DOORWAY/wall_doorway.glb",
+      "original_sha256": "2be5369a2d1d1d8795150b2156d8343b3e37620d78de256cb03276c54ea70c97",
       "files": [
         {
-          "path": "Assets/International/V56-238/V56-KAYKIT-DUNGEON-PLATE/plate.gltf.glb",
-          "sha256": "c4c0e52b75a8f283e724f9e7695870f8fad7b608e0f67c90db0c1781406d3f38",
-          "bytes": 22884,
-          "git_blob": "8dcec4f8789eb6b9811b36b884f7b3a210c511ca",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/8dcec4f8789eb6b9811b36b884f7b3a210c511ca"
+          "path": "Assets/International/V57-239/V57-KAYKIT-DUNGEON-WALL-DOORWAY/wall_doorway.glb",
+          "sha256": "2be5369a2d1d1d8795150b2156d8343b3e37620d78de256cb03276c54ea70c97",
+          "bytes": 100596,
+          "git_blob": "bce214e25088ec62599bde0c18569b2d26a22e7a",
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/bce214e25088ec62599bde0c18569b2d26a22e7a"
         }
       ],
-      "geometry": "0e5cb983469074ebb78912424be7d4d4d9bd6934328cc98588a4324b2d593636",
+      "geometry": "95bb1e6ffcfc4c011938d3c90f946008d4f3217c20c3f436e5f249b76dfabaf8",
       "remote_original_files_verified": 1,
       "license": "CC0-1.0"
     },
     {
-      "id": "V56-KAYKIT-DUNGEON-PLATE-FOOD-A",
-      "path": "Assets/International/V56-238/V56-KAYKIT-DUNGEON-PLATE-FOOD-A/plate_food_A.gltf.glb",
-      "original_sha256": "4549db448834c615e753f65327d01b8f55b9d20d915e004c8a0da123cb76e86e",
+      "id": "V57-KAYKIT-DUNGEON-WALL-GATED",
+      "path": "Assets/International/V57-239/V57-KAYKIT-DUNGEON-WALL-GATED/wall_gated.gltf.glb",
+      "original_sha256": "68e766c2b4eb05c4bf2c0fcd908ea5dc5192dda56cfdd5d56b7cbf446063220c",
       "files": [
         {
-          "path": "Assets/International/V56-238/V56-KAYKIT-DUNGEON-PLATE-FOOD-A/plate_food_A.gltf.glb",
-          "sha256": "4549db448834c615e753f65327d01b8f55b9d20d915e004c8a0da123cb76e86e",
-          "bytes": 41236,
-          "git_blob": "365d534238607d303750485bb0f1d412ce93b0ae",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/365d534238607d303750485bb0f1d412ce93b0ae"
+          "path": "Assets/International/V57-239/V57-KAYKIT-DUNGEON-WALL-GATED/wall_gated.gltf.glb",
+          "sha256": "68e766c2b4eb05c4bf2c0fcd908ea5dc5192dda56cfdd5d56b7cbf446063220c",
+          "bytes": 46364,
+          "git_blob": "9213fa89f7e78d86271d159d8f5a0e1db0d0c86c",
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/9213fa89f7e78d86271d159d8f5a0e1db0d0c86c"
         }
       ],
-      "geometry": "25b8529ce891680f015305ddee3b618470ed94c07b858f64676b51483c4835bc",
+      "geometry": "5f12058741730a49aeb781e6260abce0f4a569f435b0bd1ad0f38c2e4624d54f",
       "remote_original_files_verified": 1,
       "license": "CC0-1.0"
     },
     {
-      "id": "V56-KAYKIT-DUNGEON-SHELF-LARGE",
-      "path": "Assets/International/V56-238/V56-KAYKIT-DUNGEON-SHELF-LARGE/shelf_large.gltf.glb",
-      "original_sha256": "886feece503686307dd041c986b1ea6f1fd63792c7e4217eb16f95904e6a9767",
+      "id": "V57-KAYKIT-DUNGEON-WALL-WINDOW-CLOSED",
+      "path": "Assets/International/V57-239/V57-KAYKIT-DUNGEON-WALL-WINDOW-CLOSED/wall_window_closed.gltf.glb",
+      "original_sha256": "c20ce2a7db1430810774caeb337b8d3d94af936ca0fea5be8b063a28695686e5",
       "files": [
         {
-          "path": "Assets/International/V56-238/V56-KAYKIT-DUNGEON-SHELF-LARGE/shelf_large.gltf.glb",
-          "sha256": "886feece503686307dd041c986b1ea6f1fd63792c7e4217eb16f95904e6a9767",
-          "bytes": 22012,
-          "git_blob": "e1b7e9752aa4b2b7cc14106bbfb417a33396e432",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/e1b7e9752aa4b2b7cc14106bbfb417a33396e432"
+          "path": "Assets/International/V57-239/V57-KAYKIT-DUNGEON-WALL-WINDOW-CLOSED/wall_window_closed.gltf.glb",
+          "sha256": "c20ce2a7db1430810774caeb337b8d3d94af936ca0fea5be8b063a28695686e5",
+          "bytes": 61460,
+          "git_blob": "7b8894bef4f7ed0ab958ae4d0455701e9cea100e",
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/7b8894bef4f7ed0ab958ae4d0455701e9cea100e"
         }
       ],
-      "geometry": "704a11cfc9a8b356319713787a1c6aa31b896e1c0c20014626fee766ec030aef",
-      "remote_original_files_verified": 1,
-      "license": "CC0-1.0"
-    },
-    {
-      "id": "V56-KAYKIT-DUNGEON-STOOL",
-      "path": "Assets/International/V56-238/V56-KAYKIT-DUNGEON-STOOL/stool.gltf.glb",
-      "original_sha256": "f9170499ea599e6283d35be600150d2171d9a7af1ae0e8a1ccbe98ef29b71d8e",
-      "files": [
-        {
-          "path": "Assets/International/V56-238/V56-KAYKIT-DUNGEON-STOOL/stool.gltf.glb",
-          "sha256": "f9170499ea599e6283d35be600150d2171d9a7af1ae0e8a1ccbe98ef29b71d8e",
-          "bytes": 28528,
-          "git_blob": "cbac1e0ebbafad7dbc9761fbbeedc3cef801eb3e",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/cbac1e0ebbafad7dbc9761fbbeedc3cef801eb3e"
-        }
-      ],
-      "geometry": "147355c1ac29cb7a823c29cb260c694ee8101e9fe3442b628feec986aefaa5e8",
-      "remote_original_files_verified": 1,
-      "license": "CC0-1.0"
-    },
-    {
-      "id": "V56-KAYKIT-DUNGEON-TABLE-LONG",
-      "path": "Assets/International/V56-238/V56-KAYKIT-DUNGEON-TABLE-LONG/table_long.gltf.glb",
-      "original_sha256": "83996a7a544a257630510b61eadebb8842e4313ca3c774b35774cad9b6f949c8",
-      "files": [
-        {
-          "path": "Assets/International/V56-238/V56-KAYKIT-DUNGEON-TABLE-LONG/table_long.gltf.glb",
-          "sha256": "83996a7a544a257630510b61eadebb8842e4313ca3c774b35774cad9b6f949c8",
-          "bytes": 35128,
-          "git_blob": "5b364d5c58e7d217e87698b3962dd144fddc74a1",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/5b364d5c58e7d217e87698b3962dd144fddc74a1"
-        }
-      ],
-      "geometry": "d89f11824f285b658e0a6c9ef3e65d66bd0a86734347ccf61f9fde2ded77edad",
-      "remote_original_files_verified": 1,
-      "license": "CC0-1.0"
-    },
-    {
-      "id": "V56-KAYKIT-DUNGEON-TABLE-SMALL",
-      "path": "Assets/International/V56-238/V56-KAYKIT-DUNGEON-TABLE-SMALL/table_small.gltf.glb",
-      "original_sha256": "92e644e5251b5f003762948c55ca0aa86e7b1a945ab7c843e2a5ce218ae7940c",
-      "files": [
-        {
-          "path": "Assets/International/V56-238/V56-KAYKIT-DUNGEON-TABLE-SMALL/table_small.gltf.glb",
-          "sha256": "92e644e5251b5f003762948c55ca0aa86e7b1a945ab7c843e2a5ce218ae7940c",
-          "bytes": 29908,
-          "git_blob": "f17e5b25518f59ce298c3a0ae43a77fd2d90da19",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/f17e5b25518f59ce298c3a0ae43a77fd2d90da19"
-        }
-      ],
-      "geometry": "46bdea7dbfd8b42c5fdcdd0ffa037177925d03bc6f8f438b977eb6798f290b0f",
-      "remote_original_files_verified": 1,
-      "license": "CC0-1.0"
-    },
-    {
-      "id": "V56-KAYKIT-DUNGEON-TORCH-MOUNTED",
-      "path": "Assets/International/V56-238/V56-KAYKIT-DUNGEON-TORCH-MOUNTED/torch_mounted.gltf.glb",
-      "original_sha256": "a617c159e02932db48ca81ec46f1f100acc8904fb6ece43e919d2f93c13950e9",
-      "files": [
-        {
-          "path": "Assets/International/V56-238/V56-KAYKIT-DUNGEON-TORCH-MOUNTED/torch_mounted.gltf.glb",
-          "sha256": "a617c159e02932db48ca81ec46f1f100acc8904fb6ece43e919d2f93c13950e9",
-          "bytes": 33220,
-          "git_blob": "5c3892703d75e029192aa63b9cbfb1c1f11efa01",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/5c3892703d75e029192aa63b9cbfb1c1f11efa01"
-        }
-      ],
-      "geometry": "7b257bd29c7195edb4bad490a6d2774df594ad07781310075c9c3b662d8d3964",
-      "remote_original_files_verified": 1,
-      "license": "CC0-1.0"
-    },
-    {
-      "id": "V56-KAYKIT-DUNGEON-TRUNK-LARGE-A",
-      "path": "Assets/International/V56-238/V56-KAYKIT-DUNGEON-TRUNK-LARGE-A/trunk_large_A.gltf.glb",
-      "original_sha256": "fb915dc521a92708dfe548922cfb09af23392a83a356e65c837cfbc406f237a9",
-      "files": [
-        {
-          "path": "Assets/International/V56-238/V56-KAYKIT-DUNGEON-TRUNK-LARGE-A/trunk_large_A.gltf.glb",
-          "sha256": "fb915dc521a92708dfe548922cfb09af23392a83a356e65c837cfbc406f237a9",
-          "bytes": 30180,
-          "git_blob": "0b1beabe9a3813bf1a0dc929c894ea8de1523fdd",
-          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/0b1beabe9a3813bf1a0dc929c894ea8de1523fdd"
-        }
-      ],
-      "geometry": "85a6fa87ad41feb8a9ccdffb03daa9c4409ea92b9a980a84fe1151a0d98dfe6a",
+      "geometry": "d5cb3653b2df72c47e51c84d4d859ba1c502f061ebe8cc8390f69e1d1abc9c0f",
       "remote_original_files_verified": 1,
       "license": "CC0-1.0"
     }
   ],
   "reconciliation_scope": "Metadata and registry consistency; not a fresh 3D model or commercial rights audit.",
-  "new_pinned_tree_checks": 14
+  "new_pinned_tree_checks": 15
 }
