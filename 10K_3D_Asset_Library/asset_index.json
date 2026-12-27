@@ -144921,5 +144921,41 @@
     "muse_compatibility_status": "PENDING",
     "context": "Mesoamerica, Mexico, Olmec. Cleveland Museum of Art accession 1961.31",
     "regional_reference": null
+  },
+  {
+    "asset_id": "V32-CMA-143450",
+    "asset_name": "Plate with Winged Griffin",
+    "classification": "International",
+    "category": "objects",
+    "batch": 229,
+    "original_source_url": "https://openaccess-api.clevelandart.org/api/artworks/143450",
+    "original_creator": "Cleveland Museum of Art (3D model provider)",
+    "license": "CC0-1.0",
+    "license_evidence": "https://openaccess-api.clevelandart.org/api/artworks/143450",
+    "primary_repository_path": "Assets/International/V32-CMA-143450.glb",
+    "repository": "muse-3d-objects",
+    "revision": "9d862de071536d3e435df9e6b5d5d0874879c8ea",
+    "files": [
+      {
+        "path": "Assets/International/V32-CMA-143450.glb",
+        "bytes": 5471528,
+        "sha256": "c91f47d47bacba40a678899c80aa608ebae8d5992a7b564856ced2ce429165a7",
+        "package": {
+          "path": "Delivery/V25/V32-CMA-143450.glb.gz",
+          "git_blob": "3e543a03a601282bc13b064d3242a78b963a2a8d",
+          "sha256": "fcacee525c7de08513e4d0c7f99166a61f24966bb3c80e6dfcf07a974524f412",
+          "bytes": 5452751,
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/3e543a03a601282bc13b064d3242a78b963a2a8d"
+        }
+      }
+    ],
+    "sha256": "c91f47d47bacba40a678899c80aa608ebae8d5992a7b564856ced2ce429165a7",
+    "preview_path": "https://github.com/oddlyloopchannelofficial-max/3d_animation/blob/v21-10k-real-acquisition/10K_3D_Asset_Library/Master_Control/Previews/V32-CMA-143450.jpg",
+    "github_verification_status": "PINNED",
+    "validation": "Master_Control/QUALITY_TRACKER.json#V32-CMA-143450",
+    "production_approval_status": "PENDING",
+    "muse_compatibility_status": "PENDING",
+    "context": "Soghdia, Hephtalite period. Cleveland Museum of Art accession 1967.34",
+    "regional_reference": null
   }
 ]

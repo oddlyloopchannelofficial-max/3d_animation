@@ -1,0 +1,40 @@
+{
+  "candidate_review": {
+    "refs": [],
+    "omit": []
+  },
+  "previous_master": "fe0113521c8777c475d1780f2d308e1b294a8590",
+  "receipts": [
+    {
+      "sha": "9d862de071536d3e435df9e6b5d5d0874879c8ea",
+      "repo": "oddlyloopchannelofficial-max/muse-3d-objects",
+      "entries": [
+        {
+          "path": "Delivery/V25/V32-CMA-143450.glb.gz",
+          "sha": "3e543a03a601282bc13b064d3242a78b963a2a8d",
+          "verified": true,
+          "source": "https://openaccess-api.clevelandart.org/api/artworks/143450",
+          "license": "CC0-1.0",
+          "evidence": "https://openaccess-api.clevelandart.org/api/artworks/143450",
+          "packed_sha256": "fcacee525c7de08513e4d0c7f99166a61f24966bb3c80e6dfcf07a974524f412",
+          "slug": "143450",
+          "sha256": "c91f47d47bacba40a678899c80aa608ebae8d5992a7b564856ced2ce429165a7",
+          "ref": null,
+          "url": "https://openaccess-api.clevelandart.org/api/artworks/143450",
+          "download": "https://3d.clevelandart.org/1967.34/mobile/1967.34.glb",
+          "name": "Plate with Winged Griffin",
+          "geometry": "4381ef85f4da5cef2d8b51f09bfb926bcd2a7cf37209ea62e72bd86e69311cf6",
+          "scene": "Soghdia, Hephtalite period",
+          "accession": "1967.34",
+          "published_sha256": "c91f47d47bacba40a678899c80aa608ebae8d5992a7b564856ced2ce429165a7",
+          "artists": [],
+          "rights": "CC0"
+        }
+      ]
+    }
+  ],
+  "original_bytes": 5471528,
+  "packed_bytes": 5452751,
+  "excluded": {},
+  "verification": "Remote Git checkout, blob ID, gzip CRC and catalog byte count and original SHA256, normalized vertices compared against available fingerprints. Blender mesh and image checks. Single view screened."
+}

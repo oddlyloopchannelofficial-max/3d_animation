@@ -250641,5 +250641,76 @@
     ],
     "validation": "Master_Control/QUALITY_TRACKER.json",
     "visual_review": "Single view screened. Production review pending."
+  },
+  {
+    "id": "V32-CMA-143450",
+    "name": "Plate with Winged Griffin",
+    "source": "https://openaccess-api.clevelandart.org/api/artworks/143450",
+    "download": "https://3d.clevelandart.org/1967.34/mobile/1967.34.glb",
+    "sha256": "c91f47d47bacba40a678899c80aa608ebae8d5992a7b564856ced2ce429165a7",
+    "bytes": 5471528,
+    "path": "Assets/International/V32-CMA-143450.glb",
+    "batch": 229,
+    "region": "International",
+    "context": "Soghdia, Hephtalite period. Cleveland Museum of Art accession 1967.34",
+    "regional_reference": null,
+    "repo": "muse-3d-objects",
+    "category": "objects",
+    "primary_sha256": "c91f47d47bacba40a678899c80aa608ebae8d5992a7b564856ced2ce429165a7",
+    "files": [
+      {
+        "path": "Assets/International/V32-CMA-143450.glb",
+        "bytes": 5471528,
+        "sha256": "c91f47d47bacba40a678899c80aa608ebae8d5992a7b564856ced2ce429165a7",
+        "package": {
+          "path": "Delivery/V25/V32-CMA-143450.glb.gz",
+          "git_blob": "3e543a03a601282bc13b064d3242a78b963a2a8d",
+          "sha256": "fcacee525c7de08513e4d0c7f99166a61f24966bb3c80e6dfcf07a974524f412",
+          "bytes": 5452751,
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/3e543a03a601282bc13b064d3242a78b963a2a8d"
+        }
+      }
+    ],
+    "remote_commit": "9d862de071536d3e435df9e6b5d5d0874879c8ea",
+    "remote_verified": true,
+    "master_commit": null,
+    "repository_url": "https://github.com/oddlyloopchannelofficial-max/muse-3d-objects",
+    "preview": "Master_Control/Previews/V32-CMA-143450.jpg",
+    "preview_local": "Previews/V32-CMA-143450.jpg",
+    "preview_file": {
+      "path": "Previews/V32-CMA-143450.jpg",
+      "bytes": 14205,
+      "sha256": "16bf13115cda02859f7131a4873233bbf02a2f08f4f79e1f80ee3a44ddbaa24c"
+    },
+    "preview_url": "https://github.com/oddlyloopchannelofficial-max/3d_animation/blob/v21-10k-real-acquisition/10K_3D_Asset_Library/Master_Control/Previews/V32-CMA-143450.jpg",
+    "license": "CC0-1.0",
+    "creator": "Cleveland Museum of Art (3D model provider)",
+    "evidence": "https://openaccess-api.clevelandart.org/api/artworks/143450",
+    "redistribution": "CC0-1.0",
+    "attribution_required": false,
+    "quality_grade": "REVIEW_REQUIRED",
+    "status": "REVIEW_REQUIRED",
+    "selectable": false,
+    "counted_download": true,
+    "dependencies": [],
+    "textures": 3,
+    "muse_compatibility": "LIVE_TEST_PENDING",
+    "tags": [
+      "plate",
+      "with",
+      "winged",
+      "griffin",
+      "soghdia,",
+      "hephtalite",
+      "period.",
+      "cleveland",
+      "museum",
+      "of",
+      "art",
+      "accession",
+      "1967.34"
+    ],
+    "validation": "Master_Control/QUALITY_TRACKER.json",
+    "visual_review": "Single view screened. Production review pending."
   }
 ]
