@@ -145029,5 +145029,41 @@
     "muse_compatibility_status": "PENDING",
     "context": "Netherlands, active Dijon, 15th century. Cleveland Museum of Art accession 1958.66",
     "regional_reference": null
+  },
+  {
+    "asset_id": "V32-CMA-142316",
+    "asset_name": "Vajravarahi: Dancing Tantric Buddhist Female Deity",
+    "classification": "International",
+    "category": "objects",
+    "batch": 232,
+    "original_source_url": "https://openaccess-api.clevelandart.org/api/artworks/142316",
+    "original_creator": "Cleveland Museum of Art (3D model provider)",
+    "license": "CC0-1.0",
+    "license_evidence": "https://openaccess-api.clevelandart.org/api/artworks/142316",
+    "primary_repository_path": "Assets/International/V32-CMA-142316.glb",
+    "repository": "muse-3d-objects",
+    "revision": "eff5d96540a9df487e3d2fdd95bb848697c7bf53",
+    "files": [
+      {
+        "path": "Assets/International/V32-CMA-142316.glb",
+        "bytes": 5073076,
+        "sha256": "85bbcfd4d3d697b1ad0b3ed500870bc9d4c3c78d41a1a9c9989c6bbcc6528d09",
+        "package": {
+          "path": "Delivery/V25/V32-CMA-142316.glb.gz",
+          "git_blob": "d2ac99574f2f4de62b09962491c661451994baed",
+          "sha256": "57fa1b6d11a5cb5e82a63a482d0eb722061e35ce6e6e8bef7c7313ecf56284dc",
+          "bytes": 5061680,
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/d2ac99574f2f4de62b09962491c661451994baed"
+        }
+      }
+    ],
+    "sha256": "85bbcfd4d3d697b1ad0b3ed500870bc9d4c3c78d41a1a9c9989c6bbcc6528d09",
+    "preview_path": "https://github.com/oddlyloopchannelofficial-max/3d_animation/blob/v21-10k-real-acquisition/10K_3D_Asset_Library/Master_Control/Previews/V32-CMA-142316.jpg",
+    "github_verification_status": "PINNED",
+    "validation": "Master_Control/QUALITY_TRACKER.json#V32-CMA-142316",
+    "production_approval_status": "PENDING",
+    "muse_compatibility_status": "PENDING",
+    "context": "Nepal. Cleveland Museum of Art accession 1966.144",
+    "regional_reference": null
   }
 ]

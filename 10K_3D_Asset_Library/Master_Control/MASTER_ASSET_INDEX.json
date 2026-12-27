@@ -250874,5 +250874,76 @@
     ],
     "validation": "Master_Control/QUALITY_TRACKER.json",
     "visual_review": "Single view screened. Production review pending."
+  },
+  {
+    "id": "V32-CMA-142316",
+    "name": "Vajravarahi: Dancing Tantric Buddhist Female Deity",
+    "source": "https://openaccess-api.clevelandart.org/api/artworks/142316",
+    "download": "https://3d.clevelandart.org/1966.144/mobile/1966.144.glb",
+    "sha256": "85bbcfd4d3d697b1ad0b3ed500870bc9d4c3c78d41a1a9c9989c6bbcc6528d09",
+    "bytes": 5073076,
+    "path": "Assets/International/V32-CMA-142316.glb",
+    "batch": 232,
+    "region": "International",
+    "context": "Nepal. Cleveland Museum of Art accession 1966.144",
+    "regional_reference": null,
+    "repo": "muse-3d-objects",
+    "category": "objects",
+    "primary_sha256": "85bbcfd4d3d697b1ad0b3ed500870bc9d4c3c78d41a1a9c9989c6bbcc6528d09",
+    "files": [
+      {
+        "path": "Assets/International/V32-CMA-142316.glb",
+        "bytes": 5073076,
+        "sha256": "85bbcfd4d3d697b1ad0b3ed500870bc9d4c3c78d41a1a9c9989c6bbcc6528d09",
+        "package": {
+          "path": "Delivery/V25/V32-CMA-142316.glb.gz",
+          "git_blob": "d2ac99574f2f4de62b09962491c661451994baed",
+          "sha256": "57fa1b6d11a5cb5e82a63a482d0eb722061e35ce6e6e8bef7c7313ecf56284dc",
+          "bytes": 5061680,
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/d2ac99574f2f4de62b09962491c661451994baed"
+        }
+      }
+    ],
+    "remote_commit": "eff5d96540a9df487e3d2fdd95bb848697c7bf53",
+    "remote_verified": true,
+    "master_commit": null,
+    "repository_url": "https://github.com/oddlyloopchannelofficial-max/muse-3d-objects",
+    "preview": "Master_Control/Previews/V32-CMA-142316.jpg",
+    "preview_local": "Previews/V32-CMA-142316.jpg",
+    "preview_file": {
+      "path": "Previews/V32-CMA-142316.jpg",
+      "bytes": 10139,
+      "sha256": "908783d1e57a68a070c7353a91c5a19a76c2d7e18c070cf82ef4ef4ff36bebc8"
+    },
+    "preview_url": "https://github.com/oddlyloopchannelofficial-max/3d_animation/blob/v21-10k-real-acquisition/10K_3D_Asset_Library/Master_Control/Previews/V32-CMA-142316.jpg",
+    "license": "CC0-1.0",
+    "creator": "Cleveland Museum of Art (3D model provider)",
+    "evidence": "https://openaccess-api.clevelandart.org/api/artworks/142316",
+    "redistribution": "CC0-1.0",
+    "attribution_required": false,
+    "quality_grade": "REVIEW_REQUIRED",
+    "status": "REVIEW_REQUIRED",
+    "selectable": false,
+    "counted_download": true,
+    "dependencies": [],
+    "textures": 3,
+    "muse_compatibility": "LIVE_TEST_PENDING",
+    "tags": [
+      "vajravarahi:",
+      "dancing",
+      "tantric",
+      "buddhist",
+      "female",
+      "deity",
+      "nepal.",
+      "cleveland",
+      "museum",
+      "of",
+      "art",
+      "accession",
+      "1966.144"
+    ],
+    "validation": "Master_Control/QUALITY_TRACKER.json",
+    "visual_review": "Single view screened. Production review pending."
   }
 ]

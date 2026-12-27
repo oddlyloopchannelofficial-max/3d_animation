@@ -1,0 +1,40 @@
+{
+  "candidate_review": {
+    "refs": [],
+    "omit": []
+  },
+  "previous_master": "69bfae2350059b09b70cd0a2fcffc1daec467386",
+  "receipts": [
+    {
+      "sha": "eff5d96540a9df487e3d2fdd95bb848697c7bf53",
+      "repo": "oddlyloopchannelofficial-max/muse-3d-objects",
+      "entries": [
+        {
+          "path": "Delivery/V25/V32-CMA-142316.glb.gz",
+          "sha": "d2ac99574f2f4de62b09962491c661451994baed",
+          "verified": true,
+          "source": "https://openaccess-api.clevelandart.org/api/artworks/142316",
+          "license": "CC0-1.0",
+          "evidence": "https://openaccess-api.clevelandart.org/api/artworks/142316",
+          "packed_sha256": "57fa1b6d11a5cb5e82a63a482d0eb722061e35ce6e6e8bef7c7313ecf56284dc",
+          "slug": "142316",
+          "sha256": "85bbcfd4d3d697b1ad0b3ed500870bc9d4c3c78d41a1a9c9989c6bbcc6528d09",
+          "ref": null,
+          "url": "https://openaccess-api.clevelandart.org/api/artworks/142316",
+          "download": "https://3d.clevelandart.org/1966.144/mobile/1966.144.glb",
+          "name": "Vajravarahi: Dancing Tantric Buddhist Female Deity",
+          "geometry": "d0b7708e4bcb7c7475479be988c82fa44a3b9df0cef511df56c1433e867dd64d",
+          "scene": "Nepal",
+          "accession": "1966.144",
+          "published_sha256": "85bbcfd4d3d697b1ad0b3ed500870bc9d4c3c78d41a1a9c9989c6bbcc6528d09",
+          "artists": [],
+          "rights": "CC0"
+        }
+      ]
+    }
+  ],
+  "original_bytes": 5073076,
+  "packed_bytes": 5061680,
+  "excluded": {},
+  "verification": "Remote Git checkout, blob ID, gzip CRC and catalog byte count and original SHA256, normalized vertices compared against available fingerprints. Blender mesh and image checks. Single view screened."
+}
