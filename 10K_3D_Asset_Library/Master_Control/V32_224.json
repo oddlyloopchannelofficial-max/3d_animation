@@ -1,0 +1,40 @@
+{
+  "candidate_review": {
+    "refs": [],
+    "omit": []
+  },
+  "previous_master": "6a6bdcb29812c6e1b9d4a54e13963bfa5f961d77",
+  "receipts": [
+    {
+      "sha": "5947923646964926281fd11e9895d341092a97e0",
+      "repo": "oddlyloopchannelofficial-max/muse-3d-objects",
+      "entries": [
+        {
+          "path": "Delivery/V25/V32-CMA-96393.glb.gz",
+          "sha": "5f76584b84cb063eef1208aba8f75a7ac172fa6e",
+          "verified": true,
+          "source": "https://openaccess-api.clevelandart.org/api/artworks/96393",
+          "license": "CC0-1.0",
+          "evidence": "https://openaccess-api.clevelandart.org/api/artworks/96393",
+          "packed_sha256": "8c65eb248fff4ead3ecf6174e6a997560be6943768809a6a1b3fe79a635e57ba",
+          "slug": "96393",
+          "sha256": "78f7c66cfa90488356aea0663abb472ac0983b1ab977a3d5a9a9cfdccb8d3c76",
+          "ref": null,
+          "url": "https://openaccess-api.clevelandart.org/api/artworks/96393",
+          "download": "https://3d.clevelandart.org/1916.21/mobile/1916.21.glb",
+          "name": "Carpenter's Plane",
+          "geometry": "a0574cccadab1b4d1dcf23d251584c9a3676e7f2afc2f195bfd5ce1c6e7b2b85",
+          "scene": "Italy, late 17th century",
+          "accession": "1916.21",
+          "published_sha256": "78f7c66cfa90488356aea0663abb472ac0983b1ab977a3d5a9a9cfdccb8d3c76",
+          "artists": [],
+          "rights": "CC0"
+        }
+      ]
+    }
+  ],
+  "original_bytes": 5814180,
+  "packed_bytes": 5771003,
+  "excluded": {},
+  "verification": "Remote Git checkout, blob ID, gzip CRC and catalog byte count and original SHA256, normalized vertices compared against available fingerprints. Blender mesh and image checks. Single view screened."
+}

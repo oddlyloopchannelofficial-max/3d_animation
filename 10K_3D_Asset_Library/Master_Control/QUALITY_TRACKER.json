@@ -110132,5 +110132,61 @@
         2048
       ]
     ]
+  },
+  "V32-CMA-96393": {
+    "vertices": 285000,
+    "faces": 95000,
+    "edges": 285000,
+    "small_faces": 0,
+    "uv": true,
+    "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+    "solid_primitives": 0,
+    "materials": 1,
+    "images": [
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ]
+    ],
+    "bounds": [
+      0.29341,
+      0.08036,
+      0.14938
+    ],
+    "armatures": 0,
+    "actions": 1,
+    "geometry": "a0574cccadab1b4d1dcf23d251584c9a3676e7f2afc2f195bfd5ce1c6e7b2b85",
+    "blender": "4.3.2",
+    "textures": [
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ]
+    ],
+    "finite_animation_curves_by_action_frame_range_and_count": {
+      "Wedge Animation.002_Wedge_1": [
+        [
+          1.0,
+          580.0
+        ],
+        7
+      ]
+    }
   }
 }

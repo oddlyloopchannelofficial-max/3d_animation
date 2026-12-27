@@ -250277,5 +250277,75 @@
     ],
     "validation": "Master_Control/QUALITY_TRACKER.json",
     "visual_review": "Single view screened. Production review pending."
+  },
+  {
+    "id": "V32-CMA-96393",
+    "name": "Carpenter's Plane",
+    "source": "https://openaccess-api.clevelandart.org/api/artworks/96393",
+    "download": "https://3d.clevelandart.org/1916.21/mobile/1916.21.glb",
+    "sha256": "78f7c66cfa90488356aea0663abb472ac0983b1ab977a3d5a9a9cfdccb8d3c76",
+    "bytes": 5814180,
+    "path": "Assets/International/V32-CMA-96393.glb",
+    "batch": 224,
+    "region": "International",
+    "context": "Italy, late 17th century. Cleveland Museum of Art accession 1916.21",
+    "regional_reference": null,
+    "repo": "muse-3d-objects",
+    "category": "objects",
+    "primary_sha256": "78f7c66cfa90488356aea0663abb472ac0983b1ab977a3d5a9a9cfdccb8d3c76",
+    "files": [
+      {
+        "path": "Assets/International/V32-CMA-96393.glb",
+        "bytes": 5814180,
+        "sha256": "78f7c66cfa90488356aea0663abb472ac0983b1ab977a3d5a9a9cfdccb8d3c76",
+        "package": {
+          "path": "Delivery/V25/V32-CMA-96393.glb.gz",
+          "git_blob": "5f76584b84cb063eef1208aba8f75a7ac172fa6e",
+          "sha256": "8c65eb248fff4ead3ecf6174e6a997560be6943768809a6a1b3fe79a635e57ba",
+          "bytes": 5771003,
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/5f76584b84cb063eef1208aba8f75a7ac172fa6e"
+        }
+      }
+    ],
+    "remote_commit": "5947923646964926281fd11e9895d341092a97e0",
+    "remote_verified": true,
+    "master_commit": null,
+    "repository_url": "https://github.com/oddlyloopchannelofficial-max/muse-3d-objects",
+    "preview": "Master_Control/Previews/V32-CMA-96393.jpg",
+    "preview_local": "Previews/V32-CMA-96393.jpg",
+    "preview_file": {
+      "path": "Previews/V32-CMA-96393.jpg",
+      "bytes": 6092,
+      "sha256": "faf1e4db27c3906b4032dc30d758e74bfeb17f881abe41149675dc94bb9e8d6c"
+    },
+    "preview_url": "https://github.com/oddlyloopchannelofficial-max/3d_animation/blob/v21-10k-real-acquisition/10K_3D_Asset_Library/Master_Control/Previews/V32-CMA-96393.jpg",
+    "license": "CC0-1.0",
+    "creator": "Cleveland Museum of Art (3D model provider)",
+    "evidence": "https://openaccess-api.clevelandart.org/api/artworks/96393",
+    "redistribution": "CC0-1.0",
+    "attribution_required": false,
+    "quality_grade": "REVIEW_REQUIRED",
+    "status": "REVIEW_REQUIRED",
+    "selectable": false,
+    "counted_download": true,
+    "dependencies": [],
+    "textures": 3,
+    "muse_compatibility": "LIVE_TEST_PENDING",
+    "tags": [
+      "carpenter's",
+      "plane",
+      "italy,",
+      "late",
+      "17th",
+      "century.",
+      "cleveland",
+      "museum",
+      "of",
+      "art",
+      "accession",
+      "1916.21"
+    ],
+    "validation": "Master_Control/QUALITY_TRACKER.json",
+    "visual_review": "Single view screened. Production review pending."
   }
 ]
