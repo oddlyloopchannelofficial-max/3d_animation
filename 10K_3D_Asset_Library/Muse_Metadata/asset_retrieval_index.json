@@ -137257,5 +137257,425 @@
     "license_evidence_sha256": "552c74d814f9106917b18bdc4e57f3b80dcadd132cefddb07b0ef71ad530e97d",
     "dependency_evidence_ref": "license_policy_evidence/v56_238_dependency_review.jsonl#V56-KAYKIT-DUNGEON-TRUNK-LARGE-A",
     "dependency_evidence_sha256": "bbead1e9e7f2bdbaa878430d64bc1474483ead41258d92588bd4271657a9c92c"
+  },
+  "V57-KAYKIT-DUNGEON-BARRIER-CORNER": {
+    "repository": "muse-3d-architecture",
+    "revision": "7e23c7687f6afc0905f966b8426fb3d19f04471b",
+    "original_sha256": "b78a21661f4acd0d76176cf0dc11fcfc3f5bd8a2de72d251f1551497aa78598c",
+    "primary_path": "Assets/International/V57-239/V57-KAYKIT-DUNGEON-BARRIER-CORNER/barrier_corner.gltf.glb",
+    "record": {
+      "path": "records/architecture/part-004.jsonl",
+      "line": 20
+    },
+    "manifest_ref": "Master_Control/MASTER_MANIFEST.json#V57-KAYKIT-DUNGEON-BARRIER-CORNER",
+    "files": [
+      {
+        "path": "Assets/International/V57-239/V57-KAYKIT-DUNGEON-BARRIER-CORNER/barrier_corner.gltf.glb",
+        "sha256": "b78a21661f4acd0d76176cf0dc11fcfc3f5bd8a2de72d251f1551497aa78598c",
+        "bytes": 26116,
+        "git_blob": "9222c56f87c3db72f5f254fddd36dd43276b14fd",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/9222c56f87c3db72f5f254fddd36dd43276b14fd"
+      }
+    ],
+    "attribution_required": false,
+    "notice": "Corner stone barrier — Kay Lousberg (KayKit: Dungeon Remastered 1.0), CC0 1.0 Universal https://creativecommons.org/publicdomain/zero/1.0/.\nOriginal model: https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0/blob/b0ca9bd96a8072ab36a3a5464f00ed1e06a16d07/addons/kaykit_dungeon_remastered/Assets/gltf/barrier_corner.gltf.glb\nPublisher pack license: https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0/blob/b0ca9bd96a8072ab36a3a5464f00ed1e06a16d07/LICENSE.txt\nOriginal file and SHA-256: barrier_corner.gltf.glb b78a21661f4acd0d76176cf0dc11fcfc3f5bd8a2de72d251f1551497aa78598c\nPublisher CC0 pack grant covers original geometry and embedded image texture. Diagnostic screen showed no obvious third-party branding; no guarantee of undisclosed rights. Attribution optional. No external resource URI. Physical scale and production review pending.\n",
+    "license_name": "CC0-1.0",
+    "license_verification_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_eligibility_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_production_selectable": false,
+    "license_evidence_path": "../Commercial_License_Register/license_policy_evidence/v57_239_source_review.jsonl#V57-KAYKIT-DUNGEON-BARRIER-CORNER",
+    "license_evidence_sha256": "43016735382b396705fed285fce943b10942fd16d0f10f9a5138fc6e5964c497",
+    "dependency_evidence_ref": "license_policy_evidence/v57_239_dependency_review.jsonl#V57-KAYKIT-DUNGEON-BARRIER-CORNER",
+    "dependency_evidence_sha256": "5a930c8380d0329ca97f726aa4a955678723637bc47e1214bf6ba3d925edf833"
+  },
+  "V57-KAYKIT-DUNGEON-FLOOR-FOUNDATION-ALLSIDES": {
+    "repository": "muse-3d-architecture",
+    "revision": "7e23c7687f6afc0905f966b8426fb3d19f04471b",
+    "original_sha256": "5b167b3f5fbc0d8a61c5681d028590e78f27f15ff3da3e171ba9c898ed051408",
+    "primary_path": "Assets/International/V57-239/V57-KAYKIT-DUNGEON-FLOOR-FOUNDATION-ALLSIDES/floor_foundation_allsides.gltf.glb",
+    "record": {
+      "path": "records/architecture/part-004.jsonl",
+      "line": 21
+    },
+    "manifest_ref": "Master_Control/MASTER_MANIFEST.json#V57-KAYKIT-DUNGEON-FLOOR-FOUNDATION-ALLSIDES",
+    "files": [
+      {
+        "path": "Assets/International/V57-239/V57-KAYKIT-DUNGEON-FLOOR-FOUNDATION-ALLSIDES/floor_foundation_allsides.gltf.glb",
+        "sha256": "5b167b3f5fbc0d8a61c5681d028590e78f27f15ff3da3e171ba9c898ed051408",
+        "bytes": 44944,
+        "git_blob": "7d9366690a13d07c199db97014f6f6025f5ce261",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/7d9366690a13d07c199db97014f6f6025f5ce261"
+      }
+    ],
+    "attribution_required": false,
+    "notice": "Stone foundation block — Kay Lousberg (KayKit: Dungeon Remastered 1.0), CC0 1.0 Universal https://creativecommons.org/publicdomain/zero/1.0/.\nOriginal model: https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0/blob/b0ca9bd96a8072ab36a3a5464f00ed1e06a16d07/addons/kaykit_dungeon_remastered/Assets/gltf/floor_foundation_allsides.gltf.glb\nPublisher pack license: https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0/blob/b0ca9bd96a8072ab36a3a5464f00ed1e06a16d07/LICENSE.txt\nOriginal file and SHA-256: floor_foundation_allsides.gltf.glb 5b167b3f5fbc0d8a61c5681d028590e78f27f15ff3da3e171ba9c898ed051408\nPublisher CC0 pack grant covers original geometry and embedded image texture. Diagnostic screen showed no obvious third-party branding; no guarantee of undisclosed rights. Attribution optional. No external resource URI. Physical scale and production review pending.\n",
+    "license_name": "CC0-1.0",
+    "license_verification_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_eligibility_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_production_selectable": false,
+    "license_evidence_path": "../Commercial_License_Register/license_policy_evidence/v57_239_source_review.jsonl#V57-KAYKIT-DUNGEON-FLOOR-FOUNDATION-ALLSIDES",
+    "license_evidence_sha256": "31143bfe9ccfebc99842a6ed1e7f29c0f80582f8ad1fad0cb3e3a65fcde5c127",
+    "dependency_evidence_ref": "license_policy_evidence/v57_239_dependency_review.jsonl#V57-KAYKIT-DUNGEON-FLOOR-FOUNDATION-ALLSIDES",
+    "dependency_evidence_sha256": "d7f40abf294493545328bd3dff9778a9fb5127ae2dcf91d4e5445ce12284d931"
+  },
+  "V57-KAYKIT-DUNGEON-FLOOR-TILE-BIG-GRATE": {
+    "repository": "muse-3d-architecture",
+    "revision": "7e23c7687f6afc0905f966b8426fb3d19f04471b",
+    "original_sha256": "6c393b10cb00ad69177f58d1b30af05f3c7f350bc331508529ef6323ff9efae3",
+    "primary_path": "Assets/International/V57-239/V57-KAYKIT-DUNGEON-FLOOR-TILE-BIG-GRATE/floor_tile_big_grate.gltf.glb",
+    "record": {
+      "path": "records/architecture/part-004.jsonl",
+      "line": 22
+    },
+    "manifest_ref": "Master_Control/MASTER_MANIFEST.json#V57-KAYKIT-DUNGEON-FLOOR-TILE-BIG-GRATE",
+    "files": [
+      {
+        "path": "Assets/International/V57-239/V57-KAYKIT-DUNGEON-FLOOR-TILE-BIG-GRATE/floor_tile_big_grate.gltf.glb",
+        "sha256": "6c393b10cb00ad69177f58d1b30af05f3c7f350bc331508529ef6323ff9efae3",
+        "bytes": 36296,
+        "git_blob": "56ff3f57b0130ecf695fdce200b94d1505b4a638",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/56ff3f57b0130ecf695fdce200b94d1505b4a638"
+      }
+    ],
+    "attribution_required": false,
+    "notice": "Grated stone floor — Kay Lousberg (KayKit: Dungeon Remastered 1.0), CC0 1.0 Universal https://creativecommons.org/publicdomain/zero/1.0/.\nOriginal model: https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0/blob/b0ca9bd96a8072ab36a3a5464f00ed1e06a16d07/addons/kaykit_dungeon_remastered/Assets/gltf/floor_tile_big_grate.gltf.glb\nPublisher pack license: https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0/blob/b0ca9bd96a8072ab36a3a5464f00ed1e06a16d07/LICENSE.txt\nOriginal file and SHA-256: floor_tile_big_grate.gltf.glb 6c393b10cb00ad69177f58d1b30af05f3c7f350bc331508529ef6323ff9efae3\nPublisher CC0 pack grant covers original geometry and embedded image texture. Diagnostic screen showed no obvious third-party branding; no guarantee of undisclosed rights. Attribution optional. No external resource URI. Physical scale and production review pending.\n",
+    "license_name": "CC0-1.0",
+    "license_verification_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_eligibility_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_production_selectable": false,
+    "license_evidence_path": "../Commercial_License_Register/license_policy_evidence/v57_239_source_review.jsonl#V57-KAYKIT-DUNGEON-FLOOR-TILE-BIG-GRATE",
+    "license_evidence_sha256": "89939c59945de470ffb846f8a2eb45be53891205d2bcf1e6cb5e4eabb44c0aa5",
+    "dependency_evidence_ref": "license_policy_evidence/v57_239_dependency_review.jsonl#V57-KAYKIT-DUNGEON-FLOOR-TILE-BIG-GRATE",
+    "dependency_evidence_sha256": "a5d1a7aa764ce8db474ddfaf9ed0abb9f464d09f44ae33bc2a7ed612c8613def"
+  },
+  "V57-KAYKIT-DUNGEON-FLOOR-TILE-SMALL-DECORATED": {
+    "repository": "muse-3d-architecture",
+    "revision": "7e23c7687f6afc0905f966b8426fb3d19f04471b",
+    "original_sha256": "4dd8a74dc00c2272957938f1612c730e06bfddca7a9d9cdc6f316594d4a0f3cf",
+    "primary_path": "Assets/International/V57-239/V57-KAYKIT-DUNGEON-FLOOR-TILE-SMALL-DECORATED/floor_tile_small_decorated.gltf.glb",
+    "record": {
+      "path": "records/architecture/part-004.jsonl",
+      "line": 23
+    },
+    "manifest_ref": "Master_Control/MASTER_MANIFEST.json#V57-KAYKIT-DUNGEON-FLOOR-TILE-SMALL-DECORATED",
+    "files": [
+      {
+        "path": "Assets/International/V57-239/V57-KAYKIT-DUNGEON-FLOOR-TILE-SMALL-DECORATED/floor_tile_small_decorated.gltf.glb",
+        "sha256": "4dd8a74dc00c2272957938f1612c730e06bfddca7a9d9cdc6f316594d4a0f3cf",
+        "bytes": 40812,
+        "git_blob": "47e9eebb55f0cd6f10c02419ba361adca39fb81d",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/47e9eebb55f0cd6f10c02419ba361adca39fb81d"
+      }
+    ],
+    "attribution_required": false,
+    "notice": "Decorative stone floor — Kay Lousberg (KayKit: Dungeon Remastered 1.0), CC0 1.0 Universal https://creativecommons.org/publicdomain/zero/1.0/.\nOriginal model: https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0/blob/b0ca9bd96a8072ab36a3a5464f00ed1e06a16d07/addons/kaykit_dungeon_remastered/Assets/gltf/floor_tile_small_decorated.gltf.glb\nPublisher pack license: https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0/blob/b0ca9bd96a8072ab36a3a5464f00ed1e06a16d07/LICENSE.txt\nOriginal file and SHA-256: floor_tile_small_decorated.gltf.glb 4dd8a74dc00c2272957938f1612c730e06bfddca7a9d9cdc6f316594d4a0f3cf\nPublisher CC0 pack grant covers original geometry and embedded image texture. Diagnostic screen showed no obvious third-party branding; no guarantee of undisclosed rights. Attribution optional. No external resource URI. Physical scale and production review pending.\n",
+    "license_name": "CC0-1.0",
+    "license_verification_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_eligibility_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_production_selectable": false,
+    "license_evidence_path": "../Commercial_License_Register/license_policy_evidence/v57_239_source_review.jsonl#V57-KAYKIT-DUNGEON-FLOOR-TILE-SMALL-DECORATED",
+    "license_evidence_sha256": "b1ad1abdbf37f6778e46dc95165e67e0b7f1098a367b24ed7e03d8bdb77f26d1",
+    "dependency_evidence_ref": "license_policy_evidence/v57_239_dependency_review.jsonl#V57-KAYKIT-DUNGEON-FLOOR-TILE-SMALL-DECORATED",
+    "dependency_evidence_sha256": "226c1461fe2ce4b7dc4813ebb182d0f77edd2975e2f6dbbb10fbe3f675837950"
+  },
+  "V57-KAYKIT-DUNGEON-PILLAR-DECORATED": {
+    "repository": "muse-3d-architecture",
+    "revision": "7e23c7687f6afc0905f966b8426fb3d19f04471b",
+    "original_sha256": "eecf7d454a1b6767a113e2490cb1536134abea0b57329a50cf2250d3ed8e2f65",
+    "primary_path": "Assets/International/V57-239/V57-KAYKIT-DUNGEON-PILLAR-DECORATED/pillar_decorated.gltf.glb",
+    "record": {
+      "path": "records/architecture/part-004.jsonl",
+      "line": 24
+    },
+    "manifest_ref": "Master_Control/MASTER_MANIFEST.json#V57-KAYKIT-DUNGEON-PILLAR-DECORATED",
+    "files": [
+      {
+        "path": "Assets/International/V57-239/V57-KAYKIT-DUNGEON-PILLAR-DECORATED/pillar_decorated.gltf.glb",
+        "sha256": "eecf7d454a1b6767a113e2490cb1536134abea0b57329a50cf2250d3ed8e2f65",
+        "bytes": 62460,
+        "git_blob": "7eda56c427e1824bca02b03f1eca93696302a1aa",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/7eda56c427e1824bca02b03f1eca93696302a1aa"
+      }
+    ],
+    "attribution_required": false,
+    "notice": "Decorated stone pillar — Kay Lousberg (KayKit: Dungeon Remastered 1.0), CC0 1.0 Universal https://creativecommons.org/publicdomain/zero/1.0/.\nOriginal model: https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0/blob/b0ca9bd96a8072ab36a3a5464f00ed1e06a16d07/addons/kaykit_dungeon_remastered/Assets/gltf/pillar_decorated.gltf.glb\nPublisher pack license: https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0/blob/b0ca9bd96a8072ab36a3a5464f00ed1e06a16d07/LICENSE.txt\nOriginal file and SHA-256: pillar_decorated.gltf.glb eecf7d454a1b6767a113e2490cb1536134abea0b57329a50cf2250d3ed8e2f65\nPublisher CC0 pack grant covers original geometry and embedded image texture. Diagnostic screen showed no obvious third-party branding; no guarantee of undisclosed rights. Attribution optional. No external resource URI. Physical scale and production review pending.\n",
+    "license_name": "CC0-1.0",
+    "license_verification_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_eligibility_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_production_selectable": false,
+    "license_evidence_path": "../Commercial_License_Register/license_policy_evidence/v57_239_source_review.jsonl#V57-KAYKIT-DUNGEON-PILLAR-DECORATED",
+    "license_evidence_sha256": "41ed925b8d7df3e905e64598f5df0ec4afc53b74e5589b768ddf388c7da10e70",
+    "dependency_evidence_ref": "license_policy_evidence/v57_239_dependency_review.jsonl#V57-KAYKIT-DUNGEON-PILLAR-DECORATED",
+    "dependency_evidence_sha256": "f92274821ec688e291a17e357493e9bab44d378b5894259c15a6dcfcf23cec6b"
+  },
+  "V57-KAYKIT-DUNGEON-STAIRS-WALLED": {
+    "repository": "muse-3d-architecture",
+    "revision": "7e23c7687f6afc0905f966b8426fb3d19f04471b",
+    "original_sha256": "1ebdaebab2d79cfb717ebfc4ccf889c0a5a391d7f847281d849f5171b8bce658",
+    "primary_path": "Assets/International/V57-239/V57-KAYKIT-DUNGEON-STAIRS-WALLED/stairs_walled.gltf.glb",
+    "record": {
+      "path": "records/architecture/part-004.jsonl",
+      "line": 25
+    },
+    "manifest_ref": "Master_Control/MASTER_MANIFEST.json#V57-KAYKIT-DUNGEON-STAIRS-WALLED",
+    "files": [
+      {
+        "path": "Assets/International/V57-239/V57-KAYKIT-DUNGEON-STAIRS-WALLED/stairs_walled.gltf.glb",
+        "sha256": "1ebdaebab2d79cfb717ebfc4ccf889c0a5a391d7f847281d849f5171b8bce658",
+        "bytes": 72072,
+        "git_blob": "1b7da3c55996a77ede474fadcc93c1bb06aea41b",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/1b7da3c55996a77ede474fadcc93c1bb06aea41b"
+      }
+    ],
+    "attribution_required": false,
+    "notice": "Stone stairs with side walls — Kay Lousberg (KayKit: Dungeon Remastered 1.0), CC0 1.0 Universal https://creativecommons.org/publicdomain/zero/1.0/.\nOriginal model: https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0/blob/b0ca9bd96a8072ab36a3a5464f00ed1e06a16d07/addons/kaykit_dungeon_remastered/Assets/gltf/stairs_walled.gltf.glb\nPublisher pack license: https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0/blob/b0ca9bd96a8072ab36a3a5464f00ed1e06a16d07/LICENSE.txt\nOriginal file and SHA-256: stairs_walled.gltf.glb 1ebdaebab2d79cfb717ebfc4ccf889c0a5a391d7f847281d849f5171b8bce658\nPublisher CC0 pack grant covers original geometry and embedded image texture. Diagnostic screen showed no obvious third-party branding; no guarantee of undisclosed rights. Attribution optional. No external resource URI. Physical scale and production review pending.\n",
+    "license_name": "CC0-1.0",
+    "license_verification_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_eligibility_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_production_selectable": false,
+    "license_evidence_path": "../Commercial_License_Register/license_policy_evidence/v57_239_source_review.jsonl#V57-KAYKIT-DUNGEON-STAIRS-WALLED",
+    "license_evidence_sha256": "117ec718e2b3fe915416c61328480a04c0335f05fb90d02aa69a33481dc2fbf2",
+    "dependency_evidence_ref": "license_policy_evidence/v57_239_dependency_review.jsonl#V57-KAYKIT-DUNGEON-STAIRS-WALLED",
+    "dependency_evidence_sha256": "f5ac6e735d3f321ffc42da74957e9fef4bb4233bc3f8b0ceabe1e99ac29868e6"
+  },
+  "V57-KAYKIT-DUNGEON-STAIRS-WOOD": {
+    "repository": "muse-3d-architecture",
+    "revision": "7e23c7687f6afc0905f966b8426fb3d19f04471b",
+    "original_sha256": "3b2cf5c08aec60ea7b217e1c499885d803419dc39a2968e8da0da5e725adb140",
+    "primary_path": "Assets/International/V57-239/V57-KAYKIT-DUNGEON-STAIRS-WOOD/stairs_wood.gltf.glb",
+    "record": {
+      "path": "records/architecture/part-004.jsonl",
+      "line": 26
+    },
+    "manifest_ref": "Master_Control/MASTER_MANIFEST.json#V57-KAYKIT-DUNGEON-STAIRS-WOOD",
+    "files": [
+      {
+        "path": "Assets/International/V57-239/V57-KAYKIT-DUNGEON-STAIRS-WOOD/stairs_wood.gltf.glb",
+        "sha256": "3b2cf5c08aec60ea7b217e1c499885d803419dc39a2968e8da0da5e725adb140",
+        "bytes": 34632,
+        "git_blob": "1852cd6ec6994479d0a3f25090943c51ab35297c",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/1852cd6ec6994479d0a3f25090943c51ab35297c"
+      }
+    ],
+    "attribution_required": false,
+    "notice": "Wooden staircase — Kay Lousberg (KayKit: Dungeon Remastered 1.0), CC0 1.0 Universal https://creativecommons.org/publicdomain/zero/1.0/.\nOriginal model: https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0/blob/b0ca9bd96a8072ab36a3a5464f00ed1e06a16d07/addons/kaykit_dungeon_remastered/Assets/gltf/stairs_wood.gltf.glb\nPublisher pack license: https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0/blob/b0ca9bd96a8072ab36a3a5464f00ed1e06a16d07/LICENSE.txt\nOriginal file and SHA-256: stairs_wood.gltf.glb 3b2cf5c08aec60ea7b217e1c499885d803419dc39a2968e8da0da5e725adb140\nPublisher CC0 pack grant covers original geometry and embedded image texture. Diagnostic screen showed no obvious third-party branding; no guarantee of undisclosed rights. Attribution optional. No external resource URI. Physical scale and production review pending.\n",
+    "license_name": "CC0-1.0",
+    "license_verification_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_eligibility_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_production_selectable": false,
+    "license_evidence_path": "../Commercial_License_Register/license_policy_evidence/v57_239_source_review.jsonl#V57-KAYKIT-DUNGEON-STAIRS-WOOD",
+    "license_evidence_sha256": "900ff887a490b7dfee9fab4579ae6517584ce5dc9f387d54942be83d21c8e723",
+    "dependency_evidence_ref": "license_policy_evidence/v57_239_dependency_review.jsonl#V57-KAYKIT-DUNGEON-STAIRS-WOOD",
+    "dependency_evidence_sha256": "8d442d279ad5eddb5d22b56995a8f4c76da042220e3750202fbf8c9c6b2368c0"
+  },
+  "V57-KAYKIT-DUNGEON-WALL-ARCHED": {
+    "repository": "muse-3d-architecture",
+    "revision": "7e23c7687f6afc0905f966b8426fb3d19f04471b",
+    "original_sha256": "916a7d81b8d6ebddb069440a0f9ecb14c9c2a1e5cd7769acf2218d630bd56cb8",
+    "primary_path": "Assets/International/V57-239/V57-KAYKIT-DUNGEON-WALL-ARCHED/wall_arched.gltf.glb",
+    "record": {
+      "path": "records/architecture/part-004.jsonl",
+      "line": 27
+    },
+    "manifest_ref": "Master_Control/MASTER_MANIFEST.json#V57-KAYKIT-DUNGEON-WALL-ARCHED",
+    "files": [
+      {
+        "path": "Assets/International/V57-239/V57-KAYKIT-DUNGEON-WALL-ARCHED/wall_arched.gltf.glb",
+        "sha256": "916a7d81b8d6ebddb069440a0f9ecb14c9c2a1e5cd7769acf2218d630bd56cb8",
+        "bytes": 69124,
+        "git_blob": "d049ace889b606edb5d638b9996aeb580f095387",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/d049ace889b606edb5d638b9996aeb580f095387"
+      }
+    ],
+    "attribution_required": false,
+    "notice": "Stone arched wall — Kay Lousberg (KayKit: Dungeon Remastered 1.0), CC0 1.0 Universal https://creativecommons.org/publicdomain/zero/1.0/.\nOriginal model: https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0/blob/b0ca9bd96a8072ab36a3a5464f00ed1e06a16d07/addons/kaykit_dungeon_remastered/Assets/gltf/wall_arched.gltf.glb\nPublisher pack license: https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0/blob/b0ca9bd96a8072ab36a3a5464f00ed1e06a16d07/LICENSE.txt\nOriginal file and SHA-256: wall_arched.gltf.glb 916a7d81b8d6ebddb069440a0f9ecb14c9c2a1e5cd7769acf2218d630bd56cb8\nPublisher CC0 pack grant covers original geometry and embedded image texture. Diagnostic screen showed no obvious third-party branding; no guarantee of undisclosed rights. Attribution optional. No external resource URI. Physical scale and production review pending.\n",
+    "license_name": "CC0-1.0",
+    "license_verification_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_eligibility_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_production_selectable": false,
+    "license_evidence_path": "../Commercial_License_Register/license_policy_evidence/v57_239_source_review.jsonl#V57-KAYKIT-DUNGEON-WALL-ARCHED",
+    "license_evidence_sha256": "b03c55ba72022e68246a50db0f8794d4b1393816cbcc02159c32ad61ee309a24",
+    "dependency_evidence_ref": "license_policy_evidence/v57_239_dependency_review.jsonl#V57-KAYKIT-DUNGEON-WALL-ARCHED",
+    "dependency_evidence_sha256": "b51896ad2f18a4bc295fe8035f49f2bd8207adba8f2f6849b16a777ea8c1e38f"
+  },
+  "V57-KAYKIT-DUNGEON-WALL-ARCHEDWINDOW-GATED": {
+    "repository": "muse-3d-architecture",
+    "revision": "7e23c7687f6afc0905f966b8426fb3d19f04471b",
+    "original_sha256": "4edf28602a00b2666a9044322eeae170fe1dd606dfae7846ecda357f1b9eb266",
+    "primary_path": "Assets/International/V57-239/V57-KAYKIT-DUNGEON-WALL-ARCHEDWINDOW-GATED/wall_archedwindow_gated.gltf.glb",
+    "record": {
+      "path": "records/architecture/part-004.jsonl",
+      "line": 28
+    },
+    "manifest_ref": "Master_Control/MASTER_MANIFEST.json#V57-KAYKIT-DUNGEON-WALL-ARCHEDWINDOW-GATED",
+    "files": [
+      {
+        "path": "Assets/International/V57-239/V57-KAYKIT-DUNGEON-WALL-ARCHEDWINDOW-GATED/wall_archedwindow_gated.gltf.glb",
+        "sha256": "4edf28602a00b2666a9044322eeae170fe1dd606dfae7846ecda357f1b9eb266",
+        "bytes": 64752,
+        "git_blob": "5ebea6d493f274297edc16b571e6acc738f28442",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/5ebea6d493f274297edc16b571e6acc738f28442"
+      }
+    ],
+    "attribution_required": false,
+    "notice": "Gated arched window — Kay Lousberg (KayKit: Dungeon Remastered 1.0), CC0 1.0 Universal https://creativecommons.org/publicdomain/zero/1.0/.\nOriginal model: https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0/blob/b0ca9bd96a8072ab36a3a5464f00ed1e06a16d07/addons/kaykit_dungeon_remastered/Assets/gltf/wall_archedwindow_gated.gltf.glb\nPublisher pack license: https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0/blob/b0ca9bd96a8072ab36a3a5464f00ed1e06a16d07/LICENSE.txt\nOriginal file and SHA-256: wall_archedwindow_gated.gltf.glb 4edf28602a00b2666a9044322eeae170fe1dd606dfae7846ecda357f1b9eb266\nPublisher CC0 pack grant covers original geometry and embedded image texture. Diagnostic screen showed no obvious third-party branding; no guarantee of undisclosed rights. Attribution optional. No external resource URI. Physical scale and production review pending.\n",
+    "license_name": "CC0-1.0",
+    "license_verification_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_eligibility_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_production_selectable": false,
+    "license_evidence_path": "../Commercial_License_Register/license_policy_evidence/v57_239_source_review.jsonl#V57-KAYKIT-DUNGEON-WALL-ARCHEDWINDOW-GATED",
+    "license_evidence_sha256": "3fd1deb797d0563e61843b9309feabb0f4524b616ccd5a36cdb5972f9547b065",
+    "dependency_evidence_ref": "license_policy_evidence/v57_239_dependency_review.jsonl#V57-KAYKIT-DUNGEON-WALL-ARCHEDWINDOW-GATED",
+    "dependency_evidence_sha256": "ea49421fec45837aa31c6afbe6619ce70d640189a25dc77db850ec6ecdfd7a6c"
+  },
+  "V57-KAYKIT-DUNGEON-WALL-BROKEN": {
+    "repository": "muse-3d-architecture",
+    "revision": "7e23c7687f6afc0905f966b8426fb3d19f04471b",
+    "original_sha256": "ee7598ef2b88aaeb7b61e46d5f1da1a059de3860b080b38b7a507ca2f461302c",
+    "primary_path": "Assets/International/V57-239/V57-KAYKIT-DUNGEON-WALL-BROKEN/wall_broken.gltf.glb",
+    "record": {
+      "path": "records/architecture/part-004.jsonl",
+      "line": 29
+    },
+    "manifest_ref": "Master_Control/MASTER_MANIFEST.json#V57-KAYKIT-DUNGEON-WALL-BROKEN",
+    "files": [
+      {
+        "path": "Assets/International/V57-239/V57-KAYKIT-DUNGEON-WALL-BROKEN/wall_broken.gltf.glb",
+        "sha256": "ee7598ef2b88aaeb7b61e46d5f1da1a059de3860b080b38b7a507ca2f461302c",
+        "bytes": 69276,
+        "git_blob": "c67687c36ed383eed5708580cd7c80977f6ace3f",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/c67687c36ed383eed5708580cd7c80977f6ace3f"
+      }
+    ],
+    "attribution_required": false,
+    "notice": "Broken stone wall — Kay Lousberg (KayKit: Dungeon Remastered 1.0), CC0 1.0 Universal https://creativecommons.org/publicdomain/zero/1.0/.\nOriginal model: https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0/blob/b0ca9bd96a8072ab36a3a5464f00ed1e06a16d07/addons/kaykit_dungeon_remastered/Assets/gltf/wall_broken.gltf.glb\nPublisher pack license: https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0/blob/b0ca9bd96a8072ab36a3a5464f00ed1e06a16d07/LICENSE.txt\nOriginal file and SHA-256: wall_broken.gltf.glb ee7598ef2b88aaeb7b61e46d5f1da1a059de3860b080b38b7a507ca2f461302c\nPublisher CC0 pack grant covers original geometry and embedded image texture. Diagnostic screen showed no obvious third-party branding; no guarantee of undisclosed rights. Attribution optional. No external resource URI. Physical scale and production review pending.\n",
+    "license_name": "CC0-1.0",
+    "license_verification_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_eligibility_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_production_selectable": false,
+    "license_evidence_path": "../Commercial_License_Register/license_policy_evidence/v57_239_source_review.jsonl#V57-KAYKIT-DUNGEON-WALL-BROKEN",
+    "license_evidence_sha256": "67c33950545ac0db7533d4ed0419d632985f35ab22ad7e3426f7e088e9b9981c",
+    "dependency_evidence_ref": "license_policy_evidence/v57_239_dependency_review.jsonl#V57-KAYKIT-DUNGEON-WALL-BROKEN",
+    "dependency_evidence_sha256": "6ee7fd3ca3ecdda07f5346a2b0ee736d3d21673b2935558054de9f7fd0f18124"
+  },
+  "V57-KAYKIT-DUNGEON-WALL-CROSSING": {
+    "repository": "muse-3d-architecture",
+    "revision": "7e23c7687f6afc0905f966b8426fb3d19f04471b",
+    "original_sha256": "ec4d4efc6dccc2ac74c26977797df4f50926329e67dfb7a56bce7bc2466695ab",
+    "primary_path": "Assets/International/V57-239/V57-KAYKIT-DUNGEON-WALL-CROSSING/wall_crossing.gltf.glb",
+    "record": {
+      "path": "records/architecture/part-004.jsonl",
+      "line": 30
+    },
+    "manifest_ref": "Master_Control/MASTER_MANIFEST.json#V57-KAYKIT-DUNGEON-WALL-CROSSING",
+    "files": [
+      {
+        "path": "Assets/International/V57-239/V57-KAYKIT-DUNGEON-WALL-CROSSING/wall_crossing.gltf.glb",
+        "sha256": "ec4d4efc6dccc2ac74c26977797df4f50926329e67dfb7a56bce7bc2466695ab",
+        "bytes": 66856,
+        "git_blob": "bcf02be1a5f5c10d2e70f4eae8fce87638bb0677",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/bcf02be1a5f5c10d2e70f4eae8fce87638bb0677"
+      }
+    ],
+    "attribution_required": false,
+    "notice": "Crossing wall junction — Kay Lousberg (KayKit: Dungeon Remastered 1.0), CC0 1.0 Universal https://creativecommons.org/publicdomain/zero/1.0/.\nOriginal model: https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0/blob/b0ca9bd96a8072ab36a3a5464f00ed1e06a16d07/addons/kaykit_dungeon_remastered/Assets/gltf/wall_crossing.gltf.glb\nPublisher pack license: https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0/blob/b0ca9bd96a8072ab36a3a5464f00ed1e06a16d07/LICENSE.txt\nOriginal file and SHA-256: wall_crossing.gltf.glb ec4d4efc6dccc2ac74c26977797df4f50926329e67dfb7a56bce7bc2466695ab\nPublisher CC0 pack grant covers original geometry and embedded image texture. Diagnostic screen showed no obvious third-party branding; no guarantee of undisclosed rights. Attribution optional. No external resource URI. Physical scale and production review pending.\n",
+    "license_name": "CC0-1.0",
+    "license_verification_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_eligibility_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_production_selectable": false,
+    "license_evidence_path": "../Commercial_License_Register/license_policy_evidence/v57_239_source_review.jsonl#V57-KAYKIT-DUNGEON-WALL-CROSSING",
+    "license_evidence_sha256": "9f4102be309f85ff0614d5c609187f815c8d67bfb956c5361116c1217172c7b9",
+    "dependency_evidence_ref": "license_policy_evidence/v57_239_dependency_review.jsonl#V57-KAYKIT-DUNGEON-WALL-CROSSING",
+    "dependency_evidence_sha256": "fbccd09c1c63d082bb365620dc2db222701479c0ba98a2638334a11f7f3d4b29"
+  },
+  "V57-KAYKIT-DUNGEON-WALL-DOORWAY": {
+    "repository": "muse-3d-architecture",
+    "revision": "7e23c7687f6afc0905f966b8426fb3d19f04471b",
+    "original_sha256": "2be5369a2d1d1d8795150b2156d8343b3e37620d78de256cb03276c54ea70c97",
+    "primary_path": "Assets/International/V57-239/V57-KAYKIT-DUNGEON-WALL-DOORWAY/wall_doorway.glb",
+    "record": {
+      "path": "records/architecture/part-004.jsonl",
+      "line": 31
+    },
+    "manifest_ref": "Master_Control/MASTER_MANIFEST.json#V57-KAYKIT-DUNGEON-WALL-DOORWAY",
+    "files": [
+      {
+        "path": "Assets/International/V57-239/V57-KAYKIT-DUNGEON-WALL-DOORWAY/wall_doorway.glb",
+        "sha256": "2be5369a2d1d1d8795150b2156d8343b3e37620d78de256cb03276c54ea70c97",
+        "bytes": 100596,
+        "git_blob": "bce214e25088ec62599bde0c18569b2d26a22e7a",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/bce214e25088ec62599bde0c18569b2d26a22e7a"
+      }
+    ],
+    "attribution_required": false,
+    "notice": "Stone doorway — Kay Lousberg (KayKit: Dungeon Remastered 1.0), CC0 1.0 Universal https://creativecommons.org/publicdomain/zero/1.0/.\nOriginal model: https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0/blob/b0ca9bd96a8072ab36a3a5464f00ed1e06a16d07/addons/kaykit_dungeon_remastered/Assets/gltf/wall_doorway.glb\nPublisher pack license: https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0/blob/b0ca9bd96a8072ab36a3a5464f00ed1e06a16d07/LICENSE.txt\nOriginal file and SHA-256: wall_doorway.glb 2be5369a2d1d1d8795150b2156d8343b3e37620d78de256cb03276c54ea70c97\nPublisher CC0 pack grant covers original geometry and embedded image texture. Diagnostic screen showed no obvious third-party branding; no guarantee of undisclosed rights. Attribution optional. No external resource URI. Physical scale and production review pending.\n",
+    "license_name": "CC0-1.0",
+    "license_verification_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_eligibility_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_production_selectable": false,
+    "license_evidence_path": "../Commercial_License_Register/license_policy_evidence/v57_239_source_review.jsonl#V57-KAYKIT-DUNGEON-WALL-DOORWAY",
+    "license_evidence_sha256": "42e9e4b287dadf329008e74de489b5ec3086e6dfd71787ed11830ae5fca6a4c9",
+    "dependency_evidence_ref": "license_policy_evidence/v57_239_dependency_review.jsonl#V57-KAYKIT-DUNGEON-WALL-DOORWAY",
+    "dependency_evidence_sha256": "321ee35f71a973985e37de712754fd2f25dd9f74d78d1f6e46aa529c468c10cf"
+  },
+  "V57-KAYKIT-DUNGEON-WALL-GATED": {
+    "repository": "muse-3d-architecture",
+    "revision": "7e23c7687f6afc0905f966b8426fb3d19f04471b",
+    "original_sha256": "68e766c2b4eb05c4bf2c0fcd908ea5dc5192dda56cfdd5d56b7cbf446063220c",
+    "primary_path": "Assets/International/V57-239/V57-KAYKIT-DUNGEON-WALL-GATED/wall_gated.gltf.glb",
+    "record": {
+      "path": "records/architecture/part-004.jsonl",
+      "line": 32
+    },
+    "manifest_ref": "Master_Control/MASTER_MANIFEST.json#V57-KAYKIT-DUNGEON-WALL-GATED",
+    "files": [
+      {
+        "path": "Assets/International/V57-239/V57-KAYKIT-DUNGEON-WALL-GATED/wall_gated.gltf.glb",
+        "sha256": "68e766c2b4eb05c4bf2c0fcd908ea5dc5192dda56cfdd5d56b7cbf446063220c",
+        "bytes": 46364,
+        "git_blob": "9213fa89f7e78d86271d159d8f5a0e1db0d0c86c",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/9213fa89f7e78d86271d159d8f5a0e1db0d0c86c"
+      }
+    ],
+    "attribution_required": false,
+    "notice": "Gated stone wall — Kay Lousberg (KayKit: Dungeon Remastered 1.0), CC0 1.0 Universal https://creativecommons.org/publicdomain/zero/1.0/.\nOriginal model: https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0/blob/b0ca9bd96a8072ab36a3a5464f00ed1e06a16d07/addons/kaykit_dungeon_remastered/Assets/gltf/wall_gated.gltf.glb\nPublisher pack license: https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0/blob/b0ca9bd96a8072ab36a3a5464f00ed1e06a16d07/LICENSE.txt\nOriginal file and SHA-256: wall_gated.gltf.glb 68e766c2b4eb05c4bf2c0fcd908ea5dc5192dda56cfdd5d56b7cbf446063220c\nPublisher CC0 pack grant covers original geometry and embedded image texture. Diagnostic screen showed no obvious third-party branding; no guarantee of undisclosed rights. Attribution optional. No external resource URI. Physical scale and production review pending.\n",
+    "license_name": "CC0-1.0",
+    "license_verification_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_eligibility_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_production_selectable": false,
+    "license_evidence_path": "../Commercial_License_Register/license_policy_evidence/v57_239_source_review.jsonl#V57-KAYKIT-DUNGEON-WALL-GATED",
+    "license_evidence_sha256": "c56fdf031a4189dd937d6faa85255dd3c7c705f9687a343291538d00b2af7093",
+    "dependency_evidence_ref": "license_policy_evidence/v57_239_dependency_review.jsonl#V57-KAYKIT-DUNGEON-WALL-GATED",
+    "dependency_evidence_sha256": "d86e99d9e553291396fc1b4c71bef4ea5bed6a36bbd247175e487ce0e7afd287"
+  },
+  "V57-KAYKIT-DUNGEON-WALL-WINDOW-CLOSED": {
+    "repository": "muse-3d-architecture",
+    "revision": "7e23c7687f6afc0905f966b8426fb3d19f04471b",
+    "original_sha256": "c20ce2a7db1430810774caeb337b8d3d94af936ca0fea5be8b063a28695686e5",
+    "primary_path": "Assets/International/V57-239/V57-KAYKIT-DUNGEON-WALL-WINDOW-CLOSED/wall_window_closed.gltf.glb",
+    "record": {
+      "path": "records/architecture/part-004.jsonl",
+      "line": 33
+    },
+    "manifest_ref": "Master_Control/MASTER_MANIFEST.json#V57-KAYKIT-DUNGEON-WALL-WINDOW-CLOSED",
+    "files": [
+      {
+        "path": "Assets/International/V57-239/V57-KAYKIT-DUNGEON-WALL-WINDOW-CLOSED/wall_window_closed.gltf.glb",
+        "sha256": "c20ce2a7db1430810774caeb337b8d3d94af936ca0fea5be8b063a28695686e5",
+        "bytes": 61460,
+        "git_blob": "7b8894bef4f7ed0ab958ae4d0455701e9cea100e",
+        "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-architecture/git/blobs/7b8894bef4f7ed0ab958ae4d0455701e9cea100e"
+      }
+    ],
+    "attribution_required": false,
+    "notice": "Closed window wall — Kay Lousberg (KayKit: Dungeon Remastered 1.0), CC0 1.0 Universal https://creativecommons.org/publicdomain/zero/1.0/.\nOriginal model: https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0/blob/b0ca9bd96a8072ab36a3a5464f00ed1e06a16d07/addons/kaykit_dungeon_remastered/Assets/gltf/wall_window_closed.gltf.glb\nPublisher pack license: https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0/blob/b0ca9bd96a8072ab36a3a5464f00ed1e06a16d07/LICENSE.txt\nOriginal file and SHA-256: wall_window_closed.gltf.glb c20ce2a7db1430810774caeb337b8d3d94af936ca0fea5be8b063a28695686e5\nPublisher CC0 pack grant covers original geometry and embedded image texture. Diagnostic screen showed no obvious third-party branding; no guarantee of undisclosed rights. Attribution optional. No external resource URI. Physical scale and production review pending.\n",
+    "license_name": "CC0-1.0",
+    "license_verification_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_eligibility_status": "VERIFIED_COMMERCIAL_AND_REDISTRIBUTABLE",
+    "commercial_production_selectable": false,
+    "license_evidence_path": "../Commercial_License_Register/license_policy_evidence/v57_239_source_review.jsonl#V57-KAYKIT-DUNGEON-WALL-WINDOW-CLOSED",
+    "license_evidence_sha256": "6d88cc376b6b6b76de9a36a9b8beedbb808feda0325ed3de69337f1f78c4e26f",
+    "dependency_evidence_ref": "license_policy_evidence/v57_239_dependency_review.jsonl#V57-KAYKIT-DUNGEON-WALL-WINDOW-CLOSED",
+    "dependency_evidence_sha256": "acae480bfdabc2c7580fa730e1f59382cf76288a341d5033b73ea70a72703d16"
   }
 }

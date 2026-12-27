@@ -112037,5 +112037,495 @@
     "model_structure": "VALID_GLB_EMBEDDED_RESOURCES",
     "texture_check": "Embedded original texture references and Blender import verified",
     "visual_review": "Single diagnostic view screened; advanced review pending"
+  },
+  "V57-KAYKIT-DUNGEON-BARRIER-CORNER": {
+    "vertices": 260,
+    "faces": 128,
+    "edges": 322,
+    "small_faces": 0,
+    "uv": true,
+    "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+    "solid_primitives": 0,
+    "materials": 1,
+    "images": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "bounds": [
+      2.39497,
+      2.39497,
+      1.4
+    ],
+    "armatures": 0,
+    "actions": 0,
+    "geometry": "088e3d7c928b48fc31a3ada9bda5ac9186722bac379b902687dfad9cef255468",
+    "blender": "4.3.2",
+    "textures": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "basic_status": "PASS_MINIMUM_INTEGRITY",
+    "model_structure": "VALID_GLB_EMBEDDED_RESOURCES",
+    "texture_check": "Embedded original texture references and Blender import verified",
+    "visual_review": "Single diagnostic view screened; advanced review pending"
+  },
+  "V57-KAYKIT-DUNGEON-FLOOR-FOUNDATION-ALLSIDES": {
+    "vertices": 804,
+    "faces": 360,
+    "edges": 946,
+    "small_faces": 0,
+    "uv": true,
+    "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+    "solid_primitives": 0,
+    "materials": 1,
+    "images": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "bounds": [
+      2.2,
+      2.2,
+      2
+    ],
+    "armatures": 0,
+    "actions": 0,
+    "geometry": "8f31aa677f5ac21e7287bab4b700e2e3b1b372ff9821232571db4b54d77730b4",
+    "blender": "4.3.2",
+    "textures": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "basic_status": "PASS_MINIMUM_INTEGRITY",
+    "model_structure": "VALID_GLB_EMBEDDED_RESOURCES",
+    "texture_check": "Embedded original texture references and Blender import verified",
+    "visual_review": "Single diagnostic view screened; advanced review pending"
+  },
+  "V57-KAYKIT-DUNGEON-FLOOR-TILE-BIG-GRATE": {
+    "vertices": 548,
+    "faces": 292,
+    "edges": 716,
+    "small_faces": 0,
+    "uv": true,
+    "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+    "solid_primitives": 0,
+    "materials": 1,
+    "images": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "bounds": [
+      4,
+      4,
+      1.05
+    ],
+    "armatures": 0,
+    "actions": 0,
+    "geometry": "c9aedb1cb2e8fba4fd6d35aeb47a1ea8fa6920ed28a1f39cff8f594ffc74c1bc",
+    "blender": "4.3.2",
+    "textures": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "basic_status": "PASS_MINIMUM_INTEGRITY",
+    "model_structure": "VALID_GLB_EMBEDDED_RESOURCES",
+    "texture_check": "Embedded original texture references and Blender import verified",
+    "visual_review": "Single diagnostic view screened; advanced review pending"
+  },
+  "V57-KAYKIT-DUNGEON-FLOOR-TILE-SMALL-DECORATED": {
+    "vertices": 670,
+    "faces": 390,
+    "edges": 944,
+    "small_faces": 0,
+    "uv": true,
+    "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+    "solid_primitives": 0,
+    "materials": 1,
+    "images": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "bounds": [
+      2,
+      2,
+      0.77298
+    ],
+    "armatures": 0,
+    "actions": 0,
+    "geometry": "6430598294e11e8987357b8371dbd9cb654934cae7557d0a47a475689d53063f",
+    "blender": "4.3.2",
+    "textures": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "basic_status": "PASS_MINIMUM_INTEGRITY",
+    "model_structure": "VALID_GLB_EMBEDDED_RESOURCES",
+    "texture_check": "Embedded original texture references and Blender import verified",
+    "visual_review": "Single diagnostic view screened; advanced review pending"
+  },
+  "V57-KAYKIT-DUNGEON-PILLAR-DECORATED": {
+    "vertices": 1276,
+    "faces": 761,
+    "edges": 1778,
+    "small_faces": 0,
+    "uv": true,
+    "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+    "solid_primitives": 0,
+    "materials": 1,
+    "images": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "bounds": [
+      2.232,
+      1.71016,
+      4
+    ],
+    "armatures": 0,
+    "actions": 0,
+    "geometry": "ac5f0e301e3091ae7c5fa97aac528a023365f24bc4c6209f21e312ff4307309a",
+    "blender": "4.3.2",
+    "textures": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "basic_status": "PASS_MINIMUM_INTEGRITY",
+    "model_structure": "VALID_GLB_EMBEDDED_RESOURCES",
+    "texture_check": "Embedded original texture references and Blender import verified",
+    "visual_review": "Single diagnostic view screened; advanced review pending"
+  },
+  "V57-KAYKIT-DUNGEON-STAIRS-WALLED": {
+    "vertices": 1572,
+    "faces": 790,
+    "edges": 1976,
+    "small_faces": 0,
+    "uv": true,
+    "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+    "solid_primitives": 0,
+    "materials": 1,
+    "images": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "bounds": [
+      5,
+      4,
+      4
+    ],
+    "armatures": 0,
+    "actions": 0,
+    "geometry": "5e7b766de5d049a39eab028d6060a6e736d050b1f5834541497d08c460855b56",
+    "blender": "4.3.2",
+    "textures": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "basic_status": "PASS_MINIMUM_INTEGRITY",
+    "model_structure": "VALID_GLB_EMBEDDED_RESOURCES",
+    "texture_check": "Embedded original texture references and Blender import verified",
+    "visual_review": "Single diagnostic view screened; advanced review pending"
+  },
+  "V57-KAYKIT-DUNGEON-STAIRS-WOOD": {
+    "vertices": 494,
+    "faces": 296,
+    "edges": 691,
+    "small_faces": 0,
+    "uv": true,
+    "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+    "solid_primitives": 0,
+    "materials": 1,
+    "images": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "bounds": [
+      3.3,
+      6,
+      4.05
+    ],
+    "armatures": 0,
+    "actions": 0,
+    "geometry": "25944344b17a66ececf4468ade91136719a2bdae7014b8a8c70da5bcdcd28edd",
+    "blender": "4.3.2",
+    "textures": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "basic_status": "PASS_MINIMUM_INTEGRITY",
+    "model_structure": "VALID_GLB_EMBEDDED_RESOURCES",
+    "texture_check": "Embedded original texture references and Blender import verified",
+    "visual_review": "Single diagnostic view screened; advanced review pending"
+  },
+  "V57-KAYKIT-DUNGEON-WALL-ARCHED": {
+    "vertices": 1492,
+    "faces": 724,
+    "edges": 1837,
+    "small_faces": 0,
+    "uv": true,
+    "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+    "solid_primitives": 0,
+    "materials": 1,
+    "images": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "bounds": [
+      4,
+      1,
+      4
+    ],
+    "armatures": 0,
+    "actions": 0,
+    "geometry": "8f1ac59ad045b74734b2cc78db534e909683b0be63ae18f081e89ee0c264d892",
+    "blender": "4.3.2",
+    "textures": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "basic_status": "PASS_MINIMUM_INTEGRITY",
+    "model_structure": "VALID_GLB_EMBEDDED_RESOURCES",
+    "texture_check": "Embedded original texture references and Blender import verified",
+    "visual_review": "Single diagnostic view screened; advanced review pending"
+  },
+  "V57-KAYKIT-DUNGEON-WALL-ARCHEDWINDOW-GATED": {
+    "vertices": 1354,
+    "faces": 732,
+    "edges": 1780,
+    "small_faces": 0,
+    "uv": true,
+    "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+    "solid_primitives": 0,
+    "materials": 1,
+    "images": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "bounds": [
+      4,
+      1,
+      4
+    ],
+    "armatures": 0,
+    "actions": 0,
+    "geometry": "a6d4598926565d6a1192c81411f13017af41f42b060d5e459c60c0f2177b3a2a",
+    "blender": "4.3.2",
+    "textures": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "basic_status": "PASS_MINIMUM_INTEGRITY",
+    "model_structure": "VALID_GLB_EMBEDDED_RESOURCES",
+    "texture_check": "Embedded original texture references and Blender import verified",
+    "visual_review": "Single diagnostic view screened; advanced review pending"
+  },
+  "V57-KAYKIT-DUNGEON-WALL-BROKEN": {
+    "vertices": 1486,
+    "faces": 784,
+    "edges": 1922,
+    "small_faces": 0,
+    "uv": true,
+    "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+    "solid_primitives": 0,
+    "materials": 1,
+    "images": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "bounds": [
+      4,
+      1,
+      4
+    ],
+    "armatures": 0,
+    "actions": 0,
+    "geometry": "8317dabe339b1aa368315dc1f00e75f296a382e1015c30a8872a6fb2d1e3c86e",
+    "blender": "4.3.2",
+    "textures": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "basic_status": "PASS_MINIMUM_INTEGRITY",
+    "model_structure": "VALID_GLB_EMBEDDED_RESOURCES",
+    "texture_check": "Embedded original texture references and Blender import verified",
+    "visual_review": "Single diagnostic view screened; advanced review pending"
+  },
+  "V57-KAYKIT-DUNGEON-WALL-CROSSING": {
+    "vertices": 1427,
+    "faces": 698,
+    "edges": 1771,
+    "small_faces": 0,
+    "uv": true,
+    "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+    "solid_primitives": 0,
+    "materials": 1,
+    "images": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "bounds": [
+      4,
+      4.00006,
+      4
+    ],
+    "armatures": 0,
+    "actions": 0,
+    "geometry": "b0d09aa17967a7d456467a275c0f63b22e8005a7c5936162825b2cb52dc5d1a8",
+    "blender": "4.3.2",
+    "textures": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "basic_status": "PASS_MINIMUM_INTEGRITY",
+    "model_structure": "VALID_GLB_EMBEDDED_RESOURCES",
+    "texture_check": "Embedded original texture references and Blender import verified",
+    "visual_review": "Single diagnostic view screened; advanced review pending"
+  },
+  "V57-KAYKIT-DUNGEON-WALL-DOORWAY": {
+    "vertices": 1563,
+    "faces": 1068,
+    "edges": 2374,
+    "small_faces": 0,
+    "uv": true,
+    "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+    "solid_primitives": 0,
+    "materials": 1,
+    "images": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "bounds": [
+      4,
+      1,
+      4
+    ],
+    "armatures": 0,
+    "actions": 0,
+    "geometry": "95bb1e6ffcfc4c011938d3c90f946008d4f3217c20c3f436e5f249b76dfabaf8",
+    "blender": "4.3.2",
+    "textures": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "basic_status": "PASS_MINIMUM_INTEGRITY",
+    "model_structure": "VALID_GLB_EMBEDDED_RESOURCES",
+    "texture_check": "Embedded original texture references and Blender import verified",
+    "visual_review": "Single diagnostic view screened; advanced review pending"
+  },
+  "V57-KAYKIT-DUNGEON-WALL-GATED": {
+    "vertices": 833,
+    "faces": 449,
+    "edges": 1092,
+    "small_faces": 0,
+    "uv": true,
+    "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+    "solid_primitives": 0,
+    "materials": 1,
+    "images": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "bounds": [
+      4,
+      1,
+      4
+    ],
+    "armatures": 0,
+    "actions": 0,
+    "geometry": "5f12058741730a49aeb781e6260abce0f4a569f435b0bd1ad0f38c2e4624d54f",
+    "blender": "4.3.2",
+    "textures": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "basic_status": "PASS_MINIMUM_INTEGRITY",
+    "model_structure": "VALID_GLB_EMBEDDED_RESOURCES",
+    "texture_check": "Embedded original texture references and Blender import verified",
+    "visual_review": "Single diagnostic view screened; advanced review pending"
+  },
+  "V57-KAYKIT-DUNGEON-WALL-WINDOW-CLOSED": {
+    "vertices": 1264,
+    "faces": 664,
+    "edges": 1632,
+    "small_faces": 0,
+    "uv": true,
+    "uv_scope": "All texture references checked per primitive. Solid materials need no UV",
+    "solid_primitives": 0,
+    "materials": 1,
+    "images": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "bounds": [
+      4,
+      1,
+      4
+    ],
+    "armatures": 0,
+    "actions": 0,
+    "geometry": "d5cb3653b2df72c47e51c84d4d859ba1c502f061ebe8cc8390f69e1d1abc9c0f",
+    "blender": "4.3.2",
+    "textures": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "basic_status": "PASS_MINIMUM_INTEGRITY",
+    "model_structure": "VALID_GLB_EMBEDDED_RESOURCES",
+    "texture_check": "Embedded original texture references and Blender import verified",
+    "visual_review": "Single diagnostic view screened; advanced review pending"
   }
 }
