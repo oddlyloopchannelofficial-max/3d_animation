@@ -143949,5 +143949,41 @@
     "muse_compatibility_status": "PENDING",
     "context": "Japan, Muromachi period (1392–1573). Cleveland Museum of Art accession 2012.40",
     "regional_reference": null
+  },
+  {
+    "asset_id": "V32-CMA-110126",
+    "asset_name": "Christ and Saint John the Evangelist",
+    "classification": "International",
+    "category": "objects",
+    "batch": 202,
+    "original_source_url": "https://openaccess-api.clevelandart.org/api/artworks/110126",
+    "original_creator": "Cleveland Museum of Art (3D model provider)",
+    "license": "CC0-1.0",
+    "license_evidence": "https://openaccess-api.clevelandart.org/api/artworks/110126",
+    "primary_repository_path": "Assets/International/V32-CMA-110126.glb",
+    "repository": "muse-3d-objects",
+    "revision": "8b084dae4209fe04bb46cd7e5455498b09f625a7",
+    "files": [
+      {
+        "path": "Assets/International/V32-CMA-110126.glb",
+        "bytes": 7187596,
+        "sha256": "d34e5cf19fd5bc3aac8d4853be5d191c9e58c9ca4bf10184494f17cafbac4ae3",
+        "package": {
+          "path": "Delivery/V25/V32-CMA-110126.glb.gz",
+          "git_blob": "efb1981741f5aff6895f42f32db76ee0b6cba81c",
+          "sha256": "e7031f05977a138defabc082ce42fd4bba52de9d3c7b1d4f69c2203a6ff0a138",
+          "bytes": 7178612,
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/efb1981741f5aff6895f42f32db76ee0b6cba81c"
+        }
+      }
+    ],
+    "sha256": "d34e5cf19fd5bc3aac8d4853be5d191c9e58c9ca4bf10184494f17cafbac4ae3",
+    "preview_path": "https://github.com/oddlyloopchannelofficial-max/3d_animation/blob/v21-10k-real-acquisition/10K_3D_Asset_Library/Master_Control/Previews/V32-CMA-110126.jpg",
+    "github_verification_status": "PINNED",
+    "validation": "Master_Control/QUALITY_TRACKER.json#V32-CMA-110126",
+    "production_approval_status": "PENDING",
+    "muse_compatibility_status": "PENDING",
+    "context": "Germany, Swabia, near Bodensee (Lake Constance). Cleveland Museum of Art accession 1928.753",
+    "regional_reference": null
   }
 ]

@@ -1,0 +1,40 @@
+{
+  "candidate_review": {
+    "refs": [],
+    "omit": []
+  },
+  "previous_master": "df8e494665092d19024de655af1d082772c617e3",
+  "receipts": [
+    {
+      "sha": "8b084dae4209fe04bb46cd7e5455498b09f625a7",
+      "repo": "oddlyloopchannelofficial-max/muse-3d-objects",
+      "entries": [
+        {
+          "path": "Delivery/V25/V32-CMA-110126.glb.gz",
+          "sha": "efb1981741f5aff6895f42f32db76ee0b6cba81c",
+          "verified": true,
+          "source": "https://openaccess-api.clevelandart.org/api/artworks/110126",
+          "license": "CC0-1.0",
+          "evidence": "https://openaccess-api.clevelandart.org/api/artworks/110126",
+          "packed_sha256": "e7031f05977a138defabc082ce42fd4bba52de9d3c7b1d4f69c2203a6ff0a138",
+          "slug": "110126",
+          "sha256": "d34e5cf19fd5bc3aac8d4853be5d191c9e58c9ca4bf10184494f17cafbac4ae3",
+          "ref": null,
+          "url": "https://openaccess-api.clevelandart.org/api/artworks/110126",
+          "download": "https://3d.clevelandart.org/1928.753/mobile/1928.753.glb",
+          "name": "Christ and Saint John the Evangelist",
+          "geometry": "3cdd20686b23aeffbd5e100e37ed7bb50fefa18a907167c0f9c0deb823d1c1a0",
+          "scene": "Germany, Swabia, near Bodensee (Lake Constance)",
+          "accession": "1928.753",
+          "published_sha256": "d34e5cf19fd5bc3aac8d4853be5d191c9e58c9ca4bf10184494f17cafbac4ae3",
+          "artists": [],
+          "rights": "CC0"
+        }
+      ]
+    }
+  ],
+  "original_bytes": 7187596,
+  "packed_bytes": 7178612,
+  "excluded": {},
+  "verification": "Remote Git checkout, blob ID, gzip CRC and catalog byte count and original SHA256, normalized vertices compared against available fingerprints. Blender mesh and image checks. Single view screened."
+}

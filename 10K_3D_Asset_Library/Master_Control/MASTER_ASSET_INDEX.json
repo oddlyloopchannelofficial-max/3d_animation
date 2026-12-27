@@ -248716,5 +248716,81 @@
     ],
     "validation": "Master_Control/QUALITY_TRACKER.json",
     "visual_review": "Single view screened. Production review pending."
+  },
+  {
+    "id": "V32-CMA-110126",
+    "name": "Christ and Saint John the Evangelist",
+    "source": "https://openaccess-api.clevelandart.org/api/artworks/110126",
+    "download": "https://3d.clevelandart.org/1928.753/mobile/1928.753.glb",
+    "sha256": "d34e5cf19fd5bc3aac8d4853be5d191c9e58c9ca4bf10184494f17cafbac4ae3",
+    "bytes": 7187596,
+    "path": "Assets/International/V32-CMA-110126.glb",
+    "batch": 202,
+    "region": "International",
+    "context": "Germany, Swabia, near Bodensee (Lake Constance). Cleveland Museum of Art accession 1928.753",
+    "regional_reference": null,
+    "repo": "muse-3d-objects",
+    "category": "objects",
+    "primary_sha256": "d34e5cf19fd5bc3aac8d4853be5d191c9e58c9ca4bf10184494f17cafbac4ae3",
+    "files": [
+      {
+        "path": "Assets/International/V32-CMA-110126.glb",
+        "bytes": 7187596,
+        "sha256": "d34e5cf19fd5bc3aac8d4853be5d191c9e58c9ca4bf10184494f17cafbac4ae3",
+        "package": {
+          "path": "Delivery/V25/V32-CMA-110126.glb.gz",
+          "git_blob": "efb1981741f5aff6895f42f32db76ee0b6cba81c",
+          "sha256": "e7031f05977a138defabc082ce42fd4bba52de9d3c7b1d4f69c2203a6ff0a138",
+          "bytes": 7178612,
+          "retrieval_url": "https://api.github.com/repos/oddlyloopchannelofficial-max/muse-3d-objects/git/blobs/efb1981741f5aff6895f42f32db76ee0b6cba81c"
+        }
+      }
+    ],
+    "remote_commit": "8b084dae4209fe04bb46cd7e5455498b09f625a7",
+    "remote_verified": true,
+    "master_commit": null,
+    "repository_url": "https://github.com/oddlyloopchannelofficial-max/muse-3d-objects",
+    "preview": "Master_Control/Previews/V32-CMA-110126.jpg",
+    "preview_local": "Previews/V32-CMA-110126.jpg",
+    "preview_file": {
+      "path": "Previews/V32-CMA-110126.jpg",
+      "bytes": 11268,
+      "sha256": "f34ee1e96e7ff14cafe5c188963754b34f6b3d34a09d10dedaa4b218f6e3659c"
+    },
+    "preview_url": "https://github.com/oddlyloopchannelofficial-max/3d_animation/blob/v21-10k-real-acquisition/10K_3D_Asset_Library/Master_Control/Previews/V32-CMA-110126.jpg",
+    "license": "CC0-1.0",
+    "creator": "Cleveland Museum of Art (3D model provider)",
+    "evidence": "https://openaccess-api.clevelandart.org/api/artworks/110126",
+    "redistribution": "CC0-1.0",
+    "attribution_required": false,
+    "quality_grade": "REVIEW_REQUIRED",
+    "status": "REVIEW_REQUIRED",
+    "selectable": false,
+    "counted_download": true,
+    "dependencies": [],
+    "textures": 3,
+    "muse_compatibility": "LIVE_TEST_PENDING",
+    "tags": [
+      "christ",
+      "and",
+      "saint",
+      "john",
+      "the",
+      "evangelist",
+      "germany,",
+      "swabia,",
+      "near",
+      "bodensee",
+      "(lake",
+      "constance).",
+      "cleveland",
+      "museum",
+      "of",
+      "art",
+      "accession",
+      "1928.753"
+    ],
+    "validation": "Master_Control/QUALITY_TRACKER.json",
+    "visual_review": "Single view screened. Production review pending."
   }
 ]
